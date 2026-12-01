@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+Persian Hidden Word 77 speaks explicitly of two letters of an undisclosed name. Read the [documented identification and the Báb’s use of His own initial](hidden-word-clues.md), [the evidence on why the authors used Arabic and Persian](languages.md), and the [test of the switch into Arabic](switches/README.md). The [shared-address](bilingual/README.md) and [sun-and-mirrors](mirrors/README.md) trials include every candidate word and gap.
+
 For the cross-author cipher hypothesis, start with [what would count as a decipherment](decipherment.md), the [ring passage](ring-passage.md) and the [plaintext pilot](plaintext/README.md). The [reviewed contributor handoff](handoff-review.md) maps 13 previous experiment families to evidence and open work.
 
 Read [the full report](Findings.md) for the textual, statistical and manuscript findings. [Reproduction instructions](Reproduce.md) explain how to run the analyses and obtain the source editions. The CSV tables contain measured passage and layout features. The JSON files contain test results, individual traces and numerical observations. See [the repository](https://github.com/empyrien/wordofgod) for the public edition and its build tools.

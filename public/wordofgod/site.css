@@ -91,7 +91,7 @@ footer a{color:#faf8ef;font-size:.87rem}
   line-height: .95;
 }
 .register-heading p { margin-top: .7rem; max-width: 52rem; color: var(--muted); }
-.register-links { display: flex; gap: 1.1rem; flex-wrap: wrap; flex-shrink: 0; }
+.register-links { display: flex; max-width: min(100%, 21rem); gap: .4rem 1.1rem; flex-wrap: wrap; flex-shrink: 0; }
 .register-links a, .open-heading a, .open-grid a, .case-links a { font-weight: 600; font-size: .91rem; }
 .result-table-wrap { width: 100%; }
 .result-table {

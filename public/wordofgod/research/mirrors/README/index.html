@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The sun, its eighteen mirrors and the Hidden Words</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>The sun, its eighteen mirrors and the Hidden Words</h1>
+<p>In chapter V.3 of the <em>Persian Bayán</em>, the Báb sets apart the first month, named Bahá, for Him Whom God shall make manifest. He likens that month to the sun and the other eighteen to mirrors reflecting it. The comparison suggests a direction that counting multiples of nineteen alone cannot give. One member is the source, and each of the others could return something received from it. Applying the image to words in Bahá’u’lláh’s <em>Hidden Words</em> is our proposal. <a href="https://www.datocms-assets.com/74307/1741865146-inba_v062-full-doc.pdf#page=157">Persian text, INBA 62, p. 153</a> · <a href="https://bahai-library.com/browne_abdul-baha_travellers_narrative&chapter=27">Browne’s translation, chapter V.3</a></p>
+<p>Starting with the first saying in each language, we took complete groups of nineteen. The first saying supplied a vocabulary. In each of the next eighteen we kept the first word of at least four letters also present in the first saying. A saying with no match left a gap. For comparison, four other sayings per group, chosen for their similar vocabulary sizes, took turns as the source. We enumerated every combination of these five choices across groups. The extraction correctly recovered eighteen deliberately planted words in order and preserved a deliberately empty position. <a href="../protocol/">Procedure recorded before scoring</a></p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th align="right">Words recovered</th>
+<th align="right">Mean under the comparison</th>
+<th align="right">Comparisons at least this high</th>
+<th align="right">Adjusted p</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Arabic</td>
+<td align="right">5 of 54 positions</td>
+<td align="right">8.0</td>
+<td align="right">106 of 125</td>
+<td align="right">.8480</td>
+</tr>
+<tr>
+<td>Persian</td>
+<td align="right">26 of 72 positions</td>
+<td align="right">23.8</td>
+<td align="right">247 of 625</td>
+<td align="right">.7904</td>
+</tr>
+</tbody></table></div>
+<p>The first Persian group shows what a match sounds like. <em>Bulbul</em> (nightingale) recurs twice and <em>jánán</em> (beloved) three times among its eight recovered words. The first passage already uses both images. Across the Arabic groups, two of the five hits are the same word, <em>ʿalayka</em>. The extracted words show literary echoes. We found no connected additional instruction in either sequence. <a href="../results.json">Every word, gap, and passage position</a></p>
+<p>The table measures how many positions return a word. Shuffling the eighteen sayings around their fixed center leaves that count unchanged. Readability is a separate judgment. The comparisons match vocabulary sizes approximately, and theme and literary position can still affect the counts. Fourteen Arabic and six Persian tail passages were outside complete blocks. An exact-word test with attached particles can miss related grammatical forms, synonyms and other kinds of reflection.</p>
+<p>To reproduce the test, save the <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml">official Arabic/Persian XHTML</a> as <code>hidden-words.xhtml</code>. From the repository root run <code>python3 research/mirrors/check.py hidden-words.xhtml</code>. The program checks the edition hash and writes the results next to the script. <a href="../check.py">Analysis code</a></p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

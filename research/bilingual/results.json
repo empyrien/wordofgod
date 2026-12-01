@@ -1,0 +1,456 @@
+{
+  "sources": {
+    "hidden_words": {
+      "url": "https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml",
+      "sha256": "fdb9d60b21f6becf690bffc270c590ff0623d00cef923259699f9350ebd943f0"
+    },
+    "iqan": {
+      "url": "https://www.bahai.org/fa/library/authoritative-texts/bahaullah/kitab-i-iqan/kitab-i-iqan.xhtml",
+      "sha256": "ed1016c0c08f005658192e6e4a9ea26d63428132b2fa5dbc6001421799c218a3"
+    }
+  },
+  "numbered_parts": {
+    "ar": 71,
+    "fa": 82
+  },
+  "matched_addresses": {
+    "انسان": {
+      "arabic_sections": [
+        3,
+        4,
+        14,
+        17,
+        24,
+        27,
+        30,
+        35,
+        36,
+        37,
+        39,
+        40,
+        41,
+        42,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        56,
+        57,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        71
+      ],
+      "persian_sections": [
+        61
+      ],
+      "persian_pool_words": 42
+    },
+    "روح": {
+      "arabic_sections": [
+        1,
+        2,
+        8,
+        13,
+        18,
+        20,
+        22,
+        25,
+        28,
+        33,
+        34
+      ],
+      "persian_sections": [
+        2,
+        15,
+        38
+      ],
+      "persian_pool_words": 104
+    }
+  },
+  "eligible_arabic_pointers": 40,
+  "out_of_range": 15,
+  "persian_candidate": "هر طیری ژرف دریای هر گل مقبل که که فانی شده بماء باقی اقبال و از از گلهای فانی قانع شدهاند ما هم به یقنعون",
+  "run_lengths": [
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    3,
+    4
+  ],
+  "novel_joins": [
+    {
+      "from": "طیری",
+      "to": "ژرف",
+      "reference_pair_count": 0,
+      "log2_lift": 0.0
+    },
+    {
+      "from": "دریای",
+      "to": "هر",
+      "reference_pair_count": 0,
+      "log2_lift": 0.0
+    },
+    {
+      "from": "هر",
+      "to": "گل",
+      "reference_pair_count": 0,
+      "log2_lift": -4.472487771462744
+    },
+    {
+      "from": "گل",
+      "to": "مقبل",
+      "reference_pair_count": 0,
+      "log2_lift": -1.0
+    },
+    {
+      "from": "مقبل",
+      "to": "که",
+      "reference_pair_count": 0,
+      "log2_lift": -0.6780719051126377
+    },
+    {
+      "from": "که",
+      "to": "که",
+      "reference_pair_count": 0,
+      "log2_lift": -7.287250643254617
+    },
+    {
+      "from": "که",
+      "to": "فانی",
+      "reference_pair_count": 0,
+      "log2_lift": -7.287250643254617
+    },
+    {
+      "from": "فانی",
+      "to": "شده",
+      "reference_pair_count": 0,
+      "log2_lift": 0.0
+    },
+    {
+      "from": "شده",
+      "to": "بماء",
+      "reference_pair_count": 0,
+      "log2_lift": -3.9448584458075393
+    },
+    {
+      "from": "بماء",
+      "to": "باقی",
+      "reference_pair_count": 0,
+      "log2_lift": -0.26303440583379395
+    },
+    {
+      "from": "باقی",
+      "to": "اقبال",
+      "reference_pair_count": 0,
+      "log2_lift": -1.3785116232537298
+    },
+    {
+      "from": "اقبال",
+      "to": "و",
+      "reference_pair_count": 0,
+      "log2_lift": -1.1375035237499347
+    },
+    {
+      "from": "و",
+      "to": "از",
+      "reference_pair_count": 88,
+      "log2_lift": 0.39440329004230057
+    },
+    {
+      "from": "از",
+      "to": "از",
+      "reference_pair_count": 0,
+      "log2_lift": -7.320123598040614
+    },
+    {
+      "from": "گلهای",
+      "to": "فانی",
+      "reference_pair_count": 0,
+      "log2_lift": -0.6780719051126377
+    },
+    {
+      "from": "شدهاند",
+      "to": "ما",
+      "reference_pair_count": 0,
+      "log2_lift": -2.070389327891398
+    }
+  ],
+  "test": {
+    "observed_mean_log2_lift": -2.3201969064207475,
+    "shuffle_mean": -1.8191262180141101,
+    "null_central_95": [
+      -2.8188349890289275,
+      -0.7721239355613488
+    ],
+    "shuffles_at_or_above": 8414,
+    "shuffles": 9999,
+    "p_upper": 0.8415
+  },
+  "reference_eligible_paragraphs": 292,
+  "reference_training_paragraphs": 200,
+  "training_pairs": 24825,
+  "control_summary": {
+    "tested": 20,
+    "p_below_05": 16
+  },
+  "controls": [
+    {
+      "iqan_prose_ordinal": 201,
+      "observed_mean_log2_lift": -0.11248893180683969,
+      "shuffle_mean": -1.894998369962486,
+      "null_central_95": [
+        -2.8708678820936075,
+        -0.682360536619257
+      ],
+      "shuffles_at_or_above": 2,
+      "shuffles": 999,
+      "p_upper": 0.003
+    },
+    {
+      "iqan_prose_ordinal": 202,
+      "observed_mean_log2_lift": 0.2351984065836101,
+      "shuffle_mean": -2.435278686687831,
+      "null_central_95": [
+        -3.6873369694224087,
+        -1.054331051048481
+      ],
+      "shuffles_at_or_above": 0,
+      "shuffles": 999,
+      "p_upper": 0.001
+    },
+    {
+      "iqan_prose_ordinal": 203,
+      "observed_mean_log2_lift": 0.7396165702471175,
+      "shuffle_mean": -2.758283805975151,
+      "null_central_95": [
+        -4.079090356161323,
+        -1.3951274534607647
+      ],
+      "shuffles_at_or_above": 0,
+      "shuffles": 999,
+      "p_upper": 0.001
+    },
+    {
+      "iqan_prose_ordinal": 205,
+      "observed_mean_log2_lift": 1.3808889360924854,
+      "shuffle_mean": -2.4555552233328517,
+      "null_central_95": [
+        -3.731549665847775,
+        -1.0795235424651435
+      ],
+      "shuffles_at_or_above": 0,
+      "shuffles": 999,
+      "p_upper": 0.001
+    },
+    {
+      "iqan_prose_ordinal": 206,
+      "observed_mean_log2_lift": 0.4494706289655922,
+      "shuffle_mean": -2.450046686047194,
+      "null_central_95": [
+        -3.501830799615478,
+        -1.1818414001967266
+      ],
+      "shuffles_at_or_above": 0,
+      "shuffles": 999,
+      "p_upper": 0.001
+    },
+    {
+      "iqan_prose_ordinal": 207,
+      "observed_mean_log2_lift": 0.10856831356986277,
+      "shuffle_mean": -1.9659999070537852,
+      "null_central_95": [
+        -2.8214751863729894,
+        -0.7133923155021639
+      ],
+      "shuffles_at_or_above": 0,
+      "shuffles": 999,
+      "p_upper": 0.001
+    },
+    {
+      "iqan_prose_ordinal": 208,
+      "observed_mean_log2_lift": 0.8226832932642816,
+      "shuffle_mean": -1.8059377172826458,
+      "null_central_95": [
+        -2.841009039281105,
+        -0.5258631668994387
+      ],
+      "shuffles_at_or_above": 0,
+      "shuffles": 999,
+      "p_upper": 0.001
+    },
+    {
+      "iqan_prose_ordinal": 209,
+      "observed_mean_log2_lift": -0.5164404255892064,
+      "shuffle_mean": -2.205206790495211,
+      "null_central_95": [
+        -3.2393209539198677,
+        -0.9838803159291282
+      ],
+      "shuffles_at_or_above": 4,
+      "shuffles": 999,
+      "p_upper": 0.005
+    },
+    {
+      "iqan_prose_ordinal": 210,
+      "observed_mean_log2_lift": -0.9418583229332967,
+      "shuffle_mean": -2.2137476638185425,
+      "null_central_95": [
+        -3.1153785570717947,
+        -1.195757713593071
+      ],
+      "shuffles_at_or_above": 7,
+      "shuffles": 999,
+      "p_upper": 0.008
+    },
+    {
+      "iqan_prose_ordinal": 211,
+      "observed_mean_log2_lift": -1.0290478022665517,
+      "shuffle_mean": -2.9107674285451703,
+      "null_central_95": [
+        -4.114718057358167,
+        -1.6989611100638478
+      ],
+      "shuffles_at_or_above": 3,
+      "shuffles": 999,
+      "p_upper": 0.004
+    },
+    {
+      "iqan_prose_ordinal": 212,
+      "observed_mean_log2_lift": -0.6025585609415631,
+      "shuffle_mean": -2.435383294015522,
+      "null_central_95": [
+        -3.434682330822394,
+        -1.339082658227784
+      ],
+      "shuffles_at_or_above": 1,
+      "shuffles": 999,
+      "p_upper": 0.002
+    },
+    {
+      "iqan_prose_ordinal": 213,
+      "observed_mean_log2_lift": -1.3262984703330485,
+      "shuffle_mean": -2.078008902259457,
+      "null_central_95": [
+        -2.800387029603912,
+        -0.9981998348436363
+      ],
+      "shuffles_at_or_above": 69,
+      "shuffles": 999,
+      "p_upper": 0.07
+    },
+    {
+      "iqan_prose_ordinal": 214,
+      "observed_mean_log2_lift": 0.012980328586565545,
+      "shuffle_mean": -1.8361035055541095,
+      "null_central_95": [
+        -2.70172207214462,
+        -0.754645828473842
+      ],
+      "shuffles_at_or_above": 1,
+      "shuffles": 999,
+      "p_upper": 0.002
+    },
+    {
+      "iqan_prose_ordinal": 215,
+      "observed_mean_log2_lift": -0.4031230954005063,
+      "shuffle_mean": -2.720697710416632,
+      "null_central_95": [
+        -3.6273759257855405,
+        -1.3831256162529093
+      ],
+      "shuffles_at_or_above": 1,
+      "shuffles": 999,
+      "p_upper": 0.002
+    },
+    {
+      "iqan_prose_ordinal": 216,
+      "observed_mean_log2_lift": -0.9430071316786209,
+      "shuffle_mean": -1.2946311644652484,
+      "null_central_95": [
+        -1.8501859444154451,
+        -0.5213944195376475
+      ],
+      "shuffles_at_or_above": 216,
+      "shuffles": 999,
+      "p_upper": 0.217
+    },
+    {
+      "iqan_prose_ordinal": 217,
+      "observed_mean_log2_lift": -2.6534434224299797,
+      "shuffle_mean": -3.1569273534056093,
+      "null_central_95": [
+        -4.106085555137312,
+        -1.9796820445494592
+      ],
+      "shuffles_at_or_above": 163,
+      "shuffles": 999,
+      "p_upper": 0.164
+    },
+    {
+      "iqan_prose_ordinal": 218,
+      "observed_mean_log2_lift": -2.010197572834032,
+      "shuffle_mean": -2.425776190178502,
+      "null_central_95": [
+        -3.649589582475556,
+        -1.100939508944791
+      ],
+      "shuffles_at_or_above": 229,
+      "shuffles": 999,
+      "p_upper": 0.23
+    },
+    {
+      "iqan_prose_ordinal": 219,
+      "observed_mean_log2_lift": -0.09260752203486612,
+      "shuffle_mean": -1.8044042920328267,
+      "null_central_95": [
+        -2.409845324138153,
+        -0.8256981020110169
+      ],
+      "shuffles_at_or_above": 1,
+      "shuffles": 999,
+      "p_upper": 0.002
+    },
+    {
+      "iqan_prose_ordinal": 220,
+      "observed_mean_log2_lift": -1.0348103811252214,
+      "shuffle_mean": -2.1102990239691537,
+      "null_central_95": [
+        -3.056698287779163,
+        -1.0570404042577655
+      ],
+      "shuffles_at_or_above": 22,
+      "shuffles": 999,
+      "p_upper": 0.023
+    },
+    {
+      "iqan_prose_ordinal": 221,
+      "observed_mean_log2_lift": 0.22124420590283742,
+      "shuffle_mean": -2.2379078686767913,
+      "null_central_95": [
+        -2.930774777276079,
+        -1.1331485484642683
+      ],
+      "shuffles_at_or_above": 0,
+      "shuffles": 999,
+      "p_upper": 0.001
+    }
+  ]
+}

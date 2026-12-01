@@ -1,5 +1,7 @@
 # Reproducing the abjad and layout checks
 
+Four more experiments each link their exact source editions, code, and results. The [Temple letter study](bab-clue/README.md) checks four explicit addresses. The [Arabic-to-Persian word extraction](bilingual/README.md) checks the words, all failed pointers and the shuffle score. The [sun-and-mirrors trial](mirrors/README.md) checks every block against alternative passages of comparable vocabulary size. The [Arabic quotation search](switches/README.md) compares three phrases against a pinned transcription of the Báb and a pinned Qur’án edition.
+
 For experiments that output possible Arabic text, see the [Hidden Words recording of three full streams](plaintext/README.md) and the [frozen key comparison in a second work](plaintext/haykal-result.md). The [opening-letter reconstruction](headers-review.md) includes a separate script and manuscript links.
 
 The original-language tests count the Báb’s Arabic invocations, compare the paragraph sums of Bahá’u’lláh’s *Aqdas* and *Súriy-i-Haykal*, and check reading paths through the Arabic prose. The source editions and commands below reproduce those counts. For the manuscript tests, the circle and star studies give the exact photographs, pages and measurement procedures.

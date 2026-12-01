@@ -12,6 +12,8 @@ The project began with the hypothesis that the Báb and Bahá’u’lláh may ha
 
 ## What each experiment can establish
 
+Persian Hidden Word 77 supplies a known instance of a name alluded to through two letters. The Báb’s *Thá’* signature supplies a second case. Both are models for testing whether a proposed reading rule can recover a known referent when the reader has not seen its published explanation. [The two letters and a proposed blind test](hidden-word-clues.md)
+
 The [first plaintext pilot](plaintext/README.md) examines final letters of Bahá’u’lláh’s Arabic *Hidden Words*. One candidate applies the repeated letters of *Qayyúm*, from the title of a work by the Báb. Arabic character-pair scores can help select a sequence for a reader’s attention. They cannot translate it or decide that it conveys guidance.
 
 The [ring passage](ring-passage.md) gives a textual reason to investigate the relationship between the two authors. Evidence for an actual rotation, offset or reading order would have to come from a specified passage or physical mark. The [proposed extraction from changed words](frontiers.md) offers another route to human language. The [Persian Bayán dowry example](persian-bayan-vi-7.md) shows what an author-cued number looks like when the original itself supplies a check.

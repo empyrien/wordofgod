@@ -34,9 +34,19 @@ geometry/english_trace.json geometry/english_trace.py geometry/grids.json geomet
 geometry/manuscript/chamber_marks.csv geometry/manuscript/chambers.svg geometry/manuscript/check_star.py geometry/protocol.md
 invocations/openings.csv invocations/recount.py invocations/results.json
 paired/README.md paired/hidden_words.py paired/metrics.csv paired/results.json
+hidden-word-clues.md languages.md
+bab-clue/README.md bab-clue/protocol.md bab-clue/temple.py bab-clue/results.json
+bilingual/README.md bilingual/protocol.md bilingual/shared_addresses.py bilingual/results.json bilingual/coordinates.csv
+mirrors/README.md mirrors/protocol.md mirrors/check.py mirrors/results.json
+switches/README.md switches/protocol.md switches/compare.py switches/results.json
 """.split()
 
 DATASETS = {
+    "bab-clue/results.json": ("Four Temple addresses and all letter positions", "bab-clue/README.md"),
+    "bilingual/coordinates.csv": ("All forty word pointers from Arabic salutations into Persian sayings", "bilingual/README.md"),
+    "bilingual/results.json": ("Bilingual extraction, shuffled joins and Persian prose controls", "bilingual/README.md"),
+    "mirrors/results.json": ("Every word and gap in seven groups of nineteen Hidden Words", "mirrors/README.md"),
+    "switches/results.json": ("Arabic clauses in two Persian Hidden Words checked against the Báb and the Qur’án", "switches/README.md"),
     "tested-hypotheses-registry.json": ("Reviewed crosswalk to the 13 contributed experiment families", "handoff-review.md"),
     "plaintext/results.json": ("All three Hidden Words letter streams, shuffle tests and Arabic prose controls", "plaintext/README.md"),
     "plaintext/haykal_results.json": ("Source sequence, both decoded Haykal outputs and paired comparison", "plaintext/haykal-result.md"),

@@ -1,0 +1,656 @@
+{
+  "source": "https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml",
+  "sha256": "fdb9d60b21f6becf690bffc270c590ff0623d00cef923259699f9350ebd943f0",
+  "control_recovered": 18,
+  "scope": "Edition parts; body_word counts all normalized tokens from 1.",
+  "results": {
+    "Arabic": {
+      "passages": 71,
+      "unused_tail": 14,
+      "blocks": [
+        {
+          "opening": 1,
+          "candidate_centers": [
+            1,
+            11,
+            3,
+            6,
+            7
+          ],
+          "eligible_vocabulary_sizes": [
+            12,
+            12,
+            10,
+            10,
+            10
+          ],
+          "center_hit_counts": [
+            2,
+            6,
+            4,
+            2,
+            5
+          ],
+          "slots": [
+            {
+              "passage": 2
+            },
+            {
+              "passage": 3
+            },
+            {
+              "passage": 4
+            },
+            {
+              "passage": 5
+            },
+            {
+              "passage": 6
+            },
+            {
+              "passage": 7,
+              "body_word": 20,
+              "word": "باقيا"
+            },
+            {
+              "passage": 8
+            },
+            {
+              "passage": 9
+            },
+            {
+              "passage": 10
+            },
+            {
+              "passage": 11
+            },
+            {
+              "passage": 12
+            },
+            {
+              "passage": 13
+            },
+            {
+              "passage": 14
+            },
+            {
+              "passage": 15,
+              "body_word": 30,
+              "word": "ازلا"
+            },
+            {
+              "passage": 16
+            },
+            {
+              "passage": 17
+            },
+            {
+              "passage": 18
+            },
+            {
+              "passage": 19
+            }
+          ]
+        },
+        {
+          "opening": 20,
+          "candidate_centers": [
+            20,
+            21,
+            25,
+            28,
+            34
+          ],
+          "eligible_vocabulary_sizes": [
+            11,
+            12,
+            12,
+            10,
+            10
+          ],
+          "center_hit_counts": [
+            2,
+            1,
+            8,
+            0,
+            3
+          ],
+          "slots": [
+            {
+              "passage": 21
+            },
+            {
+              "passage": 22
+            },
+            {
+              "passage": 23
+            },
+            {
+              "passage": 24
+            },
+            {
+              "passage": 25,
+              "body_word": 17,
+              "word": "عليک"
+            },
+            {
+              "passage": 26
+            },
+            {
+              "passage": 27
+            },
+            {
+              "passage": 28
+            },
+            {
+              "passage": 29,
+              "body_word": 17,
+              "word": "عليک"
+            },
+            {
+              "passage": 30
+            },
+            {
+              "passage": 31
+            },
+            {
+              "passage": 32
+            },
+            {
+              "passage": 33
+            },
+            {
+              "passage": 34
+            },
+            {
+              "passage": 35
+            },
+            {
+              "passage": 36
+            },
+            {
+              "passage": 37
+            },
+            {
+              "passage": 38
+            }
+          ]
+        },
+        {
+          "opening": 39,
+          "candidate_centers": [
+            39,
+            48,
+            43,
+            55,
+            41
+          ],
+          "eligible_vocabulary_sizes": [
+            6,
+            6,
+            7,
+            7,
+            8
+          ],
+          "center_hit_counts": [
+            1,
+            1,
+            0,
+            1,
+            4
+          ],
+          "slots": [
+            {
+              "passage": 40
+            },
+            {
+              "passage": 41
+            },
+            {
+              "passage": 42
+            },
+            {
+              "passage": 43
+            },
+            {
+              "passage": 44
+            },
+            {
+              "passage": 45
+            },
+            {
+              "passage": 46
+            },
+            {
+              "passage": 47
+            },
+            {
+              "passage": 48
+            },
+            {
+              "passage": 49
+            },
+            {
+              "passage": 50,
+              "body_word": 24,
+              "word": "لجمالي"
+            },
+            {
+              "passage": 51
+            },
+            {
+              "passage": 52
+            },
+            {
+              "passage": 53
+            },
+            {
+              "passage": 54
+            },
+            {
+              "passage": 55
+            },
+            {
+              "passage": 56
+            },
+            {
+              "passage": 57
+            }
+          ]
+        }
+      ],
+      "slots": 54,
+      "observed": 5,
+      "comparison_mean": 8,
+      "comparison_draws": 125,
+      "draws_at_least_observed": 106,
+      "p_upper": 0.848,
+      "p_holm": 0.848
+    },
+    "Persian": {
+      "passages": 82,
+      "unused_tail": 6,
+      "blocks": [
+        {
+          "opening": 1,
+          "candidate_centers": [
+            1,
+            4,
+            11,
+            17,
+            7
+          ],
+          "eligible_vocabulary_sizes": [
+            22,
+            22,
+            23,
+            18,
+            16
+          ],
+          "center_hit_counts": [
+            8,
+            7,
+            6,
+            7,
+            5
+          ],
+          "slots": [
+            {
+              "passage": 2
+            },
+            {
+              "passage": 3,
+              "body_word": 11,
+              "word": "بلبل"
+            },
+            {
+              "passage": 4,
+              "body_word": 41,
+              "word": "جانان"
+            },
+            {
+              "passage": 5
+            },
+            {
+              "passage": 6
+            },
+            {
+              "passage": 7
+            },
+            {
+              "passage": 8,
+              "body_word": 19,
+              "word": "اهنگ"
+            },
+            {
+              "passage": 9
+            },
+            {
+              "passage": 10
+            },
+            {
+              "passage": 11
+            },
+            {
+              "passage": 12,
+              "body_word": 16,
+              "word": "جانان"
+            },
+            {
+              "passage": 13
+            },
+            {
+              "passage": 14
+            },
+            {
+              "passage": 15,
+              "body_word": 4,
+              "word": "بلبل"
+            },
+            {
+              "passage": 16,
+              "body_word": 5,
+              "word": "معنوي"
+            },
+            {
+              "passage": 17,
+              "body_word": 7,
+              "word": "جانان"
+            },
+            {
+              "passage": 18,
+              "body_word": 33,
+              "word": "مقام"
+            },
+            {
+              "passage": 19
+            }
+          ]
+        },
+        {
+          "opening": 20,
+          "candidate_centers": [
+            20,
+            22,
+            23,
+            27,
+            36
+          ],
+          "eligible_vocabulary_sizes": [
+            38,
+            36,
+            40,
+            34,
+            27
+          ],
+          "center_hit_counts": [
+            3,
+            8,
+            10,
+            13,
+            6
+          ],
+          "slots": [
+            {
+              "passage": 21
+            },
+            {
+              "passage": 22,
+              "body_word": 48,
+              "word": "دوست"
+            },
+            {
+              "passage": 23
+            },
+            {
+              "passage": 24
+            },
+            {
+              "passage": 25
+            },
+            {
+              "passage": 26
+            },
+            {
+              "passage": 27,
+              "body_word": 6,
+              "word": "زمين"
+            },
+            {
+              "passage": 28
+            },
+            {
+              "passage": 29,
+              "body_word": 93,
+              "word": "غافل"
+            },
+            {
+              "passage": 30
+            },
+            {
+              "passage": 31
+            },
+            {
+              "passage": 32
+            },
+            {
+              "passage": 33
+            },
+            {
+              "passage": 34
+            },
+            {
+              "passage": 35
+            },
+            {
+              "passage": 36
+            },
+            {
+              "passage": 37
+            },
+            {
+              "passage": 38
+            }
+          ]
+        },
+        {
+          "opening": 39,
+          "candidate_centers": [
+            39,
+            43,
+            49,
+            46,
+            44
+          ],
+          "eligible_vocabulary_sizes": [
+            23,
+            20,
+            20,
+            28,
+            30
+          ],
+          "center_hit_counts": [
+            6,
+            7,
+            2,
+            1,
+            6
+          ],
+          "slots": [
+            {
+              "passage": 40
+            },
+            {
+              "passage": 41,
+              "body_word": 3,
+              "word": "باقي"
+            },
+            {
+              "passage": 42,
+              "body_word": 13,
+              "word": "بخرام"
+            },
+            {
+              "passage": 43
+            },
+            {
+              "passage": 44,
+              "body_word": 68,
+              "word": "فاني"
+            },
+            {
+              "passage": 45
+            },
+            {
+              "passage": 46
+            },
+            {
+              "passage": 47
+            },
+            {
+              "passage": 48
+            },
+            {
+              "passage": 49
+            },
+            {
+              "passage": 50,
+              "body_word": 7,
+              "word": "قانع"
+            },
+            {
+              "passage": 51
+            },
+            {
+              "passage": 52
+            },
+            {
+              "passage": 53
+            },
+            {
+              "passage": 54,
+              "body_word": 14,
+              "word": "براحت"
+            },
+            {
+              "passage": 55
+            },
+            {
+              "passage": 56
+            },
+            {
+              "passage": 57,
+              "body_word": 16,
+              "word": "تبديل"
+            }
+          ]
+        },
+        {
+          "opening": 58,
+          "candidate_centers": [
+            58,
+            65,
+            67,
+            68,
+            72
+          ],
+          "eligible_vocabulary_sizes": [
+            15,
+            15,
+            14,
+            16,
+            14
+          ],
+          "center_hit_counts": [
+            9,
+            0,
+            8,
+            1,
+            6
+          ],
+          "slots": [
+            {
+              "passage": 59
+            },
+            {
+              "passage": 60
+            },
+            {
+              "passage": 61,
+              "body_word": 16,
+              "word": "زيرا"
+            },
+            {
+              "passage": 62,
+              "body_word": 16,
+              "word": "ساقي"
+            },
+            {
+              "passage": 63
+            },
+            {
+              "passage": 64
+            },
+            {
+              "passage": 65
+            },
+            {
+              "passage": 66,
+              "body_word": 23,
+              "word": "زيرا"
+            },
+            {
+              "passage": 67
+            },
+            {
+              "passage": 68
+            },
+            {
+              "passage": 69
+            },
+            {
+              "passage": 70,
+              "body_word": 13,
+              "word": "باقي"
+            },
+            {
+              "passage": 71,
+              "body_word": 57,
+              "word": "باقي"
+            },
+            {
+              "passage": 72,
+              "body_word": 36,
+              "word": "روشن"
+            },
+            {
+              "passage": 73
+            },
+            {
+              "passage": 74,
+              "body_word": 6,
+              "word": "باقي"
+            },
+            {
+              "passage": 75,
+              "body_word": 39,
+              "word": "باقي"
+            },
+            {
+              "passage": 76,
+              "body_word": 50,
+              "word": "منير"
+            }
+          ]
+        }
+      ],
+      "slots": 72,
+      "observed": 26,
+      "comparison_mean": 23.8,
+      "comparison_draws": 625,
+      "draws_at_least_observed": 247,
+      "p_upper": 0.3952,
+      "p_holm": 0.7904
+    }
+  }
+}
