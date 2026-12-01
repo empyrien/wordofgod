@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "Numbers and shapes in the Bahá’í Writings",
-  "report": "../report/index.html",
+  "report": "../report/",
   "repository": "https://github.com/empyrien/wordofgod",
   "archive": {
     "url": "../research.zip",
@@ -17,7 +17,7 @@
       "url": "../research/measurements.json",
       "sha256": "f722706b356f3488b579fcaa5e9ded2e56702b80992884e0aba578c7793ed858",
       "bytes": 3888,
-      "methodology": "../report/index.html"
+      "methodology": "../report/"
     },
     {
       "title": "Word counts, letter counts and abjad per Aqdas paragraph",
@@ -26,7 +26,7 @@
       "url": "../research/aqdas/paragraph_totals.csv",
       "sha256": "955968773e273f30458728a3cfec0aa25336b3fa4d291fd5ceef11574bfa99e0",
       "bytes": 4063,
-      "methodology": "../research/aqdas/protocol.html",
+      "methodology": "../research/aqdas/protocol/",
       "columns": [
         "paragraph",
         "words",
@@ -44,7 +44,7 @@
       "url": "../research/aqdas/results.json",
       "sha256": "759381e62340d9571e04b13f79f8273068d5f86d6c33df8c7b8f9a97a3e93f20",
       "bytes": 1828,
-      "methodology": "../research/aqdas/protocol.html"
+      "methodology": "../research/aqdas/protocol/"
     },
     {
       "title": "Independent work tested with the follow-up rule",
@@ -53,7 +53,7 @@
       "url": "../research/aqdas/transfer_results.json",
       "sha256": "92ce8c6a6049af6dc4a8867b4b2e2ba9047c73f2816c360787cecb3b74171398",
       "bytes": 402,
-      "methodology": "../research/aqdas/followup.html"
+      "methodology": "../research/aqdas/followup/"
     },
     {
       "title": "Aligned paragraph measurements from the Báb’s commentary on Joseph",
@@ -62,7 +62,7 @@
       "url": "../research/bab/passages.csv",
       "sha256": "0f74e89f90897487c61c112248632ede80cfcd5f1b55ce8820b70811f36901fe",
       "bytes": 7071,
-      "methodology": "../research/bab/README.html",
+      "methodology": "../research/bab/README/",
       "columns": [
         "excerpt",
         "chapter",
@@ -88,7 +88,7 @@
       "url": "../research/geometry/circle/sectors.csv",
       "sha256": "a234d4a757a9249f6b045d74fc41273328a47e87a89259a05f9e325084adf570",
       "bytes": 457,
-      "methodology": "../research/geometry/circle/README.html",
+      "methodology": "../research/geometry/circle/README/",
       "columns": [
         "sector_in_reading_order",
         "clockwise_start_degrees",
@@ -104,7 +104,7 @@
       "url": "../research/geometry/manuscript/chamber_marks.csv",
       "sha256": "f80b85d730a006bc6b3c36df4b04e7174234f9674d11155ca77526a4e4384de2",
       "bytes": 462,
-      "methodology": "../research/geometry/manuscript/README.html",
+      "methodology": "../research/geometry/manuscript/README/",
       "columns": [
         "plate_x_px",
         "plate_y_px",
@@ -119,7 +119,7 @@
       "url": "../research/geometry/grids.json",
       "sha256": "1ce1ea4bb2a28e17b2a780839345c3d1eb46d7b3bae124a3aa522e5d1a6b4107",
       "bytes": 8114,
-      "methodology": "../research/geometry/protocol.html"
+      "methodology": "../research/geometry/protocol/"
     },
     {
       "title": "Seven same-cell English traces and source anchors",
@@ -128,7 +128,7 @@
       "url": "../research/geometry/english_trace.json",
       "sha256": "0252c69aebc5790eebd8a3ebaffca59b1f4998c4111cf1d787d7c584bd7b224e",
       "bytes": 3640,
-      "methodology": "../report/index.html"
+      "methodology": "../report/"
     },
     {
       "title": "Four-word openings and their letter counts",
@@ -137,7 +137,7 @@
       "url": "../research/invocations/openings.csv",
       "sha256": "c377a25ce9e986dca59f1e03f0a2628cc18e844bcfddf45e6ca487f453500edc",
       "bytes": 17988,
-      "methodology": "../research/aqdas/protocol.html",
+      "methodology": "../research/aqdas/protocol/",
       "columns": [
         "line",
         "preceding_page_mark",
@@ -158,7 +158,7 @@
       "url": "../research/invocations/results.json",
       "sha256": "5f698e6416102a23f24ebdd691a2aa4c2ea9dd082174a0549b93d2b756545aae",
       "bytes": 785,
-      "methodology": "../research/aqdas/protocol.html"
+      "methodology": "../research/aqdas/protocol/"
     },
     {
       "title": "Original and English measurements of 71 Arabic Hidden Words",
@@ -167,7 +167,7 @@
       "url": "../research/paired/metrics.csv",
       "sha256": "271521957c50b246e840ae4159e292e1763e808a464b338a83cfbbe74ca7871a",
       "bytes": 2491,
-      "methodology": "../research/paired/README.html",
+      "methodology": "../research/paired/README/",
       "columns": [
         "section",
         "ar_letters",
@@ -190,7 +190,7 @@
       "url": "../research/paired/results.json",
       "sha256": "b106808289cfb4c71d42cc5a5e8cc4313955879f41dc1f6ffedecdaf3376c0c2",
       "bytes": 1290,
-      "methodology": "../research/paired/README.html"
+      "methodology": "../research/paired/README/"
     }
   ],
   "sources": [

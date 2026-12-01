@@ -33,6 +33,9 @@ class Page(HTMLParser):
 
 def check():
     pages = {path: Page(path) for path in SITE.rglob("*.html")}
+    # The custom domain canonicalizes HTML URLs to directories with trailing
+    # slashes. GitHub Pages must also be able to serve that exact directory.
+    assert all(path.name == "index.html" for path in pages), "Use directory indexes for HTML pages"
     forms = set()
     for path, page in pages.items():
         for ref in page.links:
@@ -45,6 +48,7 @@ def check():
                 continue
             if not url.path.startswith("/wordofgod/"):
                 continue
+            assert not url.path.endswith(".html"), f"{path}: use the canonical directory URL for {ref}"
             target = SITE / unquote(url.path.removeprefix("/wordofgod/"))
             if target.is_dir():
                 target = target / "index.html"

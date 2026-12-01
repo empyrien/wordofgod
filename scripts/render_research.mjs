@@ -6,6 +6,7 @@ import { marked } from './vendor/marked-17.0.5.mjs';
 // citations and the known study files. Raw HTML and external images are rejected.
 const { pages, files } = JSON.parse(fs.readFileSync(0, 'utf8'));
 const allowed = new Set(files);
+const pageTargets = new Map(pages.map(page => [page.source, page.target]));
 
 function destination(source, target, reference, isImage) {
   if (reference.startsWith('https://')) {
@@ -18,8 +19,11 @@ function destination(source, target, reference, isImage) {
   }
   const local = path.normalize(path.join(path.dirname(source), reference));
   if (!allowed.has(local)) throw new Error(`Unknown reference ${source}: ${reference}`);
-  let out = path.join('research', local.replace(/\.md$/, '.html'));
-  if (local === 'Findings.md') out = 'report/index.html';
+  if (pageTargets.has(local)) {
+    const directory = path.dirname(pageTargets.get(local));
+    return (path.relative(path.dirname(target), directory) || '.') + '/';
+  }
+  let out = path.join('research', local);
   if (local === 'geometry/circle-and-grid.png') out = 'assets/circle-and-grid.png';
   return path.relative(path.dirname(target), out);
 }

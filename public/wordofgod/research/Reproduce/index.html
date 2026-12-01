@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Reproducing the abjad and layout checks</title><link rel="stylesheet" href="../report/report.css"></head>
-<body><header><nav aria-label="Study navigation"><a href="../index.html">Study home</a><a href="../report/index.html">Full report</a><a href="../records/index.json">Data index</a><a href="../research.zip">Download research</a></nav></header><main><h1>Reproducing the abjad and layout checks</h1>
+<title>Reproducing the abjad and layout checks</title><link rel="stylesheet" href="../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../">Study home</a><a href="../../report/">Full report</a><a href="../../records/index.json">Data index</a><a href="../../research.zip">Download research</a></nav></header><main><h1>Reproducing the abjad and layout checks</h1>
 <p>Run the commands from the directory containing this file. The textual experiments use Python 3.9 or newer and the standard library. The scripts write their results beside their source files. The two translation tests can run immediately from the included numerical measurements.</p>
 <pre><code class="language-sh">python3 paired/hidden_words.py
 python3 bab/test_bab.py
@@ -29,7 +29,7 @@ python3 geometry/english_trace.py sources/aqdas-en.xhtml sources/qayyum-en.html
 python3 invocations/recount.py sources/inba-29.txt --doc sources/inba-29.doc
 </code></pre>
 <h2>Inspect the photographs and diagrams</h2>
-<p>The <a href="geometry/circle/README.html">circle analysis</a> gives the scan, page number, rendering resolution, thresholds and optional script for unwrapping the rings. It uses Poppler, NumPy and Pillow. The <a href="geometry/manuscript/README.html">star analysis</a> gives the unannotated and annotated plates, manually identified word coordinates and a script using pypdf and Pillow. These procedures reproduce a geometric measurement and the marked locations. Identification of a handwritten word or sign still calls for inspecting the photograph.</p>
+<p>The <a href="../geometry/circle/README/">circle analysis</a> gives the scan, page number, rendering resolution, thresholds and optional script for unwrapping the rings. It uses Poppler, NumPy and Pillow. The <a href="../geometry/manuscript/README/">star analysis</a> gives the unannotated and annotated plates, manually identified word coordinates and a script using pypdf and Pillow. These procedures reproduce a geometric measurement and the marked locations. Identification of a handwritten word or sign still calls for inspecting the photograph.</p>
 <p>With Pillow installed, the side-by-side schematic can be regenerated with <code>python3 geometry/illustrate.py sources/aqdas-ar.xhtml</code>. On systems other than macOS, use its <code>--latin-font</code> and <code>--arabic-font</code> options to supply locally installed TrueType fonts.</p>
 <h2>Scope of the statistical comparisons</h2>
 <ul>
@@ -39,4 +39,4 @@ python3 invocations/recount.py sources/inba-29.txt --doc sources/inba-29.doc
 <li>A p-value here is the upper-tail fraction under the specific comparison. It is not a probability that the author intended a code. The manuscript instructions, explanations in the writings and observed text features are independent kinds of evidence.</li>
 </ul>
 </main>
-<footer><a href="Reproduce.html">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>
+<footer><a href="./">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

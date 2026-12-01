@@ -6,6 +6,8 @@ A collaborative research archive on abjad, manuscript geometry, and translation 
 
 Read the [existing issues](https://github.com/empyrien/wordofgod/issues), [propose a test or replication](https://github.com/empyrien/wordofgod/issues/new/choose), or submit a pull request with a source correction or new evidence. The [contributor guide](CONTRIBUTING.md) describes what a reader needs to check a result.
 
+The [first open hypothesis](https://github.com/empyrien/wordofgod/issues/1) records six chamber names and positions to check on a third independently catalogued pentacle.
+
 ## Evidence and reproducibility
 
 The [research directory](research/) contains source citations, tested hypotheses, methods, measurements, and scripts. Follow the [reproduction instructions](research/Reproduce.md) to rerun the textual experiments and manuscript checks. The [machine-readable catalogue](https://www.empyrien.com/wordofgod/records/index.json) indexes the published data, and the [downloadable archive](https://www.empyrien.com/wordofgod/research.zip) packages the study files.

@@ -109,11 +109,14 @@ def build_archive(files):
 
 
 def html_target(source):
-    return "report/index.html" if source == "Findings.md" else "research/" + source[:-3] + ".html"
+    return "report/index.html" if source == "Findings.md" else "research/" + source[:-3] + "/index.html"
 
 
 def relative(target, source):
-    return posixpath.relpath(target, posixpath.dirname(source))
+    link = posixpath.relpath(target, posixpath.dirname(source))
+    if posixpath.basename(target) == "index.html":
+        return link.removesuffix("index.html") or "./"
+    return link
 
 
 def build_records(files, archive):
@@ -135,7 +138,7 @@ def build_records(files, archive):
         if name.endswith(".md"):
             sources.update(re.findall(r"\]\((https://[^\s)]+)\)", data.decode()))
     return dict(schema_version=1, title="Numbers and shapes in the Bahá’í Writings",
-                report="../report/index.html", repository=REPO,
+                report=relative(html_target("Findings.md"), "records/index.json"), repository=REPO,
                 archive={"url":"../research.zip","sha256":sha256(archive).hexdigest(),"bytes":len(archive)},
                 usage="Resolve relative URLs against this index. Public locators in data tables refer to the cited editions.",
                 datasets=datasets, sources=sorted(sources - {REPO}))
@@ -161,7 +164,7 @@ def render(files):
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title><link rel="stylesheet" href="{link("report/report.css")}"></head>
 <body><header><nav aria-label="Study navigation">{navigation}</nav></header><main>{body}</main>
-<footer><a href="{link("research/Reproduce.html")}">Reproduction instructions</a> · <a href="{REPO}">Source repository</a></footer></body></html>
+<footer><a href="{link(html_target("Reproduce.md"))}">Reproduction instructions</a> · <a href="{REPO}">Source repository</a></footer></body></html>
 '''
         write(target, output)
     return [page["target"] for page in pages]
@@ -191,7 +194,11 @@ def verify_local(url, src):
         return
     if parsed.scheme or parsed.netloc or not parsed.path or parsed.path.startswith("/"):
         raise ValueError(f"Unexpected URL {src}: {url}")
+    if parsed.path.endswith(".html"):
+        raise ValueError(f"Expected a canonical directory link {src}: {url}")
     target = ((PUBLIC / src).parent / unquote(parsed.path)).resolve()
+    if parsed.path.endswith("/"):
+        target = target / "index.html"
     # The landing page is supplied separately by the site, outside this build.
     if target == (PUBLIC / "index.html").resolve():
         return
