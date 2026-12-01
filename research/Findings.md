@@ -1,4 +1,8 @@
-# Is there a second reading in the original Bahá’í Writings?
+# Can the Báb’s writings unlock additional guidance in Bahá’u’lláh’s?
+
+The project asks whether guidance that could not be openly divulged at the time may be recoverable as connected Arabic or Persian. One proposed mechanism is that the Báb supplies a key and Bahá’u’lláh supplies the encoded text. The Báb’s image of a ring on the hand of the Promised One gives a textual reason to consider their relationship. A cipher still needs a reproducible key, a specified passage, and an intelligible output. [Bilingual ring passage](ring-passage.md) · [What would count as a decipherment](decipherment.md)
+
+In a first trial we used the written letters of *Qayyúm* as a repeating key for the final letters of the 71 Arabic *Hidden Words*. Its letter-pair score had raw p = .0436 and Holm-adjusted p = .1308 across three readings. Its output scored below every one of 39 readable Arabic prose controls. On 71 paragraph endings from the *Súriy-i-Haykal*, the same key scored below the comparison word *Yúsuf*. Neither registered prediction passed (both adjusted p = 1.000). No connected guidance has been recovered by this procedure. [Full candidate strings and results](plaintext/README.md) · [Follow-up on a separate work](plaintext/haykal-result.md)
 
 In the Báb’s *Qayyúmu’l-Asmáʾ*, the title word *Qayyúm* and the Arabic name for Joseph, whose story the work interprets, have the same numerical value. Abjad, the traditional system that assigns a number to each letter, gives **156** for both. Can other patterns of letters, words or written shapes reveal a second reading in the works of the Báb and Bahá’u’lláh?
 
@@ -66,6 +70,8 @@ I fixed the sizes, starting corner, paths and target words before scoring. For e
 Arabic used Eastern abjad and English used the explicitly proposed A–Z ordinal scale. This English scale is an experimental choice. All 68 passages of the *Hidden Words* that begin with the singular *yā ibn* begin “O Son of” in English. Both openings are absent in the other three. English sometimes merges distinguishable original terms, including two Arabic forms translated “O Son of Man!” In the Báb’s excerpts, the written Arabic letter alif ends 112 of 117 paragraphs. The English endings are much more varied. Editorial selection and Arabic grammar matter for interpreting the latter observation. [Arabic Hidden Words](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/2) · [English Hidden Words](https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/2) · [Paired passage metrics](paired/README.md) · [Báb’s sample and sources](bab/README.md)
 
 ## Open predictions in the original Writings
+
+The [review of 13 contributed experiment families](handoff-review.md) includes null results, four textual comparisons, and a fresh check of six opening-letter sequences against one manuscript. Their number patterns can motivate a proposed key. The [seven research directions](frontiers.md) distinguish opportunities to recover consecutive words from work on source texts and numerical structure.
 
 The Báb’s Arabic and Persian Bayáns offer a way to check an abjad reading against a second work by the same author. Can a reader who sees only the Arabic predict the number, unit and action in a corresponding Persian provision? The proposed test sets aside the known book-renewal example and records the prediction before a second reader examines the Persian. [Proposed blind reading](proposed-original-reading.md)
 

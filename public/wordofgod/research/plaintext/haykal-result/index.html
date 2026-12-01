@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testing the Qayyúm key on the endings of the Súriy-i-Haykal</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Testing the Qayyúm key on the endings of the Súriy-i-Haykal</h1>
+<p><strong>Neither prediction held.</strong> We took the last written letter of each of Bahá’u’lláh’s first 71 Arabic <em>Súriy-i-Haykal</em> paragraphs and decoded the sequence with the repeating key قيوم (<em>Qayyúm</em>). Across 9,999 shuffles of those endings, 9,824 produced decoded sequences that scored at least as highly for ordinary Arabic letter order. The comparison key يوسف (<em>Yúsuf</em>) also scored higher than <em>Qayyúm</em>. Both keys come from the Báb’s commentary on Joseph and both have an abjad value of 156. The proposed decoding uses their individual letter positions in the Eastern alphabet. <a href="../haykal-protocol/">Protocol fixed before the run</a> · <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/summons-lord-hosts/3">Arabic Súriy-i-Haykal</a></p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Registered one-sided prediction</th>
+<th align="right">Observed score or difference</th>
+<th align="right">Shuffles at least as high</th>
+<th align="right">Raw p</th>
+<th align="right">Holm-adjusted p</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The Qayyúm output scores unusually high</td>
+<td align="right">−7.2627</td>
+<td align="right">9,824 / 9,999</td>
+<td align="right">0.9825</td>
+<td align="right">1.000</td>
+</tr>
+<tr>
+<td>Qayyúm’s advantage over Yúsuf is unusually large</td>
+<td align="right">−0.1658</td>
+<td align="right">8,918 / 9,999</td>
+<td align="right">0.8919</td>
+<td align="right">1.000</td>
+</tr>
+</tbody></table></div>
+<p>The score is the mean log₂ probability of 70 adjacent letter pairs under a model trained on paragraphs 1–150 of the Arabic <em>Kitáb-i-Aqdas</em>. Higher scores indicate more typical letter order. <em>Yúsuf</em> scored −7.0969. The 39 ordinary 71-letter Arabic excerpts from held-out <em>Aqdas</em> paragraphs scored between <strong>−4.1729 and −3.2700</strong>, with a median of <strong>−3.7005</strong>. Both proposed readings fell below this range. Each shuffle supplied the same reordered source to both keys. The registered seed was 271191. <a href="../protocol/">Pilot and control design</a> · <a href="../haykal_results.json">All 39 individual scores and shuffle results for the predictions</a></p>
+<h2>The complete source and outputs</h2>
+<p>Each row continues directly into the next. The groups of ten indicate positions, without imposing word boundaries.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Paragraph positions</th>
+<th>Ending letters</th>
+<th>Qayyúm output</th>
+<th>Yúsuf output</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1–10</td>
+<td>نرنممنندنن</td>
+<td>خكطاثهطرخه</td>
+<td>هسغذدطغعهط</td>
+</tr>
+<tr>
+<td>11–20</td>
+<td>نننننسددند</td>
+<td>طبخهطجنثطر</td>
+<td>غضهطغظثظغع</td>
+</tr>
+<tr>
+<td>21–30</td>
+<td>نمننننندنن</td>
+<td>خدطبخهطرخه</td>
+<td>هحغضهطغعهط</td>
+</tr>
+<tr>
+<td>31–40</td>
+<td>نندرننملبن</td>
+<td>طبنكطبثجذب</td>
+<td>غضثسغضدزعض</td>
+</tr>
+<tr>
+<td>41–50</td>
+<td>نبنهنلمطنن</td>
+<td>خشطشخجحذخه</td>
+<td>هذغفهزظشهط</td>
+</tr>
+<tr>
+<td>51–60</td>
+<td>نننررنننمن</td>
+<td>طبخكسبخهحب</td>
+<td>غضهسوضهطظض</td>
+</tr>
+<tr>
+<td>61–70</td>
+<td>مرنننندنمم</td>
+<td>ثكطبخهظبثد</td>
+<td>دسغضهطصضدح</td>
+</tr>
+<tr>
+<td>71</td>
+<td>ن</td>
+<td>ط</td>
+<td>غ</td>
+</tr>
+</tbody></table></div>
+<p>This follow-up gives no support for reading these paragraph endings with this key. The scoring method measures adjacent letter order. A claim to have recovered guidance would also require a grammatical reading of the complete output.</p>
+<h2>Reproduce</h2>
+<p>Save the cited Arabic <em>Súriy-i-Haykal</em> HTML and <em>Kitáb-i-Aqdas</em> XHTML. From the repository root, run the command below. The script checks both files against the editions’ recorded SHA-256 values and writes the source stream, candidates, statistics and controls to <code>research/plaintext/haykal_results.json</code>. <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/kitab-i-aqdas/kitab-i-aqdas.xhtml">Arabic Kitáb-i-Aqdas XHTML</a> · <a href="../haykal_check.py">Analysis script</a></p>
+<pre><code class="language-sh">python3 research/plaintext/haykal_check.py --haykal HAYKAL.html --aqdas AQDAS.xhtml
+</code></pre>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

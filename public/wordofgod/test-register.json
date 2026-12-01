@@ -3,6 +3,28 @@
     "title": "Original-language and manuscript tests",
     "rows": [
       {
+        "test": "Does the Báb’s Qayyúm key unlock the Arabic Hidden Words?",
+        "evidence": "research/plaintext/README/",
+        "outcome": "No sentence recovered",
+        "observation": "We decoded all 71 final letters using the Báb’s four-letter title word as a repeating key. The result scored below all 39 ordinary Arabic prose samples.",
+        "significance": "No after three tests",
+        "statistic": "Raw p = .0436 for the keyed reading. Holm-adjusted p = .1308.",
+        "prior": "Proposed here",
+        "attribution": "Earlier notebook work inspected the plain endings. The title word is documented. The cipher rule is experimental."
+      },
+      {
+        "test": "Does the same key work in the Súriy-i-Haykal?",
+        "evidence": "research/plaintext/haykal-result/",
+        "outcome": "Both predictions failed",
+        "observation": "The fixed Qayyúm key scored below the comparison key Yúsuf and below all 39 readable Arabic reference passages.",
+        "significance": "No",
+        "statistic": "Raw p = .9825 against shuffled endings and .8919 for the advantage over Yúsuf. Both adjusted p-values were 1.000.",
+        "prior": "Follow-up in this study",
+        "attribution": "Both keys, the passage and both comparisons were recorded before extracting these letters.",
+        "prior_source": "research/plaintext/haykal-protocol/",
+        "prior_link_text": "Fixed protocol"
+      },
+      {
         "test": "The dowry numbers in the Persian Bayán, VI.7",
         "evidence": "research/persian-bayan-vi-7/",
         "prior_source": "https://www.datocms-assets.com/74307/1741865146-inba_v062-full-doc.pdf#page=205",
@@ -67,6 +89,16 @@
   {
     "title": "More tests in the original Writings",
     "rows": [
+      {
+        "test": "The Báb’s chapter openings divisible by 171",
+        "evidence": "research/headers-review/",
+        "outcome": "Arithmetic confirmed in one witness",
+        "observation": "Six manuscript occurrences reduce to three distinct letter strings. All begin with alif–lām–mīm.",
+        "significance": "No with the prefix held fixed",
+        "statistic": "Exact p = .05213 for 3 of 25 distinct prefix-plus-suffix strings. Modulus chosen during exploration.",
+        "prior": "Yes · earlier notebook",
+        "attribution": "EXP-05 reported this lead. The six readings were checked in the INBA 3 scan."
+      },
       {
         "test": "The fifth ring of the Báb’s circle",
         "evidence": "research/geometry/circle/README/",
@@ -218,6 +250,62 @@
     ]
   },
   {
+    "title": "Additional searches from the contributor",
+    "note": "The handoff describes 13 experiment families. These entries distinguish source checks from later analyses for which the executed notebook and full inputs were unavailable.",
+    "rows": [
+      {
+        "test": "Do letter dots, alternate alphabets or date-like sums reveal a pattern?",
+        "evidence": "research/handoff-review/",
+        "outcome": "No corrected positives reported",
+        "observation": "The handoff reports 0/48 modular comparisons and 0/35 distinct-phrase comparisons clearing its screen.",
+        "significance": "No, as reported",
+        "statistic": "Minimum phrase q = .337. The screen used a 10% false-discovery threshold.",
+        "prior": "Contributor report · EXP-08",
+        "attribution": "The later code and output tables were absent from the handoff."
+      },
+      {
+        "test": "Letter values of approximate Arabic roots",
+        "evidence": "research/handoff-review/",
+        "outcome": "No modular excess reported",
+        "observation": "A simple stemmer was used to estimate roots. Some large word-pair counts occurred in repeated prayers.",
+        "significance": "No, as reported",
+        "statistic": "All modular q-values were at least .23.",
+        "prior": "Contributor report · EXP-09",
+        "attribution": "The root assignments and remaining differences await independent verification."
+      },
+      {
+        "test": "A change of cipher near a word meaning “number” or “letter”",
+        "evidence": "research/handoff-review/",
+        "outcome": "Initial signal weakened",
+        "observation": "The handoff reports 0/25 comparisons passed once cue windows were separated and compared with shifted positions.",
+        "significance": "No after the control, as reported",
+        "statistic": "One adjusted q changed from .0033 to .124.",
+        "prior": "Contributor report · EXP-10",
+        "attribution": "These tests count quantities in windows. They do not recover a sequence of words."
+      },
+      {
+        "test": "Changed words in Qur’ánic echoes",
+        "evidence": "research/quotation-review/",
+        "outcome": "Four passages located",
+        "observation": "Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.",
+        "significance": "No bias reported",
+        "statistic": "The four textual comparisons are descriptive. Aggregate p ≥ .23 comes from the handoff.",
+        "prior": "Yes · four proposed parallels",
+        "attribution": "EXP-11 supplied the examples. The four passages and the alternative parallel were checked here."
+      },
+      {
+        "test": "Doubled letters and the last two letters of a passage",
+        "evidence": "research/handoff-review/",
+        "outcome": "Written endings vary",
+        "observation": "The contributor reports different ending-letter distributions across the Arabic Bayán, Aqdas and Qur’án and no modular result for doubled letters.",
+        "significance": "No for divisibility, as reported",
+        "statistic": "Reported p ≥ .40. Written ending entropy is descriptive.",
+        "prior": "Contributor report · EXP-12",
+        "attribution": "Edition-specific diacritics and different passage units limit comparisons."
+      }
+    ]
+  },
+  {
     "title": "Secondary comparisons with English translations",
     "note": "These checks ask what a translation preserves. Their results do not measure the evidence for a code in an original text.",
     "rows": [
@@ -270,6 +358,16 @@
         "statistic": "Direct check of the 71 aligned numbered passages.",
         "prior": "Prior status unverified",
         "attribution": "Counted here using the published editions."
+      },
+      {
+        "test": "Symbolic words compared with ordinary nouns in translation",
+        "evidence": "research/handoff-review/",
+        "outcome": "No clear advantage reported",
+        "observation": "In the Hidden Words the correlations were .80 for symbolic vocabulary and .83 for ordinary nouns. In the Aqdas they were .55 and .33.",
+        "significance": "No, as reported",
+        "statistic": "Reported p = .53 and .11. The correlations share source material.",
+        "prior": "Contributor report · EXP-13",
+        "attribution": "The full comparison has not been independently reproduced."
       }
     ]
   }

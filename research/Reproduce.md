@@ -1,5 +1,7 @@
 # Reproducing the abjad and layout checks
 
+For experiments that output possible Arabic text, see the [Hidden Words recording of three full streams](plaintext/README.md) and the [frozen key comparison in a second work](plaintext/haykal-result.md). The [opening-letter reconstruction](headers-review.md) includes a separate script and manuscript links.
+
 The original-language tests count the Báb’s Arabic invocations, compare the paragraph sums of Bahá’u’lláh’s *Aqdas* and *Súriy-i-Haykal*, and check reading paths through the Arabic prose. The source editions and commands below reproduce those counts. For the manuscript tests, the circle and star studies give the exact photographs, pages and measurement procedures.
 
 Run the commands from the directory containing this file. The textual experiments use Python 3.9 or newer and the standard library. The scripts write results beside their source files.

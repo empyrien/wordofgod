@@ -1,0 +1,237 @@
+{
+  "protocol_commit": "5a4a2934d9e8fa9033441de711f177d3e425ef7b",
+  "sources": {
+    "haykal": {
+      "url": "https://www.bahai.org/fa/library/authoritative-texts/bahaullah/summons-lord-hosts/3",
+      "sha256": "54804c85f23d003d1dc02be4b285d409291d3bc83a331e5858f6143e3a8158f5"
+    },
+    "aqdas": {
+      "url": "https://www.bahai.org/fa/library/authoritative-texts/bahaullah/kitab-i-aqdas/kitab-i-aqdas.xhtml",
+      "sha256": "5ce725c72ffa07947c725cdea956a178917e158bfd3d803bd1f667b353b8c80d"
+    }
+  },
+  "target_paragraphs": [
+    1,
+    71
+  ],
+  "training_paragraphs": [
+    1,
+    150
+  ],
+  "seed": 271191,
+  "paired_source_shuffles": 9999,
+  "source_letter_stream": "نرنممنندنننننننسددندنمننننندنننندرننملبننبنهنلمطنننننررنننمنمرنننندنممن",
+  "observed_transitions": 70,
+  "candidates": {
+    "qayyum": {
+      "key": "قيوم",
+      "ordinal_shifts": [
+        18,
+        9,
+        5,
+        12
+      ],
+      "stream": "خكطاثهطرخهطبخهطجنثطرخدطبخهطرخهطبنكطبثجذبخشطشخجحذخهطبخكسبخهحبثكطبخهظبثدط",
+      "bits_per_transition": -7.262715158221165
+    },
+    "yusuf": {
+      "key": "يوسف",
+      "ordinal_shifts": [
+        9,
+        5,
+        14,
+        16
+      ],
+      "stream": "هسغذدطغعهطغضهطغظثظغعهحغضهطغعهطغضثسغضدزعضهذغفهزظشهطغضهسوضهطظضدسغضهطصضدحغ",
+      "bits_per_transition": -7.096868219649666
+    }
+  },
+  "tests": {
+    "qayyum": {
+      "bits_per_transition": -7.262715158221165,
+      "null_mean": -6.8766853426133885,
+      "null_central_95": [
+        -7.241191464113785,
+        -6.497983887410684
+      ],
+      "null_at_least_as_high": 9824,
+      "p_upper": 0.9825,
+      "p_holm": 1.0
+    },
+    "qayyum_minus_yusuf": {
+      "bits_per_transition": -0.1658469385714989,
+      "null_mean": 0.09797093966089189,
+      "null_central_95": [
+        -0.31622862333134716,
+        0.514443187444674
+      ],
+      "null_at_least_as_high": 8918,
+      "p_upper": 0.8919,
+      "p_holm": 1.0
+    }
+  },
+  "control_count": 39,
+  "control_min_median_max": [
+    -4.172862468314878,
+    -3.7005485437391905,
+    -3.269971054397953
+  ],
+  "controls": [
+    {
+      "paragraph": 151,
+      "bits_per_transition": -4.003322713065609
+    },
+    {
+      "paragraph": 153,
+      "bits_per_transition": -4.069709628949662
+    },
+    {
+      "paragraph": 154,
+      "bits_per_transition": -3.634001244794873
+    },
+    {
+      "paragraph": 155,
+      "bits_per_transition": -3.688844165611638
+    },
+    {
+      "paragraph": 156,
+      "bits_per_transition": -3.476803539219536
+    },
+    {
+      "paragraph": 157,
+      "bits_per_transition": -3.9880981610584425
+    },
+    {
+      "paragraph": 158,
+      "bits_per_transition": -3.782852949717828
+    },
+    {
+      "paragraph": 159,
+      "bits_per_transition": -3.5788882516497122
+    },
+    {
+      "paragraph": 160,
+      "bits_per_transition": -3.699161582260087
+    },
+    {
+      "paragraph": 161,
+      "bits_per_transition": -3.7894642004094456
+    },
+    {
+      "paragraph": 162,
+      "bits_per_transition": -3.711533439382196
+    },
+    {
+      "paragraph": 163,
+      "bits_per_transition": -3.5706267048814504
+    },
+    {
+      "paragraph": 164,
+      "bits_per_transition": -3.3651465497368025
+    },
+    {
+      "paragraph": 165,
+      "bits_per_transition": -3.7272753974231305
+    },
+    {
+      "paragraph": 166,
+      "bits_per_transition": -3.9628058439362364
+    },
+    {
+      "paragraph": 167,
+      "bits_per_transition": -3.6633714696882422
+    },
+    {
+      "paragraph": 168,
+      "bits_per_transition": -3.7255642501731416
+    },
+    {
+      "paragraph": 169,
+      "bits_per_transition": -3.6194425519977216
+    },
+    {
+      "paragraph": 170,
+      "bits_per_transition": -3.863276088469112
+    },
+    {
+      "paragraph": 171,
+      "bits_per_transition": -3.9395054175777977
+    },
+    {
+      "paragraph": 172,
+      "bits_per_transition": -3.582749157452411
+    },
+    {
+      "paragraph": 173,
+      "bits_per_transition": -3.4214259598205787
+    },
+    {
+      "paragraph": 174,
+      "bits_per_transition": -3.7427214815322527
+    },
+    {
+      "paragraph": 175,
+      "bits_per_transition": -3.9933784345899563
+    },
+    {
+      "paragraph": 176,
+      "bits_per_transition": -3.5804420265961987
+    },
+    {
+      "paragraph": 177,
+      "bits_per_transition": -3.7005485437391905
+    },
+    {
+      "paragraph": 178,
+      "bits_per_transition": -4.075814463872258
+    },
+    {
+      "paragraph": 179,
+      "bits_per_transition": -3.613044366587944
+    },
+    {
+      "paragraph": 180,
+      "bits_per_transition": -3.4265140419286912
+    },
+    {
+      "paragraph": 181,
+      "bits_per_transition": -3.864016028609281
+    },
+    {
+      "paragraph": 182,
+      "bits_per_transition": -3.7313699806556015
+    },
+    {
+      "paragraph": 183,
+      "bits_per_transition": -3.6430497166213116
+    },
+    {
+      "paragraph": 184,
+      "bits_per_transition": -4.172862468314878
+    },
+    {
+      "paragraph": 185,
+      "bits_per_transition": -3.269971054397953
+    },
+    {
+      "paragraph": 186,
+      "bits_per_transition": -3.6380295105261133
+    },
+    {
+      "paragraph": 187,
+      "bits_per_transition": -3.8086001009919657
+    },
+    {
+      "paragraph": 188,
+      "bits_per_transition": -3.849917971879379
+    },
+    {
+      "paragraph": 189,
+      "bits_per_transition": -3.670569973448009
+    },
+    {
+      "paragraph": 190,
+      "bits_per_transition": -3.4696599844842275
+    }
+  ]
+}

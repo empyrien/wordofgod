@@ -23,6 +23,9 @@ REPO = "https://github.com/empyrien/wordofgod"
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
 README.md Findings.md Reproduce.md persian-bayan-vi-7.md proposed-original-reading.md measurements.json
+decipherment.md frontiers.md handoff-review.md header_review.py headers-review.md pitfalls.md quotation-review.md ring-passage.md tested-hypotheses-registry.json
+plaintext/README.md plaintext/protocol.md plaintext/test_endings.py plaintext/results.json
+plaintext/haykal-protocol.md plaintext/haykal_check.py plaintext/haykal_results.json plaintext/haykal-result.md
 aqdas/followup.md aqdas/original.py aqdas/paragraph_totals.csv aqdas/protocol.md aqdas/results.json aqdas/transfer.py aqdas/transfer_results.json
 audit/aqdas_control.py audit/audit.md
 bab/README.md bab/passages.csv bab/test_bab.py
@@ -34,6 +37,9 @@ paired/README.md paired/hidden_words.py paired/metrics.csv paired/results.json
 """.split()
 
 DATASETS = {
+    "tested-hypotheses-registry.json": ("Reviewed crosswalk to the 13 contributed experiment families", "handoff-review.md"),
+    "plaintext/results.json": ("All three Hidden Words letter streams, shuffle tests and Arabic prose controls", "plaintext/README.md"),
+    "plaintext/haykal_results.json": ("Source sequence, both decoded Haykal outputs and paired comparison", "plaintext/haykal-result.md"),
     "measurements.json": ("Worked readings and manuscript observations", "Findings.md"),
     "aqdas/paragraph_totals.csv": ("Word counts, letter counts and abjad per Aqdas paragraph", "aqdas/protocol.md"),
     "aqdas/results.json": ("Aqdas rotation tests and alternate spellings", "aqdas/protocol.md"),

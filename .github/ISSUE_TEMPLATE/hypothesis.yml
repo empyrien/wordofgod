@@ -6,14 +6,14 @@ body:
     id: source
     attributes:
       label: What passage or object are you studying?
-      description: Give the author, original language, edition, and a stable paragraph, page, or shelfmark link.
+      description: Give the author, original language, edition and passage or folio. For a cross-author cipher, identify both the passage supplying the key and the passage to decode.
     validations:
       required: true
   - type: textarea
     id: prediction
     attributes:
       label: What does your rule predict?
-      description: Specify the letters, spelling, geometry, starting point, and direction as applicable.
+      description: Specify the letters, spelling, geometry, starting point and direction. For a proposed plaintext, state the language, full extraction rule and how independent readers could agree on the meaning.
     validations:
       required: true
   - type: textarea

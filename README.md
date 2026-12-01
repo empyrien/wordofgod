@@ -1,6 +1,6 @@
 # Word of God
 
-A collaborative inquiry into whether the Báb or Bahá’u’lláh encoded additional meaning in the original Arabic and Persian Writings. The [public test register](https://www.empyrien.com/wordofgod/#results) records known uses of letter values and manuscript geometry alongside attempts to identify further readings. The [open tests](https://www.empyrien.com/wordofgod/#open-tests) give predictions another reader can check. Translation comparisons are a secondary part of the [full report](research/Findings.md).
+A collaborative inquiry into whether guidance that could not be divulged at the time was encoded as additional Arabic or Persian text. One hypothesis is that the Báb’s writings supply a key to a message in Bahá’u’lláh’s writings. The [decipherment criteria](research/decipherment.md) specify how to test a proposed key and how readers can assess the resulting words. The [public test register](https://www.empyrien.com/wordofgod/#results) and [open tests](https://www.empyrien.com/wordofgod/#open-tests) record what has been tried and what remains open.
 
 ## Join the investigation
 

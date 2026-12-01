@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "description": "Reviewed crosswalk to 13 experiment families in the contributor's registry. Evidence status applies to the specific observations described. These identifiers do not count independent experiments. The last column points to a file relative to this index.",
+  "submitted_registry_sha256": "5f70fce6ee577942d0aabf118515e3ff81f56ae7a8a780bc3767b73b410cbbe4",
+  "experiments": [
+    {
+      "id": "EXP-01",
+      "source_id": "EXP-01-translation-abjad-survival",
+      "title": "Passage sums across Arabic, Persian and English",
+      "evidence_status": "Archived analysis and related project replication",
+      "observation": "Raw sums tracked passage length. The notebook’s per-letter rank correlations ranged from −.062 to .052. In a separate test, 5 of 71 Arabic Hidden Words matched English modulo 19, adjusted p = .230.",
+      "scope": "The latter test used 49,999 length-band shuffles, not the 19,999 attributed to it in the handoff. It does not test for guidance in an original.",
+      "evidence": "paired/README.md"
+    },
+    {
+      "id": "EXP-02",
+      "source_id": "EXP-02-modular-scans-mod-2-to-72",
+      "title": "Divisibility and uneven remainders",
+      "evidence_status": "Saved notebook outputs and edition-specific checks",
+      "observation": "In the Báb’s Arabic selections, 13.8% of word tokens were divisible by 9, versus 10.9% of distinct types. No modulus passed the notebook’s 10% screen in either filtered Qayyúmu’l-Asmáʾ sample. The Book of Names modulus-70 result weakened after removing grade headings.",
+      "scope": "Multiple changes to the Qayyúmu’l-Asmáʾ sample prevent attributing the difference solely to deduplication. The scan from 2 to 72 and the separate tests of 361 cover different ranges.",
+      "evidence": "audit/audit.md"
+    },
+    {
+      "id": "EXP-03",
+      "source_id": "EXP-03-els-bible-code-and-periodicity",
+      "title": "Letter skips and passage periodicity",
+      "evidence_status": "Saved notebook outputs",
+      "observation": "Five names at skips of 2–100 across three sources produced a smallest adjusted p of .960. In the three saved passage series, the smallest unadjusted lag-9, lag-19 or spectral permutation p was .0619.",
+      "scope": "The letter-skip search was already in the archive. The periodicity result is visible in notebook cell 13. Neither extracts unrestricted sentences.",
+      "evidence": "audit/audit.md"
+    },
+    {
+      "id": "EXP-04",
+      "source_id": "EXP-04-kitab-i-asma-template-and-anagrams",
+      "title": "Repetition and word structure in the Book of Names",
+      "evidence_status": "Formula length recounted; other figures in saved outputs",
+      "observation": "INBA 29 has 240 of 264 openings with 19 letters, or 76 of 89 distinct formulas. Saved cell 29 gives 2.389 compressed bits per letter on 30,000 letters, compared with 3.447 for the Qur’án and 3.617 for the Aqdas. The word-sum series had a DFA exponent of .608.",
+      "scope": "Repeating epithets compress well. The notebook also gives ratios of 1.660 for anagram pairs and .987 for other equal-sum pairs. No translation or plaintext follows from those statistics.",
+      "evidence": "invocations/results.json"
+    },
+    {
+      "id": "EXP-05",
+      "source_id": "EXP-05-qayyum-al-asma-muqattaat-and-acrostics",
+      "title": "Disconnected letters and possible chapter acrostics",
+      "evidence_status": "INBA 3 recounted and six manuscript locations checked",
+      "observation": "Six of 106 chapter headers were multiples of 19 and all six were multiples of 171. They are repetitions of three spellings. The prefix-conditioned comparison concerns 3 of 25 distinct ALM-plus-suffix strings; its exact upper-tail p is about .0521.",
+      "scope": "The contributor’s .0582 is the simulation estimate for the distinct-form test. A second manuscript and a fixed reading rule would address different questions. Saved cell 49 also printed Hidden Words boundary letters.",
+      "evidence": "headers-review.md"
+    },
+    {
+      "id": "EXP-06",
+      "source_id": "EXP-06-explicit-author-cued-abjad",
+      "title": "Author-cued arithmetic in the two Bayáns and the Aqdas",
+      "evidence_status": "Selected passage readings verified against editions",
+      "observation": "The Persian Bayán VI.7 associates 19 with واحد and 95 with للّه. Bare written letters in the latter sum to 65; counting the doubled lām yields 95. All seven initial allocations in Aqdas ¶20 can be recovered.",
+      "scope": "Record which number and which unit the author states. Apply one spelling convention at a time. The printed VI.7 passage does not specify a universal rule for shadda.",
+      "evidence": "persian-bayan-vi-7.md"
+    },
+    {
+      "id": "EXP-07",
+      "source_id": "EXP-07-ch1-2d-grids-and-authentic-pentacles",
+      "title": "Imposed grids and the geometry of manuscripts",
+      "evidence_status": "Project grids and manuscript counts documented; wider scan contributor-reported",
+      "observation": "The project’s 521 Arabic opening grids contained zero equal-line squares. The handoff additionally reports no corrected path signal in its wider corpora, including Haykalu’d-Dín, and three Bahá hits in 3,850 Qur’án blocks.",
+      "scope": "Different grids, paths, corpora and null models give different denominators. The quoted p = .050 for a selected path is not a significance result for the whole project grid search. The two Súriy-i-Haykal samples have different editorial divisions.",
+      "evidence": "geometry/protocol.md"
+    },
+    {
+      "id": "EXP-08",
+      "source_id": "EXP-08-ch2-dots-alt-alphabets-chronograms",
+      "title": "Dot counts, alphabet substitutions and date-like sums",
+      "evidence_status": "Contributor-reported; full analysis unavailable",
+      "observation": "The contributor reports 0/48 modular comparisons passing the 10% false-discovery screen and 0/35 unique-phrase comparisons showing enrichment above the Qur’án (minimum adjusted q = .337 for phrases).",
+      "scope": "The 35 comparisons span seven target values. Deduplicated phrase windows differ from raw occurrences of a repeated invocation. Reproducing these counts requires the missing later code, run records and inputs.",
+      "evidence": "pitfalls.md"
+    },
+    {
+      "id": "EXP-09",
+      "source_id": "EXP-09-ch3-root-skeleton-abjad",
+      "title": "Approximate Arabic roots and equal sums",
+      "evidence_status": "Contributor-reported; full analysis unavailable",
+      "observation": "The light stemmer produced no corrected modular signal (all q ≥ .23). The contributor attributes a large Book of Names root-pair statistic to recurring prayer formulas.",
+      "scope": "An approximate consonant skeleton can represent several roots. Recheck with independent morphological readings and a null that preserves refrains.",
+      "evidence": "pitfalls.md"
+    },
+    {
+      "id": "EXP-10",
+      "source_id": "EXP-10-ch4-cue-triggered-key-switching",
+      "title": "Alternate letter rules near explicit clues",
+      "evidence_status": "Contributor-reported; full analysis unavailable",
+      "observation": "A reported Arabic Bayán q of .0033 for ordinal scoring fell to .124 under non-overlapping windows and circular shifts. None of 25 comparisons passed the 10% screen.",
+      "scope": "A reader can still recover a particular number where the author explicitly directs them to one. The reported window test asks about a general local switch in scoring.",
+      "evidence": "pitfalls.md"
+    },
+    {
+      "id": "EXP-11",
+      "source_id": "EXP-11-ch5-quran-quotation-diffs",
+      "title": "Changed words in Qur’ánic echoes",
+      "evidence_status": "Four cited passages located; search-wide results contributor-reported",
+      "observation": "Word differences can be located in two Aqdas passages and two Qayyúmu’l-Asmáʾ passages. The contributor reports 35 orthographic cases among 37 near-matches in the Báb’s work and no abjad bias (reported p ≥ .23).",
+      "scope": "Qur’án 35:43 also contains the ending تحويلا associated in the handoff with a change to 48:23. Choosing a different parallel changes which word a cipher would extract.",
+      "evidence": "quotation-review.md"
+    },
+    {
+      "id": "EXP-12",
+      "source_id": "EXP-12-ch6-shadda-abjad-and-saj-prosody",
+      "title": "Doubled consonants and two-letter endings",
+      "evidence_status": "Contributor-reported; full analysis unavailable",
+      "observation": "The handoff reports all p ≥ .40 for modular tests with doubled shadda. Entropy of two written ending letters ranged from 1.40 bits in the Arabic Bayán sample to 4.36 in the Qur’án comparison.",
+      "scope": "The compared units and marking density differ. Two written letters do not on their own specify pronounced rhyme or an additional message.",
+      "evidence": "pitfalls.md"
+    },
+    {
+      "id": "EXP-13",
+      "source_id": "EXP-13-ch7-symbolic-semantic-codebook-ablation",
+      "title": "Symbolic vocabulary across English translations",
+      "evidence_status": "Secondary comparison; contributor-reported",
+      "observation": "Reported symbolic vs ordinary-noun correlations were .80 vs .83 in the Arabic Hidden Words and .55 vs .33 in the Aqdas. Reported p-values for the differences were .53 and .11.",
+      "scope": "The estimates share texts and referents. A matched, passage-level analysis of dependent correlations would address the comparison more directly. This tests a translation property.",
+      "evidence": "pitfalls.md"
+    }
+  ]
+}

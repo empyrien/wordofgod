@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What the contributor’s handoff adds</title><link rel="stylesheet" href="../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../">Study home</a><a href="../../report/">Full report</a><a href="../../records/index.json">Data index</a><a href="../../research.zip">Download research</a></nav></header><main><h1>What the contributor’s handoff adds</h1>
+<p>The new handoff describes 13 experiment families. Several combine an earlier measurement, a new control and a proposed interpretation. The evidence status below specifies which part a reader can check. The attached executed notebook reaches <code>In[54]</code>. The run described in <code>In[55–92]</code>, its Phase 4 analysis module and its complete input snapshots were not present in the supplied materials. The quoted results of that run remain the contributor’s reports. The <a href="../tested-hypotheses-registry.json">machine-readable crosswalk</a> preserves all 13 identifiers, including results already represented in the <a href="../../report/">full study</a>.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Experiment and evidence</th>
+<th>Result and scope</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>EXP-01</td>
+<td><a href="../paired/README/">Passage sums across Arabic, Persian and English</a>. Archived analysis and related project replication.</td>
+<td>Raw sums tracked passage length. The notebook’s per-letter rank correlations ranged from −.062 to .052. In a separate test, 5 of 71 Arabic Hidden Words matched English modulo 19, adjusted p = .230. The latter test used 49,999 length-band shuffles, not the 19,999 attributed to it in the handoff. It does not test for guidance in an original.</td>
+</tr>
+<tr>
+<td>EXP-02</td>
+<td><a href="../audit/audit/">Divisibility and uneven remainders</a>. Saved notebook outputs and edition-specific checks.</td>
+<td>In the Báb’s Arabic selections, 13.8% of word tokens were divisible by 9, versus 10.9% of distinct types. No modulus passed the notebook’s 10% screen in either filtered Qayyúmu’l-Asmáʾ sample. The Book of Names modulus-70 result weakened after removing grade headings. Multiple changes to the Qayyúmu’l-Asmáʾ sample prevent attributing the difference solely to deduplication. The scan from 2 to 72 and the separate tests of 361 cover different ranges.</td>
+</tr>
+<tr>
+<td>EXP-03</td>
+<td><a href="../audit/audit/">Letter skips and passage periodicity</a>. Saved notebook outputs.</td>
+<td>Five names at skips of 2–100 across three sources produced a smallest adjusted p of .960. In the three saved passage series, the smallest unadjusted lag-9, lag-19 or spectral permutation p was .0619. The letter-skip search was already in the archive. The periodicity result is visible in notebook cell 13. Neither extracts unrestricted sentences.</td>
+</tr>
+<tr>
+<td>EXP-04</td>
+<td><a href="../invocations/results.json">Repetition and word structure in the Book of Names</a>. Formula length recounted; other figures in saved outputs.</td>
+<td>INBA 29 has 240 of 264 openings with 19 letters, or 76 of 89 distinct formulas. Saved cell 29 gives 2.389 compressed bits per letter on 30,000 letters, compared with 3.447 for the Qur’án and 3.617 for the Aqdas. The word-sum series had a DFA exponent of .608. Repeating epithets compress well. The notebook also gives ratios of 1.660 for anagram pairs and .987 for other equal-sum pairs. No translation or plaintext follows from those statistics.</td>
+</tr>
+<tr>
+<td>EXP-05</td>
+<td><a href="../headers-review/">Disconnected letters and possible chapter acrostics</a>. INBA 3 recounted and six manuscript locations checked.</td>
+<td>Six of 106 chapter headers were multiples of 19 and all six were multiples of 171. They are repetitions of three spellings. The prefix-conditioned comparison concerns 3 of 25 distinct ALM-plus-suffix strings; its exact upper-tail p is about .0521. The contributor’s .0582 is the simulation estimate for the distinct-form test. A second manuscript and a fixed reading rule would address different questions. Saved cell 49 also printed Hidden Words boundary letters.</td>
+</tr>
+<tr>
+<td>EXP-06</td>
+<td><a href="../persian-bayan-vi-7/">Author-cued arithmetic in the two Bayáns and the Aqdas</a>. Selected passage readings verified against editions.</td>
+<td>The Persian Bayán VI.7 associates 19 with واحد and 95 with للّه. Bare written letters in the latter sum to 65; counting the doubled lām yields 95. All seven initial allocations in Aqdas ¶20 can be recovered. Record which number and which unit the author states. Apply one spelling convention at a time. The printed VI.7 passage does not specify a universal rule for shadda.</td>
+</tr>
+<tr>
+<td>EXP-07</td>
+<td><a href="../geometry/protocol/">Imposed grids and the geometry of manuscripts</a>. Project grids and manuscript counts documented; wider scan contributor-reported.</td>
+<td>The project’s 521 Arabic opening grids contained zero equal-line squares. The handoff additionally reports no corrected path signal in its wider corpora, including Haykalu’d-Dín, and three Bahá hits in 3,850 Qur’án blocks. Different grids, paths, corpora and null models give different denominators. The quoted p = .050 for a selected path is not a significance result for the whole project grid search. The two Súriy-i-Haykal samples have different editorial divisions.</td>
+</tr>
+<tr>
+<td>EXP-08</td>
+<td><a href="../pitfalls/">Dot counts, alphabet substitutions and date-like sums</a>. Contributor-reported; full analysis unavailable.</td>
+<td>The contributor reports 0/48 modular comparisons passing the 10% false-discovery screen and 0/35 unique-phrase comparisons showing enrichment above the Qur’án (minimum adjusted q = .337 for phrases). The 35 comparisons span seven target values. Deduplicated phrase windows differ from raw occurrences of a repeated invocation. Reproducing these counts requires the missing later code, run records and inputs.</td>
+</tr>
+<tr>
+<td>EXP-09</td>
+<td><a href="../pitfalls/">Approximate Arabic roots and equal sums</a>. Contributor-reported; full analysis unavailable.</td>
+<td>The light stemmer produced no corrected modular signal (all q ≥ .23). The contributor attributes a large Book of Names root-pair statistic to recurring prayer formulas. An approximate consonant skeleton can represent several roots. Recheck with independent morphological readings and a null that preserves refrains.</td>
+</tr>
+<tr>
+<td>EXP-10</td>
+<td><a href="../pitfalls/">Alternate letter rules near explicit clues</a>. Contributor-reported; full analysis unavailable.</td>
+<td>A reported Arabic Bayán q of .0033 for ordinal scoring fell to .124 under non-overlapping windows and circular shifts. None of 25 comparisons passed the 10% screen. A reader can still recover a particular number where the author explicitly directs them to one. The reported window test asks about a general local switch in scoring.</td>
+</tr>
+<tr>
+<td>EXP-11</td>
+<td><a href="../quotation-review/">Changed words in Qur’ánic echoes</a>. Four cited passages located; search-wide results contributor-reported.</td>
+<td>Word differences can be located in two Aqdas passages and two Qayyúmu’l-Asmáʾ passages. The contributor reports 35 orthographic cases among 37 near-matches in the Báb’s work and no abjad bias (reported p ≥ .23). Qur’án 35:43 also contains the ending تحويلا associated in the handoff with a change to 48:23. Choosing a different parallel changes which word a cipher would extract.</td>
+</tr>
+<tr>
+<td>EXP-12</td>
+<td><a href="../pitfalls/">Doubled consonants and two-letter endings</a>. Contributor-reported; full analysis unavailable.</td>
+<td>The handoff reports all p ≥ .40 for modular tests with doubled shadda. Entropy of two written ending letters ranged from 1.40 bits in the Arabic Bayán sample to 4.36 in the Qur’án comparison. The compared units and marking density differ. Two written letters do not on their own specify pronounced rhyme or an additional message.</td>
+</tr>
+<tr>
+<td>EXP-13</td>
+<td><a href="../pitfalls/">Symbolic vocabulary across English translations</a>. Secondary comparison; contributor-reported.</td>
+<td>Reported symbolic vs ordinary-noun correlations were .80 vs .83 in the Arabic Hidden Words and .55 vs .33 in the Aqdas. Reported p-values for the differences were .53 and .11. The estimates share texts and referents. A matched, passage-level analysis of dependent correlations would address the comparison more directly. This tests a translation property.</td>
+</tr>
+</tbody></table></div>
+<h2>What can move the inquiry forward</h2>
+<p>Two leads have source material that another reader can examine immediately. For the Báb’s disconnected letters, the <a href="../headers-review/">recount of all 111 chapters</a> separates repeated headings from distinct strings. For changed words, the <a href="../quotation-review/">four source comparisons</a> show how an ambiguous choice of Qur’ánic parallel changes the prospective output.</p>
+<p>The handoff’s seven proposals include one test already registered as <a href="https://github.com/empyrien/wordofgod/issues/1">GitHub issue 1</a>. The other proposals vary in how directly they could recover language. The <a href="../frontiers/">research frontiers</a> give their evidence and status, and the <a href="../pitfalls/">contributor checks</a> explain traps that produced apparent signals in earlier work. A later contribution of the executed Phase 4 notebook, code, source locators and input hashes would let readers reproduce the reported searches.</p>
+<p>The handoff describes a 96-paragraph division of the complete <em>Súriy-i-Haykal</em> in a legacy document. The project’s <a href="../aqdas/followup/">fixed 101-paragraph test</a> uses the opening portion of the online Arabic edition before its addresses to rulers. The two counts describe different source units. A collation would be needed to map them.</p>
+</main>
+<footer><a href="../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

@@ -7,7 +7,7 @@
   <base href="/wordofgod/">
   <link rel="canonical" href="https://www.empyrien.com/wordofgod/">
   <title>Word of God · Testing for codes in the Arabic and Persian Bahá’í Writings</title>
-  <meta name="description" content="A reproducible investigation of possible numerical and geometric codes in the original Arabic and Persian writings of the Báb and Bahá’u’lláh, with tests, prior evidence and open questions.">
+  <meta name="description" content="Could a key in the Báb’s writings unlock additional guidance in Bahá’u’lláh’s original Arabic or Persian words? Read the experiments, recovered letter streams and open tests.">
   <link rel="alternate" type="application/json" href="records/index.json" title="Research records">
   <link rel="preload" href="assets/InstrumentSerif-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="site.css">
@@ -21,14 +21,24 @@
   <main id="main">
     <section class="register wrap" id="results" aria-labelledby="hero-title">
       <div class="register-heading">
-        <div><h1 id="hero-title">What we’ve tried</h1><p>Is there a code in the original Arabic and Persian writings of the Báb and Bahá’u’lláh? The tests here chiefly cover Arabic texts and manuscript geometry.</p></div>
-        <div class="register-links"><a href="report/">Full report</a><a href="test-register.json">Register <span class="format">JSON</span></a></div>
+        <div><h1 id="hero-title">What we’ve tried</h1><p><strong>Could the Báb’s writings hold a key to a message in Bahá’u’lláh’s writings?</strong> The project’s founding hypothesis is that guidance which could not be divulged at the time may be recoverable as connected Arabic or Persian text. We test proposed keys by publishing the letters they produce. No additional passage of guidance has yet been established. <a href="research/decipherment/">What would count as a decipherment?</a></p></div>
+        <div class="register-links"><a href="report/">Full report</a><a href="research/handoff-review/">Contributor findings</a><a href="test-register.json">Register <span class="format">JSON</span></a></div>
       </div>
       <!-- research-register:start -->
 <div class="result-table-wrap"><table class="result-table" role="table">
 <caption class="sr-only">Original-language and manuscript tests</caption>
 <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">What was tried</th><th scope="col" role="columnheader">Result</th><th scope="col" role="columnheader">Statistically significant?</th><th scope="col" role="columnheader">Previously known?</th></tr></thead>
 <tbody role="rowgroup">
+<tr role="row"><th scope="row" role="rowheader"><a href="research/plaintext/README/">Does the Báb’s Qayyúm key unlock the Arabic Hidden Words?</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">No sentence recovered</strong><span>We decoded all 71 final letters using the Báb’s four-letter title word as a repeating key. The result scored below all 39 ordinary Arabic prose samples.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>No after three tests</strong><span>Raw p = .0436 for the keyed reading. Holm-adjusted p = .1308.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Proposed here</strong><span>Earlier notebook work inspected the plain endings. The title word is documented. The cipher rule is experimental.</span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/plaintext/haykal-result/">Does the same key work in the Súriy-i-Haykal?</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">Both predictions failed</strong><span>The fixed Qayyúm key scored below the comparison key Yúsuf and below all 39 readable Arabic reference passages.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>No</strong><span>Raw p = .9825 against shuffled endings and .8919 for the advantage over Yúsuf. Both adjusted p-values were 1.000.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Follow-up in this study</strong><span>Both keys, the passage and both comparisons were recorded before extracting these letters. <a href="research/plaintext/haykal-protocol/">Fixed protocol</a></span></td>
+</tr>
 <tr role="row"><th scope="row" role="rowheader"><a href="research/persian-bayan-vi-7/">The dowry numbers in the Persian Bayán, VI.7</a></th>
 <td role="cell" data-label="Result"><strong class="outcome">Both values recovered</strong><span>Váḥid (واحد) gives 19. For للّه, the two written lāms give a total of 65 with the final hāʾ. Expanding the doubled lām gives 95.</span></td>
 <td role="cell" data-label="Statistically significant?"><strong>Not applicable</strong><span>The Báb supplies both numbers in the Persian passage.</span></td>
@@ -56,11 +66,16 @@
 </tr>
 </tbody></table></div>
 <p class="register-key">A statistical result uses the threshold stated for that test (usually .05). A manuscript count or an explicit calculation can be checked directly. “Prior status unverified” means the archive has yet to establish who first reported the result.</p>
-<details class="more-results"><summary>More tests in the original Writings (9)</summary>
+<details class="more-results"><summary>More tests in the original Writings (10)</summary>
 <div class="result-table-wrap"><table class="result-table" role="table">
 <caption class="sr-only">More tests in the original Writings</caption>
 <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">What was tried</th><th scope="col" role="columnheader">Result</th><th scope="col" role="columnheader">Statistically significant?</th><th scope="col" role="columnheader">Previously known?</th></tr></thead>
 <tbody role="rowgroup">
+<tr role="row"><th scope="row" role="rowheader"><a href="research/headers-review/">The Báb’s chapter openings divisible by 171</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">Arithmetic confirmed in one witness</strong><span>Six manuscript occurrences reduce to three distinct letter strings. All begin with alif–lām–mīm.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>No with the prefix held fixed</strong><span>Exact p = .05213 for 3 of 25 distinct prefix-plus-suffix strings. Modulus chosen during exploration.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Yes · earlier notebook</strong><span>EXP-05 reported this lead. The six readings were checked in the INBA 3 scan.</span></td>
+</tr>
 <tr role="row"><th scope="row" role="rowheader"><a href="research/geometry/circle/README/">The fifth ring of the Báb’s circle</a></th>
 <td role="cell" data-label="Result"><strong class="outcome">Partial reading</strong><span>Three alifs and four lāms fall in the expected places in the 19-letter invocation. Some dots are faint.</span></td>
 <td role="cell" data-label="Statistically significant?"><strong>Not applicable</strong><span>The reader knew the expected formula. An independent blind reading is open.</span></td>
@@ -141,7 +156,40 @@
 </tr>
 </tbody></table></div>
 </details>
-<details class="more-results"><summary>Secondary comparisons with English translations (5)</summary>
+<details class="more-results"><summary>Additional searches from the contributor (5)</summary>
+<p class="register-key">The handoff describes 13 experiment families. These entries distinguish source checks from later analyses for which the executed notebook and full inputs were unavailable.</p>
+<div class="result-table-wrap"><table class="result-table" role="table">
+<caption class="sr-only">Additional searches from the contributor</caption>
+<thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">What was tried</th><th scope="col" role="columnheader">Result</th><th scope="col" role="columnheader">Statistically significant?</th><th scope="col" role="columnheader">Previously known?</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th scope="row" role="rowheader"><a href="research/handoff-review/">Do letter dots, alternate alphabets or date-like sums reveal a pattern?</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">No corrected positives reported</strong><span>The handoff reports 0/48 modular comparisons and 0/35 distinct-phrase comparisons clearing its screen.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>No, as reported</strong><span>Minimum phrase q = .337. The screen used a 10% false-discovery threshold.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Contributor report · EXP-08</strong><span>The later code and output tables were absent from the handoff.</span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/handoff-review/">Letter values of approximate Arabic roots</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">No modular excess reported</strong><span>A simple stemmer was used to estimate roots. Some large word-pair counts occurred in repeated prayers.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>No, as reported</strong><span>All modular q-values were at least .23.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Contributor report · EXP-09</strong><span>The root assignments and remaining differences await independent verification.</span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/handoff-review/">A change of cipher near a word meaning “number” or “letter”</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">Initial signal weakened</strong><span>The handoff reports 0/25 comparisons passed once cue windows were separated and compared with shifted positions.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>No after the control, as reported</strong><span>One adjusted q changed from .0033 to .124.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Contributor report · EXP-10</strong><span>These tests count quantities in windows. They do not recover a sequence of words.</span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/quotation-review/">Changed words in Qur’ánic echoes</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">Four passages located</strong><span>Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>No bias reported</strong><span>The four textual comparisons are descriptive. Aggregate p ≥ .23 comes from the handoff.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Yes · four proposed parallels</strong><span>EXP-11 supplied the examples. The four passages and the alternative parallel were checked here.</span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/handoff-review/">Doubled letters and the last two letters of a passage</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">Written endings vary</strong><span>The contributor reports different ending-letter distributions across the Arabic Bayán, Aqdas and Qur’án and no modular result for doubled letters.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>No for divisibility, as reported</strong><span>Reported p ≥ .40. Written ending entropy is descriptive.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Contributor report · EXP-12</strong><span>Edition-specific diacritics and different passage units limit comparisons.</span></td>
+</tr>
+</tbody></table></div>
+</details>
+<details class="more-results"><summary>Secondary comparisons with English translations (6)</summary>
 <p class="register-key">These checks ask what a translation preserves. Their results do not measure the evidence for a code in an original text.</p>
 <div class="result-table-wrap"><table class="result-table" role="table">
 <caption class="sr-only">Secondary comparisons with English translations</caption>
@@ -172,6 +220,11 @@
 <td role="cell" data-label="Statistically significant?"><strong>Not applicable</strong><span>Direct check of the 71 aligned numbered passages.</span></td>
 <td role="cell" data-label="Previously known?"><strong>Prior status unverified</strong><span>Counted here using the published editions.</span></td>
 </tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/handoff-review/">Symbolic words compared with ordinary nouns in translation</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">No clear advantage reported</strong><span>In the Hidden Words the correlations were .80 for symbolic vocabulary and .83 for ordinary nouns. In the Aqdas they were .55 and .33.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>No, as reported</strong><span>Reported p = .53 and .11. The correlations share source material.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Contributor report · EXP-13</strong><span>The full comparison has not been independently reproduced.</span></td>
+</tr>
 </tbody></table></div>
 </details>
       <!-- research-register:end -->
@@ -179,8 +232,10 @@
 
     <section class="open-tests" id="open-tests" aria-labelledby="participate-title"><div class="wrap">
       <div class="open-heading"><h2 id="participate-title">What we haven’t tried</h2><a href="contribute/">Contribute a test or correction</a></div>
-      <p class="open-intro">These four checks are still open in this archive.</p>
+      <p class="open-intro">The first two proposals could recover continuous language. The other four check the readings and manuscript features on which a decipherment might depend. <a href="research/frontiers/">Seven directions from a contributing researcher</a></p>
       <div class="open-grid">
+        <article><h3>Can the Báb supply a reading instruction?</h3><p>Locate a passage that actually specifies a sequence or turn. Record the key, the starting point and a passage by Bahá’u’lláh before applying it. Publish the entire output for two Arabic or Persian readers to interpret independently.</p><a href="research/ring-passage/">The Báb’s ring image and its context</a></article>
+        <article><h3>Do changed words form a second passage?</h3><p>Qur’ánic echoes sometimes change a word. In a fresh passage, take every qualifying substitution in its written order. Can independent readers segment the resulting words and agree on the action they describe?</p><a href="research/frontiers/">Read the proposed word-extraction test</a></article>
         <article><h3>Can an Arabic letter clue predict a Persian number?</h3><p>Decode a prescription in the Báb’s Arabic <i>Bayán</i> and record the quantity, unit and action before a second reader opens the corresponding passage in his Persian <i>Bayán</i>. The known 202-year example is set aside.</p><a href="research/proposed-original-reading/">Read the proposed test</a></article>
         <article><h3>A third pentacle</h3><p>Record which of six names belongs in each chamber before viewing another independently catalogued pentacle. Have two readers transcribe the names separately, marking omissions and disagreements.</p><a href="https://github.com/empyrien/wordofgod/issues/1">Join the six-chamber test on GitHub</a></article>
         <article><h3>The fifth ring, read blind</h3><p>Crop only the fifth ring of Cambridge B.6, isolating its 19 sectors. Shuffle the crops and have two Arabic readers transcribe them independently without the expected invocation. Restore the order and score every letter, including uncertain readings.</p><a href="https://bahai-library.com/pdf/m/maceoin_rituals_babism_bahaism_ch-2_larger.pdf#page=18">View the circular manuscript</a></article>
