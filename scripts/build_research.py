@@ -1,0 +1,232 @@
+"""Build the public research files. Run with Python 3.9+ and Node.js 20+."""
+
+import csv
+from hashlib import sha256
+import html
+from html.parser import HTMLParser
+import io
+import json
+from pathlib import Path
+import posixpath
+import re
+import subprocess
+from urllib.parse import unquote, urlsplit
+import zipfile
+
+ROOT = Path(__file__).resolve().parents[1]
+SOURCE = ROOT / "research"
+PUBLIC = ROOT / "public" / "wordofgod"
+SCRIPTS = ROOT / "scripts"
+REPO = "https://github.com/empyrien/wordofgod"
+
+# Review each addition. No directory-wide copy from working files, and no original
+# editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
+MANIFEST = """
+README.md Findings.md Reproduce.md measurements.json
+aqdas/followup.md aqdas/original.py aqdas/paragraph_totals.csv aqdas/protocol.md aqdas/results.json aqdas/transfer.py aqdas/transfer_results.json
+audit/aqdas_control.py audit/audit.md
+bab/README.md bab/passages.csv bab/test_bab.py
+geometry/circle-and-grid.png geometry/circle/README.md geometry/circle/measure_circle.py geometry/circle/measure_grid.py geometry/circle/sectors.csv
+geometry/english_trace.json geometry/english_trace.py geometry/grids.json geometry/grids.py geometry/illustrate.py geometry/manuscript/README.md
+geometry/manuscript/chamber_marks.csv geometry/manuscript/chambers.svg geometry/manuscript/check_star.py geometry/protocol.md
+invocations/openings.csv invocations/recount.py invocations/results.json
+paired/README.md paired/hidden_words.py paired/metrics.csv paired/results.json
+""".split()
+
+DATASETS = {
+    "measurements.json": ("Worked readings and manuscript observations", "Findings.md"),
+    "aqdas/paragraph_totals.csv": ("Word counts, letter counts and abjad per Aqdas paragraph", "aqdas/protocol.md"),
+    "aqdas/results.json": ("Aqdas rotation tests and alternate spellings", "aqdas/protocol.md"),
+    "aqdas/transfer_results.json": ("Independent work tested with the follow-up rule", "aqdas/followup.md"),
+    "bab/passages.csv": ("Aligned paragraph measurements from the Báb’s commentary on Joseph", "bab/README.md"),
+    "geometry/circle/sectors.csv": ("Measured angles and predicted letter positions in the circle", "geometry/circle/README.md"),
+    "geometry/manuscript/chamber_marks.csv": ("Nineteen annotated chamber positions in the Star Tablet", "geometry/manuscript/README.md"),
+    "geometry/grids.json": ("All eighteen grid tests and seven Arabic word traces", "geometry/protocol.md"),
+    "geometry/english_trace.json": ("Seven same-cell English traces and source anchors", "Findings.md"),
+    "invocations/openings.csv": ("Four-word openings and their letter counts", "aqdas/protocol.md"),
+    "invocations/results.json": ("Invocation lengths and sensitivity to counting hamza", "aqdas/protocol.md"),
+    "paired/metrics.csv": ("Original and English measurements of 71 Arabic Hidden Words", "paired/README.md"),
+    "paired/results.json": ("Hidden Words correlations, residue tests and forms of address", "paired/README.md"),
+}
+
+BANNED = re.compile(r"/(?:Users|private/(?:tmp|var)|mnt/data|home/[^/\s]+|var/folders)/|file://|"
+                    r"gh[pousr]_[A-Za-z0-9]{20,}|sk-(?:proj-)?[A-Za-z0-9_-]{24,}|"
+                    r"-----BEGIN [A-Z ]*PRIVATE KEY|C-[a-f0-9]{12,}|codex://|plugin://|sandbox:/", re.I)
+
+
+def load_reviewed_files():
+    found = {}
+    for name in MANIFEST:
+        path = SOURCE / name
+        if path.is_symlink() or not path.is_file() or not path.resolve().is_relative_to(SOURCE.resolve()):
+            raise ValueError(f"Missing or unexpected file: {name}")
+        data = path.read_bytes()
+        if path.suffix == ".png":
+            if name != "geometry/circle-and-grid.png" or not data.startswith(b"\x89PNG\r\n\x1a\n"):
+                raise ValueError("Unexpected binary asset")
+        else:
+            content = data.decode("utf-8")
+            if BANNED.search(content):
+                raise ValueError(f"Private path, identifier or secret-like value in {name}")
+            if path.suffix == ".svg" and re.search(r"<(?:image|script|foreignObject)\b|\bon\w+=|href=", content, re.I):
+                raise ValueError("The schematic contains an embedded resource or executable content")
+        found[name] = data
+    if len(found) != len(MANIFEST):
+        raise ValueError("Duplicate manifest path")
+    if {name for name in found if name.endswith((".csv", ".json"))} != DATASETS.keys():
+        raise ValueError("Datasets and review manifest disagree")
+    return found
+
+
+def write(name, data):
+    path = PUBLIC / name
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if isinstance(data, str):
+        data = data.encode("utf-8")
+    path.write_bytes(data)
+
+
+def json_bytes(payload):
+    return (json.dumps(payload, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+
+
+def build_archive(files):
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w") as archive:
+        for name, data in sorted(files.items()):
+            member = zipfile.ZipInfo("research/" + name, (1980, 1, 1, 0, 0, 0))
+            member.compress_type = zipfile.ZIP_DEFLATED
+            member.external_attr = 0o100644 << 16
+            archive.writestr(member, data)
+    buf.seek(0)
+    with zipfile.ZipFile(buf) as archive:
+        if archive.testzip() or set(archive.namelist()) != {"research/" + n for n in files}:
+            raise ValueError("Archive membership or integrity check failed")
+        for name, data in files.items():
+            if archive.read("research/" + name) != data:
+                raise ValueError(f"Archive content mismatch: {name}")
+    return buf.getvalue()
+
+
+def html_target(source):
+    return "report/index.html" if source == "Findings.md" else "research/" + source[:-3] + ".html"
+
+
+def relative(target, source):
+    return posixpath.relpath(target, posixpath.dirname(source))
+
+
+def build_records(files, archive):
+    datasets = []
+    for name, (label, method) in DATASETS.items():
+        data = files[name]
+        item = dict(title=label, path=name, format=name.split(".")[-1], url="../research/" + name,
+                    sha256=sha256(data).hexdigest(), bytes=len(data),
+                    methodology=relative(html_target(method), "records/index.json"))
+        if item["format"] == "csv":
+            reader = csv.DictReader(io.StringIO(data.decode("utf-8")))
+            item["columns"] = reader.fieldnames
+            item["row_count"] = sum(1 for row in reader)
+        else:
+            json.loads(data)
+        datasets.append(item)
+    sources = set()
+    for name, data in files.items():
+        if name.endswith(".md"):
+            sources.update(re.findall(r"\]\((https://[^\s)]+)\)", data.decode()))
+    return dict(schema_version=1, title="Numbers and shapes in the Bahá’í Writings",
+                report="../report/index.html", repository=REPO,
+                archive={"url":"../research.zip","sha256":sha256(archive).hexdigest(),"bytes":len(archive)},
+                usage="Resolve relative URLs against this index. Public locators in data tables refer to the cited editions.",
+                datasets=datasets, sources=sorted(sources - {REPO}))
+
+
+def render(files):
+    pages = [dict(source=n, target=html_target(n), text=d.decode()) for n, d in files.items() if n.endswith(".md")]
+    process = subprocess.run(["node", str(SCRIPTS/"render_research.mjs")], input=json_bytes(dict(pages=pages, files=list(files))),
+                             stdout=subprocess.PIPE, check=True)
+    bodies = json.loads(process.stdout)
+    if len(bodies) != len(pages):
+        raise ValueError("Incomplete rendered report set")
+    for page, body in zip(pages, bodies):
+        target = page["target"]
+        title = html.escape(page["text"].splitlines()[0].removeprefix("# "))
+        link = lambda item: relative(item, target)
+        nav = [("index.html", "Study home"), ("report/index.html", "Full report"),
+               ("records/index.json", "Data index"), ("research.zip", "Download research")]
+        navigation = "".join(f'<a href="{link(dest)}">{label}</a>' for dest, label in nav)
+        body = body.replace("<table>", '<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>')
+        body = body.replace("</table>", "</table></div>")
+        output = f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title><link rel="stylesheet" href="{link("report/report.css")}"></head>
+<body><header><nav aria-label="Study navigation">{navigation}</nav></header><main>{body}</main>
+<footer><a href="{link("research/Reproduce.html")}">Reproduction instructions</a> · <a href="{REPO}">Source repository</a></footer></body></html>
+'''
+        write(target, output)
+    return [page["target"] for page in pages]
+
+
+class LocalLinks(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.urls = []
+
+    def handle_starttag(self, tag, attrs):
+        valid = {"html","head","meta","title","link","body","header","nav","a","main","h1","h2",
+                 "h3","h4","h5","h6","p","div","img","table","thead","tbody","tr","th","td",
+                 "footer","ul","ol","li","em","strong","code","pre","br","blockquote","hr","del"}
+        if tag not in valid:
+            raise ValueError(f"Unexpected HTML tag {tag}")
+        for key, value in attrs:
+            if key.startswith("on") or key in {"srcdoc", "style"}:
+                raise ValueError(f"Unsafe HTML attribute: {key}")
+            if key in ("href", "src"):
+                self.urls.append(value)
+
+
+def verify_local(url, src):
+    parsed = urlsplit(url)
+    if parsed.scheme == "https" and parsed.hostname:
+        return
+    if parsed.scheme or parsed.netloc or not parsed.path or parsed.path.startswith("/"):
+        raise ValueError(f"Unexpected URL {src}: {url}")
+    target = ((PUBLIC / src).parent / unquote(parsed.path)).resolve()
+    # The landing page is supplied separately by the site, outside this build.
+    if target == (PUBLIC / "index.html").resolve():
+        return
+    if not target.is_relative_to(PUBLIC.resolve()) or not target.is_file():
+        raise ValueError(f"Broken local link {src}: {url}")
+
+
+def main():
+    files = load_reviewed_files()
+    archive = build_archive(files)
+    for name, data in files.items():
+        write("research/" + name, data)
+    write("assets/circle-and-grid.png", files["geometry/circle-and-grid.png"])
+    write("report/report.css", (SCRIPTS / "report.css").read_bytes())
+    write("research.zip", archive)
+    records = build_records(files, archive)
+    write("records/index.json", json_bytes(records))
+    pages = render(files)
+    expected = {*("research/" + name for name in files), *pages, "report/report.css", "records/index.json"}
+    actual = {p.relative_to(PUBLIC).as_posix() for directory in ("records", "research", "report")
+              for p in (PUBLIC/directory).rglob("*") if p.is_file()}
+    if expected != actual:
+        raise ValueError(f"Unexpected research publication files: {sorted(expected ^ actual)}")
+    for page in pages:
+        scanner = LocalLinks()
+        scanner.feed((PUBLIC/page).read_text())
+        for url in scanner.urls:
+            verify_local(url, page)
+    for item in records["datasets"]:
+        for field in ("url", "methodology"):
+            verify_local(item[field], "records/index.json")
+    verify_local(records["report"], "records/index.json")
+    verify_local(records["archive"]["url"], "records/index.json")
+    print(f"Verified {len(pages)} HTML reports, {len(records['datasets'])} records and {len(files)} archive members.")
+
+
+if __name__ == "__main__":
+    main()

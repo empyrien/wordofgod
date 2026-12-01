@@ -1,0 +1,25 @@
+name: Propose a hypothesis
+description: Record a reading rule and a prediction that can be checked.
+title: "[Hypothesis] "
+body:
+  - type: textarea
+    id: source
+    attributes:
+      label: What passage or object are you studying?
+      description: Give the author, original language, edition, and a stable paragraph, page, or shelfmark link.
+    validations:
+      required: true
+  - type: textarea
+    id: prediction
+    attributes:
+      label: What does your rule predict?
+      description: Specify the letters, spelling, geometry, starting point, and direction as applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: comparison
+    attributes:
+      label: How could another reader test this?
+      description: Identify the comparison, a possible failed prediction, and which outcomes you have already seen.
+    validations:
+      required: true

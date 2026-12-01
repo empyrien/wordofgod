@@ -1,0 +1,27 @@
+:root { color-scheme: light; --paper: #fcfaf5; --ink: #292822; --muted: #625f53; --accent: #20554e; --line: #d8d4c7; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); font: 1.08rem/1.68 Georgia, 'Times New Roman', serif; }
+header,main,footer { width: min(100% - 3rem, 56rem); margin-inline: auto; }
+header { border-bottom: 1px solid var(--line); }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem 1.65rem; padding: 1.1rem 0; }
+nav,footer { font: .92rem/1.55 system-ui,sans-serif; }
+main { padding-block: 1.7rem 3rem; }
+h1,h2,h3 { line-height: 1.15; font-weight: 500; color: #243731; }
+h1 { font-size: clamp(2.5rem, 5.4vw, 4.3rem); letter-spacing: -.045em; max-width: 22ch; margin: 1rem 0 2rem; }
+h2 { font-size: clamp(1.8rem, 3.5vw, 2.45rem); letter-spacing: -.025em; margin: 2.8rem 0 1rem; }
+h3 { font-size: 1.42rem; margin: 2rem 0 .8rem; }
+strong { color: #263c36; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: .17em; overflow-wrap: anywhere; }
+a:focus-visible, .table-scroll:focus-visible { outline: 3px solid #aa692a; outline-offset: 3px; }
+p,li { overflow-wrap: break-word; }
+img { max-width: 100%; height: auto; display: block; margin: 1.3rem auto; }
+pre { padding: 1rem; overflow-x: auto; background: #f0eee6; border-left: 3px solid #608b7a; }
+code { font: .89em/1.48 ui-monospace, monospace; overflow-wrap: anywhere; }
+pre code { overflow-wrap: normal; }
+.table-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font: .94rem/1.45 system-ui,sans-serif; }
+th,td { text-align: start; padding: .65rem .75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--accent); font-weight: 650; border-bottom: 2px solid #9aa99d; }
+footer { padding: 1.2rem 0 2.5rem; color: var(--muted); border-top: 1px solid var(--line); }
+@media(max-width: 480px) { header,main,footer { width: calc(100% - 2rem); } nav { gap: .4rem 1rem; } }
+@media print { nav,footer { display:none; } body { background:white; color:black; } main { width:100%; } pre { white-space:pre-wrap; } table { font-size: .75rem; } }

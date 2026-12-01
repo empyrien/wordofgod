@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "title": "Numbers and shapes in the Bahá’í Writings",
+  "report": "../report/index.html",
+  "repository": "https://github.com/empyrien/wordofgod",
+  "archive": {
+    "url": "../research.zip",
+    "sha256": "bdf9907f2f3bf70595d935c060c06cd9f9a288f9fc0a7896dfbf746a8c73c9fc",
+    "bytes": 155502
+  },
+  "usage": "Resolve relative URLs against this index. Public locators in data tables refer to the cited editions.",
+  "datasets": [
+    {
+      "title": "Worked readings and manuscript observations",
+      "path": "measurements.json",
+      "format": "json",
+      "url": "../research/measurements.json",
+      "sha256": "f722706b356f3488b579fcaa5e9ded2e56702b80992884e0aba578c7793ed858",
+      "bytes": 3888,
+      "methodology": "../report/index.html"
+    },
+    {
+      "title": "Word counts, letter counts and abjad per Aqdas paragraph",
+      "path": "aqdas/paragraph_totals.csv",
+      "format": "csv",
+      "url": "../research/aqdas/paragraph_totals.csv",
+      "sha256": "955968773e273f30458728a3cfec0aa25336b3fa4d291fd5ceef11574bfa99e0",
+      "bytes": 4063,
+      "methodology": "../research/aqdas/protocol.html",
+      "columns": [
+        "paragraph",
+        "words",
+        "written_letters",
+        "abjad",
+        "free_hamzas",
+        "ta_marbuta"
+      ],
+      "row_count": 190
+    },
+    {
+      "title": "Aqdas rotation tests and alternate spellings",
+      "path": "aqdas/results.json",
+      "format": "json",
+      "url": "../research/aqdas/results.json",
+      "sha256": "759381e62340d9571e04b13f79f8273068d5f86d6c33df8c7b8f9a97a3e93f20",
+      "bytes": 1828,
+      "methodology": "../research/aqdas/protocol.html"
+    },
+    {
+      "title": "Independent work tested with the follow-up rule",
+      "path": "aqdas/transfer_results.json",
+      "format": "json",
+      "url": "../research/aqdas/transfer_results.json",
+      "sha256": "92ce8c6a6049af6dc4a8867b4b2e2ba9047c73f2816c360787cecb3b74171398",
+      "bytes": 402,
+      "methodology": "../research/aqdas/followup.html"
+    },
+    {
+      "title": "Aligned paragraph measurements from the Báb’s commentary on Joseph",
+      "path": "bab/passages.csv",
+      "format": "csv",
+      "url": "../research/bab/passages.csv",
+      "sha256": "0f74e89f90897487c61c112248632ede80cfcd5f1b55ce8820b70811f36901fe",
+      "bytes": 7071,
+      "methodology": "../research/bab/README.html",
+      "columns": [
+        "excerpt",
+        "chapter",
+        "paragraph",
+        "arabic_id",
+        "english_id",
+        "arabic_letters",
+        "arabic_sum",
+        "hamzas",
+        "ta_marbuta",
+        "english_sum",
+        "arabic_end",
+        "english_end",
+        "ar_words",
+        "ar_alif_ends"
+      ],
+      "row_count": 117
+    },
+    {
+      "title": "Measured angles and predicted letter positions in the circle",
+      "path": "geometry/circle/sectors.csv",
+      "format": "csv",
+      "url": "../research/geometry/circle/sectors.csv",
+      "sha256": "a234d4a757a9249f6b045d74fc41273328a47e87a89259a05f9e325084adf570",
+      "bytes": 457,
+      "methodology": "../research/geometry/circle/README.html",
+      "columns": [
+        "sector_in_reading_order",
+        "clockwise_start_degrees",
+        "clockwise_width_degrees",
+        "predicted_fifth_ring_form"
+      ],
+      "row_count": 19
+    },
+    {
+      "title": "Nineteen annotated chamber positions in the Star Tablet",
+      "path": "geometry/manuscript/chamber_marks.csv",
+      "format": "csv",
+      "url": "../research/geometry/manuscript/chamber_marks.csv",
+      "sha256": "f80b85d730a006bc6b3c36df4b04e7174234f9674d11155ca77526a4e4384de2",
+      "bytes": 462,
+      "methodology": "../research/geometry/manuscript/README.html",
+      "columns": [
+        "plate_x_px",
+        "plate_y_px",
+        "chamber"
+      ],
+      "row_count": 19
+    },
+    {
+      "title": "All eighteen grid tests and seven Arabic word traces",
+      "path": "geometry/grids.json",
+      "format": "json",
+      "url": "../research/geometry/grids.json",
+      "sha256": "1ce1ea4bb2a28e17b2a780839345c3d1eb46d7b3bae124a3aa522e5d1a6b4107",
+      "bytes": 8114,
+      "methodology": "../research/geometry/protocol.html"
+    },
+    {
+      "title": "Seven same-cell English traces and source anchors",
+      "path": "geometry/english_trace.json",
+      "format": "json",
+      "url": "../research/geometry/english_trace.json",
+      "sha256": "0252c69aebc5790eebd8a3ebaffca59b1f4998c4111cf1d787d7c584bd7b224e",
+      "bytes": 3640,
+      "methodology": "../report/index.html"
+    },
+    {
+      "title": "Four-word openings and their letter counts",
+      "path": "invocations/openings.csv",
+      "format": "csv",
+      "url": "../research/invocations/openings.csv",
+      "sha256": "c377a25ce9e986dca59f1e03f0a2628cc18e844bcfddf45e6ca487f453500edc",
+      "bytes": 17988,
+      "methodology": "../research/aqdas/protocol.html",
+      "columns": [
+        "line",
+        "preceding_page_mark",
+        "canonical",
+        "prefix_letters",
+        "epithet_1_letters",
+        "epithet_2_letters",
+        "equal_final_words",
+        "letters",
+        "free_hamzas"
+      ],
+      "row_count": 264
+    },
+    {
+      "title": "Invocation lengths and sensitivity to counting hamza",
+      "path": "invocations/results.json",
+      "format": "json",
+      "url": "../research/invocations/results.json",
+      "sha256": "5f698e6416102a23f24ebdd691a2aa4c2ea9dd082174a0549b93d2b756545aae",
+      "bytes": 785,
+      "methodology": "../research/aqdas/protocol.html"
+    },
+    {
+      "title": "Original and English measurements of 71 Arabic Hidden Words",
+      "path": "paired/metrics.csv",
+      "format": "csv",
+      "url": "../research/paired/metrics.csv",
+      "sha256": "271521957c50b246e840ae4159e292e1763e808a464b338a83cfbbe74ca7871a",
+      "bytes": 2491,
+      "methodology": "../research/paired/README.html",
+      "columns": [
+        "section",
+        "ar_letters",
+        "en_letters",
+        "ar_sum",
+        "en_sum",
+        "free_hamza",
+        "ta_marbuta",
+        "ar_ya_ibn",
+        "en_o_son_of",
+        "ar_address_group",
+        "en_address_group"
+      ],
+      "row_count": 71
+    },
+    {
+      "title": "Hidden Words correlations, residue tests and forms of address",
+      "path": "paired/results.json",
+      "format": "json",
+      "url": "../research/paired/results.json",
+      "sha256": "b106808289cfb4c71d42cc5a5e8cc4313955879f41dc1f6ffedecdaf3376c0c2",
+      "bytes": 1290,
+      "methodology": "../research/paired/README.html"
+    }
+  ],
+  "sources": [
+    "https://afnanlibrary.org/inba-volume-29/",
+    "https://bahai-library.com/bab_prayer_protection_pentacle",
+    "https://bahai-library.com/momen_star_tablet_bab",
+    "https://bahai-library.com/pdf/a/aqiqi_lawson_bab_haykal.pdf",
+    "https://bahai-library.com/pdf/a/aqiqi_lawson_bab_haykal.pdf#page=16",
+    "https://bahai-library.com/pdf/a/aqiqi_lawson_bab_haykal.pdf#page=17",
+    "https://bahai-library.com/pdf/a/aqiqi_lawson_bab_haykal.pdf#page=2",
+    "https://bahai-library.com/pdf/a/aqiqi_lawson_bab_haykal.pdf#page=4",
+    "https://bahai-library.com/pdf/b/browne_1892_baron_rosen_27_babi_manuscripts.pdf#page=12",
+    "https://bahai-library.com/pdf/m/maceoin_rituals_babism_bahaism_ch-2_larger.pdf#page=18",
+    "https://bahai-library.com/pdf/m/maceoin_rituals_babism_bahaism_ch-2_larger.pdf#page=50",
+    "https://bahai-library.com/pdf/m/maceoin_rituals_babism_bahaism_ch-2_larger.pdf#page=53",
+    "https://commons.wikimedia.org/wiki/File:Bab-Star-Tablet-Haykal.jpg",
+    "https://hurqalya.ucmerced.edu/node/2621/",
+    "https://reference.bahai.org/en/t/c/BP/bp-112.html",
+    "https://searcharchives.bl.uk/catalog/032-003946251",
+    "https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/2",
+    "https://www.bahai.org/fa/library/authoritative-texts/bahaullah/kitab-i-aqdas/6#155557124",
+    "https://www.bahai.org/fa/library/authoritative-texts/bahaullah/summons-lord-hosts/3",
+    "https://www.bahai.org/fa/library/authoritative-texts/the-bab/selections-writings-bab/2#865414004",
+    "https://www.bahai.org/fa/library/authoritative-texts/the-bab/selections-writings-bab/3",
+    "https://www.bahai.org/library/",
+    "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words",
+    "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/2",
+    "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/13",
+    "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/2",
+    "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/5#034890132",
+    "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/5#305550369",
+    "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/5#673024498",
+    "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/9#859838773",
+    "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/10#361945581",
+    "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/2#398198519",
+    "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/3",
+    "https://www.mdpi.com/2077-1444/14/6/762"
+  ]
+}

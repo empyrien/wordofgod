@@ -1,0 +1,50 @@
+# Reproducing the abjad and layout checks
+
+Run the commands from the directory containing this file. The textual experiments use Python 3.9 or newer and the standard library. The scripts write their results beside their source files. The two translation tests can run immediately from the included numerical measurements.
+
+```sh
+python3 paired/hidden_words.py
+python3 bab/test_bab.py
+```
+
+## Rebuild from the archived editions
+
+The following commands obtain the public sources in a separate directory. The Hidden Words script checks the hashes of the Arabic and English XHTML automatically. The grid, paragraph rotation, and transcription results record hashes for the inputs used in this investigation. If a publisher updates its files, check the paragraph identifiers, boundaries and sample sizes against the report. An online reader's page HTML and its downloadable full-book XHTML are different inputs.
+
+```sh
+mkdir -p sources
+curl -fsSL 'https://www.bahai.org/fa/library/authoritative-texts/bahaullah/kitab-i-aqdas/kitab-i-aqdas.xhtml' -o sources/aqdas-ar.xhtml
+curl -fsSL 'https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/kitab-i-aqdas.xhtml' -o sources/aqdas-en.xhtml
+curl -fsSL 'https://www.bahai.org/fa/library/authoritative-texts/the-bab/selections-writings-bab/3' -o sources/qayyum-ar.html
+curl -fsSL 'https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/3' -o sources/qayyum-en.html
+curl -fsSL 'https://www.bahai.org/fa/library/authoritative-texts/bahaullah/summons-lord-hosts/3' -o sources/haykal-core.html
+curl -fsSL 'https://www.datocms-assets.com/74307/1662988693-inba_typed-bwc-029.doc' -o sources/inba-29.doc
+
+python3 paired/hidden_words.py --download
+python3 bab/test_bab.py --rebuild sources/qayyum-ar.html sources/qayyum-en.html
+python3 audit/aqdas_control.py
+python3 aqdas/original.py sources/aqdas-ar.xhtml
+python3 aqdas/transfer.py sources/haykal-core.html
+python3 geometry/grids.py sources/aqdas-ar.xhtml sources/qayyum-ar.html
+python3 geometry/english_trace.py sources/aqdas-en.xhtml sources/qayyum-en.html
+```
+
+The Báb’s *Book of Names* archive file is a legacy Word document. The recount used the UTF-8 export produced by macOS `textutil` and retained the transcription's line divisions. Page marks in the CSV refer to the preceding printed page marker. A match refers to the first four written tokens of a line beginning with the invocation, even when that line continues. This makes the published count reproducible and admits occasional false starts or longer phrases. [Afnan Library’s catalogue record](https://afnanlibrary.org/inba-volume-29/)
+
+```sh
+textutil -convert txt -encoding UTF-8 -stdout sources/inba-29.doc > sources/inba-29.txt
+python3 invocations/recount.py sources/inba-29.txt --doc sources/inba-29.doc
+```
+
+## Inspect the photographs and diagrams
+
+The [circle analysis](geometry/circle/README.md) gives the scan, page number, rendering resolution, thresholds and optional script for unwrapping the rings. It uses Poppler, NumPy and Pillow. The [star analysis](geometry/manuscript/README.md) gives the unannotated and annotated plates, manually identified word coordinates and a script using pypdf and Pillow. These procedures reproduce a geometric measurement and the marked locations. Identification of a handwritten word or sign still calls for inspecting the photograph.
+
+With Pillow installed, the side-by-side schematic can be regenerated with `python3 geometry/illustrate.py sources/aqdas-ar.xhtml`. On systems other than macOS, use its `--latin-font` and `--arabic-font` options to supply locally installed TrueType fonts.
+
+## Scope of the statistical comparisons
+
+* The translation tests shuffle whole English passages within bands defined by Arabic length. This retains the vocabulary and observed residue frequencies of the editions. They ask whether the correct translation pairing performs better than comparable alternatives.
+* The Arabic paragraph tests apply every circular whole-word shift to the chosen sequence of paragraph lengths. They preserve the sequence of words, including contiguous phrases, up to one wrap. Their reference distribution describes other placements of those same boundaries.
+* The square-grid tests choose among actual word starts in each passage. They keep a continuous sequence of real letters even in the comparison grids. The three endpoints, three sizes and two sources form one family of 18 tests. The three target words contribute to one pooled endpoint. The seven English traces were read only after the Arabic hits fixed their coordinates.
+* A p-value here is the upper-tail fraction under the specific comparison. It is not a probability that the author intended a code. The manuscript instructions, explanations in the writings and observed text features are independent kinds of evidence.

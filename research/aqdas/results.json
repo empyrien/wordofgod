@@ -1,0 +1,82 @@
+{
+  "source": "https://www.bahai.org/fa/library/authoritative-texts/bahaullah/kitab-i-aqdas/kitab-i-aqdas.xhtml",
+  "file_sha256": "5ce725c72ffa07947c725cdea956a178917e158bfd3d803bd1f667b353b8c80d",
+  "paragraphs": 190,
+  "words": 10307,
+  "tests": [
+    {
+      "convention": "primary",
+      "modulus": 9,
+      "observed": 18,
+      "rotations": 10307,
+      "null_mean": 21.069370330843118,
+      "null_central_95": [
+        13,
+        30
+      ],
+      "p_upper": 0.7932473076549917,
+      "p_holm": 0.8237120403609197
+    },
+    {
+      "convention": "primary",
+      "modulus": 19,
+      "observed": 11,
+      "rotations": 10307,
+      "null_mean": 9.972833996313184,
+      "null_central_95": [
+        4,
+        16
+      ],
+      "p_upper": 0.41185602018045986,
+      "p_holm": 0.8237120403609197
+    },
+    {
+      "convention": "no free hamza",
+      "modulus": 9,
+      "observed": 22,
+      "rotations": 10307,
+      "null_mean": 21.05336179295624,
+      "null_central_95": [
+        13,
+        30
+      ],
+      "p_upper": 0.4475599107402736
+    },
+    {
+      "convention": "no free hamza",
+      "modulus": 19,
+      "observed": 17,
+      "rotations": 10307,
+      "null_mean": 10.075870767439604,
+      "null_central_95": [
+        4,
+        16
+      ],
+      "p_upper": 0.024255360434656058
+    },
+    {
+      "convention": "ta marbuta 400",
+      "modulus": 9,
+      "observed": 19,
+      "rotations": 10307,
+      "null_mean": 21.29193751819152,
+      "null_central_95": [
+        13,
+        30
+      ],
+      "p_upper": 0.7337731638692151
+    },
+    {
+      "convention": "ta marbuta 400",
+      "modulus": 19,
+      "observed": 10,
+      "rotations": 10307,
+      "null_mean": 9.94004074900553,
+      "null_central_95": [
+        4,
+        16
+      ],
+      "p_upper": 0.5384690016493645
+    }
+  ]
+}

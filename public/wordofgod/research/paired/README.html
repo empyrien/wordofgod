@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What survives translation in the Arabic Hidden Words?</title><link rel="stylesheet" href="../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../index.html">Study home</a><a href="../../report/index.html">Full report</a><a href="../../records/index.json">Data index</a><a href="../../research.zip">Download research</a></nav></header><main><h1>What survives translation in the Arabic Hidden Words?</h1>
+<p>This comparison uses the Arabic part of Bahá’u’lláh’s <em>Hidden Words</em>, numbered 1–71, and the corresponding English translation by Shoghi Effendi. Both texts are editions of the Bahá’í Reference Library. The original is available through the Library’s Persian-language interface. The parser uses the Arabic part heading and the published passage numbers, checks for missing sections and requires a salutation and a body for every section. It excludes introductory matter and the Persian part. <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/2">Arabic text</a> · <a href="https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/2">English translation</a> · <a href="https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words">Publication details</a></p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Measure</th>
+<th align="right">Result for actual translations</th>
+<th align="right">Mean after shuffled pairing</th>
+<th align="right">Central 95% of shuffled values</th>
+<th align="right">Holm-adjusted p</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Correlation of mean letter value</td>
+<td align="right">−0.043</td>
+<td align="right">−0.007</td>
+<td align="right">−0.235 to 0.222</td>
+<td align="right">0.619</td>
+</tr>
+<tr>
+<td>Passages with matching remainders modulo 19</td>
+<td align="right">5 of 71</td>
+<td align="right">2.63 of 71</td>
+<td align="right">0 to 6</td>
+<td align="right">0.230</td>
+</tr>
+</tbody></table></div>
+<p>The two numerical hypotheses were fixed before scoring. Both predicted an increase with correct pairing. Whole English passages were shuffled among sections of similar Arabic letter length. Seven bands, ordered by Arabic letter count and then section number, contained 10, 10, 10, 10, 10, 10, and 11 passages. The analysis used 49,999 Monte Carlo permutations with seed 191871, included the observed pairing in the p-value calculation, and applied Holm correction across these two tests. The reference intervals in the table describe shuffled pairings. The statistics use Pearson correlation. Other measures below are descriptive.</p>
+<p>Section lengths are closely related across languages (<em>r</em> = 0.948). The raw letter-value sums also correlate (<em>r</em> = 0.902). Dividing each sum by its own letter count reveals little association. Exact remainder matches depend on how letters are counted. Giving free hamza a value of zero reduced the five matches to two. Giving tāʾ marbūṭa a value of 400, with all other rules held fixed, also produced two.</p>
+<p>The translated salutations preserve a recoverable pattern. The literal singular opening <em>yā ibn</em> coincides with “O Son of” in all 68 cases, and both are absent from the remaining three. All 574 pairs of sections with identical normalized Arabic salutations have identical normalized English salutations. The English merges two different Arabic formulas in 116 further pairs. For example, Arabic sections 3 and 7 use <em>yā ibn al-insān</em> and <em>yā ibn al-bashar</em> respectively, both rendered “O Son of Man!” There are 14 distinct normalized Arabic salutations and 13 English ones. These pair counts enumerate the text and do not represent independent observations.</p>
+<h3>Counting</h3>
+<p>The Arabic sum uses Eastern abjad (alif = 1 through ghayn = 1000). Free hamza = 1, tāʾ marbūṭa = 5, alif with hamza or madda = 1, hamza on wāw = 6, and hamza on yāʾ = 10. Persian kāf and yāʾ are normalized to their Arabic counterparts. An alif followed by the high hamza sign is counted as one alif. Written base letters are counted once, including those carrying a shadda. Vowel and other diacritics, punctuation, spacing and passage numbers are omitted. NFC normalization precedes Arabic scoring. English uses A = 1 to Z = 26, with diacritics ignored. The alphabetic English scale is an experimental proxy. No historical evidence for the translator using it was assumed. In both orthographic sensitivity checks the written-letter denominator is held fixed.</p>
+<h3>Reproduction</h3>
+<p>Run <code>python3 hidden_words.py</code> in this directory to reproduce <code>results.json</code> from <code>metrics.csv</code> using the Python standard library. To reproduce the metrics from source as well, use <code>python3 hidden_words.py --download</code> with internet access. The script checks both source SHA-256 digests. To use local copies, save the official downloads as <code>abjad-hw-ar.xhtml</code> and <code>abjad-hw-en.xhtml</code> and pass <code>--source-dir DIRECTORY</code>. The CSV contains counts, sums and salutation group IDs. A group ID is the section number of the first occurrence of that normalized salutation.</p>
+<p>The experiment concerns one work, one translation, one proposed English scoring system and two passage-level statistics. The length bands approximate a comparison among equally long passages. The procedure leaves other sources of dependence, such as recurring salutations and topics, within the text. A proposed cipher that uses a different unit, feature or mapping needs its own stated prediction.</p>
+</main>
+<footer><a href="../Reproduce.html">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

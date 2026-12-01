@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two ways to read the Báb’s numbers</title><link rel="stylesheet" href="../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../index.html">Study home</a><a href="../../report/index.html">Full report</a><a href="../../records/index.json">Data index</a><a href="../../research.zip">Download research</a></nav></header><main><h1>Two ways to read the Báb’s numbers</h1>
+<h2>A number preserved by a translation note</h2>
+<p>In the Báb’s Arabic epistle to Muḥammad Sháh, the same written word حين occurs in the expressions for “at all times” and “after Ḥín.” The English translation transliterates the second occurrence. The attached editorial note supplies a value of 68 and relates it to the year 1268 AH. The Arabic letters give ḥāʾ (8) + yāʾ (10) + nūn (50) = <strong>68</strong>. The note supplies the century and historical interpretation. The word alone gives the last two digits. <a href="https://www.bahai.org/fa/library/authoritative-texts/the-bab/selections-writings-bab/2#865414004">Arabic passage</a> · <a href="https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/2#398198519">English passage</a> · <a href="https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/10#361945581">English edition’s note</a></p>
+<p>For the Báb’s commentary on the Qur’anic chapter of Joseph, the word Qayyúm in its title and the name Yúsuf both sum to <strong>156</strong>. In written-letter abjad, قيّوم gives 100 + 10 + 6 + 40, and يوسف gives 10 + 6 + 60 + 80. Counting the phonetic doubling marked by the shadda would give 166 for the first word. The numerical reading of the title is historically documented. <a href="https://bahai-library.com/pdf/b/browne_1892_baron_rosen_27_babi_manuscripts.pdf#page=12">Browne’s account of a manuscript, p. 12 of scan</a> · <a href="https://www.mdpi.com/2077-1444/14/6/762">Todd Lawson’s discussion</a></p>
+<h2>What survives in 58 translated excerpts?</h2>
+<p>The two official editions contain 58 corresponding excerpts from the Qayyúmu’l-Asmá’, including 117 corresponding paragraphs from 47 distinct chapters. The numbers of paragraphs agree within every excerpt. The sample is the entire selection from this work in the anthology. Its editorial excerpts, sometimes ending in ellipses, are portions of chapters. These conclusions apply to these selected texts. <a href="https://www.bahai.org/fa/library/authoritative-texts/the-bab/selections-writings-bab/3">Original Arabic on the library’s Persian-language site</a> · <a href="https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/3">Authorized English translation</a></p>
+<p><strong>Visible structure.</strong> In 112 of 117 Arabic paragraphs, the final written letter is alif (ا). If a single word is sampled uniformly in each paragraph, the average chance that its last letter is alif is 18.1%. The English paragraph endings have 13 different final letters. The most common is s (28 of 117). Arabic cadence, grammatical endings and editorial terminal choices are all relevant. This descriptive comparison measures orthographic endings. It makes no claim to measure spoken rhyme in either language.</p>
+<p><strong>Modular preservation.</strong> The test asks whether ordinary English letter sums reproduce Arabic abjad sums modulo 19 more often than translations paired at random within four original-length bands. For each source chapter, sum all its included excerpts. Apply written-letter Eastern abjad to Arabic and A = 1 through Z = 26 to English, folding accents to base letters. The calculation excludes headings, chapter labels, footnote markers, bracketed English editorial glosses and the unpaired opening basmala heading. Arabic base weights count independent hamza as 1, tāʾ marbūṭa as 5, undotted final yāʾ as 10, and hamza carriers by the underlying letter. Combining marks have no weight.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Unit and convention</th>
+<th align="right">Matches</th>
+<th align="right">Expected under shuffling</th>
+<th align="right">One-sided p</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>47 chapters’ selected material, base</td>
+<td align="right">3</td>
+<td align="right">2.29</td>
+<td align="right">0.405</td>
+</tr>
+<tr>
+<td>Same, independent hamza as zero</td>
+<td align="right">1</td>
+<td align="right">2.20</td>
+<td align="right">0.905</td>
+</tr>
+<tr>
+<td>Same, tāʾ marbūṭa as 400</td>
+<td align="right">5</td>
+<td align="right">2.52</td>
+<td align="right">0.084</td>
+</tr>
+<tr>
+<td>58 excerpts considered separately, base</td>
+<td align="right">1</td>
+<td align="right">2.32</td>
+<td align="right">0.916</td>
+</tr>
+</tbody></table></div>
+<p>Rank units by Arabic letter count and split the ordered units into four nearly equal groups. Shuffle English labels <strong>within each group</strong>, preserving their residue counts. The expected matches are exact under this shuffle. P-values come from 19,999 randomizations, seed 687432, with one added to numerator and denominator. The alternative is excess exact matches. Secondary rows show sensitivity to two Arabic conventions and to counting excerpts separately. The limited number of sampled chapters gives modest power. The result does not support the specific transfer rule tested. Different prose units, codes, translators, and editions were outside this comparison.</p>
+<h2>Reproduce</h2>
+<p>Run <code>python3 test_bab.py</code> in this directory to use the saved per-paragraph measurements. To rebuild them, save the linked original and English HTML reader pages to local files and run <code>python3 test_bab.py --rebuild arabic.html english.html</code>. The parser checks each excerpt for the expected chapter citation and corresponding paragraph counts. The CSV includes each paragraph’s library reference ID for spot checks.</p>
+</main>
+<footer><a href="../Reproduce.html">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

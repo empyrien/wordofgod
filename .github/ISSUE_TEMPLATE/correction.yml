@@ -1,0 +1,18 @@
+name: Correct a source or reading
+description: Improve a citation, transcription, interpretation, or calculation.
+title: "[Correction] "
+body:
+  - type: textarea
+    id: location
+    attributes:
+      label: Where is the existing claim?
+      description: Identify the record, table, line, or passage.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What should change and why?
+      description: Give a traceable edition, facsimile location, arithmetic check, or reproducible example.
+    validations:
+      required: true

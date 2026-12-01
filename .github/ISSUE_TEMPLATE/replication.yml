@@ -1,0 +1,25 @@
+name: Record a replication
+description: Report an independent repeat, a difference, or a null result.
+title: "[Replication] "
+body:
+  - type: input
+    id: previous
+    attributes:
+      label: Original finding or issue
+      description: Give a public link or research record identifier.
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Source and procedure
+      description: Include the edition, section, counting rules, and commands or transcription steps.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Expected and observed outcomes
+      description: Include uncertainty, exclusions, changed assumptions, and links to shareable data or code.
+    validations:
+      required: true

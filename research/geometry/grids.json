@@ -1,0 +1,372 @@
+{
+  "replicates": 9999,
+  "seed": 190519,
+  "sources": {
+    "Aqdas": {
+      "url": "https://www.bahai.org/fa/library/authoritative-texts/bahaullah/kitab-i-aqdas/kitab-i-aqdas.xhtml",
+      "sha256": "5ce725c72ffa07947c725cdea956a178917e158bfd3d803bd1f667b353b8c80d",
+      "units": 190
+    },
+    "Bab": {
+      "url": "https://www.bahai.org/fa/library/authoritative-texts/the-bab/selections-writings-bab/3",
+      "sha256": "c9310ef91cb3a39dfe64005228e7d831de139be755e851b03e3e596c70d5f276",
+      "units": 58
+    }
+  },
+  "results": [
+    {
+      "source": "Aqdas",
+      "size": 5,
+      "eligible": 190,
+      "movable": 190,
+      "candidate_starts": 9289,
+      "magic_units": [],
+      "tests": [
+        {
+          "endpoint": "equal_diagonal_sums",
+          "observed": 2,
+          "null_mean": 0.5525886891428227,
+          "null_central_95": [
+            0,
+            2
+          ],
+          "p_upper": 0.105,
+          "p_holm": 1.0
+        },
+        {
+          "endpoint": "border_divisible_by_19",
+          "observed": 8,
+          "null_mean": 10.174161122830611,
+          "null_central_95": [
+            5,
+            16
+          ],
+          "p_upper": 0.8108,
+          "p_holm": 1.0
+        },
+        {
+          "endpoint": "target_occurrences",
+          "observed": 0,
+          "null_mean": 0.9536940666289359,
+          "null_central_95": [
+            0,
+            3
+          ],
+          "p_upper": 1.0,
+          "p_holm": 1.0
+        }
+      ],
+      "target_breakdown": {},
+      "target_hits": []
+    },
+    {
+      "source": "Aqdas",
+      "size": 9,
+      "eligible": 177,
+      "movable": 175,
+      "candidate_starts": 6631,
+      "magic_units": [],
+      "tests": [
+        {
+          "endpoint": "equal_diagonal_sums",
+          "observed": 0,
+          "null_mean": 0.05505279034690799,
+          "null_central_95": [
+            0,
+            1
+          ],
+          "p_upper": 1.0,
+          "p_holm": 1.0
+        },
+        {
+          "endpoint": "border_divisible_by_19",
+          "observed": 6,
+          "null_mean": 10.371742079901702,
+          "null_central_95": [
+            5,
+            17
+          ],
+          "p_upper": 0.9592,
+          "p_holm": 1.0
+        },
+        {
+          "endpoint": "target_occurrences",
+          "observed": 3,
+          "null_mean": 4.524146231662633,
+          "null_central_95": [
+            2,
+            8
+          ],
+          "p_upper": 0.9056,
+          "p_holm": 1.0
+        }
+      ],
+      "target_breakdown": {
+        "بهاء": 1,
+        "باب": 2
+      },
+      "target_hits": [
+        {
+          "unit": 94,
+          "term": "بهاء",
+          "path": "diagonal_from_left",
+          "cells_1based": [
+            49,
+            57,
+            65,
+            73
+          ]
+        },
+        {
+          "unit": 104,
+          "term": "باب",
+          "path": "spiral",
+          "cells_1based": [
+            48,
+            39,
+            30
+          ]
+        },
+        {
+          "unit": 190,
+          "term": "باب",
+          "path": "spiral",
+          "cells_1based": [
+            52,
+            61,
+            60
+          ]
+        }
+      ]
+    },
+    {
+      "source": "Aqdas",
+      "size": 19,
+      "eligible": 23,
+      "movable": 23,
+      "candidate_starts": 641,
+      "magic_units": [],
+      "tests": [
+        {
+          "endpoint": "equal_diagonal_sums",
+          "observed": 0,
+          "null_mean": 0.0,
+          "null_central_95": [
+            0,
+            0
+          ],
+          "p_upper": 1.0,
+          "p_holm": 1.0
+        },
+        {
+          "endpoint": "border_divisible_by_19",
+          "observed": 1,
+          "null_mean": 1.649056712204942,
+          "null_central_95": [
+            0,
+            4
+          ],
+          "p_upper": 0.8375,
+          "p_holm": 1.0
+        },
+        {
+          "endpoint": "target_occurrences",
+          "observed": 1,
+          "null_mean": 0.42524390071223256,
+          "null_central_95": [
+            0,
+            2
+          ],
+          "p_upper": 0.35,
+          "p_holm": 1.0
+        }
+      ],
+      "target_breakdown": {
+        "باب": 1
+      },
+      "target_hits": [
+        {
+          "unit": 37,
+          "term": "باب",
+          "path": "diagonal_from_right",
+          "cells_1based": [
+            301,
+            321,
+            341
+          ]
+        }
+      ]
+    },
+    {
+      "source": "Bab",
+      "size": 5,
+      "eligible": 58,
+      "movable": 58,
+      "candidate_starts": 4046,
+      "magic_units": [],
+      "tests": [
+        {
+          "endpoint": "equal_diagonal_sums",
+          "observed": 0,
+          "null_mean": 0.2996508940348146,
+          "null_central_95": [
+            0,
+            2
+          ],
+          "p_upper": 1.0,
+          "p_holm": 1.0
+        },
+        {
+          "endpoint": "border_divisible_by_19",
+          "observed": 4,
+          "null_mean": 3.2110373383814217,
+          "null_central_95": [
+            0,
+            7
+          ],
+          "p_upper": 0.4045,
+          "p_holm": 1.0
+        },
+        {
+          "endpoint": "target_occurrences",
+          "observed": 0,
+          "null_mean": 0.44672865109626847,
+          "null_central_95": [
+            0,
+            2
+          ],
+          "p_upper": 1.0,
+          "p_holm": 1.0
+        }
+      ],
+      "target_breakdown": {},
+      "target_hits": []
+    },
+    {
+      "source": "Bab",
+      "size": 9,
+      "eligible": 55,
+      "movable": 54,
+      "candidate_starts": 3251,
+      "magic_units": [],
+      "tests": [
+        {
+          "endpoint": "equal_diagonal_sums",
+          "observed": 0,
+          "null_mean": 0.11540039061059235,
+          "null_central_95": [
+            0,
+            1
+          ],
+          "p_upper": 1.0,
+          "p_holm": 1.0
+        },
+        {
+          "endpoint": "border_divisible_by_19",
+          "observed": 0,
+          "null_mean": 2.76029617419685,
+          "null_central_95": [
+            0,
+            6
+          ],
+          "p_upper": 1.0,
+          "p_holm": 1.0
+        },
+        {
+          "endpoint": "target_occurrences",
+          "observed": 2,
+          "null_mean": 0.8850784857872797,
+          "null_central_95": [
+            0,
+            3
+          ],
+          "p_upper": 0.2241,
+          "p_holm": 1.0
+        }
+      ],
+      "target_breakdown": {
+        "باب": 2
+      },
+      "target_hits": [
+        {
+          "unit": 1,
+          "term": "باب",
+          "path": "spiral",
+          "cells_1based": [
+            29,
+            20,
+            21
+          ]
+        },
+        {
+          "unit": 52,
+          "term": "باب",
+          "path": "diagonal_from_left",
+          "cells_1based": [
+            41,
+            49,
+            57
+          ]
+        }
+      ]
+    },
+    {
+      "source": "Bab",
+      "size": 19,
+      "eligible": 18,
+      "movable": 18,
+      "candidate_starts": 758,
+      "magic_units": [],
+      "tests": [
+        {
+          "endpoint": "equal_diagonal_sums",
+          "observed": 0,
+          "null_mean": 0.04311039484286865,
+          "null_central_95": [
+            0,
+            1
+          ],
+          "p_upper": 1.0,
+          "p_holm": 1.0
+        },
+        {
+          "endpoint": "border_divisible_by_19",
+          "observed": 0,
+          "null_mean": 1.0634130707740395,
+          "null_central_95": [
+            0,
+            3
+          ],
+          "p_upper": 1.0,
+          "p_holm": 1.0
+        },
+        {
+          "endpoint": "target_occurrences",
+          "observed": 1,
+          "null_mean": 1.2055849151573645,
+          "null_central_95": [
+            0,
+            3
+          ],
+          "p_upper": 0.8151,
+          "p_holm": 1.0
+        }
+      ],
+      "target_breakdown": {
+        "باب": 1
+      },
+      "target_hits": [
+        {
+          "unit": 4,
+          "term": "باب",
+          "path": "spiral",
+          "cells_1based": [
+            139,
+            120,
+            121
+          ]
+        }
+      ]
+    }
+  ]
+}

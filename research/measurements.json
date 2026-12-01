@@ -1,0 +1,39 @@
+{
+  "description": "Worked readings and manuscript observations. Source-specific limitations and provenance accompany each group.",
+  "aqdas_paragraph_20": {
+    "reference": "Bahá’u’lláh's account of the Báb's initial scale, before the amendment later in the paragraph.",
+    "rows": [
+      {"heir": "children", "part_sign": "ط", "parts": 9, "share_signs": ["مقت"], "shares": 540},
+      {"heir": "wife", "part_sign": "ح", "parts": 8, "share_signs": ["ت","ف"], "shares": 480},
+      {"heir": "father", "part_sign": "ز", "parts": 7, "share_signs": ["ت","ك"], "shares": 420},
+      {"heir": "mother", "part_sign": "و", "parts": 6, "share_signs": ["رفيع"], "shares": 360},
+      {"heir": "brothers", "part_sign": "ه", "parts": 5, "share_signs": ["ش"], "shares": 300},
+      {"heir": "sisters", "part_sign": "د", "parts": 4, "share_signs": ["ر","م"], "shares": 240},
+      {"heir": "teachers", "part_sign": "ج", "parts": 3, "share_signs": ["ق","ف"], "shares": 180}
+    ],
+    "sum": 2520,
+    "sources": ["https://www.bahai.org/fa/library/authoritative-texts/bahaullah/kitab-i-aqdas/6#155557124","https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/5#673024498","https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/9#859838773"]
+  },
+  "bab_selections": {
+    "worked_readings": [
+      {"form":"حين","values":[8,10,50],"sum":68,"interpretation":"English edition note relates this value to 1268 AH."},
+      {"form":"قيوم","values":[100,10,6,40],"sum":156,"comparison":"يوسف","comparison_values":[10,6,60,80],"interpretation":"Literary allusion discussed in the published scholarship, using written consonants."}
+    ],
+    "chapter_translation_test": {"chapters":47,"published_excerpts":58,"aligned_paragraphs":117,"arabic_paragraphs_ending_in_alif":112,"modulus":19,"observed_matches":3,"expected_matches_rounded":2.29,"one_sided_permutation_p_rounded":0.405,"permutations":19999},
+    "sources":["https://www.bahai.org/fa/library/authoritative-texts/the-bab/selections-writings-bab/3","https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/3","https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/10#361945581","https://www.mdpi.com/2077-1444/14/6/762"]
+  },
+  "cambridge_b6": {
+    "observed_sectors":19,"third_ring_sign_groups":19,"central_grid_rows":7,"central_grid_columns":7,
+    "prescribed_central_shape":"1114","central_motif_sample":{"clear":2,"partly_obscured":2,"heavily_overwritten":1},
+    "interpretation":"The translation of the instructions is provisional. The fifth-ring reading was guided by the expected formula. The five-cell sample does not establish an independent reading of every cell.",
+    "sources":["https://bahai-library.com/pdf/m/maceoin_rituals_babism_bahaism_ch-2_larger.pdf#page=18","https://bahai-library.com/pdf/m/maceoin_rituals_babism_bahaism_ch-2_larger.pdf#page=50","https://hurqalya.ucmerced.edu/node/2621/"]
+  },
+  "british_library_or_6887": {
+    "published_frame_refrain_counts":[20,17,12,19,27],"published_frame_total":95,
+    "independently_checked_frame_stroke":"near-horizontal","terminal_word_markers_in_three_strips":[4,4,4],
+    "chamber_order":["head","center","left","right","lower left","lower right"],
+    "designated_name_counts":[2,3,3,3,4,4],"name_values":[66,92,135,110,128,118],
+    "interpretation":"The full five-stroke counts and name identifications come from Aqiqi and Lawson. One stroke was recounted on the unmarked plate. The designated name positions were recounted on their annotated plate.",
+    "sources":["https://searcharchives.bl.uk/catalog/032-003946251","https://bahai-library.com/pdf/a/aqiqi_lawson_bab_haykal.pdf#page=2","https://bahai-library.com/pdf/a/aqiqi_lawson_bab_haykal.pdf#page=4","https://bahai-library.com/pdf/a/aqiqi_lawson_bab_haykal.pdf#page=17"]
+  }
+}

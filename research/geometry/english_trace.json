@@ -1,0 +1,136 @@
+{
+  "grid_hit_file_sha256": "1ce1ea4bb2a28e17b2a780839345c3d1eb46d7b3bae124a3aa522e5d1a6b4107",
+  "english_sources": {
+    "Aqdas": {
+      "sha256": "89966e006d1ff3ba48613a1f85011bbd0c40492edeac495758d0706e75b6021c",
+      "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/kitab-i-aqdas.xhtml"
+    },
+    "Bab": {
+      "sha256": "4c56b6342298212bdd13251137d5a618ddc783d40cf36f733819b436d86e6f03",
+      "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/3"
+    }
+  },
+  "traces": [
+    {
+      "book": "Aqdas",
+      "unit": 94,
+      "size": 9,
+      "path": "diagonal_from_left",
+      "cells": [
+        49,
+        57,
+        65,
+        73
+      ],
+      "original": "بهاء",
+      "english_target": "BAHA",
+      "english_actual": "GAHE",
+      "matched": false,
+      "english_actual_without_gloss": "GAHE",
+      "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/kitab-i-aqdas.xhtml#752292811"
+    },
+    {
+      "book": "Aqdas",
+      "unit": 104,
+      "size": 9,
+      "path": "spiral",
+      "cells": [
+        48,
+        39,
+        30
+      ],
+      "original": "باب",
+      "english_target": "BAB",
+      "english_actual": "TOE",
+      "matched": false,
+      "english_actual_without_gloss": "TOE",
+      "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/kitab-i-aqdas.xhtml#187521471"
+    },
+    {
+      "book": "Aqdas",
+      "unit": 190,
+      "size": 9,
+      "path": "spiral",
+      "cells": [
+        52,
+        61,
+        60
+      ],
+      "original": "باب",
+      "english_target": "BAB",
+      "english_actual": "IRP",
+      "matched": false,
+      "english_actual_without_gloss": "IRP",
+      "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/kitab-i-aqdas.xhtml#651264235"
+    },
+    {
+      "book": "Aqdas",
+      "unit": 37,
+      "size": 19,
+      "path": "diagonal_from_right",
+      "cells": [
+        301,
+        321,
+        341
+      ],
+      "original": "باب",
+      "english_target": "BAB",
+      "english_actual": "HOE",
+      "matched": false,
+      "english_actual_without_gloss": "HOE",
+      "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/kitab-i-aqdas.xhtml#775487455"
+    },
+    {
+      "book": "Bab",
+      "unit": 1,
+      "size": 9,
+      "path": "spiral",
+      "cells": [
+        29,
+        20,
+        21
+      ],
+      "original": "باب",
+      "english_target": "BAB",
+      "english_actual": "GHA",
+      "matched": false,
+      "english_actual_without_gloss": "GHA",
+      "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/3#640446858"
+    },
+    {
+      "book": "Bab",
+      "unit": 52,
+      "size": 9,
+      "path": "diagonal_from_left",
+      "cells": [
+        41,
+        49,
+        57
+      ],
+      "original": "باب",
+      "english_target": "BAB",
+      "english_actual": "ELH",
+      "matched": false,
+      "english_actual_without_gloss": "ELH",
+      "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/3#281656597"
+    },
+    {
+      "book": "Bab",
+      "unit": 4,
+      "size": 19,
+      "path": "spiral",
+      "cells": [
+        139,
+        120,
+        121
+      ],
+      "original": "باب",
+      "english_target": "BAB",
+      "english_actual": "BHT",
+      "matched": false,
+      "english_actual_without_gloss": "BHT",
+      "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/3#369069860"
+    }
+  ],
+  "matched": 0
+}

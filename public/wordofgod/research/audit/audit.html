@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What the earlier notebook establishes</title><link rel="stylesheet" href="../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../index.html">Study home</a><a href="../../report/index.html">Full report</a><a href="../../records/index.json">Data index</a><a href="../../research.zip">Download research</a></nav></header><main><h1>What the earlier notebook establishes</h1>
+<h2>A positive control directly verified against the published text</h2>
+<p>In paragraph 20 of the <em>Kitáb-i-Aqdas</em>, Bahá’u’lláh recounts the Báb’s inheritance scale, then amends it. The Arabic names letters or words under an explicit instruction to take their number. The authorized English gives the resulting integers. The following comparison uses the initial scale in the order in which the author gives it. <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/kitab-i-aqdas/6#155557124">Arabic ¶20</a> · <a href="https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/5#673024498">English ¶20</a></p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Heir</th>
+<th>Arabic sign for parts</th>
+<th align="right">English parts</th>
+<th>Arabic signs for shares</th>
+<th align="right">English shares</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Children</td>
+<td>ط</td>
+<td align="right">9</td>
+<td>مقت = 40 + 100 + 400</td>
+<td align="right">540</td>
+</tr>
+<tr>
+<td>Wife</td>
+<td>ح</td>
+<td align="right">8</td>
+<td>ت + ف = 400 + 80</td>
+<td align="right">480</td>
+</tr>
+<tr>
+<td>Father</td>
+<td>ز</td>
+<td align="right">7</td>
+<td>ت + ك = 400 + 20</td>
+<td align="right">420</td>
+</tr>
+<tr>
+<td>Mother</td>
+<td>و</td>
+<td align="right">6</td>
+<td>رفيع = 200 + 80 + 10 + 70</td>
+<td align="right">360</td>
+</tr>
+<tr>
+<td>Brothers</td>
+<td>ه</td>
+<td align="right">5</td>
+<td>ش = 300</td>
+<td align="right">300</td>
+</tr>
+<tr>
+<td>Sisters</td>
+<td>د</td>
+<td align="right">4</td>
+<td>ر + م = 200 + 40</td>
+<td align="right">240</td>
+</tr>
+<tr>
+<td>Teachers</td>
+<td>ج</td>
+<td align="right">3</td>
+<td>ق + ف = 100 + 80</td>
+<td align="right">180</td>
+</tr>
+</tbody></table></div>
+<p>The opening also specifies seven categories by naming zāʾ (ز = 7). Read a letter name as the sign it names. For example, the written names of tāʾ and fāʾ specify ت and ف. The two lexical terms <em>maqt</em> (مقت) and <em>rafīʿ</em> (رفيع) instead supply their full letter sums. The grammatical definite article and the conjunction between named signs are excluded. All seven part counts and all seven share counts agree with English. Each part is worth 60 shares. The total is 60 × (9 + 8 + 7 + 6 + 5 + 4 + 3) = 2,520. In his own explanatory answer Bahá’u’lláh identifies 2,520 as the least common multiple of the integers one through nine. He separately explains the adjustment, which adds 540 shares to the children and subtracts 90 from each of the six other allocations. <a href="https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/9#859838773">Bahá’u’lláh, Questions and Answers 5</a></p>
+<p>The published annotation to ¶29 explains that the original represents nine by ṭāʾ and relates it to Bahá, بهاء = 2 + 5 + 1 + 1 = 9. The English ¶29 gives the number directly. The English ¶30 leaves the reader the clue “the number of Bahá.” Thus two different treatments of a numerical allusion occur in consecutive passages. <a href="https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/5#305550369">English ¶29</a> · <a href="https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/5#034890132">English ¶30</a> · <a href="https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/13">Official notes 48 and 50</a></p>
+<p>The paragraph was chosen because it explicitly cues a numerical reading. This checks what a genuine encoding and its translation look like. Its seven entries are linked by one rule and provide no estimate of how frequent hidden patterns are elsewhere.</p>
+<h3>Reproducing the check</h3>
+<p>With Python 3.9 or later, run <code>python3 aqdas_control.py</code> from this directory with internet access. The script fetches each official edition page, identifies the paragraph anchor, parses every Arabic expression and every English allocation separately, and compares them in order. It also checks the seven-category cue and the total against Questions and Answers 5. Passing the three downloaded HTML pages in the order Arabic, English, Questions and Answers also works offline. SHA-256 of the paragraph texts after collapsing whitespace on this run:</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Paragraph</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Arabic ¶20</td>
+<td><code>924992dbfee3676233f1f6c6f07b2cb1d0e2876e0962ea83be2ed825f85f3ae8</code></td>
+</tr>
+<tr>
+<td>English ¶20</td>
+<td><code>b4ba621fdc60ce242a10b08962de38718953629769247edf59149118c4bbc03f</code></td>
+</tr>
+<tr>
+<td>English answer 5</td>
+<td><code>d62ca3e482ff833e7b4442ab08e7c9ebc40b79e005a7bf49ab0f076f3adbe7da</code></td>
+</tr>
+</tbody></table></div>
+<h2>Reading the attached notebook</h2>
+<p>Cell references below use the saved Jupyter execution count, displayed as <code>In[n]</code>. The attachment includes the four modules and an executed notebook. Its corpus JSON, source documents, <code>src</code> package tree, and Qualia session for the saved table writes were absent from the supplied directory. The corpus figures below refer to the notebook’s saved outputs unless identified as independently checked. Neither loader back-translates English into Arabic.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Finding</th>
+<th>Evidence and interpretation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Paired translations</td>
+<td>In[6–7] compares the <em>Aqdas</em>, Arabic <em>Hidden Words</em> and Persian <em>Hidden Words</em> against English. Spearman rank correlations of raw sums are .926, .829 and .852. Letter-count correlations are .962, .898 and .896. Using separate sums per letter yields .052, −.062 and .033 (nominal p = .47, .61 and .77). This is consistent with length driving much of the raw correlation. In[6] includes 191, 72 and 83 records. Later cells filter out the extra unnumbered record per work and use 190, 71 and 82. In the notebook the Báb’s selection rows have no aligned English.</td>
+</tr>
+<tr>
+<td>Sparse residue tables</td>
+<td>In[7] uses the asymptotic chi-square test from <code>abjad_utils.py</code> lines 124–142 for the cross-language residues. Nineteen by nineteen possible residue pairs give 361 cells, against only 72 Arabic <em>Hidden Words</em> records. Sparse tables can give high normalized mutual information even with random alignments. A permutation that respects lengths is a better calibration.</td>
+</tr>
+<tr>
+<td>Letter-skip searches and passage totals</td>
+<td>In[14,17], five named targets over three corpora, skips 2–100, gave a minimum adjusted p of .960 for enrichment relative to word-order shuffles. In[9] no Bahá’í passage-level test crossed the reported false-discovery threshold of .10. These results address the prespecified strings, units, counting rules and alternatives only.</td>
+</tr>
+<tr>
+<td>Qayyúmu’l-Asmáʾ scan</td>
+<td>Of the 73 rows highlighted in In[28], 68 came from this work’s star-delimited segments. In[30] retained segments of at least five words containing no <code>بسم</code>, leaving 4,370, then 4,342 distinct strings. For both filtered sets, zero of the 71 moduli passed the two reported within-series false-discovery screens at .10. The filter changes both short passages and formulae, so it cannot isolate a single cause.</td>
+</tr>
+<tr>
+<td>Kitáb-i-Asmáʾ openings</td>
+<td>In[24] found 240 of 264 four-word openings had 19 written letters. The first four words often follow a three-letter opening, four-letter divine name, and a repeated six-letter epithet (3 + 4 + 6 + 6). In[33] found 55 four-section runs with exactly the same third token. The 264 occurrences represent 88 distinct third tokens. Counting all occurrences weights repeated formulae. In[53] includes two excerpts of a longer opening truncated to four words. <code>load_intact_corpora.py</code> lines 87–109 show the extraction.</td>
+</tr>
+<tr>
+<td>Kitáb-i-Asmáʾ modulus 70</td>
+<td>In[32] reports a small nominal p for uneven residues after searching 71 moduli across eight corpus/encoding choices. In[40] the statistic changes from 146.5 to 90.2 (Monte Carlo p = .0532) when the verse-mode heading at the end of a section is stripped. The four commonest last words in In[41], accounting for 258 of 264 sections, are ordinals. In[35] alternate scoring conventions give p = .6975 and .8032 for the raw sections. Removing the four opening words likewise changes the signal. This lead depends on edition boundaries and scoring.</td>
+</tr>
+<tr>
+<td>Distinct words with equal sums</td>
+<td>The Kitáb-i-Asmáʾ shows a 2.4% excess over a global token shuffle, p = .0099, adjusted q = .0594 in In[25]. The notebook’s own decomposition in In[27] gives an anagram ratio of 1.660 and a non-anagram ratio of .987. Rearrangements necessarily have identical sums in any additive alphabet. Global token shuffling also breaks grammatical and thematic structure. See <code>deep_patterns.py</code> lines 90–129.</td>
+</tr>
+<tr>
+<td>Hand-entered equations</td>
+<td>In[51] explicitly substitutes 3 × 30 + 5 for the string لِلّٰه. The attachment’s standard written-letter table applied directly to that string returns <strong>65</strong>. Counting the doubled lām marked by shadda gives <strong>95</strong>. The numeral 95 is present in other passages, but these two conventions must be distinguished. In[47,52] labels four Persian matches as “202 years.” Their displayed contexts refer to 202 <strong>thousand</strong> years, 202 mithqáls, 202 years, and 202 repetitions. Only the third supports the proposed 202-year duration.</td>
+</tr>
+<tr>
+<td>Text provenance</td>
+<td><code>load_corpora.py</code> lines 47–69 take Arabic/Persian and English from pre-existing JSON columns. Lines 73–98 decode a legacy Word document as UTF-16LE bytes and guess Arabic versus Persian paragraph language by character and particle thresholds. <code>load_intact_corpora.py</code> lines 18–29 use analogous byte decoding. Lines 49–58 infer verse and opening-letter boundaries; lines 123–148 infer Bayán chapters from a pattern. These are operational boundaries of the transcription. The notebook supplies no edition collation or training/evaluation of the language classifier.</td>
+</tr>
+</tbody></table></div>
+<p>Applying the attached numerical table independently confirms واحد = 19, كل شيء = 361, قيوم = يوسف = 156, and البيان = 94 for the exact written forms. In the absence of a passage explaining the relationship, an arithmetic identity alone supplies no historical attribution. The <em>Aqdas</em> example above supplies both the instruction and a check on its interpretation.</p>
+</main>
+<footer><a href="../Reproduce.html">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

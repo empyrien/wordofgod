@@ -1,0 +1,62 @@
+{
+  "n": 71,
+  "permutations": 49999,
+  "seed": 191871,
+  "band_sizes": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    11
+  ],
+  "tests": {
+    "value_per_letter_r": {
+      "observed": -0.043298198171718066,
+      "shuffle_mean": -0.007120798428249335,
+      "central_95pct_shuffle_interval": [
+        -0.23503605983485557,
+        0.22236865918775092
+      ],
+      "p_one_sided": 0.6189,
+      "p_holm": 0.6189
+    },
+    "equal_residues_count": {
+      "observed": 5,
+      "shuffle_mean": 2.6318726374527492,
+      "central_95pct_shuffle_interval": [
+        0,
+        6
+      ],
+      "p_one_sided": 0.115,
+      "p_holm": 0.23
+    }
+  },
+  "letter_count_r": 0.948124159720209,
+  "raw_sum_r": 0.9023690456679054,
+  "singular_vocative_table": {
+    "ar_0_en_0": 3,
+    "ar_0_en_1": 0,
+    "ar_1_en_0": 0,
+    "ar_1_en_1": 68
+  },
+  "address_repeat_pair_table": {
+    "ar_0_en_0": 1795,
+    "ar_0_en_1": 116,
+    "ar_1_en_0": 0,
+    "ar_1_en_1": 574
+  },
+  "address_distinct_ar": 14,
+  "address_distinct_en": 13,
+  "orthographic_sensitivity": {
+    "free_hamza_zero": {
+      "value_per_letter_r": -0.04326321951574438,
+      "equal_residues_count": 2
+    },
+    "ta_marbuta_400": {
+      "value_per_letter_r": -0.13675932712409042,
+      "equal_residues_count": 2
+    }
+  }
+}
