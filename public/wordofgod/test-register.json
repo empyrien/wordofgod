@@ -1,0 +1,276 @@
+[
+  {
+    "title": "Original-language and manuscript tests",
+    "rows": [
+      {
+        "test": "The dowry numbers in the Persian Bayán, VI.7",
+        "evidence": "research/persian-bayan-vi-7/",
+        "prior_source": "https://www.datocms-assets.com/74307/1741865146-inba_v062-full-doc.pdf#page=205",
+        "prior_link_text": "Printed page 201",
+        "outcome": "Both values recovered",
+        "observation": "Váḥid (واحد) gives 19. For للّه, the two written lāms give a total of 65 with the final hāʾ. Expanding the doubled lām gives 95.",
+        "significance": "Not applicable",
+        "statistic": "The Báb supplies both numbers in the Persian passage.",
+        "prior": "Yes · explicit in the Writings",
+        "attribution": "Flagged in the earlier notebook and verified here against the printed page and transcription."
+      },
+      {
+        "test": "The seven allocations in the Aqdas, ¶20",
+        "evidence": "research/audit/audit/",
+        "prior_source": "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/9#859838773",
+        "prior_link_text": "Questions and Answers 5",
+        "outcome": "Matched all seven",
+        "observation": "Arabic letter values recover every part count and share count in the Báb’s initial scale.",
+        "significance": "Not applicable",
+        "statistic": "The passage instructs the reader to take the numbers of the letters.",
+        "prior": "Yes · explicit in the Writings",
+        "attribution": "Bahá’u’lláh gives the scale and explains the total of 2,520 in Questions and Answers 5."
+      },
+      {
+        "test": "The Báb’s circle, Cambridge B.6",
+        "evidence": "research/geometry/circle/README/",
+        "prior_source": "https://bahai-library.com/pdf/m/maceoin_rituals_babism_bahaism_ch-2_larger.pdf#page=50",
+        "prior_link_text": "Construction instructions",
+        "outcome": "Matched both counts",
+        "observation": "19 sectors, each with one sign group in the third ring.",
+        "significance": "Not applicable",
+        "statistic": "A count on a single artifact with a written construction rule.",
+        "prior": "Yes · published prescription",
+        "attribution": "MacEoin published the instructions and facsimile. The divisions were measured here."
+      },
+      {
+        "test": "19-letter openings in the Book of Names",
+        "evidence": "research/invocations/results.json",
+        "prior_source": "research/audit/audit/",
+        "prior_link_text": "Notebook audit",
+        "outcome": "Recurring form",
+        "observation": "240 of 264 openings have 19 written letters. The count is 76 of 89 distinct formulas.",
+        "significance": "Intent undetermined",
+        "statistic": "All 240 follow the same 3 + 4 + 6 + 6 template with a repeated epithet.",
+        "prior": "Yes · earlier notebook",
+        "attribution": "Independently recounted on the same incomplete manuscript transcription, INBA 29."
+      },
+      {
+        "test": "Names and sums in 5 × 5, 9 × 9 and 19 × 19 Arabic grids",
+        "evidence": "research/geometry/grids.json",
+        "prior_source": "research/geometry/protocol/",
+        "prior_link_text": "Reading rules tested",
+        "outcome": "No excess detected",
+        "observation": "521 opening grids yielded no equal-line square. One Aqdas diagonal spells Bahá.",
+        "significance": "No",
+        "statistic": "All 18 adjusted p-values were 1.000 for diagonal equality, border divisibility and name hits.",
+        "prior": "Prior status unverified",
+        "attribution": "This study fixed three names and four paths before scoring the Aqdas and selections from the Báb."
+      }
+    ]
+  },
+  {
+    "title": "More tests in the original Writings",
+    "rows": [
+      {
+        "test": "The fifth ring of the Báb’s circle",
+        "evidence": "research/geometry/circle/README/",
+        "outcome": "Partial reading",
+        "observation": "Three alifs and four lāms fall in the expected places in the 19-letter invocation. Some dots are faint.",
+        "significance": "Not applicable",
+        "statistic": "The reader knew the expected formula. An independent blind reading is open.",
+        "prior": "Yes · published prescription",
+        "attribution": "MacEoin gives the formula. The manuscript was checked against it here."
+      },
+      {
+        "test": "The square inside the circle",
+        "evidence": "research/geometry/circle/README/",
+        "outcome": "Partly verified",
+        "observation": "A 7 × 7 grid is visible. Of five sampled cells, two clearly show the 1114 motif, two are partly obscured and one is unreadable.",
+        "significance": "Not applicable",
+        "statistic": "Visual inspection of five of 49 cells.",
+        "prior": "Motif prescribed",
+        "attribution": "The tablet specifies the motif. Grid dimensions and cell legibility were checked here."
+      },
+      {
+        "test": "Five refrain counts on the Star Tablet",
+        "evidence": "research/geometry/manuscript/README/",
+        "outcome": "One stroke verified",
+        "observation": "12 terminal words on the near-horizontal stroke. The five published counts total 95.",
+        "significance": "Not applicable",
+        "statistic": "One stroke independently counted on the unmarked facsimile.",
+        "prior": "Yes · published transcription",
+        "attribution": "Aqiqi and Lawson give counts of 20, 17, 12, 19 and 27 for British Library Or 6887."
+      },
+      {
+        "test": "Names in six chambers of the Star Tablet",
+        "evidence": "research/geometry/manuscript/README/",
+        "outcome": "Matched counts, unequal sums",
+        "observation": "19 designated positions. Mirrored arm pairs have 3 and 3, then 4 and 4 positions. Their name values differ in both pairs.",
+        "significance": "Not applicable",
+        "statistic": "Descriptive recount of published markers and arithmetic on two pairs.",
+        "prior": "Map previously published",
+        "attribution": "Aqiqi and Lawson document two pentacles. A prediction for a third is open."
+      },
+      {
+        "test": "Two Arabic names in the commentary on Joseph",
+        "evidence": "research/bab/README/",
+        "outcome": "Exact numerical match",
+        "observation": "Qayyúm (قيوم) and Yúsuf (يوسف) each sum to 156 when counting written consonants.",
+        "significance": "Not applicable",
+        "statistic": "Exact arithmetic. Counting the doubled consonant changes the first sum.",
+        "prior": "Yes · documented allusion",
+        "attribution": "Browne and Lawson discuss the relationship between the title and Joseph."
+      },
+      {
+        "test": "Ḥín in the Báb’s epistle to Muḥammad Sháh",
+        "evidence": "research/bab/README/",
+        "outcome": "Exact numerical match",
+        "observation": "The written letters حين give 8 + 10 + 50 = 68. The edition links the word to 1268 AH.",
+        "significance": "Not applicable",
+        "statistic": "The calculation gives 68. The historical date comes from the annotation.",
+        "prior": "Yes · edition note",
+        "attribution": "The published edition identifies the word and the date."
+      },
+      {
+        "test": "Aqdas paragraph sums divisible by 9 or 19",
+        "evidence": "research/aqdas/results.json",
+        "outcome": "No excess detected",
+        "observation": "18 of 190 paragraphs were multiples of 9 and 11 were multiples of 19. Shifted boundaries averaged 21.07 and 9.97.",
+        "significance": "No",
+        "statistic": "Both Holm-adjusted p-values were .824. The numbered paragraph divisions are editorial.",
+        "prior": "Related test in earlier notebook",
+        "attribution": "This study shifted boundaries while preserving the word order and paragraph lengths."
+      },
+      {
+        "test": "The alternate hamza rule in another work",
+        "evidence": "research/aqdas/transfer_results.json",
+        "prior_source": "research/aqdas/followup/",
+        "prior_link_text": "Follow-up prediction",
+        "outcome": "Did not replicate",
+        "observation": "Omitting standalone hamza gave 17 of 190 multiples of 19 in the Aqdas. The first 101 Súriy-i-Haykal paragraphs gave 7 against 5.37 expected.",
+        "significance": "No on follow-up",
+        "statistic": "Exploratory Aqdas p = .024 before adjustment. The fixed follow-up rule gave p = .288.",
+        "prior": "Prior status unverified",
+        "attribution": "This project specified the second work and rule before scoring it."
+      },
+      {
+        "test": "Final alif in the commentary on Joseph",
+        "evidence": "research/bab/README/",
+        "outcome": "Frequent ending",
+        "observation": "112 of 117 selected Arabic paragraphs end in alif. The mean paragraph rate among all words was 18.1%.",
+        "significance": "Descriptive only",
+        "statistic": "Arabic grammar, cadence and the editor’s selection affect endings.",
+        "prior": "Prior status unverified",
+        "attribution": "Measured here in 58 published excerpts."
+      }
+    ]
+  },
+  {
+    "title": "Earlier notebook searches in the originals",
+    "note": "These entries use the notebook’s saved results. Its underlying corpus files were missing from the attachment, so the full searches could not be rerun from that notebook.",
+    "rows": [
+      {
+        "test": "Uneven remainders modulo 70 in the Book of Names",
+        "evidence": "research/audit/audit/",
+        "outcome": "Sensitive to headings",
+        "observation": "The initial signal weakened when trailing section-mode headings were removed. Alternative letter weights also changed it.",
+        "significance": "No after removing headings",
+        "statistic": "Initial nominal p < .001 after a broad search. The cleaned test gave p = .0532.",
+        "prior": "Yes · earlier notebook",
+        "attribution": "Audited here using saved outputs and code."
+      },
+      {
+        "test": "Section totals in the Qayyúmu’l-Asmáʾ",
+        "evidence": "research/audit/audit/",
+        "outcome": "Did not survive filtering",
+        "observation": "After excluding very short segments and those containing بسم, none of 71 moduli passed the original screen.",
+        "significance": "No after filtering",
+        "statistic": "Zero passed the notebook’s 10% false-discovery threshold, also after deduplicating.",
+        "prior": "Yes · earlier notebook",
+        "attribution": "The two exclusions were applied together."
+      },
+      {
+        "test": "Equal abjad sums for distinct words in the Book of Names",
+        "evidence": "research/audit/audit/",
+        "outcome": "Small exploratory excess",
+        "observation": "2.4% above shuffled words. Anagram pairs were 1.660 times expected and other pairs were 0.987 times expected.",
+        "significance": "Only at the 10% screen",
+        "statistic": "Raw p = .0099. Adjusted q = .0594, above .05. Anagrams share a sum by construction.",
+        "prior": "Yes · earlier notebook",
+        "attribution": "Audited here against the notebook’s breakdown of word pairs."
+      },
+      {
+        "test": "Five names at equal letter skips",
+        "evidence": "research/audit/audit/",
+        "outcome": "No excess detected",
+        "observation": "Three corpora, both directions and steps of 2–100, compared with shuffled whole words.",
+        "significance": "No",
+        "statistic": "Smallest adjusted p = .960.",
+        "prior": "Yes · earlier notebook",
+        "attribution": "Audited here using saved outputs and code."
+      },
+      {
+        "test": "Four references to 202 in Persian passages",
+        "evidence": "research/audit/audit/",
+        "outcome": "One of four fits",
+        "observation": "Only one cited passage says 202 years. The other three refer to 202 thousand years, a weight or a repetition count.",
+        "significance": "Not applicable",
+        "statistic": "The test is whether the unit and the context fit the reading.",
+        "prior": "Yes · earlier notebook",
+        "attribution": "Its four proposed matches were checked against their displayed contexts."
+      }
+    ]
+  },
+  {
+    "title": "Secondary comparisons with English translations",
+    "note": "These checks ask what a translation preserves. Their results do not measure the evidence for a code in an original text.",
+    "rows": [
+      {
+        "test": "Matching remainders in the Arabic Hidden Words",
+        "evidence": "research/paired/README/",
+        "outcome": "No excess detected",
+        "observation": "5 of 71 passages matched modulo 19 using English A = 1 to Z = 26. Shuffled pairs averaged 2.63, with a central 95% range of 0–6.",
+        "significance": "No",
+        "statistic": "Holm-adjusted p = .230.",
+        "prior": "Related test in earlier notebook",
+        "attribution": "This project used numbered passages and shuffled pairs within length groups."
+      },
+      {
+        "test": "Mean letter values in the Arabic Hidden Words",
+        "evidence": "research/paired/README/",
+        "outcome": "No positive association",
+        "observation": "Arabic and English mean values per letter correlated at −.043. Raw sums correlated at .902 and lengths at .948.",
+        "significance": "No",
+        "statistic": "Holm-adjusted p = .619 for a positive association.",
+        "prior": "Related test in earlier notebook",
+        "attribution": "The notebook also compared per-letter values. The statistic and sample differ."
+      },
+      {
+        "test": "Matching remainders in the Báb’s commentary on Joseph",
+        "evidence": "research/bab/README/",
+        "outcome": "No excess detected",
+        "observation": "3 of 47 represented chapters matched modulo 19, against 2.29 expected. Only the selected material for each chapter was counted.",
+        "significance": "No",
+        "statistic": "One-sided shuffle p = .405.",
+        "prior": "Prior status unverified",
+        "attribution": "The earlier notebook had no paired English for the Báb. This study paired the selections."
+      },
+      {
+        "test": "Seven Arabic grid hits at the same English positions",
+        "evidence": "research/geometry/english_trace.json",
+        "outcome": "0 of 7 retained",
+        "observation": "None spelled the corresponding name at the same positions in the translation.",
+        "significance": "Descriptive only",
+        "statistic": "The seven traces were selected because they hit in Arabic.",
+        "prior": "Prior status unverified",
+        "attribution": "This study traced the seven Arabic hits cell by cell."
+      },
+      {
+        "test": "The singular salutation in the Arabic Hidden Words",
+        "evidence": "research/paired/README/",
+        "outcome": "68 of 68 retained",
+        "observation": "All passages beginning yā ibn open with “O Son of” in English. Both openings are absent in the other three.",
+        "significance": "Not applicable",
+        "statistic": "Direct check of the 71 aligned numbered passages.",
+        "prior": "Prior status unverified",
+        "attribution": "Counted here using the published editions."
+      }
+    ]
+  }
+]

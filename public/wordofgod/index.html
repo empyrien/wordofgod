@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#f7f5ed">
   <base href="/wordofgod/">
   <link rel="canonical" href="https://www.empyrien.com/wordofgod/">
-  <title>Word of God · Letters, numbers and the Bahá’í Writings</title>
-  <meta name="description" content="A reproducible study of abjad, manuscript geometry, and what passes from Arabic into English in the writings of the Báb and Bahá’u’lláh.">
+  <title>Word of God · Testing for codes in the Arabic and Persian Bahá’í Writings</title>
+  <meta name="description" content="A reproducible investigation of possible numerical and geometric codes in the original Arabic and Persian writings of the Báb and Bahá’u’lláh, with tests, prior evidence and open questions.">
   <link rel="alternate" type="application/json" href="records/index.json" title="Research records">
   <link rel="preload" href="assets/InstrumentSerif-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="site.css">
@@ -16,27 +16,181 @@
   <a class="skip" href="#main">Skip to research</a>
   <header class="masthead"><div class="wrap masthead-inner">
     <a class="wordmark" href="./" aria-label="Word of God home"><span class="book-mark" aria-hidden="true"></span>Word of God</a>
-    <nav aria-label="Main navigation"><a href="#manuscripts">Manuscripts</a><a href="#translation">Translation</a><a href="contribute/">Contribute</a></nav>
+    <nav aria-label="Main navigation"><a href="#results">Results</a><a href="#open-tests">Open tests</a><a href="contribute/">Contribute</a></nav>
   </div></header>
   <main id="main">
-    <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="kicker">A study of the Bahá’í Writings</p>
-        <h1 id="hero-title">What survives<br>translation?</h1>
-        <p class="standfirst">The Báb and Bahá’u’lláh wrote in a tradition where letters could stand for numbers. Can an English reader recover what those numbers meant?</p>
-        <div class="actions"><a class="primary" href="report/">Read the findings</a><a class="text-link" href="research.zip" download>Download the research <span class="format">ZIP</span></a></div>
+    <section class="register wrap" id="results" aria-labelledby="hero-title">
+      <div class="register-heading">
+        <div><h1 id="hero-title">What we’ve tried</h1><p>Is there a code in the original Arabic and Persian writings of the Báb and Bahá’u’lláh? The tests here chiefly cover Arabic texts and manuscript geometry.</p></div>
+        <div class="register-links"><a href="report/">Full report</a><a href="test-register.json">Register <span class="format">JSON</span></a></div>
       </div>
-      <figure class="hero-figure">
-        <div class="plate-top"><span>Cambridge B.6</span><span>Third ring</span></div>
-        <a class="circle-crop" href="assets/circle-and-grid.png" aria-label="Open the complete circle and grid diagram">
-          <img src="assets/circle-and-grid.png" width="1440" height="800" alt="Measured circle with 19 sectors, each holding one sign group.">
-        </a>
-        <figcaption>The Báb’s circular talisman. The dividers follow the measured angles on the published scan. Each dot marks one sign group.</figcaption>
-      </figure>
+      <!-- research-register:start -->
+<div class="result-table-wrap"><table class="result-table" role="table">
+<caption class="sr-only">Original-language and manuscript tests</caption>
+<thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">What was tried</th><th scope="col" role="columnheader">Result</th><th scope="col" role="columnheader">Statistically significant?</th><th scope="col" role="columnheader">Previously known?</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th scope="row" role="rowheader"><a href="research/persian-bayan-vi-7/">The dowry numbers in the Persian Bayán, VI.7</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">Both values recovered</strong><span>Váḥid (واحد) gives 19. For للّه, the two written lāms give a total of 65 with the final hāʾ. Expanding the doubled lām gives 95.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>Not applicable</strong><span>The Báb supplies both numbers in the Persian passage.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Yes · explicit in the Writings</strong><span>Flagged in the earlier notebook and verified here against the printed page and transcription. <a href="https://www.datocms-assets.com/74307/1741865146-inba_v062-full-doc.pdf#page=205">Printed page 201</a></span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/audit/audit/">The seven allocations in the Aqdas, ¶20</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">Matched all seven</strong><span>Arabic letter values recover every part count and share count in the Báb’s initial scale.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>Not applicable</strong><span>The passage instructs the reader to take the numbers of the letters.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Yes · explicit in the Writings</strong><span>Bahá’u’lláh gives the scale and explains the total of 2,520 in Questions and Answers 5. <a href="https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/9#859838773">Questions and Answers 5</a></span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/geometry/circle/README/">The Báb’s circle, Cambridge B.6</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">Matched both counts</strong><span>19 sectors, each with one sign group in the third ring.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>Not applicable</strong><span>A count on a single artifact with a written construction rule.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Yes · published prescription</strong><span>MacEoin published the instructions and facsimile. The divisions were measured here. <a href="https://bahai-library.com/pdf/m/maceoin_rituals_babism_bahaism_ch-2_larger.pdf#page=50">Construction instructions</a></span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/invocations/results.json">19-letter openings in the Book of Names</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">Recurring form</strong><span>240 of 264 openings have 19 written letters. The count is 76 of 89 distinct formulas.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>Intent undetermined</strong><span>All 240 follow the same 3 + 4 + 6 + 6 template with a repeated epithet.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Yes · earlier notebook</strong><span>Independently recounted on the same incomplete manuscript transcription, INBA 29. <a href="research/audit/audit/">Notebook audit</a></span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/geometry/grids.json">Names and sums in 5 × 5, 9 × 9 and 19 × 19 Arabic grids</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">No excess detected</strong><span>521 opening grids yielded no equal-line square. One Aqdas diagonal spells Bahá.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>No</strong><span>All 18 adjusted p-values were 1.000 for diagonal equality, border divisibility and name hits.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Prior status unverified</strong><span>This study fixed three names and four paths before scoring the Aqdas and selections from the Báb. <a href="research/geometry/protocol/">Reading rules tested</a></span></td>
+</tr>
+</tbody></table></div>
+<p class="register-key">A statistical result uses the threshold stated for that test (usually .05). A manuscript count or an explicit calculation can be checked directly. “Prior status unverified” means the archive has yet to establish who first reported the result.</p>
+<details class="more-results"><summary>More tests in the original Writings (9)</summary>
+<div class="result-table-wrap"><table class="result-table" role="table">
+<caption class="sr-only">More tests in the original Writings</caption>
+<thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">What was tried</th><th scope="col" role="columnheader">Result</th><th scope="col" role="columnheader">Statistically significant?</th><th scope="col" role="columnheader">Previously known?</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th scope="row" role="rowheader"><a href="research/geometry/circle/README/">The fifth ring of the Báb’s circle</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">Partial reading</strong><span>Three alifs and four lāms fall in the expected places in the 19-letter invocation. Some dots are faint.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>Not applicable</strong><span>The reader knew the expected formula. An independent blind reading is open.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Yes · published prescription</strong><span>MacEoin gives the formula. The manuscript was checked against it here.</span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/geometry/circle/README/">The square inside the circle</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">Partly verified</strong><span>A 7 × 7 grid is visible. Of five sampled cells, two clearly show the 1114 motif, two are partly obscured and one is unreadable.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>Not applicable</strong><span>Visual inspection of five of 49 cells.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Motif prescribed</strong><span>The tablet specifies the motif. Grid dimensions and cell legibility were checked here.</span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/geometry/manuscript/README/">Five refrain counts on the Star Tablet</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">One stroke verified</strong><span>12 terminal words on the near-horizontal stroke. The five published counts total 95.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>Not applicable</strong><span>One stroke independently counted on the unmarked facsimile.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Yes · published transcription</strong><span>Aqiqi and Lawson give counts of 20, 17, 12, 19 and 27 for British Library Or 6887.</span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/geometry/manuscript/README/">Names in six chambers of the Star Tablet</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">Matched counts, unequal sums</strong><span>19 designated positions. Mirrored arm pairs have 3 and 3, then 4 and 4 positions. Their name values differ in both pairs.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>Not applicable</strong><span>Descriptive recount of published markers and arithmetic on two pairs.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Map previously published</strong><span>Aqiqi and Lawson document two pentacles. A prediction for a third is open.</span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/bab/README/">Two Arabic names in the commentary on Joseph</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">Exact numerical match</strong><span>Qayyúm (قيوم) and Yúsuf (يوسف) each sum to 156 when counting written consonants.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>Not applicable</strong><span>Exact arithmetic. Counting the doubled consonant changes the first sum.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Yes · documented allusion</strong><span>Browne and Lawson discuss the relationship between the title and Joseph.</span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/bab/README/">Ḥín in the Báb’s epistle to Muḥammad Sháh</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">Exact numerical match</strong><span>The written letters حين give 8 + 10 + 50 = 68. The edition links the word to 1268 AH.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>Not applicable</strong><span>The calculation gives 68. The historical date comes from the annotation.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Yes · edition note</strong><span>The published edition identifies the word and the date.</span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/aqdas/results.json">Aqdas paragraph sums divisible by 9 or 19</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">No excess detected</strong><span>18 of 190 paragraphs were multiples of 9 and 11 were multiples of 19. Shifted boundaries averaged 21.07 and 9.97.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>No</strong><span>Both Holm-adjusted p-values were .824. The numbered paragraph divisions are editorial.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Related test in earlier notebook</strong><span>This study shifted boundaries while preserving the word order and paragraph lengths.</span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/aqdas/transfer_results.json">The alternate hamza rule in another work</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">Did not replicate</strong><span>Omitting standalone hamza gave 17 of 190 multiples of 19 in the Aqdas. The first 101 Súriy-i-Haykal paragraphs gave 7 against 5.37 expected.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>No on follow-up</strong><span>Exploratory Aqdas p = .024 before adjustment. The fixed follow-up rule gave p = .288.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Prior status unverified</strong><span>This project specified the second work and rule before scoring it. <a href="research/aqdas/followup/">Follow-up prediction</a></span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/bab/README/">Final alif in the commentary on Joseph</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">Frequent ending</strong><span>112 of 117 selected Arabic paragraphs end in alif. The mean paragraph rate among all words was 18.1%.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>Descriptive only</strong><span>Arabic grammar, cadence and the editor’s selection affect endings.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Prior status unverified</strong><span>Measured here in 58 published excerpts.</span></td>
+</tr>
+</tbody></table></div>
+</details>
+<details class="more-results"><summary>Earlier notebook searches in the originals (5)</summary>
+<p class="register-key">These entries use the notebook’s saved results. Its underlying corpus files were missing from the attachment, so the full searches could not be rerun from that notebook.</p>
+<div class="result-table-wrap"><table class="result-table" role="table">
+<caption class="sr-only">Earlier notebook searches in the originals</caption>
+<thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">What was tried</th><th scope="col" role="columnheader">Result</th><th scope="col" role="columnheader">Statistically significant?</th><th scope="col" role="columnheader">Previously known?</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th scope="row" role="rowheader"><a href="research/audit/audit/">Uneven remainders modulo 70 in the Book of Names</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">Sensitive to headings</strong><span>The initial signal weakened when trailing section-mode headings were removed. Alternative letter weights also changed it.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>No after removing headings</strong><span>Initial nominal p &lt; .001 after a broad search. The cleaned test gave p = .0532.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Yes · earlier notebook</strong><span>Audited here using saved outputs and code.</span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/audit/audit/">Section totals in the Qayyúmu’l-Asmáʾ</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">Did not survive filtering</strong><span>After excluding very short segments and those containing بسم, none of 71 moduli passed the original screen.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>No after filtering</strong><span>Zero passed the notebook’s 10% false-discovery threshold, also after deduplicating.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Yes · earlier notebook</strong><span>The two exclusions were applied together.</span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/audit/audit/">Equal abjad sums for distinct words in the Book of Names</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">Small exploratory excess</strong><span>2.4% above shuffled words. Anagram pairs were 1.660 times expected and other pairs were 0.987 times expected.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>Only at the 10% screen</strong><span>Raw p = .0099. Adjusted q = .0594, above .05. Anagrams share a sum by construction.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Yes · earlier notebook</strong><span>Audited here against the notebook’s breakdown of word pairs.</span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/audit/audit/">Five names at equal letter skips</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">No excess detected</strong><span>Three corpora, both directions and steps of 2–100, compared with shuffled whole words.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>No</strong><span>Smallest adjusted p = .960.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Yes · earlier notebook</strong><span>Audited here using saved outputs and code.</span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/audit/audit/">Four references to 202 in Persian passages</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">One of four fits</strong><span>Only one cited passage says 202 years. The other three refer to 202 thousand years, a weight or a repetition count.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>Not applicable</strong><span>The test is whether the unit and the context fit the reading.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Yes · earlier notebook</strong><span>Its four proposed matches were checked against their displayed contexts.</span></td>
+</tr>
+</tbody></table></div>
+</details>
+<details class="more-results"><summary>Secondary comparisons with English translations (5)</summary>
+<p class="register-key">These checks ask what a translation preserves. Their results do not measure the evidence for a code in an original text.</p>
+<div class="result-table-wrap"><table class="result-table" role="table">
+<caption class="sr-only">Secondary comparisons with English translations</caption>
+<thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">What was tried</th><th scope="col" role="columnheader">Result</th><th scope="col" role="columnheader">Statistically significant?</th><th scope="col" role="columnheader">Previously known?</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th scope="row" role="rowheader"><a href="research/paired/README/">Matching remainders in the Arabic Hidden Words</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">No excess detected</strong><span>5 of 71 passages matched modulo 19 using English A = 1 to Z = 26. Shuffled pairs averaged 2.63, with a central 95% range of 0–6.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>No</strong><span>Holm-adjusted p = .230.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Related test in earlier notebook</strong><span>This project used numbered passages and shuffled pairs within length groups.</span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/paired/README/">Mean letter values in the Arabic Hidden Words</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">No positive association</strong><span>Arabic and English mean values per letter correlated at −.043. Raw sums correlated at .902 and lengths at .948.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>No</strong><span>Holm-adjusted p = .619 for a positive association.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Related test in earlier notebook</strong><span>The notebook also compared per-letter values. The statistic and sample differ.</span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/bab/README/">Matching remainders in the Báb’s commentary on Joseph</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">No excess detected</strong><span>3 of 47 represented chapters matched modulo 19, against 2.29 expected. Only the selected material for each chapter was counted.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>No</strong><span>One-sided shuffle p = .405.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Prior status unverified</strong><span>The earlier notebook had no paired English for the Báb. This study paired the selections.</span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/geometry/english_trace.json">Seven Arabic grid hits at the same English positions</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">0 of 7 retained</strong><span>None spelled the corresponding name at the same positions in the translation.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>Descriptive only</strong><span>The seven traces were selected because they hit in Arabic.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Prior status unverified</strong><span>This study traced the seven Arabic hits cell by cell.</span></td>
+</tr>
+<tr role="row"><th scope="row" role="rowheader"><a href="research/paired/README/">The singular salutation in the Arabic Hidden Words</a></th>
+<td role="cell" data-label="Result"><strong class="outcome">68 of 68 retained</strong><span>All passages beginning yā ibn open with “O Son of” in English. Both openings are absent in the other three.</span></td>
+<td role="cell" data-label="Statistically significant?"><strong>Not applicable</strong><span>Direct check of the 71 aligned numbered passages.</span></td>
+<td role="cell" data-label="Previously known?"><strong>Prior status unverified</strong><span>Counted here using the published editions.</span></td>
+</tr>
+</tbody></table></div>
+</details>
+      <!-- research-register:end -->
     </section>
+
+    <section class="open-tests" id="open-tests" aria-labelledby="participate-title"><div class="wrap">
+      <div class="open-heading"><h2 id="participate-title">What we haven’t tried</h2><a href="contribute/">Contribute a test or correction</a></div>
+      <p class="open-intro">These four checks are still open in this archive.</p>
+      <div class="open-grid">
+        <article><h3>Can an Arabic letter clue predict a Persian number?</h3><p>Decode a prescription in the Báb’s Arabic <i>Bayán</i> and record the quantity, unit and action before a second reader opens the corresponding passage in his Persian <i>Bayán</i>. The known 202-year example is set aside.</p><a href="research/proposed-original-reading/">Read the proposed test</a></article>
+        <article><h3>A third pentacle</h3><p>Record which of six names belongs in each chamber before viewing another independently catalogued pentacle. Have two readers transcribe the names separately, marking omissions and disagreements.</p><a href="https://github.com/empyrien/wordofgod/issues/1">Join the six-chamber test on GitHub</a></article>
+        <article><h3>The fifth ring, read blind</h3><p>Crop only the fifth ring of Cambridge B.6, isolating its 19 sectors. Shuffle the crops and have two Arabic readers transcribe them independently without the expected invocation. Restore the order and score every letter, including uncertain readings.</p><a href="https://bahai-library.com/pdf/m/maceoin_rituals_babism_bahaism_ch-2_larger.pdf#page=18">View the circular manuscript</a></article>
+        <article><h3>Another <i>Book of Names</i> witness</h3><p>Align the same passages in a separately catalogued copy of the Báb’s <i>Kitáb-i-Asmáʾ</i> and INBA 29. Apply the four-word opening and spelling rules to both. Record where the 19-letter count holds, differs, or is unreadable.</p><a href="https://afnanlibrary.org/inba-volume-29/">View the first witness</a></article>
+      </div>
+    </div></section>
 
     <section class="evidence" id="manuscripts" aria-labelledby="manuscripts-title"><div class="wrap">
       <div class="section-heading"><p class="kicker">Manuscript evidence</p><h2 id="manuscripts-title">Where the page gives a reading order</h2></div>
+      <nav class="case-links" aria-label="Case studies"><a href="#translation">Abjad in the original text</a><a href="#tests-title">Comparisons with chance</a></nav>
       <div class="manuscript-columns">
         <article><h3>The circle</h3>
           <p>A tablet attributed to the Báb tells its maker to divide a circle into 19 sectors and repeat a sign in the third ring. A count of the radial lines in the Cambridge reproduction found <strong>19 sectors</strong>. Each contains one star-flanked sign group.</p>
@@ -52,8 +206,8 @@
     </div></section>
 
     <section class="translation wrap" id="translation" aria-labelledby="translation-title">
-      <div class="section-heading two-up"><div><p class="kicker">From Arabic to English</p><h2 id="translation-title">A number in a word</h2></div>
-        <p>In the Eastern abjad system, each letter of the Arabic alphabet has a numerical value. A passage can provide its own reason for adding particular letters.</p></div>
+      <div class="section-heading two-up"><div><p class="kicker">Abjad in the original text</p><h2 id="translation-title">A number in a word</h2></div>
+        <p>In Eastern abjad, each letter of the Arabic alphabet carries a numerical value. Sometimes the original passage tells us which letters to add. A translation or editorial note can then check the reading.</p></div>
       <div class="calculation">
         <div class="equation" aria-label="Mīm forty, qāf one hundred, tāʾ four hundred, equals five hundred and forty">
           <span class="operand"><b lang="ar">م</b><small>mīm · 40</small></span><span class="operator">+</span>
@@ -64,21 +218,18 @@
         <div><h3>Bahá’u’lláh’s inheritance example</h3><p>Paragraph 20 of the <i>Kitáb-i-Aqdas</i> recounts the Báb’s original inheritance scale. The Arabic word <bdi lang="ar">مقت</bdi> gives 540. The English translation expresses the number directly. All seven groups’ part counts and share counts agree with the Arabic decoding.</p>
           <p class="sources"><a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/kitab-i-aqdas/6#155557124">Arabic paragraph 20</a><a href="https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/5#673024498">English paragraph 20</a></p></div>
       </div>
-      <div class="translation-note"><h3>A clue the translator retained</h3><p>In a letter to Muḥammad Sháh, the Báb uses <i>Ḥín</i>. The English keeps the transliteration in one occurrence. The written letters <bdi lang="ar">حين</bdi> give 8 + 10 + 50 = <strong>68</strong>. The English edition’s note connects the word with the year 1268 AH. The wording and note together tell an English reader which Arabic word to check. <a href="https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/10#361945581">Edition’s note</a></p></div>
+      <div class="translation-note"><h3>The Báb’s allusion to Ḥín</h3><p>In a letter to Muḥammad Sháh, the Báb uses <i>Ḥín</i>. The English keeps the transliteration in one occurrence. The written letters <bdi lang="ar">حين</bdi> give 8 + 10 + 50 = <strong>68</strong>. The English edition’s note connects the word with the year 1268 AH. The wording and note together tell an English reader which Arabic word to check. <a href="https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/10#361945581">Edition’s note</a></p></div>
     </section>
 
     <section class="tests" aria-labelledby="tests-title"><div class="wrap">
-      <div class="section-heading two-up"><div><p class="kicker">Tests against chance</p><h2 id="tests-title">Do the patterns travel?</h2></div>
-        <p>Each experiment defines what counts as a hit, then asks how often the same rule succeeds after changing the pairing or starting point.</p></div>
+      <div class="section-heading two-up"><div><p class="kicker">Tests against chance</p><h2 id="tests-title">Searching prose for a code</h2></div>
+        <p>A striking word along a diagonal can arise by chance. To test the proposed reading, we kept each passage intact and changed the word where the grid began. English offered a separate check on which patterns survive translation.</p></div>
+      <div class="test-row"><h3>Squares imposed on prose</h3><div><p>In paragraph 94 of the <i>Aqdas</i>, four cells on a 9 × 9 diagonal really do spell <i>Bahá</i>. The same positions in English give G A H E. Across 177 Arabic paragraph openings of this size, three target-name hits appeared where other word starts yielded 4.52 on average. None of the 521 opening grids across both works had equal sums in every row, column and main diagonal.</p><p class="sources"><a href="assets/circle-and-grid.png">See the marked cells</a><a href="report/">Study methods and results</a></p></div></div>
       <div class="test-row"><h3>The Arabic <i>Hidden Words</i></h3><div><p>In the 71 numbered passages, Arabic abjad sums and English A–Z sums had the same remainder modulo 19 in <strong>5 passages</strong>. Re-pairing translations of similar length produced a central 95% range of <strong>0–6</strong>. The repeated salutation travelled much better. All 68 instances of the singular <i>yā ibn</i> correspond to “O Son of” in English.</p><p class="sources"><a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/2">Arabic text</a><a href="https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/2">English translation</a></p></div></div>
       <div class="test-row"><h3>The Báb’s commentary on Joseph</h3><div><p>Across the material from <strong>47 represented chapters</strong> of the <i>Qayyúmu’l-Asmáʾ</i>, the paired sums matched modulo 19 three times. Shuffled, similarly long pairings averaged 2.29 matches. This test covers published selections from the work.</p></div></div>
-      <div class="test-row"><h3>Squares imposed on prose</h3><div><p>In paragraph 94 of the <i>Aqdas</i>, four cells on a 9 × 9 diagonal really do spell <i>Bahá</i>. The same positions in English give G A H E. Across 177 Arabic paragraph openings of this size, three target-name hits appeared where other word starts yielded 4.52 on average. None of the 521 opening grids across both works had equal sums in every row, column and main diagonal.</p><p class="sources"><a href="assets/circle-and-grid.png">See the marked cells</a><a href="report/">Study methods and results</a></p></div></div>
+      <figure class="case-figure"><a href="assets/circle-and-grid.png"><img src="assets/circle-and-grid.png" loading="lazy" width="1440" height="800" alt="The Cambridge circle has 19 measured sectors. Four marked cells in the 9 by 9 Aqdas grid spell Bahá."></a><figcaption>The circle follows measured lines in a manuscript. The square uses a reading path imposed on paragraph 94 of the <i>Aqdas</i>.</figcaption></figure>
     </div></section>
 
-    <section class="participate wrap" aria-labelledby="participate-title">
-      <div><p class="kicker">Open question</p><h2 id="participate-title">Can a third pentacle confirm the map?</h2></div>
-      <div><p>The two published examples place six names in corresponding chambers. Choose another independently catalogued pentacle of this type. Record the predicted name in each chamber before opening its image. Two readers can then transcribe it independently and retain disagreements and unreadable regions.</p><p>A different name in a clearly legible chamber would count against the proposed map. A full six-chamber match would strengthen it.</p><a class="primary light" href="contribute/">Contribute a test or correction</a></div>
-    </section>
   </main>
   <footer><div class="wrap foot-inner"><div><span class="footer-title">Word of God</span><p>An independent research project on the writings of the Báb and Bahá’u’lláh.</p></div><nav aria-label="Research resources"><a href="report/">Full report</a><a href="records/index.json">Research records <span class="format">JSON</span></a><a href="research.zip" download>Research files <span class="format">ZIP</span></a><a href="https://github.com/empyrien/wordofgod">GitHub repository</a><a href="contribute/">Contribute</a></nav></div></footer>
 </body>

@@ -22,7 +22,7 @@ REPO = "https://github.com/empyrien/wordofgod"
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
-README.md Findings.md Reproduce.md measurements.json
+README.md Findings.md Reproduce.md persian-bayan-vi-7.md proposed-original-reading.md measurements.json
 aqdas/followup.md aqdas/original.py aqdas/paragraph_totals.csv aqdas/protocol.md aqdas/results.json aqdas/transfer.py aqdas/transfer_results.json
 audit/aqdas_control.py audit/audit.md
 bab/README.md bab/passages.csv bab/test_bab.py
