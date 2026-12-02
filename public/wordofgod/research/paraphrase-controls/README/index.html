@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How much does the chapter order contribute?</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>How much does the chapter order contribute?</h1>
+<p>The six-chapter path through the Báb’s commentary could look unusual in a shuffle that places very different parts of the work next to one another. Related source passages may be clustered simply because neighboring chapters discuss related subjects. Before generating these follow-up scores, we fixed two smaller neighborhoods. We reuse the original four-word matching rule, maximum step of sixty Qur’án verses, three search ranges, and longest-path statistic over all eligible chapter starts. Within each search range, shuffle chapters only within consecutive groups of three, then repeat using groups of five. Start each group at the beginning of its search range and keep the last, possibly shorter group. Each test uses 9,999 shuffles and counts ties. These are sensitivity checks proposed after the six-chapter path had been seen. <a href="../../bab-sequences/protocol/">Discovery protocol</a></p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Which chapters can trade places?</th>
+<th align="right">Shuffles yielding six or more</th>
+<th align="right">One-sided p</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Whole discovery ranges, original comparison</td>
+<td align="right">111 of 9,999</td>
+<td align="right">.0112</td>
+</tr>
+<tr>
+<td>Groups of five neighbors</td>
+<td align="right">151 of 9,999</td>
+<td align="right">.0152</td>
+</tr>
+<tr>
+<td>Groups of three neighbors</td>
+<td align="right">743 of 9,999</td>
+<td align="right">.0744</td>
+</tr>
+</tbody></table></div>
+<p>The most local comparison exceeds the .05 threshold. Allowing only three neighbors to trade places leaves many more rearrangements with a progression at least six chapters long. The Arabic phrases and their order can be verified directly in the two witnesses. The probabilities concern chapter order under the specified comparisons. <a href="../../bab-sequences/README/">Six source passages in both copies</a> · <a href="../results.json">Distributions for both local comparisons</a></p>
+<p>Use the two input editions specified in the discovery report. From the repository root, run the following command.</p>
+<pre><code class="language-sh">python3 research/paraphrase-controls/local.py inba003.txt quran.json neighborhood-results.json
+</code></pre>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

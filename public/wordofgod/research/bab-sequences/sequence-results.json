@@ -1,0 +1,9440 @@
+{
+  "discovery": {
+    "cross": {
+      "path": [
+        [
+          62,
+          [
+            5,
+            73
+          ]
+        ],
+        [
+          63,
+          [
+            6,
+            12
+          ]
+        ],
+        [
+          64,
+          [
+            6,
+            27
+          ]
+        ],
+        [
+          65,
+          [
+            6,
+            44
+          ]
+        ],
+        [
+          66,
+          [
+            6,
+            91
+          ]
+        ],
+        [
+          67,
+          [
+            6,
+            148
+          ]
+        ]
+      ],
+      "score": 6,
+      "permutations": 9999,
+      "exceeded_or_tied": 111,
+      "p": 0.0112,
+      "null_mean": 3.544654465446545,
+      "null_max": 9,
+      "holm_p": 0.0112
+    },
+    "within": {
+      "path": [
+        [
+          107,
+          9,
+          [
+            4,
+            23
+          ]
+        ],
+        [
+          107,
+          12,
+          [
+            4,
+            26
+          ]
+        ],
+        [
+          107,
+          19,
+          [
+            4,
+            30
+          ]
+        ],
+        [
+          107,
+          21,
+          [
+            4,
+            32
+          ]
+        ],
+        [
+          107,
+          23,
+          [
+            4,
+            34
+          ]
+        ],
+        [
+          107,
+          25,
+          [
+            4,
+            36
+          ]
+        ]
+      ],
+      "score": 6,
+      "permutations": 9999,
+      "exceeded_or_tied": 19,
+      "p": 0.002,
+      "null_mean": 3.6192619261926193,
+      "null_max": 6,
+      "holm_p": 0.004
+    }
+  },
+  "controls": [
+    {
+      "cross": [
+        [
+          52,
+          [
+            2,
+            25
+          ]
+        ],
+        [
+          53,
+          [
+            2,
+            74
+          ]
+        ]
+      ],
+      "within": [
+        [
+          52,
+          29,
+          [
+            2,
+            25
+          ]
+        ],
+        [
+          52,
+          32,
+          [
+            2,
+            26
+          ]
+        ],
+        [
+          52,
+          37,
+          [
+            2,
+            28
+          ]
+        ]
+      ]
+    },
+    {
+      "cross": [
+        [
+          84,
+          [
+            13,
+            2
+          ]
+        ],
+        [
+          85,
+          [
+            13,
+            14
+          ]
+        ],
+        [
+          86,
+          [
+            13,
+            30
+          ]
+        ],
+        [
+          87,
+          [
+            14,
+            17
+          ]
+        ],
+        [
+          88,
+          [
+            15,
+            13
+          ]
+        ]
+      ],
+      "within": [
+        [
+          83,
+          24,
+          [
+            11,
+            100
+          ]
+        ],
+        [
+          83,
+          26,
+          [
+            11,
+            101
+          ]
+        ],
+        [
+          83,
+          28,
+          [
+            11,
+            103
+          ]
+        ],
+        [
+          83,
+          30,
+          [
+            11,
+            104
+          ]
+        ]
+      ]
+    }
+  ],
+  "input_sha256": {
+    "inba_export": "7d3ac420bb478e3b39873c6dc12775dc2e10483b033e9c26f6d737d093937189",
+    "quran_json": "d8a8adff387f60ce3ff7dbe3238dd9b27120bfe29d8fcb07ad2e89cad37cefd4"
+  },
+  "chapters": {
+    "1": {
+      "manuscript_page_at_chapter_start": 3,
+      "removed_epigraphs": [],
+      "segment_count": 39
+    },
+    "2": {
+      "manuscript_page_at_chapter_start": 5,
+      "removed_epigraphs": [
+        3
+      ],
+      "segment_count": 40
+    },
+    "3": {
+      "manuscript_page_at_chapter_start": 6,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 40
+    },
+    "4": {
+      "manuscript_page_at_chapter_start": 8,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 38
+    },
+    "5": {
+      "manuscript_page_at_chapter_start": 10,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 40
+    },
+    "6": {
+      "manuscript_page_at_chapter_start": 12,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "7": {
+      "manuscript_page_at_chapter_start": 13,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 37
+    },
+    "8": {
+      "manuscript_page_at_chapter_start": 14,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 38
+    },
+    "9": {
+      "manuscript_page_at_chapter_start": 16,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "10": {
+      "manuscript_page_at_chapter_start": 17,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 38
+    },
+    "11": {
+      "manuscript_page_at_chapter_start": 18,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 38
+    },
+    "12": {
+      "manuscript_page_at_chapter_start": 20,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 40
+    },
+    "13": {
+      "manuscript_page_at_chapter_start": 21,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 38
+    },
+    "14": {
+      "manuscript_page_at_chapter_start": 23,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 40
+    },
+    "15": {
+      "manuscript_page_at_chapter_start": 24,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "16": {
+      "manuscript_page_at_chapter_start": 26,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 41
+    },
+    "17": {
+      "manuscript_page_at_chapter_start": 28,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 41
+    },
+    "18": {
+      "manuscript_page_at_chapter_start": 29,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "19": {
+      "manuscript_page_at_chapter_start": 31,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "20": {
+      "manuscript_page_at_chapter_start": 32,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 41
+    },
+    "21": {
+      "manuscript_page_at_chapter_start": 34,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 40
+    },
+    "22": {
+      "manuscript_page_at_chapter_start": 36,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 40
+    },
+    "23": {
+      "manuscript_page_at_chapter_start": 38,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 36
+    },
+    "24": {
+      "manuscript_page_at_chapter_start": 39,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "25": {
+      "manuscript_page_at_chapter_start": 41,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 38
+    },
+    "26": {
+      "manuscript_page_at_chapter_start": 43,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 41
+    },
+    "27": {
+      "manuscript_page_at_chapter_start": 45,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 42
+    },
+    "28": {
+      "manuscript_page_at_chapter_start": 48,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 41
+    },
+    "29": {
+      "manuscript_page_at_chapter_start": 51,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 43
+    },
+    "30": {
+      "manuscript_page_at_chapter_start": 54,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 40
+    },
+    "31": {
+      "manuscript_page_at_chapter_start": 56,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 40
+    },
+    "32": {
+      "manuscript_page_at_chapter_start": 58,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 34
+    },
+    "33": {
+      "manuscript_page_at_chapter_start": 60,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "34": {
+      "manuscript_page_at_chapter_start": 61,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 38
+    },
+    "35": {
+      "manuscript_page_at_chapter_start": 63,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 37
+    },
+    "36": {
+      "manuscript_page_at_chapter_start": 65,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 40
+    },
+    "37": {
+      "manuscript_page_at_chapter_start": 67,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "38": {
+      "manuscript_page_at_chapter_start": 69,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "39": {
+      "manuscript_page_at_chapter_start": 70,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 40
+    },
+    "40": {
+      "manuscript_page_at_chapter_start": 73,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 38
+    },
+    "41": {
+      "manuscript_page_at_chapter_start": 74,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "42": {
+      "manuscript_page_at_chapter_start": 77,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 40
+    },
+    "43": {
+      "manuscript_page_at_chapter_start": 79,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 38
+    },
+    "44": {
+      "manuscript_page_at_chapter_start": 81,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "45": {
+      "manuscript_page_at_chapter_start": 83,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 38
+    },
+    "46": {
+      "manuscript_page_at_chapter_start": 84,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 36
+    },
+    "47": {
+      "manuscript_page_at_chapter_start": 86,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 42
+    },
+    "48": {
+      "manuscript_page_at_chapter_start": 90,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 41
+    },
+    "49": {
+      "manuscript_page_at_chapter_start": 92,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "50": {
+      "manuscript_page_at_chapter_start": 95,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 38
+    },
+    "51": {
+      "manuscript_page_at_chapter_start": 98,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 40
+    },
+    "52": {
+      "manuscript_page_at_chapter_start": 100,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 40
+    },
+    "53": {
+      "manuscript_page_at_chapter_start": 102,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 41
+    },
+    "54": {
+      "manuscript_page_at_chapter_start": 105,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 41
+    },
+    "55": {
+      "manuscript_page_at_chapter_start": 107,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 41
+    },
+    "56": {
+      "manuscript_page_at_chapter_start": 110,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "57": {
+      "manuscript_page_at_chapter_start": 112,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 38
+    },
+    "58": {
+      "manuscript_page_at_chapter_start": 114,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 41
+    },
+    "59": {
+      "manuscript_page_at_chapter_start": 116,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "60": {
+      "manuscript_page_at_chapter_start": 118,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "61": {
+      "manuscript_page_at_chapter_start": 120,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 40
+    },
+    "62": {
+      "manuscript_page_at_chapter_start": 122,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "63": {
+      "manuscript_page_at_chapter_start": 124,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 41
+    },
+    "64": {
+      "manuscript_page_at_chapter_start": 127,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 41
+    },
+    "65": {
+      "manuscript_page_at_chapter_start": 129,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 38
+    },
+    "66": {
+      "manuscript_page_at_chapter_start": 131,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 40
+    },
+    "67": {
+      "manuscript_page_at_chapter_start": 134,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 44
+    },
+    "68": {
+      "manuscript_page_at_chapter_start": 136,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 41
+    },
+    "69": {
+      "manuscript_page_at_chapter_start": 139,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 37
+    },
+    "70": {
+      "manuscript_page_at_chapter_start": 141,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "71": {
+      "manuscript_page_at_chapter_start": 143,
+      "removed_epigraphs": [
+        1
+      ],
+      "segment_count": 40
+    },
+    "72": {
+      "manuscript_page_at_chapter_start": 145,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 40
+    },
+    "73": {
+      "manuscript_page_at_chapter_start": 148,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 41
+    },
+    "74": {
+      "manuscript_page_at_chapter_start": 150,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 40
+    },
+    "75": {
+      "manuscript_page_at_chapter_start": 152,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 40
+    },
+    "76": {
+      "manuscript_page_at_chapter_start": 153,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "77": {
+      "manuscript_page_at_chapter_start": 155,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 41
+    },
+    "78": {
+      "manuscript_page_at_chapter_start": 157,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 37
+    },
+    "79": {
+      "manuscript_page_at_chapter_start": 158,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "80": {
+      "manuscript_page_at_chapter_start": 160,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "81": {
+      "manuscript_page_at_chapter_start": 162,
+      "removed_epigraphs": [
+        2,
+        3
+      ],
+      "segment_count": 40
+    },
+    "82": {
+      "manuscript_page_at_chapter_start": 164,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "83": {
+      "manuscript_page_at_chapter_start": 166,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 40
+    },
+    "84": {
+      "manuscript_page_at_chapter_start": 168,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 42
+    },
+    "85": {
+      "manuscript_page_at_chapter_start": 170,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 37
+    },
+    "86": {
+      "manuscript_page_at_chapter_start": 172,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 37
+    },
+    "87": {
+      "manuscript_page_at_chapter_start": 175,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 40
+    },
+    "88": {
+      "manuscript_page_at_chapter_start": 177,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 40
+    },
+    "89": {
+      "manuscript_page_at_chapter_start": 180,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "90": {
+      "manuscript_page_at_chapter_start": 182,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "91": {
+      "manuscript_page_at_chapter_start": 184,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 37
+    },
+    "92": {
+      "manuscript_page_at_chapter_start": 186,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 40
+    },
+    "93": {
+      "manuscript_page_at_chapter_start": 189,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 37
+    },
+    "94": {
+      "manuscript_page_at_chapter_start": 191,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "95": {
+      "manuscript_page_at_chapter_start": 193,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 38
+    },
+    "96": {
+      "manuscript_page_at_chapter_start": 195,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 40
+    },
+    "97": {
+      "manuscript_page_at_chapter_start": 197,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 37
+    },
+    "98": {
+      "manuscript_page_at_chapter_start": 200,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 41
+    },
+    "99": {
+      "manuscript_page_at_chapter_start": 202,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 41
+    },
+    "100": {
+      "manuscript_page_at_chapter_start": 204,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 38
+    },
+    "101": {
+      "manuscript_page_at_chapter_start": 206,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 40
+    },
+    "102": {
+      "manuscript_page_at_chapter_start": 209,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "103": {
+      "manuscript_page_at_chapter_start": 212,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 38
+    },
+    "104": {
+      "manuscript_page_at_chapter_start": 214,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "105": {
+      "manuscript_page_at_chapter_start": 216,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 41
+    },
+    "106": {
+      "manuscript_page_at_chapter_start": 218,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 39
+    },
+    "107": {
+      "manuscript_page_at_chapter_start": 220,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 34
+    },
+    "108": {
+      "manuscript_page_at_chapter_start": 223,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 43
+    },
+    "109": {
+      "manuscript_page_at_chapter_start": 225,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 42
+    },
+    "110": {
+      "manuscript_page_at_chapter_start": 229,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 43
+    },
+    "111": {
+      "manuscript_page_at_chapter_start": 232,
+      "removed_epigraphs": [
+        2
+      ],
+      "segment_count": 44
+    }
+  },
+  "sensitivity": {
+    "removed_common_sources": [
+      [
+        4,
+        34
+      ],
+      [
+        4,
+        56
+      ],
+      [
+        42,
+        11
+      ]
+    ],
+    "remaining": {
+      "cross": {
+        "path": [
+          [
+            62,
+            [
+              5,
+              73
+            ]
+          ],
+          [
+            63,
+            [
+              6,
+              12
+            ]
+          ],
+          [
+            64,
+            [
+              6,
+              27
+            ]
+          ],
+          [
+            65,
+            [
+              6,
+              44
+            ]
+          ],
+          [
+            66,
+            [
+              6,
+              91
+            ]
+          ],
+          [
+            67,
+            [
+              6,
+              148
+            ]
+          ]
+        ],
+        "score": 6,
+        "permutations": 9999,
+        "exceeded_or_tied": 9,
+        "p": 0.001,
+        "null_mean": 3.1365136513651364,
+        "null_max": 6,
+        "holm_p": 0.002
+      },
+      "within": {
+        "path": [
+          [
+            37,
+            4,
+            [
+              18,
+              1
+            ]
+          ],
+          [
+            37,
+            5,
+            [
+              18,
+              2
+            ]
+          ],
+          [
+            37,
+            10,
+            [
+              18,
+              5
+            ]
+          ],
+          [
+            37,
+            11,
+            [
+              18,
+              7
+            ]
+          ],
+          [
+            37,
+            12,
+            [
+              18,
+              9
+            ]
+          ]
+        ],
+        "score": 5,
+        "permutations": 9999,
+        "exceeded_or_tied": 326,
+        "p": 0.0327,
+        "null_mean": 3.45994599459946,
+        "null_max": 5,
+        "holm_p": 0.0327
+      }
+    },
+    "six_chapter_block_shuffle": {
+      "path": [
+        [
+          62,
+          [
+            5,
+            73
+          ]
+        ],
+        [
+          63,
+          [
+            6,
+            12
+          ]
+        ],
+        [
+          64,
+          [
+            6,
+            27
+          ]
+        ],
+        [
+          65,
+          [
+            6,
+            44
+          ]
+        ],
+        [
+          66,
+          [
+            6,
+            91
+          ]
+        ],
+        [
+          67,
+          [
+            6,
+            148
+          ]
+        ]
+      ],
+      "score": 6,
+      "permutations": 9999,
+      "exceeded_or_tied": 139,
+      "p": 0.014,
+      "null_mean": 3.771977197719772,
+      "null_max": 7,
+      "holm_p": 0.014
+    },
+    "excluding_lawson_chapters_49_50": {
+      "cross": {
+        "path": [
+          [
+            62,
+            [
+              5,
+              73
+            ]
+          ],
+          [
+            63,
+            [
+              6,
+              12
+            ]
+          ],
+          [
+            64,
+            [
+              6,
+              27
+            ]
+          ],
+          [
+            65,
+            [
+              6,
+              44
+            ]
+          ],
+          [
+            66,
+            [
+              6,
+              91
+            ]
+          ],
+          [
+            67,
+            [
+              6,
+              148
+            ]
+          ]
+        ],
+        "score": 6,
+        "permutations": 9999,
+        "exceeded_or_tied": 134,
+        "p": 0.0135,
+        "null_mean": 3.5142514251425143,
+        "null_max": 8,
+        "holm_p": 0.0135
+      },
+      "within": {
+        "path": [
+          [
+            107,
+            9,
+            [
+              4,
+              23
+            ]
+          ],
+          [
+            107,
+            12,
+            [
+              4,
+              26
+            ]
+          ],
+          [
+            107,
+            19,
+            [
+              4,
+              30
+            ]
+          ],
+          [
+            107,
+            21,
+            [
+              4,
+              32
+            ]
+          ],
+          [
+            107,
+            23,
+            [
+              4,
+              34
+            ]
+          ],
+          [
+            107,
+            25,
+            [
+              4,
+              36
+            ]
+          ]
+        ],
+        "score": 6,
+        "permutations": 9999,
+        "exceeded_or_tied": 16,
+        "p": 0.0017,
+        "null_mean": 3.617261726172617,
+        "null_max": 6,
+        "holm_p": 0.0034
+      }
+    }
+  },
+  "evidence": [
+    {
+      "chapter": 1,
+      "segment": 3,
+      "quran_ref": [
+        43,
+        4
+      ],
+      "fingerprints": [
+        "ام الكتب لدينا لعلي",
+        "في ام الكتب لدينا"
+      ]
+    },
+    {
+      "chapter": 1,
+      "segment": 5,
+      "quran_ref": [
+        10,
+        6
+      ],
+      "fingerprints": [
+        "الله في السموت ولرض"
+      ]
+    },
+    {
+      "chapter": 1,
+      "segment": 6,
+      "quran_ref": [
+        13,
+        43
+      ],
+      "fingerprints": [
+        "ومن عنده علم الكتب"
+      ]
+    },
+    {
+      "chapter": 1,
+      "segment": 8,
+      "quran_ref": [
+        25,
+        6
+      ],
+      "fingerprints": [
+        "السر في السموت ولرض"
+      ]
+    },
+    {
+      "chapter": 1,
+      "segment": 10,
+      "quran_ref": [
+        3,
+        18
+      ],
+      "fingerprints": [
+        "اله الا هو ولمليكة",
+        "بلقسط لا اله الا"
+      ]
+    },
+    {
+      "chapter": 1,
+      "segment": 28,
+      "quran_ref": [
+        19,
+        40
+      ],
+      "fingerprints": [
+        "نرث الرض ومن عليها"
+      ]
+    },
+    {
+      "chapter": 1,
+      "segment": 36,
+      "quran_ref": [
+        47,
+        7
+      ],
+      "fingerprints": [
+        "ان تنصروا الله ينصركم"
+      ]
+    },
+    {
+      "chapter": 1,
+      "segment": 37,
+      "quran_ref": [
+        17,
+        7
+      ],
+      "fingerprints": [
+        "احسنتم احسنتم لنفسكم ون",
+        "ان احسنتم احسنتم لنفسكم"
+      ]
+    },
+    {
+      "chapter": 1,
+      "segment": 40,
+      "quran_ref": [
+        6,
+        18
+      ],
+      "fingerprints": [
+        "القهر فوق عبده وهو"
+      ]
+    },
+    {
+      "chapter": 2,
+      "segment": 11,
+      "quran_ref": [
+        82,
+        19
+      ],
+      "fingerprints": [
+        "لا تملك نفس لنفس"
+      ]
+    },
+    {
+      "chapter": 2,
+      "segment": 13,
+      "quran_ref": [
+        17,
+        88
+      ],
+      "fingerprints": [
+        "اجتمعت النس ولجن علي",
+        "النس ولجن علي ان",
+        "علي ان يتوا بمثل",
+        "ولجن علي ان يتوا",
+        "ولو كن بعضهم لبعض"
+      ]
+    },
+    {
+      "chapter": 2,
+      "segment": 24,
+      "quran_ref": [
+        48,
+        11
+      ],
+      "fingerprints": [
+        "الله بما تعملون خبيرا"
+      ]
+    },
+    {
+      "chapter": 2,
+      "segment": 34,
+      "quran_ref": [
+        18,
+        1
+      ],
+      "fingerprints": [
+        "الحمد لله الذي انزل"
+      ]
+    },
+    {
+      "chapter": 2,
+      "segment": 37,
+      "quran_ref": [
+        2,
+        281
+      ],
+      "fingerprints": [
+        "ترجعون فيه الي الله"
+      ]
+    },
+    {
+      "chapter": 2,
+      "segment": 38,
+      "quran_ref": [
+        2,
+        285
+      ],
+      "fingerprints": [
+        "اليه من ربه ولمومنون",
+        "انزل اليه من ربه",
+        "بما انزل اليه من",
+        "من ربه ولمومنون كل"
+      ]
+    },
+    {
+      "chapter": 2,
+      "segment": 39,
+      "quran_ref": [
+        4,
+        28
+      ],
+      "fingerprints": [
+        "الله ان يخفف عنكم",
+        "يريد الله ان يخفف"
+      ]
+    },
+    {
+      "chapter": 3,
+      "segment": 5,
+      "quran_ref": [
+        39,
+        28
+      ],
+      "fingerprints": [
+        "عربيا غير ذي عوج"
+      ]
+    },
+    {
+      "chapter": 3,
+      "segment": 10,
+      "quran_ref": [
+        3,
+        5
+      ],
+      "fingerprints": [
+        "عليه شيء في الرض",
+        "لا يخفي عليه شيء",
+        "يخفي عليه شيء في"
+      ]
+    },
+    {
+      "chapter": 3,
+      "segment": 10,
+      "quran_ref": [
+        36,
+        12
+      ],
+      "fingerprints": [
+        "وكل شيء احصينه في"
+      ]
+    },
+    {
+      "chapter": 3,
+      "segment": 12,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 3,
+      "segment": 14,
+      "quran_ref": [
+        3,
+        8
+      ],
+      "fingerprints": [
+        "اذ هديتنا وهب لنا",
+        "بعد اذ هديتنا وهب",
+        "هديتنا وهب لنا من"
+      ]
+    },
+    {
+      "chapter": 3,
+      "segment": 17,
+      "quran_ref": [
+        35,
+        1
+      ],
+      "fingerprints": [
+        "لله فطر السموت ولرض"
+      ]
+    },
+    {
+      "chapter": 3,
+      "segment": 19,
+      "quran_ref": [
+        2,
+        80
+      ],
+      "fingerprints": [
+        "النر الا ايما معدودة"
+      ]
+    },
+    {
+      "chapter": 3,
+      "segment": 23,
+      "quran_ref": [
+        4,
+        144
+      ],
+      "fingerprints": [
+        "تتخذوا الكفرين اوليء من",
+        "لا تتخذوا الكفرين اوليء"
+      ]
+    },
+    {
+      "chapter": 3,
+      "segment": 25,
+      "quran_ref": [
+        4,
+        171
+      ],
+      "fingerprints": [
+        "تقولوا علي الله الا"
+      ]
+    },
+    {
+      "chapter": 3,
+      "segment": 37,
+      "quran_ref": [
+        19,
+        36
+      ],
+      "fingerprints": [
+        "ون الله ربي وربكم"
+      ]
+    },
+    {
+      "chapter": 3,
+      "segment": 42,
+      "quran_ref": [
+        3,
+        64
+      ],
+      "fingerprints": [
+        "بعضا ارببا من دون"
+      ]
+    },
+    {
+      "chapter": 3,
+      "segment": 42,
+      "quran_ref": [
+        42,
+        11
+      ],
+      "fingerprints": [
+        "ليس كمثله شيء وهو"
+      ]
+    },
+    {
+      "chapter": 4,
+      "segment": 22,
+      "quran_ref": [
+        10,
+        35
+      ],
+      "fingerprints": [
+        "فما لكم كيف تحكمون"
+      ]
+    },
+    {
+      "chapter": 4,
+      "segment": 26,
+      "quran_ref": [
+        29,
+        6
+      ],
+      "fingerprints": [
+        "الله لغني عن العلمين"
+      ]
+    },
+    {
+      "chapter": 4,
+      "segment": 39,
+      "quran_ref": [
+        18,
+        37
+      ],
+      "fingerprints": [
+        "نطفة ثم سويك رجلا"
+      ]
+    },
+    {
+      "chapter": 5,
+      "segment": 36,
+      "quran_ref": [
+        13,
+        20
+      ],
+      "fingerprints": [
+        "الذين يوفون بعهد الله",
+        "يوفون بعهد الله ولا"
+      ]
+    },
+    {
+      "chapter": 5,
+      "segment": 37,
+      "quran_ref": [
+        24,
+        62
+      ],
+      "fingerprints": [
+        "اوليك الذين يومنون بلله"
+      ]
+    },
+    {
+      "chapter": 6,
+      "segment": 7,
+      "quran_ref": [
+        3,
+        31
+      ],
+      "fingerprints": [
+        "ان كنتم تحبون الله"
+      ]
+    },
+    {
+      "chapter": 6,
+      "segment": 8,
+      "quran_ref": [
+        99,
+        7
+      ],
+      "fingerprints": [
+        "فمن يعمل مثقل ذرة"
+      ]
+    },
+    {
+      "chapter": 6,
+      "segment": 9,
+      "quran_ref": [
+        99,
+        8
+      ],
+      "fingerprints": [
+        "ومن يعمل مثقل ذرة"
+      ]
+    },
+    {
+      "chapter": 6,
+      "segment": 38,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 7,
+      "segment": 21,
+      "quran_ref": [
+        76,
+        9
+      ],
+      "fingerprints": [
+        "لا نريد منكم جزء"
+      ]
+    },
+    {
+      "chapter": 7,
+      "segment": 26,
+      "quran_ref": [
+        2,
+        28
+      ],
+      "fingerprints": [
+        "تكفرون بلله وكنتم اموتا"
+      ]
+    },
+    {
+      "chapter": 7,
+      "segment": 27,
+      "quran_ref": [
+        30,
+        40
+      ],
+      "fingerprints": [
+        "ثم رزقكم ثم يميتكم",
+        "خلقكم ثم رزقكم ثم",
+        "رزقكم ثم يميتكم ثم"
+      ]
+    },
+    {
+      "chapter": 7,
+      "segment": 27,
+      "quran_ref": [
+        44,
+        41
+      ],
+      "fingerprints": [
+        "يغني مولي عن مولي",
+        "يوم لا يغني مولي"
+      ]
+    },
+    {
+      "chapter": 7,
+      "segment": 28,
+      "quran_ref": [
+        78,
+        38
+      ],
+      "fingerprints": [
+        "يوم يقوم الروح ولمليكة"
+      ]
+    },
+    {
+      "chapter": 7,
+      "segment": 29,
+      "quran_ref": [
+        2,
+        111
+      ],
+      "fingerprints": [
+        "لن يدخل الجنة الا",
+        "يدخل الجنة الا من"
+      ]
+    },
+    {
+      "chapter": 7,
+      "segment": 31,
+      "quran_ref": [
+        2,
+        111
+      ],
+      "fingerprints": [
+        "لن يدخل الجنة الا",
+        "يدخل الجنة الا من"
+      ]
+    },
+    {
+      "chapter": 7,
+      "segment": 34,
+      "quran_ref": [
+        78,
+        38
+      ],
+      "fingerprints": [
+        "اذن له الرحمن وقل"
+      ]
+    },
+    {
+      "chapter": 8,
+      "segment": 4,
+      "quran_ref": [
+        33,
+        52
+      ],
+      "fingerprints": [
+        "علي كل شيء رقيبا"
+      ]
+    },
+    {
+      "chapter": 8,
+      "segment": 35,
+      "quran_ref": [
+        51,
+        23
+      ],
+      "fingerprints": [
+        "فورب السمء ولرض انه"
+      ]
+    },
+    {
+      "chapter": 8,
+      "segment": 40,
+      "quran_ref": [
+        11,
+        114
+      ],
+      "fingerprints": [
+        "طرفي النهر وزلفا من"
+      ]
+    },
+    {
+      "chapter": 9,
+      "segment": 8,
+      "quran_ref": [
+        20,
+        5
+      ],
+      "fingerprints": [
+        "الرحمن علي العرش استوي"
+      ]
+    },
+    {
+      "chapter": 9,
+      "segment": 12,
+      "quran_ref": [
+        33,
+        52
+      ],
+      "fingerprints": [
+        "علي كل شيء رقيبا"
+      ]
+    },
+    {
+      "chapter": 9,
+      "segment": 24,
+      "quran_ref": [
+        17,
+        88
+      ],
+      "fingerprints": [
+        "ان يتوا بمثل هذا"
+      ]
+    },
+    {
+      "chapter": 9,
+      "segment": 26,
+      "quran_ref": [
+        17,
+        88
+      ],
+      "fingerprints": [
+        "اجتمعت النس ولجن علي",
+        "النس ولجن علي ان",
+        "ان يتوا بمثل هذا",
+        "علي ان يتوا بمثل",
+        "ولجن علي ان يتوا"
+      ]
+    },
+    {
+      "chapter": 9,
+      "segment": 32,
+      "quran_ref": [
+        2,
+        85
+      ],
+      "fingerprints": [
+        "افتومنون ببعض الكتب وتكفرون"
+      ]
+    },
+    {
+      "chapter": 9,
+      "segment": 35,
+      "quran_ref": [
+        67,
+        12
+      ],
+      "fingerprints": [
+        "ان الذين يخشون ربهم"
+      ]
+    },
+    {
+      "chapter": 9,
+      "segment": 37,
+      "quran_ref": [
+        3,
+        31
+      ],
+      "fingerprints": [
+        "ان كنتم تحبون الله",
+        "كنتم تحبون الله فتبعوني"
+      ]
+    },
+    {
+      "chapter": 9,
+      "segment": 40,
+      "quran_ref": [
+        16,
+        1
+      ],
+      "fingerprints": [
+        "اتي امر الله فلا",
+        "امر الله فلا تستعجلوه"
+      ]
+    },
+    {
+      "chapter": 10,
+      "segment": 24,
+      "quran_ref": [
+        14,
+        9
+      ],
+      "fingerprints": [
+        "نبوا الذين من قبلكم",
+        "يتكم نبوا الذين من"
+      ]
+    },
+    {
+      "chapter": 10,
+      "segment": 25,
+      "quran_ref": [
+        57,
+        21
+      ],
+      "fingerprints": [
+        "عرضها كعرض السمء ولرض",
+        "كعرض السمء ولرض اعدت"
+      ]
+    },
+    {
+      "chapter": 10,
+      "segment": 27,
+      "quran_ref": [
+        41,
+        31
+      ],
+      "fingerprints": [
+        "فيها ما تشتهي انفسكم"
+      ]
+    },
+    {
+      "chapter": 10,
+      "segment": 39,
+      "quran_ref": [
+        50,
+        9
+      ],
+      "fingerprints": [
+        "من السمء مء مبركا"
+      ]
+    },
+    {
+      "chapter": 10,
+      "segment": 40,
+      "quran_ref": [
+        25,
+        54
+      ],
+      "fingerprints": [
+        "المء بشرا فجعله نسبا",
+        "خلق من المء بشرا",
+        "من المء بشرا فجعله"
+      ]
+    },
+    {
+      "chapter": 11,
+      "segment": 29,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 12,
+      "segment": 19,
+      "quran_ref": [
+        33,
+        72
+      ],
+      "fingerprints": [
+        "السموت ولرض ولجبل فبين",
+        "ان يحملنها وشفقن منها",
+        "علي السموت ولرض ولجبل",
+        "فبين ان يحملنها وشفقن",
+        "ولجبل فبين ان يحملنها",
+        "ولرض ولجبل فبين ان"
+      ]
+    },
+    {
+      "chapter": 13,
+      "segment": 8,
+      "quran_ref": [
+        36,
+        40
+      ],
+      "fingerprints": [
+        "الشمس ينبغي لها ان",
+        "لا الشمس ينبغي لها",
+        "لها ان تدرك القمر",
+        "ينبغي لها ان تدرك"
+      ]
+    },
+    {
+      "chapter": 13,
+      "segment": 13,
+      "quran_ref": [
+        15,
+        96
+      ],
+      "fingerprints": [
+        "يجعلون مع الله الها"
+      ]
+    },
+    {
+      "chapter": 13,
+      "segment": 21,
+      "quran_ref": [
+        71,
+        13
+      ],
+      "fingerprints": [
+        "لكم لا ترجون لله"
+      ]
+    },
+    {
+      "chapter": 14,
+      "segment": 5,
+      "quran_ref": [
+        33,
+        2
+      ],
+      "fingerprints": [
+        "يوحي اليك من ربك"
+      ]
+    },
+    {
+      "chapter": 14,
+      "segment": 13,
+      "quran_ref": [
+        57,
+        8
+      ],
+      "fingerprints": [
+        "لكم لا تومنون بلله"
+      ]
+    },
+    {
+      "chapter": 14,
+      "segment": 17,
+      "quran_ref": [
+        42,
+        11
+      ],
+      "fingerprints": [
+        "ليس كمثله شيء وهو"
+      ]
+    },
+    {
+      "chapter": 14,
+      "segment": 17,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 14,
+      "segment": 18,
+      "quran_ref": [
+        4,
+        26
+      ],
+      "fingerprints": [
+        "سنن الذين من قبلكم"
+      ]
+    },
+    {
+      "chapter": 14,
+      "segment": 19,
+      "quran_ref": [
+        48,
+        23
+      ],
+      "fingerprints": [
+        "سنة الله التي قد"
+      ]
+    },
+    {
+      "chapter": 14,
+      "segment": 32,
+      "quran_ref": [
+        18,
+        44
+      ],
+      "fingerprints": [
+        "هنلك الولية لله الحق"
+      ]
+    },
+    {
+      "chapter": 14,
+      "segment": 34,
+      "quran_ref": [
+        13,
+        13
+      ],
+      "fingerprints": [
+        "الرعد بحمده ولمليكة من",
+        "بحمده ولمليكة من خيفته"
+      ]
+    },
+    {
+      "chapter": 14,
+      "segment": 35,
+      "quran_ref": [
+        17,
+        44
+      ],
+      "fingerprints": [
+        "شيء الا يسبح بحمده"
+      ]
+    },
+    {
+      "chapter": 15,
+      "segment": 6,
+      "quran_ref": [
+        31,
+        26
+      ],
+      "fingerprints": [
+        "ان الله هو الغني"
+      ]
+    },
+    {
+      "chapter": 15,
+      "segment": 20,
+      "quran_ref": [
+        8,
+        17
+      ],
+      "fingerprints": [
+        "اذ رميت ولكن الله",
+        "رميت اذ رميت ولكن",
+        "وما رميت اذ رميت"
+      ]
+    },
+    {
+      "chapter": 15,
+      "segment": 21,
+      "quran_ref": [
+        6,
+        120
+      ],
+      "fingerprints": [
+        "ان الذين يكسبون الثم"
+      ]
+    },
+    {
+      "chapter": 15,
+      "segment": 24,
+      "quran_ref": [
+        2,
+        90
+      ],
+      "fingerprints": [
+        "الله من فضله علي"
+      ]
+    },
+    {
+      "chapter": 16,
+      "segment": 6,
+      "quran_ref": [
+        45,
+        29
+      ],
+      "fingerprints": [
+        "كتبنا ينطق عليكم بلحق",
+        "هذا كتبنا ينطق عليكم"
+      ]
+    },
+    {
+      "chapter": 16,
+      "segment": 42,
+      "quran_ref": [
+        59,
+        7
+      ],
+      "fingerprints": [
+        "الرسول فخذوه وما نهيكم",
+        "فخذوه وما نهيكم عنه",
+        "وما نهيكم عنه فنتهوا"
+      ]
+    },
+    {
+      "chapter": 17,
+      "segment": 4,
+      "quran_ref": [
+        2,
+        2
+      ],
+      "fingerprints": [
+        "ذلك الكتب لا ريب"
+      ]
+    },
+    {
+      "chapter": 17,
+      "segment": 15,
+      "quran_ref": [
+        44,
+        6
+      ],
+      "fingerprints": [
+        "ربك انه هو السميع"
+      ]
+    },
+    {
+      "chapter": 17,
+      "segment": 23,
+      "quran_ref": [
+        20,
+        14
+      ],
+      "fingerprints": [
+        "الا انا فعبدني وقم",
+        "اله الا انا فعبدني",
+        "انا فعبدني وقم الصلوة"
+      ]
+    },
+    {
+      "chapter": 17,
+      "segment": 23,
+      "quran_ref": [
+        43,
+        86
+      ],
+      "fingerprints": [
+        "الذين يدعون من دونه"
+      ]
+    },
+    {
+      "chapter": 17,
+      "segment": 35,
+      "quran_ref": [
+        42,
+        23
+      ],
+      "fingerprints": [
+        "الا المودة في القربي"
+      ]
+    },
+    {
+      "chapter": 17,
+      "segment": 40,
+      "quran_ref": [
+        17,
+        85
+      ],
+      "fingerprints": [
+        "وما اوتيتم من العلم"
+      ]
+    },
+    {
+      "chapter": 18,
+      "segment": 21,
+      "quran_ref": [
+        13,
+        39
+      ],
+      "fingerprints": [
+        "الله ما يشء ويثبت"
+      ]
+    },
+    {
+      "chapter": 18,
+      "segment": 24,
+      "quran_ref": [
+        2,
+        167
+      ],
+      "fingerprints": [
+        "يريهم الله اعملهم حسرت"
+      ]
+    },
+    {
+      "chapter": 18,
+      "segment": 25,
+      "quran_ref": [
+        24,
+        39
+      ],
+      "fingerprints": [
+        "بقيعة يحسبه الظمن مء",
+        "كسرب بقيعة يحسبه الظمن"
+      ]
+    },
+    {
+      "chapter": 19,
+      "segment": 36,
+      "quran_ref": [
+        17,
+        51
+      ],
+      "fingerprints": [
+        "ويقولون متي هو قل"
+      ]
+    },
+    {
+      "chapter": 20,
+      "segment": 4,
+      "quran_ref": [
+        33,
+        2
+      ],
+      "fingerprints": [
+        "يوحي اليك من ربك"
+      ]
+    },
+    {
+      "chapter": 20,
+      "segment": 20,
+      "quran_ref": [
+        3,
+        31
+      ],
+      "fingerprints": [
+        "ان كنتم تحبون الله"
+      ]
+    },
+    {
+      "chapter": 20,
+      "segment": 30,
+      "quran_ref": [
+        7,
+        31
+      ],
+      "fingerprints": [
+        "خذوا زينتكم عند كل",
+        "زينتكم عند كل مسجد"
+      ]
+    },
+    {
+      "chapter": 21,
+      "segment": 10,
+      "quran_ref": [
+        17,
+        81
+      ],
+      "fingerprints": [
+        "جء الحق وزهق البطل"
+      ]
+    },
+    {
+      "chapter": 21,
+      "segment": 35,
+      "quran_ref": [
+        2,
+        34
+      ],
+      "fingerprints": [
+        "الا ابليس ابي وستكبر"
+      ]
+    },
+    {
+      "chapter": 21,
+      "segment": 36,
+      "quran_ref": [
+        114,
+        5
+      ],
+      "fingerprints": [
+        "الذي يوسوس في صدور",
+        "يوسوس في صدور النس"
+      ]
+    },
+    {
+      "chapter": 21,
+      "segment": 36,
+      "quran_ref": [
+        33,
+        52
+      ],
+      "fingerprints": [
+        "علي كل شيء رقيبا"
+      ]
+    },
+    {
+      "chapter": 22,
+      "segment": 15,
+      "quran_ref": [
+        67,
+        12
+      ],
+      "fingerprints": [
+        "ان الذين يخشون ربهم"
+      ]
+    },
+    {
+      "chapter": 23,
+      "segment": 4,
+      "quran_ref": [
+        2,
+        2
+      ],
+      "fingerprints": [
+        "ذلك الكتب لا ريب"
+      ]
+    },
+    {
+      "chapter": 23,
+      "segment": 9,
+      "quran_ref": [
+        3,
+        15
+      ],
+      "fingerprints": [
+        "ربهم جنت تجري من"
+      ]
+    },
+    {
+      "chapter": 23,
+      "segment": 22,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 23,
+      "segment": 31,
+      "quran_ref": [
+        98,
+        5
+      ],
+      "fingerprints": [
+        "مخلصين له الدين حنفء"
+      ]
+    },
+    {
+      "chapter": 24,
+      "segment": 8,
+      "quran_ref": [
+        97,
+        3
+      ],
+      "fingerprints": [
+        "ليلة القدر خير من"
+      ]
+    },
+    {
+      "chapter": 24,
+      "segment": 16,
+      "quran_ref": [
+        95,
+        8
+      ],
+      "fingerprints": [
+        "اليس الله بحكم الحكمين"
+      ]
+    },
+    {
+      "chapter": 24,
+      "segment": 36,
+      "quran_ref": [
+        10,
+        6
+      ],
+      "fingerprints": [
+        "الله في السموت ولرض"
+      ]
+    },
+    {
+      "chapter": 24,
+      "segment": 36,
+      "quran_ref": [
+        10,
+        101
+      ],
+      "fingerprints": [
+        "في السموت ولرض وما"
+      ]
+    },
+    {
+      "chapter": 24,
+      "segment": 41,
+      "quran_ref": [
+        10,
+        81
+      ],
+      "fingerprints": [
+        "الله لا يصلح عمل"
+      ]
+    },
+    {
+      "chapter": 25,
+      "segment": 5,
+      "quran_ref": [
+        57,
+        8
+      ],
+      "fingerprints": [
+        "لكم لا تومنون بلله"
+      ]
+    },
+    {
+      "chapter": 25,
+      "segment": 25,
+      "quran_ref": [
+        88,
+        1
+      ],
+      "fingerprints": [
+        "هل اتيك حديث الغشية"
+      ]
+    },
+    {
+      "chapter": 25,
+      "segment": 28,
+      "quran_ref": [
+        88,
+        7
+      ],
+      "fingerprints": [
+        "لا يسمن ولا يغني"
+      ]
+    },
+    {
+      "chapter": 25,
+      "segment": 31,
+      "quran_ref": [
+        87,
+        7
+      ],
+      "fingerprints": [
+        "انه يعلم الجهر وما",
+        "يعلم الجهر وما يخفي"
+      ]
+    },
+    {
+      "chapter": 25,
+      "segment": 33,
+      "quran_ref": [
+        19,
+        67
+      ],
+      "fingerprints": [
+        "خلقنه من قبل ولم"
+      ]
+    },
+    {
+      "chapter": 26,
+      "segment": 4,
+      "quran_ref": [
+        42,
+        11
+      ],
+      "fingerprints": [
+        "ليس كمثله شيء وهو"
+      ]
+    },
+    {
+      "chapter": 26,
+      "segment": 5,
+      "quran_ref": [
+        17,
+        42
+      ],
+      "fingerprints": [
+        "الي ذي العرش سبيلا"
+      ]
+    },
+    {
+      "chapter": 26,
+      "segment": 23,
+      "quran_ref": [
+        10,
+        35
+      ],
+      "fingerprints": [
+        "افمن يهدي الي الحق",
+        "الحق احق ان يتبع",
+        "يتبع امن لا يهدي",
+        "يهدي الا ان يهدي",
+        "يهدي الي الحق احق",
+        "يهدي فما لكم كيف"
+      ]
+    },
+    {
+      "chapter": 26,
+      "segment": 26,
+      "quran_ref": [
+        42,
+        11
+      ],
+      "fingerprints": [
+        "ليس كمثله شيء وهو"
+      ]
+    },
+    {
+      "chapter": 26,
+      "segment": 33,
+      "quran_ref": [
+        29,
+        64
+      ],
+      "fingerprints": [
+        "الدر الخرة لهي الحيون"
+      ]
+    },
+    {
+      "chapter": 27,
+      "segment": 9,
+      "quran_ref": [
+        18,
+        29
+      ],
+      "fingerprints": [
+        "شء فليومن ومن شء",
+        "فليومن ومن شء فليكفر",
+        "فمن شء فليومن ومن"
+      ]
+    },
+    {
+      "chapter": 27,
+      "segment": 18,
+      "quran_ref": [
+        21,
+        98
+      ],
+      "fingerprints": [
+        "وما تعبدون من دون"
+      ]
+    },
+    {
+      "chapter": 27,
+      "segment": 25,
+      "quran_ref": [
+        17,
+        37
+      ],
+      "fingerprints": [
+        "انك لن تخرق الرض"
+      ]
+    },
+    {
+      "chapter": 27,
+      "segment": 30,
+      "quran_ref": [
+        51,
+        51
+      ],
+      "fingerprints": [
+        "تجعلوا مع الله الها"
+      ]
+    },
+    {
+      "chapter": 27,
+      "segment": 37,
+      "quran_ref": [
+        17,
+        24
+      ],
+      "fingerprints": [
+        "جنح الذل من الرحمة"
+      ]
+    },
+    {
+      "chapter": 27,
+      "segment": 40,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 28,
+      "segment": 33,
+      "quran_ref": [
+        10,
+        6
+      ],
+      "fingerprints": [
+        "الله في السموت ولرض"
+      ]
+    },
+    {
+      "chapter": 28,
+      "segment": 33,
+      "quran_ref": [
+        10,
+        101
+      ],
+      "fingerprints": [
+        "في السموت ولرض وما"
+      ]
+    },
+    {
+      "chapter": 28,
+      "segment": 40,
+      "quran_ref": [
+        50,
+        30
+      ],
+      "fingerprints": [
+        "امتلت وتقول هل من",
+        "لجهنم هل امتلت وتقول",
+        "نقول لجهنم هل امتلت",
+        "هل امتلت وتقول هل",
+        "وتقول هل من مزيد",
+        "يوم نقول لجهنم هل"
+      ]
+    },
+    {
+      "chapter": 29,
+      "segment": 5,
+      "quran_ref": [
+        17,
+        35
+      ],
+      "fingerprints": [
+        "وزنوا بلقسطس المستقيم ذلك"
+      ]
+    },
+    {
+      "chapter": 29,
+      "segment": 9,
+      "quran_ref": [
+        49,
+        2
+      ],
+      "fingerprints": [
+        "ترفعوا اصوتكم فوق صوت",
+        "لا ترفعوا اصوتكم فوق"
+      ]
+    },
+    {
+      "chapter": 29,
+      "segment": 14,
+      "quran_ref": [
+        20,
+        14
+      ],
+      "fingerprints": [
+        "اله الا انا فعبدني"
+      ]
+    },
+    {
+      "chapter": 29,
+      "segment": 24,
+      "quran_ref": [
+        17,
+        58
+      ],
+      "fingerprints": [
+        "قرية الا نحن مهلكوها"
+      ]
+    },
+    {
+      "chapter": 29,
+      "segment": 38,
+      "quran_ref": [
+        18,
+        28
+      ],
+      "fingerprints": [
+        "من اغفلنا قلبه عن"
+      ]
+    },
+    {
+      "chapter": 30,
+      "segment": 5,
+      "quran_ref": [
+        2,
+        21
+      ],
+      "fingerprints": [
+        "خلقكم ولذين من قبلكم"
+      ]
+    },
+    {
+      "chapter": 30,
+      "segment": 12,
+      "quran_ref": [
+        40,
+        60
+      ],
+      "fingerprints": [
+        "ان الذين يستكبرون عن"
+      ]
+    },
+    {
+      "chapter": 30,
+      "segment": 22,
+      "quran_ref": [
+        6,
+        125
+      ],
+      "fingerprints": [
+        "علي الذين لا يومنون"
+      ]
+    },
+    {
+      "chapter": 30,
+      "segment": 23,
+      "quran_ref": [
+        42,
+        11
+      ],
+      "fingerprints": [
+        "ليس كمثله شيء وهو"
+      ]
+    },
+    {
+      "chapter": 30,
+      "segment": 27,
+      "quran_ref": [
+        54,
+        50
+      ],
+      "fingerprints": [
+        "الا وحدة كلمح بلبصر",
+        "امرنا الا وحدة كلمح"
+      ]
+    },
+    {
+      "chapter": 31,
+      "segment": 22,
+      "quran_ref": [
+        38,
+        35
+      ],
+      "fingerprints": [
+        "ملكا لا ينبغي لحد"
+      ]
+    },
+    {
+      "chapter": 31,
+      "segment": 24,
+      "quran_ref": [
+        20,
+        68
+      ],
+      "fingerprints": [
+        "تخف انك انت العلي"
+      ]
+    },
+    {
+      "chapter": 31,
+      "segment": 27,
+      "quran_ref": [
+        45,
+        29
+      ],
+      "fingerprints": [
+        "كتبنا ينطق عليكم بلحق",
+        "هذا كتبنا ينطق عليكم"
+      ]
+    },
+    {
+      "chapter": 31,
+      "segment": 35,
+      "quran_ref": [
+        24,
+        21
+      ],
+      "fingerprints": [
+        "ولكن الله يزكي من"
+      ]
+    },
+    {
+      "chapter": 31,
+      "segment": 40,
+      "quran_ref": [
+        17,
+        29
+      ],
+      "fingerprints": [
+        "ولا تبسطها كل البسط"
+      ]
+    },
+    {
+      "chapter": 32,
+      "segment": 5,
+      "quran_ref": [
+        2,
+        255
+      ],
+      "fingerprints": [
+        "تخذه سنة ولا نوم"
+      ]
+    },
+    {
+      "chapter": 32,
+      "segment": 22,
+      "quran_ref": [
+        43,
+        4
+      ],
+      "fingerprints": [
+        "في ام الكتب لدينا"
+      ]
+    },
+    {
+      "chapter": 33,
+      "segment": 13,
+      "quran_ref": [
+        21,
+        98
+      ],
+      "fingerprints": [
+        "وما تعبدون من دون"
+      ]
+    },
+    {
+      "chapter": 33,
+      "segment": 23,
+      "quran_ref": [
+        10,
+        35
+      ],
+      "fingerprints": [
+        "فما لكم كيف تحكمون"
+      ]
+    },
+    {
+      "chapter": 33,
+      "segment": 25,
+      "quran_ref": [
+        39,
+        36
+      ],
+      "fingerprints": [
+        "اليس الله بكف عبده"
+      ]
+    },
+    {
+      "chapter": 33,
+      "segment": 30,
+      "quran_ref": [
+        110,
+        1
+      ],
+      "fingerprints": [
+        "جء نصر الله ولفتح"
+      ]
+    },
+    {
+      "chapter": 34,
+      "segment": 16,
+      "quran_ref": [
+        4,
+        171
+      ],
+      "fingerprints": [
+        "ولا تقولوا علي الله"
+      ]
+    },
+    {
+      "chapter": 34,
+      "segment": 17,
+      "quran_ref": [
+        18,
+        109
+      ],
+      "fingerprints": [
+        "البحر قبل ان تنفد",
+        "لو كن البحر مددا"
+      ]
+    },
+    {
+      "chapter": 34,
+      "segment": 19,
+      "quran_ref": [
+        57,
+        8
+      ],
+      "fingerprints": [
+        "لكم لا تومنون بلله"
+      ]
+    },
+    {
+      "chapter": 34,
+      "segment": 19,
+      "quran_ref": [
+        30,
+        40
+      ],
+      "fingerprints": [
+        "خلقكم ثم رزقكم ثم"
+      ]
+    },
+    {
+      "chapter": 34,
+      "segment": 33,
+      "quran_ref": [
+        13,
+        15
+      ],
+      "fingerprints": [
+        "يسجد من في السموت"
+      ]
+    },
+    {
+      "chapter": 35,
+      "segment": 4,
+      "quran_ref": [
+        10,
+        6
+      ],
+      "fingerprints": [
+        "الله في السموت ولرض"
+      ]
+    },
+    {
+      "chapter": 35,
+      "segment": 7,
+      "quran_ref": [
+        72,
+        26
+      ],
+      "fingerprints": [
+        "يظهر علي غيبه احدا"
+      ]
+    },
+    {
+      "chapter": 35,
+      "segment": 8,
+      "quran_ref": [
+        49,
+        18
+      ],
+      "fingerprints": [
+        "الله يعلم غيب السموت",
+        "يعلم غيب السموت ولرض"
+      ]
+    },
+    {
+      "chapter": 35,
+      "segment": 20,
+      "quran_ref": [
+        22,
+        52
+      ],
+      "fingerprints": [
+        "الله ما يلقي الشيطن"
+      ]
+    },
+    {
+      "chapter": 35,
+      "segment": 22,
+      "quran_ref": [
+        5,
+        97
+      ],
+      "fingerprints": [
+        "لتعلموا ان الله يعلم"
+      ]
+    },
+    {
+      "chapter": 35,
+      "segment": 32,
+      "quran_ref": [
+        17,
+        7
+      ],
+      "fingerprints": [
+        "المسجد كما دخلوه اول",
+        "اول مرة وليتبروا ما",
+        "دخلوه اول مرة وليتبروا",
+        "كما دخلوه اول مرة",
+        "مرة وليتبروا ما علوا",
+        "وليتبروا ما علوا تتبيرا"
+      ]
+    },
+    {
+      "chapter": 36,
+      "segment": 7,
+      "quran_ref": [
+        17,
+        11
+      ],
+      "fingerprints": [
+        "ويدع النسن بلشر دعءه"
+      ]
+    },
+    {
+      "chapter": 36,
+      "segment": 10,
+      "quran_ref": [
+        17,
+        14
+      ],
+      "fingerprints": [
+        "كفي بنفسك اليوم عليك"
+      ]
+    },
+    {
+      "chapter": 36,
+      "segment": 16,
+      "quran_ref": [
+        22,
+        48
+      ],
+      "fingerprints": [
+        "امليت لها وهي ظلمة"
+      ]
+    },
+    {
+      "chapter": 36,
+      "segment": 18,
+      "quran_ref": [
+        22,
+        52
+      ],
+      "fingerprints": [
+        "الله ما يلقي الشيطن"
+      ]
+    },
+    {
+      "chapter": 36,
+      "segment": 20,
+      "quran_ref": [
+        4,
+        65
+      ],
+      "fingerprints": [
+        "في انفسهم حرجا مما"
+      ]
+    },
+    {
+      "chapter": 36,
+      "segment": 21,
+      "quran_ref": [
+        4,
+        65
+      ],
+      "fingerprints": [
+        "فلا وربك لا يومنون"
+      ]
+    },
+    {
+      "chapter": 36,
+      "segment": 24,
+      "quran_ref": [
+        21,
+        19
+      ],
+      "fingerprints": [
+        "السموت ولرض ومن عنده",
+        "عنده لا يستكبرون عن",
+        "ولرض ومن عنده لا",
+        "ومن عنده لا يستكبرون"
+      ]
+    },
+    {
+      "chapter": 37,
+      "segment": 4,
+      "quran_ref": [
+        18,
+        1
+      ],
+      "fingerprints": [
+        "الحمد لله الذي انزل",
+        "الذي انزل علي عبده",
+        "انزل علي عبده الكتب",
+        "لله الذي انزل علي"
+      ]
+    },
+    {
+      "chapter": 37,
+      "segment": 5,
+      "quran_ref": [
+        18,
+        2
+      ],
+      "fingerprints": [
+        "ان لهم اجرا حسنا"
+      ]
+    },
+    {
+      "chapter": 37,
+      "segment": 10,
+      "quran_ref": [
+        18,
+        5
+      ],
+      "fingerprints": [
+        "تخرج من افوههم ان",
+        "كبرت كلمة تخرج من",
+        "كلمة تخرج من افوههم"
+      ]
+    },
+    {
+      "chapter": 37,
+      "segment": 11,
+      "quran_ref": [
+        18,
+        7
+      ],
+      "fingerprints": [
+        "جعلنا ما علي الرض",
+        "ما علي الرض زينة"
+      ]
+    },
+    {
+      "chapter": 37,
+      "segment": 12,
+      "quran_ref": [
+        18,
+        9
+      ],
+      "fingerprints": [
+        "ان اصحب الكهف ولرقيم",
+        "حسبت ان اصحب الكهف"
+      ]
+    },
+    {
+      "chapter": 37,
+      "segment": 18,
+      "quran_ref": [
+        18,
+        29
+      ],
+      "fingerprints": [
+        "شء فليومن ومن شء",
+        "فليومن ومن شء فليكفر",
+        "فمن شء فليومن ومن"
+      ]
+    },
+    {
+      "chapter": 37,
+      "segment": 21,
+      "quran_ref": [
+        18,
+        31
+      ],
+      "fingerprints": [
+        "اسور من ذهب ويلبسون",
+        "علي الريك نعم الثوب",
+        "فيها علي الريك نعم",
+        "من ذهب ويلبسون ثيبا"
+      ]
+    },
+    {
+      "chapter": 37,
+      "segment": 30,
+      "quran_ref": [
+        18,
+        51
+      ],
+      "fingerprints": [
+        "السموت ولرض ولا خلق",
+        "خلق السموت ولرض ولا"
+      ]
+    },
+    {
+      "chapter": 37,
+      "segment": 34,
+      "quran_ref": [
+        2,
+        195
+      ],
+      "fingerprints": [
+        "ونفقوا في سبيل الله"
+      ]
+    },
+    {
+      "chapter": 38,
+      "segment": 6,
+      "quran_ref": [
+        6,
+        106
+      ],
+      "fingerprints": [
+        "اوحي اليك من ربك"
+      ]
+    },
+    {
+      "chapter": 38,
+      "segment": 12,
+      "quran_ref": [
+        32,
+        20
+      ],
+      "fingerprints": [
+        "ان يخرجوا منها اعيدوا",
+        "يخرجوا منها اعيدوا فيها"
+      ]
+    },
+    {
+      "chapter": 38,
+      "segment": 14,
+      "quran_ref": [
+        2,
+        94
+      ],
+      "fingerprints": [
+        "الدر الخرة عند الله"
+      ]
+    },
+    {
+      "chapter": 38,
+      "segment": 17,
+      "quran_ref": [
+        22,
+        31
+      ],
+      "fingerprints": [
+        "السمء فتخطفه الطير او",
+        "الطير او تهوي به",
+        "او تهوي به الريح",
+        "تهوي به الريح في",
+        "خر من السمء فتخطفه",
+        "فتخطفه الطير او تهوي",
+        "من السمء فتخطفه الطير"
+      ]
+    },
+    {
+      "chapter": 38,
+      "segment": 27,
+      "quran_ref": [
+        22,
+        66
+      ],
+      "fingerprints": [
+        "احيكم ثم يميتكم ثم"
+      ]
+    },
+    {
+      "chapter": 38,
+      "segment": 35,
+      "quran_ref": [
+        33,
+        10
+      ],
+      "fingerprints": [
+        "البصر وبلغت القلوب الحنجر",
+        "زغت البصر وبلغت القلوب"
+      ]
+    },
+    {
+      "chapter": 39,
+      "segment": 11,
+      "quran_ref": [
+        33,
+        17
+      ],
+      "fingerprints": [
+        "من ذا الذي يعصمكم"
+      ]
+    },
+    {
+      "chapter": 39,
+      "segment": 12,
+      "quran_ref": [
+        33,
+        21
+      ],
+      "fingerprints": [
+        "الله اسوة حسنة لمن"
+      ]
+    },
+    {
+      "chapter": 39,
+      "segment": 16,
+      "quran_ref": [
+        33,
+        43
+      ],
+      "fingerprints": [
+        "الذي يصلي عليكم ومليكته",
+        "الظلمت الي النور وكن",
+        "عليكم ومليكته ليخرجكم من",
+        "هو الذي يصلي عليكم",
+        "ومليكته ليخرجكم من الظلمت",
+        "يصلي عليكم ومليكته ليخرجكم"
+      ]
+    },
+    {
+      "chapter": 39,
+      "segment": 19,
+      "quran_ref": [
+        33,
+        47
+      ],
+      "fingerprints": [
+        "المومنين بن لهم من",
+        "لهم من الله فضلا"
+      ]
+    },
+    {
+      "chapter": 39,
+      "segment": 21,
+      "quran_ref": [
+        2,
+        21
+      ],
+      "fingerprints": [
+        "خلقكم ولذين من قبلكم"
+      ]
+    },
+    {
+      "chapter": 39,
+      "segment": 22,
+      "quran_ref": [
+        27,
+        40
+      ],
+      "fingerprints": [
+        "شكر فنما يشكر لنفسه"
+      ]
+    },
+    {
+      "chapter": 39,
+      "segment": 23,
+      "quran_ref": [
+        21,
+        30
+      ],
+      "fingerprints": [
+        "السموت ولرض كنتا رتقا"
+      ]
+    },
+    {
+      "chapter": 39,
+      "segment": 31,
+      "quran_ref": [
+        102,
+        5
+      ],
+      "fingerprints": [
+        "لو تعلمون علم اليقين"
+      ]
+    },
+    {
+      "chapter": 39,
+      "segment": 34,
+      "quran_ref": [
+        47,
+        7
+      ],
+      "fingerprints": [
+        "ان تنصروا الله ينصركم"
+      ]
+    },
+    {
+      "chapter": 39,
+      "segment": 39,
+      "quran_ref": [
+        2,
+        120
+      ],
+      "fingerprints": [
+        "تتبع ملتهم قل ان"
+      ]
+    },
+    {
+      "chapter": 40,
+      "segment": 30,
+      "quran_ref": [
+        10,
+        5
+      ],
+      "fingerprints": [
+        "لتعلموا عدد السنين ولحسب"
+      ]
+    },
+    {
+      "chapter": 40,
+      "segment": 33,
+      "quran_ref": [
+        77,
+        20
+      ],
+      "fingerprints": [
+        "الم نخلقكم من مء"
+      ]
+    },
+    {
+      "chapter": 40,
+      "segment": 37,
+      "quran_ref": [
+        4,
+        82
+      ],
+      "fingerprints": [
+        "لوجدوا فيه اختلفا كثيرا"
+      ]
+    },
+    {
+      "chapter": 40,
+      "segment": 40,
+      "quran_ref": [
+        21,
+        98
+      ],
+      "fingerprints": [
+        "وما تعبدون من دون"
+      ]
+    },
+    {
+      "chapter": 41,
+      "segment": 4,
+      "quran_ref": [
+        2,
+        185
+      ],
+      "fingerprints": [
+        "رمضن الذي انزل فيه",
+        "شهر رمضن الذي انزل"
+      ]
+    },
+    {
+      "chapter": 41,
+      "segment": 18,
+      "quran_ref": [
+        17,
+        9
+      ],
+      "fingerprints": [
+        "يهدي للتي هي اقوم"
+      ]
+    },
+    {
+      "chapter": 41,
+      "segment": 27,
+      "quran_ref": [
+        55,
+        33
+      ],
+      "fingerprints": [
+        "الجن ولنس ان استطعتم"
+      ]
+    },
+    {
+      "chapter": 41,
+      "segment": 28,
+      "quran_ref": [
+        2,
+        24
+      ],
+      "fingerprints": [
+        "فن لم تفعلوا ولن",
+        "لم تفعلوا ولن تفعلوا"
+      ]
+    },
+    {
+      "chapter": 41,
+      "segment": 29,
+      "quran_ref": [
+        17,
+        88
+      ],
+      "fingerprints": [
+        "علي ان يتوا بمثل"
+      ]
+    },
+    {
+      "chapter": 41,
+      "segment": 34,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 41,
+      "segment": 40,
+      "quran_ref": [
+        11,
+        17
+      ],
+      "fingerprints": [
+        "ربك ولكن اكثر النس"
+      ]
+    },
+    {
+      "chapter": 42,
+      "segment": 8,
+      "quran_ref": [
+        17,
+        45
+      ],
+      "fingerprints": [
+        "بينك وبين الذين لا",
+        "جعلنا بينك وبين الذين",
+        "وبين الذين لا يومنون"
+      ]
+    },
+    {
+      "chapter": 42,
+      "segment": 37,
+      "quran_ref": [
+        18,
+        49
+      ],
+      "fingerprints": [
+        "صغيرة ولا كبيرة الا"
+      ]
+    },
+    {
+      "chapter": 43,
+      "segment": 9,
+      "quran_ref": [
+        8,
+        2
+      ],
+      "fingerprints": [
+        "المومنون الذين اذا ذكر",
+        "انما المومنون الذين اذا"
+      ]
+    },
+    {
+      "chapter": 43,
+      "segment": 11,
+      "quran_ref": [
+        17,
+        88
+      ],
+      "fingerprints": [
+        "ان يتوا بمثل هذا",
+        "علي ان يتوا بمثل"
+      ]
+    },
+    {
+      "chapter": 43,
+      "segment": 17,
+      "quran_ref": [
+        16,
+        40
+      ],
+      "fingerprints": [
+        "نقول له كن فيكون"
+      ]
+    },
+    {
+      "chapter": 43,
+      "segment": 23,
+      "quran_ref": [
+        22,
+        2
+      ],
+      "fingerprints": [
+        "النس سكري وما هم",
+        "سكري وما هم بسكري",
+        "وما هم بسكري ولكن"
+      ]
+    },
+    {
+      "chapter": 43,
+      "segment": 30,
+      "quran_ref": [
+        59,
+        21
+      ],
+      "fingerprints": [
+        "جبل لريته خشعا متصدعا",
+        "خشعا متصدعا من خشية",
+        "لريته خشعا متصدعا من",
+        "متصدعا من خشية الله"
+      ]
+    },
+    {
+      "chapter": 43,
+      "segment": 31,
+      "quran_ref": [
+        59,
+        21
+      ],
+      "fingerprints": [
+        "المثل نضربها للنس لعلهم"
+      ]
+    },
+    {
+      "chapter": 43,
+      "segment": 32,
+      "quran_ref": [
+        4,
+        26
+      ],
+      "fingerprints": [
+        "سنن الذين من قبلكم"
+      ]
+    },
+    {
+      "chapter": 44,
+      "segment": 7,
+      "quran_ref": [
+        2,
+        185
+      ],
+      "fingerprints": [
+        "رمضن الذي انزل فيه",
+        "شهر رمضن الذي انزل"
+      ]
+    },
+    {
+      "chapter": 44,
+      "segment": 20,
+      "quran_ref": [
+        33,
+        40
+      ],
+      "fingerprints": [
+        "ابا احد من رجلكم",
+        "احد من رجلكم ولكن"
+      ]
+    },
+    {
+      "chapter": 44,
+      "segment": 26,
+      "quran_ref": [
+        19,
+        40
+      ],
+      "fingerprints": [
+        "نحن نرث الرض ومن",
+        "نرث الرض ومن عليها"
+      ]
+    },
+    {
+      "chapter": 45,
+      "segment": 15,
+      "quran_ref": [
+        16,
+        1
+      ],
+      "fingerprints": [
+        "اتي امر الله فلا",
+        "امر الله فلا تستعجلوه"
+      ]
+    },
+    {
+      "chapter": 45,
+      "segment": 24,
+      "quran_ref": [
+        4,
+        126
+      ],
+      "fingerprints": [
+        "الله بكل شيء محيطا"
+      ]
+    },
+    {
+      "chapter": 46,
+      "segment": 5,
+      "quran_ref": [
+        65,
+        10
+      ],
+      "fingerprints": [
+        "قد انزل الله اليكم"
+      ]
+    },
+    {
+      "chapter": 46,
+      "segment": 6,
+      "quran_ref": [
+        2,
+        210
+      ],
+      "fingerprints": [
+        "ظلل من الغمم ولمليكة"
+      ]
+    },
+    {
+      "chapter": 46,
+      "segment": 14,
+      "quran_ref": [
+        3,
+        79
+      ],
+      "fingerprints": [
+        "ان يوتيه الله الكتب",
+        "ثم يقول للنس كونوا",
+        "كن لبشر ان يوتيه",
+        "كونوا عبدا لي من",
+        "لبشر ان يوتيه الله",
+        "للنس كونوا عبدا لي",
+        "يقول للنس كونوا عبدا"
+      ]
+    },
+    {
+      "chapter": 46,
+      "segment": 17,
+      "quran_ref": [
+        3,
+        83
+      ],
+      "fingerprints": [
+        "اسلم من في السموت"
+      ]
+    },
+    {
+      "chapter": 46,
+      "segment": 21,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 46,
+      "segment": 23,
+      "quran_ref": [
+        2,
+        112
+      ],
+      "fingerprints": [
+        "من اسلم وجهه لله"
+      ]
+    },
+    {
+      "chapter": 46,
+      "segment": 28,
+      "quran_ref": [
+        3,
+        97
+      ],
+      "fingerprints": [
+        "بينت مقم ابرهيم ومن",
+        "مقم ابرهيم ومن دخله"
+      ]
+    },
+    {
+      "chapter": 46,
+      "segment": 29,
+      "quran_ref": [
+        3,
+        97
+      ],
+      "fingerprints": [
+        "النس حج البيت من",
+        "حج البيت من استطع",
+        "علي النس حج البيت",
+        "ولله علي النس حج"
+      ]
+    },
+    {
+      "chapter": 47,
+      "segment": 12,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 47,
+      "segment": 20,
+      "quran_ref": [
+        4,
+        100
+      ],
+      "fingerprints": [
+        "اجره علي الله وكن",
+        "علي الله وكن الله",
+        "وقع اجره علي الله"
+      ]
+    },
+    {
+      "chapter": 47,
+      "segment": 21,
+      "quran_ref": [
+        17,
+        55
+      ],
+      "fingerprints": [
+        "في السموت ولرض ولقد"
+      ]
+    },
+    {
+      "chapter": 47,
+      "segment": 23,
+      "quran_ref": [
+        2,
+        140
+      ],
+      "fingerprints": [
+        "ءنتم اعلم ام الله"
+      ]
+    },
+    {
+      "chapter": 47,
+      "segment": 27,
+      "quran_ref": [
+        29,
+        64
+      ],
+      "fingerprints": [
+        "الدر الخرة لهي الحيون",
+        "ون الدر الخرة لهي"
+      ]
+    },
+    {
+      "chapter": 47,
+      "segment": 28,
+      "quran_ref": [
+        18,
+        30
+      ],
+      "fingerprints": [
+        "اجر من احسن عملا",
+        "نضيع اجر من احسن"
+      ]
+    },
+    {
+      "chapter": 47,
+      "segment": 29,
+      "quran_ref": [
+        4,
+        100
+      ],
+      "fingerprints": [
+        "فقد وقع اجره علي"
+      ]
+    },
+    {
+      "chapter": 47,
+      "segment": 42,
+      "quran_ref": [
+        11,
+        1
+      ],
+      "fingerprints": [
+        "من لدن حكيم خبير"
+      ]
+    },
+    {
+      "chapter": 48,
+      "segment": 10,
+      "quran_ref": [
+        3,
+        164
+      ],
+      "fingerprints": [
+        "الله علي المومنين اذ",
+        "المومنين اذ بعث فيهم",
+        "علي المومنين اذ بعث",
+        "من الله علي المومنين"
+      ]
+    },
+    {
+      "chapter": 48,
+      "segment": 14,
+      "quran_ref": [
+        58,
+        10
+      ],
+      "fingerprints": [
+        "انما النجوي من الشيطن"
+      ]
+    },
+    {
+      "chapter": 48,
+      "segment": 16,
+      "quran_ref": [
+        3,
+        176
+      ],
+      "fingerprints": [
+        "لهم حظا في الخرة"
+      ]
+    },
+    {
+      "chapter": 48,
+      "segment": 17,
+      "quran_ref": [
+        11,
+        16
+      ],
+      "fingerprints": [
+        "لهم في الخرة الا"
+      ]
+    },
+    {
+      "chapter": 48,
+      "segment": 18,
+      "quran_ref": [
+        3,
+        181
+      ],
+      "fingerprints": [
+        "الله فقير ونحن اغنيء",
+        "ان الله فقير ونحن",
+        "قلوا ان الله فقير",
+        "قول الذين قلوا ان"
+      ]
+    },
+    {
+      "chapter": 48,
+      "segment": 35,
+      "quran_ref": [
+        33,
+        52
+      ],
+      "fingerprints": [
+        "علي كل شيء رقيبا"
+      ]
+    },
+    {
+      "chapter": 48,
+      "segment": 36,
+      "quran_ref": [
+        4,
+        45
+      ],
+      "fingerprints": [
+        "بلله وليا وكفي بلله",
+        "وكفي بلله وليا وكفي"
+      ]
+    },
+    {
+      "chapter": 48,
+      "segment": 37,
+      "quran_ref": [
+        4,
+        46
+      ],
+      "fingerprints": [
+        "الكلم عن موضعه ويقولون",
+        "عن موضعه ويقولون سمعنا"
+      ]
+    },
+    {
+      "chapter": 48,
+      "segment": 42,
+      "quran_ref": [
+        4,
+        53
+      ],
+      "fingerprints": [
+        "نصيب من الملك فذا"
+      ]
+    },
+    {
+      "chapter": 48,
+      "segment": 43,
+      "quran_ref": [
+        3,
+        62
+      ],
+      "fingerprints": [
+        "الا الله ون الله"
+      ]
+    },
+    {
+      "chapter": 49,
+      "segment": 5,
+      "quran_ref": [
+        2,
+        185
+      ],
+      "fingerprints": [
+        "رمضن الذي انزل فيه",
+        "شهر رمضن الذي انزل"
+      ]
+    },
+    {
+      "chapter": 49,
+      "segment": 10,
+      "quran_ref": [
+        18,
+        30
+      ],
+      "fingerprints": [
+        "نضيع اجر من احسن"
+      ]
+    },
+    {
+      "chapter": 49,
+      "segment": 12,
+      "quran_ref": [
+        2,
+        187
+      ],
+      "fingerprints": [
+        "حدود الله فلا تقربوها"
+      ]
+    },
+    {
+      "chapter": 49,
+      "segment": 19,
+      "quran_ref": [
+        2,
+        221
+      ],
+      "fingerprints": [
+        "تنكحوا المشركت حتي يومن"
+      ]
+    },
+    {
+      "chapter": 49,
+      "segment": 19,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 49,
+      "segment": 20,
+      "quran_ref": [
+        2,
+        222
+      ],
+      "fingerprints": [
+        "النسء في المحيض ولا"
+      ]
+    },
+    {
+      "chapter": 49,
+      "segment": 21,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 49,
+      "segment": 23,
+      "quran_ref": [
+        2,
+        228
+      ],
+      "fingerprints": [
+        "خلق الله في ارحمهن",
+        "يكتمن ما خلق الله"
+      ]
+    },
+    {
+      "chapter": 49,
+      "segment": 23,
+      "quran_ref": [
+        4,
+        108
+      ],
+      "fingerprints": [
+        "وكن الله بما يعملون"
+      ]
+    },
+    {
+      "chapter": 49,
+      "segment": 25,
+      "quran_ref": [
+        2,
+        237
+      ],
+      "fingerprints": [
+        "الذي بيده عقدة النكح"
+      ]
+    },
+    {
+      "chapter": 49,
+      "segment": 29,
+      "quran_ref": [
+        4,
+        92
+      ],
+      "fingerprints": [
+        "شهرين متتبعين توبة من",
+        "متتبعين توبة من الله"
+      ]
+    },
+    {
+      "chapter": 49,
+      "segment": 31,
+      "quran_ref": [
+        5,
+        1
+      ],
+      "fingerprints": [
+        "بهيمة النعم الا ما"
+      ]
+    },
+    {
+      "chapter": 49,
+      "segment": 34,
+      "quran_ref": [
+        5,
+        4
+      ],
+      "fingerprints": [
+        "عليكم وذكروا اسم الله",
+        "وذكروا اسم الله عليه"
+      ]
+    },
+    {
+      "chapter": 49,
+      "segment": 41,
+      "quran_ref": [
+        5,
+        45
+      ],
+      "fingerprints": [
+        "النفس بلنفس ولعين بلعين",
+        "بلعين ولنف بلنف ولذن",
+        "بلنف ولذن بلذن ولسن",
+        "بلنفس ولعين بلعين ولنف",
+        "ولذن بلذن ولسن بلسن",
+        "ولعين بلعين ولنف بلنف",
+        "ولنف بلنف ولذن بلذن"
+      ]
+    },
+    {
+      "chapter": 50,
+      "segment": 6,
+      "quran_ref": [
+        4,
+        176
+      ],
+      "fingerprints": [
+        "اثنتين فلهما الثلثن مما",
+        "كنتا اثنتين فلهما الثلثن"
+      ]
+    },
+    {
+      "chapter": 50,
+      "segment": 10,
+      "quran_ref": [
+        5,
+        90
+      ],
+      "fingerprints": [
+        "رجس من عمل الشيطن"
+      ]
+    },
+    {
+      "chapter": 50,
+      "segment": 22,
+      "quran_ref": [
+        3,
+        179
+      ],
+      "fingerprints": [
+        "يميز الخبيث من الطيب"
+      ]
+    },
+    {
+      "chapter": 50,
+      "segment": 22,
+      "quran_ref": [
+        8,
+        37
+      ],
+      "fingerprints": [
+        "الخبيث من الطيب ويجعل",
+        "من الطيب ويجعل الخبيث"
+      ]
+    },
+    {
+      "chapter": 50,
+      "segment": 26,
+      "quran_ref": [
+        20,
+        14
+      ],
+      "fingerprints": [
+        "الا انا فعبدني وقم",
+        "اله الا انا فعبدني",
+        "انا فعبدني وقم الصلوة"
+      ]
+    },
+    {
+      "chapter": 50,
+      "segment": 26,
+      "quran_ref": [
+        43,
+        86
+      ],
+      "fingerprints": [
+        "الذين يدعون من دونه"
+      ]
+    },
+    {
+      "chapter": 50,
+      "segment": 28,
+      "quran_ref": [
+        9,
+        58
+      ],
+      "fingerprints": [
+        "في الصدقت فن اعطوا"
+      ]
+    },
+    {
+      "chapter": 50,
+      "segment": 35,
+      "quran_ref": [
+        57,
+        10
+      ],
+      "fingerprints": [
+        "تنفقوا في سبيل الله"
+      ]
+    },
+    {
+      "chapter": 51,
+      "segment": 12,
+      "quran_ref": [
+        4,
+        59
+      ],
+      "fingerprints": [
+        "تنزعتم في شيء فردوه",
+        "في شيء فردوه الي"
+      ]
+    },
+    {
+      "chapter": 51,
+      "segment": 18,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 51,
+      "segment": 19,
+      "quran_ref": [
+        4,
+        83
+      ],
+      "fingerprints": [
+        "لتبعتم الشيطن الا قليلا"
+      ]
+    },
+    {
+      "chapter": 51,
+      "segment": 20,
+      "quran_ref": [
+        4,
+        85
+      ],
+      "fingerprints": [
+        "علي كل شيء مقيتا"
+      ]
+    },
+    {
+      "chapter": 51,
+      "segment": 22,
+      "quran_ref": [
+        4,
+        87
+      ],
+      "fingerprints": [
+        "ريب فيه ومن اصدق"
+      ]
+    },
+    {
+      "chapter": 51,
+      "segment": 28,
+      "quran_ref": [
+        50,
+        34
+      ],
+      "fingerprints": [
+        "ادخلوها بسلم ذلك يوم"
+      ]
+    },
+    {
+      "chapter": 51,
+      "segment": 30,
+      "quran_ref": [
+        17,
+        111
+      ],
+      "fingerprints": [
+        "الحمد لله الذي لم",
+        "لله الذي لم يتخذ"
+      ]
+    },
+    {
+      "chapter": 51,
+      "segment": 30,
+      "quran_ref": [
+        39,
+        6
+      ],
+      "fingerprints": [
+        "الملك لا اله الا"
+      ]
+    },
+    {
+      "chapter": 51,
+      "segment": 38,
+      "quran_ref": [
+        2,
+        208
+      ],
+      "fingerprints": [
+        "كفة ولا تتبعوا خطوت"
+      ]
+    },
+    {
+      "chapter": 51,
+      "segment": 39,
+      "quran_ref": [
+        2,
+        210
+      ],
+      "fingerprints": [
+        "ظلل من الغمم ولمليكة",
+        "يتيهم الله في ظلل"
+      ]
+    },
+    {
+      "chapter": 51,
+      "segment": 42,
+      "quran_ref": [
+        42,
+        11
+      ],
+      "fingerprints": [
+        "ليس كمثله شيء وهو"
+      ]
+    },
+    {
+      "chapter": 52,
+      "segment": 5,
+      "quran_ref": [
+        20,
+        6
+      ],
+      "fingerprints": [
+        "في الرض وما بينهما"
+      ]
+    },
+    {
+      "chapter": 52,
+      "segment": 13,
+      "quran_ref": [
+        2,
+        9
+      ],
+      "fingerprints": [
+        "وما يخدعون الا انفسهم"
+      ]
+    },
+    {
+      "chapter": 52,
+      "segment": 14,
+      "quran_ref": [
+        20,
+        124
+      ],
+      "fingerprints": [
+        "ومن اعرض عن ذكري"
+      ]
+    },
+    {
+      "chapter": 52,
+      "segment": 18,
+      "quran_ref": [
+        24,
+        40
+      ],
+      "fingerprints": [
+        "ومن لم يجعل الله"
+      ]
+    },
+    {
+      "chapter": 52,
+      "segment": 29,
+      "quran_ref": [
+        2,
+        25
+      ],
+      "fingerprints": [
+        "من تحتها النهر كلما",
+        "ولهم فيها ازوج مطهرة"
+      ]
+    },
+    {
+      "chapter": 52,
+      "segment": 32,
+      "quran_ref": [
+        2,
+        26
+      ],
+      "fingerprints": [
+        "فيعلمون انه الحق من"
+      ]
+    },
+    {
+      "chapter": 52,
+      "segment": 37,
+      "quran_ref": [
+        2,
+        28
+      ],
+      "fingerprints": [
+        "اموتا فحيكم ثم يميتكم",
+        "بلله وكنتم اموتا فحيكم",
+        "تكفرون بلله وكنتم اموتا",
+        "فحيكم ثم يميتكم ثم",
+        "وكنتم اموتا فحيكم ثم",
+        "يميتكم ثم يحييكم ثم"
+      ]
+    },
+    {
+      "chapter": 53,
+      "segment": 4,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 53,
+      "segment": 5,
+      "quran_ref": [
+        6,
+        106
+      ],
+      "fingerprints": [
+        "اوحي اليك من ربك"
+      ]
+    },
+    {
+      "chapter": 53,
+      "segment": 31,
+      "quran_ref": [
+        6,
+        149
+      ],
+      "fingerprints": [
+        "قل فلله الحجة البلغة"
+      ]
+    },
+    {
+      "chapter": 53,
+      "segment": 34,
+      "quran_ref": [
+        2,
+        75
+      ],
+      "fingerprints": [
+        "كلم الله ثم يحرفونه",
+        "يسمعون كلم الله ثم"
+      ]
+    },
+    {
+      "chapter": 53,
+      "segment": 35,
+      "quran_ref": [
+        2,
+        74
+      ],
+      "fingerprints": [
+        "قسوة ون من الحجرة",
+        "كلحجرة او اشد قسوة"
+      ]
+    },
+    {
+      "chapter": 53,
+      "segment": 38,
+      "quran_ref": [
+        20,
+        6
+      ],
+      "fingerprints": [
+        "الرض وما بينهما وما",
+        "في الرض وما بينهما"
+      ]
+    },
+    {
+      "chapter": 53,
+      "segment": 42,
+      "quran_ref": [
+        10,
+        32
+      ],
+      "fingerprints": [
+        "بعد الحق الا الضلل"
+      ]
+    },
+    {
+      "chapter": 54,
+      "segment": 7,
+      "quran_ref": [
+        18,
+        60
+      ],
+      "fingerprints": [
+        "لا ابرح حتي ابلغ"
+      ]
+    },
+    {
+      "chapter": 54,
+      "segment": 13,
+      "quran_ref": [
+        18,
+        71
+      ],
+      "fingerprints": [
+        "فنطلقا حتي اذا ركبا"
+      ]
+    },
+    {
+      "chapter": 54,
+      "segment": 16,
+      "quran_ref": [
+        18,
+        77
+      ],
+      "fingerprints": [
+        "اذا اتيا اهل قرية",
+        "حتي اذا اتيا اهل"
+      ]
+    },
+    {
+      "chapter": 54,
+      "segment": 31,
+      "quran_ref": [
+        25,
+        20
+      ],
+      "fingerprints": [
+        "وما ارسلنا قبلك من"
+      ]
+    },
+    {
+      "chapter": 54,
+      "segment": 37,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 55,
+      "segment": 6,
+      "quran_ref": [
+        2,
+        115
+      ],
+      "fingerprints": [
+        "تولوا فثم وجه الله",
+        "فينما تولوا فثم وجه"
+      ]
+    },
+    {
+      "chapter": 55,
+      "segment": 8,
+      "quran_ref": [
+        2,
+        80
+      ],
+      "fingerprints": [
+        "وقلوا لن تمسنا النر"
+      ]
+    },
+    {
+      "chapter": 55,
+      "segment": 8,
+      "quran_ref": [
+        10,
+        45
+      ],
+      "fingerprints": [
+        "الا سعة من النهر"
+      ]
+    },
+    {
+      "chapter": 55,
+      "segment": 9,
+      "quran_ref": [
+        17,
+        23
+      ],
+      "fingerprints": [
+        "الا ايه وبلولدين احسنا",
+        "تعبدوا الا ايه وبلولدين"
+      ]
+    },
+    {
+      "chapter": 55,
+      "segment": 12,
+      "quran_ref": [
+        2,
+        86
+      ],
+      "fingerprints": [
+        "اشتروا الحيوة الدنيا بلخرة",
+        "الذين اشتروا الحيوة الدنيا",
+        "اوليك الذين اشتروا الحيوة"
+      ]
+    },
+    {
+      "chapter": 55,
+      "segment": 22,
+      "quran_ref": [
+        2,
+        97
+      ],
+      "fingerprints": [
+        "الله مصدقا لما بين",
+        "بذن الله مصدقا لما"
+      ]
+    },
+    {
+      "chapter": 55,
+      "segment": 23,
+      "quran_ref": [
+        2,
+        102
+      ],
+      "fingerprints": [
+        "الشيطين علي ملك سليمن",
+        "تتلوا الشيطين علي ملك",
+        "ما تتلوا الشيطين علي"
+      ]
+    },
+    {
+      "chapter": 55,
+      "segment": 23,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 55,
+      "segment": 36,
+      "quran_ref": [
+        2,
+        125
+      ],
+      "fingerprints": [
+        "ان طهرا بيتي للطيفين",
+        "طهرا بيتي للطيفين ولعكفين"
+      ]
+    },
+    {
+      "chapter": 55,
+      "segment": 38,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 55,
+      "segment": 41,
+      "quran_ref": [
+        17,
+        18
+      ],
+      "fingerprints": [
+        "من كن يريد العجلة"
+      ]
+    },
+    {
+      "chapter": 56,
+      "segment": 7,
+      "quran_ref": [
+        2,
+        130
+      ],
+      "fingerprints": [
+        "من سفه نفسه ولقد"
+      ]
+    },
+    {
+      "chapter": 56,
+      "segment": 14,
+      "quran_ref": [
+        2,
+        143
+      ],
+      "fingerprints": [
+        "لكبيرة الا علي الذين"
+      ]
+    },
+    {
+      "chapter": 56,
+      "segment": 15,
+      "quran_ref": [
+        2,
+        146
+      ],
+      "fingerprints": [
+        "فريقا منهم ليكتمون الحق",
+        "ون فريقا منهم ليكتمون"
+      ]
+    },
+    {
+      "chapter": 56,
+      "segment": 16,
+      "quran_ref": [
+        2,
+        148
+      ],
+      "fingerprints": [
+        "تكونوا يت بكم الله"
+      ]
+    },
+    {
+      "chapter": 56,
+      "segment": 20,
+      "quran_ref": [
+        2,
+        163
+      ],
+      "fingerprints": [
+        "اله الا هو الرحمن"
+      ]
+    },
+    {
+      "chapter": 56,
+      "segment": 22,
+      "quran_ref": [
+        2,
+        165
+      ],
+      "fingerprints": [
+        "من دون الله انددا",
+        "ومن النس من يتخذ",
+        "يتخذ من دون الله"
+      ]
+    },
+    {
+      "chapter": 56,
+      "segment": 24,
+      "quran_ref": [
+        2,
+        166
+      ],
+      "fingerprints": [
+        "الذين اتبعوا من الذين"
+      ]
+    },
+    {
+      "chapter": 56,
+      "segment": 25,
+      "quran_ref": [
+        54,
+        50
+      ],
+      "fingerprints": [
+        "الا وحدة كلمح بلبصر",
+        "امرنا الا وحدة كلمح",
+        "وما امرنا الا وحدة"
+      ]
+    },
+    {
+      "chapter": 56,
+      "segment": 25,
+      "quran_ref": [
+        14,
+        36
+      ],
+      "fingerprints": [
+        "فنه مني ومن عصني"
+      ]
+    },
+    {
+      "chapter": 56,
+      "segment": 26,
+      "quran_ref": [
+        2,
+        168
+      ],
+      "fingerprints": [
+        "في الرض حللا طيبا",
+        "كلوا مما في الرض",
+        "مما في الرض حللا"
+      ]
+    },
+    {
+      "chapter": 56,
+      "segment": 29,
+      "quran_ref": [
+        2,
+        186
+      ],
+      "fingerprints": [
+        "اجيب دعوة الدع اذا",
+        "قريب اجيب دعوة الدع"
+      ]
+    },
+    {
+      "chapter": 56,
+      "segment": 30,
+      "quran_ref": [
+        2,
+        189
+      ],
+      "fingerprints": [
+        "البيوت من ظهورها ولكن",
+        "تتوا البيوت من ظهورها",
+        "من ظهورها ولكن البر"
+      ]
+    },
+    {
+      "chapter": 57,
+      "segment": 4,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 57,
+      "segment": 5,
+      "quran_ref": [
+        3,
+        126
+      ],
+      "fingerprints": [
+        "من عند الله العزيز"
+      ]
+    },
+    {
+      "chapter": 57,
+      "segment": 6,
+      "quran_ref": [
+        2,
+        269
+      ],
+      "fingerprints": [
+        "فقد اوتي خيرا كثيرا"
+      ]
+    },
+    {
+      "chapter": 57,
+      "segment": 7,
+      "quran_ref": [
+        28,
+        30
+      ],
+      "fingerprints": [
+        "انا الله رب العلمين"
+      ]
+    },
+    {
+      "chapter": 57,
+      "segment": 7,
+      "quran_ref": [
+        20,
+        14
+      ],
+      "fingerprints": [
+        "فعبدني وقم الصلوة لذكري"
+      ]
+    },
+    {
+      "chapter": 57,
+      "segment": 38,
+      "quran_ref": [
+        16,
+        51
+      ],
+      "fingerprints": [
+        "تتخذوا الهين اثنين انما",
+        "لا تتخذوا الهين اثنين"
+      ]
+    },
+    {
+      "chapter": 57,
+      "segment": 38,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 58,
+      "segment": 19,
+      "quran_ref": [
+        18,
+        29
+      ],
+      "fingerprints": [
+        "شء فليومن ومن شء",
+        "فليومن ومن شء فليكفر",
+        "فمن شء فليومن ومن"
+      ]
+    },
+    {
+      "chapter": 58,
+      "segment": 19,
+      "quran_ref": [
+        22,
+        64
+      ],
+      "fingerprints": [
+        "ون الله لهو الغني"
+      ]
+    },
+    {
+      "chapter": 58,
+      "segment": 34,
+      "quran_ref": [
+        72,
+        24
+      ],
+      "fingerprints": [
+        "اضعف نصرا وقل عددا",
+        "من اضعف نصرا وقل"
+      ]
+    },
+    {
+      "chapter": 58,
+      "segment": 42,
+      "quran_ref": [
+        2,
+        156
+      ],
+      "fingerprints": [
+        "انا لله ونا اليه",
+        "لله ونا اليه رجعون"
+      ]
+    },
+    {
+      "chapter": 58,
+      "segment": 42,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 59,
+      "segment": 5,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 59,
+      "segment": 12,
+      "quran_ref": [
+        73,
+        14
+      ],
+      "fingerprints": [
+        "يوم ترجف الرض ولجبل"
+      ]
+    },
+    {
+      "chapter": 59,
+      "segment": 34,
+      "quran_ref": [
+        2,
+        83
+      ],
+      "fingerprints": [
+        "لا تعبدون الا الله"
+      ]
+    },
+    {
+      "chapter": 59,
+      "segment": 39,
+      "quran_ref": [
+        21,
+        87
+      ],
+      "fingerprints": [
+        "اله الا انت سبحنك"
+      ]
+    },
+    {
+      "chapter": 60,
+      "segment": 7,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 60,
+      "segment": 11,
+      "quran_ref": [
+        21,
+        98
+      ],
+      "fingerprints": [
+        "انكم وما تعبدون من",
+        "وما تعبدون من دون"
+      ]
+    },
+    {
+      "chapter": 60,
+      "segment": 13,
+      "quran_ref": [
+        21,
+        103
+      ],
+      "fingerprints": [
+        "لا يحزنهم الفزع الكبر"
+      ]
+    },
+    {
+      "chapter": 60,
+      "segment": 18,
+      "quran_ref": [
+        21,
+        108
+      ],
+      "fingerprints": [
+        "قل انما يوحي الي"
+      ]
+    },
+    {
+      "chapter": 60,
+      "segment": 21,
+      "quran_ref": [
+        4,
+        105
+      ],
+      "fingerprints": [
+        "الكتب بلحق لتحكم بين"
+      ]
+    },
+    {
+      "chapter": 60,
+      "segment": 34,
+      "quran_ref": [
+        4,
+        126
+      ],
+      "fingerprints": [
+        "الله بكل شيء محيطا"
+      ]
+    },
+    {
+      "chapter": 61,
+      "segment": 12,
+      "quran_ref": [
+        2,
+        9
+      ],
+      "fingerprints": [
+        "وما يخدعون الا انفسهم"
+      ]
+    },
+    {
+      "chapter": 61,
+      "segment": 14,
+      "quran_ref": [
+        4,
+        145
+      ],
+      "fingerprints": [
+        "الدرك السفل من النر",
+        "في الدرك السفل من"
+      ]
+    },
+    {
+      "chapter": 61,
+      "segment": 16,
+      "quran_ref": [
+        4,
+        150
+      ],
+      "fingerprints": [
+        "ان يفرقوا بين الله"
+      ]
+    },
+    {
+      "chapter": 61,
+      "segment": 20,
+      "quran_ref": [
+        4,
+        153
+      ],
+      "fingerprints": [
+        "اتخذوا العجل من بعد",
+        "ارنا الله جهرة فخذتهم",
+        "ثم اتخذوا العجل من",
+        "فقلوا ارنا الله جهرة"
+      ]
+    },
+    {
+      "chapter": 61,
+      "segment": 26,
+      "quran_ref": [
+        3,
+        7
+      ],
+      "fingerprints": [
+        "الا الله ولرسخون في",
+        "الله ولرسخون في العلم"
+      ]
+    },
+    {
+      "chapter": 61,
+      "segment": 27,
+      "quran_ref": [
+        4,
+        163
+      ],
+      "fingerprints": [
+        "اليك كما اوحينا الي",
+        "اوحينا اليك كما اوحينا"
+      ]
+    },
+    {
+      "chapter": 61,
+      "segment": 27,
+      "quran_ref": [
+        4,
+        165
+      ],
+      "fingerprints": [
+        "علي الله حجة بعد",
+        "للنس علي الله حجة",
+        "ليلا يكون للنس علي",
+        "يكون للنس علي الله"
+      ]
+    },
+    {
+      "chapter": 61,
+      "segment": 35,
+      "quran_ref": [
+        4,
+        171
+      ],
+      "fingerprints": [
+        "الله اله وحد سبحنه",
+        "اله وحد سبحنه ان",
+        "انما الله اله وحد",
+        "وحد سبحنه ان يكون"
+      ]
+    },
+    {
+      "chapter": 61,
+      "segment": 41,
+      "quran_ref": [
+        4,
+        175
+      ],
+      "fingerprints": [
+        "في رحمة منه وفضل"
+      ]
+    },
+    {
+      "chapter": 62,
+      "segment": 10,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 62,
+      "segment": 12,
+      "quran_ref": [
+        14,
+        1
+      ],
+      "fingerprints": [
+        "الظلمت الي النور بذن"
+      ]
+    },
+    {
+      "chapter": 62,
+      "segment": 14,
+      "quran_ref": [
+        27,
+        63
+      ],
+      "fingerprints": [
+        "الله تعلي الله عما"
+      ]
+    },
+    {
+      "chapter": 62,
+      "segment": 16,
+      "quran_ref": [
+        5,
+        19
+      ],
+      "fingerprints": [
+        "علي فترة من الرسل"
+      ]
+    },
+    {
+      "chapter": 62,
+      "segment": 17,
+      "quran_ref": [
+        5,
+        20
+      ],
+      "fingerprints": [
+        "يوت احدا من العلمين"
+      ]
+    },
+    {
+      "chapter": 62,
+      "segment": 26,
+      "quran_ref": [
+        5,
+        67
+      ],
+      "fingerprints": [
+        "بلغ ما انزل اليك"
+      ]
+    },
+    {
+      "chapter": 62,
+      "segment": 29,
+      "quran_ref": [
+        4,
+        83
+      ],
+      "fingerprints": [
+        "لتبعتم الشيطن الا قليلا"
+      ]
+    },
+    {
+      "chapter": 62,
+      "segment": 32,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 62,
+      "segment": 34,
+      "quran_ref": [
+        5,
+        73
+      ],
+      "fingerprints": [
+        "الله ثلث ثلثة وما",
+        "ان الله ثلث ثلثة",
+        "قلوا ان الله ثلث"
+      ]
+    },
+    {
+      "chapter": 62,
+      "segment": 37,
+      "quran_ref": [
+        5,
+        76
+      ],
+      "fingerprints": [
+        "اتعبدون من دون الله"
+      ]
+    },
+    {
+      "chapter": 63,
+      "segment": 16,
+      "quran_ref": [
+        17,
+        88
+      ],
+      "fingerprints": [
+        "علي ان يتوا بمثل"
+      ]
+    },
+    {
+      "chapter": 63,
+      "segment": 22,
+      "quran_ref": [
+        2,
+        85
+      ],
+      "fingerprints": [
+        "افتومنون ببعض الكتب وتكفرون"
+      ]
+    },
+    {
+      "chapter": 63,
+      "segment": 27,
+      "quran_ref": [
+        6,
+        12
+      ],
+      "fingerprints": [
+        "كتب علي نفسه الرحمة"
+      ]
+    },
+    {
+      "chapter": 63,
+      "segment": 41,
+      "quran_ref": [
+        7,
+        185
+      ],
+      "fingerprints": [
+        "في ملكوت السموت ولرض"
+      ]
+    },
+    {
+      "chapter": 64,
+      "segment": 10,
+      "quran_ref": [
+        4,
+        126
+      ],
+      "fingerprints": [
+        "الله بكل شيء محيطا"
+      ]
+    },
+    {
+      "chapter": 64,
+      "segment": 19,
+      "quran_ref": [
+        42,
+        7
+      ],
+      "fingerprints": [
+        "الجمع لا ريب فيه"
+      ]
+    },
+    {
+      "chapter": 64,
+      "segment": 21,
+      "quran_ref": [
+        43,
+        86
+      ],
+      "fingerprints": [
+        "الذين يدعون من دونه"
+      ]
+    },
+    {
+      "chapter": 64,
+      "segment": 22,
+      "quran_ref": [
+        70,
+        4
+      ],
+      "fingerprints": [
+        "كن مقدره خمسين الف",
+        "مقدره خمسين الف سنة"
+      ]
+    },
+    {
+      "chapter": 64,
+      "segment": 24,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 64,
+      "segment": 29,
+      "quran_ref": [
+        34,
+        22
+      ],
+      "fingerprints": [
+        "الذين زعمتم من دون"
+      ]
+    },
+    {
+      "chapter": 64,
+      "segment": 30,
+      "quran_ref": [
+        6,
+        27
+      ],
+      "fingerprints": [
+        "وقفوا علي النر فقلوا"
+      ]
+    },
+    {
+      "chapter": 64,
+      "segment": 36,
+      "quran_ref": [
+        6,
+        34
+      ],
+      "fingerprints": [
+        "قبلك فصبروا علي ما",
+        "من قبلك فصبروا علي",
+        "ولا مبدل لكلمت الله"
+      ]
+    },
+    {
+      "chapter": 64,
+      "segment": 40,
+      "quran_ref": [
+        18,
+        45
+      ],
+      "fingerprints": [
+        "علي كل شيء مقتدرا"
+      ]
+    },
+    {
+      "chapter": 64,
+      "segment": 43,
+      "quran_ref": [
+        3,
+        83
+      ],
+      "fingerprints": [
+        "اسلم من في السموت"
+      ]
+    },
+    {
+      "chapter": 65,
+      "segment": 4,
+      "quran_ref": [
+        33,
+        2
+      ],
+      "fingerprints": [
+        "يوحي اليك من ربك"
+      ]
+    },
+    {
+      "chapter": 65,
+      "segment": 7,
+      "quran_ref": [
+        40,
+        59
+      ],
+      "fingerprints": [
+        "السعة لتية لا ريب",
+        "ان السعة لتية لا",
+        "لتية لا ريب فيها"
+      ]
+    },
+    {
+      "chapter": 65,
+      "segment": 9,
+      "quran_ref": [
+        6,
+        44
+      ],
+      "fingerprints": [
+        "عليهم ابوب كل شيء",
+        "فتحنا عليهم ابوب كل"
+      ]
+    },
+    {
+      "chapter": 65,
+      "segment": 10,
+      "quran_ref": [
+        29,
+        6
+      ],
+      "fingerprints": [
+        "الله لغني عن العلمين"
+      ]
+    },
+    {
+      "chapter": 65,
+      "segment": 13,
+      "quran_ref": [
+        27,
+        65
+      ],
+      "fingerprints": [
+        "يعلم من في السموت"
+      ]
+    },
+    {
+      "chapter": 65,
+      "segment": 14,
+      "quran_ref": [
+        15,
+        21
+      ],
+      "fingerprints": [
+        "من شيء الا عندنا"
+      ]
+    },
+    {
+      "chapter": 65,
+      "segment": 18,
+      "quran_ref": [
+        6,
+        62
+      ],
+      "fingerprints": [
+        "الا له الحكم وهو",
+        "الحق الا له الحكم",
+        "الله موليهم الحق الا",
+        "موليهم الحق الا له"
+      ]
+    },
+    {
+      "chapter": 65,
+      "segment": 20,
+      "quran_ref": [
+        2,
+        105
+      ],
+      "fingerprints": [
+        "ان ينزل عليكم من"
+      ]
+    },
+    {
+      "chapter": 65,
+      "segment": 20,
+      "quran_ref": [
+        8,
+        11
+      ],
+      "fingerprints": [
+        "عليكم من السمء مء"
+      ]
+    },
+    {
+      "chapter": 65,
+      "segment": 23,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 65,
+      "segment": 25,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 65,
+      "segment": 28,
+      "quran_ref": [
+        6,
+        73
+      ],
+      "fingerprints": [
+        "قوله الحق وله الملك"
+      ]
+    },
+    {
+      "chapter": 65,
+      "segment": 28,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 65,
+      "segment": 30,
+      "quran_ref": [
+        21,
+        15
+      ],
+      "fingerprints": [
+        "فما زلت تلك دعويهم"
+      ]
+    },
+    {
+      "chapter": 65,
+      "segment": 31,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 65,
+      "segment": 36,
+      "quran_ref": [
+        29,
+        64
+      ],
+      "fingerprints": [
+        "الدر الخرة لهي الحيون"
+      ]
+    },
+    {
+      "chapter": 66,
+      "segment": 4,
+      "quran_ref": [
+        2,
+        255
+      ],
+      "fingerprints": [
+        "هو الحي القيوم لا"
+      ]
+    },
+    {
+      "chapter": 66,
+      "segment": 12,
+      "quran_ref": [
+        6,
+        91
+      ],
+      "fingerprints": [
+        "به موسي نورا وهدي",
+        "موسي نورا وهدي للنس"
+      ]
+    },
+    {
+      "chapter": 66,
+      "segment": 15,
+      "quran_ref": [
+        17,
+        88
+      ],
+      "fingerprints": [
+        "اجتمعت النس ولجن علي",
+        "النس ولجن علي ان",
+        "علي ان يتوا بمثل",
+        "ولجن علي ان يتوا"
+      ]
+    },
+    {
+      "chapter": 66,
+      "segment": 18,
+      "quran_ref": [
+        6,
+        95
+      ],
+      "fingerprints": [
+        "الله فلق الحب ولنوي"
+      ]
+    },
+    {
+      "chapter": 66,
+      "segment": 18,
+      "quran_ref": [
+        31,
+        11
+      ],
+      "fingerprints": [
+        "فروني مذا خلق الذين"
+      ]
+    },
+    {
+      "chapter": 66,
+      "segment": 24,
+      "quran_ref": [
+        6,
+        103
+      ],
+      "fingerprints": [
+        "البصر وهو يدرك البصر",
+        "تدركه البصر وهو يدرك",
+        "لا تدركه البصر وهو",
+        "وهو يدرك البصر وهو"
+      ]
+    },
+    {
+      "chapter": 66,
+      "segment": 25,
+      "quran_ref": [
+        6,
+        104
+      ],
+      "fingerprints": [
+        "ابصر فلنفسه ومن عمي",
+        "فلنفسه ومن عمي فعليها",
+        "فمن ابصر فلنفسه ومن"
+      ]
+    },
+    {
+      "chapter": 66,
+      "segment": 27,
+      "quran_ref": [
+        6,
+        108
+      ],
+      "fingerprints": [
+        "ولا تسبوا الذين يدعون"
+      ]
+    },
+    {
+      "chapter": 66,
+      "segment": 30,
+      "quran_ref": [
+        6,
+        118
+      ],
+      "fingerprints": [
+        "فكلوا مما ذكر اسم"
+      ]
+    },
+    {
+      "chapter": 66,
+      "segment": 32,
+      "quran_ref": [
+        30,
+        27
+      ],
+      "fingerprints": [
+        "العلي في السموت ولرض"
+      ]
+    },
+    {
+      "chapter": 66,
+      "segment": 34,
+      "quran_ref": [
+        57,
+        8
+      ],
+      "fingerprints": [
+        "لكم لا تومنون بلله"
+      ]
+    },
+    {
+      "chapter": 67,
+      "segment": 6,
+      "quran_ref": [
+        6,
+        148
+      ],
+      "fingerprints": [
+        "شء الله ما اشركنا"
+      ]
+    },
+    {
+      "chapter": 67,
+      "segment": 22,
+      "quran_ref": [
+        7,
+        28
+      ],
+      "fingerprints": [
+        "الله لا يمر بلفحشء"
+      ]
+    },
+    {
+      "chapter": 67,
+      "segment": 22,
+      "quran_ref": [
+        39,
+        7
+      ],
+      "fingerprints": [
+        "ولا يرضي لعبده الكفر"
+      ]
+    },
+    {
+      "chapter": 67,
+      "segment": 28,
+      "quran_ref": [
+        7,
+        40
+      ],
+      "fingerprints": [
+        "ابوب السمء ولا يدخلون",
+        "السمء ولا يدخلون الجنة",
+        "ولا يدخلون الجنة حتي"
+      ]
+    },
+    {
+      "chapter": 67,
+      "segment": 29,
+      "quran_ref": [
+        7,
+        43
+      ],
+      "fingerprints": [
+        "كنا لنهتدي لولا ان",
+        "لنهتدي لولا ان هدينا",
+        "وما كنا لنهتدي لولا"
+      ]
+    },
+    {
+      "chapter": 67,
+      "segment": 32,
+      "quran_ref": [
+        7,
+        50
+      ],
+      "fingerprints": [
+        "افيضوا علينا من المء"
+      ]
+    },
+    {
+      "chapter": 67,
+      "segment": 38,
+      "quran_ref": [
+        2,
+        11
+      ],
+      "fingerprints": [
+        "لا تفسدوا في الرض"
+      ]
+    },
+    {
+      "chapter": 68,
+      "segment": 6,
+      "quran_ref": [
+        6,
+        106
+      ],
+      "fingerprints": [
+        "اوحي اليك من ربك"
+      ]
+    },
+    {
+      "chapter": 68,
+      "segment": 6,
+      "quran_ref": [
+        20,
+        14
+      ],
+      "fingerprints": [
+        "الا انا فعبدني وقم",
+        "اله الا انا فعبدني",
+        "انا فعبدني وقم الصلوة",
+        "فعبدني وقم الصلوة لذكري"
+      ]
+    },
+    {
+      "chapter": 68,
+      "segment": 12,
+      "quran_ref": [
+        7,
+        62
+      ],
+      "fingerprints": [
+        "ابلغكم رسلت ربي ونصح",
+        "رسلت ربي ونصح لكم"
+      ]
+    },
+    {
+      "chapter": 68,
+      "segment": 25,
+      "quran_ref": [
+        7,
+        101
+      ],
+      "fingerprints": [
+        "القري نقص عليك من",
+        "تلك القري نقص عليك"
+      ]
+    },
+    {
+      "chapter": 69,
+      "segment": 4,
+      "quran_ref": [
+        42,
+        11
+      ],
+      "fingerprints": [
+        "ليس كمثله شيء وهو"
+      ]
+    },
+    {
+      "chapter": 69,
+      "segment": 4,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 69,
+      "segment": 5,
+      "quran_ref": [
+        33,
+        2
+      ],
+      "fingerprints": [
+        "يوحي اليك من ربك"
+      ]
+    },
+    {
+      "chapter": 69,
+      "segment": 11,
+      "quran_ref": [
+        39,
+        6
+      ],
+      "fingerprints": [
+        "الملك لا اله الا"
+      ]
+    },
+    {
+      "chapter": 69,
+      "segment": 17,
+      "quran_ref": [
+        4,
+        171
+      ],
+      "fingerprints": [
+        "تقولوا علي الله الا"
+      ]
+    },
+    {
+      "chapter": 69,
+      "segment": 20,
+      "quran_ref": [
+        7,
+        176
+      ],
+      "fingerprints": [
+        "الكلب ان تحمل عليه",
+        "ان تحمل عليه يلهث",
+        "تحمل عليه يلهث او",
+        "عليه يلهث او تتركه",
+        "كمثل الكلب ان تحمل",
+        "يلهث او تتركه يلهث"
+      ]
+    },
+    {
+      "chapter": 69,
+      "segment": 23,
+      "quran_ref": [
+        7,
+        180
+      ],
+      "fingerprints": [
+        "الذين يلحدون في اسميه",
+        "بها وذروا الذين يلحدون",
+        "فدعوه بها وذروا الذين",
+        "وذروا الذين يلحدون في"
+      ]
+    },
+    {
+      "chapter": 69,
+      "segment": 24,
+      "quran_ref": [
+        33,
+        63
+      ],
+      "fingerprints": [
+        "السعة قل انما علمها",
+        "النس عن السعة قل",
+        "عن السعة قل انما"
+      ]
+    },
+    {
+      "chapter": 69,
+      "segment": 24,
+      "quran_ref": [
+        7,
+        187
+      ],
+      "fingerprints": [
+        "انما علمها عند ربي"
+      ]
+    },
+    {
+      "chapter": 69,
+      "segment": 24,
+      "quran_ref": [
+        7,
+        188
+      ],
+      "fingerprints": [
+        "املك لنفسي نفعا ولا",
+        "لنفسي نفعا ولا ضرا",
+        "نفعا ولا ضرا الا"
+      ]
+    },
+    {
+      "chapter": 69,
+      "segment": 30,
+      "quran_ref": [
+        8,
+        1
+      ],
+      "fingerprints": [
+        "النفل قل النفل لله",
+        "عن النفل قل النفل",
+        "يسلونك عن النفل قل"
+      ]
+    },
+    {
+      "chapter": 70,
+      "segment": 4,
+      "quran_ref": [
+        2,
+        2
+      ],
+      "fingerprints": [
+        "ذلك الكتب لا ريب"
+      ]
+    },
+    {
+      "chapter": 70,
+      "segment": 15,
+      "quran_ref": [
+        9,
+        31
+      ],
+      "fingerprints": [
+        "الا ليعبدوا الها وحدا",
+        "اله الا هو سبحنه",
+        "امروا الا ليعبدوا الها"
+      ]
+    },
+    {
+      "chapter": 70,
+      "segment": 22,
+      "quran_ref": [
+        33,
+        7
+      ],
+      "fingerprints": [
+        "نوح وبرهيم وموسي وعيسي"
+      ]
+    },
+    {
+      "chapter": 70,
+      "segment": 26,
+      "quran_ref": [
+        9,
+        72
+      ],
+      "fingerprints": [
+        "وعد الله المومنين ولمومنت"
+      ]
+    },
+    {
+      "chapter": 70,
+      "segment": 31,
+      "quran_ref": [
+        63,
+        6
+      ],
+      "fingerprints": [
+        "لن يغفر الله لهم"
+      ]
+    },
+    {
+      "chapter": 70,
+      "segment": 34,
+      "quran_ref": [
+        9,
+        101
+      ],
+      "fingerprints": [
+        "المدينة مردوا علي النفق"
+      ]
+    },
+    {
+      "chapter": 70,
+      "segment": 36,
+      "quran_ref": [
+        35,
+        45
+      ],
+      "fingerprints": [
+        "الله كن بعبده بصيرا"
+      ]
+    },
+    {
+      "chapter": 70,
+      "segment": 39,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 71,
+      "segment": 12,
+      "quran_ref": [
+        9,
+        109
+      ],
+      "fingerprints": [
+        "افمن اسس بنينه علي",
+        "من اسس بنينه علي"
+      ]
+    },
+    {
+      "chapter": 71,
+      "segment": 12,
+      "quran_ref": [
+        6,
+        81
+      ],
+      "fingerprints": [
+        "احق بلمن ان كنتم"
+      ]
+    },
+    {
+      "chapter": 71,
+      "segment": 13,
+      "quran_ref": [
+        9,
+        114
+      ],
+      "fingerprints": [
+        "وما كن استغفر ابرهيم"
+      ]
+    },
+    {
+      "chapter": 71,
+      "segment": 18,
+      "quran_ref": [
+        9,
+        116
+      ],
+      "fingerprints": [
+        "ويميت وما لكم من"
+      ]
+    },
+    {
+      "chapter": 71,
+      "segment": 25,
+      "quran_ref": [
+        9,
+        129
+      ],
+      "fingerprints": [
+        "هو عليه توكلت وهو"
+      ]
+    },
+    {
+      "chapter": 71,
+      "segment": 27,
+      "quran_ref": [
+        30,
+        27
+      ],
+      "fingerprints": [
+        "الخلق ثم يعيده وهو"
+      ]
+    },
+    {
+      "chapter": 71,
+      "segment": 29,
+      "quran_ref": [
+        13,
+        17
+      ],
+      "fingerprints": [
+        "كذلك يضرب الله المثل"
+      ]
+    },
+    {
+      "chapter": 71,
+      "segment": 33,
+      "quran_ref": [
+        10,
+        10
+      ],
+      "fingerprints": [
+        "دعويهم فيها سبحنك اللهم"
+      ]
+    },
+    {
+      "chapter": 71,
+      "segment": 37,
+      "quran_ref": [
+        7,
+        203
+      ],
+      "fingerprints": [
+        "اتبع ما يوحي الي"
+      ]
+    },
+    {
+      "chapter": 72,
+      "segment": 9,
+      "quran_ref": [
+        21,
+        66
+      ],
+      "fingerprints": [
+        "الله ما لا ينفعكم"
+      ]
+    },
+    {
+      "chapter": 72,
+      "segment": 10,
+      "quran_ref": [
+        10,
+        18
+      ],
+      "fingerprints": [
+        "الله بما لا يعلم"
+      ]
+    },
+    {
+      "chapter": 72,
+      "segment": 12,
+      "quran_ref": [
+        10,
+        19
+      ],
+      "fingerprints": [
+        "الا امة وحدة فختلفوا",
+        "النس الا امة وحدة"
+      ]
+    },
+    {
+      "chapter": 72,
+      "segment": 31,
+      "quran_ref": [
+        10,
+        31
+      ],
+      "fingerprints": [
+        "الحي ومن يدبر المر",
+        "الميت من الحي ومن",
+        "من الحي ومن يدبر"
+      ]
+    },
+    {
+      "chapter": 72,
+      "segment": 32,
+      "quran_ref": [
+        10,
+        32
+      ],
+      "fingerprints": [
+        "بعد الحق الا الضلل"
+      ]
+    },
+    {
+      "chapter": 72,
+      "segment": 39,
+      "quran_ref": [
+        18,
+        44
+      ],
+      "fingerprints": [
+        "هنلك الولية لله الحق"
+      ]
+    },
+    {
+      "chapter": 73,
+      "segment": 5,
+      "quran_ref": [
+        18,
+        9
+      ],
+      "fingerprints": [
+        "ان اصحب الكهف ولرقيم"
+      ]
+    },
+    {
+      "chapter": 73,
+      "segment": 13,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 73,
+      "segment": 20,
+      "quran_ref": [
+        17,
+        111
+      ],
+      "fingerprints": [
+        "الحمد لله الذي لم"
+      ]
+    },
+    {
+      "chapter": 73,
+      "segment": 21,
+      "quran_ref": [
+        22,
+        7
+      ],
+      "fingerprints": [
+        "ريب فيها ون الله"
+      ]
+    },
+    {
+      "chapter": 73,
+      "segment": 29,
+      "quran_ref": [
+        42,
+        11
+      ],
+      "fingerprints": [
+        "ليس كمثله شيء وهو"
+      ]
+    },
+    {
+      "chapter": 73,
+      "segment": 29,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 73,
+      "segment": 30,
+      "quran_ref": [
+        55,
+        27
+      ],
+      "fingerprints": [
+        "وجه ربك ذو الجلل"
+      ]
+    },
+    {
+      "chapter": 73,
+      "segment": 32,
+      "quran_ref": [
+        18,
+        49
+      ],
+      "fingerprints": [
+        "صغيرة ولا كبيرة الا"
+      ]
+    },
+    {
+      "chapter": 73,
+      "segment": 33,
+      "quran_ref": [
+        14,
+        19
+      ],
+      "fingerprints": [
+        "الله خلق السموت ولرض"
+      ]
+    },
+    {
+      "chapter": 73,
+      "segment": 37,
+      "quran_ref": [
+        18,
+        57
+      ],
+      "fingerprints": [
+        "فلن يهتدوا اذا ابدا"
+      ]
+    },
+    {
+      "chapter": 74,
+      "segment": 5,
+      "quran_ref": [
+        53,
+        28
+      ],
+      "fingerprints": [
+        "الا الظن ون الظن"
+      ]
+    },
+    {
+      "chapter": 74,
+      "segment": 10,
+      "quran_ref": [
+        10,
+        39
+      ],
+      "fingerprints": [
+        "بما لم يحيطوا بعلمه",
+        "كذبوا بما لم يحيطوا"
+      ]
+    },
+    {
+      "chapter": 74,
+      "segment": 12,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 74,
+      "segment": 13,
+      "quran_ref": [
+        10,
+        43
+      ],
+      "fingerprints": [
+        "ومنهم من ينظر اليك"
+      ]
+    },
+    {
+      "chapter": 74,
+      "segment": 15,
+      "quran_ref": [
+        10,
+        45
+      ],
+      "fingerprints": [
+        "الا سعة من النهر"
+      ]
+    },
+    {
+      "chapter": 74,
+      "segment": 17,
+      "quran_ref": [
+        7,
+        188
+      ],
+      "fingerprints": [
+        "املك لنفسي نفعا ولا",
+        "لا املك لنفسي نفعا",
+        "لنفسي نفعا ولا ضرا",
+        "نفعا ولا ضرا الا"
+      ]
+    },
+    {
+      "chapter": 74,
+      "segment": 31,
+      "quran_ref": [
+        57,
+        8
+      ],
+      "fingerprints": [
+        "لكم لا تومنون بلله"
+      ]
+    },
+    {
+      "chapter": 74,
+      "segment": 31,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 74,
+      "segment": 35,
+      "quran_ref": [
+        83,
+        6
+      ],
+      "fingerprints": [
+        "يقوم النس لرب العلمين"
+      ]
+    },
+    {
+      "chapter": 75,
+      "segment": 23,
+      "quran_ref": [
+        76,
+        2
+      ],
+      "fingerprints": [
+        "خلقنا النسن من نطفة"
+      ]
+    },
+    {
+      "chapter": 75,
+      "segment": 29,
+      "quran_ref": [
+        80,
+        17
+      ],
+      "fingerprints": [
+        "قتل النسن ما اكفره"
+      ]
+    },
+    {
+      "chapter": 76,
+      "segment": 5,
+      "quran_ref": [
+        20,
+        14
+      ],
+      "fingerprints": [
+        "اله الا انا فعبدني",
+        "انني انا الله لا"
+      ]
+    },
+    {
+      "chapter": 76,
+      "segment": 10,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 76,
+      "segment": 13,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 76,
+      "segment": 15,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 76,
+      "segment": 16,
+      "quran_ref": [
+        20,
+        14
+      ],
+      "fingerprints": [
+        "اله الا انا فعبدني"
+      ]
+    },
+    {
+      "chapter": 76,
+      "segment": 19,
+      "quran_ref": [
+        18,
+        83
+      ],
+      "fingerprints": [
+        "عن ذي القرنين قل"
+      ]
+    },
+    {
+      "chapter": 76,
+      "segment": 25,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 77,
+      "segment": 7,
+      "quran_ref": [
+        10,
+        6
+      ],
+      "fingerprints": [
+        "الله في السموت ولرض"
+      ]
+    },
+    {
+      "chapter": 77,
+      "segment": 23,
+      "quran_ref": [
+        78,
+        39
+      ],
+      "fingerprints": [
+        "الحق فمن شء اتخذ",
+        "اليوم الحق فمن شء",
+        "ذلك اليوم الحق فمن"
+      ]
+    },
+    {
+      "chapter": 78,
+      "segment": 4,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 78,
+      "segment": 26,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 80,
+      "segment": 5,
+      "quran_ref": [
+        33,
+        2
+      ],
+      "fingerprints": [
+        "يوحي اليك من ربك"
+      ]
+    },
+    {
+      "chapter": 80,
+      "segment": 7,
+      "quran_ref": [
+        20,
+        14
+      ],
+      "fingerprints": [
+        "اله الا انا فعبدني"
+      ]
+    },
+    {
+      "chapter": 80,
+      "segment": 18,
+      "quran_ref": [
+        10,
+        64
+      ],
+      "fingerprints": [
+        "البشري في الحيوة الدنيا",
+        "الدنيا وفي الخرة لا",
+        "لهم البشري في الحيوة",
+        "وفي الخرة لا تبديل"
+      ]
+    },
+    {
+      "chapter": 80,
+      "segment": 23,
+      "quran_ref": [
+        10,
+        68
+      ],
+      "fingerprints": [
+        "ولدا سبحنه هو الغني"
+      ]
+    },
+    {
+      "chapter": 80,
+      "segment": 26,
+      "quran_ref": [
+        10,
+        75
+      ],
+      "fingerprints": [
+        "موسي وهرون الي فرعون",
+        "وهرون الي فرعون ومليه"
+      ]
+    },
+    {
+      "chapter": 80,
+      "segment": 29,
+      "quran_ref": [
+        2,
+        85
+      ],
+      "fingerprints": [
+        "افتومنون ببعض الكتب وتكفرون"
+      ]
+    },
+    {
+      "chapter": 80,
+      "segment": 29,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 80,
+      "segment": 31,
+      "quran_ref": [
+        4,
+        141
+      ],
+      "fingerprints": [
+        "للكفرين علي المومنين سبيلا"
+      ]
+    },
+    {
+      "chapter": 80,
+      "segment": 37,
+      "quran_ref": [
+        17,
+        111
+      ],
+      "fingerprints": [
+        "الحمد لله الذي لم",
+        "الملك ولم يكن له",
+        "شريك في الملك ولم",
+        "في الملك ولم يكن",
+        "لله الذي لم يتخذ",
+        "من الذل وكبره تكبيرا",
+        "ولي من الذل وكبره"
+      ]
+    },
+    {
+      "chapter": 81,
+      "segment": 11,
+      "quran_ref": [
+        6,
+        125
+      ],
+      "fingerprints": [
+        "علي الذين لا يومنون"
+      ]
+    },
+    {
+      "chapter": 81,
+      "segment": 17,
+      "quran_ref": [
+        21,
+        66
+      ],
+      "fingerprints": [
+        "الله ما لا ينفعكم"
+      ]
+    },
+    {
+      "chapter": 81,
+      "segment": 21,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 82,
+      "segment": 10,
+      "quran_ref": [
+        6,
+        81
+      ],
+      "fingerprints": [
+        "احق بلمن ان كنتم"
+      ]
+    },
+    {
+      "chapter": 82,
+      "segment": 13,
+      "quran_ref": [
+        11,
+        24
+      ],
+      "fingerprints": [
+        "مثل الفريقين كلعمي ولصم"
+      ]
+    },
+    {
+      "chapter": 82,
+      "segment": 13,
+      "quran_ref": [
+        25,
+        53
+      ],
+      "fingerprints": [
+        "عذب فرت وهذا ملح",
+        "فرت وهذا ملح اجج",
+        "هذا عذب فرت وهذا"
+      ]
+    },
+    {
+      "chapter": 82,
+      "segment": 14,
+      "quran_ref": [
+        11,
+        3
+      ],
+      "fingerprints": [
+        "فني اخف عليكم عذب"
+      ]
+    },
+    {
+      "chapter": 82,
+      "segment": 20,
+      "quran_ref": [
+        42,
+        11
+      ],
+      "fingerprints": [
+        "ليس كمثله شيء وهو"
+      ]
+    },
+    {
+      "chapter": 82,
+      "segment": 24,
+      "quran_ref": [
+        43,
+        64
+      ],
+      "fingerprints": [
+        "الله هو ربي وربكم"
+      ]
+    },
+    {
+      "chapter": 82,
+      "segment": 24,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 82,
+      "segment": 28,
+      "quran_ref": [
+        11,
+        49
+      ],
+      "fingerprints": [
+        "انبء الغيب نوحيها اليك",
+        "تلك من انبء الغيب",
+        "من انبء الغيب نوحيها"
+      ]
+    },
+    {
+      "chapter": 82,
+      "segment": 32,
+      "quran_ref": [
+        11,
+        54
+      ],
+      "fingerprints": [
+        "اشهد الله وشهدوا اني"
+      ]
+    },
+    {
+      "chapter": 82,
+      "segment": 33,
+      "quran_ref": [
+        24,
+        31
+      ],
+      "fingerprints": [
+        "وتوبوا الي الله جميعا"
+      ]
+    },
+    {
+      "chapter": 83,
+      "segment": 19,
+      "quran_ref": [
+        11,
+        88
+      ],
+      "fingerprints": [
+        "بينة من ربي ورزقني",
+        "وما توفيقي الا بلله"
+      ]
+    },
+    {
+      "chapter": 83,
+      "segment": 24,
+      "quran_ref": [
+        11,
+        100
+      ],
+      "fingerprints": [
+        "انبء القري نقصه عليك",
+        "ذلك من انبء القري",
+        "من انبء القري نقصه"
+      ]
+    },
+    {
+      "chapter": 83,
+      "segment": 26,
+      "quran_ref": [
+        11,
+        101
+      ],
+      "fingerprints": [
+        "التي يدعون من دون"
+      ]
+    },
+    {
+      "chapter": 83,
+      "segment": 28,
+      "quran_ref": [
+        11,
+        103
+      ],
+      "fingerprints": [
+        "لمن خف عذب الخرة"
+      ]
+    },
+    {
+      "chapter": 83,
+      "segment": 30,
+      "quran_ref": [
+        11,
+        104
+      ],
+      "fingerprints": [
+        "وما نوخره الا لجل"
+      ]
+    },
+    {
+      "chapter": 84,
+      "segment": 6,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 84,
+      "segment": 8,
+      "quran_ref": [
+        11,
+        118
+      ],
+      "fingerprints": [
+        "امة وحدة ولا يزلون",
+        "وحدة ولا يزلون مختلفين"
+      ]
+    },
+    {
+      "chapter": 84,
+      "segment": 9,
+      "quran_ref": [
+        11,
+        120
+      ],
+      "fingerprints": [
+        "عليك من انبء الرسل"
+      ]
+    },
+    {
+      "chapter": 84,
+      "segment": 13,
+      "quran_ref": [
+        4,
+        86
+      ],
+      "fingerprints": [
+        "علي كل شيء حسيبا"
+      ]
+    },
+    {
+      "chapter": 84,
+      "segment": 22,
+      "quran_ref": [
+        11,
+        17
+      ],
+      "fingerprints": [
+        "ربك ولكن اكثر النس",
+        "من ربك ولكن اكثر"
+      ]
+    },
+    {
+      "chapter": 84,
+      "segment": 23,
+      "quran_ref": [
+        13,
+        2
+      ],
+      "fingerprints": [
+        "عمد ترونها ثم استوي"
+      ]
+    },
+    {
+      "chapter": 84,
+      "segment": 26,
+      "quran_ref": [
+        13,
+        3
+      ],
+      "fingerprints": [
+        "فيها زوجين اثنين يغشي"
+      ]
+    },
+    {
+      "chapter": 84,
+      "segment": 33,
+      "quran_ref": [
+        59,
+        22
+      ],
+      "fingerprints": [
+        "الا هو علم الغيب",
+        "هو علم الغيب ولشهدة"
+      ]
+    },
+    {
+      "chapter": 84,
+      "segment": 33,
+      "quran_ref": [
+        6,
+        73
+      ],
+      "fingerprints": [
+        "علم الغيب ولشهدة وهو"
+      ]
+    },
+    {
+      "chapter": 84,
+      "segment": 33,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 85,
+      "segment": 12,
+      "quran_ref": [
+        13,
+        14
+      ],
+      "fingerprints": [
+        "دعء الكفرين الا في"
+      ]
+    },
+    {
+      "chapter": 85,
+      "segment": 13,
+      "quran_ref": [
+        13,
+        15
+      ],
+      "fingerprints": [
+        "يسجد من في السموت"
+      ]
+    },
+    {
+      "chapter": 85,
+      "segment": 23,
+      "quran_ref": [
+        4,
+        171
+      ],
+      "fingerprints": [
+        "تقولوا علي الله الا"
+      ]
+    },
+    {
+      "chapter": 85,
+      "segment": 29,
+      "quran_ref": [
+        13,
+        17
+      ],
+      "fingerprints": [
+        "من السمء مء فسلت"
+      ]
+    },
+    {
+      "chapter": 86,
+      "segment": 10,
+      "quran_ref": [
+        43,
+        4
+      ],
+      "fingerprints": [
+        "في ام الكتب لدينا"
+      ]
+    },
+    {
+      "chapter": 86,
+      "segment": 12,
+      "quran_ref": [
+        13,
+        30
+      ],
+      "fingerprints": [
+        "هو عليه توكلت وليه"
+      ]
+    },
+    {
+      "chapter": 86,
+      "segment": 18,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 86,
+      "segment": 19,
+      "quran_ref": [
+        43,
+        86
+      ],
+      "fingerprints": [
+        "الذين يدعون من دونه"
+      ]
+    },
+    {
+      "chapter": 86,
+      "segment": 21,
+      "quran_ref": [
+        39,
+        11
+      ],
+      "fingerprints": [
+        "اني امرت ان اعبد"
+      ]
+    },
+    {
+      "chapter": 86,
+      "segment": 23,
+      "quran_ref": [
+        13,
+        39
+      ],
+      "fingerprints": [
+        "الله ما يشء ويثبت",
+        "يمحوا الله ما يشء"
+      ]
+    },
+    {
+      "chapter": 86,
+      "segment": 36,
+      "quran_ref": [
+        20,
+        14
+      ],
+      "fingerprints": [
+        "اله الا انا فعبدني"
+      ]
+    },
+    {
+      "chapter": 87,
+      "segment": 18,
+      "quran_ref": [
+        14,
+        17
+      ],
+      "fingerprints": [
+        "بميت ومن وريه عذب",
+        "هو بميت ومن وريه",
+        "ويتيه الموت من كل"
+      ]
+    },
+    {
+      "chapter": 87,
+      "segment": 21,
+      "quran_ref": [
+        14,
+        22
+      ],
+      "fingerprints": [
+        "فلا تلوموني ولوموا انفسكم"
+      ]
+    },
+    {
+      "chapter": 87,
+      "segment": 24,
+      "quran_ref": [
+        14,
+        26
+      ],
+      "fingerprints": [
+        "كشجرة خبيثة اجتثت من"
+      ]
+    },
+    {
+      "chapter": 87,
+      "segment": 25,
+      "quran_ref": [
+        2,
+        165
+      ],
+      "fingerprints": [
+        "من دون الله انددا"
+      ]
+    },
+    {
+      "chapter": 87,
+      "segment": 27,
+      "quran_ref": [
+        16,
+        18
+      ],
+      "fingerprints": [
+        "تعدوا نعمة الله لا",
+        "نعمة الله لا تحصوها",
+        "ون تعدوا نعمة الله"
+      ]
+    },
+    {
+      "chapter": 87,
+      "segment": 29,
+      "quran_ref": [
+        2,
+        126
+      ],
+      "fingerprints": [
+        "ورزق اهله من الثمرت"
+      ]
+    },
+    {
+      "chapter": 87,
+      "segment": 34,
+      "quran_ref": [
+        42,
+        11
+      ],
+      "fingerprints": [
+        "ليس كمثله شيء وهو"
+      ]
+    },
+    {
+      "chapter": 87,
+      "segment": 34,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 87,
+      "segment": 39,
+      "quran_ref": [
+        6,
+        106
+      ],
+      "fingerprints": [
+        "اوحي اليك من ربك"
+      ]
+    },
+    {
+      "chapter": 87,
+      "segment": 39,
+      "quran_ref": [
+        2,
+        156
+      ],
+      "fingerprints": [
+        "انا لله ونا اليه"
+      ]
+    },
+    {
+      "chapter": 88,
+      "segment": 11,
+      "quran_ref": [
+        15,
+        13
+      ],
+      "fingerprints": [
+        "وقد خلت سنة الولين"
+      ]
+    },
+    {
+      "chapter": 88,
+      "segment": 17,
+      "quran_ref": [
+        15,
+        21
+      ],
+      "fingerprints": [
+        "خزينه وما ننزله الا"
+      ]
+    },
+    {
+      "chapter": 88,
+      "segment": 26,
+      "quran_ref": [
+        15,
+        26
+      ],
+      "fingerprints": [
+        "خلقنا النسن من صلصل"
+      ]
+    },
+    {
+      "chapter": 88,
+      "segment": 26,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 89,
+      "segment": 5,
+      "quran_ref": [
+        49,
+        18
+      ],
+      "fingerprints": [
+        "الله يعلم غيب السموت",
+        "يعلم غيب السموت ولرض"
+      ]
+    },
+    {
+      "chapter": 89,
+      "segment": 29,
+      "quran_ref": [
+        15,
+        94
+      ],
+      "fingerprints": [
+        "بما تومر وعرض عن",
+        "تومر وعرض عن المشركين"
+      ]
+    },
+    {
+      "chapter": 89,
+      "segment": 29,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 89,
+      "segment": 30,
+      "quran_ref": [
+        15,
+        96
+      ],
+      "fingerprints": [
+        "الذين يجعلون مع الله",
+        "يجعلون مع الله الها"
+      ]
+    },
+    {
+      "chapter": 89,
+      "segment": 33,
+      "quran_ref": [
+        16,
+        2
+      ],
+      "fingerprints": [
+        "من عبده ان انذروا"
+      ]
+    },
+    {
+      "chapter": 90,
+      "segment": 4,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 90,
+      "segment": 21,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 90,
+      "segment": 22,
+      "quran_ref": [
+        16,
+        23
+      ],
+      "fingerprints": [
+        "جرم ان الله يعلم"
+      ]
+    },
+    {
+      "chapter": 90,
+      "segment": 33,
+      "quran_ref": [
+        30,
+        30
+      ],
+      "fingerprints": [
+        "الله ذلك الدين القيم"
+      ]
+    },
+    {
+      "chapter": 90,
+      "segment": 34,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 90,
+      "segment": 35,
+      "quran_ref": [
+        16,
+        40
+      ],
+      "fingerprints": [
+        "نقول له كن فيكون"
+      ]
+    },
+    {
+      "chapter": 90,
+      "segment": 41,
+      "quran_ref": [
+        4,
+        86
+      ],
+      "fingerprints": [
+        "علي كل شيء حسيبا"
+      ]
+    },
+    {
+      "chapter": 91,
+      "segment": 10,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 91,
+      "segment": 24,
+      "quran_ref": [
+        16,
+        51
+      ],
+      "fingerprints": [
+        "اثنين انما هو اله",
+        "الهين اثنين انما هو",
+        "تتخذوا الهين اثنين انما",
+        "لا تتخذوا الهين اثنين"
+      ]
+    },
+    {
+      "chapter": 92,
+      "segment": 9,
+      "quran_ref": [
+        35,
+        1
+      ],
+      "fingerprints": [
+        "لله فطر السموت ولرض"
+      ]
+    },
+    {
+      "chapter": 92,
+      "segment": 18,
+      "quran_ref": [
+        48,
+        11
+      ],
+      "fingerprints": [
+        "الله بما تعملون خبيرا"
+      ]
+    },
+    {
+      "chapter": 92,
+      "segment": 18,
+      "quran_ref": [
+        18,
+        30
+      ],
+      "fingerprints": [
+        "نضيع اجر من احسن"
+      ]
+    },
+    {
+      "chapter": 92,
+      "segment": 21,
+      "quran_ref": [
+        18,
+        30
+      ],
+      "fingerprints": [
+        "اجر من احسن عملا",
+        "نضيع اجر من احسن"
+      ]
+    },
+    {
+      "chapter": 92,
+      "segment": 22,
+      "quran_ref": [
+        5,
+        27
+      ],
+      "fingerprints": [
+        "احدهما ولم يتقبل من",
+        "اذ قربا قربنا فتقبل",
+        "بلحق اذ قربا قربنا",
+        "فتقبل من احدهما ولم",
+        "قربا قربنا فتقبل من",
+        "قربنا فتقبل من احدهما",
+        "من احدهما ولم يتقبل",
+        "ولم يتقبل من الخر"
+      ]
+    },
+    {
+      "chapter": 92,
+      "segment": 35,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 92,
+      "segment": 36,
+      "quran_ref": [
+        4,
+        35
+      ],
+      "fingerprints": [
+        "الله كن عليما خبيرا"
+      ]
+    },
+    {
+      "chapter": 93,
+      "segment": 4,
+      "quran_ref": [
+        16,
+        68
+      ],
+      "fingerprints": [
+        "النحل ان اتخذي من",
+        "الي النحل ان اتخذي",
+        "ان اتخذي من الجبل"
+      ]
+    },
+    {
+      "chapter": 93,
+      "segment": 24,
+      "quran_ref": [
+        21,
+        66
+      ],
+      "fingerprints": [
+        "افتعبدون من دون الله"
+      ]
+    },
+    {
+      "chapter": 93,
+      "segment": 25,
+      "quran_ref": [
+        16,
+        74
+      ],
+      "fingerprints": [
+        "فلا تضربوا لله المثل"
+      ]
+    },
+    {
+      "chapter": 93,
+      "segment": 25,
+      "quran_ref": [
+        42,
+        11
+      ],
+      "fingerprints": [
+        "ليس كمثله شيء وهو"
+      ]
+    },
+    {
+      "chapter": 93,
+      "segment": 25,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 93,
+      "segment": 35,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 94,
+      "segment": 4,
+      "quran_ref": [
+        16,
+        89
+      ],
+      "fingerprints": [
+        "الكتب تبينا لكل شيء",
+        "تبينا لكل شيء وهدي",
+        "عليك الكتب تبينا لكل"
+      ]
+    },
+    {
+      "chapter": 94,
+      "segment": 22,
+      "quran_ref": [
+        16,
+        90
+      ],
+      "fingerprints": [
+        "عن الفحشء ولمنكر ولبغي"
+      ]
+    },
+    {
+      "chapter": 94,
+      "segment": 24,
+      "quran_ref": [
+        14,
+        4
+      ],
+      "fingerprints": [
+        "ويهدي من يشء وهو"
+      ]
+    },
+    {
+      "chapter": 94,
+      "segment": 26,
+      "quran_ref": [
+        16,
+        96
+      ],
+      "fingerprints": [
+        "عندكم ينفد وما عند",
+        "ما عندكم ينفد وما"
+      ]
+    },
+    {
+      "chapter": 94,
+      "segment": 29,
+      "quran_ref": [
+        4,
+        126
+      ],
+      "fingerprints": [
+        "الله بكل شيء محيطا"
+      ]
+    },
+    {
+      "chapter": 94,
+      "segment": 38,
+      "quran_ref": [
+        16,
+        127
+      ],
+      "fingerprints": [
+        "الا بلله ولا تحزن"
+      ]
+    },
+    {
+      "chapter": 95,
+      "segment": 12,
+      "quran_ref": [
+        69,
+        25
+      ],
+      "fingerprints": [
+        "من اوتي كتبه بشمله"
+      ]
+    },
+    {
+      "chapter": 95,
+      "segment": 15,
+      "quran_ref": [
+        3,
+        7
+      ],
+      "fingerprints": [
+        "يعلم تويله الا الله"
+      ]
+    },
+    {
+      "chapter": 95,
+      "segment": 16,
+      "quran_ref": [
+        17,
+        77
+      ],
+      "fingerprints": [
+        "قد ارسلنا قبلك من"
+      ]
+    },
+    {
+      "chapter": 95,
+      "segment": 22,
+      "quran_ref": [
+        17,
+        88
+      ],
+      "fingerprints": [
+        "ان يتوا بمثل هذا",
+        "علي ان يتوا بمثل"
+      ]
+    },
+    {
+      "chapter": 95,
+      "segment": 34,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 96,
+      "segment": 6,
+      "quran_ref": [
+        8,
+        47
+      ],
+      "fingerprints": [
+        "تكونوا كلذين خرجوا من",
+        "كلذين خرجوا من ديرهم"
+      ]
+    },
+    {
+      "chapter": 96,
+      "segment": 10,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 96,
+      "segment": 12,
+      "quran_ref": [
+        8,
+        64
+      ],
+      "fingerprints": [
+        "ومن اتبعك من المومنين"
+      ]
+    },
+    {
+      "chapter": 96,
+      "segment": 13,
+      "quran_ref": [
+        8,
+        65
+      ],
+      "fingerprints": [
+        "حرض المومنين علي القتل"
+      ]
+    },
+    {
+      "chapter": 96,
+      "segment": 14,
+      "quran_ref": [
+        2,
+        94
+      ],
+      "fingerprints": [
+        "الدر الخرة عند الله"
+      ]
+    },
+    {
+      "chapter": 96,
+      "segment": 30,
+      "quran_ref": [
+        2,
+        115
+      ],
+      "fingerprints": [
+        "تولوا فثم وجه الله",
+        "فينما تولوا فثم وجه"
+      ]
+    },
+    {
+      "chapter": 96,
+      "segment": 33,
+      "quran_ref": [
+        4,
+        100
+      ],
+      "fingerprints": [
+        "فقد وقع اجره علي",
+        "وقع اجره علي الله"
+      ]
+    },
+    {
+      "chapter": 96,
+      "segment": 37,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 97,
+      "segment": 5,
+      "quran_ref": [
+        9,
+        5
+      ],
+      "fingerprints": [
+        "الحرم فقتلوا المشركين حيث",
+        "الشهر الحرم فقتلوا المشركين",
+        "المشركين حيث وجدتموهم وخذوهم",
+        "انسلخ الشهر الحرم فقتلوا",
+        "حيث وجدتموهم وخذوهم وحصروهم",
+        "فذا انسلخ الشهر الحرم",
+        "فقتلوا المشركين حيث وجدتموهم"
+      ]
+    },
+    {
+      "chapter": 97,
+      "segment": 6,
+      "quran_ref": [
+        9,
+        6
+      ],
+      "fingerprints": [
+        "استجرك فجره حتي يسمع"
+      ]
+    },
+    {
+      "chapter": 97,
+      "segment": 8,
+      "quran_ref": [
+        8,
+        65
+      ],
+      "fingerprints": [
+        "القتل ان يكن منكم",
+        "المومنين علي القتل ان",
+        "حرض المومنين علي القتل",
+        "علي القتل ان يكن"
+      ]
+    },
+    {
+      "chapter": 97,
+      "segment": 12,
+      "quran_ref": [
+        3,
+        92
+      ],
+      "fingerprints": [
+        "تنلوا البر حتي تنفقوا",
+        "لن تنلوا البر حتي"
+      ]
+    },
+    {
+      "chapter": 97,
+      "segment": 16,
+      "quran_ref": [
+        22,
+        38
+      ],
+      "fingerprints": [
+        "الله يدفع عن الذين"
+      ]
+    },
+    {
+      "chapter": 97,
+      "segment": 22,
+      "quran_ref": [
+        33,
+        23
+      ],
+      "fingerprints": [
+        "فمنهم من قضي نحبه",
+        "قضي نحبه ومنهم من",
+        "من قضي نحبه ومنهم",
+        "نحبه ومنهم من ينتظر"
+      ]
+    },
+    {
+      "chapter": 97,
+      "segment": 23,
+      "quran_ref": [
+        33,
+        25
+      ],
+      "fingerprints": [
+        "الله المومنين القتل وكن",
+        "المومنين القتل وكن الله",
+        "وكفي الله المومنين القتل"
+      ]
+    },
+    {
+      "chapter": 97,
+      "segment": 24,
+      "quran_ref": [
+        33,
+        36
+      ],
+      "fingerprints": [
+        "ان يكون لهم الخيرة",
+        "كن لمومن ولا مومنة",
+        "لمومن ولا مومنة اذا",
+        "مومنة اذا قضي الله",
+        "ولا مومنة اذا قضي",
+        "وما كن لمومن ولا",
+        "يكون لهم الخيرة من"
+      ]
+    },
+    {
+      "chapter": 97,
+      "segment": 25,
+      "quran_ref": [
+        33,
+        39
+      ],
+      "fingerprints": [
+        "ولا يخشون احدا الا",
+        "يخشون احدا الا الله"
+      ]
+    },
+    {
+      "chapter": 97,
+      "segment": 26,
+      "quran_ref": [
+        39,
+        36
+      ],
+      "fingerprints": [
+        "اليس الله بكف عبده"
+      ]
+    },
+    {
+      "chapter": 97,
+      "segment": 27,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 97,
+      "segment": 33,
+      "quran_ref": [
+        9,
+        111
+      ],
+      "fingerprints": [
+        "اشتري من المومنين انفسهم"
+      ]
+    },
+    {
+      "chapter": 98,
+      "segment": 6,
+      "quran_ref": [
+        3,
+        149
+      ],
+      "fingerprints": [
+        "ان تطيعوا الذين كفروا"
+      ]
+    },
+    {
+      "chapter": 98,
+      "segment": 7,
+      "quran_ref": [
+        11,
+        16
+      ],
+      "fingerprints": [
+        "لهم في الخرة الا"
+      ]
+    },
+    {
+      "chapter": 98,
+      "segment": 15,
+      "quran_ref": [
+        3,
+        154
+      ],
+      "fingerprints": [
+        "غير الحق ظن الجهلية"
+      ]
+    },
+    {
+      "chapter": 98,
+      "segment": 17,
+      "quran_ref": [
+        3,
+        169
+      ],
+      "fingerprints": [
+        "ولا تحسبن الذين قتلوا"
+      ]
+    },
+    {
+      "chapter": 98,
+      "segment": 19,
+      "quran_ref": [
+        3,
+        173
+      ],
+      "fingerprints": [
+        "حسبنا الله ونعم الوكيل"
+      ]
+    },
+    {
+      "chapter": 98,
+      "segment": 26,
+      "quran_ref": [
+        4,
+        66
+      ],
+      "fingerprints": [
+        "ما فعلوه الا قليل"
+      ]
+    },
+    {
+      "chapter": 98,
+      "segment": 33,
+      "quran_ref": [
+        4,
+        76
+      ],
+      "fingerprints": [
+        "يقتلون في سبيل الطغوت"
+      ]
+    },
+    {
+      "chapter": 98,
+      "segment": 35,
+      "quran_ref": [
+        4,
+        84
+      ],
+      "fingerprints": [
+        "فقتل في سبيل الله"
+      ]
+    },
+    {
+      "chapter": 98,
+      "segment": 38,
+      "quran_ref": [
+        2,
+        94
+      ],
+      "fingerprints": [
+        "كنت لكم الدر الخرة"
+      ]
+    },
+    {
+      "chapter": 99,
+      "segment": 4,
+      "quran_ref": [
+        2,
+        154
+      ],
+      "fingerprints": [
+        "تقولوا لمن يقتل في",
+        "لمن يقتل في سبيل"
+      ]
+    },
+    {
+      "chapter": 99,
+      "segment": 6,
+      "quran_ref": [
+        2,
+        156
+      ],
+      "fingerprints": [
+        "انا لله ونا اليه",
+        "لله ونا اليه رجعون"
+      ]
+    },
+    {
+      "chapter": 99,
+      "segment": 7,
+      "quran_ref": [
+        2,
+        157
+      ],
+      "fingerprints": [
+        "اوليك عليهم صلوت من",
+        "عليهم صلوت من ربهم"
+      ]
+    },
+    {
+      "chapter": 99,
+      "segment": 10,
+      "quran_ref": [
+        4,
+        82
+      ],
+      "fingerprints": [
+        "عند غير الله لوجدوا"
+      ]
+    },
+    {
+      "chapter": 99,
+      "segment": 22,
+      "quran_ref": [
+        2,
+        191
+      ],
+      "fingerprints": [
+        "ولفتنة اشد من القتل"
+      ]
+    },
+    {
+      "chapter": 99,
+      "segment": 23,
+      "quran_ref": [
+        2,
+        195
+      ],
+      "fingerprints": [
+        "ونفقوا في سبيل الله"
+      ]
+    },
+    {
+      "chapter": 99,
+      "segment": 26,
+      "quran_ref": [
+        2,
+        111
+      ],
+      "fingerprints": [
+        "لن يدخل الجنة الا",
+        "يدخل الجنة الا من"
+      ]
+    },
+    {
+      "chapter": 99,
+      "segment": 30,
+      "quran_ref": [
+        2,
+        254
+      ],
+      "fingerprints": [
+        "ولا خلة ولا شفعة"
+      ]
+    },
+    {
+      "chapter": 99,
+      "segment": 31,
+      "quran_ref": [
+        42,
+        11
+      ],
+      "fingerprints": [
+        "ليس كمثله شيء وهو"
+      ]
+    },
+    {
+      "chapter": 99,
+      "segment": 32,
+      "quran_ref": [
+        2,
+        255
+      ],
+      "fingerprints": [
+        "تخذه سنة ولا نوم"
+      ]
+    },
+    {
+      "chapter": 99,
+      "segment": 33,
+      "quran_ref": [
+        2,
+        255
+      ],
+      "fingerprints": [
+        "السموت ولرض ولا يوده",
+        "ولا يحيطون بشيء من",
+        "ولا يوده حفظهما وهو",
+        "ولرض ولا يوده حفظهما",
+        "يوده حفظهما وهو العلي"
+      ]
+    },
+    {
+      "chapter": 99,
+      "segment": 34,
+      "quran_ref": [
+        2,
+        256
+      ],
+      "fingerprints": [
+        "استمسك بلعروة الوثقي لا",
+        "الوثقي لا انفصم لها",
+        "بلعروة الوثقي لا انفصم",
+        "فمن يكفر بلطغوت ويومن",
+        "لا اكره في الدين"
+      ]
+    },
+    {
+      "chapter": 99,
+      "segment": 36,
+      "quran_ref": [
+        4,
+        84
+      ],
+      "fingerprints": [
+        "فقتل في سبيل الله"
+      ]
+    },
+    {
+      "chapter": 100,
+      "segment": 4,
+      "quran_ref": [
+        33,
+        52
+      ],
+      "fingerprints": [
+        "علي كل شيء رقيبا"
+      ]
+    },
+    {
+      "chapter": 100,
+      "segment": 8,
+      "quran_ref": [
+        4,
+        94
+      ],
+      "fingerprints": [
+        "لمن القي اليكم السلم"
+      ]
+    },
+    {
+      "chapter": 100,
+      "segment": 11,
+      "quran_ref": [
+        4,
+        100
+      ],
+      "fingerprints": [
+        "من بيته مهجرا الي",
+        "يخرج من بيته مهجرا"
+      ]
+    },
+    {
+      "chapter": 100,
+      "segment": 14,
+      "quran_ref": [
+        5,
+        54
+      ],
+      "fingerprints": [
+        "يجهدون في سبيل الله"
+      ]
+    },
+    {
+      "chapter": 100,
+      "segment": 23,
+      "quran_ref": [
+        8,
+        49
+      ],
+      "fingerprints": [
+        "علي الله فن الله"
+      ]
+    },
+    {
+      "chapter": 100,
+      "segment": 24,
+      "quran_ref": [
+        8,
+        11
+      ],
+      "fingerprints": [
+        "عليكم من السمء مء"
+      ]
+    },
+    {
+      "chapter": 100,
+      "segment": 24,
+      "quran_ref": [
+        25,
+        48
+      ],
+      "fingerprints": [
+        "من السمء مء طهورا"
+      ]
+    },
+    {
+      "chapter": 100,
+      "segment": 32,
+      "quran_ref": [
+        8,
+        24
+      ],
+      "fingerprints": [
+        "الله يحول بين المرء"
+      ]
+    },
+    {
+      "chapter": 101,
+      "segment": 12,
+      "quran_ref": [
+        8,
+        47
+      ],
+      "fingerprints": [
+        "تكونوا كلذين خرجوا من",
+        "كلذين خرجوا من ديرهم"
+      ]
+    },
+    {
+      "chapter": 101,
+      "segment": 18,
+      "quran_ref": [
+        8,
+        61
+      ],
+      "fingerprints": [
+        "الله انه هو السميع"
+      ]
+    },
+    {
+      "chapter": 101,
+      "segment": 19,
+      "quran_ref": [
+        8,
+        60
+      ],
+      "fingerprints": [
+        "شيء في سبيل الله"
+      ]
+    },
+    {
+      "chapter": 101,
+      "segment": 20,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 101,
+      "segment": 21,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 101,
+      "segment": 22,
+      "quran_ref": [
+        8,
+        64
+      ],
+      "fingerprints": [
+        "ومن اتبعك من المومنين"
+      ]
+    },
+    {
+      "chapter": 101,
+      "segment": 23,
+      "quran_ref": [
+        8,
+        65
+      ],
+      "fingerprints": [
+        "حرض المومنين علي القتل"
+      ]
+    },
+    {
+      "chapter": 101,
+      "segment": 36,
+      "quran_ref": [
+        9,
+        5
+      ],
+      "fingerprints": [
+        "الشهر الحرم فقتلوا المشركين",
+        "انسلخ الشهر الحرم فقتلوا",
+        "فذا انسلخ الشهر الحرم"
+      ]
+    },
+    {
+      "chapter": 101,
+      "segment": 37,
+      "quran_ref": [
+        33,
+        52
+      ],
+      "fingerprints": [
+        "علي كل شيء رقيبا"
+      ]
+    },
+    {
+      "chapter": 101,
+      "segment": 37,
+      "quran_ref": [
+        9,
+        17
+      ],
+      "fingerprints": [
+        "للمشركين ان يعمروا مسجد"
+      ]
+    },
+    {
+      "chapter": 101,
+      "segment": 37,
+      "quran_ref": [
+        29,
+        6
+      ],
+      "fingerprints": [
+        "الله لغني عن العلمين"
+      ]
+    },
+    {
+      "chapter": 101,
+      "segment": 38,
+      "quran_ref": [
+        9,
+        17
+      ],
+      "fingerprints": [
+        "ان يعمروا مسجد الله"
+      ]
+    },
+    {
+      "chapter": 101,
+      "segment": 42,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 102,
+      "segment": 8,
+      "quran_ref": [
+        9,
+        28
+      ],
+      "fingerprints": [
+        "انما المشركون نجس فلا"
+      ]
+    },
+    {
+      "chapter": 102,
+      "segment": 8,
+      "quran_ref": [
+        85,
+        8
+      ],
+      "fingerprints": [
+        "الا ان يومنوا بلله"
+      ]
+    },
+    {
+      "chapter": 102,
+      "segment": 8,
+      "quran_ref": [
+        4,
+        86
+      ],
+      "fingerprints": [
+        "علي كل شيء حسيبا"
+      ]
+    },
+    {
+      "chapter": 102,
+      "segment": 9,
+      "quran_ref": [
+        9,
+        29
+      ],
+      "fingerprints": [
+        "لا يومنون بلله ولا",
+        "ولا يحرمون ما حرم",
+        "يحرمون ما حرم الله"
+      ]
+    },
+    {
+      "chapter": 102,
+      "segment": 15,
+      "quran_ref": [
+        9,
+        38
+      ],
+      "fingerprints": [
+        "انفروا في سبيل الله"
+      ]
+    },
+    {
+      "chapter": 102,
+      "segment": 16,
+      "quran_ref": [
+        9,
+        40
+      ],
+      "fingerprints": [
+        "السفلي وكلمة الله هي",
+        "وكلمة الله هي العليا"
+      ]
+    },
+    {
+      "chapter": 102,
+      "segment": 19,
+      "quran_ref": [
+        9,
+        51
+      ],
+      "fingerprints": [
+        "لن يصيبنا الا ما",
+        "يصيبنا الا ما كتب"
+      ]
+    },
+    {
+      "chapter": 102,
+      "segment": 19,
+      "quran_ref": [
+        33,
+        52
+      ],
+      "fingerprints": [
+        "علي كل شيء رقيبا"
+      ]
+    },
+    {
+      "chapter": 102,
+      "segment": 25,
+      "quran_ref": [
+        9,
+        84
+      ],
+      "fingerprints": [
+        "ولا تقم علي قبره"
+      ]
+    },
+    {
+      "chapter": 102,
+      "segment": 33,
+      "quran_ref": [
+        6,
+        149
+      ],
+      "fingerprints": [
+        "قل فلله الحجة البلغة"
+      ]
+    },
+    {
+      "chapter": 102,
+      "segment": 37,
+      "quran_ref": [
+        71,
+        26
+      ],
+      "fingerprints": [
+        "علي الرض من الكفرين"
+      ]
+    },
+    {
+      "chapter": 103,
+      "segment": 7,
+      "quran_ref": [
+        44,
+        4
+      ],
+      "fingerprints": [
+        "فيها يفرق كل امر"
+      ]
+    },
+    {
+      "chapter": 103,
+      "segment": 20,
+      "quran_ref": [
+        4,
+        119
+      ],
+      "fingerprints": [
+        "وليا من دون الله"
+      ]
+    },
+    {
+      "chapter": 103,
+      "segment": 26,
+      "quran_ref": [
+        6,
+        142
+      ],
+      "fingerprints": [
+        "كلوا مما رزقكم الله"
+      ]
+    },
+    {
+      "chapter": 103,
+      "segment": 38,
+      "quran_ref": [
+        42,
+        11
+      ],
+      "fingerprints": [
+        "ليس كمثله شيء وهو"
+      ]
+    },
+    {
+      "chapter": 103,
+      "segment": 38,
+      "quran_ref": [
+        4,
+        58
+      ],
+      "fingerprints": [
+        "الله كن سميعا بصيرا"
+      ]
+    },
+    {
+      "chapter": 104,
+      "segment": 10,
+      "quran_ref": [
+        8,
+        69
+      ],
+      "fingerprints": [
+        "مما غنمتم حللا طيبا"
+      ]
+    },
+    {
+      "chapter": 104,
+      "segment": 11,
+      "quran_ref": [
+        8,
+        67
+      ],
+      "fingerprints": [
+        "الدنيا ولله يريد الخرة"
+      ]
+    },
+    {
+      "chapter": 104,
+      "segment": 15,
+      "quran_ref": [
+        22,
+        30
+      ],
+      "fingerprints": [
+        "الرجس من الوثن وجتنبوا",
+        "الوثن وجتنبوا قول الزور",
+        "فجتنبوا الرجس من الوثن",
+        "من الوثن وجتنبوا قول"
+      ]
+    },
+    {
+      "chapter": 104,
+      "segment": 28,
+      "quran_ref": [
+        22,
+        34
+      ],
+      "fingerprints": [
+        "منسكا ليذكروا اسم الله"
+      ]
+    },
+    {
+      "chapter": 104,
+      "segment": 38,
+      "quran_ref": [
+        2,
+        275
+      ],
+      "fingerprints": [
+        "الله البيع وحرم الربوا"
+      ]
+    },
+    {
+      "chapter": 105,
+      "segment": 7,
+      "quran_ref": [
+        6,
+        121
+      ],
+      "fingerprints": [
+        "تكلوا مما لم يذكر",
+        "لم يذكر اسم الله",
+        "يذكر اسم الله عليه"
+      ]
+    },
+    {
+      "chapter": 105,
+      "segment": 16,
+      "quran_ref": [
+        5,
+        90
+      ],
+      "fingerprints": [
+        "الخمر ولميسر ولنصب ولزلم",
+        "رجس من عمل الشيطن",
+        "من عمل الشيطن فجتنبوه"
+      ]
+    },
+    {
+      "chapter": 106,
+      "segment": 25,
+      "quran_ref": [
+        2,
+        278
+      ],
+      "fingerprints": [
+        "اتقوا الله وذروا ما",
+        "الله وذروا ما بقي",
+        "من الربوا ان كنتم"
+      ]
+    },
+    {
+      "chapter": 106,
+      "segment": 36,
+      "quran_ref": [
+        4,
+        11
+      ],
+      "fingerprints": [
+        "اثنتين فلهن ثلثا ما",
+        "النثيين فن كن نسء",
+        "حظ النثيين فن كن",
+        "فوق اثنتين فلهن ثلثا",
+        "كن نسء فوق اثنتين",
+        "كنت وحدة فلها النصف",
+        "للذكر مثل حظ النثيين",
+        "له ولد وورثه ابوه",
+        "مثل حظ النثيين فن",
+        "نسء فوق اثنتين فلهن",
+        "ولد وورثه ابوه فلمه",
+        "ون كنت وحدة فلها",
+        "وورثه ابوه فلمه الثلث",
+        "يكن له ولد وورثه"
+      ]
+    },
+    {
+      "chapter": 106,
+      "segment": 38,
+      "quran_ref": [
+        4,
+        12
+      ],
+      "fingerprints": [
+        "رجل يورث كللة او",
+        "كنوا اكثر من ذلك"
+      ]
+    },
+    {
+      "chapter": 106,
+      "segment": 41,
+      "quran_ref": [
+        39,
+        45
+      ],
+      "fingerprints": [
+        "اشمزت قلوب الذين لا",
+        "قلوب الذين لا يومنون",
+        "وحده اشمزت قلوب الذين"
+      ]
+    },
+    {
+      "chapter": 107,
+      "segment": 6,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 107,
+      "segment": 9,
+      "quran_ref": [
+        4,
+        23
+      ],
+      "fingerprints": [
+        "وبنت الخ وبنت الخت"
+      ]
+    },
+    {
+      "chapter": 107,
+      "segment": 10,
+      "quran_ref": [
+        4,
+        23
+      ],
+      "fingerprints": [
+        "الختين الا ما قد",
+        "بين الختين الا ما"
+      ]
+    },
+    {
+      "chapter": 107,
+      "segment": 12,
+      "quran_ref": [
+        4,
+        26
+      ],
+      "fingerprints": [
+        "سنن الذين من قبلكم"
+      ]
+    },
+    {
+      "chapter": 107,
+      "segment": 16,
+      "quran_ref": [
+        58,
+        22
+      ],
+      "fingerprints": [
+        "ويدخلهم جنت تجري من"
+      ]
+    },
+    {
+      "chapter": 107,
+      "segment": 19,
+      "quran_ref": [
+        4,
+        30
+      ],
+      "fingerprints": [
+        "ومن يفعل ذلك عدونا"
+      ]
+    },
+    {
+      "chapter": 107,
+      "segment": 21,
+      "quran_ref": [
+        4,
+        32
+      ],
+      "fingerprints": [
+        "تتمنوا ما فضل الله",
+        "ولا تتمنوا ما فضل"
+      ]
+    },
+    {
+      "chapter": 107,
+      "segment": 23,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 107,
+      "segment": 25,
+      "quran_ref": [
+        4,
+        36
+      ],
+      "fingerprints": [
+        "احسنا وبذي القربي وليتمي",
+        "وبذي القربي وليتمي ولمسكين",
+        "وبلولدين احسنا وبذي القربي"
+      ]
+    },
+    {
+      "chapter": 107,
+      "segment": 32,
+      "quran_ref": [
+        5,
+        3
+      ],
+      "fingerprints": [
+        "فمن اضطر في مخمصة"
+      ]
+    },
+    {
+      "chapter": 107,
+      "segment": 33,
+      "quran_ref": [
+        2,
+        178
+      ],
+      "fingerprints": [
+        "الحر بلحر ولعبد بلعبد",
+        "القتلي الحر بلحر ولعبد",
+        "القصص في القتلي الحر",
+        "بلحر ولعبد بلعبد ولنثي",
+        "عليكم القصص في القتلي",
+        "في القتلي الحر بلحر",
+        "ولعبد بلعبد ولنثي بلنثي"
+      ]
+    },
+    {
+      "chapter": 108,
+      "segment": 9,
+      "quran_ref": [
+        41,
+        37
+      ],
+      "fingerprints": [
+        "خلقهن ان كنتم ايه"
+      ]
+    },
+    {
+      "chapter": 108,
+      "segment": 42,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 109,
+      "segment": 5,
+      "quran_ref": [
+        33,
+        2
+      ],
+      "fingerprints": [
+        "يوحي اليك من ربك"
+      ]
+    },
+    {
+      "chapter": 109,
+      "segment": 5,
+      "quran_ref": [
+        42,
+        11
+      ],
+      "fingerprints": [
+        "ليس كمثله شيء وهو"
+      ]
+    },
+    {
+      "chapter": 109,
+      "segment": 5,
+      "quran_ref": [
+        4,
+        34
+      ],
+      "fingerprints": [
+        "الله كن عليا كبيرا"
+      ]
+    },
+    {
+      "chapter": 109,
+      "segment": 12,
+      "quran_ref": [
+        14,
+        41
+      ],
+      "fingerprints": [
+        "ربنا اغفر لي ولولدي"
+      ]
+    },
+    {
+      "chapter": 109,
+      "segment": 12,
+      "quran_ref": [
+        71,
+        28
+      ],
+      "fingerprints": [
+        "اغفر لي ولولدي ولمن"
+      ]
+    },
+    {
+      "chapter": 109,
+      "segment": 15,
+      "quran_ref": [
+        25,
+        7
+      ],
+      "fingerprints": [
+        "الطعم ويمشي في السوق",
+        "يكل الطعم ويمشي في"
+      ]
+    },
+    {
+      "chapter": 109,
+      "segment": 26,
+      "quran_ref": [
+        4,
+        56
+      ],
+      "fingerprints": [
+        "الله كن عزيزا حكيما"
+      ]
+    },
+    {
+      "chapter": 109,
+      "segment": 30,
+      "quran_ref": [
+        32,
+        15
+      ],
+      "fingerprints": [
+        "اذا ذكروا بها خروا",
+        "الذين اذا ذكروا بها",
+        "انما يومن بيتنا الذين",
+        "بحمد ربهم وهم لا",
+        "بيتنا الذين اذا ذكروا",
+        "ذكروا بها خروا سجدا",
+        "ربهم وهم لا يستكبرون",
+        "وسبحوا بحمد ربهم وهم",
+        "يومن بيتنا الذين اذا"
+      ]
+    },
+    {
+      "chapter": 109,
+      "segment": 41,
+      "quran_ref": [
+        43,
+        23
+      ],
+      "fingerprints": [
+        "ما ارسلنا من قبلك"
+      ]
+    },
+    {
+      "chapter": 110,
+      "segment": 12,
+      "quran_ref": [
+        22,
+        40
+      ],
+      "fingerprints": [
+        "يذكر فيها اسم الله"
+      ]
+    },
+    {
+      "chapter": 110,
+      "segment": 14,
+      "quran_ref": [
+        34,
+        18
+      ],
+      "fingerprints": [
+        "ظهرة وقدرنا فيها السير",
+        "قري ظهرة وقدرنا فيها"
+      ]
+    },
+    {
+      "chapter": 110,
+      "segment": 17,
+      "quran_ref": [
+        6,
+        81
+      ],
+      "fingerprints": [
+        "احق بلمن ان كنتم"
+      ]
+    },
+    {
+      "chapter": 110,
+      "segment": 20,
+      "quran_ref": [
+        4,
+        159
+      ],
+      "fingerprints": [
+        "من اهل الكتب الا"
+      ]
+    },
+    {
+      "chapter": 110,
+      "segment": 32,
+      "quran_ref": [
+        16,
+        51
+      ],
+      "fingerprints": [
+        "اثنين انما هو اله",
+        "الهين اثنين انما هو",
+        "تتخذوا الهين اثنين انما"
+      ]
+    },
+    {
+      "chapter": 110,
+      "segment": 33,
+      "quran_ref": [
+        9,
+        35
+      ],
+      "fingerprints": [
+        "هذا ما كنزتم لنفسكم"
+      ]
+    },
+    {
+      "chapter": 110,
+      "segment": 33,
+      "quran_ref": [
+        48,
+        11
+      ],
+      "fingerprints": [
+        "الله بما تعملون خبيرا"
+      ]
+    },
+    {
+      "chapter": 110,
+      "segment": 34,
+      "quran_ref": [
+        57,
+        8
+      ],
+      "fingerprints": [
+        "لكم لا تومنون بلله"
+      ]
+    },
+    {
+      "chapter": 110,
+      "segment": 36,
+      "quran_ref": [
+        31,
+        28
+      ],
+      "fingerprints": [
+        "بعثكم الا كنفس وحدة"
+      ]
+    },
+    {
+      "chapter": 110,
+      "segment": 37,
+      "quran_ref": [
+        5,
+        97
+      ],
+      "fingerprints": [
+        "لتعلموا ان الله يعلم"
+      ]
+    },
+    {
+      "chapter": 110,
+      "segment": 37,
+      "quran_ref": [
+        27,
+        65
+      ],
+      "fingerprints": [
+        "يعلم من في السموت"
+      ]
+    },
+    {
+      "chapter": 110,
+      "segment": 44,
+      "quran_ref": [
+        4,
+        86
+      ],
+      "fingerprints": [
+        "علي كل شيء حسيبا"
+      ]
+    },
+    {
+      "chapter": 111,
+      "segment": 6,
+      "quran_ref": [
+        45,
+        29
+      ],
+      "fingerprints": [
+        "كتبنا ينطق عليكم بلحق",
+        "هذا كتبنا ينطق عليكم"
+      ]
+    },
+    {
+      "chapter": 111,
+      "segment": 18,
+      "quran_ref": [
+        33,
+        13
+      ],
+      "fingerprints": [
+        "لا مقم لكم فرجعوا"
+      ]
+    },
+    {
+      "chapter": 111,
+      "segment": 43,
+      "quran_ref": [
+        33,
+        56
+      ],
+      "fingerprints": [
+        "الله ومليكته يصلون علي",
+        "ومليكته يصلون علي النبي"
+      ]
+    }
+  ]
+}

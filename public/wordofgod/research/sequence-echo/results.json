@@ -1,0 +1,336 @@
+{
+  "structural_scan": {
+    "tasbih": {
+      "rows": 39,
+      "pairs": 741,
+      "matches": [
+        {
+          "first": 18,
+          "second": 33,
+          "words": [
+            [
+              "جليل",
+              "جميل",
+              "فضيل"
+            ],
+            [
+              "جلال",
+              "جمال",
+              "فضال"
+            ]
+          ],
+          "change": [
+            2,
+            "ي",
+            "ا"
+          ]
+        }
+      ]
+    },
+    "utterance": {
+      "rows": 38,
+      "pairs": 703,
+      "matches": [
+        {
+          "first": 18,
+          "second": 33,
+          "words": [
+            [
+              "جليل",
+              "جميل",
+              "فضيل"
+            ],
+            [
+              "جلال",
+              "جمال",
+              "فضال"
+            ]
+          ],
+          "change": [
+            2,
+            "ي",
+            "ا"
+          ]
+        }
+      ]
+    },
+    "jawshan": {
+      "rows": 192,
+      "pairs": 18336,
+      "matches": []
+    }
+  },
+  "calendar_order": {
+    "tasbih": {
+      "names_matched": 12,
+      "pairs": 66,
+      "first_occurrences": [
+        {
+          "month": 19,
+          "name": "علي",
+          "row": 1,
+          "slot": 1
+        },
+        {
+          "month": 1,
+          "name": "بهي",
+          "row": 1,
+          "slot": 3
+        },
+        {
+          "month": 17,
+          "name": "سلطان",
+          "row": 2,
+          "slot": 1
+        },
+        {
+          "month": 12,
+          "name": "عليم",
+          "row": 5,
+          "slot": 1
+        },
+        {
+          "month": 4,
+          "name": "عظيم",
+          "row": 5,
+          "slot": 3
+        },
+        {
+          "month": 6,
+          "name": "رحمن",
+          "row": 6,
+          "slot": 1
+        },
+        {
+          "month": 13,
+          "name": "قدران",
+          "row": 6,
+          "slot": 3
+        },
+        {
+          "month": 10,
+          "name": "عزيز",
+          "row": 8,
+          "slot": 1
+        },
+        {
+          "month": 5,
+          "name": "نور",
+          "row": 10,
+          "slot": 2
+        },
+        {
+          "month": 2,
+          "name": "جليل",
+          "row": 18,
+          "slot": 1
+        },
+        {
+          "month": 3,
+          "name": "جميل",
+          "row": 18,
+          "slot": 2
+        },
+        {
+          "month": 9,
+          "name": "إسم الأقدم",
+          "row": 29,
+          "slot": 2
+        }
+      ],
+      "calendar_score": 23,
+      "dawn_variant_score": 21,
+      "mean_shuffles": 32.29334586691734,
+      "upper_tail": 0.9279,
+      "badi_advantage_tail": 0.50376
+    },
+    "utterance": {
+      "names_matched": 12,
+      "pairs": 66,
+      "first_occurrences": [
+        {
+          "month": 19,
+          "name": "علي",
+          "row": 1,
+          "slot": 1
+        },
+        {
+          "month": 1,
+          "name": "بهي",
+          "row": 1,
+          "slot": 3
+        },
+        {
+          "month": 17,
+          "name": "سلطان",
+          "row": 2,
+          "slot": 1
+        },
+        {
+          "month": 12,
+          "name": "عليم",
+          "row": 5,
+          "slot": 1
+        },
+        {
+          "month": 4,
+          "name": "عظيم",
+          "row": 5,
+          "slot": 3
+        },
+        {
+          "month": 6,
+          "name": "رحمان",
+          "row": 6,
+          "slot": 1
+        },
+        {
+          "month": 13,
+          "name": "قدران",
+          "row": 6,
+          "slot": 3
+        },
+        {
+          "month": 10,
+          "name": "عزيز",
+          "row": 8,
+          "slot": 1
+        },
+        {
+          "month": 5,
+          "name": "نور",
+          "row": 10,
+          "slot": 2
+        },
+        {
+          "month": 2,
+          "name": "جليل",
+          "row": 18,
+          "slot": 1
+        },
+        {
+          "month": 3,
+          "name": "جميل",
+          "row": 18,
+          "slot": 2
+        },
+        {
+          "month": 9,
+          "name": "اسم الأكرم",
+          "row": 29,
+          "slot": 2
+        }
+      ],
+      "calendar_score": 23,
+      "dawn_variant_score": 21,
+      "mean_shuffles": 32.25180503610072,
+      "upper_tail": 0.92654,
+      "badi_advantage_tail": 0.4995
+    }
+  },
+  "calendar_lexical_families": [
+    [
+      "بهاء",
+      "بهي"
+    ],
+    [
+      "جلال",
+      "جليل"
+    ],
+    [
+      "جمال",
+      "جميل"
+    ],
+    [
+      "عظمة",
+      "عظيم",
+      "عظمان",
+      "عظوم"
+    ],
+    [
+      "نور"
+    ],
+    [
+      "رحمة",
+      "رحمن",
+      "رحمان",
+      "رحيم"
+    ],
+    [
+      "كلمات"
+    ],
+    [
+      "كمال"
+    ],
+    [
+      "أسماء",
+      "اسم",
+      "إسم"
+    ],
+    [
+      "عزة",
+      "عزيز"
+    ],
+    [
+      "مشيئة",
+      "مشية"
+    ],
+    [
+      "علم",
+      "عليم",
+      "عالم",
+      "علوم"
+    ],
+    [
+      "قدرة",
+      "قدران",
+      "قدير",
+      "قادر"
+    ],
+    [
+      "قول"
+    ],
+    [
+      "مسائل"
+    ],
+    [
+      "شرف"
+    ],
+    [
+      "سلطان"
+    ],
+    [
+      "ملك",
+      "مالك",
+      "مليك"
+    ],
+    [
+      "علاء",
+      "علي",
+      "عالي"
+    ]
+  ],
+  "dawn_variant_order": [
+    1,
+    3,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "permutations": 49999,
+  "seed": 4225
+}

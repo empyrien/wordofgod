@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testing the three word forms in Bahá’u’lláh’s Additional Tablets</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Testing the three word forms in Bahá’u’lláh’s Additional Tablets</h1>
+<p>The Báb’s <em>Book of Names</em> supplied a precise prediction. The letters of one root enter three different word forms in a fixed order. The s–k–n example reads سكّاناً ساكناً سكيناً. We asked whether the same three forms, with any root, recur together in Bahá’u’lláh’s <em>Additional Tablets</em>. We wrote the transfer rule before running the search on that collection. <a href="../protocol/">Prediction</a> · <a href="https://hurqalya.ucmerced.edu/node/4171/">Historical example</a> · <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/">Bahá’í Reference Library</a></p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Corpus</th>
+<th align="right">Words searched</th>
+<th align="right">Triples in predicted order</th>
+<th align="right">Triples in five other orders combined</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>INBA 29 transcription of the Báb, search confined to individual lines</td>
+<td align="right">158,201</td>
+<td align="right">60, across 49 roots</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>Original-language Additional Tablets, search confined to paragraphs</td>
+<td align="right">914,029</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+</tbody></table></div>
+<p>The target edition contained 875 entries and 10,084 nonempty paragraphs under the extraction rule. In fact, no single entry contained all three required spellings for any one root, even scattered through the text. A test of their order in this collection therefore has no qualifying examples. The triplet’s value in reconstructing an incomplete transcription of the Báb does not establish that it can recover a passage from Bahá’u’lláh. This comparison covers the published collection at the recorded checksum. It leaves open other works and other forms of relationship.</p>
+<p>Counting anywhere in a line of INBA 29 answers a different question from predicting the first words after a particular clause at a section opening. A line break can divide a triple. The comparison also includes mixed Arabic and Persian in <em>Additional Tablets</em>, with numbers and footnote paragraphs excluded. A collection entry can include quotations and secretarial prose. The word totals describe the files searched. <a href="../../names-order/README/">Section-opening study</a></p>
+<p>Run the following command from the repository root. The inputs are the official whole-collection XHTML and the same UTF-8 export of Afnan’s INBA 29 used in the opening recount. The output includes every match, token location, and SHA-256. <a href="https://afnanlibrary.org/inba-volume-29/">INBA 29</a> · <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/additional-tablets-bahaullah.xhtml">Download Additional Tablets</a></p>
+<pre><code class="language-sh">python3 research/names-transfer/transfer.py additional-tablets-bahaullah.xhtml inba29.txt transfer-results.json
+</code></pre>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

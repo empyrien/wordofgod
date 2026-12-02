@@ -4,6 +4,60 @@ Before starting another test, check its source, outcome, statistical result and 
 
 ## Original-language and manuscript tests
 
+### [Do two invocations in Bahá’u’lláh’s Long Healing Prayer change one letter across all three names?](sequence-echo/README.md)
+
+- **One exact stanza pair.** In invocations 18 and 33, all three four-letter names keep their positions while their third letter changes from yāʾ to alif. The same pair occurs in parallel texts of the prayer.
+- **Statistical significance** · Descriptive, discovered during exploration. One pair among 703 pairs of complete three-part invocations in the official text. The search allowed any common one-letter change at the same distance from the end. One in 703 is a count, not a p-value.
+- **Previously known?** Rhyme and root repetition known · exact pair not previously located. Pschaida discusses recurring roots. Two of the names occur together in an earlier Shíʿí prayer. We found no earlier study specifying all three aligned changes.
+
+### [Can the prayer’s specific threefold letter change be tried in other Additional Tablets?](sequence-echo/README.md)
+
+- **No eligible comparison outside the prayer.** The prayer supplied 22 consecutive groups of three four-letter names under the repeated address rule. None of the other 874 entries supplied one such group.
+- **Statistical significance** · Insufficient comparison material. The fixed yāʾ-to-alif rule recovered the source pair. Its use in another work remains untested under these exact entry conditions.
+- **Previously known?** Follow-up specified here. The target was the other entries in the same pinned original-language collection.
+
+### [Does the Báb’s calendar predict the order of divine names in the Long Healing Prayer?](sequence-echo/README.md)
+
+- **No excess in calendar order.** Twelve of nineteen selected lexical families occur. Their first appearances agree with the calendar on 23 of 66 pairwise orderings in the Tasbíḥ va Tahlíl text.
+- **Statistical significance** · No excess under stanza shuffling. The shuffle mean was 32.29 and the one-sided p was .928. The calendar also showed no reliable advantage over a previously documented Dawn Prayer ordering.
+- **Previously known?** Calendar source known · transfer test proposed here. The Báb’s use of an earlier devotional sequence is documented. The same sequence did not predict the order of the names in this prayer by Bahá’u’lláh.
+
+### [Can the opening epithet predict three later Arabic words in the Book of Names?](names-order/README.md)
+
+- **Predicted a missing word.** The predicted middle word شارفا appears on manuscript p. 132 and is missing in the downloadable transcription. On p. 535 the scan supplies missing letters in the predicted middle word ذاهبا.
+- **Statistical significance** · Manuscript verification. After the first example, 42 of 51 eligible first-mode openings had all three words in order. None had any of the other five orders. Two of three predictions could be read in a separate copy and both matched.
+- **Previously known?** Derived forms documented · specific corrections appear unreported. Dorn’s nineteenth-century extract and Lambden’s later study exhibit the device. We found no prior notice of the two digital discrepancies in the sources consulted.
+
+### [Does the Book of Names word order recur in Bahá’u’lláh’s Additional Tablets?](names-transfer/README.md)
+
+- **Zero exact triples in 875 entries.** The scanner found 60 occurrences across 49 roots in INBA 29 when each triple had to fit on one transcription line. It found none in 914,029 words in the target collection.
+- **Statistical significance** · Textual search. No target entry contained all three required written forms for any one root, even out of order. An order comparison therefore has no eligible cases.
+- **Previously known?** Transfer hypothesis tested here. The spellings were fixed from the Báb before searching the 875 entries.
+
+### [Do six successive chapters of the Báb’s commentary on Joseph follow a second Qur’ánic sequence?](bab-sequences/README.md)
+
+- **Six increasing references in chapters 62–67.** The source references are Qur’án 5:73 and 6:12, 27, 44, 91 and 148. The readings were located in two manuscript copies.
+- **Statistical significance** · Sensitive to how chapter order is shuffled. The discovery-range shuffle gave Holm-adjusted p = .0112. Local shuffles gave .0152 for groups of five and .0744 for groups of three.
+- **Previously known?** Device and some parallels known · exact sequence not found in prior sources searched. Lawson describes ordered paraphrases in other chapters. A Persian commentary discusses wording from all six chapters and identifies several Qur’ánic sources.
+
+### [Do successive passages within chapter 107 also follow the order of the Qur’án?](bab-sequences/README.md)
+
+- **Six references to Qur’án 4 in order.** The six references are 4:23, 26, 30, 32, 34 and 36. Each appears in a distinct segment. The wording at 4:34 is less distinctive.
+- **Statistical significance** · Yes under the segment-order test. The longest sequence across the search reached six. Nineteen of 9,999 segment shuffles tied or exceeded it, Holm-adjusted p = .004.
+- **Previously known?** Legal parallels documented · ordering measured here. Published studies already discuss marriage and inheritance parallels in chapters 106–107.
+
+### [Do the words changed by the Báb in six Qur’ánic paraphrases point to text in Bahá’u’lláh?](changed-words/README.md)
+
+- **All six positions empty.** Nine five-word phrases differed from the source verse by one word. None of those phrases, or their nine corresponding windows in the Qur’án, occurred in the 875 Additional Tablets entries.
+- **Statistical significance** · Exact normalized-phrase search. All six source pairs produced candidates. A follow-up search for the established phrase from Qur’án 2:156 returned 30 target paragraphs.
+- **Previously known?** Use of these six differences as cross-author pointers tested here. A previous contributor studied changed words in Qur’ánic quotations. This test asks whether Bahá’u’lláh’s text selects the changed words in the Báb’s chapter order.
+
+### [Does the Báb’s calendar organize the couplets of Bahá’u’lláh’s Rashḥ-i-‘Amá?](calendar-poem/README.md)
+
+- **No positional matches.** The official Persian edition has 20 couplets, so a one-to-one alignment with 19 months fails its entry condition. A published 19-couplet transcription matched zero assigned months.
+- **Statistical significance** · No. The vocabulary changed at least as much as at the three predicted boundaries in 226 of 816 possible choices. Adjusted p = .554.
+- **Previously known?** Calendar and edition differences known · alignment tested here. Lambden discusses the textual variation. The positional and boundary tests were proposed here.
+
 ### [Can the Báb’s letter clues identify a person before opening the notes?](blind/README.md)
 
 - **One historical identification, two overpredictions.** “First to believe” identified Mullá Ḥusayn once. Twice it assigned his name to a hypothetical believer or rank. No fresh personal Thá’ signature was detected.
@@ -88,7 +142,7 @@ Before starting another test, check its source, outcome, statistical result and 
 
 - **Recurring form.** 240 of 264 openings have 19 written letters. The count is 76 of 89 distinct formulas.
 - **Statistical significance** · Intent undetermined. All 240 follow the same 3 + 4 + 6 + 6 template with a repeated epithet.
-- **Previously known?** Yes · earlier notebook. Independently recounted on the same incomplete manuscript transcription, INBA 29. [Notebook audit](audit/audit.md)
+- **Previously known?** Historical example · total previously reported in the project notebook. The repeated epithet appears in an extract printed in 1864–65. The earlier project notebook reported 240 of 264. We reproduced the tally in INBA 29 and found no earlier publication of that total. [Lambden on the Khanykov–Dorn example](https://hurqalya.ucmerced.edu/node/4171/)
 
 ### [Names and sums in 5 × 5, 9 × 9 and 19 × 19 Arabic grids](geometry/grids.json)
 

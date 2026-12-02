@@ -1,0 +1,108 @@
+{
+  "source": "https://www.datocms-assets.com/74307/1662988693-inba_typed-bwc-029.doc",
+  "text_sha256": "4b66895c7ad2398447f46a7b99255b798ff3dc0b430d50fd559dceb993862bcc",
+  "body_words_max": 60,
+  "discovery_opening_line": 8,
+  "first_mode_including_discovery": {
+    "openings": 80,
+    "eligible_repeated_strong_roots": 52,
+    "eligible_with_anchor": 52,
+    "exact": 43,
+    "matches_by_predicted_form_order": {
+      "123": 43,
+      "132": 0,
+      "213": 0,
+      "231": 0,
+      "312": 0,
+      "321": 0
+    },
+    "slots_matching_in_order": [
+      48,
+      46,
+      48
+    ],
+    "anchor_positions_for_exact_matches": {
+      "32": 1,
+      "33": 5,
+      "34": 2,
+      "35": 3,
+      "37": 1,
+      "38": 3,
+      "39": 24,
+      "40": 2,
+      "41": 2
+    }
+  },
+  "first_mode_after_discovery": {
+    "openings": 79,
+    "eligible_repeated_strong_roots": 51,
+    "eligible_with_anchor": 51,
+    "exact": 42,
+    "matches_by_predicted_form_order": {
+      "123": 42,
+      "132": 0,
+      "213": 0,
+      "231": 0,
+      "312": 0,
+      "321": 0
+    },
+    "slots_matching_in_order": [
+      47,
+      45,
+      47
+    ],
+    "anchor_positions_for_exact_matches": {
+      "32": 1,
+      "33": 5,
+      "34": 2,
+      "35": 3,
+      "37": 1,
+      "38": 3,
+      "39": 23,
+      "40": 2,
+      "41": 2
+    }
+  },
+  "later_labeled_modes": {
+    "openings": 175,
+    "eligible_repeated_strong_roots": 126,
+    "eligible_with_anchor": 1,
+    "exact": 0,
+    "matches_by_predicted_form_order": {
+      "123": 0,
+      "132": 0,
+      "213": 0,
+      "231": 0,
+      "312": 0,
+      "321": 0
+    },
+    "slots_matching_in_order": [
+      0,
+      0,
+      0
+    ],
+    "anchor_positions_for_exact_matches": {}
+  },
+  "other_openings_without_mode_label": {
+    "openings": 8,
+    "eligible_repeated_strong_roots": 4,
+    "eligible_with_anchor": 1,
+    "exact": 1,
+    "matches_by_predicted_form_order": {
+      "123": 1,
+      "132": 0,
+      "213": 0,
+      "231": 0,
+      "312": 0,
+      "321": 0
+    },
+    "slots_matching_in_order": [
+      1,
+      1,
+      1
+    ],
+    "anchor_positions_for_exact_matches": {
+      "33": 1
+    }
+  }
+}

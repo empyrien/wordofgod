@@ -1,6 +1,10 @@
 # Reading and reproducing the research
 
+The [Book of Names collation](names-order/README.md) documents a recurring Arabic word order, a predicted word missing in the electronic text, and readings from two manuscript copies. The [cross-author test](names-transfer/README.md) searches for that sequence in 875 entries in Bahá’u’lláh’s original-language *Additional Tablets*. For ordered Qur’ánic allusions, see [six mapped chapters](bab-sequences/README.md) and [the sensitivity to nearby chapter order](paraphrase-controls/README.md). The [calendar test](calendar-poem/README.md) distinguishes the nineteen- and twenty-couplet texts of *Rashḥ-i-‘Amá*.
+
 Persian Hidden Word 77 speaks explicitly of two letters of an undisclosed name. Read the [documented identification and the Báb’s use of His own initial](hidden-word-clues.md), [the evidence on why the authors used Arabic and Persian](languages.md), and the [test of the switch into Arabic](switches/README.md). The [shared-address](bilingual/README.md) and [sun-and-mirrors](mirrors/README.md) trials include every candidate word and gap.
+
+The [changed-word test](changed-words/README.md) follows up on the Báb’s six ordered Qur’ánic parallels. It searched for the Báb’s altered phrases and their Qur’ánic counterparts in Bahá’u’lláh’s published Additional Tablets.
 
 For the cross-author cipher hypothesis, start with [what would count as a decipherment](decipherment.md), the [ring passage](ring-passage.md) and the [plaintext pilot](plaintext/README.md). The [reviewed contributor handoff](handoff-review.md) maps 13 previous experiment families to evidence and open work.
 

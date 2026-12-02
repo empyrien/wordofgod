@@ -33,6 +33,16 @@ geometry/circle-and-grid.png geometry/circle/README.md geometry/circle/measure_c
 geometry/english_trace.json geometry/english_trace.py geometry/grids.json geometry/grids.py geometry/illustrate.py geometry/manuscript/README.md
 geometry/manuscript/chamber_marks.csv geometry/manuscript/chambers.svg geometry/manuscript/check_star.py geometry/protocol.md
 invocations/openings.csv invocations/recount.py invocations/results.json
+names-order/README.md names-order/check.py names-order/collation.csv names-order/independent-predictions.csv
+names-order/independent-readings.csv names-order/openings.csv names-order/results.json
+names-transfer/README.md names-transfer/protocol.md names-transfer/transfer.py names-transfer/results.json
+calendar-poem/README.md calendar-poem/protocol.md calendar-poem/check.py calendar-poem/results.json
+bab-sequences/README.md bab-sequences/protocol.md bab-sequences/sequences.py bab-sequences/sequence-results.json
+paraphrase-controls/README.md paraphrase-controls/local.py paraphrase-controls/results.json
+changed-words/README.md changed-words/protocol.md changed-words/pointers.py changed-words/results.json
+sequence-echo/README.md sequence-echo/analyze.py sequence-echo/invocations.json sequence-echo/results.json
+sequence-echo/official.py sequence-echo/official-results.json
+sequence-echo/other_tablets.py sequence-echo/transfer-protocol.md sequence-echo/transfer-results.json
 paired/README.md paired/hidden_words.py paired/metrics.csv paired/results.json
 hidden-word-clues.md languages.md
 bab-clue/README.md bab-clue/protocol.md bab-clue/temple.py bab-clue/results.json
@@ -44,6 +54,20 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "sequence-echo/transfer-results.json": ("Search for the fixed three-name change in the other 874 entries", "sequence-echo/README.md"),
+    "sequence-echo/official-results.json": ("The matching pair among 703 pairs in the official Long Healing Prayer", "sequence-echo/README.md"),
+    "sequence-echo/results.json": ("Repeated-letter comparisons and tests of the calendar order", "sequence-echo/README.md"),
+    "sequence-echo/invocations.json": ("Transcribed names and comparison rows used for the prayer study", "sequence-echo/README.md"),
+    "changed-words/results.json": ("Nine changed phrase pairs checked in Bahá’u’lláh’s Additional Tablets", "changed-words/README.md"),
+    "names-order/collation.csv": ("Six discrepancies checked against the Book of Names facsimile", "names-order/README.md"),
+    "names-order/independent-predictions.csv": ("Three predictions for a second manuscript copy", "names-order/README.md"),
+    "names-order/independent-readings.csv": ("Two confirmed readings and one inaccessible opening", "names-order/README.md"),
+    "names-order/openings.csv": ("All Book of Names openings classified by mode and root", "names-order/README.md"),
+    "names-order/results.json": ("How often each of six word orders appears after the opening formula", "names-order/README.md"),
+    "names-transfer/results.json": ("Exact three-form search across 875 entries and the Book of Names", "names-transfer/README.md"),
+    "calendar-poem/results.json": ("Month names and word overlap in nineteen couplets of Rashḥ-i-‘Amá", "calendar-poem/README.md"),
+    "bab-sequences/sequence-results.json": ("Ordered Qur’ánic parallels and all 703 matching source references", "bab-sequences/README.md"),
+    "paraphrase-controls/results.json": ("Order-sensitive results for shuffling three or five neighboring chapters", "paraphrase-controls/README.md"),
     "blind/predictions.json": ("All 39 predictions committed before the target explanations were opened", "blind/README.md"),
     "blind/adjudication.json": ("Passage-by-passage scoring of names, identities, abstentions and exclusions", "blind/README.md"),
     "blind/holdout.json": ("Ordered reserve passages and the sealed Ḥaydar-‘Alí prediction", "blind/README.md"),

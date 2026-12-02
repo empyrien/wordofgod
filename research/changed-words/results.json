@@ -1,0 +1,279 @@
+{
+  "input_sha256": {
+    "inba": "7d3ac420bb478e3b39873c6dc12775dc2e10483b033e9c26f6d737d093937189",
+    "quran": "d8a8adff387f60ce3ff7dbe3238dd9b27120bfe29d8fcb07ad2e89cad37cefd4",
+    "collection": "50ece4fe0e82dbf2d02984384b5d60f4ed1b87b4935df9c338f1360c3d64ec2c"
+  },
+  "target_entries": 875,
+  "quran_2_156_control_anchors": [
+    "104382946",
+    "170507574",
+    "170665594",
+    "218644702",
+    "227220120",
+    "253423164",
+    "259343302",
+    "298715489",
+    "300522574",
+    "315615109",
+    "363524029",
+    "365846639",
+    "391778075",
+    "524834627",
+    "553653632",
+    "572087929",
+    "574447895",
+    "579362612",
+    "651721278",
+    "679001407",
+    "685567086",
+    "757158999",
+    "757545818",
+    "763911249",
+    "765282180",
+    "900469050",
+    "911757441",
+    "951573394",
+    "956504706",
+    "995572479"
+  ],
+  "rows": [
+    {
+      "chapter": 62,
+      "segment": 34,
+      "quran": [
+        5,
+        73
+      ],
+      "pairs": [
+        {
+          "altered": [
+            "كمثل",
+            "الذين",
+            "قلوا",
+            "ان",
+            "الله"
+          ],
+          "source": [
+            "كفر",
+            "الذين",
+            "قلوا",
+            "ان",
+            "الله"
+          ],
+          "changed_word_position": 1,
+          "altered_target_anchors": [],
+          "source_target_anchors": []
+        }
+      ],
+      "candidate_words": []
+    },
+    {
+      "chapter": 63,
+      "segment": 27,
+      "quran": [
+        6,
+        12
+      ],
+      "pairs": [
+        {
+          "altered": [
+            "قد",
+            "كتب",
+            "علي",
+            "نفسه",
+            "الرحمة"
+          ],
+          "source": [
+            "لله",
+            "كتب",
+            "علي",
+            "نفسه",
+            "الرحمة"
+          ],
+          "changed_word_position": 1,
+          "altered_target_anchors": [],
+          "source_target_anchors": []
+        },
+        {
+          "altered": [
+            "كتب",
+            "علي",
+            "نفسه",
+            "الرحمة",
+            "في"
+          ],
+          "source": [
+            "كتب",
+            "علي",
+            "نفسه",
+            "الرحمة",
+            "ليجمعنكم"
+          ],
+          "changed_word_position": 5,
+          "altered_target_anchors": [],
+          "source_target_anchors": []
+        }
+      ],
+      "candidate_words": []
+    },
+    {
+      "chapter": 64,
+      "segment": 30,
+      "quran": [
+        6,
+        27
+      ],
+      "pairs": [
+        {
+          "altered": [
+            "قد",
+            "وقفوا",
+            "علي",
+            "النر",
+            "فقلوا"
+          ],
+          "source": [
+            "اذ",
+            "وقفوا",
+            "علي",
+            "النر",
+            "فقلوا"
+          ],
+          "changed_word_position": 1,
+          "altered_target_anchors": [],
+          "source_target_anchors": []
+        },
+        {
+          "altered": [
+            "وقفوا",
+            "علي",
+            "النر",
+            "فقلوا",
+            "يا"
+          ],
+          "source": [
+            "وقفوا",
+            "علي",
+            "النر",
+            "فقلوا",
+            "يليتنا"
+          ],
+          "changed_word_position": 5,
+          "altered_target_anchors": [],
+          "source_target_anchors": []
+        }
+      ],
+      "candidate_words": []
+    },
+    {
+      "chapter": 65,
+      "segment": 9,
+      "quran": [
+        6,
+        44
+      ],
+      "pairs": [
+        {
+          "altered": [
+            "عليهم",
+            "ابوب",
+            "كل",
+            "شيء",
+            "ليفرحون"
+          ],
+          "source": [
+            "عليهم",
+            "ابوب",
+            "كل",
+            "شيء",
+            "حتي"
+          ],
+          "changed_word_position": 5,
+          "altered_target_anchors": [],
+          "source_target_anchors": []
+        },
+        {
+          "altered": [
+            "قد",
+            "فتحنا",
+            "عليهم",
+            "ابوب",
+            "كل"
+          ],
+          "source": [
+            "به",
+            "فتحنا",
+            "عليهم",
+            "ابوب",
+            "كل"
+          ],
+          "changed_word_position": 1,
+          "altered_target_anchors": [],
+          "source_target_anchors": []
+        }
+      ],
+      "candidate_words": []
+    },
+    {
+      "chapter": 66,
+      "segment": 12,
+      "quran": [
+        6,
+        91
+      ],
+      "pairs": [
+        {
+          "altered": [
+            "موسي",
+            "نورا",
+            "وهدي",
+            "للنس",
+            "ما"
+          ],
+          "source": [
+            "موسي",
+            "نورا",
+            "وهدي",
+            "للنس",
+            "تجعلونه"
+          ],
+          "changed_word_position": 5,
+          "altered_target_anchors": [],
+          "source_target_anchors": []
+        }
+      ],
+      "candidate_words": []
+    },
+    {
+      "chapter": 67,
+      "segment": 6,
+      "quran": [
+        6,
+        148
+      ],
+      "pairs": [
+        {
+          "altered": [
+            "شء",
+            "الله",
+            "ما",
+            "اشركنا",
+            "بذكره"
+          ],
+          "source": [
+            "شء",
+            "الله",
+            "ما",
+            "اشركنا",
+            "ولا"
+          ],
+          "changed_word_position": 5,
+          "altered_target_anchors": [],
+          "source_target_anchors": []
+        }
+      ],
+      "candidate_words": []
+    }
+  ]
+}

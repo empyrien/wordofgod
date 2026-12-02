@@ -1,0 +1,520 @@
+{
+  "sha256": {
+    "additional_tablets": "50ece4fe0e82dbf2d02984384b5d60f4ed1b87b4935df9c338f1360c3d64ec2c",
+    "inba29": "4b66895c7ad2398447f46a7b99255b798ff3dc0b430d50fd559dceb993862bcc"
+  },
+  "additional_tablets": {
+    "groups": 875,
+    "nonempty_rows": 10084,
+    "words": 914029,
+    "all_forms_anywhere_in_group": {},
+    "counts_by_order": {
+      "123": 0,
+      "132": 0,
+      "213": 0,
+      "231": 0,
+      "312": 0,
+      "321": 0
+    },
+    "matches": []
+  },
+  "inba29_line_bounded": {
+    "groups": 1,
+    "nonempty_rows": 13201,
+    "words": 158201,
+    "all_forms_anywhere_in_group": {
+      "بذخ": 1,
+      "بشر": 1,
+      "بعد": 1,
+      "بير": 1,
+      "تقن": 1,
+      "توب": 1,
+      "جبر": 1,
+      "حتم": 1,
+      "حسب": 1,
+      "حفظ": 1,
+      "حكم": 1,
+      "ذخر": 1,
+      "رتب": 1,
+      "رتح": 1,
+      "رشد": 1,
+      "رصد": 1,
+      "رفع": 1,
+      "رفق": 1,
+      "رهب": 1,
+      "سبب": 1,
+      "سبق": 1,
+      "سخر": 1,
+      "سرح": 1,
+      "سلط": 1,
+      "سلم": 1,
+      "سمق": 1,
+      "شفق": 1,
+      "شكر": 1,
+      "شهد": 1,
+      "ضرر": 1,
+      "ضمن": 1,
+      "ظلل": 1,
+      "ظهر": 1,
+      "عرف": 1,
+      "عصم": 1,
+      "عقب": 1,
+      "علم": 1,
+      "عمد": 1,
+      "غلب": 1,
+      "غيث": 1,
+      "فتق": 1,
+      "فرش": 1,
+      "فضل": 1,
+      "فطر": 1,
+      "قدر": 1,
+      "قسط": 1,
+      "قصد": 1,
+      "قصم": 1,
+      "قهر": 1,
+      "كبر": 1,
+      "كتب": 1,
+      "كنز": 1,
+      "مقت": 1,
+      "مهل": 1,
+      "موت": 1,
+      "نذر": 1,
+      "نصر": 1,
+      "نظم": 1,
+      "نعت": 1,
+      "نعم": 1,
+      "نقم": 1,
+      "نور": 1
+    },
+    "counts_by_order": {
+      "123": 60,
+      "132": 0,
+      "213": 0,
+      "231": 0,
+      "312": 0,
+      "321": 0
+    },
+    "matches": [
+      {
+        "group": 1,
+        "row": 11,
+        "offset": 13,
+        "root": "رشد",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 193,
+        "offset": 13,
+        "root": "رصد",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 346,
+        "offset": 8,
+        "root": "عمد",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 483,
+        "offset": 10,
+        "root": "قدر",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 491,
+        "offset": 10,
+        "root": "فضل",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 503,
+        "offset": 12,
+        "root": "شهد",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 555,
+        "offset": 7,
+        "root": "نور",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 699,
+        "offset": 6,
+        "root": "بشر",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 852,
+        "offset": 11,
+        "root": "نذر",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 1023,
+        "offset": 5,
+        "root": "ذخر",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 1263,
+        "offset": 1,
+        "root": "علم",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 1368,
+        "offset": 9,
+        "root": "عصم",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 1522,
+        "offset": 12,
+        "root": "قصم",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 1677,
+        "offset": 2,
+        "root": "علم",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 1704,
+        "offset": 11,
+        "root": "سلم",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 1779,
+        "offset": 4,
+        "root": "فضل",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 1818,
+        "offset": 15,
+        "root": "علم",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 1862,
+        "offset": 4,
+        "root": "حفظ",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 1864,
+        "offset": 10,
+        "root": "نصر",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 1865,
+        "offset": 7,
+        "root": "حفظ",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 2466,
+        "offset": 7,
+        "root": "بعد",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 3111,
+        "offset": 7,
+        "root": "رهب",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 3258,
+        "offset": 6,
+        "root": "قصد",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 3571,
+        "offset": 15,
+        "root": "سخر",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 3719,
+        "offset": 4,
+        "root": "حسب",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 3888,
+        "offset": 11,
+        "root": "جبر",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 4086,
+        "offset": 1,
+        "root": "فضل",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 4176,
+        "offset": 6,
+        "root": "مهل",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 4496,
+        "offset": 7,
+        "root": "موت",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 4692,
+        "offset": 11,
+        "root": "علم",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 4695,
+        "offset": 5,
+        "root": "قدر",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 4795,
+        "offset": 2,
+        "root": "شفق",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 4986,
+        "offset": 11,
+        "root": "رفق",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 5287,
+        "offset": 1,
+        "root": "ظهر",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 5514,
+        "offset": 2,
+        "root": "قدر",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 5601,
+        "offset": 11,
+        "root": "فتق",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 5621,
+        "offset": 5,
+        "root": "علم",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 5788,
+        "offset": 7,
+        "root": "سبق",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 5953,
+        "offset": 4,
+        "root": "سمق",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 6104,
+        "offset": 7,
+        "root": "رتح",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 6584,
+        "offset": 8,
+        "root": "نقم",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 6726,
+        "offset": 2,
+        "root": "علم",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 7123,
+        "offset": 8,
+        "root": "عرف",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 7388,
+        "offset": 6,
+        "root": "مقت",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 7423,
+        "offset": 3,
+        "root": "نعت",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 8034,
+        "offset": 11,
+        "root": "كبر",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 8191,
+        "offset": 13,
+        "root": "بذخ",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 8345,
+        "offset": 11,
+        "root": "ضمن",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 8936,
+        "offset": 11,
+        "root": "قسط",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 9084,
+        "offset": 11,
+        "root": "سرح",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 9231,
+        "offset": 11,
+        "root": "نعم",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 9718,
+        "offset": 11,
+        "root": "سبب",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 10089,
+        "offset": 4,
+        "root": "رتب",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 10260,
+        "offset": 1,
+        "root": "نظم",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 10451,
+        "offset": 11,
+        "root": "كتب",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 10905,
+        "offset": 1,
+        "root": "ظلل",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 11328,
+        "offset": 4,
+        "root": "حتم",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 11761,
+        "offset": 2,
+        "root": "فرش",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 12266,
+        "offset": 11,
+        "root": "قدر",
+        "order": "123"
+      },
+      {
+        "group": 1,
+        "row": 12878,
+        "offset": 3,
+        "root": "غيث",
+        "order": "123"
+      }
+    ]
+  }
+}
