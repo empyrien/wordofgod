@@ -2,6 +2,8 @@
 
 An open research archive on the Arabic and Persian Writings of the Báb and Bahá’u’lláh. Contributors compare passages, test abjad calculations and examine manuscript layouts. One open question is whether a reading rule drawn from the Báb’s Writings can identify a previously unrecognized passage of guidance in Bahá’u’lláh’s. [Public project and research status](https://www.empyrien.com/wordofgod/)
 
+Bahá’u’lláh’s image of diving into an ocean of words for pearls of wisdom is a guiding passage for this project. In paragraph 180 He uses the image when speaking about the Bayán. In paragraph 182 He invites readers to immerse themselves in His own words. [The Kitáb-i-Aqdas, ¶180](https://www.bahai.org/r/085561333) · [¶182](https://www.bahai.org/r/912049805)
+
 ## Before running another test
 
 1. Read the [full experiment register](research/test-register.md) or its [machine-readable JSON](public/wordofgod/test-register.json) for previous attempts, results, significance and prior art.
@@ -20,7 +22,7 @@ The [research directory](research/) contains source citations, tested hypotheses
 
 ## Publish an update
 
-Edit the source reports and datasets in `research/`. Update the catalogue definitions in the build script when adding a dataset. Add each test’s outcome, significance, prior source status and evidence link to [test-register.json](public/wordofgod/test-register.json), then rebuild the repository register. Use the [public homepage](public/wordofgod/index.html) to introduce documented features of the Writings and share project findings that readers can verify. Feature a project result on the homepage when it establishes something new about the Writings themselves. Cite the source and describe what earlier scholarship already records. Document transcription corrections, replications and individual experiments in the register. The contribution page lives alongside it. Python 3.9+ and Node.js 20+ can rebuild the project without downloading packages.
+Edit the source reports and datasets in `research/`. Update the catalogue definitions in the build script when adding a dataset. Add each test’s outcome, significance, prior source status and evidence link to [test-register.json](public/wordofgod/test-register.json), then rebuild the repository register. The [public homepage](public/wordofgod/index.html) introduces features that readers can verify directly in the Writings, manuscript facsimiles or authoritative notes. Keep exploratory readings, test results and transcription corrections in the register. A future discovery belongs on the homepage when its evidence establishes a substantive advance toward decipherment. The contribution page lives alongside it. Python 3.9+ and Node.js 20+ can rebuild the project without downloading packages.
 
 ```sh
 python3 scripts/build_research.py
