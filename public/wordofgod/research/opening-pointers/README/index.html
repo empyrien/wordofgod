@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can a shared address predict the first word that follows?</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Can a shared address predict the first word that follows?</h1>
+<p>We tested a fixed reading rule on Arabic openings. For each <strong>يا أهل X</strong> (“O people of X”) at the start of a segment in the Báb’s <em>Qayyúmu’l-Asmáʾ</em>, we counted how many chapters use each next written word. The word with the unique highest count became the prediction for that address in Bahá’u’lláh’s original-language <em>Additional Tablets</em>. The protocol was frozen locally before either corpus was extracted for this query. Both digital sources had already been used for other studies. <a href="../protocol/">Protocol</a> · <a href="https://afnanlibrary.org/qayyum-al-asma/">Afnan Library, INBA 3</a> · <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/">Bahá’í Reference Library, Additional Tablets</a></p>
+<p><strong>One of five predictions matched.</strong> Across 875 target entries, 20 eligible opening-and-word pairs occurred in 17 entries. The Báb’s text supplied unique predictions for 11 different addresses, of which two occurred in this target. Those two addresses covered five pairs across four entries. The other 15 pairs have no source prediction.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Opening address</th>
+<th>Predicted fourth token</th>
+<th>Fourth token in the edition</th>
+<th>Result and passage</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>يا أهل الأرض</td>
+<td>ان</td>
+<td>ان</td>
+<td>Match. <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/138668286/1#650479365">Entry 110</a></td>
+</tr>
+<tr>
+<td>يا أهل الأرض</td>
+<td>ان</td>
+<td>أ</td>
+<td>Miss. Interrogative particle before تدعون. <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/138668286/1#809548381">Entry 110</a></td>
+</tr>
+<tr>
+<td>يا أهل الأرض</td>
+<td>ان</td>
+<td>ببیانات</td>
+<td>Miss. This paragraph continues in Persian. <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/820815874/1#191537904">Entry 457</a></td>
+</tr>
+<tr>
+<td>يا أهل الأرض</td>
+<td>ان</td>
+<td>لا</td>
+<td>Miss. <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/138668656/1#563568804">Entry 639</a></td>
+</tr>
+<tr>
+<td>يا أهل الفردوس</td>
+<td>اسمعوا</td>
+<td>الاعلی</td>
+<td>Miss. This adjective extends the address to “people of the Most High Paradise.” <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/138668377/1#416857362">Entry 787</a></td>
+</tr>
+</tbody></table></div>
+<p>In the source, <strong>ان</strong> is attested in 27 of the 79 chapters that use the “people of the earth” address at a segment opening, closely followed by <strong>اتقوا</strong> in 24. Across those chapters, 71 different next tokens follow that address. The matching token combines forms that can have different readings when vowel marks and hamza are expressed. After “people of Paradise,” <strong>اسمعوا</strong> (“hear”) is attested in chapters 27, 75 and 88. Chapter 108 instead reads <strong>علموا</strong> in the transcription. The score compares normalized written tokens. In particular it does not extend the vocative when an adjective follows, and it follows edition spacing when a particle is printed separately. <a href="../results.json">Source data and exact locators</a></p>
+<p>The default prediction <strong>اسمعوا</strong>, the most frequent winner among the 11 source addresses, hit zero of five. For the same-address target baseline, holding out the entire current entry left no unique most frequent word in the other entries for any source-covered case. There is therefore no paired comparison for that baseline. The exact permutation control has only two assignments of the two guessed words. The observed assignment scored 0.5, since one of two pairs matched in one entry. The swapped assignment scored zero, yielding one-sided p = .50. The evidence is too sparse to distinguish this rule from the control, and the single matching particle supplies no ordered reading. <a href="../results.json">Predictions and controls</a></p>
+<h2>Reproduce</h2>
+<p>Use the Afnan INBA 3 Word transcription and original-language <em>Additional Tablets</em> XHTML. From the repository root on macOS, export the Word file to UTF-8 and run the standard-library Python script. The results record both input hashes, every candidate in the source, all 20 target pairs and the outcomes of the prespecified comparisons. The five target excerpts and the example source segments were checked against their digital editions. This experiment does not include a fresh comparison with the manuscript images. <a href="https://www.datocms-assets.com/74307/1662988390-inba-typed-bwc-003.doc">INBA 3 Word transcription</a> · <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/additional-tablets-bahaullah.xhtml">Download Additional Tablets</a></p>
+<pre><code class="language-sh">textutil -convert txt -encoding UTF-8 -stdout 1662988390-inba-typed-bwc-003.doc &gt; inba003.txt
+python3 research/opening-pointers/score.py inba003.txt additional-tablets-bahaullah.xhtml output.json
+</code></pre>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

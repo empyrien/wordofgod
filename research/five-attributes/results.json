@@ -1,0 +1,286 @@
+{
+  "source_names": [
+    "عادل",
+    "فاضل",
+    "سلطان",
+    "عالم",
+    "قادر"
+  ],
+  "prayer_editions": {
+    "official": {
+      "triplets": 38,
+      "hits": [
+        {
+          "invocation": 2,
+          "slot": 1,
+          "name": "سلطان",
+          "anchor": "115631133"
+        },
+        {
+          "invocation": 9,
+          "slot": 3,
+          "name": "عالم",
+          "anchor": "115631130"
+        },
+        {
+          "invocation": 13,
+          "slot": 1,
+          "name": "قادر",
+          "anchor": "281762143"
+        },
+        {
+          "invocation": 19,
+          "slot": 1,
+          "name": "عادل",
+          "anchor": "281762149"
+        },
+        {
+          "invocation": 19,
+          "slot": 2,
+          "name": "فاضل",
+          "anchor": "281762149"
+        }
+      ],
+      "whole_prayer_exact_word_hits": [
+        {
+          "anchor": "115631133",
+          "word": "سلطان"
+        },
+        {
+          "anchor": "115631130",
+          "word": "عالم"
+        },
+        {
+          "anchor": "281762143",
+          "word": "قادر"
+        },
+        {
+          "anchor": "281762149",
+          "word": "عادل"
+        },
+        {
+          "anchor": "281762149",
+          "word": "فاضل"
+        }
+      ],
+      "order": [
+        "سلطان",
+        "عالم",
+        "قادر",
+        "عادل",
+        "فاضل"
+      ],
+      "matches_linear": false,
+      "matches_any_rotation": true
+    },
+    "utterance": {
+      "triplets": 38,
+      "hits": [
+        {
+          "invocation": 2,
+          "slot": 1,
+          "name": "سلطان"
+        },
+        {
+          "invocation": 9,
+          "slot": 3,
+          "name": "عالم"
+        },
+        {
+          "invocation": 13,
+          "slot": 1,
+          "name": "قادر"
+        },
+        {
+          "invocation": 19,
+          "slot": 1,
+          "name": "عادل"
+        },
+        {
+          "invocation": 19,
+          "slot": 2,
+          "name": "فاضل"
+        }
+      ],
+      "order": [
+        "سلطان",
+        "عالم",
+        "قادر",
+        "عادل",
+        "فاضل"
+      ],
+      "matches_linear": false,
+      "matches_any_rotation": true
+    },
+    "tasbih": {
+      "triplets": 39,
+      "hits": [
+        {
+          "invocation": 2,
+          "slot": 1,
+          "name": "سلطان"
+        },
+        {
+          "invocation": 9,
+          "slot": 3,
+          "name": "عالم"
+        },
+        {
+          "invocation": 13,
+          "slot": 1,
+          "name": "قادر"
+        },
+        {
+          "invocation": 19,
+          "slot": 1,
+          "name": "عادل"
+        },
+        {
+          "invocation": 19,
+          "slot": 2,
+          "name": "فاضل"
+        }
+      ],
+      "order": [
+        "سلطان",
+        "عالم",
+        "قادر",
+        "عادل",
+        "فاضل"
+      ],
+      "matches_linear": false,
+      "matches_any_rotation": true
+    }
+  },
+  "jawshan_editions": {
+    "sadaat": {
+      "sections": 100,
+      "hits": [
+        {
+          "section": 5,
+          "slot": 5,
+          "name": "سلطان"
+        },
+        {
+          "section": 29,
+          "slot": 7,
+          "name": "عالم"
+        },
+        {
+          "section": 40,
+          "slot": 3,
+          "name": "قادر"
+        },
+        {
+          "section": 81,
+          "slot": 7,
+          "name": "عادل"
+        }
+      ],
+      "phrase_heads": [
+        {
+          "section": 2,
+          "slot": 9,
+          "name": "عالم",
+          "phrase": "عالم الخفيات"
+        },
+        {
+          "section": 20,
+          "slot": 7,
+          "name": "عالم",
+          "phrase": "عالم السر"
+        },
+        {
+          "section": 80,
+          "slot": 8,
+          "name": "عالم",
+          "phrase": "عالم السر و الهمم"
+        }
+      ],
+      "order": [
+        "سلطان",
+        "عالم",
+        "قادر",
+        "عادل"
+      ],
+      "matches_linear": false,
+      "matches_any_rotation": false
+    },
+    "islam4u": {
+      "sections": 100,
+      "hits": [
+        {
+          "section": 5,
+          "slot": 5,
+          "name": "سلطان"
+        },
+        {
+          "section": 29,
+          "slot": 7,
+          "name": "عالم"
+        },
+        {
+          "section": 40,
+          "slot": 3,
+          "name": "قادر"
+        },
+        {
+          "section": 81,
+          "slot": 5,
+          "name": "فاضل"
+        },
+        {
+          "section": 81,
+          "slot": 7,
+          "name": "عادل"
+        }
+      ],
+      "phrase_heads": [
+        {
+          "section": 2,
+          "slot": 9,
+          "name": "عالم",
+          "phrase": "عالم الخفيات"
+        },
+        {
+          "section": 20,
+          "slot": 8,
+          "name": "عالم",
+          "phrase": "عالم السر"
+        },
+        {
+          "section": 80,
+          "slot": 8,
+          "name": "عالم",
+          "phrase": "عالم السر و الهمم"
+        }
+      ],
+      "order": [
+        "سلطان",
+        "عالم",
+        "قادر",
+        "فاضل",
+        "عادل"
+      ],
+      "matches_linear": false,
+      "matches_any_rotation": false
+    }
+  },
+  "uniform_reference_orders": {
+    "fair_five": {
+      "total": 120,
+      "linear": 1,
+      "rotation": 5
+    },
+    "pair_as_ordered_block": {
+      "total": 24,
+      "linear": 1,
+      "rotation": 4
+    }
+  },
+  "source_sha256": {
+    "official": "08c35454dc656cd020c8371d709808b905abdd648e938dbf5a1e9c24b1304683",
+    "jawshan": "7c4416862ebddad52d1e9476cc87db7ed58e4d841e45216fa081d276a7b1f070",
+    "jawshan_alt": "38f3a9a41fd005731f3b10b21f1143fa8ca5d479bb976e3c5171d454f33229b1"
+  }
+}

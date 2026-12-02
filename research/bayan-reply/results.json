@@ -1,0 +1,899 @@
+{
+  "source": {
+    "tokens": 238,
+    "locators": 1,
+    "first_words": [
+      "انني",
+      "انا",
+      "الله",
+      "لا",
+      "اله",
+      "الا",
+      "انا",
+      "قد",
+      "خلقت",
+      "كلشيئ",
+      "و",
+      "ارسلت"
+    ],
+    "matches": {
+      "A": [
+        {
+          "start": 37,
+          "end": 40,
+          "start_locator": "94",
+          "end_locator": "94",
+          "text": "فانكم انتم لانفسكم تمهدون"
+        }
+      ],
+      "B": [
+        {
+          "start": 152,
+          "end": 157,
+          "start_locator": "94",
+          "end_locator": "94",
+          "text": "انني انا نقطة البيان من قبل"
+        }
+      ],
+      "C": [
+        {
+          "start": 211,
+          "end": 217,
+          "start_locator": "94",
+          "end_locator": "94",
+          "text": "كمثل ما يدل المرات علي شمس السماء"
+        }
+      ],
+      "formula": [
+        {
+          "start": 1,
+          "end": 6,
+          "start_locator": "94",
+          "end_locator": "94",
+          "text": "انني انا الله لا اله الا"
+        }
+      ],
+      "formula7": [
+        {
+          "start": 1,
+          "end": 7,
+          "start_locator": "94",
+          "end_locator": "94",
+          "text": "انني انا الله لا اله الا انا"
+        }
+      ]
+    },
+    "prefixes": {
+      "A": {
+        "length": 4,
+        "count": 1,
+        "first_10": [
+          {
+            "start": 37,
+            "end": 40,
+            "start_locator": "94",
+            "end_locator": "94",
+            "text": "فانكم انتم لانفسكم تمهدون"
+          }
+        ]
+      },
+      "B": {
+        "length": 6,
+        "count": 1,
+        "first_10": [
+          {
+            "start": 152,
+            "end": 157,
+            "start_locator": "94",
+            "end_locator": "94",
+            "text": "انني انا نقطة البيان من قبل"
+          }
+        ]
+      },
+      "C": {
+        "length": 7,
+        "count": 1,
+        "first_10": [
+          {
+            "start": 211,
+            "end": 217,
+            "start_locator": "94",
+            "end_locator": "94",
+            "text": "كمثل ما يدل المرات علي شمس السماء"
+          }
+        ]
+      },
+      "formula": {
+        "length": 6,
+        "count": 1,
+        "first_10": [
+          {
+            "start": 1,
+            "end": 6,
+            "start_locator": "94",
+            "end_locator": "94",
+            "text": "انني انا الله لا اله الا"
+          }
+        ]
+      },
+      "formula7": {
+        "length": 7,
+        "count": 1,
+        "first_10": [
+          {
+            "start": 1,
+            "end": 7,
+            "start_locator": "94",
+            "end_locator": "94",
+            "text": "انني انا الله لا اله الا انا"
+          }
+        ]
+      }
+    },
+    "sequences_any_voice": {
+      "ABC": [
+        [
+          {
+            "start": 37,
+            "end": 40,
+            "start_locator": "94",
+            "end_locator": "94",
+            "text": "فانكم انتم لانفسكم تمهدون"
+          },
+          {
+            "start": 152,
+            "end": 157,
+            "start_locator": "94",
+            "end_locator": "94",
+            "text": "انني انا نقطة البيان من قبل"
+          },
+          {
+            "start": 211,
+            "end": 217,
+            "start_locator": "94",
+            "end_locator": "94",
+            "text": "كمثل ما يدل المرات علي شمس السماء"
+          }
+        ]
+      ],
+      "ACB": [],
+      "BAC": [],
+      "BCA": [],
+      "CAB": [],
+      "CBA": []
+    },
+    "sha256": "1a9a5f093ed47f4655da50ab9362791f864c505181340743e1ef269348bd29cd"
+  },
+  "quran": {
+    "tokens": 77458,
+    "locators": 6236,
+    "first_words": [
+      "بسم",
+      "الله",
+      "الرحمن",
+      "الرحيم",
+      "الحمد",
+      "لله",
+      "رب",
+      "العلمين",
+      "الرحمن",
+      "الرحيم",
+      "ملك",
+      "يوم"
+    ],
+    "matches": {
+      "A": [],
+      "B": [],
+      "C": [],
+      "formula": [
+        {
+          "start": 40186,
+          "end": 40191,
+          "start_locator": "20:14",
+          "end_locator": "20:14",
+          "text": "انني انا الله لا اله الا"
+        }
+      ],
+      "formula7": [
+        {
+          "start": 40186,
+          "end": 40192,
+          "start_locator": "20:14",
+          "end_locator": "20:14",
+          "text": "انني انا الله لا اله الا انا"
+        }
+      ]
+    },
+    "prefixes": {
+      "A": {
+        "length": 1,
+        "count": 2,
+        "first_10": [
+          {
+            "start": 14046,
+            "end": 14046,
+            "start_locator": "5:23",
+            "end_locator": "5:23",
+            "text": "فانكم"
+          },
+          {
+            "start": 58196,
+            "end": 58196,
+            "start_locator": "37:161",
+            "end_locator": "37:161",
+            "text": "فانكم"
+          }
+        ]
+      },
+      "B": {
+        "length": 2,
+        "count": 1,
+        "first_10": [
+          {
+            "start": 40186,
+            "end": 40187,
+            "start_locator": "20:14",
+            "end_locator": "20:14",
+            "text": "انني انا"
+          }
+        ]
+      },
+      "C": {
+        "length": 1,
+        "count": 13,
+        "first_10": [
+          {
+            "start": 194,
+            "end": 194,
+            "start_locator": "2:17",
+            "end_locator": "2:17",
+            "text": "كمثل"
+          },
+          {
+            "start": 3068,
+            "end": 3068,
+            "start_locator": "2:171",
+            "end_locator": "2:171",
+            "text": "كمثل"
+          },
+          {
+            "start": 5431,
+            "end": 5431,
+            "start_locator": "2:261",
+            "end_locator": "2:261",
+            "text": "كمثل"
+          },
+          {
+            "start": 5502,
+            "end": 5502,
+            "start_locator": "2:264",
+            "end_locator": "2:264",
+            "text": "كمثل"
+          },
+          {
+            "start": 5531,
+            "end": 5531,
+            "start_locator": "2:265",
+            "end_locator": "2:265",
+            "text": "كمثل"
+          },
+          {
+            "start": 7145,
+            "end": 7145,
+            "start_locator": "3:59",
+            "end_locator": "3:59",
+            "text": "كمثل"
+          },
+          {
+            "start": 8125,
+            "end": 8125,
+            "start_locator": "3:117",
+            "end_locator": "3:117",
+            "text": "كمثل"
+          },
+          {
+            "start": 22116,
+            "end": 22116,
+            "start_locator": "7:176",
+            "end_locator": "7:176",
+            "text": "كمثل"
+          },
+          {
+            "start": 51625,
+            "end": 51625,
+            "start_locator": "29:41",
+            "end_locator": "29:41",
+            "text": "كمثل"
+          },
+          {
+            "start": 69647,
+            "end": 69647,
+            "start_locator": "57:20",
+            "end_locator": "57:20",
+            "text": "كمثل"
+          }
+        ]
+      },
+      "formula": {
+        "length": 6,
+        "count": 1,
+        "first_10": [
+          {
+            "start": 40186,
+            "end": 40191,
+            "start_locator": "20:14",
+            "end_locator": "20:14",
+            "text": "انني انا الله لا اله الا"
+          }
+        ]
+      },
+      "formula7": {
+        "length": 7,
+        "count": 1,
+        "first_10": [
+          {
+            "start": 40186,
+            "end": 40192,
+            "start_locator": "20:14",
+            "end_locator": "20:14",
+            "text": "انني انا الله لا اله الا انا"
+          }
+        ]
+      }
+    },
+    "sequences_any_voice": {
+      "ABC": [],
+      "ACB": [],
+      "BAC": [],
+      "BCA": [],
+      "CAB": [],
+      "CBA": []
+    },
+    "sha256": "d8a8adff387f60ce3ff7dbe3238dd9b27120bfe29d8fcb07ad2e89cad37cefd4"
+  },
+  "iqan": {
+    "tokens": 36217,
+    "locators": 300,
+    "first_words": [
+      "الباب",
+      "المذكور",
+      "في",
+      "بيان",
+      "ان",
+      "العباد",
+      "لن",
+      "يصلوا",
+      "الي",
+      "شاطئ",
+      "بحر",
+      "العرفان"
+    ],
+    "matches": {
+      "A": [],
+      "B": [],
+      "C": [],
+      "formula": [],
+      "formula7": []
+    },
+    "prefixes": {
+      "A": {
+        "length": 0,
+        "count": 0,
+        "first_10": []
+      },
+      "B": {
+        "length": 0,
+        "count": 0,
+        "first_10": []
+      },
+      "C": {
+        "length": 0,
+        "count": 0,
+        "first_10": []
+      },
+      "formula": {
+        "length": 0,
+        "count": 0,
+        "first_10": []
+      },
+      "formula7": {
+        "length": 0,
+        "count": 0,
+        "first_10": []
+      }
+    },
+    "sequences_any_voice": {
+      "ABC": [],
+      "ACB": [],
+      "BAC": [],
+      "BCA": [],
+      "CAB": [],
+      "CBA": []
+    },
+    "sha256": "ed1016c0c08f005658192e6e4a9ea26d63428132b2fa5dbc6001421799c218a3"
+  },
+  "gems": {
+    "tokens": 10267,
+    "locators": 127,
+    "first_words": [
+      "جواهر",
+      "الاسرار",
+      "في",
+      "معارج",
+      "الاسفار",
+      "لمن",
+      "اراد",
+      "ان",
+      "يتقرب",
+      "بالله",
+      "المقتدر",
+      "الغفار"
+    ],
+    "matches": {
+      "A": [],
+      "B": [],
+      "C": [],
+      "formula": [],
+      "formula7": []
+    },
+    "prefixes": {
+      "A": {
+        "length": 0,
+        "count": 0,
+        "first_10": []
+      },
+      "B": {
+        "length": 0,
+        "count": 0,
+        "first_10": []
+      },
+      "C": {
+        "length": 1,
+        "count": 1,
+        "first_10": [
+          {
+            "start": 3092,
+            "end": 3092,
+            "start_locator": "627774086",
+            "end_locator": "627774086",
+            "text": "كمثل"
+          }
+        ]
+      },
+      "formula": {
+        "length": 0,
+        "count": 0,
+        "first_10": []
+      },
+      "formula7": {
+        "length": 0,
+        "count": 0,
+        "first_10": []
+      }
+    },
+    "sequences_any_voice": {
+      "ABC": [],
+      "ACB": [],
+      "BAC": [],
+      "BCA": [],
+      "CAB": [],
+      "CBA": []
+    },
+    "sha256": "f0fcc65a1652688b130ddd51ab408535ef19ae14508903340ab4fb47902657ca"
+  },
+  "epistle": {
+    "tokens": 28189,
+    "locators": 283,
+    "first_words": [
+      "الحمد",
+      "لله",
+      "الباقي",
+      "بلا",
+      "فناء",
+      "و",
+      "الدائم",
+      "بلا",
+      "زوال",
+      "و",
+      "القائم",
+      "بلا"
+    ],
+    "matches": {
+      "A": [],
+      "B": [],
+      "C": [],
+      "formula": [
+        {
+          "start": 17920,
+          "end": 17925,
+          "start_locator": "563968785",
+          "end_locator": "563968785",
+          "text": "انني انا الله لا اله الا"
+        }
+      ],
+      "formula7": [
+        {
+          "start": 17920,
+          "end": 17926,
+          "start_locator": "563968785",
+          "end_locator": "563968785",
+          "text": "انني انا الله لا اله الا انا"
+        }
+      ]
+    },
+    "prefixes": {
+      "A": {
+        "length": 0,
+        "count": 0,
+        "first_10": []
+      },
+      "B": {
+        "length": 2,
+        "count": 6,
+        "first_10": [
+          {
+            "start": 17920,
+            "end": 17921,
+            "start_locator": "563968785",
+            "end_locator": "563968785",
+            "text": "انني انا"
+          },
+          {
+            "start": 21562,
+            "end": 21563,
+            "start_locator": "281795498",
+            "end_locator": "281795498",
+            "text": "انني انا"
+          },
+          {
+            "start": 21810,
+            "end": 21811,
+            "start_locator": "349729354",
+            "end_locator": "349729354",
+            "text": "انني انا"
+          },
+          {
+            "start": 21833,
+            "end": 21834,
+            "start_locator": "349729354",
+            "end_locator": "349729354",
+            "text": "انني انا"
+          },
+          {
+            "start": 23652,
+            "end": 23653,
+            "start_locator": "178015636",
+            "end_locator": "178015636",
+            "text": "انني انا"
+          },
+          {
+            "start": 23722,
+            "end": 23723,
+            "start_locator": "891907653",
+            "end_locator": "891907653",
+            "text": "انني انا"
+          }
+        ]
+      },
+      "C": {
+        "length": 1,
+        "count": 2,
+        "first_10": [
+          {
+            "start": 15066,
+            "end": 15066,
+            "start_locator": "196701949",
+            "end_locator": "196701949",
+            "text": "كمثل"
+          },
+          {
+            "start": 23895,
+            "end": 23895,
+            "start_locator": "238079118",
+            "end_locator": "238079118",
+            "text": "كمثل"
+          }
+        ]
+      },
+      "formula": {
+        "length": 6,
+        "count": 1,
+        "first_10": [
+          {
+            "start": 17920,
+            "end": 17925,
+            "start_locator": "563968785",
+            "end_locator": "563968785",
+            "text": "انني انا الله لا اله الا"
+          }
+        ]
+      },
+      "formula7": {
+        "length": 7,
+        "count": 1,
+        "first_10": [
+          {
+            "start": 17920,
+            "end": 17926,
+            "start_locator": "563968785",
+            "end_locator": "563968785",
+            "text": "انني انا الله لا اله الا انا"
+          }
+        ]
+      }
+    },
+    "sequences_any_voice": {
+      "ABC": [],
+      "ACB": [],
+      "BAC": [],
+      "BCA": [],
+      "CAB": [],
+      "CBA": []
+    },
+    "sha256": "505f0e1e5508ca3cf18d9ff64fce2e8cf9d5694b0fc3310be96d0cd87b3b2eee"
+  },
+  "target": {
+    "tokens": 87712,
+    "locators": 410,
+    "first_words": [
+      "مكتوبت",
+      "كه",
+      "مشعر",
+      "بر",
+      "بعض",
+      "روايات",
+      "غير",
+      "محققه",
+      "و",
+      "اخبارات",
+      "غير",
+      "صادقه"
+    ],
+    "matches": {
+      "A": [],
+      "B": [],
+      "C": [],
+      "formula": [
+        {
+          "start": 15513,
+          "end": 15518,
+          "start_locator": "75",
+          "end_locator": "75",
+          "text": "انني انا الله لا اله الا"
+        },
+        {
+          "start": 15607,
+          "end": 15612,
+          "start_locator": "75",
+          "end_locator": "75",
+          "text": "انني انا الله لا اله الا"
+        },
+        {
+          "start": 32368,
+          "end": 32373,
+          "start_locator": "154",
+          "end_locator": "154",
+          "text": "انني انا الله لا اله الا"
+        }
+      ],
+      "formula7": [
+        {
+          "start": 15513,
+          "end": 15519,
+          "start_locator": "75",
+          "end_locator": "75",
+          "text": "انني انا الله لا اله الا انا"
+        },
+        {
+          "start": 15607,
+          "end": 15613,
+          "start_locator": "75",
+          "end_locator": "75",
+          "text": "انني انا الله لا اله الا انا"
+        },
+        {
+          "start": 32368,
+          "end": 32374,
+          "start_locator": "154",
+          "end_locator": "154",
+          "text": "انني انا الله لا اله الا انا"
+        }
+      ]
+    },
+    "prefixes": {
+      "A": {
+        "length": 2,
+        "count": 2,
+        "first_10": [
+          {
+            "start": 28930,
+            "end": 28931,
+            "start_locator": "138",
+            "end_locator": "138",
+            "text": "فانكم انتم"
+          },
+          {
+            "start": 31746,
+            "end": 31747,
+            "start_locator": "151",
+            "end_locator": "151",
+            "text": "فانكم انتم"
+          }
+        ]
+      },
+      "B": {
+        "length": 2,
+        "count": 10,
+        "first_10": [
+          {
+            "start": 15401,
+            "end": 15402,
+            "start_locator": "74",
+            "end_locator": "74",
+            "text": "انني انا"
+          },
+          {
+            "start": 15409,
+            "end": 15410,
+            "start_locator": "74",
+            "end_locator": "74",
+            "text": "انني انا"
+          },
+          {
+            "start": 15513,
+            "end": 15514,
+            "start_locator": "75",
+            "end_locator": "75",
+            "text": "انني انا"
+          },
+          {
+            "start": 15607,
+            "end": 15608,
+            "start_locator": "75",
+            "end_locator": "75",
+            "text": "انني انا"
+          },
+          {
+            "start": 32107,
+            "end": 32108,
+            "start_locator": "153",
+            "end_locator": "153",
+            "text": "انني انا"
+          },
+          {
+            "start": 32368,
+            "end": 32369,
+            "start_locator": "154",
+            "end_locator": "154",
+            "text": "انني انا"
+          },
+          {
+            "start": 44409,
+            "end": 44410,
+            "start_locator": "209",
+            "end_locator": "209",
+            "text": "انني انا"
+          },
+          {
+            "start": 48436,
+            "end": 48437,
+            "start_locator": "227",
+            "end_locator": "227",
+            "text": "انني انا"
+          },
+          {
+            "start": 53949,
+            "end": 53950,
+            "start_locator": "255",
+            "end_locator": "255",
+            "text": "انني انا"
+          },
+          {
+            "start": 74414,
+            "end": 74415,
+            "start_locator": "348",
+            "end_locator": "348",
+            "text": "انني انا"
+          }
+        ]
+      },
+      "C": {
+        "length": 1,
+        "count": 4,
+        "first_10": [
+          {
+            "start": 26321,
+            "end": 26321,
+            "start_locator": "126",
+            "end_locator": "126",
+            "text": "كمثل"
+          },
+          {
+            "start": 31764,
+            "end": 31764,
+            "start_locator": "151",
+            "end_locator": "151",
+            "text": "كمثل"
+          },
+          {
+            "start": 50366,
+            "end": 50366,
+            "start_locator": "236",
+            "end_locator": "236",
+            "text": "كمثل"
+          },
+          {
+            "start": 68437,
+            "end": 68437,
+            "start_locator": "321",
+            "end_locator": "321",
+            "text": "كمثل"
+          }
+        ]
+      },
+      "formula": {
+        "length": 6,
+        "count": 3,
+        "first_10": [
+          {
+            "start": 15513,
+            "end": 15518,
+            "start_locator": "75",
+            "end_locator": "75",
+            "text": "انني انا الله لا اله الا"
+          },
+          {
+            "start": 15607,
+            "end": 15612,
+            "start_locator": "75",
+            "end_locator": "75",
+            "text": "انني انا الله لا اله الا"
+          },
+          {
+            "start": 32368,
+            "end": 32373,
+            "start_locator": "154",
+            "end_locator": "154",
+            "text": "انني انا الله لا اله الا"
+          }
+        ]
+      },
+      "formula7": {
+        "length": 7,
+        "count": 3,
+        "first_10": [
+          {
+            "start": 15513,
+            "end": 15519,
+            "start_locator": "75",
+            "end_locator": "75",
+            "text": "انني انا الله لا اله الا انا"
+          },
+          {
+            "start": 15607,
+            "end": 15613,
+            "start_locator": "75",
+            "end_locator": "75",
+            "text": "انني انا الله لا اله الا انا"
+          },
+          {
+            "start": 32368,
+            "end": 32374,
+            "start_locator": "154",
+            "end_locator": "154",
+            "text": "انني انا الله لا اله الا انا"
+          }
+        ]
+      }
+    },
+    "sequences_any_voice": {
+      "ABC": [],
+      "ACB": [],
+      "BAC": [],
+      "BCA": [],
+      "CAB": [],
+      "CBA": []
+    },
+    "sha256": "3dcb27a159563565a75fa45a0978d5e01e0becb6e39f9881d3572db289555184"
+  }
+}

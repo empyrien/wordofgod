@@ -3,6 +3,96 @@
     "title": "Original-language and manuscript tests",
     "rows": [
       {
+        "test": "Can four unknown words and their order be recovered from scrambled abjad values?",
+        "evidence": "research/word-bags/README/",
+        "outcome": "15 of 19 passages recovered blind from the complete volume",
+        "observation": "With the source pages withheld the decoder recovered two. An independently scored scenario supplied the true first word and resolved all 19 in the complete volume.",
+        "significance": "Blinded retrieval benchmark, exact scoring",
+        "statistic": "The complete volume and the withheld version gave no matches for 19 decoys. In the separate 875-entry compilation two real queries resolved unaided and one decoy was ambiguous.",
+        "prior": "Benchmark introduced here",
+        "attribution": "The study constructed the numerical inputs; the answers and predictions were committed separately."
+      },
+      {
+        "test": "If words can be drawn from anywhere in the text, how much does knowing the first one help?",
+        "evidence": "research/word-bags/README/",
+        "outcome": "Thousands of possible sequences remain",
+        "observation": "Across 19 four-value bags, the median count in INBA 49 fell from 200,640 ordered sequences to 4,704 with the correct first word.",
+        "significance": "Exact combinatorial count for a fixed vocabulary",
+        "statistic": "The same medians in Additional Tablets were 40,656,000 and 271,440. Only orthographic and numerical constraints were applied.",
+        "prior": "Exploratory analysis of the benchmark",
+        "attribution": "These counts include ungrammatical combinations and permit repeated words."
+      },
+      {
+        "test": "Do the four words of the Báb’s invocation point to the linked verse in Bahá’u’lláh’s commentary on letters?",
+        "evidence": "research/book-pointers/README/",
+        "outcome": "Zero of four positional predictions",
+        "observation": "Absolute addresses from the invocation missed in the printed text and in a manuscript. A separate search supplied the known verse’s four word values and identified its opening at 51 places in 32 Additional Tablets entries.",
+        "significance": "Registered literal predictions and a known-text control",
+        "statistic": "All 51 matches read the same Qur’anic opening. The four-number signature occurred zero times in the commentary.",
+        "prior": "Verse and invocation identified in the Bayán",
+        "attribution": "The Báb gives the textual relationship. This project proposed the numerical operations."
+      },
+      {
+        "test": "Do five names associated with the Promised One in the Persian Bayán recur in order in the Long Healing Prayer?",
+        "evidence": "research/five-attributes/README/",
+        "outcome": "All five occur in a cyclic rotation",
+        "observation": "The Long Healing Prayer places Sultan, ‘Álim, Qádir, ‘Ádil and Fáḍil in that order. Earlier prayers already give the first three in order and the final two as an adjacent pair.",
+        "significance": "Retrospective, with historical controls",
+        "statistic": "Each exact name occurs once in the prayer. The passage, prayer and allowance for rotation were selected after observation.",
+        "prior": "Parts of the order attested in earlier prayer traditions",
+        "attribution": "The historical controls limit the case for a specific transfer from the Báb."
+      },
+      {
+        "test": "Do the Báb’s five attributes supply five numerical word pointers?",
+        "evidence": "research/attribute-pointers/README/",
+        "outcome": "Zero matching five-word windows",
+        "observation": "No consecutive five words in the three corpora have the proposed set of values in any order. The new INBA 61 prayer volume lacks two of the named words under the registered spelling rule.",
+        "significance": "Registered transfer test",
+        "statistic": "935,508 eligible five-word windows. The separate five-name ordering check in INBA 61 had no eligible page or pair of pages.",
+        "prior": "Proposed use of a source list",
+        "attribution": "The five epithets are explicitly tied to Him Whom God shall make manifest in Persian Bayán III.8."
+      },
+      {
+        "test": "Can the Báb’s number instructions recover a name and a recitation count?",
+        "evidence": "research/value-pointers/README/",
+        "outcome": "Mustagháth and 700 recovered",
+        "observation": "Persian Bayán VII.10 gives the arithmetic for Mustagháth, and VIII.14 gives 700 through the named letter dhál.",
+        "significance": "Masked checks of explicit prescriptions",
+        "statistic": "One of 65 attested name spellings satisfies the Mustagháth condition. The letter value matches all four expressions of one prescription.",
+        "prior": "Prescriptions in the source",
+        "attribution": "The study tests what the number and grammatical context jointly select in the same witness."
+      },
+      {
+        "test": "Does a shared opening address predict the first word that follows?",
+        "evidence": "research/opening-pointers/README/",
+        "outcome": "One of five predicted words matched",
+        "observation": "The Báb’s most frequent next words supplied predictions for two addresses in Bahá’u’lláh’s Additional Tablets. The only match was a common particle.",
+        "significance": "Sparse comparison",
+        "statistic": "Five of 20 eligible pairs had predictions. Two exact assignments give p = .50. The target-only baseline had no scoreable pairs.",
+        "prior": "Reading rule proposed here",
+        "attribution": "The rule was fixed before extraction from two previously used editions."
+      },
+      {
+        "test": "Does the Báb’s model reply recur in the Kitáb-i-Badíʿ?",
+        "evidence": "research/bayan-reply/README/",
+        "outcome": "Opening word and distinctive phrases missed",
+        "observation": "The target opens with ‘your letter’. One passage explicitly attributes the model’s Qur’ánic opening formula to successive Manifestations.",
+        "significance": "Advance exact-word prediction",
+        "statistic": "Zero of three distinctive phrases in 87,712 normalized tokens. Print spot checks verified the opening and the related formula passages.",
+        "prior": "Model reply and Qur’ánic formula in the sources",
+        "attribution": "The protocol was public before the target was opened. One occurrence explicitly quotes Persian Bayán II.16."
+      },
+      {
+        "test": "Can the Arabic Bayán distinguish two Persian verses with the same boundaries?",
+        "evidence": "research/bayan-boundaries/README/",
+        "outcome": "The shorter candidate matches",
+        "observation": "Two Persian quotations satisfy the opening and closing cues. The corresponding Arabic gate preserves the shorter quotation.",
+        "significance": "Retrospective textual comparison",
+        "statistic": "33 of 35 words agree in order, or 35 of 35 with the ‘gives life’ spelling harmonized. The longer candidate agrees on 25 words in order.",
+        "prior": "Boundary cues and recitation in the sources",
+        "attribution": "Both candidates and the corresponding Arabic passage are located in the editions and checked against manuscript images."
+      },
+      {
         "test": "Does the Báb use the same forms of Majesty, Beauty and Bounty as the Long Healing Prayer?",
         "evidence": "research/healing-key/README/",
         "outcome": "All six names attested in one manuscript opening",

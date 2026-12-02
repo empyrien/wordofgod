@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How the Báb uses a name or letter to specify a number</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>How the Báb uses a name or letter to specify a number</h1>
+<p>In the <em>Persian Bayán</em>, the Báb sometimes tells readers how to check a number encoded by a word. In Váḥid VII, Báb 10, he gives an arithmetic check on <strong>مستغاث</strong> (<em>Mustagháth</em>), and then spells out the number in the prescription itself. In VIII.14, the named letter <strong>ذ</strong> gives the number in a daily recitation prescription. Both work as positive controls for a proposed numerical reading. <a href="https://www.datocms-assets.com/74307/1741865146-inba_v062-full-doc.pdf#page=256">VII.10, INBA 62, printed pp. 252–253</a> · <a href="https://www.datocms-assets.com/74307/1741865146-inba_v062-full-doc.pdf#page=300">VIII.14, printed p. 296</a></p>
+<h2>VII.10 and the name Mustagháth</h2>
+<p>The Persian directs the reader to cast out the number of <strong>اللّهم</strong> one unit at a time. The number of the bare name falls short by <strong>احد</strong>. With alif and lám included, the number exceeds the multiple by <strong>حيّ</strong>. On the following page the Báb says that writing <strong>دوهزار و يك اسم</strong>, “two thousand and one names,” in the talisman suffices. Page 252 includes the wording <strong>و اگر با الف و لام حساب كنى اسم مستغاث را عدد اسم حيّ زائد ميايد</strong>. The arithmetic works on the written letters, with shadda left unexpanded. <a href="https://www.datocms-assets.com/74307/1741865146-inba_v062-full-doc.pdf#page=256">Persian comparison, p. 252</a> · <a href="https://www.datocms-assets.com/74307/1741865146-inba_v062-full-doc.pdf#page=257">Explicit count, p. 253</a></p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Spelling</th>
+<th align="right">Value</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>اللهم</td>
+<td align="right">106</td>
+<td>Number repeatedly subtracted</td>
+</tr>
+<tr>
+<td>احد</td>
+<td align="right">13</td>
+<td>Deficit from the next multiple</td>
+</tr>
+<tr>
+<td>حي</td>
+<td align="right">18</td>
+<td>Excess with the article added</td>
+</tr>
+<tr>
+<td>ال</td>
+<td align="right">31</td>
+<td>Value added by the article</td>
+</tr>
+<tr>
+<td>مستغاث</td>
+<td align="right">2001</td>
+<td>19 × 106 − 13</td>
+</tr>
+<tr>
+<td>المستغاث</td>
+<td align="right">2032</td>
+<td>19 × 106 + 18</td>
+</tr>
+</tbody></table></div>
+<p>The deficit and excess describe the same possible values, since 13 + 18 equals 31. Without the written-out count, the arithmetic identifies numbers congruent to 93 modulo 106. The separate word <strong>غياث</strong>, another timing term in the <em>Bayán</em>, has value 1511 and fails the arithmetic check. The 720 permutations of the six letters of <strong>مستغاث</strong> all pass. Their shared value cannot establish their order.</p>
+<p>The text calls the target an <strong>اسم</strong> (“name”). To test what that context adds, we masked the name in the comparison and withheld pages 252, 253 and 296 when forming the candidate list. There are 65 distinct spellings immediately following standalone <strong>اسم</strong> elsewhere in the same transcription under the specified normalization. One meets either arithmetic clause, <strong>مستغاث</strong>, and the revealed name and the written-out count both agree. Across all 6,365 eligible spellings in those pages, without the grammatical restriction, 40 satisfy the arithmetic. The literal count of 2001 or the highest value in the residue class each independently select <strong>مستغاث</strong> in this corpus. Requiring the bare name to be above every candidate, regardless of residue, fails because the corpus includes <strong>المستغاث</strong> with its article. These outcomes describe this witness and its candidate vocabulary.</p>
+<h2>VIII.14 and the letter dhál</h2>
+<p>In VIII.14, the opening Arabic prescription and the Persian explanation each state a number of verses to recite or, if the reader is unable, a number of repetitions of the prescribed invocation. The explanation names <strong>ذال</strong>, the letter dhál. A reader who takes that as a letter reference predicts <strong>ذ = 700</strong>. Adding the letters in its written-out name would instead give <strong>ذال = 731</strong>. The masked check recovered all four written counts, twice <strong>سبعماة</strong> in Arabic and twice <strong>هفتصد</strong> in Persian. These are four expressions of one prescription. <a href="https://www.datocms-assets.com/74307/1741865146-inba_v062-full-doc.pdf#page=300">Arabic and Persian text, printed p. 296</a></p>
+<h2>Reproduce the masked checks</h2>
+<p>The passages were known during selection. The procedure and candidate set were fixed before the scorer exposed the masked answers. The arithmetic can be checked independently of the written-out totals, and the wording provides a way to choose a candidate class or letter referent before doing the arithmetic. Both tests concern explicit prescriptions. <a href="../protocol/">Procedure</a> · <a href="../predictions.json">Frozen predictions</a> · <a href="../score.json">Unmasked score</a> · <a href="../context.json">Full vocabulary comparison</a> · <a href="../check.py">Code</a></p>
+<p>Save the <a href="https://www.datocms-assets.com/74307/1662999340-inba_typed-bwc-062.doc">Afnan Library Word transcription</a> as <code>INBA062.doc</code>. From the site directory on macOS, run the following. The first Python invocation creates the prediction file and prints its SHA-256. The second verifies that file against the fixed procedure and scores it against the withheld pages.</p>
+<pre><code class="language-sh">textutil -convert txt -stdout INBA062.doc &gt; INBA062.txt
+python3 research/value-pointers/check.py INBA062.txt predictions.json
+python3 research/value-pointers/check.py INBA062.txt predictions.json --score
+python3 research/value-pointers/check.py INBA062.txt predictions.json --compare-context
+</code></pre>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

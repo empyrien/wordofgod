@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can the first word put four scrambled values back in order?</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Can the first word put four scrambled values back in order?</h1>
+<p><strong>Yes, if the numbers are genuine and the source words occur together in the book being searched.</strong> An answer custodian took four consecutive words from each of 19 passages in Bahá’u’lláh’s prayers, converted each word to its abjad value, and sorted the four numbers. A separate decoder saw only the 19 lists of numbers. It recovered 15 complete passages in the correct order from the full volume. For the four remaining passages, supplying the correct first word selected the right sequence every time. <a href="https://github.com/empyrien/wordofgod/commit/90a15c1">Public challenges and sealed-answer commitment</a> · <a href="https://github.com/empyrien/wordofgod/commit/e7e0a959273246bb2b1c4181c64f0a07b29299ce">Guesses published before unsealing</a></p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Text available to the decoder</th>
+<th align="right">Correct first word from numbers alone</th>
+<th align="right">Correct four words in order</th>
+<th align="right">Correct four words when given the first</th>
+<th align="right">No matching sequence anywhere</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Full INBA 49 prayer volume</td>
+<td align="right">15/19</td>
+<td align="right">15/19</td>
+<td align="right">19/19</td>
+<td align="right">0/19</td>
+</tr>
+<tr>
+<td>Same volume with the 19 source pages withheld</td>
+<td align="right">2/19</td>
+<td align="right">2/19</td>
+<td align="right">2/19</td>
+<td align="right">17/19</td>
+</tr>
+<tr>
+<td>875 <em>Additional Tablets</em> in the original languages</td>
+<td align="right">2/19</td>
+<td align="right">2/19</td>
+<td align="right">4/19</td>
+<td align="right">15/19</td>
+</tr>
+</tbody></table></div>
+<p>When more than one answer fit, the decoder abstained. It made zero incorrect first-word or complete-sequence predictions in these 19 trials. Removing the source pages changed the result from 15 correct sequences to two. Searching a different compilation gave two correct sequences without a starting word and four with one. These are results for this small sample and these exact spellings. They show how corpus coverage limits recovery. They cannot estimate the proportion of all Bahá’í writings available or the prevalence of hidden messages. <a href="../predictions.json">Every prediction, alternative and location</a> · <a href="../answers.json">Unsealed answers</a> · <a href="../results.json">Scores</a></p>
+<h2>One ambiguity visible in the manuscript</h2>
+<p>On manuscript p. 175, a succession of parallel clauses includes <strong>ما أعلى سلطنتك</strong>, approximately “how exalted is Thy sovereignty.” The benchmark&#39;s four-word window includes the following <strong>و</strong> (“and”). Its sorted numbers are <strong>6, 41, 111, 569</strong>. The four possible readings below all occur in the same passage. The same ambiguity occurs in the Reference Library edition. <a href="https://www.datocms-assets.com/74307/1659043036-inba_v049.pdf#page=177">INBA 49, p. 175, PDF p. 177</a> · <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/138668525/1#218644705">Additional Tablets, entry 433</a></p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>First word</th>
+<th>Four words actually found, in normalized spelling</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>و</td>
+<td>و ما اعلي سلطنتك</td>
+</tr>
+<tr>
+<td>ما</td>
+<td>ما اعلي سلطنتك و</td>
+</tr>
+<tr>
+<td>اعلي</td>
+<td>اعلي سلطنتك و ما</td>
+</tr>
+<tr>
+<td>سلطنتك</td>
+<td>سلطنتك و ما اعلي</td>
+</tr>
+</tbody></table></div>
+<p>The repetition makes the boundary ambiguous even when the right page is in hand. If an independent clue gives <strong>ما</strong>, one reading survives. In this benchmark we supplied that word <em>after</em> scoring the blind predictions. In a proposed decipherment the clue would have to come from the Writings or another independently established rule. The source selection used a fixed page offset, so some four-word windows, including this one, cut across a clause. The experiment measures exact word recovery. New guidance would require connected language with boundaries that the method predicts.</p>
+<p>The most valuable contribution would be a passage where the Báb gives a number <strong>and</strong> identifies where the reader should go, or which kind of word belongs there. His reference to a verse by its first and last words and His arithmetic specification of a name give two examples to compare. An original-language excerpt and manuscript page would let another reader fix a prediction before opening the proposed destination. <a href="../../bayan-boundaries/README/">Two verses with the same endpoints</a> · <a href="../../value-pointers/README/">A number restricted to names</a> · <a href="https://www.empyrien.com/wordofgod/contribute/">Contribute a source</a></p>
+<h2>What the test assumes</h2>
+<p>We also calculated the harder case you could face if each of the four words came from a different part of a book. Take every distinct written word with the right value and permit any order and repetition. Across the 19 queries, the median number of possible sequences in INBA 49 was <strong>200,640</strong>. Giving the exact first word still left a median of <strong>4,704</strong>. In the much larger <em>Additional Tablets</em> vocabulary the corresponding medians were <strong>40,656,000</strong> and <strong>271,440</strong>. Even after supplying the initial letter of each remaining word in its correct position, the median was 12 in INBA 49 and 136 in <em>Additional Tablets</em>. These are counts of spelling combinations before grammar or meaning is considered. They describe the search space, not the number of meaningful sentences. <a href="../dispersed.json">Counts and examples</a> · <a href="../dispersed.py">Counting method and exhaustive check</a></p>
+<p>The selection used words 20–23 on every fifth page from pp. 140–230. The decoder searched every four-word window by its sorted numerical values, without using a challenge&#39;s page or offset to choose an answer. It permits the four words to occur in any order, but requires that they occur together somewhere in the reference text. Four values dispersed across unrelated tablets allow many more possible readings. The results do not resolve that harder case. Search and answer generation used the same transcription in the full-volume condition. Even in a different compilation, a repeated prayer passage or liturgical expression can supply the same answer.</p>
+<p>Nineteen decoys combined the four numerical ranks from different challenges. None matched in the full or shortened volume. One matched two distinct expressions in <em>Additional Tablets</em>, which gave different first words. The decoder abstained. This illustrates why all alternatives matter even with four exact values. The project had previously used INBA 49 through p. 127, and had used <em>Additional Tablets</em> for other tests. The 19 answers and all guesses were separately sealed and published. <a href="../protocol/">Selection and scoring protocol</a> · <a href="../challenges.json">Numerical challenges</a></p>
+<h2>Reproduce</h2>
+<p>Get the <a href="https://www.datocms-assets.com/74307/1662988866-inba_typed-bwc-049.doc">Afnan Library INBA 49 Word transcription</a> and <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/additional-tablets-bahaullah.xhtml">original-language Additional Tablets XHTML</a>. On macOS, convert the Word file to UTF-8 with <code>textutil -convert txt -stdout</code>. Use a new output directory. The scorer checks the original public answer and prediction hashes.</p>
+<pre><code class="language-sh">python3 research/word-bags/make_challenge.py vol49.txt --challenge challenges.json --truth answers.json
+python3 research/word-bags/predict.py challenges.json vol49.txt additional-tablets-bahaullah.xhtml &gt; predictions.json
+python3 research/word-bags/check_answers.py answers.json predictions.json
+</code></pre>
+<p><a href="../make_challenge.py">Challenge generator</a> · <a href="../predict.py">Decoder</a> · <a href="../check_answers.py">Answer checker</a></p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

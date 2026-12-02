@@ -133,7 +133,7 @@ def main():
     paths = [a.edition_html, a.inba36_txt, a.additional_xhtml]
     print(json.dumps(dict(sha256=[sha256(p.read_bytes()).hexdigest() for p in paths],
                           expected=OPENING, expected_values=list(map(value, OPENING)),
-                          commentary_A=locate(combined, BAYAN), second_witness_A=locate(other, BAYAN),
+                          commentary_A=locate(combined, BAYAN), inba36_defective_export_A=locate(other, BAYAN),
                           quranic_key_A=locate(combined, QURAN), planted_A=locate(control, BAYAN),
                           commentary_B=signature(ps), additional_B=signature(tablets(a.additional_xhtml))),
                      ensure_ascii=False, indent=2))

@@ -43,6 +43,15 @@ changed-words/README.md changed-words/protocol.md changed-words/pointers.py chan
 sequence-echo/README.md sequence-echo/analyze.py sequence-echo/invocations.json sequence-echo/results.json
 sequence-echo/official.py sequence-echo/official-results.json
 sequence-echo/other_tablets.py sequence-echo/transfer-protocol.md sequence-echo/transfer-results.json
+value-pointers/README.md value-pointers/protocol.md value-pointers/check.py value-pointers/predictions.json value-pointers/score.json value-pointers/context.json
+opening-pointers/README.md opening-pointers/protocol.md opening-pointers/score.py opening-pointers/results.json
+bayan-reply/README.md bayan-reply/protocol.md bayan-reply/scan.py bayan-reply/results.json bayan-reply/names.py bayan-reply/names.json
+bayan-boundaries/README.md bayan-boundaries/score.py bayan-boundaries/passages.json bayan-boundaries/results.json
+book-pointers/README.md book-pointers/protocol.md book-pointers/score.py book-pointers/results.json
+word-bags/README.md word-bags/protocol.md word-bags/make_challenge.py word-bags/challenges.json
+word-bags/predict.py word-bags/predictions.json word-bags/check_answers.py word-bags/answers.json word-bags/results.json word-bags/dispersed.py word-bags/dispersed.json
+five-attributes/README.md five-attributes/score.py five-attributes/results.json
+attribute-pointers/README.md attribute-pointers/protocol.md attribute-pointers/score.py attribute-pointers/results.json attribute-pointers/inba61-page72.txt
 healing-key/README.md healing-key/prediction.md healing-key/score.py healing-key/results.json
 ya-source/README.md ya-source/search.py ya-source/coverage.csv ya-source/near_spellings.py ya-source/near-spelling-readings.csv
 paired/README.md paired/hidden_words.py paired/metrics.csv paired/results.json
@@ -56,6 +65,22 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "bayan-reply/names.json": ("Jawád and Wahháb, their destinations, and words that follow them", "bayan-reply/README.md"),
+    "book-pointers/results.json": ("Absolute word addresses and a known four-word abjad signature", "book-pointers/README.md"),
+    "word-bags/challenges.json": ("Nineteen blinded queries with four unordered abjad values each", "word-bags/README.md"),
+    "word-bags/predictions.json": ("All guesses and competing readings published before the answers were opened", "word-bags/README.md"),
+    "word-bags/answers.json": ("Unsealed readings and manuscript positions for the blinded queries", "word-bags/README.md"),
+    "word-bags/results.json": ("Exact recovery with and without the source pages or the first word", "word-bags/README.md"),
+    "word-bags/dispersed.json": ("Number of possible readings if words can come from anywhere in the corpus", "word-bags/README.md"),
+    "five-attributes/results.json": ("Order of five divine attributes in the Bayán, Healing Prayer and earlier litanies", "five-attributes/README.md"),
+    "attribute-pointers/results.json": ("Transfer of the five attributes to a fresh book and search for their combined values", "attribute-pointers/README.md"),
+    "value-pointers/predictions.json": ("Fixed predictions for the Báb’s name and letter prescriptions", "value-pointers/README.md"),
+    "value-pointers/score.json": ("Masked checks of Mustagháth and the number of recitations", "value-pointers/README.md"),
+    "value-pointers/context.json": ("Candidate names and residue controls for Mustagháth", "value-pointers/README.md"),
+    "opening-pointers/results.json": ("Opening-address predictions, passage locators and shuffled comparison", "opening-pointers/README.md"),
+    "bayan-reply/results.json": ("Exact phrase and opening checks in the Kitáb-i-Badíʿ and controls", "bayan-reply/README.md"),
+    "bayan-boundaries/passages.json": ("Three short bounded verses and the recorded manuscript corrections", "bayan-boundaries/README.md"),
+    "bayan-boundaries/results.json": ("Word alignments between the Arabic and Persian Bayáns", "bayan-boundaries/README.md"),
     "healing-key/results.json": ("The prayer’s three middle forms and the two predictions recorded in advance", "healing-key/README.md"),
     "ya-source/coverage.csv": ("Thirteen Arabic and Persian inputs searched for the Báb’s letter instructions", "ya-source/README.md"),
     "ya-source/near-spelling-readings.csv": ("Nine nearby alif and yāʾ spellings checked in context", "ya-source/README.md"),

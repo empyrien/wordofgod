@@ -1,0 +1,693 @@
+{
+  "answer_sha256": "9cd2f120c70b3a0d40c54f45c8e8b0de1e5141778122bc3d7dd7c66bd7ef6177",
+  "prediction_sha256": "8d7c53c1ec34a0ea2ed84aa4d139ed0a48d0a776d5cb7ae4700b4caae9bba3fb",
+  "total": 19,
+  "decoys_overlapping_real": 0,
+  "results": {
+    "full": {
+      "ordered": {
+        "correct": 15,
+        "wrong": 0,
+        "abstain": 4
+      },
+      "first": {
+        "correct": 15,
+        "wrong": 0,
+        "abstain": 4
+      },
+      "ordered_given_first": {
+        "correct": 19,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "has_truth": 19,
+      "has_candidates": 19,
+      "decoys": {
+        "total": 19,
+        "has_candidates": 0,
+        "first_calls": 0,
+        "ordered_calls": 0
+      },
+      "rows": [
+        {
+          "id": 1,
+          "ordered": "correct",
+          "first": "correct",
+          "ordered_given_first": "correct",
+          "candidates": 1,
+          "candidates_given_first": 1,
+          "truth_available": true
+        },
+        {
+          "id": 2,
+          "ordered": "correct",
+          "first": "correct",
+          "ordered_given_first": "correct",
+          "candidates": 1,
+          "candidates_given_first": 1,
+          "truth_available": true
+        },
+        {
+          "id": 3,
+          "ordered": "correct",
+          "first": "correct",
+          "ordered_given_first": "correct",
+          "candidates": 1,
+          "candidates_given_first": 1,
+          "truth_available": true
+        },
+        {
+          "id": 4,
+          "ordered": "correct",
+          "first": "correct",
+          "ordered_given_first": "correct",
+          "candidates": 1,
+          "candidates_given_first": 1,
+          "truth_available": true
+        },
+        {
+          "id": 5,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "correct",
+          "candidates": 3,
+          "candidates_given_first": 1,
+          "truth_available": true
+        },
+        {
+          "id": 6,
+          "ordered": "correct",
+          "first": "correct",
+          "ordered_given_first": "correct",
+          "candidates": 1,
+          "candidates_given_first": 1,
+          "truth_available": true
+        },
+        {
+          "id": 7,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "correct",
+          "candidates": 2,
+          "candidates_given_first": 1,
+          "truth_available": true
+        },
+        {
+          "id": 8,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "correct",
+          "candidates": 4,
+          "candidates_given_first": 1,
+          "truth_available": true
+        },
+        {
+          "id": 9,
+          "ordered": "correct",
+          "first": "correct",
+          "ordered_given_first": "correct",
+          "candidates": 1,
+          "candidates_given_first": 1,
+          "truth_available": true
+        },
+        {
+          "id": 10,
+          "ordered": "correct",
+          "first": "correct",
+          "ordered_given_first": "correct",
+          "candidates": 1,
+          "candidates_given_first": 1,
+          "truth_available": true
+        },
+        {
+          "id": 11,
+          "ordered": "correct",
+          "first": "correct",
+          "ordered_given_first": "correct",
+          "candidates": 1,
+          "candidates_given_first": 1,
+          "truth_available": true
+        },
+        {
+          "id": 12,
+          "ordered": "correct",
+          "first": "correct",
+          "ordered_given_first": "correct",
+          "candidates": 1,
+          "candidates_given_first": 1,
+          "truth_available": true
+        },
+        {
+          "id": 13,
+          "ordered": "correct",
+          "first": "correct",
+          "ordered_given_first": "correct",
+          "candidates": 1,
+          "candidates_given_first": 1,
+          "truth_available": true
+        },
+        {
+          "id": 14,
+          "ordered": "correct",
+          "first": "correct",
+          "ordered_given_first": "correct",
+          "candidates": 1,
+          "candidates_given_first": 1,
+          "truth_available": true
+        },
+        {
+          "id": 15,
+          "ordered": "correct",
+          "first": "correct",
+          "ordered_given_first": "correct",
+          "candidates": 1,
+          "candidates_given_first": 1,
+          "truth_available": true
+        },
+        {
+          "id": 16,
+          "ordered": "correct",
+          "first": "correct",
+          "ordered_given_first": "correct",
+          "candidates": 1,
+          "candidates_given_first": 1,
+          "truth_available": true
+        },
+        {
+          "id": 17,
+          "ordered": "correct",
+          "first": "correct",
+          "ordered_given_first": "correct",
+          "candidates": 1,
+          "candidates_given_first": 1,
+          "truth_available": true
+        },
+        {
+          "id": 18,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "correct",
+          "candidates": 2,
+          "candidates_given_first": 1,
+          "truth_available": true
+        },
+        {
+          "id": 19,
+          "ordered": "correct",
+          "first": "correct",
+          "ordered_given_first": "correct",
+          "candidates": 1,
+          "candidates_given_first": 1,
+          "truth_available": true
+        }
+      ]
+    },
+    "withheld": {
+      "ordered": {
+        "correct": 2,
+        "wrong": 0,
+        "abstain": 17
+      },
+      "first": {
+        "correct": 2,
+        "wrong": 0,
+        "abstain": 17
+      },
+      "ordered_given_first": {
+        "correct": 2,
+        "wrong": 0,
+        "abstain": 17
+      },
+      "has_truth": 2,
+      "has_candidates": 2,
+      "decoys": {
+        "total": 19,
+        "has_candidates": 0,
+        "first_calls": 0,
+        "ordered_calls": 0
+      },
+      "rows": [
+        {
+          "id": 1,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 2,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 3,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 4,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 5,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 6,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 7,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 8,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 9,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 10,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 11,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 12,
+          "ordered": "correct",
+          "first": "correct",
+          "ordered_given_first": "correct",
+          "candidates": 1,
+          "candidates_given_first": 1,
+          "truth_available": true
+        },
+        {
+          "id": 13,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 14,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 15,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 16,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 17,
+          "ordered": "correct",
+          "first": "correct",
+          "ordered_given_first": "correct",
+          "candidates": 1,
+          "candidates_given_first": 1,
+          "truth_available": true
+        },
+        {
+          "id": 18,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 19,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        }
+      ]
+    },
+    "additional": {
+      "ordered": {
+        "correct": 2,
+        "wrong": 0,
+        "abstain": 17
+      },
+      "first": {
+        "correct": 2,
+        "wrong": 0,
+        "abstain": 17
+      },
+      "ordered_given_first": {
+        "correct": 4,
+        "wrong": 0,
+        "abstain": 15
+      },
+      "has_truth": 4,
+      "has_candidates": 4,
+      "decoys": {
+        "total": 19,
+        "has_candidates": 1,
+        "first_calls": 0,
+        "ordered_calls": 0
+      },
+      "rows": [
+        {
+          "id": 1,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 2,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 3,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 4,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 5,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 6,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "correct",
+          "candidates": 4,
+          "candidates_given_first": 1,
+          "truth_available": true
+        },
+        {
+          "id": 7,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 8,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "correct",
+          "candidates": 4,
+          "candidates_given_first": 1,
+          "truth_available": true
+        },
+        {
+          "id": 9,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 10,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 11,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 12,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 13,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 14,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 15,
+          "ordered": "correct",
+          "first": "correct",
+          "ordered_given_first": "correct",
+          "candidates": 1,
+          "candidates_given_first": 1,
+          "truth_available": true
+        },
+        {
+          "id": 16,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 17,
+          "ordered": "correct",
+          "first": "correct",
+          "ordered_given_first": "correct",
+          "candidates": 1,
+          "candidates_given_first": 1,
+          "truth_available": true
+        },
+        {
+          "id": 18,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        },
+        {
+          "id": 19,
+          "ordered": "abstain",
+          "first": "abstain",
+          "ordered_given_first": "abstain",
+          "candidates": 0,
+          "candidates_given_first": 0,
+          "truth_available": false
+        }
+      ]
+    }
+  },
+  "examples": {
+    "ambiguous_rotations": {
+      "source_answer": {
+        "id": 8,
+        "page": 175,
+        "offset": 20,
+        "words": [
+          "ما",
+          "اعلي",
+          "سلطنتك",
+          "و"
+        ]
+      },
+      "full": {
+        "id": 8,
+        "values": [
+          6,
+          41,
+          111,
+          569
+        ],
+        "first": null,
+        "ordered": null,
+        "alternatives": {
+          "اعلي سلطنتك و ما": [
+            "175:21"
+          ],
+          "سلطنتك و ما اعلي": [
+            "175:22"
+          ],
+          "ما اعلي سلطنتك و": [
+            "175:20"
+          ],
+          "و ما اعلي سلطنتك": [
+            "175:19"
+          ]
+        }
+      },
+      "additional": {
+        "id": 8,
+        "values": [
+          6,
+          41,
+          111,
+          569
+        ],
+        "first": null,
+        "ordered": null,
+        "alternatives": {
+          "اعلي سلطنتك و ما": [
+            "433/218644705:121"
+          ],
+          "سلطنتك و ما اعلي": [
+            "433/218644705:122"
+          ],
+          "ما اعلي سلطنتك و": [
+            "433/218644705:120"
+          ],
+          "و ما اعلي سلطنتك": [
+            "433/218644705:119"
+          ]
+        }
+      },
+      "facsimile": "https://www.datocms-assets.com/74307/1659043036-inba_v049.pdf#page=177"
+    },
+    "additional_source": "https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/date-added",
+    "matching_additional_decoys": [
+      {
+        "id": 7,
+        "values": [
+          6,
+          41,
+          110,
+          222
+        ],
+        "first": null,
+        "ordered": null,
+        "alternatives": {
+          "ربك و ما اطلع": [
+            "256/107563139:46",
+            "513/486241149:92"
+          ],
+          "و ربك علي ما": [
+            "459/803760917:271",
+            "540/171707912:192",
+            "598/992743393:114"
+          ]
+        }
+      }
+    ]
+  }
+}

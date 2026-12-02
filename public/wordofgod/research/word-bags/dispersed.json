@@ -1,0 +1,1389 @@
+{
+  "input_sha256": {
+    "challenges": "79d5c200ec9a3048423166f55a2fee3ba2738b858369ae922bb4e2ce3dccd8c1",
+    "answers": "9cd2f120c70b3a0d40c54f45c8e8b0de1e5141778122bc3d7dd7c66bd7ef6177",
+    "volume": "da3cf6ed09568b121896f1beea530f6324a5d02ec180054a60e7b7caed200192",
+    "additional": "50ece4fe0e82dbf2d02984384b5d60f4ed1b87b4935df9c338f1360c3d64ec2c"
+  },
+  "example_id": 8,
+  "results": {
+    "inba49": {
+      "vocabulary": 7397,
+      "vocabulary_with_values": 7394,
+      "first_word_present": 19,
+      "correct_tuple_possible": 19,
+      "summary": {
+        "ordered_tuples": {
+          "minimum": 4032,
+          "median": 200640,
+          "maximum": 1894464
+        },
+        "ordered_given_first": {
+          "minimum": 336,
+          "median": 4704,
+          "maximum": 21528
+        },
+        "ordered_given_first_and_remaining_initials": {
+          "minimum": 1,
+          "median": 12,
+          "maximum": 108
+        }
+      },
+      "rows": [
+        {
+          "id": 1,
+          "bag": [
+            11,
+            32,
+            100,
+            533
+          ],
+          "vocabulary_per_value": {
+            "11": 8,
+            "32": 10,
+            "100": 17,
+            "533": 4
+          },
+          "ordered_tuples": 130560,
+          "other_ordered_tuples": 130559,
+          "first_word_present": true,
+          "ordered_given_first": 4080,
+          "other_ordered_given_first": 4079,
+          "ordered_given_first_and_remaining_initials": 12,
+          "other_ordered_given_first_and_remaining_initials": 11,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "يا",
+            "حبيبي",
+            "اقبلت",
+            "مني"
+          ],
+          "correct_ordered_values": [
+            11,
+            32,
+            533,
+            100
+          ]
+        },
+        {
+          "id": 2,
+          "bag": [
+            6,
+            314,
+            668,
+            1046
+          ],
+          "vocabulary_per_value": {
+            "6": 4,
+            "314": 11,
+            "668": 4,
+            "1046": 4
+          },
+          "ordered_tuples": 16896,
+          "other_ordered_tuples": 16895,
+          "first_word_present": true,
+          "ordered_given_first": 384,
+          "other_ordered_given_first": 383,
+          "ordered_given_first_and_remaining_initials": 3,
+          "other_ordered_given_first_and_remaining_initials": 2,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "معارج",
+            "العظمة",
+            "و",
+            "ليتحرك"
+          ],
+          "correct_ordered_values": [
+            314,
+            1046,
+            6,
+            668
+          ]
+        },
+        {
+          "id": 3,
+          "bag": [
+            6,
+            61,
+            100,
+            1032
+          ],
+          "vocabulary_per_value": {
+            "6": 4,
+            "61": 7,
+            "100": 17,
+            "1032": 5
+          },
+          "ordered_tuples": 57120,
+          "other_ordered_tuples": 57119,
+          "first_word_present": true,
+          "ordered_given_first": 2856,
+          "other_ordered_given_first": 2855,
+          "ordered_given_first_and_remaining_initials": 8,
+          "other_ordered_given_first_and_remaining_initials": 7,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "الارض",
+            "و",
+            "لكن",
+            "اني"
+          ],
+          "correct_ordered_values": [
+            1032,
+            6,
+            100,
+            61
+          ]
+        },
+        {
+          "id": 4,
+          "bag": [
+            50,
+            90,
+            421,
+            1031
+          ],
+          "vocabulary_per_value": {
+            "50": 12,
+            "90": 22,
+            "421": 13,
+            "1031": 4
+          },
+          "ordered_tuples": 329472,
+          "other_ordered_tuples": 329471,
+          "first_word_present": true,
+          "ordered_given_first": 20592,
+          "other_ordered_given_first": 20591,
+          "ordered_given_first_and_remaining_initials": 4,
+          "other_ordered_given_first_and_remaining_initials": 3,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "رضائك",
+            "توجهوا",
+            "من",
+            "كل"
+          ],
+          "correct_ordered_values": [
+            1031,
+            421,
+            90,
+            50
+          ]
+        },
+        {
+          "id": 5,
+          "bag": [
+            6,
+            31,
+            90,
+            96
+          ],
+          "vocabulary_per_value": {
+            "6": 4,
+            "31": 5,
+            "90": 22,
+            "96": 19
+          },
+          "ordered_tuples": 200640,
+          "other_ordered_tuples": 200639,
+          "first_word_present": true,
+          "ordered_given_first": 2640,
+          "other_ordered_given_first": 2639,
+          "ordered_given_first_and_remaining_initials": 1,
+          "other_ordered_given_first_and_remaining_initials": 0,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "الدنيا",
+            "و",
+            "لا",
+            "في"
+          ],
+          "correct_ordered_values": [
+            96,
+            6,
+            31,
+            90
+          ]
+        },
+        {
+          "id": 6,
+          "bag": [
+            6,
+            6,
+            826,
+            910
+          ],
+          "vocabulary_per_value": {
+            "6": 4,
+            "826": 3,
+            "910": 7
+          },
+          "ordered_tuples": 4032,
+          "other_ordered_tuples": 4031,
+          "first_word_present": true,
+          "ordered_given_first": 336,
+          "other_ordered_given_first": 335,
+          "ordered_given_first_and_remaining_initials": 1,
+          "other_ordered_given_first_and_remaining_initials": 0,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "ضجيجي",
+            "و",
+            "صريخي",
+            "و"
+          ],
+          "correct_ordered_values": [
+            826,
+            6,
+            910,
+            6
+          ]
+        },
+        {
+          "id": 7,
+          "bag": [
+            6,
+            340,
+            443,
+            570
+          ],
+          "vocabulary_per_value": {
+            "6": 4,
+            "340": 12,
+            "443": 9,
+            "570": 15
+          },
+          "ordered_tuples": 155520,
+          "other_ordered_tuples": 155519,
+          "first_word_present": true,
+          "ordered_given_first": 3240,
+          "other_ordered_given_first": 3239,
+          "ordered_given_first_and_remaining_initials": 12,
+          "other_ordered_given_first_and_remaining_initials": 11,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "مقر",
+            "عرش",
+            "احديتك",
+            "و"
+          ],
+          "correct_ordered_values": [
+            340,
+            570,
+            443,
+            6
+          ]
+        },
+        {
+          "id": 8,
+          "bag": [
+            6,
+            41,
+            111,
+            569
+          ],
+          "vocabulary_per_value": {
+            "6": 4,
+            "41": 10,
+            "111": 28,
+            "569": 7
+          },
+          "ordered_tuples": 188160,
+          "other_ordered_tuples": 188159,
+          "first_word_present": true,
+          "ordered_given_first": 4704,
+          "other_ordered_given_first": 4703,
+          "ordered_given_first_and_remaining_initials": 24,
+          "other_ordered_given_first_and_remaining_initials": 23,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "ما",
+            "اعلي",
+            "سلطنتك",
+            "و"
+          ],
+          "correct_ordered_values": [
+            41,
+            111,
+            569,
+            6
+          ]
+        },
+        {
+          "id": 9,
+          "bag": [
+            6,
+            88,
+            110,
+            246
+          ],
+          "vocabulary_per_value": {
+            "6": 4,
+            "88": 15,
+            "110": 29,
+            "246": 10
+          },
+          "ordered_tuples": 417600,
+          "other_ordered_tuples": 417599,
+          "first_word_present": true,
+          "ordered_given_first": 3600,
+          "other_ordered_given_first": 3599,
+          "ordered_given_first_and_remaining_initials": 7,
+          "other_ordered_given_first_and_remaining_initials": 6,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "علي",
+            "امره",
+            "و",
+            "مواليا"
+          ],
+          "correct_ordered_values": [
+            110,
+            246,
+            6,
+            88
+          ]
+        },
+        {
+          "id": 10,
+          "bag": [
+            46,
+            91,
+            155,
+            222
+          ],
+          "vocabulary_per_value": {
+            "46": 17,
+            "91": 20,
+            "155": 13,
+            "222": 11
+          },
+          "ordered_tuples": 1166880,
+          "other_ordered_tuples": 1166879,
+          "first_word_present": true,
+          "ordered_given_first": 14586,
+          "other_ordered_given_first": 14585,
+          "ordered_given_first_and_remaining_initials": 7,
+          "other_ordered_given_first_and_remaining_initials": 6,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "فيا",
+            "الهي",
+            "كبر",
+            "عليهم"
+          ],
+          "correct_ordered_values": [
+            91,
+            46,
+            222,
+            155
+          ]
+        },
+        {
+          "id": 11,
+          "bag": [
+            86,
+            90,
+            632,
+            820
+          ],
+          "vocabulary_per_value": {
+            "86": 24,
+            "90": 22,
+            "632": 6,
+            "820": 4
+          },
+          "ordered_tuples": 304128,
+          "other_ordered_tuples": 304127,
+          "first_word_present": true,
+          "ordered_given_first": 19008,
+          "other_ordered_given_first": 19007,
+          "ordered_given_first_and_remaining_initials": 15,
+          "other_ordered_given_first_and_remaining_initials": 14,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "لمخلصيك",
+            "من",
+            "بريتك",
+            "ومحبيك"
+          ],
+          "correct_ordered_values": [
+            820,
+            90,
+            632,
+            86
+          ]
+        },
+        {
+          "id": 12,
+          "bag": [
+            7,
+            53,
+            83,
+            130
+          ],
+          "vocabulary_per_value": {
+            "7": 8,
+            "53": 18,
+            "83": 15,
+            "130": 23
+          },
+          "ordered_tuples": 1192320,
+          "other_ordered_tuples": 1192319,
+          "first_word_present": true,
+          "ordered_given_first": 12960,
+          "other_ordered_given_first": 12959,
+          "ordered_given_first_and_remaining_initials": 50,
+          "other_ordered_given_first_and_remaining_initials": 49,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "فلك",
+            "الحمد",
+            "حمدا",
+            "به"
+          ],
+          "correct_ordered_values": [
+            130,
+            83,
+            53,
+            7
+          ]
+        },
+        {
+          "id": 13,
+          "bag": [
+            46,
+            258,
+            339,
+            385
+          ],
+          "vocabulary_per_value": {
+            "46": 17,
+            "258": 11,
+            "339": 5,
+            "385": 4
+          },
+          "ordered_tuples": 89760,
+          "other_ordered_tuples": 89759,
+          "first_word_present": true,
+          "ordered_given_first": 1320,
+          "other_ordered_given_first": 1319,
+          "ordered_given_first_and_remaining_initials": 16,
+          "other_ordered_given_first_and_remaining_initials": 15,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "الهي",
+            "ابصارهم",
+            "لمشاهدة",
+            "انوار"
+          ],
+          "correct_ordered_values": [
+            46,
+            339,
+            385,
+            258
+          ]
+        },
+        {
+          "id": 14,
+          "bag": [
+            6,
+            43,
+            97,
+            480
+          ],
+          "vocabulary_per_value": {
+            "6": 4,
+            "43": 11,
+            "97": 18,
+            "480": 13
+          },
+          "ordered_tuples": 247104,
+          "other_ordered_tuples": 247103,
+          "first_word_present": true,
+          "ordered_given_first": 15444,
+          "other_ordered_given_first": 15443,
+          "ordered_given_first_and_remaining_initials": 4,
+          "other_ordered_given_first_and_remaining_initials": 3,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "و",
+            "دعوت",
+            "عبادك",
+            "بما"
+          ],
+          "correct_ordered_values": [
+            6,
+            480,
+            97,
+            43
+          ]
+        },
+        {
+          "id": 15,
+          "bag": [
+            6,
+            52,
+            121,
+            1091
+          ],
+          "vocabulary_per_value": {
+            "6": 4,
+            "52": 7,
+            "121": 20,
+            "1091": 3
+          },
+          "ordered_tuples": 40320,
+          "other_ordered_tuples": 40319,
+          "first_word_present": true,
+          "ordered_given_first": 504,
+          "other_ordered_given_first": 503,
+          "ordered_given_first_and_remaining_initials": 16,
+          "other_ordered_given_first_and_remaining_initials": 15,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "اسمك",
+            "الغني",
+            "و",
+            "انا"
+          ],
+          "correct_ordered_values": [
+            121,
+            1091,
+            6,
+            52
+          ]
+        },
+        {
+          "id": 16,
+          "bag": [
+            90,
+            141,
+            540,
+            930
+          ],
+          "vocabulary_per_value": {
+            "90": 22,
+            "141": 23,
+            "540": 13,
+            "930": 5
+          },
+          "ordered_tuples": 789360,
+          "other_ordered_tuples": 789359,
+          "first_word_present": true,
+          "ordered_given_first": 8580,
+          "other_ordered_given_first": 8579,
+          "ordered_given_first_and_remaining_initials": 2,
+          "other_ordered_given_first_and_remaining_initials": 1,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "الطافك",
+            "من",
+            "فضلك",
+            "ثم"
+          ],
+          "correct_ordered_values": [
+            141,
+            90,
+            930,
+            540
+          ]
+        },
+        {
+          "id": 17,
+          "bag": [
+            6,
+            120,
+            140,
+            1078
+          ],
+          "vocabulary_per_value": {
+            "6": 4,
+            "120": 22,
+            "140": 19,
+            "1078": 3
+          },
+          "ordered_tuples": 120384,
+          "other_ordered_tuples": 120383,
+          "first_word_present": true,
+          "ordered_given_first": 10032,
+          "other_ordered_given_first": 10031,
+          "ordered_given_first_and_remaining_initials": 20,
+          "other_ordered_given_first_and_remaining_initials": 19,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "اعرضوا",
+            "عنك",
+            "و",
+            "عن"
+          ],
+          "correct_ordered_values": [
+            1078,
+            140,
+            6,
+            120
+          ]
+        },
+        {
+          "id": 18,
+          "bag": [
+            90,
+            149,
+            212,
+            540
+          ],
+          "vocabulary_per_value": {
+            "90": 22,
+            "149": 7,
+            "212": 16,
+            "540": 13
+          },
+          "ordered_tuples": 768768,
+          "other_ordered_tuples": 768767,
+          "first_word_present": true,
+          "ordered_given_first": 12012,
+          "other_ordered_given_first": 12011,
+          "ordered_given_first_and_remaining_initials": 13,
+          "other_ordered_given_first_and_remaining_initials": 12,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "اصفيائك",
+            "ثم",
+            "اجعلهم",
+            "من"
+          ],
+          "correct_ordered_values": [
+            212,
+            540,
+            149,
+            90
+          ]
+        },
+        {
+          "id": 19,
+          "bag": [
+            50,
+            90,
+            101,
+            752
+          ],
+          "vocabulary_per_value": {
+            "50": 12,
+            "90": 22,
+            "101": 23,
+            "752": 13
+          },
+          "ordered_tuples": 1894464,
+          "other_ordered_tuples": 1894463,
+          "first_word_present": true,
+          "ordered_given_first": 21528,
+          "other_ordered_given_first": 21527,
+          "ordered_given_first_and_remaining_initials": 108,
+          "other_ordered_given_first_and_remaining_initials": 107,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "في",
+            "كل",
+            "الاحيان",
+            "اذان"
+          ],
+          "correct_ordered_values": [
+            90,
+            50,
+            101,
+            752
+          ]
+        }
+      ]
+    },
+    "additional": {
+      "vocabulary": 37130,
+      "vocabulary_with_values": 37119,
+      "first_word_present": 18,
+      "correct_tuple_possible": 16,
+      "summary": {
+        "ordered_tuples": {
+          "minimum": 448800,
+          "median": 40656000,
+          "maximum": 362700000
+        },
+        "ordered_given_first": {
+          "minimum": 0,
+          "median": 271440,
+          "maximum": 1395000
+        },
+        "ordered_given_first_and_remaining_initials": {
+          "minimum": 0,
+          "median": 136,
+          "maximum": 2884
+        }
+      },
+      "rows": [
+        {
+          "id": 1,
+          "bag": [
+            11,
+            32,
+            100,
+            533
+          ],
+          "vocabulary_per_value": {
+            "11": 25,
+            "32": 28,
+            "100": 78,
+            "533": 23
+          },
+          "ordered_tuples": 30139200,
+          "other_ordered_tuples": 30139199,
+          "first_word_present": true,
+          "ordered_given_first": 301392,
+          "other_ordered_given_first": 301391,
+          "ordered_given_first_and_remaining_initials": 36,
+          "other_ordered_given_first_and_remaining_initials": 35,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "يا",
+            "حبيبي",
+            "اقبلت",
+            "مني"
+          ],
+          "correct_ordered_values": [
+            11,
+            32,
+            533,
+            100
+          ]
+        },
+        {
+          "id": 2,
+          "bag": [
+            6,
+            314,
+            668,
+            1046
+          ],
+          "vocabulary_per_value": {
+            "6": 10,
+            "314": 52,
+            "668": 14,
+            "1046": 16
+          },
+          "ordered_tuples": 2795520,
+          "other_ordered_tuples": 2795520,
+          "first_word_present": true,
+          "ordered_given_first": 13440,
+          "other_ordered_given_first": 13440,
+          "ordered_given_first_and_remaining_initials": 3,
+          "other_ordered_given_first_and_remaining_initials": 3,
+          "correct_tuple_possible": false,
+          "correct_words": [
+            "معارج",
+            "العظمة",
+            "و",
+            "ليتحرك"
+          ],
+          "correct_ordered_values": [
+            314,
+            1046,
+            6,
+            668
+          ]
+        },
+        {
+          "id": 3,
+          "bag": [
+            6,
+            61,
+            100,
+            1032
+          ],
+          "vocabulary_per_value": {
+            "6": 10,
+            "61": 58,
+            "100": 78,
+            "1032": 17
+          },
+          "ordered_tuples": 18457920,
+          "other_ordered_tuples": 18457919,
+          "first_word_present": true,
+          "ordered_given_first": 271440,
+          "other_ordered_given_first": 271439,
+          "ordered_given_first_and_remaining_initials": 153,
+          "other_ordered_given_first_and_remaining_initials": 152,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "الارض",
+            "و",
+            "لكن",
+            "اني"
+          ],
+          "correct_ordered_values": [
+            1032,
+            6,
+            100,
+            61
+          ]
+        },
+        {
+          "id": 4,
+          "bag": [
+            50,
+            90,
+            421,
+            1031
+          ],
+          "vocabulary_per_value": {
+            "50": 53,
+            "90": 75,
+            "421": 48,
+            "1031": 21
+          },
+          "ordered_tuples": 96163200,
+          "other_ordered_tuples": 96163199,
+          "first_word_present": true,
+          "ordered_given_first": 1144800,
+          "other_ordered_given_first": 1144799,
+          "ordered_given_first_and_remaining_initials": 235,
+          "other_ordered_given_first_and_remaining_initials": 234,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "رضائك",
+            "توجهوا",
+            "من",
+            "كل"
+          ],
+          "correct_ordered_values": [
+            1031,
+            421,
+            90,
+            50
+          ]
+        },
+        {
+          "id": 5,
+          "bag": [
+            6,
+            31,
+            90,
+            96
+          ],
+          "vocabulary_per_value": {
+            "6": 10,
+            "31": 26,
+            "90": 75,
+            "96": 89
+          },
+          "ordered_tuples": 41652000,
+          "other_ordered_tuples": 41651999,
+          "first_word_present": true,
+          "ordered_given_first": 117000,
+          "other_ordered_given_first": 116999,
+          "ordered_given_first_and_remaining_initials": 5,
+          "other_ordered_given_first_and_remaining_initials": 4,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "الدنيا",
+            "و",
+            "لا",
+            "في"
+          ],
+          "correct_ordered_values": [
+            96,
+            6,
+            31,
+            90
+          ]
+        },
+        {
+          "id": 6,
+          "bag": [
+            6,
+            6,
+            826,
+            910
+          ],
+          "vocabulary_per_value": {
+            "6": 10,
+            "826": 17,
+            "910": 22
+          },
+          "ordered_tuples": 448800,
+          "other_ordered_tuples": 448799,
+          "first_word_present": true,
+          "ordered_given_first": 6600,
+          "other_ordered_given_first": 6599,
+          "ordered_given_first_and_remaining_initials": 1,
+          "other_ordered_given_first_and_remaining_initials": 0,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "ضجيجي",
+            "و",
+            "صريخي",
+            "و"
+          ],
+          "correct_ordered_values": [
+            826,
+            6,
+            910,
+            6
+          ]
+        },
+        {
+          "id": 7,
+          "bag": [
+            6,
+            340,
+            443,
+            570
+          ],
+          "vocabulary_per_value": {
+            "6": 10,
+            "340": 45,
+            "443": 28,
+            "570": 52
+          },
+          "ordered_tuples": 15724800,
+          "other_ordered_tuples": 15724799,
+          "first_word_present": true,
+          "ordered_given_first": 87360,
+          "other_ordered_given_first": 87359,
+          "ordered_given_first_and_remaining_initials": 18,
+          "other_ordered_given_first_and_remaining_initials": 17,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "مقر",
+            "عرش",
+            "احديتك",
+            "و"
+          ],
+          "correct_ordered_values": [
+            340,
+            570,
+            443,
+            6
+          ]
+        },
+        {
+          "id": 8,
+          "bag": [
+            6,
+            41,
+            111,
+            569
+          ],
+          "vocabulary_per_value": {
+            "6": 10,
+            "41": 31,
+            "111": 97,
+            "569": 19
+          },
+          "ordered_tuples": 13711920,
+          "other_ordered_tuples": 13711919,
+          "first_word_present": true,
+          "ordered_given_first": 110580,
+          "other_ordered_given_first": 110579,
+          "ordered_given_first_and_remaining_initials": 117,
+          "other_ordered_given_first_and_remaining_initials": 116,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "ما",
+            "اعلي",
+            "سلطنتك",
+            "و"
+          ],
+          "correct_ordered_values": [
+            41,
+            111,
+            569,
+            6
+          ]
+        },
+        {
+          "id": 9,
+          "bag": [
+            6,
+            88,
+            110,
+            246
+          ],
+          "vocabulary_per_value": {
+            "6": 10,
+            "88": 70,
+            "110": 87,
+            "246": 50
+          },
+          "ordered_tuples": 73080000,
+          "other_ordered_tuples": 73080000,
+          "first_word_present": true,
+          "ordered_given_first": 210000,
+          "other_ordered_given_first": 210000,
+          "ordered_given_first_and_remaining_initials": 264,
+          "other_ordered_given_first_and_remaining_initials": 264,
+          "correct_tuple_possible": false,
+          "correct_words": [
+            "علي",
+            "امره",
+            "و",
+            "مواليا"
+          ],
+          "correct_ordered_values": [
+            110,
+            246,
+            6,
+            88
+          ]
+        },
+        {
+          "id": 10,
+          "bag": [
+            46,
+            91,
+            155,
+            222
+          ],
+          "vocabulary_per_value": {
+            "46": 49,
+            "91": 78,
+            "155": 66,
+            "222": 54
+          },
+          "ordered_tuples": 326918592,
+          "other_ordered_tuples": 326918591,
+          "first_word_present": true,
+          "ordered_given_first": 1047816,
+          "other_ordered_given_first": 1047815,
+          "ordered_given_first_and_remaining_initials": 339,
+          "other_ordered_given_first_and_remaining_initials": 338,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "فيا",
+            "الهي",
+            "كبر",
+            "عليهم"
+          ],
+          "correct_ordered_values": [
+            91,
+            46,
+            222,
+            155
+          ]
+        },
+        {
+          "id": 11,
+          "bag": [
+            86,
+            90,
+            632,
+            820
+          ],
+          "vocabulary_per_value": {
+            "86": 84,
+            "90": 75,
+            "632": 28,
+            "820": 28
+          },
+          "ordered_tuples": 118540800,
+          "other_ordered_tuples": 118540800,
+          "first_word_present": false,
+          "ordered_given_first": 0,
+          "other_ordered_given_first": 0,
+          "ordered_given_first_and_remaining_initials": 0,
+          "other_ordered_given_first_and_remaining_initials": 0,
+          "correct_tuple_possible": false,
+          "correct_words": [
+            "لمخلصيك",
+            "من",
+            "بريتك",
+            "ومحبيك"
+          ],
+          "correct_ordered_values": [
+            820,
+            90,
+            632,
+            86
+          ]
+        },
+        {
+          "id": 12,
+          "bag": [
+            7,
+            53,
+            83,
+            130
+          ],
+          "vocabulary_per_value": {
+            "7": 16,
+            "53": 57,
+            "83": 55,
+            "130": 90
+          },
+          "ordered_tuples": 108345600,
+          "other_ordered_tuples": 108345599,
+          "first_word_present": true,
+          "ordered_given_first": 300960,
+          "other_ordered_given_first": 300959,
+          "ordered_given_first_and_remaining_initials": 1080,
+          "other_ordered_given_first_and_remaining_initials": 1079,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "فلك",
+            "الحمد",
+            "حمدا",
+            "به"
+          ],
+          "correct_ordered_values": [
+            130,
+            83,
+            53,
+            7
+          ]
+        },
+        {
+          "id": 13,
+          "bag": [
+            46,
+            258,
+            339,
+            385
+          ],
+          "vocabulary_per_value": {
+            "46": 49,
+            "258": 39,
+            "339": 23,
+            "385": 22
+          },
+          "ordered_tuples": 23207184,
+          "other_ordered_tuples": 23207183,
+          "first_word_present": true,
+          "ordered_given_first": 118404,
+          "other_ordered_given_first": 118403,
+          "ordered_given_first_and_remaining_initials": 252,
+          "other_ordered_given_first_and_remaining_initials": 251,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "الهي",
+            "ابصارهم",
+            "لمشاهدة",
+            "انوار"
+          ],
+          "correct_ordered_values": [
+            46,
+            339,
+            385,
+            258
+          ]
+        },
+        {
+          "id": 14,
+          "bag": [
+            6,
+            43,
+            97,
+            480
+          ],
+          "vocabulary_per_value": {
+            "6": 10,
+            "43": 50,
+            "97": 77,
+            "480": 44
+          },
+          "ordered_tuples": 40656000,
+          "other_ordered_tuples": 40655999,
+          "first_word_present": true,
+          "ordered_given_first": 1016400,
+          "other_ordered_given_first": 1016399,
+          "ordered_given_first_and_remaining_initials": 189,
+          "other_ordered_given_first_and_remaining_initials": 188,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "و",
+            "دعوت",
+            "عبادك",
+            "بما"
+          ],
+          "correct_ordered_values": [
+            6,
+            480,
+            97,
+            43
+          ]
+        },
+        {
+          "id": 15,
+          "bag": [
+            6,
+            52,
+            121,
+            1091
+          ],
+          "vocabulary_per_value": {
+            "6": 10,
+            "52": 50,
+            "121": 86,
+            "1091": 19
+          },
+          "ordered_tuples": 19608000,
+          "other_ordered_tuples": 19607999,
+          "first_word_present": true,
+          "ordered_given_first": 57000,
+          "other_ordered_given_first": 56999,
+          "ordered_given_first_and_remaining_initials": 136,
+          "other_ordered_given_first_and_remaining_initials": 135,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "اسمك",
+            "الغني",
+            "و",
+            "انا"
+          ],
+          "correct_ordered_values": [
+            121,
+            1091,
+            6,
+            52
+          ]
+        },
+        {
+          "id": 16,
+          "bag": [
+            90,
+            141,
+            540,
+            930
+          ],
+          "vocabulary_per_value": {
+            "90": 75,
+            "141": 99,
+            "540": 62,
+            "930": 22
+          },
+          "ordered_tuples": 243064800,
+          "other_ordered_tuples": 243064799,
+          "first_word_present": true,
+          "ordered_given_first": 613800,
+          "other_ordered_given_first": 613799,
+          "ordered_given_first_and_remaining_initials": 20,
+          "other_ordered_given_first_and_remaining_initials": 19,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "الطافك",
+            "من",
+            "فضلك",
+            "ثم"
+          ],
+          "correct_ordered_values": [
+            141,
+            90,
+            930,
+            540
+          ]
+        },
+        {
+          "id": 17,
+          "bag": [
+            6,
+            120,
+            140,
+            1078
+          ],
+          "vocabulary_per_value": {
+            "6": 10,
+            "120": 92,
+            "140": 77,
+            "1078": 7
+          },
+          "ordered_tuples": 11901120,
+          "other_ordered_tuples": 11901119,
+          "first_word_present": true,
+          "ordered_given_first": 425040,
+          "other_ordered_given_first": 425039,
+          "ordered_given_first_and_remaining_initials": 64,
+          "other_ordered_given_first_and_remaining_initials": 63,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "اعرضوا",
+            "عنك",
+            "و",
+            "عن"
+          ],
+          "correct_ordered_values": [
+            1078,
+            140,
+            6,
+            120
+          ]
+        },
+        {
+          "id": 18,
+          "bag": [
+            90,
+            149,
+            212,
+            540
+          ],
+          "vocabulary_per_value": {
+            "90": 75,
+            "149": 50,
+            "212": 65,
+            "540": 62
+          },
+          "ordered_tuples": 362700000,
+          "other_ordered_tuples": 362699999,
+          "first_word_present": true,
+          "ordered_given_first": 1395000,
+          "other_ordered_given_first": 1394999,
+          "ordered_given_first_and_remaining_initials": 180,
+          "other_ordered_given_first_and_remaining_initials": 179,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "اصفيائك",
+            "ثم",
+            "اجعلهم",
+            "من"
+          ],
+          "correct_ordered_values": [
+            212,
+            540,
+            149,
+            90
+          ]
+        },
+        {
+          "id": 19,
+          "bag": [
+            50,
+            90,
+            101,
+            752
+          ],
+          "vocabulary_per_value": {
+            "50": 53,
+            "90": 75,
+            "101": 101,
+            "752": 33
+          },
+          "ordered_tuples": 317968200,
+          "other_ordered_tuples": 317968199,
+          "first_word_present": true,
+          "ordered_given_first": 1059894,
+          "other_ordered_given_first": 1059893,
+          "ordered_given_first_and_remaining_initials": 2884,
+          "other_ordered_given_first_and_remaining_initials": 2883,
+          "correct_tuple_possible": true,
+          "correct_words": [
+            "في",
+            "كل",
+            "الاحيان",
+            "اذان"
+          ],
+          "correct_ordered_values": [
+            90,
+            50,
+            101,
+            752
+          ]
+        }
+      ]
+    }
+  }
+}

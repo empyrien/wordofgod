@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Five attributes in the Persian Bayán</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Five attributes in the Persian Bayán</h1>
+<p>In III.8 the Báb gives five examples of qualities manifested in the Bayán and attributes each to Him Whom God shall make manifest. The sequence on printed p. 84 is <strong>عادل، فاضل، سلطان، عالم، قادر</strong>. In Eastern abjad the five base spellings give <strong>105, 911, 150, 141, 305</strong> in that order. The numbers were inputs to the experiment. The passage presents examples of qualities and explains them through the image of the sun seen in mirrors. <a href="https://www.datocms-assets.com/74307/1741865146-inba_v062-full-doc.pdf#page=88">Persian Bayán, INBA 62, printed p. 84</a> · <a href="../protocol/">Protocol committed before inspecting INBA 61</a></p>
+<h2>Order in INBA 61</h2>
+<p>The 1901 prayer collection contains six eligible occurrences of <strong>سلطان</strong>, 25 of <strong>عالم</strong>, and two of <strong>قادر</strong>. We found zero exact forms of <strong>عادل</strong> and <strong>فاضل</strong> using the registered allowances for an article, one preceding وَ or فَ, and a final accusative alif. There were therefore <strong>zero opportunities</strong> to compare the complete five-name order or its cyclic rotations among 71 pages or 70 consecutive page pairs. All first-occurrence orders and overlap lists are empty. <a href="https://afnanlibrary.org/inba-volume-61/">Afnan Library catalogue</a> · <a href="../results.json">All eligible forms and positions</a></p>
+<p>The Word transcription begins with printed p. 2, joins pp. 23–24 and 69–70, mislabels some printed pages, and ends at p. 71. We compared the questionable markers with the scan, split the two joined passages at the first words of the new pages, corrected the labels, and transcribed the last page from the scan. The script uses the resulting 71 numbered pages of prayer text, pp. 2–72. The scan places printed p. 2 at PDF p. 5. The last page&#39;s printing date is outside the running prayer. <a href="https://www.datocms-assets.com/74307/1659042247-inba_v061.pdf#page=5">Start of prayer text</a> · <a href="https://www.datocms-assets.com/74307/1659042247-inba_v061.pdf#page=27">Printed p. 24</a> · <a href="https://www.datocms-assets.com/74307/1659042247-inba_v061.pdf#page=73">Printed p. 70</a> · <a href="https://www.datocms-assets.com/74307/1659042247-inba_v061.pdf#page=75">Printed p. 72</a></p>
+<h2>Five consecutive word values</h2>
+<p>The search kept each normalized word intact, including particles, and compared all five-word windows within the specified page or anchored paragraph. No window matched the sorted multiset <strong>105, 141, 150, 305, 911</strong> in any of the three corpora. There was therefore no matched start word to compare with <strong>عادل</strong>.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Search corpus</th>
+<th align="right">Pages or anchored paragraphs</th>
+<th align="right">All five-word windows</th>
+<th align="right">Windows with five mapped values</th>
+<th align="right">Multiset matches</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>INBA 61</td>
+<td align="right">71</td>
+<td align="right">9,353</td>
+<td align="right">9,353</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>INBA 49</td>
+<td align="right">363</td>
+<td align="right">50,973</td>
+<td align="right">50,962</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>Additional Tablets, 875 tablets</td>
+<td align="right">10,153</td>
+<td align="right">875,417</td>
+<td align="right">875,193</td>
+<td align="right">0</td>
+</tr>
+</tbody></table></div>
+<p>The planted order <strong>فاضل عادل سلطان عالم قادر</strong> matched once and began with <strong>فاضل</strong>. The match shows that the numerical test allows a different order. In the second control, adding alif to <strong>عادل</strong> changed its value from 105 to 106 and the window stopped matching. The real search found no instance of this five-number sequence as a multiset in the tested editions. <a href="https://afnanlibrary.org/inba-volume-49/">INBA 49 catalogue</a> · <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/date-added">Additional Tablets, original-language collection</a></p>
+<h2>Reproduce</h2>
+<p>Save the Afnan Library Word editions of <a href="https://www.datocms-assets.com/74307/1662999340-inba_typed-bwc-062.doc">INBA 62</a>, <a href="https://www.datocms-assets.com/74307/1662926669-inba_typed_061.docx">INBA 61</a>, and <a href="https://www.datocms-assets.com/74307/1662988866-inba_typed-bwc-049.doc">INBA 49</a>. Export plain text with <code>textutil -convert txt -stdout</code> on macOS. Download the complete original-language Additional Tablets HTML from the library catalogue. Run from the repository root with the plain-text exports and the HTML as arguments. The final-page transcription is bundled with the scorer. <a href="../score.py">Scorer</a> · <a href="../inba61-page72.txt">Final-page transcription</a> · <a href="../results.json">Machine results and input hashes</a></p>
+<pre><code class="language-sh">python3 research/attribute-pointers/score.py inba62.txt inba61.txt inba49.txt additional-tablets-bahaullah.xhtml
+</code></pre>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>
