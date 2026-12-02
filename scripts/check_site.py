@@ -55,14 +55,14 @@ def check():
             assert target.is_file(), f"{path}: missing {ref}"
             if url.fragment and target in pages:
                 assert unquote(url.fragment) in pages[target].ids, f"{path}: missing anchor {ref}"
-    assert forms == {"hypothesis.yml", "replication.yml", "correction.yml"}
+    assert forms == {"reading.yml", "hypothesis.yml", "replication.yml", "correction.yml"}
     for name in ("index.html", "report/index.html", "contribute/index.html"):
         assert SITE / name in pages
     index = json.loads((SITE / "records/index.json").read_text())
     assert index, "Empty research index"
     with zipfile.ZipFile(SITE / "research.zip") as archive:
         assert archive.testzip() is None
-    print(f"Verified local links in {len(pages)} pages, three issue forms and the research download.")
+    print(f"Verified local links in {len(pages)} pages, {len(forms)} issue forms and the research download.")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,16 @@
+name: Share a passage or reading
+description: Share something you noticed in the Writings, in ordinary language.
+title: "[Reading] "
+body:
+  - type: textarea
+    id: observation
+    attributes:
+      label: What caught your attention?
+      description: Share a phrase, a connection you noticed, a question, or something that helped you read the passage.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Where did you encounter it?
+      description: A title, a few words, a page or a link is welcome. The original Arabic or Persian is helpful if you have it.

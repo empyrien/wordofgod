@@ -1,5 +1,7 @@
 # Contributing to Word of God
 
+Readers can [share a passage or reading](https://github.com/empyrien/wordofgod/issues/new?template=reading.yml) from a study circle, personal reading or work with original-language texts. Describe what you noticed and include whatever reference you have. A question is welcome.
+
 To propose a cross-author cipher, identify the Báb’s passage that supplies the key and Bahá’u’lláh’s passage to decode. Publish the full original-script output, including uncertain letters, and explain how independent readers can check the proposed meaning. [Decipherment criteria](research/decipherment.md) · [Reviewed experiments from the contributor handoff](research/handoff-review.md)
 
 Search the [issues](https://github.com/empyrien/wordofgod/issues) and the [published record index](https://www.empyrien.com/wordofgod/records/index.json) to find related work. Choose a [hypothesis, replication, or correction form](https://github.com/empyrien/wordofgod/issues/new/choose) to start a discussion. An account is required to submit on GitHub. Anyone can read the site, the evidence, and public discussions.

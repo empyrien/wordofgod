@@ -1,0 +1,265 @@
+# Experiment register
+
+Before starting another test, check its source, outcome, statistical result and prior status below. The [JSON register](../public/wordofgod/test-register.json) contains the same entries. See the [open questions](frontiers.md) and [reproduction instructions](Reproduce.md) to continue the work.
+
+## Original-language and manuscript tests
+
+### [Can the Báb’s letter clues identify a person before opening the notes?](blind/README.md)
+
+- **One historical identification, two overpredictions.** “First to believe” identified Mullá Ḥusayn once. Twice it assigned his name to a hypothetical believer or rank. No fresh personal Thá’ signature was detected.
+- **Statistical significance** · Descriptive blind test. One of three identity predictions matched. They occurred in two adjacent paragraphs. The criterion for distinguishing people failed.
+- **Previously known?** Identities known · predictions recorded here. The program saw the original writing. Its predictions were committed before the published explanations were opened.
+
+### [Does “before” reveal a compound given name?](blind/README.md)
+
+- **Name order matched ten times.** Three distinct names matched the authorized English. In two separate tablets, ‘Alí before Akbar referred to two different people.
+- **Statistical significance** · Textual verification. Ten occurrences of three name forms. Some addresses repeat within one tablet.
+- **Previously known?** Device attested in the Báb. The Báb writes His own name as ‘Alí before Muḥammad. A reader’s guess about the builder of Yazd failed in the Tablet of the World.
+
+### [Who was asked to recite a prayer in the tablet to Ibn-i-Dakhíl?](blind/README.md)
+
+- **Ḥaydar-‘Alí identified by given name only.** The manuscript confirms the name and prayer on p. 173. On p. 183 it distinguishes two men named Ḥaydar-‘Alí. Which man was asked to recite the prayer remains open.
+- **Statistical significance** · Unverified prediction. The first eligible passage was selected in published date-added order, and the proposed identity was recorded before checking the passage.
+- **Previously known?** Prior identification not located. The official text and inventory BH00863 document the tablet. No passage-specific confirmation of the proposed identity was found in the sources reviewed.
+
+### [Which two letters are spoken in Persian Hidden Word 77?](hidden-word-clues.md)
+
+- **Known name identified.** The account releases two letters of a name before a voice calls a halt. ‘Abdu’l‑Bahá identifies them as B and H of Bahá.
+- **Statistical significance** · Textual identification. The interpretive Tablets supply the answer. There is no statistical test for this attribution.
+- **Previously known?** Yes · published interpretation. The Research Department compilation gives the explanations in extracts 31–34.
+
+### [Does the switch into Arabic mark a quotation?](switches/README.md)
+
+- **Two quotations confirmed in Persian 51.** Both Arabic excerpts match Qur’án 35:15. The nine-word Arabic ending of Persian 77 has no full match in the Qur’án or the Báb’s Qayyúmu’l-Asmáʾ witness.
+- **Statistical significance** · Descriptive search. Longest match for 77 was two words in the Báb and three in the Qur’án. All 4,595 segments and 6,236 verses were searched separately.
+- **Previously known?** Known quotations · comparison here. Persian 51 provided two positive controls. The whole-clause comparison at the stopping point in 77 was proposed here.
+
+### [Can the Báb’s use of an initial identify the Temple?](bab-clue/README.md)
+
+- **Two of four initials match.** In the Arabic Súriy-i-Haykal, Bahá’u’lláh addresses four letters and names their attributes. The letters of Haykal occur at positions 1, 3, 1 and 3 in the four words.
+- **Statistical significance** · Textual check. The Arabic supplies the target. Counting initials after removing the article gives H–Q–K–F for H–Y–K–L.
+- **Previously known?** Yes · associations documented. The Báb’s Thá’ signature and the Temple letters have published explanations. The initial-letter prediction was tested here.
+
+### [Can Arabic forms of address select a Persian instruction?](bilingual/README.md)
+
+- **25 words, no connected instruction.** “Son of spirit” and “son of man” occur in both parts. Using the Arabic passage numbers as Persian word positions succeeded for 25 of 40 pointers.
+- **Statistical significance** · No. Word order scored below the mean shuffle, p = .8415. The score detected the order in 16 of 20 held-out Persian prose samples.
+- **Previously known?** Extraction proposed here. The forms of address occur in the originals. The use of passage numbers as word positions was our choice.
+
+## More tests in the original Writings
+
+### [Do eighteen sayings reflect the words of the first?](mirrors/README.md)
+
+- **Scattered echoes in both languages.** A rule inspired by the Báb’s sun-and-mirrors image recovered 5 words in 54 Arabic positions and 26 in 72 Persian positions. No connected instruction emerged.
+- **Statistical significance** · No excess of shared words. Compared with alternative passages of similar vocabulary size, adjusted p = .8480 in Arabic and .7904 in Persian.
+- **Previously known?** Metaphor known · application proposed here. The Báb applies the image to the months in Persian Bayán V.3. We applied it to the words of groups of nineteen sayings.
+
+### [Does the Báb’s Qayyúm key unlock the Arabic Hidden Words?](plaintext/README.md)
+
+- **No sentence recovered.** We decoded all 71 final letters using the Báb’s four-letter title word as a repeating key. The result scored below all 39 ordinary Arabic prose samples.
+- **Statistical significance** · No after three tests. Raw p = .0436 for the keyed reading. Holm-adjusted p = .1308.
+- **Previously known?** Proposed here. Earlier notebook work inspected the plain endings. The title word is documented. The cipher rule is experimental.
+
+### [The Báb’s circle, Cambridge B.6](geometry/circle/README.md)
+
+- **Matched both counts.** 19 sectors, each with one sign group in the third ring.
+- **Statistical significance** · Not applicable. A count on a single artifact with a written construction rule.
+- **Previously known?** Yes · published prescription. MacEoin published the instructions and facsimile. The divisions were measured here. [Construction instructions](https://bahai-library.com/pdf/m/maceoin_rituals_babism_bahaism_ch-2_larger.pdf#page=50)
+
+### [Does the same key work in the Súriy-i-Haykal?](plaintext/haykal-result.md)
+
+- **Both predictions failed.** The fixed Qayyúm key scored below the comparison key Yúsuf and below all 39 readable Arabic reference passages.
+- **Statistical significance** · No. Raw p = .9825 against shuffled endings and .8919 for the advantage over Yúsuf. Both adjusted p-values were 1.000.
+- **Previously known?** Follow-up in this study. Both keys, the passage and both comparisons were recorded before extracting these letters. [Fixed protocol](plaintext/haykal-protocol.md)
+
+### [The dowry numbers in the Persian Bayán, VI.7](persian-bayan-vi-7.md)
+
+- **Both values recovered.** Váḥid (واحد) gives 19. For للّه, the two written lāms give a total of 65 with the final hāʾ. Expanding the doubled lām gives 95.
+- **Statistical significance** · Not applicable. The Báb supplies both numbers in the Persian passage.
+- **Previously known?** Yes · explicit in the Writings. Flagged in the earlier notebook and verified here against the printed page and transcription. [Printed page 201](https://www.datocms-assets.com/74307/1741865146-inba_v062-full-doc.pdf#page=205)
+
+### [The seven allocations in the Aqdas, ¶20](audit/audit.md)
+
+- **Matched all seven.** Arabic letter values recover every part count and share count in the Báb’s initial scale.
+- **Statistical significance** · Not applicable. The passage instructs the reader to take the numbers of the letters.
+- **Previously known?** Yes · explicit in the Writings. Bahá’u’lláh gives the scale and explains the total of 2,520 in Questions and Answers 5. [Questions and Answers 5](https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/9#859838773)
+
+### [19-letter openings in the Book of Names](invocations/results.json)
+
+- **Recurring form.** 240 of 264 openings have 19 written letters. The count is 76 of 89 distinct formulas.
+- **Statistical significance** · Intent undetermined. All 240 follow the same 3 + 4 + 6 + 6 template with a repeated epithet.
+- **Previously known?** Yes · earlier notebook. Independently recounted on the same incomplete manuscript transcription, INBA 29. [Notebook audit](audit/audit.md)
+
+### [Names and sums in 5 × 5, 9 × 9 and 19 × 19 Arabic grids](geometry/grids.json)
+
+- **No excess detected.** 521 opening grids yielded no equal-line square. One Aqdas diagonal spells Bahá.
+- **Statistical significance** · No. All 18 adjusted p-values were 1.000 for diagonal equality, border divisibility and name hits.
+- **Previously known?** Prior status unverified. This study fixed three names and four paths before scoring the Aqdas and selections from the Báb. [Reading rules tested](geometry/protocol.md)
+
+### [The Báb’s chapter openings divisible by 171](headers-review.md)
+
+- **Arithmetic confirmed in one witness.** Six manuscript occurrences reduce to three distinct letter strings. All begin with alif–lām–mīm.
+- **Statistical significance** · No with the prefix held fixed. Exact p = .05213 for 3 of 25 distinct prefix-plus-suffix strings. Modulus chosen during exploration.
+- **Previously known?** Yes · earlier notebook. EXP-05 reported this lead. The six readings were checked in the INBA 3 scan.
+
+### [The fifth ring of the Báb’s circle](geometry/circle/README.md)
+
+- **Partial reading.** Three alifs and four lāms fall in the expected places in the 19-letter invocation. Some dots are faint.
+- **Statistical significance** · Not applicable. The reader knew the expected formula. An independent blind reading is open.
+- **Previously known?** Yes · published prescription. MacEoin gives the formula. The manuscript was checked against it here.
+
+### [The square inside the circle](geometry/circle/README.md)
+
+- **Partly verified.** A 7 × 7 grid is visible. Of five sampled cells, two clearly show the 1114 motif, two are partly obscured and one is unreadable.
+- **Statistical significance** · Not applicable. Visual inspection of five of 49 cells.
+- **Previously known?** Motif prescribed. The tablet specifies the motif. Grid dimensions and cell legibility were checked here.
+
+### [Five refrain counts on the Star Tablet](geometry/manuscript/README.md)
+
+- **One stroke verified.** 12 terminal words on the near-horizontal stroke. The five published counts total 95.
+- **Statistical significance** · Not applicable. One stroke independently counted on the unmarked facsimile.
+- **Previously known?** Yes · published transcription. Aqiqi and Lawson give counts of 20, 17, 12, 19 and 27 for British Library Or 6887.
+
+### [Names in six chambers of the Star Tablet](geometry/manuscript/README.md)
+
+- **Matched counts, unequal sums.** 19 designated positions. Mirrored arm pairs have 3 and 3, then 4 and 4 positions. Their name values differ in both pairs.
+- **Statistical significance** · Not applicable. Descriptive recount of published markers and arithmetic on two pairs.
+- **Previously known?** Map previously published. Aqiqi and Lawson document two pentacles. A prediction for a third is open.
+
+### [Two Arabic names in the commentary on Joseph](bab/README.md)
+
+- **Exact numerical match.** Qayyúm (قيوم) and Yúsuf (يوسف) each sum to 156 when counting written consonants.
+- **Statistical significance** · Not applicable. Exact arithmetic. Counting the doubled consonant changes the first sum.
+- **Previously known?** Yes · documented allusion. Browne and Lawson discuss the relationship between the title and Joseph.
+
+### [Ḥín in the Báb’s epistle to Muḥammad Sháh](bab/README.md)
+
+- **Exact numerical match.** The written letters حين give 8 + 10 + 50 = 68. The edition links the word to 1268 AH.
+- **Statistical significance** · Not applicable. The calculation gives 68. The historical date comes from the annotation.
+- **Previously known?** Yes · edition note. The published edition identifies the word and the date.
+
+### [Aqdas paragraph sums divisible by 9 or 19](aqdas/results.json)
+
+- **No excess detected.** 18 of 190 paragraphs were multiples of 9 and 11 were multiples of 19. Shifted boundaries averaged 21.07 and 9.97.
+- **Statistical significance** · No. Both Holm-adjusted p-values were .824. The numbered paragraph divisions are editorial.
+- **Previously known?** Related test in earlier notebook. This study shifted boundaries while preserving the word order and paragraph lengths.
+
+### [The alternate hamza rule in another work](aqdas/transfer_results.json)
+
+- **Did not replicate.** Omitting standalone hamza gave 17 of 190 multiples of 19 in the Aqdas. The first 101 Súriy-i-Haykal paragraphs gave 7 against 5.37 expected.
+- **Statistical significance** · No on follow-up. Exploratory Aqdas p = .024 before adjustment. The fixed follow-up rule gave p = .288.
+- **Previously known?** Prior status unverified. This project specified the second work and rule before scoring it. [Follow-up prediction](aqdas/followup.md)
+
+### [Final alif in the commentary on Joseph](bab/README.md)
+
+- **Frequent ending.** 112 of 117 selected Arabic paragraphs end in alif. The mean paragraph rate among all words was 18.1%.
+- **Statistical significance** · Descriptive only. Arabic grammar, cadence and the editor’s selection affect endings.
+- **Previously known?** Prior status unverified. Measured here in 58 published excerpts.
+
+## Earlier notebook searches in the originals
+
+These entries use the notebook’s saved results. Its underlying corpus files were missing from the attachment, so the full searches could not be rerun from that notebook.
+
+### [Uneven remainders modulo 70 in the Book of Names](audit/audit.md)
+
+- **Sensitive to headings.** The initial signal weakened when trailing section-mode headings were removed. Alternative letter weights also changed it.
+- **Statistical significance** · No after removing headings. Initial nominal p < .001 after a broad search. The cleaned test gave p = .0532.
+- **Previously known?** Yes · earlier notebook. Audited here using saved outputs and code.
+
+### [Section totals in the Qayyúmu’l-Asmáʾ](audit/audit.md)
+
+- **Did not survive filtering.** After excluding very short segments and those containing بسم, none of 71 moduli passed the original screen.
+- **Statistical significance** · No after filtering. Zero passed the notebook’s 10% false-discovery threshold, also after deduplicating.
+- **Previously known?** Yes · earlier notebook. The two exclusions were applied together.
+
+### [Equal abjad sums for distinct words in the Book of Names](audit/audit.md)
+
+- **Small exploratory excess.** 2.4% above shuffled words. Anagram pairs were 1.660 times expected and other pairs were 0.987 times expected.
+- **Statistical significance** · Only at the 10% screen. Raw p = .0099. Adjusted q = .0594, above .05. Anagrams share a sum by construction.
+- **Previously known?** Yes · earlier notebook. Audited here against the notebook’s breakdown of word pairs.
+
+### [Five names at equal letter skips](audit/audit.md)
+
+- **No excess detected.** Three corpora, both directions and steps of 2–100, compared with shuffled whole words.
+- **Statistical significance** · No. Smallest adjusted p = .960.
+- **Previously known?** Yes · earlier notebook. Audited here using saved outputs and code.
+
+### [Four references to 202 in Persian passages](audit/audit.md)
+
+- **One of four fits.** Only one cited passage says 202 years. The other three refer to 202 thousand years, a weight or a repetition count.
+- **Statistical significance** · Not applicable. The test is whether the unit and the context fit the reading.
+- **Previously known?** Yes · earlier notebook. Its four proposed matches were checked against their displayed contexts.
+
+## Additional searches from the contributor
+
+The handoff describes 13 experiment families. These entries distinguish source checks from later analyses for which the executed notebook and full inputs were unavailable.
+
+### [Do letter dots, alternate alphabets or date-like sums reveal a pattern?](handoff-review.md)
+
+- **No corrected positives reported.** The handoff reports 0/48 modular comparisons and 0/35 distinct-phrase comparisons clearing its screen.
+- **Statistical significance** · No, as reported. Minimum phrase q = .337. The screen used a 10% false-discovery threshold.
+- **Previously known?** Contributor report · EXP-08. The later code and output tables were absent from the handoff.
+
+### [Letter values of approximate Arabic roots](handoff-review.md)
+
+- **No modular excess reported.** A simple stemmer was used to estimate roots. Some large word-pair counts occurred in repeated prayers.
+- **Statistical significance** · No, as reported. All modular q-values were at least .23.
+- **Previously known?** Contributor report · EXP-09. The root assignments and remaining differences await independent verification.
+
+### [A change of cipher near a word meaning “number” or “letter”](handoff-review.md)
+
+- **Initial signal weakened.** The handoff reports 0/25 comparisons passed once cue windows were separated and compared with shifted positions.
+- **Statistical significance** · No after the control, as reported. One adjusted q changed from .0033 to .124.
+- **Previously known?** Contributor report · EXP-10. These tests count quantities in windows. They do not recover a sequence of words.
+
+### [Changed words in Qur’ánic echoes](quotation-review.md)
+
+- **Four passages located.** Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
+- **Statistical significance** · No bias reported. The four textual comparisons are descriptive. Aggregate p ≥ .23 comes from the handoff.
+- **Previously known?** Yes · four proposed parallels. EXP-11 supplied the examples. The four passages and the alternative parallel were checked here.
+
+### [Doubled letters and the last two letters of a passage](handoff-review.md)
+
+- **Written endings vary.** The contributor reports different ending-letter distributions across the Arabic Bayán, Aqdas and Qur’án and no modular result for doubled letters.
+- **Statistical significance** · No for divisibility, as reported. Reported p ≥ .40. Written ending entropy is descriptive.
+- **Previously known?** Contributor report · EXP-12. Edition-specific diacritics and different passage units limit comparisons.
+
+## Secondary comparisons with English translations
+
+These checks ask what a translation preserves. Their results do not measure the evidence for a code in an original text.
+
+### [Matching remainders in the Arabic Hidden Words](paired/README.md)
+
+- **No excess detected.** 5 of 71 passages matched modulo 19 using English A = 1 to Z = 26. Shuffled pairs averaged 2.63, with a central 95% range of 0–6.
+- **Statistical significance** · No. Holm-adjusted p = .230.
+- **Previously known?** Related test in earlier notebook. This project used numbered passages and shuffled pairs within length groups.
+
+### [Mean letter values in the Arabic Hidden Words](paired/README.md)
+
+- **No positive association.** Arabic and English mean values per letter correlated at −.043. Raw sums correlated at .902 and lengths at .948.
+- **Statistical significance** · No. Holm-adjusted p = .619 for a positive association.
+- **Previously known?** Related test in earlier notebook. The notebook also compared per-letter values. The statistic and sample differ.
+
+### [Matching remainders in the Báb’s commentary on Joseph](bab/README.md)
+
+- **No excess detected.** 3 of 47 represented chapters matched modulo 19, against 2.29 expected. Only the selected material for each chapter was counted.
+- **Statistical significance** · No. One-sided shuffle p = .405.
+- **Previously known?** Prior status unverified. The earlier notebook had no paired English for the Báb. This study paired the selections.
+
+### [Seven Arabic grid hits at the same English positions](geometry/english_trace.json)
+
+- **0 of 7 retained.** None spelled the corresponding name at the same positions in the translation.
+- **Statistical significance** · Descriptive only. The seven traces were selected because they hit in Arabic.
+- **Previously known?** Prior status unverified. This study traced the seven Arabic hits cell by cell.
+
+### [The singular salutation in the Arabic Hidden Words](paired/README.md)
+
+- **68 of 68 retained.** All passages beginning yā ibn open with “O Son of” in English. Both openings are absent in the other three.
+- **Statistical significance** · Not applicable. Direct check of the 71 aligned numbered passages.
+- **Previously known?** Prior status unverified. Counted here using the published editions.
+
+### [Symbolic words compared with ordinary nouns in translation](handoff-review.md)
+
+- **No clear advantage reported.** In the Hidden Words the correlations were .80 for symbolic vocabulary and .83 for ordinary nouns. In the Aqdas they were .55 and .33.
+- **Statistical significance** · No, as reported. Reported p = .53 and .11. The correlations share source material.
+- **Previously known?** Contributor report · EXP-13. The full comparison has not been independently reproduced.

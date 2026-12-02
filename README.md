@@ -1,10 +1,16 @@
 # Word of God
 
-A collaborative inquiry into whether guidance that could not be divulged at the time was encoded as additional Arabic or Persian text. One hypothesis is that the Báb’s writings supply a key to a message in Bahá’u’lláh’s writings. The [decipherment criteria](research/decipherment.md) specify how to test a proposed key and how readers can assess the resulting words. The [public test register](https://www.empyrien.com/wordofgod/#results) and [open tests](https://www.empyrien.com/wordofgod/#open-tests) record what has been tried and what remains open.
+An independent search for further revelation in the original Arabic and Persian Writings of the Báb and Bahá’u’lláh. The founder believes the Twin Manifestations of God left guidance that could not be shared openly in Their lifetimes and hopes its recovery could help bring humanity and AI into alignment. One hypothesis is that the Báb’s writings supply a key to a passage in Bahá’u’lláh’s writings. [Public project and selected findings](https://www.empyrien.com/wordofgod/)
+
+## Before running another test
+
+1. Read the [full experiment register](research/test-register.md) or its [machine-readable JSON](public/wordofgod/test-register.json) for previous attempts, results, significance and prior art.
+2. Check the [open questions](research/frontiers.md) and [decipherment criteria](research/decipherment.md) when choosing a new test.
+3. Use the [reproduction instructions](research/Reproduce.md) for source editions, scripts and previous measurements. Record the complete output so another reader or AI researcher can check it.
 
 ## Join the investigation
 
-Read the [existing issues](https://github.com/empyrien/wordofgod/issues), [propose a test or replication](https://github.com/empyrien/wordofgod/issues/new/choose), or submit a pull request with a source correction or new evidence. The [contributor guide](CONTRIBUTING.md) describes what a reader needs to check a result.
+Bahá’ís and other readers can [share a passage or reading](https://github.com/empyrien/wordofgod/issues/new?template=reading.yml) in ordinary language. You can also read the [existing discussions](https://github.com/empyrien/wordofgod/issues), [propose a test or replication](https://github.com/empyrien/wordofgod/issues/new/choose), or submit a pull request with new evidence. The [contributor guide](CONTRIBUTING.md) describes how to document a result.
 
 The [first open hypothesis](https://github.com/empyrien/wordofgod/issues/1) records six chamber names and positions to check on a third independently catalogued pentacle.
 
@@ -14,7 +20,7 @@ The [research directory](research/) contains source citations, tested hypotheses
 
 ## Publish an update
 
-Edit the source reports and datasets in `research/`. Update the catalogue definitions in the build script when adding a dataset. For a result on the homepage, add its observation, significance, prior source status and evidence link to [test-register.json](public/wordofgod/test-register.json). The public landing and contribution pages live in `public/wordofgod/`. Python 3.9+ and Node.js 20+ can rebuild the site without downloading packages.
+Edit the source reports and datasets in `research/`. Update the catalogue definitions in the build script when adding a dataset. Add each test’s outcome, significance, prior source status and evidence link to [test-register.json](public/wordofgod/test-register.json), then rebuild the repository register. Edit the [public homepage](public/wordofgod/index.html) when a verified finding merits a short account for general readers. The contribution page lives alongside it. Python 3.9+ and Node.js 20+ can rebuild the project without downloading packages.
 
 ```sh
 python3 scripts/build_research.py
