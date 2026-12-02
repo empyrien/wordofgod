@@ -1,0 +1,104 @@
+{
+  "ar": {
+    "offsets": [
+      {
+        "wins": 10,
+        "losses": 3,
+        "ties": 4,
+        "omitted_types": []
+      },
+      {
+        "wins": 7,
+        "losses": 4,
+        "ties": 6,
+        "omitted_types": []
+      },
+      {
+        "wins": 8,
+        "losses": 4,
+        "ties": 5,
+        "omitted_types": []
+      },
+      {
+        "wins": 7,
+        "losses": 3,
+        "ties": 7,
+        "omitted_types": []
+      }
+    ],
+    "remove_top_ten": {
+      "wins": 5,
+      "losses": 4,
+      "ties": 8,
+      "omitted_types": [
+        "علیک",
+        "نفسک",
+        "لتکون",
+        "امری",
+        "النور",
+        "تحزن",
+        "خلقتک",
+        "ینبغی",
+        "الابد",
+        "القدس"
+      ]
+    },
+    "length_only": {
+      "wins": 3,
+      "losses": 3,
+      "ties": 11,
+      "omitted_types": []
+    }
+  },
+  "fa": {
+    "offsets": [
+      {
+        "wins": 13,
+        "losses": 5,
+        "ties": 2,
+        "omitted_types": []
+      },
+      {
+        "wins": 6,
+        "losses": 8,
+        "ties": 6,
+        "omitted_types": []
+      },
+      {
+        "wins": 8,
+        "losses": 7,
+        "ties": 5,
+        "omitted_types": []
+      },
+      {
+        "wins": 7,
+        "losses": 8,
+        "ties": 4,
+        "omitted_types": []
+      }
+    ],
+    "remove_top_ten": {
+      "wins": 11,
+      "losses": 5,
+      "ties": 4,
+      "omitted_types": [
+        "باقی",
+        "جمیع",
+        "جمال",
+        "ظاهر",
+        "فانی",
+        "نمایید",
+        "زیرا",
+        "معانی",
+        "نمودم",
+        "ولکن"
+      ]
+    },
+    "length_only": {
+      "wins": 8,
+      "losses": 5,
+      "ties": 7,
+      "omitted_types": []
+    }
+  }
+}

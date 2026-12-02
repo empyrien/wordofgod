@@ -1,0 +1,557 @@
+{
+  "source": [
+    "https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml",
+    "fdb9d60b21f6becf690bffc270c590ff0623d00cef923259699f9350ebd943f0"
+  ],
+  "threshold_per_primary_test": 0.008333333333333333,
+  "pooled": {
+    "lexical": {
+      "wins": 23,
+      "losses": 8,
+      "ties": 6,
+      "decision_coverage": 0.8378378378378378,
+      "one_sided_p": 0.005336920265108347
+    },
+    "abjad": {
+      "wins": 8,
+      "losses": 8,
+      "ties": 21,
+      "decision_coverage": 0.43243243243243246,
+      "one_sided_p": 0.5981903076171875
+    }
+  },
+  "parts": {
+    "ar": {
+      "sayings": 71,
+      "unused": [
+        69,
+        70,
+        71
+      ],
+      "quartets": [
+        {
+          "first_saying": 1,
+          "lexical": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          },
+          "abjad": {
+            "printed": 0.12032238056480628,
+            "swapped": 0.0,
+            "outcome": "win"
+          }
+        },
+        {
+          "first_saying": 5,
+          "lexical": {
+            "printed": 0.1078813519679175,
+            "swapped": 0.0,
+            "outcome": "win"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          }
+        },
+        {
+          "first_saying": 9,
+          "lexical": {
+            "printed": 0.3203309966281067,
+            "swapped": 0.0,
+            "outcome": "win"
+          },
+          "abjad": {
+            "printed": 0.07548036285810227,
+            "swapped": 0.0,
+            "outcome": "win"
+          }
+        },
+        {
+          "first_saying": 13,
+          "lexical": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          }
+        },
+        {
+          "first_saying": 17,
+          "lexical": {
+            "printed": 0.12035784314571506,
+            "swapped": 0.11702420567118202,
+            "outcome": "win"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          }
+        },
+        {
+          "first_saying": 21,
+          "lexical": {
+            "printed": 0.0,
+            "swapped": 0.10507728210608486,
+            "outcome": "loss"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          }
+        },
+        {
+          "first_saying": 25,
+          "lexical": {
+            "printed": 0.0417129487087149,
+            "swapped": 0.0,
+            "outcome": "win"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          }
+        },
+        {
+          "first_saying": 29,
+          "lexical": {
+            "printed": 0.13381417896945952,
+            "swapped": 0.0,
+            "outcome": "win"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          }
+        },
+        {
+          "first_saying": 33,
+          "lexical": {
+            "printed": 0.07759983926693077,
+            "swapped": 0.0,
+            "outcome": "win"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          }
+        },
+        {
+          "first_saying": 37,
+          "lexical": {
+            "printed": 0.04810565802645484,
+            "swapped": 0.0,
+            "outcome": "win"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          }
+        },
+        {
+          "first_saying": 41,
+          "lexical": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          }
+        },
+        {
+          "first_saying": 45,
+          "lexical": {
+            "printed": 0.0559797157856098,
+            "swapped": 0.0,
+            "outcome": "win"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          }
+        },
+        {
+          "first_saying": 49,
+          "lexical": {
+            "printed": 0.08728231317169531,
+            "swapped": 0.09035836222335769,
+            "outcome": "loss"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          }
+        },
+        {
+          "first_saying": 53,
+          "lexical": {
+            "printed": 0.09416890553253716,
+            "swapped": 0.0,
+            "outcome": "win"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          }
+        },
+        {
+          "first_saying": 57,
+          "lexical": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.08278640640206844,
+            "outcome": "loss"
+          }
+        },
+        {
+          "first_saying": 61,
+          "lexical": {
+            "printed": 0.04680027123238709,
+            "swapped": 0.021900055827565865,
+            "outcome": "win"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          }
+        },
+        {
+          "first_saying": 65,
+          "lexical": {
+            "printed": 0.0,
+            "swapped": 0.07850633316547376,
+            "outcome": "loss"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.06158211158977928,
+            "outcome": "loss"
+          }
+        }
+      ],
+      "summary": {
+        "lexical": {
+          "wins": 10,
+          "losses": 3,
+          "ties": 4,
+          "decision_coverage": 0.7647058823529411,
+          "one_sided_p": 0.046142578125
+        },
+        "abjad": {
+          "wins": 2,
+          "losses": 2,
+          "ties": 13,
+          "decision_coverage": 0.23529411764705882,
+          "one_sided_p": 0.6875
+        }
+      }
+    },
+    "fa": {
+      "sayings": 82,
+      "unused": [
+        81,
+        82
+      ],
+      "quartets": [
+        {
+          "first_saying": 1,
+          "lexical": {
+            "printed": 0.0,
+            "swapped": 0.059455075144921966,
+            "outcome": "loss"
+          },
+          "abjad": {
+            "printed": 0.10861813802659671,
+            "swapped": 0.02895736015807746,
+            "outcome": "win"
+          }
+        },
+        {
+          "first_saying": 5,
+          "lexical": {
+            "printed": 0.13300417028345746,
+            "swapped": 0.0,
+            "outcome": "win"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          }
+        },
+        {
+          "first_saying": 9,
+          "lexical": {
+            "printed": 0.08260090382680729,
+            "swapped": 0.07302974730573751,
+            "outcome": "win"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.06329446715682183,
+            "outcome": "loss"
+          }
+        },
+        {
+          "first_saying": 13,
+          "lexical": {
+            "printed": 0.14705859593922727,
+            "swapped": 0.0794865098602328,
+            "outcome": "win"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.05786916724889793,
+            "outcome": "loss"
+          }
+        },
+        {
+          "first_saying": 17,
+          "lexical": {
+            "printed": 0.06005654940128599,
+            "swapped": 0.03935304799929883,
+            "outcome": "win"
+          },
+          "abjad": {
+            "printed": 0.08440578056437274,
+            "swapped": 0.0,
+            "outcome": "win"
+          }
+        },
+        {
+          "first_saying": 21,
+          "lexical": {
+            "printed": 0.012325629303158517,
+            "swapped": 0.06208768760645189,
+            "outcome": "loss"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          }
+        },
+        {
+          "first_saying": 25,
+          "lexical": {
+            "printed": 0.09656850027578583,
+            "swapped": 0.03754668931284331,
+            "outcome": "win"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          }
+        },
+        {
+          "first_saying": 29,
+          "lexical": {
+            "printed": 0.028122120573004977,
+            "swapped": 0.0,
+            "outcome": "win"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          }
+        },
+        {
+          "first_saying": 33,
+          "lexical": {
+            "printed": 0.0,
+            "swapped": 0.022881790679824925,
+            "outcome": "loss"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          }
+        },
+        {
+          "first_saying": 37,
+          "lexical": {
+            "printed": 0.0,
+            "swapped": 0.04261813098748202,
+            "outcome": "loss"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.1306616636178943,
+            "outcome": "loss"
+          }
+        },
+        {
+          "first_saying": 41,
+          "lexical": {
+            "printed": 0.058102872173104676,
+            "swapped": 0.048762269319747975,
+            "outcome": "win"
+          },
+          "abjad": {
+            "printed": 0.13428207145656987,
+            "swapped": 0.0,
+            "outcome": "win"
+          }
+        },
+        {
+          "first_saying": 45,
+          "lexical": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          },
+          "abjad": {
+            "printed": 0.030244300358773717,
+            "swapped": 0.0,
+            "outcome": "win"
+          }
+        },
+        {
+          "first_saying": 49,
+          "lexical": {
+            "printed": 0.06458442683413775,
+            "swapped": 0.0,
+            "outcome": "win"
+          },
+          "abjad": {
+            "printed": 0.024028302020584615,
+            "swapped": 0.0,
+            "outcome": "win"
+          }
+        },
+        {
+          "first_saying": 53,
+          "lexical": {
+            "printed": 0.045660464582458475,
+            "swapped": 0.0,
+            "outcome": "win"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          }
+        },
+        {
+          "first_saying": 57,
+          "lexical": {
+            "printed": 0.12335930331497008,
+            "swapped": 0.0,
+            "outcome": "win"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          }
+        },
+        {
+          "first_saying": 61,
+          "lexical": {
+            "printed": 0.034754073070670084,
+            "swapped": 0.0,
+            "outcome": "win"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.07446947518305225,
+            "outcome": "loss"
+          }
+        },
+        {
+          "first_saying": 65,
+          "lexical": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.0,
+            "outcome": "tie"
+          }
+        },
+        {
+          "first_saying": 69,
+          "lexical": {
+            "printed": 0.018705162877125148,
+            "swapped": 0.05198826274448352,
+            "outcome": "loss"
+          },
+          "abjad": {
+            "printed": 0.0455951538069029,
+            "swapped": 0.024104234661229115,
+            "outcome": "win"
+          }
+        },
+        {
+          "first_saying": 73,
+          "lexical": {
+            "printed": 0.0521549114000948,
+            "swapped": 0.012885520019857368,
+            "outcome": "win"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.04975974540243677,
+            "outcome": "loss"
+          }
+        },
+        {
+          "first_saying": 77,
+          "lexical": {
+            "printed": 0.017873786942828342,
+            "swapped": 0.0,
+            "outcome": "win"
+          },
+          "abjad": {
+            "printed": 0.0,
+            "swapped": 0.03384131838324242,
+            "outcome": "loss"
+          }
+        }
+      ],
+      "summary": {
+        "lexical": {
+          "wins": 13,
+          "losses": 5,
+          "ties": 2,
+          "decision_coverage": 0.9,
+          "one_sided_p": 0.048126220703125
+        },
+        "abjad": {
+          "wins": 6,
+          "losses": 6,
+          "ties": 8,
+          "decision_coverage": 0.6,
+          "one_sided_p": 0.61279296875
+        }
+      }
+    }
+  }
+}

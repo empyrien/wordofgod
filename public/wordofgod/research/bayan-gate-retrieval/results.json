@@ -1,0 +1,2048 @@
+{
+  "protocol_sha256": "c324ba8ef335acc09710ac20182c0644ab341ccd7cb9786702e84f0b06e1afee",
+  "persian_export_sha256": "1a9a5f093ed47f4655da50ab9362791f864c505181340743e1ef269348bd29cd",
+  "units": {
+    "V": {
+      "arabic_html_sha256": "3682c0aa29e4f68869360cf8bb0fba126eabcb8adf490adeff17efde73a9d6be",
+      "primary": {
+        "hits": 8,
+        "gates": 15,
+        "null": {
+          "2": 288,
+          "3": 864,
+          "4": 1728,
+          "5": 2016,
+          "6": 1728,
+          "7": 864,
+          "8": 288
+        },
+        "tail_count": 288,
+        "permutation_count": 7776,
+        "p": 0.037037037037037035,
+        "rows": [
+          {
+            "gate": 4,
+            "printed_start_page": 154,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              4,
+              5,
+              6
+            ],
+            "arabic_anchors": [
+              "bl50",
+              "bl51",
+              "bl52"
+            ],
+            "scores": [
+              0.22736866036858025,
+              0.04842538042267018,
+              0.27663138596512304
+            ],
+            "matched_terms": [
+              [
+                "الا",
+                "الله",
+                "باسم",
+                "باسمایی",
+                "محبوب",
+                "محمد"
+              ],
+              [
+                "الا"
+              ],
+              [
+                "ارض",
+                "الله",
+                "امر",
+                "بهاء",
+                "حتی",
+                "شییا",
+                "یشاء",
+                "یکن"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 6,
+            "hit": false
+          },
+          {
+            "gate": 5,
+            "printed_start_page": 157,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              4,
+              5,
+              6
+            ],
+            "arabic_anchors": [
+              "bl50",
+              "bl51",
+              "bl52"
+            ],
+            "scores": [
+              0.10278599808772754,
+              0.29002122836432237,
+              0.20385313560096965
+            ],
+            "matched_terms": [
+              [
+                "الا",
+                "الله",
+                "ذلک"
+              ],
+              [
+                "الا",
+                "الارض",
+                "ینسب"
+              ],
+              [
+                "ارض",
+                "الله",
+                "امر",
+                "ذلک",
+                "یشاء"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 5,
+            "hit": true
+          },
+          {
+            "gate": 6,
+            "printed_start_page": 159,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              4,
+              5,
+              6
+            ],
+            "arabic_anchors": [
+              "bl50",
+              "bl51",
+              "bl52"
+            ],
+            "scores": [
+              0.2515547142509099,
+              0.12245856704015048,
+              0.2563471760163091
+            ],
+            "matched_terms": [
+              [
+                "الا",
+                "الله",
+                "حرف",
+                "خلقی",
+                "لله",
+                "لکل",
+                "محبوب"
+              ],
+              [
+                "الا",
+                "الارض"
+              ],
+              [
+                "ارض",
+                "اقرب",
+                "الله",
+                "امر",
+                "بهاء",
+                "عدل",
+                "عند",
+                "یکن"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 6,
+            "hit": true
+          },
+          {
+            "gate": 7,
+            "printed_start_page": 161,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              7,
+              8,
+              9
+            ],
+            "arabic_anchors": [
+              "bl53",
+              "bl54",
+              "bl55"
+            ],
+            "scores": [
+              0.0,
+              0.3134080282459866,
+              0.12826417773468302
+            ],
+            "matched_terms": [
+              [],
+              [
+                "الله",
+                "ذلک",
+                "ذکر",
+                "یوم"
+              ],
+              [
+                "علی"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 8,
+            "hit": false
+          },
+          {
+            "gate": 8,
+            "printed_start_page": 162,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              7,
+              8,
+              9
+            ],
+            "arabic_anchors": [
+              "bl53",
+              "bl54",
+              "bl55"
+            ],
+            "scores": [
+              0.1345197088299673,
+              0.33109766067271335,
+              0.0
+            ],
+            "matched_terms": [
+              [
+                "الی",
+                "حین"
+              ],
+              [
+                "اشرک",
+                "الله",
+                "بالله",
+                "ربی",
+                "یوم"
+              ],
+              []
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 8,
+            "hit": true
+          },
+          {
+            "gate": 9,
+            "printed_start_page": 164,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              7,
+              8,
+              9
+            ],
+            "arabic_anchors": [
+              "bl53",
+              "bl54",
+              "bl55"
+            ],
+            "scores": [
+              0.0,
+              0.2861010779559052,
+              0.23417727821712586
+            ],
+            "matched_terms": [
+              [],
+              [
+                "الله",
+                "بالله",
+                "ذکر",
+                "یوم"
+              ],
+              [
+                "اسم",
+                "بحروف"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 8,
+            "hit": false
+          },
+          {
+            "gate": 10,
+            "printed_start_page": 165,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              10,
+              11,
+              12
+            ],
+            "arabic_anchors": [
+              "bl56",
+              "bl57",
+              "bl58"
+            ],
+            "scores": [
+              0.18797324971313342,
+              0.25486828546345686,
+              0.13608276348795437
+            ],
+            "matched_terms": [
+              [
+                "الهیاکل",
+                "شان"
+              ],
+              [
+                "السموات",
+                "الله",
+                "بینهما",
+                "عظیم",
+                "علیه",
+                "لله"
+              ],
+              [
+                "انتم"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 11,
+            "hit": false
+          },
+          {
+            "gate": 11,
+            "printed_start_page": 168,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              10,
+              11,
+              12
+            ],
+            "arabic_anchors": [
+              "bl56",
+              "bl57",
+              "bl58"
+            ],
+            "scores": [
+              0.0635850567488671,
+              0.32684806813352935,
+              0.0
+            ],
+            "matched_terms": [
+              [
+                "علی"
+              ],
+              [
+                "الله",
+                "امر",
+                "بالله",
+                "بعد",
+                "علی",
+                "علیه",
+                "کتاب"
+              ],
+              []
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 11,
+            "hit": true
+          },
+          {
+            "gate": 12,
+            "printed_start_page": 170,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              10,
+              11,
+              12
+            ],
+            "arabic_anchors": [
+              "bl56",
+              "bl57",
+              "bl58"
+            ],
+            "scores": [
+              0.0690494746975056,
+              0.24702714442240073,
+              0.17285007404476282
+            ],
+            "matched_terms": [
+              [
+                "علی"
+              ],
+              [
+                "الله",
+                "امر",
+                "بالله",
+                "علی",
+                "منیع"
+              ],
+              [
+                "انتم"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 11,
+            "hit": false
+          },
+          {
+            "gate": 13,
+            "printed_start_page": 171,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              13,
+              14,
+              15
+            ],
+            "arabic_anchors": [
+              "bl59",
+              "bl5a",
+              "bl5b"
+            ],
+            "scores": [
+              0.6428181400374765,
+              0.10526615773300883,
+              0.0682376562407879
+            ],
+            "matched_terms": [
+              [
+                "الله",
+                "الی",
+                "انتم",
+                "کتاب"
+              ],
+              [
+                "الله",
+                "انتم"
+              ],
+              [
+                "انتم"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 13,
+            "hit": true
+          },
+          {
+            "gate": 14,
+            "printed_start_page": 173,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              13,
+              14,
+              15
+            ],
+            "arabic_anchors": [
+              "bl59",
+              "bl5a",
+              "bl5b"
+            ],
+            "scores": [
+              0.25108574194642214,
+              0.2942828672888994,
+              0.141705566262525
+            ],
+            "matched_terms": [
+              [
+                "الله",
+                "کتاب"
+              ],
+              [
+                "اسم",
+                "اطهر",
+                "الله",
+                "ایات"
+              ],
+              [
+                "ماء"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 14,
+            "hit": true
+          },
+          {
+            "gate": 15,
+            "printed_start_page": 176,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              13,
+              14,
+              15
+            ],
+            "arabic_anchors": [
+              "bl59",
+              "bl5a",
+              "bl5b"
+            ],
+            "scores": [
+              0.2857418629625308,
+              0.14772190591141146,
+              0.0
+            ],
+            "matched_terms": [
+              [
+                "الله"
+              ],
+              [
+                "الله"
+              ],
+              []
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 13,
+            "hit": false
+          },
+          {
+            "gate": 16,
+            "printed_start_page": 177,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              16,
+              17,
+              18
+            ],
+            "arabic_anchors": [
+              "bl5c",
+              "bl5d",
+              "bl5e"
+            ],
+            "scores": [
+              0.5503067496761448,
+              0.30434929001110117,
+              0.0
+            ],
+            "matched_terms": [
+              [
+                "الله",
+                "ذلک",
+                "ظهوری",
+                "عدد",
+                "عدل",
+                "لله",
+                "یظهره",
+                "یوم"
+              ],
+              [
+                "اعظم",
+                "الله",
+                "یوم"
+              ],
+              []
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 16,
+            "hit": true
+          },
+          {
+            "gate": 17,
+            "printed_start_page": 180,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              16,
+              17,
+              18
+            ],
+            "arabic_anchors": [
+              "bl5c",
+              "bl5d",
+              "bl5e"
+            ],
+            "scores": [
+              0.26658278406126423,
+              0.4892250787860025,
+              0.0
+            ],
+            "matched_terms": [
+              [
+                "الله",
+                "علی",
+                "یوم"
+              ],
+              [
+                "اعظم",
+                "الله",
+                "یوم"
+              ],
+              []
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 17,
+            "hit": true
+          },
+          {
+            "gate": 18,
+            "printed_start_page": 181,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              16,
+              17,
+              18
+            ],
+            "arabic_anchors": [
+              "bl5c",
+              "bl5d",
+              "bl5e"
+            ],
+            "scores": [
+              0.1670166776710549,
+              0.30650421624158763,
+              0.0
+            ],
+            "matched_terms": [
+              [
+                "یوم"
+              ],
+              [
+                "یوم"
+              ],
+              []
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 17,
+            "hit": false
+          }
+        ]
+      },
+      "long_match_mask": {
+        "hits": 7,
+        "gates": 15,
+        "null": {
+          "2": 288,
+          "3": 1008,
+          "4": 1728,
+          "5": 2016,
+          "6": 1440,
+          "7": 864,
+          "8": 288,
+          "9": 144
+        },
+        "tail_count": 1296,
+        "permutation_count": 7776,
+        "p": 0.16666666666666666,
+        "rows": [
+          {
+            "gate": 4,
+            "printed_start_page": 154,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              4,
+              5,
+              6
+            ],
+            "arabic_anchors": [
+              "bl50",
+              "bl51",
+              "bl52"
+            ],
+            "scores": [
+              0.22736866036858025,
+              0.04842538042267018,
+              0.27663138596512304
+            ],
+            "matched_terms": [
+              [
+                "الا",
+                "الله",
+                "باسم",
+                "باسمایی",
+                "محبوب",
+                "محمد"
+              ],
+              [
+                "الا"
+              ],
+              [
+                "ارض",
+                "الله",
+                "امر",
+                "بهاء",
+                "حتی",
+                "شییا",
+                "یشاء",
+                "یکن"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 6,
+            "hit": false
+          },
+          {
+            "gate": 5,
+            "printed_start_page": 157,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              4,
+              5,
+              6
+            ],
+            "arabic_anchors": [
+              "bl50",
+              "bl51",
+              "bl52"
+            ],
+            "scores": [
+              0.10278599808772754,
+              0.29002122836432237,
+              0.20385313560096965
+            ],
+            "matched_terms": [
+              [
+                "الا",
+                "الله",
+                "ذلک"
+              ],
+              [
+                "الا",
+                "الارض",
+                "ینسب"
+              ],
+              [
+                "ارض",
+                "الله",
+                "امر",
+                "ذلک",
+                "یشاء"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 5,
+            "hit": true
+          },
+          {
+            "gate": 6,
+            "printed_start_page": 159,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              4,
+              5,
+              6
+            ],
+            "arabic_anchors": [
+              "bl50",
+              "bl51",
+              "bl52"
+            ],
+            "scores": [
+              0.2714597068346969,
+              0.13214845449073542,
+              0.2036261590427255
+            ],
+            "matched_terms": [
+              [
+                "الا",
+                "الله",
+                "حرف",
+                "خلقی",
+                "لله",
+                "لکل",
+                "محبوب"
+              ],
+              [
+                "الا",
+                "الارض"
+              ],
+              [
+                "ارض",
+                "اقرب",
+                "الله",
+                "امر",
+                "بهاء",
+                "عند"
+              ]
+            ],
+            "masked_word_positions": 15,
+            "predicted_gate": 4,
+            "hit": false
+          },
+          {
+            "gate": 7,
+            "printed_start_page": 161,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              7,
+              8,
+              9
+            ],
+            "arabic_anchors": [
+              "bl53",
+              "bl54",
+              "bl55"
+            ],
+            "scores": [
+              0.0,
+              0.3134080282459866,
+              0.12826417773468302
+            ],
+            "matched_terms": [
+              [],
+              [
+                "الله",
+                "ذلک",
+                "ذکر",
+                "یوم"
+              ],
+              [
+                "علی"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 8,
+            "hit": false
+          },
+          {
+            "gate": 8,
+            "printed_start_page": 162,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              7,
+              8,
+              9
+            ],
+            "arabic_anchors": [
+              "bl53",
+              "bl54",
+              "bl55"
+            ],
+            "scores": [
+              0.1345197088299673,
+              0.33109766067271335,
+              0.0
+            ],
+            "matched_terms": [
+              [
+                "الی",
+                "حین"
+              ],
+              [
+                "اشرک",
+                "الله",
+                "بالله",
+                "ربی",
+                "یوم"
+              ],
+              []
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 8,
+            "hit": true
+          },
+          {
+            "gate": 9,
+            "printed_start_page": 164,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              7,
+              8,
+              9
+            ],
+            "arabic_anchors": [
+              "bl53",
+              "bl54",
+              "bl55"
+            ],
+            "scores": [
+              0.0,
+              0.2861010779559052,
+              0.23417727821712586
+            ],
+            "matched_terms": [
+              [],
+              [
+                "الله",
+                "بالله",
+                "ذکر",
+                "یوم"
+              ],
+              [
+                "اسم",
+                "بحروف"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 8,
+            "hit": false
+          },
+          {
+            "gate": 10,
+            "printed_start_page": 165,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              10,
+              11,
+              12
+            ],
+            "arabic_anchors": [
+              "bl56",
+              "bl57",
+              "bl58"
+            ],
+            "scores": [
+              0.19937573933074335,
+              0.22527386620074888,
+              0.14433756729740646
+            ],
+            "matched_terms": [
+              [
+                "الهیاکل",
+                "شان"
+              ],
+              [
+                "الله",
+                "بینهما",
+                "عظیم",
+                "علیه",
+                "لله"
+              ],
+              [
+                "انتم"
+              ]
+            ],
+            "masked_word_positions": 4,
+            "predicted_gate": 11,
+            "hit": false
+          },
+          {
+            "gate": 11,
+            "printed_start_page": 168,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              10,
+              11,
+              12
+            ],
+            "arabic_anchors": [
+              "bl56",
+              "bl57",
+              "bl58"
+            ],
+            "scores": [
+              0.0635850567488671,
+              0.32684806813352935,
+              0.0
+            ],
+            "matched_terms": [
+              [
+                "علی"
+              ],
+              [
+                "الله",
+                "امر",
+                "بالله",
+                "بعد",
+                "علی",
+                "علیه",
+                "کتاب"
+              ],
+              []
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 11,
+            "hit": true
+          },
+          {
+            "gate": 12,
+            "printed_start_page": 170,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              10,
+              11,
+              12
+            ],
+            "arabic_anchors": [
+              "bl56",
+              "bl57",
+              "bl58"
+            ],
+            "scores": [
+              0.0690494746975056,
+              0.24702714442240073,
+              0.17285007404476282
+            ],
+            "matched_terms": [
+              [
+                "علی"
+              ],
+              [
+                "الله",
+                "امر",
+                "بالله",
+                "علی",
+                "منیع"
+              ],
+              [
+                "انتم"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 11,
+            "hit": false
+          },
+          {
+            "gate": 13,
+            "printed_start_page": 171,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              13,
+              14,
+              15
+            ],
+            "arabic_anchors": [
+              "bl59",
+              "bl5a",
+              "bl5b"
+            ],
+            "scores": [
+              0.6428181400374765,
+              0.10526615773300883,
+              0.0682376562407879
+            ],
+            "matched_terms": [
+              [
+                "الله",
+                "الی",
+                "انتم",
+                "کتاب"
+              ],
+              [
+                "الله",
+                "انتم"
+              ],
+              [
+                "انتم"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 13,
+            "hit": true
+          },
+          {
+            "gate": 14,
+            "printed_start_page": 173,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              13,
+              14,
+              15
+            ],
+            "arabic_anchors": [
+              "bl59",
+              "bl5a",
+              "bl5b"
+            ],
+            "scores": [
+              0.25108574194642214,
+              0.2942828672888994,
+              0.141705566262525
+            ],
+            "matched_terms": [
+              [
+                "الله",
+                "کتاب"
+              ],
+              [
+                "اسم",
+                "اطهر",
+                "الله",
+                "ایات"
+              ],
+              [
+                "ماء"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 14,
+            "hit": true
+          },
+          {
+            "gate": 15,
+            "printed_start_page": 176,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              13,
+              14,
+              15
+            ],
+            "arabic_anchors": [
+              "bl59",
+              "bl5a",
+              "bl5b"
+            ],
+            "scores": [
+              0.2857418629625308,
+              0.14772190591141146,
+              0.0
+            ],
+            "matched_terms": [
+              [
+                "الله"
+              ],
+              [
+                "الله"
+              ],
+              []
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 13,
+            "hit": false
+          },
+          {
+            "gate": 16,
+            "printed_start_page": 177,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              16,
+              17,
+              18
+            ],
+            "arabic_anchors": [
+              "bl5c",
+              "bl5d",
+              "bl5e"
+            ],
+            "scores": [
+              0.5503067496761448,
+              0.30434929001110117,
+              0.0
+            ],
+            "matched_terms": [
+              [
+                "الله",
+                "ذلک",
+                "ظهوری",
+                "عدد",
+                "عدل",
+                "لله",
+                "یظهره",
+                "یوم"
+              ],
+              [
+                "اعظم",
+                "الله",
+                "یوم"
+              ],
+              []
+            ],
+            "masked_word_positions": 8,
+            "predicted_gate": 16,
+            "hit": true
+          },
+          {
+            "gate": 17,
+            "printed_start_page": 180,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              16,
+              17,
+              18
+            ],
+            "arabic_anchors": [
+              "bl5c",
+              "bl5d",
+              "bl5e"
+            ],
+            "scores": [
+              0.26658278406126423,
+              0.4892250787860025,
+              0.0
+            ],
+            "matched_terms": [
+              [
+                "الله",
+                "علی",
+                "یوم"
+              ],
+              [
+                "اعظم",
+                "الله",
+                "یوم"
+              ],
+              []
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 17,
+            "hit": true
+          },
+          {
+            "gate": 18,
+            "printed_start_page": 181,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              16,
+              17,
+              18
+            ],
+            "arabic_anchors": [
+              "bl5c",
+              "bl5d",
+              "bl5e"
+            ],
+            "scores": [
+              0.1670166776710549,
+              0.30650421624158763,
+              0.0
+            ],
+            "matched_terms": [
+              [
+                "یوم"
+              ],
+              [
+                "یوم"
+              ],
+              []
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 17,
+            "hit": false
+          }
+        ]
+      }
+    },
+    "IX": {
+      "arabic_html_sha256": "8975fb968585970cb46da52bc291e6a62d87ec82199b458a93fa37f732b2e108",
+      "primary": {
+        "hits": 4,
+        "gates": 9,
+        "null": {
+          "2": 72,
+          "3": 72,
+          "4": 72
+        },
+        "tail_count": 72,
+        "permutation_count": 216,
+        "p": 0.3333333333333333,
+        "rows": [
+          {
+            "gate": 1,
+            "printed_start_page": 311,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              1,
+              2,
+              3
+            ],
+            "arabic_anchors": [
+              "bl7a",
+              "bl7b",
+              "bl7c"
+            ],
+            "scores": [
+              0.2844371047656922,
+              0.17785860467165268,
+              0.2318128906928869
+            ],
+            "matched_terms": [
+              [
+                "الا",
+                "الله",
+                "بیت",
+                "شهداء",
+                "عبادی",
+                "علی",
+                "فاتقون",
+                "مثقال",
+                "مثل",
+                "مکان",
+                "یوم"
+              ],
+              [
+                "الله",
+                "بیت",
+                "عبادی",
+                "عدل",
+                "لله"
+              ],
+              [
+                "الله",
+                "بیت",
+                "علی",
+                "عنده",
+                "لله",
+                "مرات",
+                "یوم"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 1,
+            "hit": true
+          },
+          {
+            "gate": 2,
+            "printed_start_page": 313,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              1,
+              2,
+              3
+            ],
+            "arabic_anchors": [
+              "bl7a",
+              "bl7b",
+              "bl7c"
+            ],
+            "scores": [
+              0.26088984349804895,
+              0.20070005638762417,
+              0.16844179222744654
+            ],
+            "matched_terms": [
+              [
+                "الا",
+                "الله",
+                "بذلک",
+                "بیت",
+                "شهداء",
+                "عند",
+                "لعلکم",
+                "مثل",
+                "یوم"
+              ],
+              [
+                "الله",
+                "بیت",
+                "عدل",
+                "عند",
+                "لله"
+              ],
+              [
+                "القیمة",
+                "الله",
+                "بیت",
+                "لله",
+                "یوم"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 1,
+            "hit": false
+          },
+          {
+            "gate": 3,
+            "printed_start_page": 314,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              1,
+              2,
+              3
+            ],
+            "arabic_anchors": [
+              "bl7a",
+              "bl7b",
+              "bl7c"
+            ],
+            "scores": [
+              0.28116382102670445,
+              0.05662123043170482,
+              0.252521420074597
+            ],
+            "matched_terms": [
+              [
+                "ارض",
+                "الا",
+                "الله",
+                "بینهما",
+                "ذلک",
+                "ذکری",
+                "عند",
+                "غروب",
+                "مثل",
+                "یوم"
+              ],
+              [
+                "الله",
+                "عند"
+              ],
+              [
+                "الله",
+                "بکل",
+                "بین",
+                "خیر",
+                "مرات",
+                "یوم"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 1,
+            "hit": false
+          },
+          {
+            "gate": 4,
+            "printed_start_page": 317,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              4,
+              5,
+              6
+            ],
+            "arabic_anchors": [
+              "bl7d",
+              "bl7e",
+              "bl7f"
+            ],
+            "scores": [
+              0.3857829337281748,
+              0.16672270963490776,
+              0.2872320516690443
+            ],
+            "matched_terms": [
+              [
+                "الله",
+                "انتم",
+                "بذکر",
+                "بما",
+                "تتقون",
+                "سرکم",
+                "عند"
+              ],
+              [
+                "انتم",
+                "خیر",
+                "ذلک",
+                "نفس"
+              ],
+              [
+                "الله",
+                "الی",
+                "انتم",
+                "اولی",
+                "خیر",
+                "ذلک",
+                "ذکر",
+                "علم",
+                "نفس"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 4,
+            "hit": true
+          },
+          {
+            "gate": 5,
+            "printed_start_page": 318,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              4,
+              5,
+              6
+            ],
+            "arabic_anchors": [
+              "bl7d",
+              "bl7e",
+              "bl7f"
+            ],
+            "scores": [
+              0.18472273855171245,
+              0.060888993314324624,
+              0.325363055173258
+            ],
+            "matched_terms": [
+              [
+                "الله",
+                "عند",
+                "قبل"
+              ],
+              [
+                "نفس"
+              ],
+              [
+                "الله",
+                "الی",
+                "ذکر",
+                "علم",
+                "قبل",
+                "مؤمنین",
+                "نفس"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 6,
+            "hit": false
+          },
+          {
+            "gate": 6,
+            "printed_start_page": 321,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              4,
+              5,
+              6
+            ],
+            "arabic_anchors": [
+              "bl7d",
+              "bl7e",
+              "bl7f"
+            ],
+            "scores": [
+              0.09245023973946442,
+              0.15504840710367196,
+              0.35654114332008807
+            ],
+            "matched_terms": [
+              [
+                "الله",
+                "قبل"
+              ],
+              [
+                "نفس",
+                "کتب"
+              ],
+              [
+                "الارض",
+                "الله",
+                "الی",
+                "بکل",
+                "ذکر",
+                "قبل",
+                "نفس",
+                "کان"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 6,
+            "hit": true
+          },
+          {
+            "gate": 7,
+            "printed_start_page": 322,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              7,
+              8,
+              9
+            ],
+            "arabic_anchors": [
+              "bl7g",
+              "bl7h",
+              "bl7i"
+            ],
+            "scores": [
+              0.06350974910420107,
+              0.0765048580838246,
+              0.3973432905874879
+            ],
+            "matched_terms": [
+              [
+                "الله"
+              ],
+              [
+                "الا"
+              ],
+              [
+                "الا",
+                "الله",
+                "ظهور",
+                "علی",
+                "لعلکم",
+                "یوم"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 9,
+            "hit": false
+          },
+          {
+            "gate": 8,
+            "printed_start_page": 323,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              7,
+              8,
+              9
+            ],
+            "arabic_anchors": [
+              "bl7g",
+              "bl7h",
+              "bl7i"
+            ],
+            "scores": [
+              0.2371710425656282,
+              0.06619171963633076,
+              0.27697076796904285
+            ],
+            "matched_terms": [
+              [
+                "الله",
+                "انتم",
+                "یحبه"
+              ],
+              [
+                "انتم"
+              ],
+              [
+                "الله",
+                "انتم",
+                "ظهور",
+                "یحبه"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 9,
+            "hit": false
+          },
+          {
+            "gate": 9,
+            "printed_start_page": 324,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              7,
+              8,
+              9
+            ],
+            "arabic_anchors": [
+              "bl7g",
+              "bl7h",
+              "bl7i"
+            ],
+            "scores": [
+              0.04766050687588133,
+              0.05741260776766718,
+              0.5294776398238289
+            ],
+            "matched_terms": [
+              [
+                "الله"
+              ],
+              [
+                "الا"
+              ],
+              [
+                "الا",
+                "الله",
+                "امر",
+                "صلوة",
+                "ظهور",
+                "علی",
+                "فرادی",
+                "لعلکم",
+                "محل",
+                "یوم"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 9,
+            "hit": true
+          }
+        ]
+      },
+      "long_match_mask": {
+        "hits": 4,
+        "gates": 9,
+        "null": {
+          "2": 72,
+          "3": 72,
+          "4": 72
+        },
+        "tail_count": 72,
+        "permutation_count": 216,
+        "p": 0.3333333333333333,
+        "rows": [
+          {
+            "gate": 1,
+            "printed_start_page": 311,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              1,
+              2,
+              3
+            ],
+            "arabic_anchors": [
+              "bl7a",
+              "bl7b",
+              "bl7c"
+            ],
+            "scores": [
+              0.2844371047656922,
+              0.17785860467165268,
+              0.2318128906928869
+            ],
+            "matched_terms": [
+              [
+                "الا",
+                "الله",
+                "بیت",
+                "شهداء",
+                "عبادی",
+                "علی",
+                "فاتقون",
+                "مثقال",
+                "مثل",
+                "مکان",
+                "یوم"
+              ],
+              [
+                "الله",
+                "بیت",
+                "عبادی",
+                "عدل",
+                "لله"
+              ],
+              [
+                "الله",
+                "بیت",
+                "علی",
+                "عنده",
+                "لله",
+                "مرات",
+                "یوم"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 1,
+            "hit": true
+          },
+          {
+            "gate": 2,
+            "printed_start_page": 313,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              1,
+              2,
+              3
+            ],
+            "arabic_anchors": [
+              "bl7a",
+              "bl7b",
+              "bl7c"
+            ],
+            "scores": [
+              0.26088984349804895,
+              0.20070005638762417,
+              0.16844179222744654
+            ],
+            "matched_terms": [
+              [
+                "الا",
+                "الله",
+                "بذلک",
+                "بیت",
+                "شهداء",
+                "عند",
+                "لعلکم",
+                "مثل",
+                "یوم"
+              ],
+              [
+                "الله",
+                "بیت",
+                "عدل",
+                "عند",
+                "لله"
+              ],
+              [
+                "القیمة",
+                "الله",
+                "بیت",
+                "لله",
+                "یوم"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 1,
+            "hit": false
+          },
+          {
+            "gate": 3,
+            "printed_start_page": 314,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              1,
+              2,
+              3
+            ],
+            "arabic_anchors": [
+              "bl7a",
+              "bl7b",
+              "bl7c"
+            ],
+            "scores": [
+              0.28116382102670445,
+              0.05662123043170482,
+              0.252521420074597
+            ],
+            "matched_terms": [
+              [
+                "ارض",
+                "الا",
+                "الله",
+                "بینهما",
+                "ذلک",
+                "ذکری",
+                "عند",
+                "غروب",
+                "مثل",
+                "یوم"
+              ],
+              [
+                "الله",
+                "عند"
+              ],
+              [
+                "الله",
+                "بکل",
+                "بین",
+                "خیر",
+                "مرات",
+                "یوم"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 1,
+            "hit": false
+          },
+          {
+            "gate": 4,
+            "printed_start_page": 317,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              4,
+              5,
+              6
+            ],
+            "arabic_anchors": [
+              "bl7d",
+              "bl7e",
+              "bl7f"
+            ],
+            "scores": [
+              0.3857829337281748,
+              0.16672270963490776,
+              0.2872320516690443
+            ],
+            "matched_terms": [
+              [
+                "الله",
+                "انتم",
+                "بذکر",
+                "بما",
+                "تتقون",
+                "سرکم",
+                "عند"
+              ],
+              [
+                "انتم",
+                "خیر",
+                "ذلک",
+                "نفس"
+              ],
+              [
+                "الله",
+                "الی",
+                "انتم",
+                "اولی",
+                "خیر",
+                "ذلک",
+                "ذکر",
+                "علم",
+                "نفس"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 4,
+            "hit": true
+          },
+          {
+            "gate": 5,
+            "printed_start_page": 318,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              4,
+              5,
+              6
+            ],
+            "arabic_anchors": [
+              "bl7d",
+              "bl7e",
+              "bl7f"
+            ],
+            "scores": [
+              0.18472273855171245,
+              0.060888993314324624,
+              0.325363055173258
+            ],
+            "matched_terms": [
+              [
+                "الله",
+                "عند",
+                "قبل"
+              ],
+              [
+                "نفس"
+              ],
+              [
+                "الله",
+                "الی",
+                "ذکر",
+                "علم",
+                "قبل",
+                "مؤمنین",
+                "نفس"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 6,
+            "hit": false
+          },
+          {
+            "gate": 6,
+            "printed_start_page": 321,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              4,
+              5,
+              6
+            ],
+            "arabic_anchors": [
+              "bl7d",
+              "bl7e",
+              "bl7f"
+            ],
+            "scores": [
+              0.09245023973946442,
+              0.15504840710367196,
+              0.35654114332008807
+            ],
+            "matched_terms": [
+              [
+                "الله",
+                "قبل"
+              ],
+              [
+                "نفس",
+                "کتب"
+              ],
+              [
+                "الارض",
+                "الله",
+                "الی",
+                "بکل",
+                "ذکر",
+                "قبل",
+                "نفس",
+                "کان"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 6,
+            "hit": true
+          },
+          {
+            "gate": 7,
+            "printed_start_page": 322,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              7,
+              8,
+              9
+            ],
+            "arabic_anchors": [
+              "bl7g",
+              "bl7h",
+              "bl7i"
+            ],
+            "scores": [
+              0.06350974910420107,
+              0.0765048580838246,
+              0.3973432905874879
+            ],
+            "matched_terms": [
+              [
+                "الله"
+              ],
+              [
+                "الا"
+              ],
+              [
+                "الا",
+                "الله",
+                "ظهور",
+                "علی",
+                "لعلکم",
+                "یوم"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 9,
+            "hit": false
+          },
+          {
+            "gate": 8,
+            "printed_start_page": 323,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              7,
+              8,
+              9
+            ],
+            "arabic_anchors": [
+              "bl7g",
+              "bl7h",
+              "bl7i"
+            ],
+            "scores": [
+              0.2371710425656282,
+              0.06619171963633076,
+              0.27697076796904285
+            ],
+            "matched_terms": [
+              [
+                "الله",
+                "انتم",
+                "یحبه"
+              ],
+              [
+                "انتم"
+              ],
+              [
+                "الله",
+                "انتم",
+                "ظهور",
+                "یحبه"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 9,
+            "hit": false
+          },
+          {
+            "gate": 9,
+            "printed_start_page": 324,
+            "explicit_quotes_removed": 0,
+            "candidates": [
+              7,
+              8,
+              9
+            ],
+            "arabic_anchors": [
+              "bl7g",
+              "bl7h",
+              "bl7i"
+            ],
+            "scores": [
+              0.04766050687588133,
+              0.05741260776766718,
+              0.5294776398238289
+            ],
+            "matched_terms": [
+              [
+                "الله"
+              ],
+              [
+                "الا"
+              ],
+              [
+                "الا",
+                "الله",
+                "امر",
+                "صلوة",
+                "ظهور",
+                "علی",
+                "فرادی",
+                "لعلکم",
+                "محل",
+                "یوم"
+              ]
+            ],
+            "masked_word_positions": 0,
+            "predicted_gate": 9,
+            "hit": true
+          }
+        ]
+      }
+    }
+  }
+}

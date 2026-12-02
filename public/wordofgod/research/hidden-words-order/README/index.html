@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can repeated words restore the order of two Hidden Words?</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Can repeated words restore the order of two Hidden Words?</h1>
+<p>In the published Arabic and Persian <em>Hidden Words</em>, repeated written words recovered the order of the middle two sayings in <strong>23 of 31 decided cases</strong>. There were <strong>8 losses and 6 ties</strong> across 37 quartets. Matching differently spelled words by their abjad sums produced <strong>8 wins, 8 losses and 21 ties</strong>. The word result crossed its prespecified threshold. It was sensitive to where the groups of four began. <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/">Original edition</a> · <a href="../protocol/">Frozen protocol</a> · <a href="../results.json">All scores and omissions</a></p>
+<h2>What the reader can reconstruct</h2>
+<p>Keep sayings 9 and 12 of the Arabic part in place. Present 10 and 11 in unknown order. The word <strong>حصنی</strong> (“My stronghold”) connects 9 to 10. The word <strong>خلقتک</strong> (“I created thee”) connects 11 to 12. Swapping 10 and 11 loses both links. These matches come from the bodies after removing the salutations. The computer used no glosses. The first link is more than a shared subject. In 9, divine love is called a stronghold. In 10, the person addressed is called a stronghold. George Townshend discussed this local group of sayings in his 1954 introduction. <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/2#801311140">Arabic 9</a> · <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/2#406441936">Arabic 10</a> · <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/2#186678244">Arabic 11</a> · <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/2#272950320">Arabic 12</a> · <a href="https://bahai-library.com/townshend_introduction_hidden_words">Townshend’s introduction</a></p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Prediction and sample</th>
+<th align="right">Correct</th>
+<th align="right">Reversed</th>
+<th align="right">Tied</th>
+<th align="right">One-sided p</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Repeated words, Arabic</td>
+<td align="right">10</td>
+<td align="right">3</td>
+<td align="right">4</td>
+<td align="right">.0461</td>
+</tr>
+<tr>
+<td>Repeated words, Persian</td>
+<td align="right">13</td>
+<td align="right">5</td>
+<td align="right">2</td>
+<td align="right">.0481</td>
+</tr>
+<tr>
+<td><strong>Repeated words, pooled primary test</strong></td>
+<td align="right"><strong>23</strong></td>
+<td align="right"><strong>8</strong></td>
+<td align="right"><strong>6</strong></td>
+<td align="right"><strong>.00534</strong></td>
+</tr>
+<tr>
+<td>Different words of equal abjad, Arabic</td>
+<td align="right">2</td>
+<td align="right">2</td>
+<td align="right">13</td>
+<td align="right">.6875</td>
+</tr>
+<tr>
+<td>Different words of equal abjad, Persian</td>
+<td align="right">6</td>
+<td align="right">6</td>
+<td align="right">8</td>
+<td align="right">.6128</td>
+</tr>
+<tr>
+<td><strong>Different words of equal abjad, pooled primary test</strong></td>
+<td align="right"><strong>8</strong></td>
+<td align="right"><strong>8</strong></td>
+<td align="right"><strong>21</strong></td>
+<td align="right"><strong>.5982</strong></td>
+</tr>
+</tbody></table></div>
+<p>The original-language edition has 71 Arabic and 82 Persian sayings. Starting with saying 1 in each part gave 17 and 20 complete groups. The last three Arabic sayings and the last two Persian sayings were set aside. For each group the computer compared the two ways to place its middle pair. The lexical rule gave greater weight to words occurring in fewer sayings. The numerical rule used identical values and written lengths, excluding identical words and anagrams. Six of 37 lexical comparisons gave no ordering preference, as did 21 of 37 numerical comparisons. The lexical rule therefore supplied a correct choice for 23 of all 37 groups, or 74% of the 31 it could decide. <a href="../score.py">Scoring code</a></p>
+<p>Under the comparison model, each middle pair can be flipped independently while its endpoints and pool of nearby vocabulary remain fixed. For 23 or more successes in 31 decisions the exact upper-tail probability is .005337. The threshold was .00833 for each pooled rule, reserving a third of the .05 budget for this branch and splitting it between two rules. The language-specific figures describe contributions to the pooled result. Both languages were previously available to the project. The new element was the prediction about the ordering of these previously available texts.</p>
+<h2>How much does the partition matter?</h2>
+<p>The preselected groups began at saying 1. After scoring, we tested the other three starts descriptively and kept the original rule. With groups beginning at 2, 3 and 4, the pooled word scores were respectively <strong>13 wins to 12 losses</strong>, <strong>16 to 11</strong>, and <strong>14 to 11</strong>. The Arabic direction stayed positive at all four starts. The Persian direction reversed in two of the three shifts. Removing the ten most widely distributed eligible words in each language at the original start left <strong>16 wins, 9 losses and 12 ties</strong>. Pairing sayings by length alone gave <strong>11 wins, 8 losses and 18 ties</strong>. These overlapping views give little basis for assigning a special significance to groups of four or for reconstructing the order of the entire book. <a href="../sensitivity/">Follow-up specification</a> · <a href="../sensitivity.json">All sensitivity results</a></p>
+<h2>What was previously known?</h2>
+<p>Townshend had already drawn attention to consecutive thematic groups. A 1949 letter written on behalf of Shoghi Effendi describes the sayings as having “no sequence.” Moojan Momen reports that Zayn-al-Muqarrabín arranged the sayings under Bahá’u’lláh’s instructions and describes differences among Persian editions. Our question concerns local word echoes in this edition. It cannot settle the sequence of revelation, the existence of an ordered argument, or what belonged in the middle of an otherwise unknown text. We found no earlier report of this precise numerical comparison in the sources checked. It extracts no additional sentence. <a href="https://bahai-library.com/townshend_introduction_hidden_words">Townshend, 1954</a> · <a href="https://bahai-library.com/hornby_lights_guidance_2&chapter=4">Letter on behalf of Shoghi Effendi, §1633</a> · <a href="https://www.iranicaonline.org/articles/kalemat-e-maknuna/">Momen on the manuscript and editions</a></p>
+<h2>Reproduce</h2>
+<p>From the repository root, with Python 3.10 or later, download the official original-language XHTML. The shared parser verifies its SHA-256 digest before reading the two parts. Both commands read only that file. An independent implementation reproduced all 37 lexical and numerical score comparisons to a tolerance of 1e-12.</p>
+<pre><code class="language-sh">curl -fsSL https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words/hidden-words.xhtml -o hidden-words.xhtml
+python3 research/hidden-words-order/score.py hidden-words.xhtml &gt; order-results.json
+python3 research/hidden-words-order/sensitivity.py hidden-words.xhtml &gt; order-sensitivity.json
+diff -u research/hidden-words-order/results.json order-results.json
+diff -u research/hidden-words-order/sensitivity.json order-sensitivity.json
+</code></pre>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

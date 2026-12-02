@@ -3,6 +3,48 @@
     "title": "Original-language and manuscript tests",
     "rows": [
       {
+        "test": "Can original questions locate the Arabic Aqdas paragraphs linked by the editors?",
+        "evidence": "research/aqdas-question-links/README/",
+        "outcome": "20 of 65 eligible holdout questions ranked a linked paragraph first",
+        "observation": "Among 190 Arabic paragraphs, 40 of 65 also placed a linked paragraph in the top five. English supplied editorial reference labels only.",
+        "significance": "Predefined mean reciprocal rank .437 versus .108 under within-block relabeling, p = .00005",
+        "statistic": "Zero of 19,999 relabelings reached the observed score. Masking marked quotations gave .368 overall, and .073 for the seven affected questions.",
+        "prior": "The editorial links were already published",
+        "attribution": "The project measured recovery from original word fragments. Common subjects, Arabic phrases and direct quotations can supply the match."
+      },
+      {
+        "test": "Can repeated words restore the local order of two Hidden Words?",
+        "evidence": "research/hidden-words-order/README/",
+        "outcome": "23 wins, 8 losses and 6 ties in 37 local choices",
+        "observation": "Among decided cases, Arabic gave 10 wins in 13 and Persian gave 13 in 18. Each choice kept the outside sayings fixed.",
+        "significance": "Exact one-sided p = .00534, below the prespecified .00833 threshold",
+        "statistic": "Shifting the start of the groups of four produced scores of 13–12, 16–11 and 14–11. The effect depends on the partition.",
+        "prior": "Local thematic groups were previously discussed",
+        "attribution": "Townshend discussed Arabic 9–13. Momen documents the arrangement history and differences among Persian editions.",
+        "prior_source": "https://bahai-library.com/townshend_introduction_hidden_words",
+        "prior_link_text": "Townshend’s introduction"
+      },
+      {
+        "test": "Do equal abjad values restore those same local positions?",
+        "evidence": "research/hidden-words-order/README/",
+        "outcome": "8 wins, 8 losses and 21 ties",
+        "observation": "The rule linked different words only when they had equal abjad sums and equal lengths, excluding rearrangements of the same letters.",
+        "significance": "Exact one-sided p = .598",
+        "statistic": "The rule selected an order for 16 of 37 quartets and picked the printed order in 8 of them.",
+        "prior": "New test in this register",
+        "attribution": "This result concerns the specific numerical rule and study edition."
+      },
+      {
+        "test": "Can Persian exposition identify the same-numbered neighboring Arabic Bayán gate?",
+        "evidence": "research/bayan-gate-retrieval/README/",
+        "outcome": "4 of 9 reserved gates retrieved from three candidates each",
+        "observation": "The exact-word rule retrieved 8 of 15 development gates. In the reserved ninth unity some matching chapter numbers concern different subjects.",
+        "significance": "Exact local permutation p = .333",
+        "statistic": "72 of 216 relabelings retrieved at least four reserved gates. Masking exact four-word runs did not affect that outcome.",
+        "prior": "The separate Bayáns and their numbering are established",
+        "attribution": "The held-out test measures matching by shared spellings after removing rubrics and chapter numbers."
+      },
+      {
         "test": "What is the reader asked to ponder in the Fire Tablet?",
         "evidence": "research/fire-tablet/README/",
         "outcome": "Two verbal pairings recur in the same order in the longer Arabic text",

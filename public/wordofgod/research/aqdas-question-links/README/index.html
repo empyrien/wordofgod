@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can an original question locate a cited paragraph of the Aqdas?</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Can an original question locate a cited paragraph of the Aqdas?</h1>
+<p>A fixed Arabic-script character-matching method ranked the official note-linked paragraph first for 20 of 65 eligible holdout questions. The experiment tested whether each original question alone could retrieve a passage the editors of the authorized English edition had explicitly linked to that question. The retriever used the question and the 190 original Arabic paragraphs. Some questions embed Arabic formulas or citations in Persian wording. The retriever processes all this wording as Arabic-script text, and the quotation sensitivity removes only marked spans. The English notes supplied evaluation labels. <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/kitab-i-aqdas/8">Original Questions and Answers</a> · <a href="https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas">Authorized English edition</a></p>
+<h2>Holdout results</h2>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Measure</th>
+<th align="right">Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Eligible questions in 31–103</td>
+<td align="right">65 of 73</td>
+</tr>
+<tr>
+<td>Mean reciprocal rank of highest-ranked linked paragraph</td>
+<td align="right">0.4374</td>
+</tr>
+<tr>
+<td>Mean reciprocal rank under local relabeling</td>
+<td align="right">0.1076</td>
+</tr>
+<tr>
+<td>Central 95% of relabeled mean reciprocal ranks</td>
+<td align="right">0.0397–0.2025</td>
+</tr>
+<tr>
+<td>One-sided permutation p-value</td>
+<td align="right">0.00005</td>
+</tr>
+<tr>
+<td>Median rank</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td>Ranked 1st</td>
+<td align="right">20 of 65</td>
+</tr>
+<tr>
+<td>Ranked in the top 5</td>
+<td align="right">40 of 65</td>
+</tr>
+<tr>
+<td>Ranked in the top 10</td>
+<td align="right">49 of 65</td>
+</tr>
+</tbody></table></div>
+<p>No result from 19,999 relabelings equaled or exceeded the observed mean reciprocal rank. This met the prespecified threshold of 0.05/3. Each draw permutes labels within each block of ten paragraphs and preserves the overlap of links across questions. The inference depends on treating labels within those blocks as interchangeable under the null. Nearby paragraphs can cover different topics, so this test leaves topic similarity as one possible source of retrieval signal.</p>
+<p>Removing marked quotations dropped mean reciprocal rank from 0.4374 to 0.3681 across all 65 questions. On the seven questions with a marked quotation removed, it dropped from 0.7162 to 0.0731. With marked quotations removed, 16 of 65 linked results ranked first and 35 of 65 ranked in the top five. Unmarked shared wording can still contribute to the remaining performance. The notes also provide only the editors’ selected links, so an unlinked result may still be relevant.</p>
+<h2>Worked example</h2>
+<p>Question 31 quotes the clause concerning three divorces. The retriever places paragraph 68 first, which agrees with note 101. The matching phrase is <strong>بعد طلقات ثلاث</strong>. The lowest-ranked linked result comes from question 43, which asks about betrothal before maturity. The retriever ranks its note-linked paragraph 63 in 132nd place. <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/kitab-i-aqdas/8#797848183">Original question 31</a> · <a href="https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/14#233242957">Note 101</a> · <a href="https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/14#536663269">Note 88</a></p>
+<p>Question 32 is the first holdout question without a marked quotation whose linked paragraph ranks first. It asks about exalting the two Houses and the sites associated with the throne. It shares <strong>بيتين</strong> (two Houses) and <strong>مقامات</strong> (sites) with paragraph 133, while its <strong>مستقرّ عرش</strong> echoes the passage’s <strong>استقرّ عرش</strong>. The runner-up, paragraph 117, shares <strong>ارتفاع</strong> (raising or exalting) but uses it for raising the Word. Note 154 links question 32 to paragraph 133. <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/kitab-i-aqdas/8#797848186">Original question 32</a> · <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/kitab-i-aqdas/6#878752010">Paragraph 133</a> · <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/kitab-i-aqdas/6#226780678">Paragraph 117</a> · <a href="https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/15#652418129">Note 154</a></p>
+<h2>Reproduce</h2>
+<p>Use Python 3.10 or later from this directory. The script uses the standard library and the repository’s existing original-language question parser at <code>../abjad-weights/questions.py</code>. The official XHTML downloads can also be supplied from local files.</p>
+<pre><code class="language-sh">curl -fL &#39;https://www.bahai.org/fa/library/authoritative-texts/bahaullah/kitab-i-aqdas/kitab-i-aqdas.xhtml&#39; -o aqdas-original.xhtml
+curl -fL &#39;https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/kitab-i-aqdas.xhtml&#39; -o aqdas-english.xhtml
+python3 retrieve.py aqdas-original.xhtml aqdas-english.xhtml
+</code></pre>
+<p><a href="../protocol/">The frozen protocol</a> defines eligibility, normalization, ranks and the null. <a href="../results.json">The result file</a> records source and code SHA-256 hashes, each eligible query, all linked notes, every rank with and without quotation removal, and the eight questions missing a qualifying note link. Rank arrays follow paragraph order 1–190. The protocol’s phrase “geographic position” refers to position in the sequence of paragraphs.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

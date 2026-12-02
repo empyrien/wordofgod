@@ -4,6 +4,30 @@ Before starting another test, check its source, outcome, statistical result and 
 
 ## Original-language and manuscript tests
 
+### [Can original questions locate the Arabic Aqdas paragraphs linked by the editors?](aqdas-question-links/README.md)
+
+- **20 of 65 eligible holdout questions ranked a linked paragraph first.** Among 190 Arabic paragraphs, 40 of 65 also placed a linked paragraph in the top five. English supplied editorial reference labels only.
+- **Statistical significance** · Predefined mean reciprocal rank .437 versus .108 under within-block relabeling, p = .00005. Zero of 19,999 relabelings reached the observed score. Masking marked quotations gave .368 overall, and .073 for the seven affected questions.
+- **Previously known?** The editorial links were already published. The project measured recovery from original word fragments. Common subjects, Arabic phrases and direct quotations can supply the match.
+
+### [Can repeated words restore the local order of two Hidden Words?](hidden-words-order/README.md)
+
+- **23 wins, 8 losses and 6 ties in 37 local choices.** Among decided cases, Arabic gave 10 wins in 13 and Persian gave 13 in 18. Each choice kept the outside sayings fixed.
+- **Statistical significance** · Exact one-sided p = .00534, below the prespecified .00833 threshold. Shifting the start of the groups of four produced scores of 13–12, 16–11 and 14–11. The effect depends on the partition.
+- **Previously known?** Local thematic groups were previously discussed. Townshend discussed Arabic 9–13. Momen documents the arrangement history and differences among Persian editions. [Townshend’s introduction](https://bahai-library.com/townshend_introduction_hidden_words)
+
+### [Do equal abjad values restore those same local positions?](hidden-words-order/README.md)
+
+- **8 wins, 8 losses and 21 ties.** The rule linked different words only when they had equal abjad sums and equal lengths, excluding rearrangements of the same letters.
+- **Statistical significance** · Exact one-sided p = .598. The rule selected an order for 16 of 37 quartets and picked the printed order in 8 of them.
+- **Previously known?** New test in this register. This result concerns the specific numerical rule and study edition.
+
+### [Can Persian exposition identify the same-numbered neighboring Arabic Bayán gate?](bayan-gate-retrieval/README.md)
+
+- **4 of 9 reserved gates retrieved from three candidates each.** The exact-word rule retrieved 8 of 15 development gates. In the reserved ninth unity some matching chapter numbers concern different subjects.
+- **Statistical significance** · Exact local permutation p = .333. 72 of 216 relabelings retrieved at least four reserved gates. Masking exact four-word runs did not affect that outcome.
+- **Previously known?** The separate Bayáns and their numbering are established. The held-out test measures matching by shared spellings after removing rubrics and chapter numbers.
+
 ### [What is the reader asked to ponder in the Fire Tablet?](fire-tablet/README.md)
 
 - **Two verbal pairings recur in the same order in the longer Arabic text.** The Mihdí preface pairs pondering with suffering and then with reading. The two pairings return at the Pen’s pause and in the closing sentence. Three handwritten copies begin later and preserve the final pair.

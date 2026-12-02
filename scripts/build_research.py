@@ -22,6 +22,10 @@ REPO = "https://github.com/empyrien/wordofgod"
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+hidden-words-order/README.md hidden-words-order/protocol.md hidden-words-order/score.py hidden-words-order/results.json
+hidden-words-order/sensitivity.md hidden-words-order/sensitivity.py hidden-words-order/sensitivity.json
+aqdas-question-links/README.md aqdas-question-links/protocol.md aqdas-question-links/retrieve.py aqdas-question-links/results.json
+bayan-gate-retrieval/README.md bayan-gate-retrieval/protocol.md bayan-gate-retrieval/score.py bayan-gate-retrieval/results.json
 fire-tablet/README.md fire-tablet/trace.py fire-tablet/results.json
 abjad-weights/README.md abjad-weights/protocol.md abjad-weights/name-protocol.md abjad-weights/letter-table.md
 abjad-weights/questions.py abjad-weights/model_core.py abjad-weights/controls.py abjad-weights/experiment.py
@@ -69,6 +73,10 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "hidden-words-order/results.json": ("Two ways to restore all 37 pairs of middle sayings", "hidden-words-order/README.md"),
+    "hidden-words-order/sensitivity.json": ("Partition offsets, frequent words and length-only ordering checks", "hidden-words-order/README.md"),
+    "aqdas-question-links/results.json": ("190 paragraph ranks for each of 65 questions, before and after quotation masking", "aqdas-question-links/README.md"),
+    "bayan-gate-retrieval/results.json": ("Exact-word retrieval of neighboring Arabic Bayán gates from Persian exposition", "bayan-gate-retrieval/README.md"),
     "fire-tablet/results.json": ("Four references to pondering in the longer Arabic Fire Tablet", "fire-tablet/README.md"),
     "abjad-weights/table.json": ("The 209 numerical entries in the Báb’s Tablet of Letters transcription", "abjad-weights/letter-table.md"),
     "abjad-weights/results.json": ("Two literal weight matrices tested against 103 published question–answer pairs", "abjad-weights/README.md"),
