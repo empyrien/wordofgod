@@ -62,9 +62,9 @@ h3 { font-size: clamp(1.95rem, 3vw, 2.75rem); line-height: 1.1; letter-spacing: 
 .source-examples p { margin-top: .7rem; }
 .source-examples p { color: var(--muted); }
 .source-examples a { display: inline-block; margin-top: .8rem; font-size: .93rem; }
-.research-status { border-top: 1px solid var(--line); margin-top: 2rem; padding-top: 1.4rem; }
-.research-status h3 { font: 600 1rem/1.5 var(--sans); letter-spacing: normal; }
-.research-status p { max-width: 80ch; margin-top: .3rem; color: var(--muted); }
+.featured-reading { padding-block: clamp(2.8rem, 5vw, 4.5rem); border-bottom: 1px solid var(--line); }
+.featured-reading p { max-width: 76ch; margin-top: .8rem; color: var(--muted); }
+.featured-reading .actions { margin-top: 1.1rem; }
 .invitation { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 3rem; padding-block: clamp(3rem, 5.5vw, 5rem); }
 .invitation p { color: var(--muted); max-width: 67ch; margin-top: 1rem; }
 footer { background: #193e34; color: #fcf7e7; }

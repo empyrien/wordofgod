@@ -31,3 +31,11 @@ One concrete prospective rule is to retain alignments with exactly one substitut
 ## 7. Distinguish vocalization, rhyme and the words being read
 
 **Control for an eventual decoding rule.** The Báb’s Persian dowry passage supplies a known case in which counting a doubled lām gives the stated 95. To investigate a new passage, identify who supplied the vowel marks or shaddas where known. Transcribe both the marks as seen and the underlying letters across matched passages. Fix word endings and the treatment of shadda before calculating rhyme or abjad; compare the same words across witnesses and control for language and grammatical endings. Orthographic differences or changes in rhyme concentration alone recover no sentence. A claim that the marks select words needs a separate extraction rule, independent readers and a withheld passage. [Verified Persian example](persian-bayan-vi-7.md) · [Original page](https://www.datocms-assets.com/74307/1741865146-inba_v062-full-doc.pdf#page=205)
+
+## 8. Find an early copy of the Fire Tablet with the full address to Mihdí
+
+The longer Arabic edition contains four uses of the verb for pondering. INBA 30, 33 and 81 start at the second invocation and contain the final two. A contributor with access to another copy can check its opening, record both edges of the preface, and compare the four passages against the [edition and facsimile references](fire-tablet/README.md). A witness that reproduces the opening conditional would help establish how the longer text circulated.
+
+## Related comparisons already in print
+
+Two other patterns considered in this search already have published precedents. E. G. Browne compared the Báb’s groups of three, four, six and six across gemstones, calendar months and book volumes. In the Persian *Hidden Words*, Hassan Momtaz and Tom Price drew attention to the seed-and-watering passage shared by nos. 33 and 78. These are starting points for further comparisons. [Browne’s index](https://bahai-library.com/pdf/b/browne_nuqtat_kaf_introduction_scan.pdf#page=30) · [Momtaz, note 10](https://oceanoflights.org/file/Mr-Momtaz-Article_3.pdf#page=18) · [Price, discussion from 44 minutes](https://anis.oceanlibrary.com/media/price-transformation-of-the-world-part-2)

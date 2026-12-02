@@ -22,6 +22,7 @@ REPO = "https://github.com/empyrien/wordofgod"
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+fire-tablet/README.md fire-tablet/trace.py fire-tablet/results.json
 abjad-weights/README.md abjad-weights/protocol.md abjad-weights/name-protocol.md abjad-weights/letter-table.md
 abjad-weights/questions.py abjad-weights/model_core.py abjad-weights/controls.py abjad-weights/experiment.py
 abjad-weights/table_check.py abjad-weights/name_check.py abjad-weights/table.json abjad-weights/results.json abjad-weights/name-results.json
@@ -68,6 +69,7 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "fire-tablet/results.json": ("Four references to pondering in the longer Arabic Fire Tablet", "fire-tablet/README.md"),
     "abjad-weights/table.json": ("The 209 numerical entries in the Báb’s Tablet of Letters transcription", "abjad-weights/letter-table.md"),
     "abjad-weights/results.json": ("Two literal weight matrices tested against 103 published question–answer pairs", "abjad-weights/README.md"),
     "abjad-weights/name-results.json": ("Reconstructing the numbers attached to 209 individual names", "abjad-weights/README.md"),

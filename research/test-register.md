@@ -4,6 +4,12 @@ Before starting another test, check its source, outcome, statistical result and 
 
 ## Original-language and manuscript tests
 
+### [What is the reader asked to ponder in the Fire Tablet?](fire-tablet/README.md)
+
+- **Two verbal pairings recur in the same order in the longer Arabic text.** The Mihdí preface pairs pondering with suffering and then with reading. The two pairings return at the Pen’s pause and in the closing sentence. Three handwritten copies begin later and preserve the final pair.
+- **Statistical significance** · Descriptive close reading. Four uses of the verb in 55 paragraphs. Among the 36 opening laments, the 28th alone lacks the repeated “where?” question. The test was exploratory.
+- **Previously known?** Partly known. Farid Radmehr identifies three invitations to ponder. The fuller opening adds a fourth and reveals the alternating pairings. Historical priority for this specific comparison remains open. [Radmehr, p. 186](https://irfancolloquia.org/pdf/safini9_radmehr_fire.pdf#page=13)
+
 ### [Can the Báb’s letter table answer a query about the number beside a written name?](abjad-weights/README.md)
 
 - **165 of 209 numerical entries recovered.** The name’s written-letter sum selected its unique correct column 164 times when the row was supplied. A second column tied in one case.
