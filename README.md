@@ -20,7 +20,7 @@ The [research directory](research/) contains source citations, tested hypotheses
 
 ## Publish an update
 
-Edit the source reports and datasets in `research/`. Update the catalogue definitions in the build script when adding a dataset. Add each test’s outcome, significance, prior source status and evidence link to [test-register.json](public/wordofgod/test-register.json), then rebuild the repository register. Edit the [public homepage](public/wordofgod/index.html) when a result advances the search for a recoverable passage of guidance. Individual experiments and their outcomes belong in the register. The contribution page lives alongside it. Python 3.9+ and Node.js 20+ can rebuild the project without downloading packages.
+Edit the source reports and datasets in `research/`. Update the catalogue definitions in the build script when adding a dataset. Add each test’s outcome, significance, prior source status and evidence link to [test-register.json](public/wordofgod/test-register.json), then rebuild the repository register. Use the [public homepage](public/wordofgod/index.html) to introduce documented features of the Writings and share project findings that readers can verify. For a new finding, cite the source and describe what earlier scholarship already records. Individual hypotheses, protocols and experiment outcomes belong in the register. The contribution page lives alongside it. Python 3.9+ and Node.js 20+ can rebuild the project without downloading packages.
 
 ```sh
 python3 scripts/build_research.py

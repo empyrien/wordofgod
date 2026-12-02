@@ -39,16 +39,15 @@ nav a:hover, nav a[aria-current="page"] { text-decoration: underline; }
 .hero { display: grid; grid-template-columns: 1.35fr 1fr; gap: clamp(2.7rem, 7vw, 7rem); align-items: center; padding-block: clamp(3rem, 6.2vw, 6rem); }
 h1 { font-size: clamp(4rem, 7.3vw, 7.25rem); line-height: .94; letter-spacing: -.035em; }
 h1 em { display: block; color: var(--teal); font-weight: 400; }
-.hero-copy, .approaches { min-width: 0; }
+.hero-copy { min-width: 0; }
 .hero-copy h1 { font-size: clamp(3.8rem, 6.5vw, 6.2rem); text-wrap: balance; }
 .mission { max-width: 49ch; margin-top: 1.35rem; font-size: clamp(1.13rem, 1.5vw, 1.32rem); line-height: 1.48; }
-.question { max-width: 56ch; margin-top: .85rem; color: var(--muted); }
-.approaches { padding-left: clamp(1.5rem, 3.1vw, 3rem); border-left: 1px solid var(--line); }
-.approaches h2 { font-size: clamp(2.1rem, 3.2vw, 3rem); }
-.approaches dl { margin: 1.2rem 0 0; }
-.approaches dt { font-weight: 600; }
-.approaches dd { margin: .2rem 0 0; color: var(--muted); font-size: .96rem; line-height: 1.5; }
-.approaches dd + dt { margin-top: 1rem; }
+.introduction { max-width: 54ch; margin-top: .9rem; color: var(--muted); }
+.talisman { max-width: 23rem; margin-inline: auto; }
+.talisman img { display: block; width: 100%; height: auto; }
+.talisman figcaption { margin-top: .8rem; font-size: .87rem; line-height: 1.55; color: var(--muted); }
+.talisman strong { display: block; color: var(--ink); font: 400 1.6rem/1.2 var(--serif); margin-bottom: .32rem; }
+.talisman strong span { font-style: italic; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem 1.4rem; }
 .hero-copy .actions { margin-top: 1.55rem; }
 .primary { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; border-radius: .16rem; padding: .68rem 1.15rem; color: white; background: var(--teal); font-size: .95rem; font-weight: 600; text-decoration: none; }
@@ -56,12 +55,17 @@ h1 em { display: block; color: var(--teal); font-weight: 400; }
 .text-link, .archive-link a { font-size: .93rem; font-weight: 580; }
 h2 { font-size: clamp(2.6rem, 4.5vw, 4.2rem); line-height: 1.02; letter-spacing: -.025em; }
 h3 { font-size: clamp(1.95rem, 3vw, 2.75rem); line-height: 1.1; letter-spacing: -.02em; }
-.status { padding-block: clamp(2.9rem, 5.5vw, 5.3rem); background: #edf0e7; border-block: 1px solid var(--line); }
+.sources, .status { padding-block: clamp(2.9rem, 5.5vw, 5.3rem); }
+.sources { background: #edf0e7; border-block: 1px solid var(--line); }
+.source-examples { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; margin-top: 2rem; }
+.source-examples h3, .status-layout h3 { font-size: clamp(1.8rem, 2.6vw, 2.5rem); }
+.source-examples p, .status-layout h3 + p { margin-top: .7rem; }
+.source-examples p { color: var(--muted); }
+.source-examples a { display: inline-block; margin-top: .8rem; font-size: .93rem; }
+.status { border-bottom: 1px solid var(--line); }
 .status-layout { display: grid; grid-template-columns: .85fr 1.55fr; gap: clamp(2rem, 7vw, 6.3rem); }
 .status-layout p, .invitation p { color: var(--muted); }
-.status-layout strong { color: var(--ink); }
 .status-layout p + p, .status-layout .actions { margin-top: .85rem; }
-.status-layout h3 { margin: 1.8rem 0 .65rem; }
 .invitation { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 3rem; padding-block: clamp(3rem, 5.5vw, 5rem); }
 .invitation p { max-width: 67ch; margin-top: 1rem; }
 footer { background: #193e34; color: #fcf7e7; }
@@ -77,10 +81,10 @@ footer { background: #193e34; color: #fcf7e7; }
   .masthead-inner { min-height: 3.85rem; }
   .wordmark { font-size: 1.72rem; }
   nav a { font-size: .87rem; }
-  .hero, .status-layout, .invitation { grid-template-columns: 1fr; }
+  .hero, .status-layout, .invitation, .source-examples { grid-template-columns: 1fr; }
   .hero { gap: 2.2rem; padding-block: 2.8rem; }
   .hero-copy h1 { font-size: clamp(3.2rem, 12vw, 4.4rem); }
-  .approaches { border-left: 0; border-top: 1px solid var(--line); padding: 1.55rem 0 0; }
+  .source-examples { gap: 1.6rem; }
   h1 { font-size: clamp(3.65rem, 12vw, 5rem); }
   .invitation { gap: 1.35rem; }
   .invitation .primary { justify-self: start; }
