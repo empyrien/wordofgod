@@ -22,6 +22,9 @@ REPO = "https://github.com/empyrien/wordofgod"
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+abjad-weights/README.md abjad-weights/protocol.md abjad-weights/name-protocol.md abjad-weights/letter-table.md
+abjad-weights/questions.py abjad-weights/model_core.py abjad-weights/controls.py abjad-weights/experiment.py
+abjad-weights/table_check.py abjad-weights/name_check.py abjad-weights/table.json abjad-weights/results.json abjad-weights/name-results.json
 README.md Findings.md Reproduce.md persian-bayan-vi-7.md proposed-original-reading.md measurements.json
 decipherment.md frontiers.md handoff-review.md header_review.py headers-review.md pitfalls.md quotation-review.md ring-passage.md tested-hypotheses-registry.json
 plaintext/README.md plaintext/protocol.md plaintext/test_endings.py plaintext/results.json
@@ -65,6 +68,9 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "abjad-weights/table.json": ("The 209 numerical entries in the Báb’s Tablet of Letters transcription", "abjad-weights/letter-table.md"),
+    "abjad-weights/results.json": ("Two literal weight matrices tested against 103 published question–answer pairs", "abjad-weights/README.md"),
+    "abjad-weights/name-results.json": ("Reconstructing the numbers attached to 209 individual names", "abjad-weights/README.md"),
     "bayan-reply/names.json": ("Jawád and Wahháb, their destinations, and words that follow them", "bayan-reply/README.md"),
     "book-pointers/results.json": ("Absolute word addresses and a known four-word abjad signature", "book-pointers/README.md"),
     "word-bags/challenges.json": ("Nineteen blinded queries with four unordered abjad values each", "word-bags/README.md"),

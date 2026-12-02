@@ -3,6 +3,26 @@
     "title": "Original-language and manuscript tests",
     "rows": [
       {
+        "test": "Can the Báb’s letter table answer a query about the number beside a written name?",
+        "evidence": "research/abjad-weights/README/",
+        "outcome": "165 of 209 numerical entries recovered",
+        "observation": "The name’s written-letter sum selected its unique correct column 164 times when the row was supplied. A second column tied in one case.",
+        "significance": "Reconstruction of a source-defined arithmetic relationship",
+        "statistic": "In 999 permutations of the letter values the largest match count was four. The ten nonzero column rotations recovered at most one entry.",
+        "prior": "Abjad meaning documented in the tablet",
+        "attribution": "The agreement rate is specific to this transcription. A second typed edition reproduces the 19 final-column numbers."
+      },
+      {
+        "test": "Do two source-derived matrices rank the right published answer to a natural-language question?",
+        "evidence": "research/abjad-weights/README/",
+        "outcome": "Each ranked the correct answer first once in 103 questions",
+        "observation": "The Báb’s table returned answer 56 first for every question. A matrix made from the Long Healing Prayer also scored one. Ordinary word matching gave 46 unique correct first choices.",
+        "significance": "Neither passed the registered randomization controls",
+        "statistic": "Median correct-answer ranks were 52 and 48. Mean reciprocal ranks were .0504 and .0590 versus .5733 for word matching.",
+        "prior": "Modern query interface proposed here",
+        "attribution": "Matrix order and values come from the sources. The word bins, retrieval rule and test questions were chosen for this experiment."
+      },
+      {
         "test": "Can four unknown words and their order be recovered from scrambled abjad values?",
         "evidence": "research/word-bags/README/",
         "outcome": "15 of 19 passages recovered blind from the complete volume",

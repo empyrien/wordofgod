@@ -4,6 +4,18 @@ Before starting another test, check its source, outcome, statistical result and 
 
 ## Original-language and manuscript tests
 
+### [Can the Báb’s letter table answer a query about the number beside a written name?](abjad-weights/README.md)
+
+- **165 of 209 numerical entries recovered.** The name’s written-letter sum selected its unique correct column 164 times when the row was supplied. A second column tied in one case.
+- **Statistical significance** · Reconstruction of a source-defined arithmetic relationship. In 999 permutations of the letter values the largest match count was four. The ten nonzero column rotations recovered at most one entry.
+- **Previously known?** Abjad meaning documented in the tablet. The agreement rate is specific to this transcription. A second typed edition reproduces the 19 final-column numbers.
+
+### [Do two source-derived matrices rank the right published answer to a natural-language question?](abjad-weights/README.md)
+
+- **Each ranked the correct answer first once in 103 questions.** The Báb’s table returned answer 56 first for every question. A matrix made from the Long Healing Prayer also scored one. Ordinary word matching gave 46 unique correct first choices.
+- **Statistical significance** · Neither passed the registered randomization controls. Median correct-answer ranks were 52 and 48. Mean reciprocal ranks were .0504 and .0590 versus .5733 for word matching.
+- **Previously known?** Modern query interface proposed here. Matrix order and values come from the sources. The word bins, retrieval rule and test questions were chosen for this experiment.
+
 ### [Can four unknown words and their order be recovered from scrambled abjad values?](word-bags/README.md)
 
 - **15 of 19 passages recovered blind from the complete volume.** With the source pages withheld the decoder recovered two. An independently scored scenario supplied the true first word and resolved all 19 in the complete volume.

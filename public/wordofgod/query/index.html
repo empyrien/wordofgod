@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ed">
+  <title>Letter-value query experiment · Word of God</title>
+  <link rel="stylesheet" href="../site.css">
+  <style>
+    .query { max-width: 44rem; margin-inline: auto; padding-block: clamp(2rem, 7vw, 5rem); }
+    .query h1 { font-size: clamp(2.9rem, 8vw, 5rem); line-height: 1; margin-bottom: 1rem; }
+    .query h2 { font-size: 2.25rem; margin-bottom: .6rem; }
+    .query form, .query section { margin-top: 1.6rem; }
+    .query label { display: block; font-weight: 600; margin-bottom: .4rem; }
+    .query textarea, .query select, .query input { display: block; max-width: 100%; padding: .6rem; margin-bottom: 1rem; background: white; color: var(--ink); font: inherit; border: 1px solid var(--muted); border-radius: .18rem; }
+    .query textarea { width: 100%; resize: vertical; }
+    .query button { border: 1px solid transparent; font-family: inherit; cursor: pointer; }
+    .query button:disabled { opacity: .65; cursor: default; }
+    .query :is(button, select, textarea, input):focus-visible { outline: 3px solid #ba7139; outline-offset: .16rem; }
+    .query [role="status"] { margin-top: .8rem; color: var(--muted); }
+    .query ol { padding-inline-start: 1.6rem; }
+    .query li { padding-block: .25rem; }
+  </style>
+  <script src="./query.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="wordmark" href="../"><span class="book-mark" aria-hidden="true"></span>Word of God</a>
+    </div>
+  </header>
+  <main id="main" class="wrap query">
+    <h1>Letter-value query experiment</h1>
+    <p>Rank existing answers from Bahá’u’lláh’s <cite>Questions and Answers</cite> using letter values. Each experimental ranking model placed the published answer first only once in 103 test questions. <a href="../research/abjad-weights/README/">Read the method and results</a>.</p>
+    <form id="query-form">
+      <label for="query-text">Query in Arabic or Persian</label>
+      <textarea id="query-text" dir="auto" rows="4" spellcheck="false" maxlength="4000" required></textarea>
+      <label for="query-matrix">Weight matrix</label>
+      <select id="query-matrix">
+        <option value="table">The Báb’s Tablet of the Letters</option>
+        <option value="prayer">Long Healing Prayer</option>
+      </select>
+      <button id="query-submit" class="primary" type="submit" disabled>Rank answers</button>
+    </form>
+    <p id="query-status" role="status"></p>
+    <noscript><p>Enable JavaScript to run the experiment.</p></noscript>
+    <section id="query-results" aria-labelledby="query-results-title" hidden>
+      <h2 id="query-results-title">Top answers</h2>
+      <ol id="query-links"></ol>
+    </section>
+    <section aria-labelledby="name-lookup-title">
+      <h2 id="name-lookup-title">Look up a name’s number</h2>
+      <p id="name-lookup-description">Add the written letters’ abjad values and find matching cells in the Báb’s Tablet of the Letters. Different spellings can have the same value.</p>
+      <form id="name-lookup-form">
+        <label for="name-lookup-text">One word in Arabic or Persian, such as <bdi lang="ar">وحيد</bdi></label>
+        <input id="name-lookup-text" type="text" dir="auto" spellcheck="false" maxlength="128" aria-describedby="name-lookup-description" required>
+        <button id="name-lookup-submit" class="primary" type="submit" disabled>Look up</button>
+      </form>
+      <p id="name-lookup-status" role="status"></p>
+    </section>
+  </main>
+</body>
+</html>

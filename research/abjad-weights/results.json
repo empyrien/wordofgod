@@ -1,0 +1,3157 @@
+{
+  "edition_sha256": [
+    "5ce725c72ffa07947c725cdea956a178917e158bfd3d803bd1f667b353b8c80d",
+    "50ece4fe0e82dbf2d02984384b5d60f4ed1b87b4935df9c338f1360c3d64ec2c"
+  ],
+  "pairs": 103,
+  "dropped": {
+    "questions": {},
+    "answers": {}
+  },
+  "mapped_tokens": {
+    "questions": 1697,
+    "answers": 2898
+  },
+  "synthetic_planted_correct": 11,
+  "synthetic_tied_midrank": 6,
+  "metrics": {
+    "table": {
+      "mrr": 0.05035850550522892,
+      "median_rank": 52.0,
+      "top_one_credit": 1.0,
+      "top_one_unique": 1,
+      "questions_with_tied_first": 0
+    },
+    "prayer": {
+      "mrr": 0.059008397307191734,
+      "median_rank": 48.0,
+      "top_one_credit": 1.0,
+      "top_one_unique": 1,
+      "questions_with_tied_first": 9
+    },
+    "multiplication": {
+      "mrr": 0.05063952184791712,
+      "median_rank": 52.0,
+      "top_one_credit": 1.0,
+      "top_one_unique": 1,
+      "questions_with_tied_first": 0
+    },
+    "word_matching": {
+      "mrr": 0.5732824994330709,
+      "median_rank": 2.0,
+      "top_one_credit": 47.0,
+      "top_one_unique": 46,
+      "questions_with_tied_first": 3
+    },
+    "abjad_weighted_word_matching": {
+      "mrr": 0.562321354732293,
+      "median_rank": 2.0,
+      "top_one_credit": 48.33333333333333,
+      "top_one_unique": 48,
+      "questions_with_tied_first": 1
+    }
+  },
+  "controls": {
+    "trace": {
+      "seed": 19011,
+      "draws_per_control": 999,
+      "numpy_version": "2.3.5",
+      "generator": "numpy.random.Generator(numpy.random.PCG64(seed))",
+      "permutation_sizes_in_draw_order": [
+        19,
+        11,
+        28,
+        103
+      ],
+      "permutation_axes_in_draw_order": [
+        "rows",
+        "columns",
+        "letters",
+        "answers"
+      ],
+      "permutations_sha256_le_i64": "d60d9d06e5ec69523b6c423ab52874db254e3b72d6dcae3812efb595684920aa",
+      "quantile_method": "linear"
+    },
+    "models": {
+      "table": {
+        "matrix_axes": {
+          "mean": 0.050301726533652294,
+          "quantiles": {
+            "0.025": 0.04718661502243097,
+            "0.5": 0.05058903725177603,
+            "0.975": 0.05213291795129942
+          },
+          "exceedances": 693,
+          "p": 0.694
+        },
+        "letter_values": {
+          "mean": 0.050102796818099385,
+          "quantiles": {
+            "0.025": 0.046966112819446446,
+            "0.5": 0.05054049745720166,
+            "0.975": 0.0522412097126523
+          },
+          "exceedances": 637,
+          "p": 0.638
+        },
+        "answer_labels": {
+          "mean": 0.050629880159382995,
+          "quantiles": {
+            "0.025": 0.04984495370779144,
+            "0.5": 0.05061668874734064,
+            "0.975": 0.05150960613556515
+          },
+          "exceedances": 730,
+          "p": 0.731
+        }
+      },
+      "prayer": {
+        "matrix_axes": {
+          "mean": 0.05018786149025994,
+          "quantiles": {
+            "0.025": 0.032795577896450476,
+            "0.5": 0.04961224787377848,
+            "0.975": 0.0703870071956365
+          },
+          "exceedances": 188,
+          "p": 0.189
+        },
+        "letter_values": {
+          "mean": 0.05046502816786461,
+          "quantiles": {
+            "0.025": 0.03369814450337783,
+            "0.5": 0.049467208139730906,
+            "0.975": 0.07197988994177956
+          },
+          "exceedances": 177,
+          "p": 0.178
+        },
+        "answer_labels": {
+          "mean": 0.050377590177742425,
+          "quantiles": {
+            "0.025": 0.03433343538878074,
+            "0.5": 0.04940336183331515,
+            "0.975": 0.07367254961385213
+          },
+          "exceedances": 176,
+          "p": 0.177
+        }
+      }
+    }
+  },
+  "per_query": [
+    {
+      "id": 1,
+      "question_anchor": "120464823",
+      "answer_anchor": "120464824",
+      "rank": {
+        "table": 69.0,
+        "prayer": 37.0,
+        "multiplication": 66.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 7.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          39
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          1
+        ],
+        "abjad_weighted_word_matching": [
+          42
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "question_anchor": "120464826",
+      "answer_anchor": "120464827",
+      "rank": {
+        "table": 71.0,
+        "prayer": 55.0,
+        "multiplication": 70.0,
+        "word_matching": 3.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          39
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          36
+        ],
+        "abjad_weighted_word_matching": [
+          2
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "question_anchor": "120464829",
+      "answer_anchor": "120464820",
+      "rank": {
+        "table": 34.0,
+        "prayer": 3.0,
+        "multiplication": 35.0,
+        "word_matching": 78.5,
+        "abjad_weighted_word_matching": 78.5
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          39
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          12
+        ],
+        "abjad_weighted_word_matching": [
+          12
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "question_anchor": "175583302",
+      "answer_anchor": "175583303",
+      "rank": {
+        "table": 41.0,
+        "prayer": 75.0,
+        "multiplication": 40.0,
+        "word_matching": 2.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          95
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          22
+        ],
+        "abjad_weighted_word_matching": [
+          4
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "question_anchor": "175583305",
+      "answer_anchor": "175583306",
+      "rank": {
+        "table": 87.0,
+        "prayer": 69.0,
+        "multiplication": 87.0,
+        "word_matching": 6.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          81
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          3
+        ],
+        "abjad_weighted_word_matching": [
+          5
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "question_anchor": "175583308",
+      "answer_anchor": "175583309",
+      "rank": {
+        "table": 25.0,
+        "prayer": 12.0,
+        "multiplication": 25.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          39
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          6
+        ],
+        "abjad_weighted_word_matching": [
+          6
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "question_anchor": "787362701",
+      "answer_anchor": "787362702",
+      "rank": {
+        "table": 79.0,
+        "prayer": 52.0,
+        "multiplication": 80.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          27
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          7
+        ],
+        "abjad_weighted_word_matching": [
+          7
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "question_anchor": "787362704",
+      "answer_anchor": "787362705",
+      "rank": {
+        "table": 51.0,
+        "prayer": 66.0,
+        "multiplication": 50.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          39
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          8
+        ],
+        "abjad_weighted_word_matching": [
+          8
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "question_anchor": "787362707",
+      "answer_anchor": "787362708",
+      "rank": {
+        "table": 66.0,
+        "prayer": 33.0,
+        "multiplication": 68.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          59
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          9
+        ],
+        "abjad_weighted_word_matching": [
+          9
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "question_anchor": "787362700",
+      "answer_anchor": "816158561",
+      "rank": {
+        "table": 29.0,
+        "prayer": 69.0,
+        "multiplication": 29.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          39
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          10
+        ],
+        "abjad_weighted_word_matching": [
+          10
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "question_anchor": "816158563",
+      "answer_anchor": "816158564",
+      "rank": {
+        "table": 72.0,
+        "prayer": 21.0,
+        "multiplication": 71.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          83
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          11
+        ],
+        "abjad_weighted_word_matching": [
+          11
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "question_anchor": "816158566",
+      "answer_anchor": "816158567",
+      "rank": {
+        "table": 15.0,
+        "prayer": 26.0,
+        "multiplication": 15.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          27
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          12
+        ],
+        "abjad_weighted_word_matching": [
+          12
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "question_anchor": "816158569",
+      "answer_anchor": "816158560",
+      "rank": {
+        "table": 55.0,
+        "prayer": 63.0,
+        "multiplication": 55.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          83
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          13
+        ],
+        "abjad_weighted_word_matching": [
+          13
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "question_anchor": "953469032",
+      "answer_anchor": "953469033",
+      "rank": {
+        "table": 69.0,
+        "prayer": 34.0,
+        "multiplication": 69.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          53
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          14
+        ],
+        "abjad_weighted_word_matching": [
+          14
+        ]
+      }
+    },
+    {
+      "id": 15,
+      "question_anchor": "953469035",
+      "answer_anchor": "953469036",
+      "rank": {
+        "table": 32.0,
+        "prayer": 54.0,
+        "multiplication": 31.0,
+        "word_matching": 7.0,
+        "abjad_weighted_word_matching": 4.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          39
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          6
+        ],
+        "abjad_weighted_word_matching": [
+          60
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "question_anchor": "953469038",
+      "answer_anchor": "953469039",
+      "rank": {
+        "table": 47.0,
+        "prayer": 26.0,
+        "multiplication": 45.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          10
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          16
+        ],
+        "abjad_weighted_word_matching": [
+          16
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "question_anchor": "880604011",
+      "answer_anchor": "880604012",
+      "rank": {
+        "table": 75.0,
+        "prayer": 41.0,
+        "multiplication": 78.0,
+        "word_matching": 8.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          39
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          65
+        ],
+        "abjad_weighted_word_matching": [
+          17
+        ]
+      }
+    },
+    {
+      "id": 18,
+      "question_anchor": "880604014",
+      "answer_anchor": "880604015",
+      "rank": {
+        "table": 16.0,
+        "prayer": 3.0,
+        "multiplication": 17.0,
+        "word_matching": 2.0,
+        "abjad_weighted_word_matching": 2.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          53
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          77
+        ],
+        "abjad_weighted_word_matching": [
+          77
+        ]
+      }
+    },
+    {
+      "id": 19,
+      "question_anchor": "880604017",
+      "answer_anchor": "880604018",
+      "rank": {
+        "table": 51.0,
+        "prayer": 71.0,
+        "multiplication": 49.0,
+        "word_matching": 2.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          53
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          11
+        ],
+        "abjad_weighted_word_matching": [
+          19
+        ]
+      }
+    },
+    {
+      "id": 20,
+      "question_anchor": "880604010",
+      "answer_anchor": "706796371",
+      "rank": {
+        "table": 88.0,
+        "prayer": 41.0,
+        "multiplication": 88.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          39
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          20
+        ],
+        "abjad_weighted_word_matching": [
+          20
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "question_anchor": "706796373",
+      "answer_anchor": "706796374",
+      "rank": {
+        "table": 56.0,
+        "prayer": 58.0,
+        "multiplication": 57.0,
+        "word_matching": 49.0,
+        "abjad_weighted_word_matching": 56.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          39
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          41
+        ],
+        "abjad_weighted_word_matching": [
+          24
+        ]
+      }
+    },
+    {
+      "id": 22,
+      "question_anchor": "706796376",
+      "answer_anchor": "706796377",
+      "rank": {
+        "table": 58.0,
+        "prayer": 38.0,
+        "multiplication": 59.0,
+        "word_matching": 3.0,
+        "abjad_weighted_word_matching": 2.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          39
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          49
+        ],
+        "abjad_weighted_word_matching": [
+          49
+        ]
+      }
+    },
+    {
+      "id": 23,
+      "question_anchor": "706796379",
+      "answer_anchor": "706796370",
+      "rank": {
+        "table": 3.0,
+        "prayer": 28.0,
+        "multiplication": 3.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 2.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          49
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          23
+        ],
+        "abjad_weighted_word_matching": [
+          11
+        ]
+      }
+    },
+    {
+      "id": 24,
+      "question_anchor": "363909492",
+      "answer_anchor": "363909493",
+      "rank": {
+        "table": 76.0,
+        "prayer": 68.0,
+        "multiplication": 76.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          39
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          24
+        ],
+        "abjad_weighted_word_matching": [
+          24
+        ]
+      }
+    },
+    {
+      "id": 25,
+      "question_anchor": "363909495",
+      "answer_anchor": "363909496",
+      "rank": {
+        "table": 24.0,
+        "prayer": 89.0,
+        "multiplication": 20.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          65
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          25
+        ],
+        "abjad_weighted_word_matching": [
+          25
+        ]
+      }
+    },
+    {
+      "id": 26,
+      "question_anchor": "363909498",
+      "answer_anchor": "363909499",
+      "rank": {
+        "table": 64.0,
+        "prayer": 80.0,
+        "multiplication": 63.0,
+        "word_matching": 2.0,
+        "abjad_weighted_word_matching": 2.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          39
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          12
+        ],
+        "abjad_weighted_word_matching": [
+          12
+        ]
+      }
+    },
+    {
+      "id": 27,
+      "question_anchor": "292941101",
+      "answer_anchor": "292941102",
+      "rank": {
+        "table": 11.0,
+        "prayer": 1.0,
+        "multiplication": 11.0,
+        "word_matching": 64.0,
+        "abjad_weighted_word_matching": 60.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          27
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          7
+        ],
+        "abjad_weighted_word_matching": [
+          24
+        ]
+      }
+    },
+    {
+      "id": 28,
+      "question_anchor": "292941104",
+      "answer_anchor": "292941105",
+      "rank": {
+        "table": 42.0,
+        "prayer": 28.0,
+        "multiplication": 46.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 2.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          56
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          28
+        ],
+        "abjad_weighted_word_matching": [
+          54
+        ]
+      }
+    },
+    {
+      "id": 29,
+      "question_anchor": "292941107",
+      "answer_anchor": "292941108",
+      "rank": {
+        "table": 44.0,
+        "prayer": 57.0,
+        "multiplication": 43.0,
+        "word_matching": 2.0,
+        "abjad_weighted_word_matching": 20.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          65
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          25
+        ],
+        "abjad_weighted_word_matching": [
+          5
+        ]
+      }
+    },
+    {
+      "id": 30,
+      "question_anchor": "292941100",
+      "answer_anchor": "797848181",
+      "rank": {
+        "table": 65.0,
+        "prayer": 63.0,
+        "multiplication": 65.0,
+        "word_matching": 51.0,
+        "abjad_weighted_word_matching": 53.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          18
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          41
+        ],
+        "abjad_weighted_word_matching": [
+          41
+        ]
+      }
+    },
+    {
+      "id": 31,
+      "question_anchor": "797848183",
+      "answer_anchor": "797848184",
+      "rank": {
+        "table": 19.0,
+        "prayer": 44.0,
+        "multiplication": 19.0,
+        "word_matching": 13.0,
+        "abjad_weighted_word_matching": 9.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          39
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          63
+        ],
+        "abjad_weighted_word_matching": [
+          65
+        ]
+      }
+    },
+    {
+      "id": 32,
+      "question_anchor": "797848186",
+      "answer_anchor": "797848187",
+      "rank": {
+        "table": 78.0,
+        "prayer": 77.0,
+        "multiplication": 77.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          86
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          32
+        ],
+        "abjad_weighted_word_matching": [
+          32
+        ]
+      }
+    },
+    {
+      "id": 33,
+      "question_anchor": "797848189",
+      "answer_anchor": "797848180",
+      "rank": {
+        "table": 55.0,
+        "prayer": 20.0,
+        "multiplication": 60.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          27
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          33
+        ],
+        "abjad_weighted_word_matching": [
+          33
+        ]
+      }
+    },
+    {
+      "id": 34,
+      "question_anchor": "575655952",
+      "answer_anchor": "575655953",
+      "rank": {
+        "table": 40.0,
+        "prayer": 90.0,
+        "multiplication": 41.0,
+        "word_matching": 3.0,
+        "abjad_weighted_word_matching": 5.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          27
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          70
+        ],
+        "abjad_weighted_word_matching": [
+          70
+        ]
+      }
+    },
+    {
+      "id": 35,
+      "question_anchor": "575655955",
+      "answer_anchor": "575655956",
+      "rank": {
+        "table": 48.0,
+        "prayer": 18.0,
+        "multiplication": 47.5,
+        "word_matching": 78.0,
+        "abjad_weighted_word_matching": 78.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          55
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          51
+        ],
+        "abjad_weighted_word_matching": [
+          21
+        ]
+      }
+    },
+    {
+      "id": 36,
+      "question_anchor": "575655958",
+      "answer_anchor": "575655959",
+      "rank": {
+        "table": 44.0,
+        "prayer": 23.0,
+        "multiplication": 47.5,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          83
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          36
+        ],
+        "abjad_weighted_word_matching": [
+          36
+        ]
+      }
+    },
+    {
+      "id": 37,
+      "question_anchor": "715006821",
+      "answer_anchor": "715006822",
+      "rank": {
+        "table": 72.0,
+        "prayer": 59.0,
+        "multiplication": 72.0,
+        "word_matching": 2.0,
+        "abjad_weighted_word_matching": 26.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          28
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          97
+        ],
+        "abjad_weighted_word_matching": [
+          80
+        ]
+      }
+    },
+    {
+      "id": 38,
+      "question_anchor": "715006824",
+      "answer_anchor": "715006825",
+      "rank": {
+        "table": 39.0,
+        "prayer": 17.0,
+        "multiplication": 38.0,
+        "word_matching": 9.0,
+        "abjad_weighted_word_matching": 5.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          46,
+          48,
+          52
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          17
+        ],
+        "abjad_weighted_word_matching": [
+          17
+        ]
+      }
+    },
+    {
+      "id": 39,
+      "question_anchor": "715006827",
+      "answer_anchor": "715006828",
+      "rank": {
+        "table": 17.0,
+        "prayer": 2.0,
+        "multiplication": 16.0,
+        "word_matching": 87.0,
+        "abjad_weighted_word_matching": 88.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          27
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          12
+        ],
+        "abjad_weighted_word_matching": [
+          12
+        ]
+      }
+    },
+    {
+      "id": 40,
+      "question_anchor": "715006820",
+      "answer_anchor": "151452311",
+      "rank": {
+        "table": 25.0,
+        "prayer": 33.0,
+        "multiplication": 24.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          81
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          40
+        ],
+        "abjad_weighted_word_matching": [
+          40
+        ]
+      }
+    },
+    {
+      "id": 41,
+      "question_anchor": "151452313",
+      "answer_anchor": "151452314",
+      "rank": {
+        "table": 93.0,
+        "prayer": 96.0,
+        "multiplication": 93.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 6.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          81
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          41
+        ],
+        "abjad_weighted_word_matching": [
+          7
+        ]
+      }
+    },
+    {
+      "id": 42,
+      "question_anchor": "151452316",
+      "answer_anchor": "151452317",
+      "rank": {
+        "table": 23.0,
+        "prayer": 25.0,
+        "multiplication": 22.0,
+        "word_matching": 16.0,
+        "abjad_weighted_word_matching": 16.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          28
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          8
+        ],
+        "abjad_weighted_word_matching": [
+          45
+        ]
+      }
+    },
+    {
+      "id": 43,
+      "question_anchor": "151452319",
+      "answer_anchor": "151452310",
+      "rank": {
+        "table": 8.0,
+        "prayer": 12.0,
+        "multiplication": 7.0,
+        "word_matching": 6.0,
+        "abjad_weighted_word_matching": 11.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          39
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          92
+        ],
+        "abjad_weighted_word_matching": [
+          20
+        ]
+      }
+    },
+    {
+      "id": 44,
+      "question_anchor": "430654652",
+      "answer_anchor": "430654653",
+      "rank": {
+        "table": 98.0,
+        "prayer": 46.0,
+        "multiplication": 98.0,
+        "word_matching": 9.0,
+        "abjad_weighted_word_matching": 10.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          46,
+          48,
+          52
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          80
+        ],
+        "abjad_weighted_word_matching": [
+          25
+        ]
+      }
+    },
+    {
+      "id": 45,
+      "question_anchor": "430654655",
+      "answer_anchor": "430654656",
+      "rank": {
+        "table": 86.0,
+        "prayer": 62.0,
+        "multiplication": 86.0,
+        "word_matching": 4.0,
+        "abjad_weighted_word_matching": 6.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          27
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          8
+        ],
+        "abjad_weighted_word_matching": [
+          80
+        ]
+      }
+    },
+    {
+      "id": 46,
+      "question_anchor": "430654658",
+      "answer_anchor": "430654659",
+      "rank": {
+        "table": 13.0,
+        "prayer": 90.0,
+        "multiplication": 13.0,
+        "word_matching": 2.0,
+        "abjad_weighted_word_matching": 3.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          39
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          46,
+          48,
+          52
+        ],
+        "abjad_weighted_word_matching": [
+          68
+        ]
+      }
+    },
+    {
+      "id": 47,
+      "question_anchor": "512200461",
+      "answer_anchor": "512200462",
+      "rank": {
+        "table": 50.0,
+        "prayer": 31.0,
+        "multiplication": 51.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          46,
+          48,
+          52
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          47
+        ],
+        "abjad_weighted_word_matching": [
+          47
+        ]
+      }
+    },
+    {
+      "id": 48,
+      "question_anchor": "512200464",
+      "answer_anchor": "512200465",
+      "rank": {
+        "table": 13.0,
+        "prayer": 48.0,
+        "multiplication": 13.0,
+        "word_matching": 2.0,
+        "abjad_weighted_word_matching": 2.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          53
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          46,
+          48,
+          52
+        ],
+        "abjad_weighted_word_matching": [
+          46,
+          48,
+          52
+        ]
+      }
+    },
+    {
+      "id": 49,
+      "question_anchor": "512200467",
+      "answer_anchor": "512200468",
+      "rank": {
+        "table": 103.0,
+        "prayer": 91.0,
+        "multiplication": 103.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          23
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          49
+        ],
+        "abjad_weighted_word_matching": [
+          49
+        ]
+      }
+    },
+    {
+      "id": 50,
+      "question_anchor": "512200460",
+      "answer_anchor": "914906511",
+      "rank": {
+        "table": 101.0,
+        "prayer": 10.0,
+        "multiplication": 101.0,
+        "word_matching": 91.0,
+        "abjad_weighted_word_matching": 91.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          46,
+          48,
+          52
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          43
+        ],
+        "abjad_weighted_word_matching": [
+          43
+        ]
+      }
+    },
+    {
+      "id": 51,
+      "question_anchor": "914906513",
+      "answer_anchor": "914906514",
+      "rank": {
+        "table": 90.0,
+        "prayer": 5.0,
+        "multiplication": 90.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          53
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          51
+        ],
+        "abjad_weighted_word_matching": [
+          51
+        ]
+      }
+    },
+    {
+      "id": 52,
+      "question_anchor": "914906516",
+      "answer_anchor": "914906517",
+      "rank": {
+        "table": 13.0,
+        "prayer": 99.0,
+        "multiplication": 13.0,
+        "word_matching": 2.0,
+        "abjad_weighted_word_matching": 10.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          53
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          46,
+          48,
+          52
+        ],
+        "abjad_weighted_word_matching": [
+          60
+        ]
+      }
+    },
+    {
+      "id": 53,
+      "question_anchor": "914906519",
+      "answer_anchor": "914906510",
+      "rank": {
+        "table": 102.0,
+        "prayer": 22.0,
+        "multiplication": 100.0,
+        "word_matching": 5.0,
+        "abjad_weighted_word_matching": 9.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          46,
+          48,
+          52
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          51
+        ],
+        "abjad_weighted_word_matching": [
+          33
+        ]
+      }
+    },
+    {
+      "id": 54,
+      "question_anchor": "494999192",
+      "answer_anchor": "494999193",
+      "rank": {
+        "table": 99.0,
+        "prayer": 2.0,
+        "multiplication": 99.0,
+        "word_matching": 93.5,
+        "abjad_weighted_word_matching": 93.5
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          53
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          41
+        ],
+        "abjad_weighted_word_matching": [
+          41
+        ]
+      }
+    },
+    {
+      "id": 55,
+      "question_anchor": "494999195",
+      "answer_anchor": "494999196",
+      "rank": {
+        "table": 4.0,
+        "prayer": 59.0,
+        "multiplication": 5.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          83
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          55
+        ],
+        "abjad_weighted_word_matching": [
+          55
+        ]
+      }
+    },
+    {
+      "id": 56,
+      "question_anchor": "494999198",
+      "answer_anchor": "494999199",
+      "rank": {
+        "table": 1.0,
+        "prayer": 94.0,
+        "multiplication": 1.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          53
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          56
+        ],
+        "abjad_weighted_word_matching": [
+          56
+        ]
+      }
+    },
+    {
+      "id": 57,
+      "question_anchor": "173335051",
+      "answer_anchor": "173335052",
+      "rank": {
+        "table": 85.0,
+        "prayer": 74.0,
+        "multiplication": 85.0,
+        "word_matching": 11.0,
+        "abjad_weighted_word_matching": 13.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          46,
+          48,
+          52
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          97
+        ],
+        "abjad_weighted_word_matching": [
+          18
+        ]
+      }
+    },
+    {
+      "id": 58,
+      "question_anchor": "173335054",
+      "answer_anchor": "173335055",
+      "rank": {
+        "table": 52.0,
+        "prayer": 86.0,
+        "multiplication": 52.0,
+        "word_matching": 2.0,
+        "abjad_weighted_word_matching": 2.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          39
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          21
+        ],
+        "abjad_weighted_word_matching": [
+          21
+        ]
+      }
+    },
+    {
+      "id": 59,
+      "question_anchor": "173335057",
+      "answer_anchor": "173335058",
+      "rank": {
+        "table": 2.0,
+        "prayer": 26.0,
+        "multiplication": 2.0,
+        "word_matching": 3.0,
+        "abjad_weighted_word_matching": 4.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          53
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          58
+        ],
+        "abjad_weighted_word_matching": [
+          58
+        ]
+      }
+    },
+    {
+      "id": 60,
+      "question_anchor": "173335050",
+      "answer_anchor": "438590911",
+      "rank": {
+        "table": 55.0,
+        "prayer": 58.0,
+        "multiplication": 56.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          39
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          60
+        ],
+        "abjad_weighted_word_matching": [
+          60
+        ]
+      }
+    },
+    {
+      "id": 61,
+      "question_anchor": "438590913",
+      "answer_anchor": "438590914",
+      "rank": {
+        "table": 42.0,
+        "prayer": 93.0,
+        "multiplication": 42.0,
+        "word_matching": 9.0,
+        "abjad_weighted_word_matching": 2.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          53
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          58
+        ],
+        "abjad_weighted_word_matching": [
+          21
+        ]
+      }
+    },
+    {
+      "id": 62,
+      "question_anchor": "438590916",
+      "answer_anchor": "438590917",
+      "rank": {
+        "table": 10.0,
+        "prayer": 19.0,
+        "multiplication": 9.0,
+        "word_matching": 2.0,
+        "abjad_weighted_word_matching": 3.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          81
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          77
+        ],
+        "abjad_weighted_word_matching": [
+          77
+        ]
+      }
+    },
+    {
+      "id": 63,
+      "question_anchor": "438590919",
+      "answer_anchor": "438590910",
+      "rank": {
+        "table": 47.0,
+        "prayer": 37.0,
+        "multiplication": 44.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          81
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          63
+        ],
+        "abjad_weighted_word_matching": [
+          63
+        ]
+      }
+    },
+    {
+      "id": 64,
+      "question_anchor": "823593822",
+      "answer_anchor": "823593823",
+      "rank": {
+        "table": 32.0,
+        "prayer": 100.0,
+        "multiplication": 27.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          39
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          64
+        ],
+        "abjad_weighted_word_matching": [
+          64
+        ]
+      }
+    },
+    {
+      "id": 65,
+      "question_anchor": "823593825",
+      "answer_anchor": "823593826",
+      "rank": {
+        "table": 9.0,
+        "prayer": 74.0,
+        "multiplication": 10.0,
+        "word_matching": 45.0,
+        "abjad_weighted_word_matching": 31.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          53
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          63
+        ],
+        "abjad_weighted_word_matching": [
+          63
+        ]
+      }
+    },
+    {
+      "id": 66,
+      "question_anchor": "823593828",
+      "answer_anchor": "823593829",
+      "rank": {
+        "table": 63.0,
+        "prayer": 94.0,
+        "multiplication": 64.0,
+        "word_matching": 64.0,
+        "abjad_weighted_word_matching": 16.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          53
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          18
+        ],
+        "abjad_weighted_word_matching": [
+          18
+        ]
+      }
+    },
+    {
+      "id": 67,
+      "question_anchor": "670506421",
+      "answer_anchor": "670506422",
+      "rank": {
+        "table": 6.0,
+        "prayer": 99.0,
+        "multiplication": 6.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          81
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          67
+        ],
+        "abjad_weighted_word_matching": [
+          67
+        ]
+      }
+    },
+    {
+      "id": 68,
+      "question_anchor": "670506424",
+      "answer_anchor": "670506425",
+      "rank": {
+        "table": 39.0,
+        "prayer": 46.0,
+        "multiplication": 39.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          86
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          68
+        ],
+        "abjad_weighted_word_matching": [
+          68
+        ]
+      }
+    },
+    {
+      "id": 69,
+      "question_anchor": "670506427",
+      "answer_anchor": "670506428",
+      "rank": {
+        "table": 67.0,
+        "prayer": 28.0,
+        "multiplication": 67.0,
+        "word_matching": 3.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          27
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          80
+        ],
+        "abjad_weighted_word_matching": [
+          69
+        ]
+      }
+    },
+    {
+      "id": 70,
+      "question_anchor": "670506420",
+      "answer_anchor": "366994401",
+      "rank": {
+        "table": 76.0,
+        "prayer": 15.0,
+        "multiplication": 75.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          28
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          70
+        ],
+        "abjad_weighted_word_matching": [
+          70
+        ]
+      }
+    },
+    {
+      "id": 71,
+      "question_anchor": "366994403",
+      "answer_anchor": "366994404",
+      "rank": {
+        "table": 80.0,
+        "prayer": 54.0,
+        "multiplication": 81.0,
+        "word_matching": 2.0,
+        "abjad_weighted_word_matching": 2.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          27
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          22
+        ],
+        "abjad_weighted_word_matching": [
+          22
+        ]
+      }
+    },
+    {
+      "id": 72,
+      "question_anchor": "366994406",
+      "answer_anchor": "366994407",
+      "rank": {
+        "table": 21.0,
+        "prayer": 77.0,
+        "multiplication": 21.0,
+        "word_matching": 4.0,
+        "abjad_weighted_word_matching": 4.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          83
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          41
+        ],
+        "abjad_weighted_word_matching": [
+          80
+        ]
+      }
+    },
+    {
+      "id": 73,
+      "question_anchor": "366994409",
+      "answer_anchor": "366994400",
+      "rank": {
+        "table": 91.0,
+        "prayer": 16.0,
+        "multiplication": 91.0,
+        "word_matching": 8.0,
+        "abjad_weighted_word_matching": 12.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          27
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          4
+        ],
+        "abjad_weighted_word_matching": [
+          4
+        ]
+      }
+    },
+    {
+      "id": 74,
+      "question_anchor": "915546322",
+      "answer_anchor": "915546323",
+      "rank": {
+        "table": 36.0,
+        "prayer": 64.0,
+        "multiplication": 37.0,
+        "word_matching": 31.0,
+        "abjad_weighted_word_matching": 14.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          39
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          49
+        ],
+        "abjad_weighted_word_matching": [
+          49
+        ]
+      }
+    },
+    {
+      "id": 75,
+      "question_anchor": "915546325",
+      "answer_anchor": "915546326",
+      "rank": {
+        "table": 96.0,
+        "prayer": 85.0,
+        "multiplication": 94.0,
+        "word_matching": 3.0,
+        "abjad_weighted_word_matching": 7.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          55
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          49
+        ],
+        "abjad_weighted_word_matching": [
+          22
+        ]
+      }
+    },
+    {
+      "id": 76,
+      "question_anchor": "915546328",
+      "answer_anchor": "915546329",
+      "rank": {
+        "table": 59.0,
+        "prayer": 89.0,
+        "multiplication": 61.0,
+        "word_matching": 3.0,
+        "abjad_weighted_word_matching": 3.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          65
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          22
+        ],
+        "abjad_weighted_word_matching": [
+          22
+        ]
+      }
+    },
+    {
+      "id": 77,
+      "question_anchor": "684975161",
+      "answer_anchor": "684975162",
+      "rank": {
+        "table": 36.0,
+        "prayer": 88.0,
+        "multiplication": 34.0,
+        "word_matching": 24.0,
+        "abjad_weighted_word_matching": 64.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          27
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          59
+        ],
+        "abjad_weighted_word_matching": [
+          68
+        ]
+      }
+    },
+    {
+      "id": 78,
+      "question_anchor": "684975164",
+      "answer_anchor": "684975165",
+      "rank": {
+        "table": 27.0,
+        "prayer": 32.0,
+        "multiplication": 28.0,
+        "word_matching": 4.0,
+        "abjad_weighted_word_matching": 20.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          56
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          37
+        ],
+        "abjad_weighted_word_matching": [
+          4
+        ]
+      }
+    },
+    {
+      "id": 79,
+      "question_anchor": "684975167",
+      "answer_anchor": "684975168",
+      "rank": {
+        "table": 8.0,
+        "prayer": 66.0,
+        "multiplication": 8.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          36
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          79
+        ],
+        "abjad_weighted_word_matching": [
+          79
+        ]
+      }
+    },
+    {
+      "id": 80,
+      "question_anchor": "684975160",
+      "answer_anchor": "429505131",
+      "rank": {
+        "table": 94.0,
+        "prayer": 87.0,
+        "multiplication": 92.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          27
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          80
+        ],
+        "abjad_weighted_word_matching": [
+          80
+        ]
+      }
+    },
+    {
+      "id": 81,
+      "question_anchor": "429505133",
+      "answer_anchor": "429505134",
+      "rank": {
+        "table": 5.0,
+        "prayer": 24.0,
+        "multiplication": 4.0,
+        "word_matching": 70.0,
+        "abjad_weighted_word_matching": 70.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          53
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          58
+        ],
+        "abjad_weighted_word_matching": [
+          58
+        ]
+      }
+    },
+    {
+      "id": 82,
+      "question_anchor": "429505136",
+      "answer_anchor": "429505137",
+      "rank": {
+        "table": 81.0,
+        "prayer": 54.0,
+        "multiplication": 82.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          27
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          82
+        ],
+        "abjad_weighted_word_matching": [
+          82
+        ]
+      }
+    },
+    {
+      "id": 83,
+      "question_anchor": "429505139",
+      "answer_anchor": "429505130",
+      "rank": {
+        "table": 27.0,
+        "prayer": 7.0,
+        "multiplication": 32.0,
+        "word_matching": 2.0,
+        "abjad_weighted_word_matching": 3.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          27
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          49
+        ],
+        "abjad_weighted_word_matching": [
+          49
+        ]
+      }
+    },
+    {
+      "id": 84,
+      "question_anchor": "746315192",
+      "answer_anchor": "746315193",
+      "rank": {
+        "table": 25.0,
+        "prayer": 39.0,
+        "multiplication": 26.0,
+        "word_matching": 22.0,
+        "abjad_weighted_word_matching": 71.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          95
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          12
+        ],
+        "abjad_weighted_word_matching": [
+          12
+        ]
+      }
+    },
+    {
+      "id": 85,
+      "question_anchor": "746315195",
+      "answer_anchor": "746315196",
+      "rank": {
+        "table": 60.0,
+        "prayer": 51.0,
+        "multiplication": 53.0,
+        "word_matching": 5.0,
+        "abjad_weighted_word_matching": 5.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          27
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          91
+        ],
+        "abjad_weighted_word_matching": [
+          70
+        ]
+      }
+    },
+    {
+      "id": 86,
+      "question_anchor": "746315198",
+      "answer_anchor": "746315199",
+      "rank": {
+        "table": 82.0,
+        "prayer": 5.0,
+        "multiplication": 79.0,
+        "word_matching": 50.0,
+        "abjad_weighted_word_matching": 67.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          81
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          21
+        ],
+        "abjad_weighted_word_matching": [
+          18
+        ]
+      }
+    },
+    {
+      "id": 87,
+      "question_anchor": "562758841",
+      "answer_anchor": "562758842",
+      "rank": {
+        "table": 97.0,
+        "prayer": 91.0,
+        "multiplication": 97.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          27
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          87
+        ],
+        "abjad_weighted_word_matching": [
+          87
+        ]
+      }
+    },
+    {
+      "id": 88,
+      "question_anchor": "562758844",
+      "answer_anchor": "562758845",
+      "rank": {
+        "table": 54.0,
+        "prayer": 18.0,
+        "multiplication": 54.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          95
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          88
+        ],
+        "abjad_weighted_word_matching": [
+          88
+        ]
+      }
+    },
+    {
+      "id": 89,
+      "question_anchor": "562758847",
+      "answer_anchor": "562758848",
+      "rank": {
+        "table": 82.0,
+        "prayer": 55.0,
+        "multiplication": 83.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 10.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          27
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          89
+        ],
+        "abjad_weighted_word_matching": [
+          23
+        ]
+      }
+    },
+    {
+      "id": 90,
+      "question_anchor": "562758840",
+      "answer_anchor": "299953391",
+      "rank": {
+        "table": 96.0,
+        "prayer": 42.0,
+        "multiplication": 96.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          83
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          90
+        ],
+        "abjad_weighted_word_matching": [
+          90
+        ]
+      }
+    },
+    {
+      "id": 91,
+      "question_anchor": "299953393",
+      "answer_anchor": "299953394",
+      "rank": {
+        "table": 61.0,
+        "prayer": 24.0,
+        "multiplication": 62.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          56
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          91
+        ],
+        "abjad_weighted_word_matching": [
+          91
+        ]
+      }
+    },
+    {
+      "id": 92,
+      "question_anchor": "299953396",
+      "answer_anchor": "299953397",
+      "rank": {
+        "table": 35.0,
+        "prayer": 73.0,
+        "multiplication": 36.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          83
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          92
+        ],
+        "abjad_weighted_word_matching": [
+          92
+        ]
+      }
+    },
+    {
+      "id": 93,
+      "question_anchor": "299953399",
+      "answer_anchor": "299953390",
+      "rank": {
+        "table": 57.0,
+        "prayer": 50.0,
+        "multiplication": 58.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 6.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          39
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          93
+        ],
+        "abjad_weighted_word_matching": [
+          59
+        ]
+      }
+    },
+    {
+      "id": 94,
+      "question_anchor": "635880652",
+      "answer_anchor": "635880653",
+      "rank": {
+        "table": 34.0,
+        "prayer": 23.0,
+        "multiplication": 33.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          46,
+          48,
+          52
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          94
+        ],
+        "abjad_weighted_word_matching": [
+          94
+        ]
+      }
+    },
+    {
+      "id": 95,
+      "question_anchor": "635880655",
+      "answer_anchor": "635880656",
+      "rank": {
+        "table": 100.0,
+        "prayer": 4.0,
+        "multiplication": 102.0,
+        "word_matching": 24.0,
+        "abjad_weighted_word_matching": 19.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          46,
+          48,
+          52
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          8
+        ],
+        "abjad_weighted_word_matching": [
+          29
+        ]
+      }
+    },
+    {
+      "id": 96,
+      "question_anchor": "635880658",
+      "answer_anchor": "635880659",
+      "rank": {
+        "table": 23.0,
+        "prayer": 19.0,
+        "multiplication": 23.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          56
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          96
+        ],
+        "abjad_weighted_word_matching": [
+          96
+        ]
+      }
+    },
+    {
+      "id": 97,
+      "question_anchor": "795213011",
+      "answer_anchor": "795213012",
+      "rank": {
+        "table": 18.0,
+        "prayer": 85.0,
+        "multiplication": 18.0,
+        "word_matching": 18.0,
+        "abjad_weighted_word_matching": 5.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          53
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          91
+        ],
+        "abjad_weighted_word_matching": [
+          91
+        ]
+      }
+    },
+    {
+      "id": 98,
+      "question_anchor": "795213014",
+      "answer_anchor": "795213015",
+      "rank": {
+        "table": 94.0,
+        "prayer": 66.0,
+        "multiplication": 95.0,
+        "word_matching": 2.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          83
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          12
+        ],
+        "abjad_weighted_word_matching": [
+          98
+        ]
+      }
+    },
+    {
+      "id": 99,
+      "question_anchor": "795213017",
+      "answer_anchor": "795213018",
+      "rank": {
+        "table": 74.0,
+        "prayer": 58.0,
+        "multiplication": 74.0,
+        "word_matching": 2.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          53
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          96
+        ],
+        "abjad_weighted_word_matching": [
+          99
+        ]
+      }
+    },
+    {
+      "id": 100,
+      "question_anchor": "795213010",
+      "answer_anchor": "914415431",
+      "rank": {
+        "table": 31.0,
+        "prayer": 13.0,
+        "multiplication": 30.0,
+        "word_matching": 3.0,
+        "abjad_weighted_word_matching": 3.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          39
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          33
+        ],
+        "abjad_weighted_word_matching": [
+          33
+        ]
+      }
+    },
+    {
+      "id": 101,
+      "question_anchor": "914415433",
+      "answer_anchor": "914415434",
+      "rank": {
+        "table": 84.0,
+        "prayer": 35.0,
+        "multiplication": 84.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          49
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          101
+        ],
+        "abjad_weighted_word_matching": [
+          101
+        ]
+      }
+    },
+    {
+      "id": 102,
+      "question_anchor": "914415436",
+      "answer_anchor": "914415437",
+      "rank": {
+        "table": 86.0,
+        "prayer": 8.0,
+        "multiplication": 89.0,
+        "word_matching": 1.0,
+        "abjad_weighted_word_matching": 1.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          65
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          102
+        ],
+        "abjad_weighted_word_matching": [
+          102
+        ]
+      }
+    },
+    {
+      "id": 103,
+      "question_anchor": "914415439",
+      "answer_anchor": "914415430",
+      "rank": {
+        "table": 73.0,
+        "prayer": 89.0,
+        "multiplication": 73.0,
+        "word_matching": 26.0,
+        "abjad_weighted_word_matching": 19.0
+      },
+      "top": {
+        "table": [
+          56
+        ],
+        "prayer": [
+          46,
+          48,
+          52
+        ],
+        "multiplication": [
+          56
+        ],
+        "word_matching": [
+          7
+        ],
+        "abjad_weighted_word_matching": [
+          24
+        ]
+      }
+    }
+  ]
+}
