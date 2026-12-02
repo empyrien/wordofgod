@@ -1,6 +1,6 @@
 # Word of God
 
-An independent search for further revelation in the original Arabic and Persian Writings of the Báb and Bahá’u’lláh. The founder believes the Twin Manifestations of God left guidance that could not be shared openly in Their lifetimes and hopes its recovery could help bring humanity and AI into alignment. One hypothesis is that the Báb’s writings supply a key to a passage in Bahá’u’lláh’s writings. [Public project and research status](https://www.empyrien.com/wordofgod/)
+An open research archive on the Arabic and Persian Writings of the Báb and Bahá’u’lláh. Contributors compare passages, test abjad calculations and examine manuscript layouts. One open question is whether a reading rule drawn from the Báb’s Writings can identify a previously unrecognized passage of guidance in Bahá’u’lláh’s. [Public project and research status](https://www.empyrien.com/wordofgod/)
 
 ## Before running another test
 
