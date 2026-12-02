@@ -1,0 +1,65 @@
+{
+  "target_exports_sha256": [
+    "4bbfbe1fab83411a224b273cc87f1df9fb08737694808ac3f58da48fad092f1f",
+    "da3cf6ed09568b121896f1beea530f6324a5d02ec180054a60e7b7caed200192"
+  ],
+  "reference_files": {
+    "healing-reference-v31.txt": "37cfb50447005e5832e4ee2d9e3137c0f570b91334a318d021dbf72f4e9babdc",
+    "languages-hidden-words-fa.xhtml": "fdb9d60b21f6becf690bffc270c590ff0623d00cef923259699f9350ebd943f0",
+    "languages-tabernacle-unity-fa.xhtml": "489df771a1014b3a034d98527e15e1d3a783e67064e83b41531dcc129b25af48",
+    "wog-rashh-19-hemistichs.txt": "66d4d833d85a7bea9f2e907ddbcc3730153a822dc1a3a20a500f8173482c37ff",
+    "additional-tablets-bahaullah.xhtml": "50ece4fe0e82dbf2d02984384b5d60f4ed1b87b4935df9c338f1360c3d64ec2c",
+    "days-remembrance.xhtml": "c2dcec44182009585ca4a2bb029ee811be874cf6284d36353330e7d0cf0501dd",
+    "epistle-son-wolf.xhtml": "505f0e1e5508ca3cf18d9ff64fce2e8cf9d5694b0fc3310be96d0cd87b3b2eee",
+    "gems-divine-mysteries.xhtml": "f0fcc65a1652688b130ddd51ab408535ef19ae14508903340ab4fb47902657ca",
+    "inba81.txt": "49ca9412f7e2690c6b21730d4467c972ff92b7a0c82e250ce25d1d421a16eda4",
+    "kitab-i-aqdas.xhtml": "5ce725c72ffa07947c725cdea956a178917e158bfd3d803bd1f667b353b8c80d",
+    "kitab-i-iqan.xhtml": "ed1016c0c08f005658192e6e4a9ea26d63428132b2fa5dbc6001421799c218a3",
+    "summons-lord-hosts.xhtml": "ce7e45be5161e22dd09516e413744b8e632033f0d0b986a5af60d866e6589a07",
+    "tablets-bahaullah.xhtml": "9b3d17b2647e96b765ec8ddff158ab6c719ef1557e8e7b4ef4f78b35892eea3b"
+  },
+  "A": {
+    "words": 1575,
+    "shared_eight_word_windows": 13,
+    "eight_word_windows": 1568,
+    "counts": {
+      "جليل": 0,
+      "جالل": 0,
+      "جلال": 2,
+      "جميل": 0,
+      "جامل": 0,
+      "جمال": 2,
+      "فضيل": 0,
+      "فاضل": 0,
+      "فضال": 0
+    },
+    "ordered_triples": 0
+  },
+  "B": {
+    "page": 127,
+    "page_word": 9,
+    "page_length": 138,
+    "overlap_exclusions": [],
+    "shared_eight_word_windows": 0,
+    "eight_word_windows": 131,
+    "trigger": "الجميل",
+    "middle_prediction": "جامل",
+    "endpoint_prediction": "جمال",
+    "following_word": "سبحانك",
+    "last_word_in_window": "قصوري",
+    "window_words": 19,
+    "middle_hits": 0,
+    "endpoint_hits": 0
+  },
+  "retrospective_source_prayer": {
+    "three_name_invocations": 38,
+    "exact_middle_form_hits": [
+      {
+        "invocation": 19,
+        "slot": 2,
+        "word": "فاضل",
+        "anchor": "281762149"
+      }
+    ]
+  }
+}

@@ -3,6 +3,36 @@
     "title": "Original-language and manuscript tests",
     "rows": [
       {
+        "test": "Does the Báb use the same forms of Majesty, Beauty and Bounty as the Long Healing Prayer?",
+        "evidence": "research/healing-key/README/",
+        "outcome": "All six names attested in one manuscript opening",
+        "observation": "INBA 29 pp. 407–408 gives the three families with a third form between each pair. For Bounty, the prayer also uses the third form, giving the reverse of the Báb’s sequence in invocations 18, 19 and 33.",
+        "significance": "Manuscript comparison, retrospective",
+        "statistic": "Only one of the three middle forms occurs in the 114 eligible invocation name slots. No probability of coincidence was estimated.",
+        "prior": "Name families known · priority of this comparison open",
+        "attribution": "The Dawn Supplication, the Báb’s use of its divine attributes, and the prayer’s rhymes have been studied. We found no earlier study making this precise cross-text comparison."
+      },
+      {
+        "test": "Does the Báb explicitly say to replace yāʾ with alif?",
+        "evidence": "research/ya-source/README/",
+        "outcome": "No verified instruction in the sources searched",
+        "observation": "A digital transcription of Qayyúmu’l-Asmáʾ chapter 48 reads yāʾ at a critical point. Two different manuscript images have bāʾ. The passage describes earlier knowledge of the Book.",
+        "significance": "Source collation",
+        "statistic": "13 overlapping text inputs, 974,933 token instances. A second search including bare yā returned nine close pairs. None contained the proposed instruction.",
+        "prior": "Bāʾ reading independently attested",
+        "attribution": "Both manuscripts and a Persian paraphrase preserve bāʾ. The Báb’s separate letter-table instructions use alif and yāʾ at their abjad positions."
+      },
+      {
+        "test": "Do the Báb’s middle name forms predict words in two fresh Bahá’u’lláh passages?",
+        "evidence": "research/healing-key/README/",
+        "outcome": "Both predictions missed",
+        "observation": "The Surah of the Sacrifice contains none of the three predicted words in either edition checked. A fresh prayer supplies al-Jamīl as the cue. Neither its predicted middle form nor its other endpoint occurs within the next 19 words.",
+        "significance": "Two advance lexical predictions",
+        "statistic": "0 of 2 primary predictions. No p-value assigned. Both word orders in the manuscript/transcription discrepancy give the same result.",
+        "prior": "Reading rule proposed here",
+        "attribution": "Predictions and passage-selection rules were public on GitHub before the text of either target was opened."
+      },
+      {
         "test": "Do two invocations in Bahá’u’lláh’s Long Healing Prayer change one letter across all three names?",
         "evidence": "research/sequence-echo/README/",
         "outcome": "One exact stanza pair",

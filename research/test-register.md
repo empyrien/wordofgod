@@ -4,6 +4,24 @@ Before starting another test, check its source, outcome, statistical result and 
 
 ## Original-language and manuscript tests
 
+### [Does the Báb use the same forms of Majesty, Beauty and Bounty as the Long Healing Prayer?](healing-key/README.md)
+
+- **All six names attested in one manuscript opening.** INBA 29 pp. 407–408 gives the three families with a third form between each pair. For Bounty, the prayer also uses the third form, giving the reverse of the Báb’s sequence in invocations 18, 19 and 33.
+- **Statistical significance** · Manuscript comparison, retrospective. Only one of the three middle forms occurs in the 114 eligible invocation name slots. No probability of coincidence was estimated.
+- **Previously known?** Name families known · priority of this comparison open. The Dawn Supplication, the Báb’s use of its divine attributes, and the prayer’s rhymes have been studied. We found no earlier study making this precise cross-text comparison.
+
+### [Does the Báb explicitly say to replace yāʾ with alif?](ya-source/README.md)
+
+- **No verified instruction in the sources searched.** A digital transcription of Qayyúmu’l-Asmáʾ chapter 48 reads yāʾ at a critical point. Two different manuscript images have bāʾ. The passage describes earlier knowledge of the Book.
+- **Statistical significance** · Source collation. 13 overlapping text inputs, 974,933 token instances. A second search including bare yā returned nine close pairs. None contained the proposed instruction.
+- **Previously known?** Bāʾ reading independently attested. Both manuscripts and a Persian paraphrase preserve bāʾ. The Báb’s separate letter-table instructions use alif and yāʾ at their abjad positions.
+
+### [Do the Báb’s middle name forms predict words in two fresh Bahá’u’lláh passages?](healing-key/README.md)
+
+- **Both predictions missed.** The Surah of the Sacrifice contains none of the three predicted words in either edition checked. A fresh prayer supplies al-Jamīl as the cue. Neither its predicted middle form nor its other endpoint occurs within the next 19 words.
+- **Statistical significance** · Two advance lexical predictions. 0 of 2 primary predictions. No p-value assigned. Both word orders in the manuscript/transcription discrepancy give the same result.
+- **Previously known?** Reading rule proposed here. Predictions and passage-selection rules were public on GitHub before the text of either target was opened.
+
 ### [Do two invocations in Bahá’u’lláh’s Long Healing Prayer change one letter across all three names?](sequence-echo/README.md)
 
 - **One exact stanza pair.** In invocations 18 and 33, all three four-letter names keep their positions while their third letter changes from yāʾ to alif. The same pair occurs in parallel texts of the prayer.

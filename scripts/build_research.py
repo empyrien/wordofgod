@@ -43,6 +43,8 @@ changed-words/README.md changed-words/protocol.md changed-words/pointers.py chan
 sequence-echo/README.md sequence-echo/analyze.py sequence-echo/invocations.json sequence-echo/results.json
 sequence-echo/official.py sequence-echo/official-results.json
 sequence-echo/other_tablets.py sequence-echo/transfer-protocol.md sequence-echo/transfer-results.json
+healing-key/README.md healing-key/prediction.md healing-key/score.py healing-key/results.json
+ya-source/README.md ya-source/search.py ya-source/coverage.csv ya-source/near_spellings.py ya-source/near-spelling-readings.csv
 paired/README.md paired/hidden_words.py paired/metrics.csv paired/results.json
 hidden-word-clues.md languages.md
 bab-clue/README.md bab-clue/protocol.md bab-clue/temple.py bab-clue/results.json
@@ -54,6 +56,9 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "healing-key/results.json": ("The prayer’s three middle forms and the two predictions recorded in advance", "healing-key/README.md"),
+    "ya-source/coverage.csv": ("Thirteen Arabic and Persian inputs searched for the Báb’s letter instructions", "ya-source/README.md"),
+    "ya-source/near-spelling-readings.csv": ("Nine nearby alif and yāʾ spellings checked in context", "ya-source/README.md"),
     "sequence-echo/transfer-results.json": ("Search for the fixed three-name change in the other 874 entries", "sequence-echo/README.md"),
     "sequence-echo/official-results.json": ("The matching pair among 703 pairs in the official Long Healing Prayer", "sequence-echo/README.md"),
     "sequence-echo/results.json": ("Repeated-letter comparisons and tests of the calendar order", "sequence-echo/README.md"),
