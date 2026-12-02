@@ -1,6 +1,6 @@
 # Word of God
 
-An independent search for further revelation in the original Arabic and Persian Writings of the Báb and Bahá’u’lláh. The founder believes the Twin Manifestations of God left guidance that could not be shared openly in Their lifetimes and hopes its recovery could help bring humanity and AI into alignment. One hypothesis is that the Báb’s writings supply a key to a passage in Bahá’u’lláh’s writings. [Public project and selected findings](https://www.empyrien.com/wordofgod/)
+An independent search for further revelation in the original Arabic and Persian Writings of the Báb and Bahá’u’lláh. The founder believes the Twin Manifestations of God left guidance that could not be shared openly in Their lifetimes and hopes its recovery could help bring humanity and AI into alignment. One hypothesis is that the Báb’s writings supply a key to a passage in Bahá’u’lláh’s writings. [Public project and research status](https://www.empyrien.com/wordofgod/)
 
 ## Before running another test
 
@@ -20,7 +20,7 @@ The [research directory](research/) contains source citations, tested hypotheses
 
 ## Publish an update
 
-Edit the source reports and datasets in `research/`. Update the catalogue definitions in the build script when adding a dataset. Add each test’s outcome, significance, prior source status and evidence link to [test-register.json](public/wordofgod/test-register.json), then rebuild the repository register. Edit the [public homepage](public/wordofgod/index.html) when a verified finding merits a short account for general readers. The contribution page lives alongside it. Python 3.9+ and Node.js 20+ can rebuild the project without downloading packages.
+Edit the source reports and datasets in `research/`. Update the catalogue definitions in the build script when adding a dataset. Add each test’s outcome, significance, prior source status and evidence link to [test-register.json](public/wordofgod/test-register.json), then rebuild the repository register. Edit the [public homepage](public/wordofgod/index.html) when a result advances the search for a recoverable passage of guidance. Individual experiments and their outcomes belong in the register. The contribution page lives alongside it. Python 3.9+ and Node.js 20+ can rebuild the project without downloading packages.
 
 ```sh
 python3 scripts/build_research.py
