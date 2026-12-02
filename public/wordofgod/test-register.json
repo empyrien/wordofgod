@@ -3,6 +3,36 @@
     "title": "Original-language and manuscript tests",
     "rows": [
       {
+        "test": "Can the Báb’s letter clues identify a person before opening the notes?",
+        "evidence": "research/blind/README/",
+        "outcome": "One historical identification, two overpredictions",
+        "observation": "“First to believe” identified Mullá Ḥusayn once. Twice it assigned his name to a hypothetical believer or rank. No fresh personal Thá’ signature was detected.",
+        "significance": "Descriptive blind test",
+        "statistic": "One of three identity predictions matched. They occurred in two adjacent paragraphs. The criterion for distinguishing people failed.",
+        "prior": "Identities known · predictions recorded here",
+        "attribution": "The program saw the original writing. Its predictions were committed before the published explanations were opened."
+      },
+      {
+        "test": "Does “before” reveal a compound given name?",
+        "evidence": "research/blind/README/",
+        "outcome": "Name order matched ten times",
+        "observation": "Three distinct names matched the authorized English. In two separate tablets, ‘Alí before Akbar referred to two different people.",
+        "significance": "Textual verification",
+        "statistic": "Ten occurrences of three name forms. Some addresses repeat within one tablet.",
+        "prior": "Device attested in the Báb",
+        "attribution": "The Báb writes His own name as ‘Alí before Muḥammad. A reader’s guess about the builder of Yazd failed in the Tablet of the World."
+      },
+      {
+        "test": "Who was asked to recite a prayer in the tablet to Ibn-i-Dakhíl?",
+        "evidence": "research/blind/README/",
+        "outcome": "Ḥaydar-‘Alí identified by given name only",
+        "observation": "The manuscript confirms the name and prayer on p. 173. On p. 183 it distinguishes two men named Ḥaydar-‘Alí. Which man was asked to recite the prayer remains open.",
+        "significance": "Unverified prediction",
+        "statistic": "The first eligible passage was selected in published date-added order, and the proposed identity was recorded before checking the passage.",
+        "prior": "Prior identification not located",
+        "attribution": "The official text and inventory BH00863 document the tablet. No passage-specific confirmation of the proposed identity was found in the sources reviewed."
+      },
+      {
         "test": "Which two letters are spoken in Persian Hidden Word 77?",
         "evidence": "research/hidden-word-clues/",
         "outcome": "Known name identified",
@@ -41,7 +71,12 @@
         "statistic": "Word order scored below the mean shuffle, p = .8415. The score detected the order in 16 of 20 held-out Persian prose samples.",
         "prior": "Extraction proposed here",
         "attribution": "The forms of address occur in the originals. The use of passage numbers as word positions was our choice."
-      },
+      }
+    ]
+  },
+  {
+    "title": "More tests in the original Writings",
+    "rows": [
       {
         "test": "Do eighteen sayings reflect the words of the first?",
         "evidence": "research/mirrors/README/",
@@ -73,12 +108,7 @@
         "statistic": "A count on a single artifact with a written construction rule.",
         "prior": "Yes · published prescription",
         "attribution": "MacEoin published the instructions and facsimile. The divisions were measured here."
-      }
-    ]
-  },
-  {
-    "title": "More tests in the original Writings",
-    "rows": [
+      },
       {
         "test": "Does the same key work in the Súriy-i-Haykal?",
         "evidence": "research/plaintext/haykal-result/",

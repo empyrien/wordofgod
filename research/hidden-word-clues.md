@@ -12,6 +12,8 @@ There is also a documented link through imagery. In one explanation of Persian H
 
 ## A test for a second reader
 
+**The first run is complete.** A rule from the Báb recovered the order of ten compound given names. In two tablets the same expression identified two different men named ‘Alí-Akbar. A separate prediction about Ḥaydar-‘Alí matched a published note and yielded a provisional identification for a prayer in another tablet. [Predictions, counterexample and open identification](blind/README.md)
+
 Can a letter used as a signature or address in the Báb’s writings identify a person or title in a separate passage by Bahá’u’lláh? A contributor can test this on passages with published explanations. Have one reader select all examples meeting a written criterion, such as an explicitly named letter in an address, and hide the explanations. A second reader records each predicted name, the earlier passage that warrants it, and the exact rule. Count every miss and ambiguous answer, then unmask the explanations. Keep the examples on this page out of the scored set. If the rule predicts names on fresh examples, it earns a trial on an unexplained passage. Recovering a name and recovering a previously unknown sentence of guidance remain separate milestones.
 
 The first bilingual experiments also asked whether repeated forms of address or the Báb’s image of eighteen mirrors supply a word order. Both returned scattered words. Their complete outputs are available for another reader to inspect. [Arabic addresses and Persian words](bilingual/README.md) · [The sun and its mirrors](mirrors/README.md) · [What the authors say about Arabic and Persian](languages.md)

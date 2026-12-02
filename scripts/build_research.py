@@ -39,9 +39,14 @@ bab-clue/README.md bab-clue/protocol.md bab-clue/temple.py bab-clue/results.json
 bilingual/README.md bilingual/protocol.md bilingual/shared_addresses.py bilingual/results.json bilingual/coordinates.csv
 mirrors/README.md mirrors/protocol.md mirrors/check.py mirrors/results.json
 switches/README.md switches/protocol.md switches/compare.py switches/results.json
+blind/README.md blind/protocol.md blind/predict.py blind/predictions.json blind/reader-guesses.md
+blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "blind/predictions.json": ("All 39 predictions committed before the target explanations were opened", "blind/README.md"),
+    "blind/adjudication.json": ("Passage-by-passage scoring of names, identities, abstentions and exclusions", "blind/README.md"),
+    "blind/holdout.json": ("Ordered reserve passages and the sealed Ḥaydar-‘Alí prediction", "blind/README.md"),
     "bab-clue/results.json": ("Four Temple addresses and all letter positions", "bab-clue/README.md"),
     "bilingual/coordinates.csv": ("All forty word pointers from Arabic salutations into Persian sayings", "bilingual/README.md"),
     "bilingual/results.json": ("Bilingual extraction, shuffled joins and Persian prose controls", "bilingual/README.md"),
