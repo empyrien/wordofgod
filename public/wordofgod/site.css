@@ -46,7 +46,12 @@ h1 em { display: block; color: var(--teal); font-weight: 400; }
 .passage p { font: 400 1.45rem/1.23 var(--serif); }
 .passage cite { display: block; margin-top: .4rem; font-size: .88rem; font-style: normal; color: var(--muted); }
 .talisman { max-width: 23rem; margin-inline: auto; }
-.talisman img { display: block; width: 100%; height: auto; }
+.talisman img {
+  display: block;
+  width: 100%;
+  height: auto;
+  clip-path: circle(48.5%);
+}
 .talisman figcaption { margin-top: .8rem; font-size: .87rem; line-height: 1.55; color: var(--muted); }
 .talisman strong { display: block; color: var(--ink); font: 400 1.6rem/1.2 var(--serif); margin-bottom: .32rem; }
 .talisman strong span { font-style: italic; }
