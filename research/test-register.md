@@ -270,6 +270,12 @@ Before starting another test, check its source, outcome, statistical result and 
 - **Statistical significance** · No with the prefix held fixed. Exact p = .05213 for 3 of 25 distinct prefix-plus-suffix strings. Modulus chosen during exploration.
 - **Previously known?** Yes · earlier notebook. EXP-05 reported this lead. The six readings were checked in the INBA 3 scan.
 
+### [Can the detached-opening abjad rule transfer to the Kitāb al-Rūḥ?](abjad-transfer/eligibility.md)
+
+- **Unscored at eligibility.** The source review verified zero fresh chapters with a comparable detached opening. The scorer received neither an edition file nor an opening transcription packet.
+- **Statistical significance** · Unevaluated. No observed hit count, expected count, or p-value.
+- **Previously known?** Transfer of an exploratory Qayyúmu’l-Asmáʾ rule. The earlier report documents the arithmetic discovery. The Kitāb al-Rūḥ record documents the prospective eligibility check. [Earlier abjad analysis](headers-review.md)
+
 ### [The fifth ring of the Báb’s circle](geometry/circle/README.md)
 
 - **Partial reading.** Three alifs and four lāms fall in the expected places in the 19-letter invocation. Some dots are faint.

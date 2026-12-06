@@ -1,4 +1,6 @@
-# Can the Báb’s writings unlock additional guidance in Bahá’u’lláh’s?
+# Research results on the Báb’s and Bahá’u’lláh’s Writings
+
+Word of God investigates patterns in the original Arabic and Persian Writings of the Báb and Bahá’u’lláh. The research has yet to establish a cipher or decode a message. This report brings together textual observations, experimental comparisons, and source checks from an independent project with no Bahá’í institutional affiliation. [Experiment register](https://github.com/empyrien/wordofgod/blob/main/research/test-register.md) · [Reproduction instructions](Reproduce.md)
 
 The Báb’s *Tablet of Letters* contains a numerical table that supports a checkable query. Conventional abjad recovers the printed value for 165 of 209 written names. Used as fixed weights to rank 103 answers to actual questions, the same table returned answer 56 first every time. A second model using the first 209 word values of the Long Healing Prayer also put the published answer first once. [Run a query](https://www.empyrien.com/wordofgod/query/) · [Two tests and their controls](abjad-weights/README.md)
 
