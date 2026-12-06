@@ -5,8 +5,8 @@
   "repository": "https://github.com/empyrien/wordofgod",
   "archive": {
     "url": "../research.zip",
-    "sha256": "7564658e3654c6e0387f7baf5a0d6cabb9d13d4b526f87f1239c99c703e6eee1",
-    "bytes": 570598
+    "sha256": "0a2a851c20415cc11e123656d214ba75a5a4adfa6621ec1eaf694a73c7096b18",
+    "bytes": 572737
   },
   "usage": "Resolve relative URLs against this index. Public locators in data tables refer to the cited editions.",
   "datasets": [
@@ -18,6 +18,15 @@
       "sha256": "81743a193ede440835866add3d31957d9b601eaf27d7c9683c5ccca267111a21",
       "bytes": 5069,
       "methodology": "../research/methods/"
+    },
+    {
+      "title": "Kitāb al-Rūḥ eligibility check for the unscored abjad transfer test",
+      "path": "abjad-transfer/results/gate.json",
+      "format": "json",
+      "url": "../research/abjad-transfer/results/gate.json",
+      "sha256": "38b9a15c83171f48508b5f361b42c17cc4c9aab9ac4aab297cc962107b9b06c1",
+      "bytes": 911,
+      "methodology": "../research/abjad-transfer/eligibility/"
     },
     {
       "title": "Two ways to restore all 37 pairs of middle sayings",
@@ -796,6 +805,7 @@
     "https://bahai-library.com/pdf/m/maceoin_rituals_babism_bahaism_ch-2_larger.pdf#page=18",
     "https://bahai-library.com/pdf/m/maceoin_rituals_babism_bahaism_ch-2_larger.pdf#page=50",
     "https://bahai-library.com/pdf/m/maceoin_rituals_babism_bahaism_ch-2_larger.pdf#page=53",
+    "https://bahai-library.com/pdf/m/maceoin_sources_babi_history_proofed.pdf#page=201",
     "https://bahai-library.com/pdf/m/mihrshahi_wondrous_new_day.pdf#page=65",
     "https://bahai-library.com/pdf/p/phelps_loom_reality_2024_1-of-2.pdf#page=59",
     "https://bahai-library.com/pdf/p/pschaida_healing_prayer_metaphysics.pdf",
@@ -823,6 +833,7 @@
     "https://faculty.ucmerced.edu/slambden/03-THE%20BAB/03A-The%20Bab/Qayyum%20al-asma%27/Q-ASMA.073.htm",
     "https://github.com/empyrien/wordofgod/blob/eb75a27f068bfccb083e68c5eb1c5af3e8bad09c/research/bayan-reply/protocol.md",
     "https://github.com/empyrien/wordofgod/blob/main/research/header_review.py",
+    "https://github.com/empyrien/wordofgod/blob/main/research/test-register.md",
     "https://github.com/empyrien/wordofgod/commit/90a15c1",
     "https://github.com/empyrien/wordofgod/commit/90c0344",
     "https://github.com/empyrien/wordofgod/commit/9fc5889",
@@ -854,6 +865,7 @@
     "https://irfancolloquia.org/pdf/safini9_radmehr_fire.pdf#page=19",
     "https://irfancolloquia.org/pdf/safini9_radmehr_fire.pdf#page=6",
     "https://islam4u.com/ar/adiieh/%D8%AF%D8%B9%D8%A7%D8%A1-%D8%A7%D9%84%D8%AC%D9%88%D8%B4%D9%86-%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1-%D9%81%D9%8A%D8%AF%D9%8A%D9%88",
+    "https://journals.eco-vector.com/2410-0145/article/view/25792",
     "https://najafdesertlibrary.com/book/%D9%85%D9%81%D8%A7%D8%AA%D9%8A%D8%AD-%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D9%86/v/1/p/165",
     "https://oceanoflights.org/bab-bayan-arabic-003-fa/",
     "https://oceanoflights.org/bab-bayan-arabic-005-fa/",
@@ -865,11 +877,13 @@
     "https://oceanoflights.org/bab-japa-11-16-fa/#:~:text=السّطر%20الأوّل%20في%20الحروف",
     "https://oceanoflights.org/bab-japa-11-16-fa/#:~:text=الهيكل%20الاول%20يا%20وحيد",
     "https://oceanoflights.org/bab-japa-11-16-fa/#:~:text=فانظر%20في%20حروف%20مقطعات",
+    "https://oceanoflights.org/bab-prv-09-ar/",
     "https://oceanoflights.org/bahaullah-pub20-092-fa/",
     "https://oceanoflights.org/bahaullah-st-016-fa/",
     "https://oceanoflights.org/bahaullah-st-025-ar/",
     "https://oceanoflights.org/bahaullah-st-029-ar/",
     "https://oceanoflights.org/bahaullah-st-113-ar/",
+    "https://oceanoflights.org/catalog/BB00009_kitab-al-ruh/",
     "https://oceanoflights.org/catalog/BH00004_kitab-i-badi/",
     "https://oceanoflights.org/file/Bab-BKW-01.pdf#page=110",
     "https://oceanoflights.org/file/Bab-INBA-029.pdf#page=100",
