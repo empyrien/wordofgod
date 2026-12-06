@@ -1,6 +1,14 @@
 # Word of God
 
-An open research archive on the Arabic and Persian Writings of the Báb and Bahá’u’lláh. Contributors compare passages, test abjad calculations and examine manuscript layouts. One open question is whether a reading rule drawn from the Báb’s Writings can identify a previously unrecognized passage of guidance in Bahá’u’lláh’s. [Public project and research status](https://www.empyrien.com/wordofgod/)
+Word of God investigates letter patterns, numerical values, and manuscript layouts in the original Arabic and Persian Writings of the Báb and Bahá’u’lláh. It tests whether a reading rule drawn from the Báb’s Writings can uncover an additional passage in Bahá’u’lláh’s.
+
+**The research has yet to establish a cipher or decode a message.** Word of God is an independent research project with no Bahá’í institutional affiliation. [Project homepage](https://www.empyrien.com/wordofgod/)
+
+## Sources, methods, and results
+
+- **Original texts.** Read the editions in the Bahá’í Reference Library and manuscript facsimiles of corresponding chapters of the two Bayáns. [Qayyúmu’l-Asmáʾ selections](https://www.bahai.org/fa/library/authoritative-texts/the-bab/selections-writings-bab/3) · [Kitáb-i-Aqdas](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/kitab-i-aqdas) · [Hidden Words](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words) · [Arabic Bayán VII.1](https://www.datocms-assets.com/74307/1659043380-inba_v043.pdf#page=31) · [Persian Bayán VII.1](https://www.datocms-assets.com/74307/1741865146-inba_v062-full-doc.pdf#page=242)
+- **Methodology.** Find the editions, reading rules, and controls used in the studies. [Method ledger](research/methods.md) · [Decipherment criteria](research/decipherment.md) · [Reproduction instructions](research/Reproduce.md)
+- **Results.** The [research report](research/Findings.md) summarizes observations and tests. The proposed *Qayyúm* key missed both predictions on paragraph endings from the *Súriy-i-Haykal*. The *Kitāb al-Rūḥ* abjad transfer test remains **unscored** because the source review could verify no eligible chapters. [Experiment register](research/test-register.md) · [Súriy-i-Haykal result](research/plaintext/haykal-result.md) · [Kitāb al-Rūḥ eligibility record](research/abjad-transfer/eligibility.md)
 
 Bahá’u’lláh’s image of diving into an ocean of words for pearls of wisdom is a guiding passage for this project. In paragraph 180 He uses the image when speaking about the Bayán. In paragraph 182 He invites readers to immerse themselves in His own words. [The Kitáb-i-Aqdas, ¶180](https://www.bahai.org/r/085561333) · [¶182](https://www.bahai.org/r/912049805)
 
@@ -22,7 +30,7 @@ The [research directory](research/) contains source citations, tested hypotheses
 
 ## Publish an update
 
-Edit the source reports and datasets in `research/`. Update the catalogue definitions in the build script when adding a dataset. Add each test’s method, assessment, outcome, significance, prior source status and evidence link to [test-register.json](public/wordofgod/test-register.json), then rebuild the repository register. The [public homepage](public/wordofgod/index.html) introduces features that readers can verify directly in the Writings, manuscript facsimiles or authoritative notes. Keep exploratory readings, test results and transcription corrections in the register. A future discovery belongs on the homepage when its evidence establishes a substantive advance toward decipherment. The contribution page lives alongside it. Python 3.9+ and Node.js 20+ can rebuild the project without downloading packages.
+Edit the source reports and datasets in `research/`. Update the catalogue definitions in the build script when adding a dataset. Add each test’s method, assessment, outcome, significance, prior source status and evidence link to [test-register.json](public/wordofgod/test-register.json), then rebuild the repository register. The [public homepage](public/wordofgod/index.html) introduces the project, links to original sources and reports the current research status. Keep detailed exploratory readings, test results and transcription corrections in the register. Python 3.9+ and Node.js 20+ can rebuild the project without downloading packages.
 
 ```sh
 python3 scripts/build_register.py
