@@ -18,11 +18,20 @@ SOURCE = ROOT / "research"
 PUBLIC = ROOT / "public" / "wordofgod"
 SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
+SITE_URL = "https://www.empyrien.com/wordofgod/"
+PAGE_DESCRIPTIONS = {
+    "Findings.md": "Results from independent research on letter patterns, numerical values, and manuscripts in the Writings of the Báb and Bahá’u’lláh.",
+    "methods.md": "See which methods the Word of God project has tested, how each result was assessed, and what evidence a fresh test would need.",
+    "Reproduce.md": "Find original Arabic and Persian source editions, scripts, and comparison rules for reproducing the Word of God experiments.",
+    "plaintext/haykal-result.md": "Read the registered predictions, outcomes, and Arabic prose comparisons for the Qayyúm key test on the Súriy-i-Haykal.",
+    "abjad-transfer/eligibility.md": "The Kitāb al-Rūḥ abjad transfer test remains unscored. Read the eligibility requirements and the source evidence reviewed on December 6, 2026.",
+}
 
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
 methods.md method-families.json manuscript-screening.md
+abjad-transfer/eligibility.md abjad-transfer/results/gate.json
 hidden-words-order/README.md hidden-words-order/protocol.md hidden-words-order/score.py hidden-words-order/results.json
 hidden-words-order/sensitivity.md hidden-words-order/sensitivity.py hidden-words-order/sensitivity.json
 aqdas-question-links/README.md aqdas-question-links/protocol.md aqdas-question-links/retrieve.py aqdas-question-links/results.json
@@ -75,6 +84,7 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 
 DATASETS = {
     "method-families.json": ("Method families, assessment definitions and conditions for retesting", "methods.md"),
+    "abjad-transfer/results/gate.json": ("Kitāb al-Rūḥ eligibility check for the unscored abjad transfer test", "abjad-transfer/eligibility.md"),
     "hidden-words-order/results.json": ("Two ways to restore all 37 pairs of middle sayings", "hidden-words-order/README.md"),
     "hidden-words-order/sensitivity.json": ("Partition offsets, frequent words and length-only ordering checks", "hidden-words-order/README.md"),
     "aqdas-question-links/results.json": ("190 paragraph ranks for each of 65 questions, before and after quotation masking", "aqdas-question-links/README.md"),
@@ -247,6 +257,13 @@ def render(files):
     for page, body in zip(pages, bodies):
         target = page["target"]
         title = html.escape(page["text"].splitlines()[0].removeprefix("# "))
+        metadata = ""
+        description = PAGE_DESCRIPTIONS.get(page["source"])
+        if description:
+            canonical = SITE_URL + target.removesuffix("index.html")
+            title += " · Word of God"
+            metadata = (f'<link rel="canonical" href="{canonical}">\n'
+                        f'<meta name="description" content="{html.escape(description)}">\n')
         link = lambda item: relative(item, target)
         nav = [("index.html", "Study home"), ("report/index.html", "Full report"),
                ("records/index.json", "Data index"), ("research.zip", "Download research")]
@@ -255,7 +272,7 @@ def render(files):
         body = body.replace("</table>", "</table></div>")
         output = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title}</title><link rel="stylesheet" href="{link("report/report.css")}"></head>
+{metadata}<title>{title}</title><link rel="stylesheet" href="{link("report/report.css")}"></head>
 <body><header><nav aria-label="Study navigation">{navigation}</nav></header><main>{body}</main>
 <footer><a href="{link(html_target("Reproduce.md"))}">Reproduction instructions</a> · <a href="{REPO}">Source repository</a></footer></body></html>
 '''
