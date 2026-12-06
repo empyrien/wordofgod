@@ -20,6 +20,6 @@ body:
     id: comparison
     attributes:
       label: How could another reader test this?
-      description: Identify the comparison, a possible failed prediction, and which outcomes you have already seen.
+      description: Identify the comparison, a possible failed prediction, and which outcomes you have already seen. Check the method ledger (research/methods.md). If a related rule was tested, link it and say what you will replicate or change.
     validations:
       required: true

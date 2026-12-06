@@ -5,11 +5,20 @@
   "repository": "https://github.com/empyrien/wordofgod",
   "archive": {
     "url": "../research.zip",
-    "sha256": "8a81641891ec9e99f6e0251ee0dc7997ec99fc477c0ba8f3afa23e777107c645",
-    "bytes": 556977
+    "sha256": "7564658e3654c6e0387f7baf5a0d6cabb9d13d4b526f87f1239c99c703e6eee1",
+    "bytes": 570598
   },
   "usage": "Resolve relative URLs against this index. Public locators in data tables refer to the cited editions.",
   "datasets": [
+    {
+      "title": "Method families, assessment definitions and conditions for retesting",
+      "path": "method-families.json",
+      "format": "json",
+      "url": "../research/method-families.json",
+      "sha256": "81743a193ede440835866add3d31957d9b601eaf27d7c9683c5ccca267111a21",
+      "bytes": 5069,
+      "methodology": "../research/methods/"
+    },
     {
       "title": "Two ways to restore all 37 pairs of middle sayings",
       "path": "hidden-words-order/results.json",
@@ -738,6 +747,7 @@
     "https://afnanlibrary.org/inba-volume-37/",
     "https://afnanlibrary.org/inba-volume-43/",
     "https://afnanlibrary.org/inba-volume-49/",
+    "https://afnanlibrary.org/inba-volume-58/",
     "https://afnanlibrary.org/inba-volume-61/",
     "https://afnanlibrary.org/inba-volume-62/",
     "https://afnanlibrary.org/inba-volume-64/",
@@ -764,6 +774,7 @@
     "https://bahai-library.com/browne_abdul-baha_travellers_narrative&chapter=27",
     "https://bahai-library.com/compilation_hidden_words_bwc",
     "https://bahai-library.com/hornby_lights_guidance_2&chapter=4",
+    "https://bahai-library.com/inba/_image_scans/INBA_scan_58.pdf#page=157",
     "https://bahai-library.com/inba/_typed_pdf/INBA_typed_01.pdf#page=6",
     "https://bahai-library.com/inba/_typed_pdf/INBA_typed_64.pdf#page=66",
     "https://bahai-library.com/inba/_typed_pdf/INBA_typed_64.pdf#page=70",
@@ -794,6 +805,7 @@
     "https://bahai-library.com/wilmette_qad-ihtaraq_mukhlisun_outline",
     "https://bahai-library.org/pdf/m/maceoin_sources_babi_history_proofed.pdf#page=105",
     "https://bayanic.com/lib/fwd/qayum/Qayum-FWD.html",
+    "https://bayanic.com/lib/scan/sacred/Point/Qayum/Qayyum001.jpg",
     "https://bayanic.com/lib/scan/sacred/Point/Qayum/Qayyum081.jpg",
     "https://bayanic.com/lib/scan/sacred/Point/Qayum/Qayyum112.jpg",
     "https://bayanic.com/lib/scan/sacred/Point/Qayum/Qayyum114.jpg",
@@ -1108,6 +1120,7 @@
     "https://www.datocms-assets.com/74307/1741865146-inba_v062-full-doc.pdf#page=98",
     "https://www.empyrien.com/wordofgod/contribute/",
     "https://www.empyrien.com/wordofgod/query/",
+    "https://www.empyrien.com/wordofgod/test-register.json",
     "https://www.ghazali.org/books/haywood-65.pdf#page=19",
     "https://www.ibiblio.org/Bahai/Texts/EN/DB/DB-5.html",
     "https://www.iranicaonline.org/articles/kalemat-e-maknuna/",

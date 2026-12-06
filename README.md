@@ -6,7 +6,7 @@ Bahá’u’lláh’s image of diving into an ocean of words for pearls of wisdo
 
 ## Before running another test
 
-1. Read the [full experiment register](research/test-register.md) or its [machine-readable JSON](public/wordofgod/test-register.json) for previous attempts, results, significance and prior art.
+1. Start with the [method ledger](research/methods.md) for scoped misses and conditions for retesting. Read the [full experiment register](research/test-register.md) or its [machine-readable JSON](public/wordofgod/test-register.json) for previous attempts, results, significance and prior art.
 2. Check the [open questions](research/frontiers.md) and [decipherment criteria](research/decipherment.md) when choosing a new test.
 3. Use the [reproduction instructions](research/Reproduce.md) for source editions, scripts and previous measurements. Record the complete output so another reader or AI researcher can check it.
 
@@ -22,11 +22,11 @@ The [research directory](research/) contains source citations, tested hypotheses
 
 ## Publish an update
 
-Edit the source reports and datasets in `research/`. Update the catalogue definitions in the build script when adding a dataset. Add each test’s outcome, significance, prior source status and evidence link to [test-register.json](public/wordofgod/test-register.json), then rebuild the repository register. The [public homepage](public/wordofgod/index.html) introduces features that readers can verify directly in the Writings, manuscript facsimiles or authoritative notes. Keep exploratory readings, test results and transcription corrections in the register. A future discovery belongs on the homepage when its evidence establishes a substantive advance toward decipherment. The contribution page lives alongside it. Python 3.9+ and Node.js 20+ can rebuild the project without downloading packages.
+Edit the source reports and datasets in `research/`. Update the catalogue definitions in the build script when adding a dataset. Add each test’s method, assessment, outcome, significance, prior source status and evidence link to [test-register.json](public/wordofgod/test-register.json), then rebuild the repository register. The [public homepage](public/wordofgod/index.html) introduces features that readers can verify directly in the Writings, manuscript facsimiles or authoritative notes. Keep exploratory readings, test results and transcription corrections in the register. A future discovery belongs on the homepage when its evidence establishes a substantive advance toward decipherment. The contribution page lives alongside it. Python 3.9+ and Node.js 20+ can rebuild the project without downloading packages.
 
 ```sh
-python3 scripts/build_research.py
 python3 scripts/build_register.py
+python3 scripts/build_research.py
 python3 scripts/check_site.py
 python3 -m http.server 8000 --directory public
 ```

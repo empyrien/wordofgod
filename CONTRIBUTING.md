@@ -10,6 +10,14 @@ For a prediction, identify the unit of analysis and what counts as a hit before 
 
 A replication should reference the earlier claim, record the expected and observed result, and explain differences in normalization, source selection or transcription. Include negative results and uncertainty about damaged or faint writing. A correction can be as small as identifying a misread letter on a particular folio.
 
+## Recording a test or a stopped attempt
+
+Before starting, check the [method ledger](research/methods.md) for the closest earlier run. An independent replication can repeat the same rule. For a new variant, link the earlier result and name the change that could affect the answer, such as a different manuscript, a source-supported key, a corrected transcription or a fresh passage chosen in advance.
+
+For every completed test or stopped eligibility check, add a row to the [experiment register](public/wordofgod/test-register.json). Select a `method` and an `assessment` from the [classification key](research/method-families.json). Give the rule, source and extent searched, outcome, evidence link, comparison and any correction for multiple tests. For a `fixed-miss`, give a `scope` naming the exact prediction and inputs that contradicted it. For `not-testable`, identify the missing input or the unmet eligibility threshold. Where plausible spellings disagree, record the readings individually.
+
+For a swarm handoff, distinguish a suggestion, a screen that actually stopped, a reported run and a result with inspectable evidence. Cite a shareable report or public source and attribute any unverified measurements. Keep the original row when adding a replication and cross-reference it in the new report. If new evidence changes an assessment, record what changed and cite the earlier decision. Regenerate both indexes with `python3 scripts/build_register.py`.
+
 The [eight checks for a proposed numerical reading](research/pitfalls.md) give worked examples of repeated formulas, edition boundaries and chance comparisons.
 
 For a pull request, link the relevant issue if one exists. Update the study record, include reproducible measurements where available, and show how the evidence supports the wording. Where a third party controls a manuscript image or translation, cite the public source and share material you are entitled to redistribute. The archive’s readers need a precise source location even when the primary material stays with its publisher.

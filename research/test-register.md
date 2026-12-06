@@ -1,6 +1,6 @@
 # Experiment register
 
-Before starting another test, check its source, outcome, statistical result and prior status below. The [JSON register](../public/wordofgod/test-register.json) contains the same entries. See the [open questions](frontiers.md) and [reproduction instructions](Reproduce.md) to continue the work.
+Before starting another test, check its source, outcome, statistical result and prior status below. The [JSON register](../public/wordofgod/test-register.json) contains the same entries. The [method ledger](methods.md) groups comparable attempts and records when to revisit each approach. See the [open questions](frontiers.md) and [reproduction instructions](Reproduce.md) to continue the work.
 
 ## Original-language and manuscript tests
 
@@ -431,3 +431,23 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **No clear advantage reported.** In the Hidden Words the correlations were .80 for symbolic vocabulary and .83 for ordinary nouns. In the Aqdas they were .55 and .33.
 - **Statistical significance** · No, as reported. Reported p = .53 and .11. The correlations share source material.
 - **Previously known?** Contributor report · EXP-13. The full comparison has not been independently reproduced.
+
+## Notebook comparisons and manuscript eligibility checks
+
+### [Do the saved passage series show lag-9, lag-19 or spectral periodicity?](handoff-review.md)
+
+- **No tested period cleared the nominal .05 threshold.** The comparison covered three saved passage series in notebook cell 13.
+- **Statistical significance** · No nominally significant permutation result. The smallest unadjusted p across the reported lag and spectral comparisons was .0619.
+- **Previously known?** Previously recorded in the executed notebook. The contributor crosswalk records this under EXP-03 alongside a separate letter-skip experiment.
+
+### [Does the haykal for the Báb’s uncle specify a calculation and its target?](manuscript-screening.md)
+
+- **The Council could not establish the input, operation and target together.** The screen concerns INBA 58, manuscript p. 155, a copied witness. The proposed calculation was never run.
+- **Statistical significance** · Eligibility screen only. No count or statistical test was performed.
+- **Previously known?** Council handoff. The library identifies the object. The eligibility decision is reported by the Council.
+
+### [Can whitespace in the Bayanic opening independently establish the verse divisions in chapter I of the Qayyúmu’l-Asmáʾ?](manuscript-screening.md)
+
+- **The Council confirmed one of the three required comparison points.** The Bayanic opening and INBA 3 did not yield enough legible matched controls to classify the spaces. The proposed independent count of 42 remains unresolved.
+- **Statistical significance** · Eligibility screen only. One confirmed control against a minimum of three. No verse count or p-value.
+- **Previously known?** Council handoff. These are reported screening decisions. The public report identifies the witnesses and the evidence needed to reopen the count.

@@ -1,0 +1,86 @@
+{
+  "assessments": {
+    "fixed-miss": {
+      "label": "Exact prediction missed",
+      "definition": "The rule specified an exact text, position or reading. The cited evidence contradicts that prediction on the stated inputs."
+    },
+    "no-support": {
+      "label": "No reliable support",
+      "definition": "The tested rule gained no reliable support in its stated comparison. The score and controls determine the reach of that result."
+    },
+    "inconclusive": {
+      "label": "Inconclusive",
+      "definition": "Some evidence is available, but ambiguity, sensitivity or limited coverage leaves the proposed inference unresolved."
+    },
+    "not-testable": {
+      "label": "Could not test",
+      "definition": "A required input, eligible comparison or legible witness was missing. The proposed test supplied no verdict."
+    },
+    "reported-only": {
+      "label": "Reported only",
+      "definition": "The result comes from a handoff whose underlying run is unavailable for independent checking."
+    },
+    "observed": {
+      "label": "Observed",
+      "definition": "The cited evidence supports the stated observation or benchmark within its reported scope. The evidence for additional plaintext must be assessed separately."
+    }
+  },
+  "methods": {
+    "word-pointers": {
+      "name": "Numerical word positions and shared openings",
+      "retest_when": "Specify an independently justified source for the addresses, an edition, a starting word and a target. Collate word boundaries against a second witness before looking up the positions."
+    },
+    "word-values": {
+      "name": "Recovering words and word order from abjad values",
+      "retest_when": "Supply an independently specified search window, ordering rule or first-word constraint. Test whether it picks one reading from the complete set of alternatives."
+    },
+    "letter-paths": {
+      "name": "Letter skips, paragraph endings and repeating keys",
+      "retest_when": "Fix the key, alphabet, direction, offsets and target text before opening a fresh sample. Include all tried keys and compare the entire output with ordinary Arabic or Persian."
+    },
+    "imposed-grids": {
+      "name": "Square grids imposed on prose",
+      "retest_when": "Identify textual or manuscript evidence for the dimensions, orientation, starting point and reading path before scoring another grid."
+    },
+    "manuscript-layout": {
+      "name": "Manuscript diagrams, marks and spacing",
+      "retest_when": "Identify an independent legible witness or obtain a better image of the disputed mark. Define comparison marks and the minimum coverage before counting."
+    },
+    "letter-sums": {
+      "name": "Abjad totals, divisibility and periodicity",
+      "retest_when": "Specify the modulus or period and normalization from a source independent of the observed peak. Fix passage boundaries, repeated formulas and corrections for the full search."
+    },
+    "name-forms": {
+      "name": "Name forms, letter changes and order",
+      "retest_when": "Give a source-based transformation and a fresh eligible passage. Specify which written forms must be present and which positions they must occupy."
+    },
+    "calendar": {
+      "name": "Calendar order and groups of nineteen",
+      "retest_when": "Establish the passage count in the witness and an independent reason to align the units. Freeze the starting position and boundaries before measuring."
+    },
+    "text-links": {
+      "name": "Quotation, vocabulary and passage retrieval",
+      "retest_when": "Fix the reference set and prediction on unseen passages. Compare with nearby passages and common phrases, and specify whether the target is a known reference or new text."
+    },
+    "identity": {
+      "name": "Initials and personal identifications",
+      "retest_when": "Fix which part of a name must be recovered, score overpredictions and abstentions, and use a fresh case with an independent identification."
+    },
+    "stated-numbers": {
+      "name": "Author-stated numbers, names and units",
+      "retest_when": "Identify the passage that supplies the numerical target or counting operation. Verify its wording, unit and spelling in the cited edition before extending the claim."
+    },
+    "matrices": {
+      "name": "Abjad tables as model weights",
+      "retest_when": "Specify how the source fixes the matrix, candidate answers and scoring rule. Predict unseen answers and compare with word matching and constant rankings."
+    },
+    "translation": {
+      "name": "Transfer of original features into English",
+      "retest_when": "For a translation claim, fix aligned units, editions and a length-matched baseline. Inferences about Arabic or Persian plaintext require a test in the original language."
+    },
+    "other-encodings": {
+      "name": "Dots, roots, doubled letters and changes of alphabet",
+      "retest_when": "Recover the source inputs, executable analysis and complete search space for the reported runs. Compare fully specified rules against matched original-language controls."
+    }
+  }
+}

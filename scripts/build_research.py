@@ -22,6 +22,7 @@ REPO = "https://github.com/empyrien/wordofgod"
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+methods.md method-families.json manuscript-screening.md
 hidden-words-order/README.md hidden-words-order/protocol.md hidden-words-order/score.py hidden-words-order/results.json
 hidden-words-order/sensitivity.md hidden-words-order/sensitivity.py hidden-words-order/sensitivity.json
 aqdas-question-links/README.md aqdas-question-links/protocol.md aqdas-question-links/retrieve.py aqdas-question-links/results.json
@@ -73,6 +74,7 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "method-families.json": ("Method families, assessment definitions and conditions for retesting", "methods.md"),
     "hidden-words-order/results.json": ("Two ways to restore all 37 pairs of middle sayings", "hidden-words-order/README.md"),
     "hidden-words-order/sensitivity.json": ("Partition offsets, frequent words and length-only ordering checks", "hidden-words-order/README.md"),
     "aqdas-question-links/results.json": ("190 paragraph ranks for each of 65 questions, before and after quotation masking", "aqdas-question-links/README.md"),

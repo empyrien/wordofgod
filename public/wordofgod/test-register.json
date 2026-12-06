@@ -10,7 +10,9 @@
         "significance": "Predefined mean reciprocal rank .437 versus .108 under within-block relabeling, p = .00005",
         "statistic": "Zero of 19,999 relabelings reached the observed score. Masking marked quotations gave .368 overall, and .073 for the seven affected questions.",
         "prior": "The editorial links were already published",
-        "attribution": "The project measured recovery from original word fragments. Common subjects, Arabic phrases and direct quotations can supply the match."
+        "attribution": "The project measured recovery from original word fragments. Common subjects, Arabic phrases and direct quotations can supply the match.",
+        "method": "text-links",
+        "assessment": "observed"
       },
       {
         "test": "Can repeated words restore the local order of two Hidden Words?",
@@ -22,7 +24,9 @@
         "prior": "Local thematic groups were previously discussed",
         "attribution": "Townshend discussed Arabic 9–13. Momen documents the arrangement history and differences among Persian editions.",
         "prior_source": "https://bahai-library.com/townshend_introduction_hidden_words",
-        "prior_link_text": "Townshend’s introduction"
+        "prior_link_text": "Townshend’s introduction",
+        "method": "text-links",
+        "assessment": "observed"
       },
       {
         "test": "Do equal abjad values restore those same local positions?",
@@ -32,7 +36,9 @@
         "significance": "Exact one-sided p = .598",
         "statistic": "The rule selected an order for 16 of 37 quartets and picked the printed order in 8 of them.",
         "prior": "New test in this register",
-        "attribution": "This result concerns the specific numerical rule and study edition."
+        "attribution": "This result concerns the specific numerical rule and study edition.",
+        "method": "word-values",
+        "assessment": "no-support"
       },
       {
         "test": "Can Persian exposition identify the same-numbered neighboring Arabic Bayán gate?",
@@ -42,7 +48,9 @@
         "significance": "Exact local permutation p = .333",
         "statistic": "72 of 216 relabelings retrieved at least four reserved gates. Masking exact four-word runs did not affect that outcome.",
         "prior": "The separate Bayáns and their numbering are established",
-        "attribution": "The held-out test measures matching by shared spellings after removing rubrics and chapter numbers."
+        "attribution": "The held-out test measures matching by shared spellings after removing rubrics and chapter numbers.",
+        "method": "text-links",
+        "assessment": "no-support"
       },
       {
         "test": "What is the reader asked to ponder in the Fire Tablet?",
@@ -54,7 +62,9 @@
         "prior": "Partly known",
         "attribution": "Farid Radmehr identifies three invitations to ponder. The fuller opening adds a fourth and reveals the alternating pairings. Historical priority for this specific comparison remains open.",
         "prior_source": "https://irfancolloquia.org/pdf/safini9_radmehr_fire.pdf#page=13",
-        "prior_link_text": "Radmehr, p. 186"
+        "prior_link_text": "Radmehr, p. 186",
+        "method": "text-links",
+        "assessment": "observed"
       },
       {
         "test": "Can the Báb’s letter table answer a query about the number beside a written name?",
@@ -64,7 +74,9 @@
         "significance": "Reconstruction of a source-defined arithmetic relationship",
         "statistic": "In 999 permutations of the letter values the largest match count was four. The ten nonzero column rotations recovered at most one entry.",
         "prior": "Abjad meaning documented in the tablet",
-        "attribution": "The agreement rate is specific to this transcription. A second typed edition reproduces the 19 final-column numbers."
+        "attribution": "The agreement rate is specific to this transcription. A second typed edition reproduces the 19 final-column numbers.",
+        "method": "matrices",
+        "assessment": "observed"
       },
       {
         "test": "Do two source-derived matrices rank the right published answer to a natural-language question?",
@@ -74,7 +86,9 @@
         "significance": "Neither passed the registered randomization controls",
         "statistic": "Median correct-answer ranks were 52 and 48. Mean reciprocal ranks were .0504 and .0590 versus .5733 for word matching.",
         "prior": "Modern query interface proposed here",
-        "attribution": "Matrix order and values come from the sources. The word bins, retrieval rule and test questions were chosen for this experiment."
+        "attribution": "Matrix order and values come from the sources. The word bins, retrieval rule and test questions were chosen for this experiment.",
+        "method": "matrices",
+        "assessment": "no-support"
       },
       {
         "test": "Can four unknown words and their order be recovered from scrambled abjad values?",
@@ -84,7 +98,9 @@
         "significance": "Blinded retrieval benchmark, exact scoring",
         "statistic": "The complete volume and the withheld version gave no matches for 19 decoys. In the separate 875-entry compilation two real queries resolved unaided and one decoy was ambiguous.",
         "prior": "Benchmark introduced here",
-        "attribution": "The study constructed the numerical inputs; the answers and predictions were committed separately."
+        "attribution": "The study constructed the numerical inputs; the answers and predictions were committed separately.",
+        "method": "word-values",
+        "assessment": "observed"
       },
       {
         "test": "If words can be drawn from anywhere in the text, how much does knowing the first one help?",
@@ -94,7 +110,9 @@
         "significance": "Exact combinatorial count for a fixed vocabulary",
         "statistic": "The same medians in Additional Tablets were 40,656,000 and 271,440. Only orthographic and numerical constraints were applied.",
         "prior": "Exploratory analysis of the benchmark",
-        "attribution": "These counts include ungrammatical combinations and permit repeated words."
+        "attribution": "These counts include ungrammatical combinations and permit repeated words.",
+        "method": "word-values",
+        "assessment": "inconclusive"
       },
       {
         "test": "Do the four words of the Báb’s invocation point to the linked verse in Bahá’u’lláh’s commentary on letters?",
@@ -104,7 +122,10 @@
         "significance": "Registered literal predictions and a known-text control",
         "statistic": "All 51 matches read the same Qur’anic opening. The four-number signature occurred zero times in the commentary.",
         "prior": "Verse and invocation identified in the Bayán",
-        "attribution": "The Báb gives the textual relationship. This project proposed the numerical operations."
+        "attribution": "The Báb gives the textual relationship. This project proposed the numerical operations.",
+        "method": "word-pointers",
+        "assessment": "fixed-miss",
+        "scope": "Counting from الحمد in the printed commentary, addresses 102, 66, 192 and 196 recovered none of the four predicted words. The checked INBA 36 readings also missed."
       },
       {
         "test": "Do five names associated with the Promised One in the Persian Bayán recur in order in the Long Healing Prayer?",
@@ -114,7 +135,9 @@
         "significance": "Retrospective, with historical controls",
         "statistic": "Each exact name occurs once in the prayer. The passage, prayer and allowance for rotation were selected after observation.",
         "prior": "Parts of the order attested in earlier prayer traditions",
-        "attribution": "The historical controls limit the case for a specific transfer from the Báb."
+        "attribution": "The historical controls limit the case for a specific transfer from the Báb.",
+        "method": "name-forms",
+        "assessment": "observed"
       },
       {
         "test": "Do the Báb’s five attributes supply five numerical word pointers?",
@@ -124,7 +147,10 @@
         "significance": "Registered transfer test",
         "statistic": "935,508 eligible five-word windows. The separate five-name ordering check in INBA 61 had no eligible page or pair of pages.",
         "prior": "Proposed use of a source list",
-        "attribution": "The five epithets are explicitly tied to Him Whom God shall make manifest in Persian Bayán III.8."
+        "attribution": "The five epithets are explicitly tied to Him Whom God shall make manifest in Persian Bayán III.8.",
+        "method": "word-values",
+        "assessment": "fixed-miss",
+        "scope": "Across INBA 61, INBA 49 and the Additional Tablets, no five consecutive words within the tested boundaries had the five prescribed values in any order. The separate order test in INBA 61 had no eligible cases."
       },
       {
         "test": "Can the Báb’s number instructions recover a name and a recitation count?",
@@ -134,7 +160,9 @@
         "significance": "Masked checks of explicit prescriptions",
         "statistic": "One of 65 attested name spellings satisfies the Mustagháth condition. The letter value matches all four expressions of one prescription.",
         "prior": "Prescriptions in the source",
-        "attribution": "The study tests what the number and grammatical context jointly select in the same witness."
+        "attribution": "The study tests what the number and grammatical context jointly select in the same witness.",
+        "method": "stated-numbers",
+        "assessment": "observed"
       },
       {
         "test": "Does a shared opening address predict the first word that follows?",
@@ -144,7 +172,9 @@
         "significance": "Sparse comparison",
         "statistic": "Five of 20 eligible pairs had predictions. Two exact assignments give p = .50. The target-only baseline had no scoreable pairs.",
         "prior": "Reading rule proposed here",
-        "attribution": "The rule was fixed before extraction from two previously used editions."
+        "attribution": "The rule was fixed before extraction from two previously used editions.",
+        "method": "word-pointers",
+        "assessment": "inconclusive"
       },
       {
         "test": "Does the Báb’s model reply recur in the Kitáb-i-Badíʿ?",
@@ -154,7 +184,10 @@
         "significance": "Advance exact-word prediction",
         "statistic": "Zero of three distinctive phrases in 87,712 normalized tokens. Print spot checks verified the opening and the related formula passages.",
         "prior": "Model reply and Qur’ánic formula in the sources",
-        "attribution": "The protocol was public before the target was opened. One occurrence explicitly quotes Persian Bayán II.16."
+        "attribution": "The protocol was public before the target was opened. One occurrence explicitly quotes Persian Bayán II.16.",
+        "method": "text-links",
+        "assessment": "fixed-miss",
+        "scope": "The first word and three distinctive strings predicted from the Báb’s model reply were absent at their predicted opening or search locations in the tested Kitáb-i-Badíʿ text. The separately attested Qur’ánic formula has a different evidential status."
       },
       {
         "test": "Can the Arabic Bayán distinguish two Persian verses with the same boundaries?",
@@ -164,7 +197,9 @@
         "significance": "Retrospective textual comparison",
         "statistic": "33 of 35 words agree in order, or 35 of 35 with the ‘gives life’ spelling harmonized. The longer candidate agrees on 25 words in order.",
         "prior": "Boundary cues and recitation in the sources",
-        "attribution": "Both candidates and the corresponding Arabic passage are located in the editions and checked against manuscript images."
+        "attribution": "Both candidates and the corresponding Arabic passage are located in the editions and checked against manuscript images.",
+        "method": "text-links",
+        "assessment": "observed"
       },
       {
         "test": "Does the Báb use the same forms of Majesty, Beauty and Bounty as the Long Healing Prayer?",
@@ -174,7 +209,9 @@
         "significance": "Manuscript comparison, retrospective",
         "statistic": "Only one of the three middle forms occurs in the 114 eligible invocation name slots. No probability of coincidence was estimated.",
         "prior": "Name families known · priority of this comparison open",
-        "attribution": "The Dawn Supplication, the Báb’s use of its divine attributes, and the prayer’s rhymes have been studied. We found no earlier study making this precise cross-text comparison."
+        "attribution": "The Dawn Supplication, the Báb’s use of its divine attributes, and the prayer’s rhymes have been studied. We found no earlier study making this precise cross-text comparison.",
+        "method": "name-forms",
+        "assessment": "observed"
       },
       {
         "test": "Does the Báb explicitly say to replace yāʾ with alif?",
@@ -184,7 +221,9 @@
         "significance": "Source collation",
         "statistic": "13 overlapping text inputs, 974,933 token instances. A second search including bare yā returned nine close pairs. None contained the proposed instruction.",
         "prior": "Bāʾ reading independently attested",
-        "attribution": "Both manuscripts and a Persian paraphrase preserve bāʾ. The Báb’s separate letter-table instructions use alif and yāʾ at their abjad positions."
+        "attribution": "Both manuscripts and a Persian paraphrase preserve bāʾ. The Báb’s separate letter-table instructions use alif and yāʾ at their abjad positions.",
+        "method": "name-forms",
+        "assessment": "inconclusive"
       },
       {
         "test": "Do the Báb’s middle name forms predict words in two fresh Bahá’u’lláh passages?",
@@ -194,7 +233,10 @@
         "significance": "Two advance lexical predictions",
         "statistic": "0 of 2 primary predictions. No p-value assigned. Both word orders in the manuscript/transcription discrepancy give the same result.",
         "prior": "Reading rule proposed here",
-        "attribution": "Predictions and passage-selection rules were public on GitHub before the text of either target was opened."
+        "attribution": "Predictions and passage-selection rules were public on GitHub before the text of either target was opened.",
+        "method": "name-forms",
+        "assessment": "fixed-miss",
+        "scope": "The three predicted forms were absent from the two checked editions of the Surah of the Sacrifice. In the fresh prayer the predicted forms also missed the registered 19-word window."
       },
       {
         "test": "Do two invocations in Bahá’u’lláh’s Long Healing Prayer change one letter across all three names?",
@@ -204,7 +246,9 @@
         "significance": "Descriptive, discovered during exploration",
         "statistic": "One pair among 703 pairs of complete three-part invocations in the official text. The search allowed any common one-letter change at the same distance from the end. One in 703 is a count, not a p-value.",
         "prior": "Rhyme and root repetition known · exact pair not previously located",
-        "attribution": "Pschaida discusses recurring roots. Two of the names occur together in an earlier Shíʿí prayer. We found no earlier study specifying all three aligned changes."
+        "attribution": "Pschaida discusses recurring roots. Two of the names occur together in an earlier Shíʿí prayer. We found no earlier study specifying all three aligned changes.",
+        "method": "name-forms",
+        "assessment": "observed"
       },
       {
         "test": "Can the prayer’s specific threefold letter change be tried in other Additional Tablets?",
@@ -214,7 +258,9 @@
         "significance": "Insufficient comparison material",
         "statistic": "The fixed yāʾ-to-alif rule recovered the source pair. Its use in another work remains untested under these exact entry conditions.",
         "prior": "Follow-up specified here",
-        "attribution": "The target was the other entries in the same pinned original-language collection."
+        "attribution": "The target was the other entries in the same pinned original-language collection.",
+        "method": "name-forms",
+        "assessment": "not-testable"
       },
       {
         "test": "Does the Báb’s calendar predict the order of divine names in the Long Healing Prayer?",
@@ -224,7 +270,9 @@
         "significance": "No excess under stanza shuffling",
         "statistic": "The shuffle mean was 32.29 and the one-sided p was .928. The calendar also showed no reliable advantage over a previously documented Dawn Prayer ordering.",
         "prior": "Calendar source known · transfer test proposed here",
-        "attribution": "The Báb’s use of an earlier devotional sequence is documented. The same sequence did not predict the order of the names in this prayer by Bahá’u’lláh."
+        "attribution": "The Báb’s use of an earlier devotional sequence is documented. The same sequence did not predict the order of the names in this prayer by Bahá’u’lláh.",
+        "method": "calendar",
+        "assessment": "no-support"
       },
       {
         "test": "Can the opening epithet predict three later Arabic words in the Book of Names?",
@@ -234,7 +282,9 @@
         "significance": "Manuscript verification",
         "statistic": "After the first example, 42 of 51 eligible first-mode openings had all three words in order. None had any of the other five orders. Two of three predictions could be read in a separate copy and both matched.",
         "prior": "Derived forms documented · specific corrections appear unreported",
-        "attribution": "Dorn’s nineteenth-century extract and Lambden’s later study exhibit the device. We found no prior notice of the two digital discrepancies in the sources consulted."
+        "attribution": "Dorn’s nineteenth-century extract and Lambden’s later study exhibit the device. We found no prior notice of the two digital discrepancies in the sources consulted.",
+        "method": "name-forms",
+        "assessment": "observed"
       },
       {
         "test": "Does the Book of Names word order recur in Bahá’u’lláh’s Additional Tablets?",
@@ -244,7 +294,9 @@
         "significance": "Textual search",
         "statistic": "No target entry contained all three required written forms for any one root, even out of order. An order comparison therefore has no eligible cases.",
         "prior": "Transfer hypothesis tested here",
-        "attribution": "The spellings were fixed from the Báb before searching the 875 entries."
+        "attribution": "The spellings were fixed from the Báb before searching the 875 entries.",
+        "method": "name-forms",
+        "assessment": "not-testable"
       },
       {
         "test": "Do six successive chapters of the Báb’s commentary on Joseph follow a second Qur’ánic sequence?",
@@ -254,7 +306,9 @@
         "significance": "Sensitive to how chapter order is shuffled",
         "statistic": "The discovery-range shuffle gave Holm-adjusted p = .0112. Local shuffles gave .0152 for groups of five and .0744 for groups of three.",
         "prior": "Device and some parallels known · exact sequence not found in prior sources searched",
-        "attribution": "Lawson describes ordered paraphrases in other chapters. A Persian commentary discusses wording from all six chapters and identifies several Qur’ánic sources."
+        "attribution": "Lawson describes ordered paraphrases in other chapters. A Persian commentary discusses wording from all six chapters and identifies several Qur’ánic sources.",
+        "method": "text-links",
+        "assessment": "observed"
       },
       {
         "test": "Do successive passages within chapter 107 also follow the order of the Qur’án?",
@@ -264,7 +318,9 @@
         "significance": "Yes under the segment-order test",
         "statistic": "The longest sequence across the search reached six. Nineteen of 9,999 segment shuffles tied or exceeded it, Holm-adjusted p = .004.",
         "prior": "Legal parallels documented · ordering measured here",
-        "attribution": "Published studies already discuss marriage and inheritance parallels in chapters 106–107."
+        "attribution": "Published studies already discuss marriage and inheritance parallels in chapters 106–107.",
+        "method": "text-links",
+        "assessment": "observed"
       },
       {
         "test": "Do the words changed by the Báb in six Qur’ánic paraphrases point to text in Bahá’u’lláh?",
@@ -274,7 +330,10 @@
         "significance": "Exact normalized-phrase search",
         "statistic": "All six source pairs produced candidates. A follow-up search for the established phrase from Qur’án 2:156 returned 30 target paragraphs.",
         "prior": "Use of these six differences as cross-author pointers tested here",
-        "attribution": "A previous contributor studied changed words in Qur’ánic quotations. This test asks whether Bahá’u’lláh’s text selects the changed words in the Báb’s chapter order."
+        "attribution": "A previous contributor studied changed words in Qur’ánic quotations. This test asks whether Bahá’u’lláh’s text selects the changed words in the Báb’s chapter order.",
+        "method": "text-links",
+        "assessment": "fixed-miss",
+        "scope": "For these six allusions, neither the nine altered five-word windows nor their nine Qur’ánic counterparts occurred in the 875 Additional Tablets entries searched under the stated normalization."
       },
       {
         "test": "Does the Báb’s calendar organize the couplets of Bahá’u’lláh’s Rashḥ-i-‘Amá?",
@@ -284,7 +343,9 @@
         "significance": "No",
         "statistic": "The vocabulary changed at least as much as at the three predicted boundaries in 226 of 816 possible choices. Adjusted p = .554.",
         "prior": "Calendar and edition differences known · alignment tested here",
-        "attribution": "Lambden discusses the textual variation. The positional and boundary tests were proposed here."
+        "attribution": "Lambden discusses the textual variation. The positional and boundary tests were proposed here.",
+        "method": "calendar",
+        "assessment": "inconclusive"
       },
       {
         "test": "Can the Báb’s letter clues identify a person before opening the notes?",
@@ -294,7 +355,9 @@
         "significance": "Descriptive blind test",
         "statistic": "One of three identity predictions matched. They occurred in two adjacent paragraphs. The criterion for distinguishing people failed.",
         "prior": "Identities known · predictions recorded here",
-        "attribution": "The program saw the original writing. Its predictions were committed before the published explanations were opened."
+        "attribution": "The program saw the original writing. Its predictions were committed before the published explanations were opened.",
+        "method": "identity",
+        "assessment": "inconclusive"
       },
       {
         "test": "Does “before” reveal a compound given name?",
@@ -304,7 +367,9 @@
         "significance": "Textual verification",
         "statistic": "Ten occurrences of three name forms. Some addresses repeat within one tablet.",
         "prior": "Device attested in the Báb",
-        "attribution": "The Báb writes His own name as ‘Alí before Muḥammad. A reader’s guess about the builder of Yazd failed in the Tablet of the World."
+        "attribution": "The Báb writes His own name as ‘Alí before Muḥammad. A reader’s guess about the builder of Yazd failed in the Tablet of the World.",
+        "method": "identity",
+        "assessment": "observed"
       },
       {
         "test": "Who was asked to recite a prayer in the tablet to Ibn-i-Dakhíl?",
@@ -314,7 +379,9 @@
         "significance": "Unverified prediction",
         "statistic": "The first eligible passage was selected in published date-added order, and the proposed identity was recorded before checking the passage.",
         "prior": "Prior identification not located",
-        "attribution": "The official text and inventory BH00863 document the tablet. No passage-specific confirmation of the proposed identity was found in the sources reviewed."
+        "attribution": "The official text and inventory BH00863 document the tablet. No passage-specific confirmation of the proposed identity was found in the sources reviewed.",
+        "method": "identity",
+        "assessment": "inconclusive"
       },
       {
         "test": "Which two letters are spoken in Persian Hidden Word 77?",
@@ -324,7 +391,9 @@
         "significance": "Textual identification",
         "statistic": "The interpretive Tablets supply the answer. There is no statistical test for this attribution.",
         "prior": "Yes · published interpretation",
-        "attribution": "The Research Department compilation gives the explanations in extracts 31–34."
+        "attribution": "The Research Department compilation gives the explanations in extracts 31–34.",
+        "method": "identity",
+        "assessment": "observed"
       },
       {
         "test": "Does the switch into Arabic mark a quotation?",
@@ -334,7 +403,9 @@
         "significance": "Descriptive search",
         "statistic": "Longest match for 77 was two words in the Báb and three in the Qur’án. All 4,595 segments and 6,236 verses were searched separately.",
         "prior": "Known quotations · comparison here",
-        "attribution": "Persian 51 provided two positive controls. The whole-clause comparison at the stopping point in 77 was proposed here."
+        "attribution": "Persian 51 provided two positive controls. The whole-clause comparison at the stopping point in 77 was proposed here.",
+        "method": "text-links",
+        "assessment": "observed"
       },
       {
         "test": "Can the Báb’s use of an initial identify the Temple?",
@@ -344,7 +415,9 @@
         "significance": "Textual check",
         "statistic": "The Arabic supplies the target. Counting initials after removing the article gives H–Q–K–F for H–Y–K–L.",
         "prior": "Yes · associations documented",
-        "attribution": "The Báb’s Thá’ signature and the Temple letters have published explanations. The initial-letter prediction was tested here."
+        "attribution": "The Báb’s Thá’ signature and the Temple letters have published explanations. The initial-letter prediction was tested here.",
+        "method": "identity",
+        "assessment": "inconclusive"
       },
       {
         "test": "Can Arabic forms of address select a Persian instruction?",
@@ -354,7 +427,9 @@
         "significance": "No",
         "statistic": "Word order scored below the mean shuffle, p = .8415. The score detected the order in 16 of 20 held-out Persian prose samples.",
         "prior": "Extraction proposed here",
-        "attribution": "The forms of address occur in the originals. The use of passage numbers as word positions was our choice."
+        "attribution": "The forms of address occur in the originals. The use of passage numbers as word positions was our choice.",
+        "method": "word-pointers",
+        "assessment": "no-support"
       }
     ]
   },
@@ -369,7 +444,9 @@
         "significance": "No excess of shared words",
         "statistic": "Compared with alternative passages of similar vocabulary size, adjusted p = .8480 in Arabic and .7904 in Persian.",
         "prior": "Metaphor known · application proposed here",
-        "attribution": "The Báb applies the image to the months in Persian Bayán V.3. We applied it to the words of groups of nineteen sayings."
+        "attribution": "The Báb applies the image to the months in Persian Bayán V.3. We applied it to the words of groups of nineteen sayings.",
+        "method": "calendar",
+        "assessment": "no-support"
       },
       {
         "test": "Does the Báb’s Qayyúm key unlock the Arabic Hidden Words?",
@@ -379,7 +456,9 @@
         "significance": "No after three tests",
         "statistic": "Raw p = .0436 for the keyed reading. Holm-adjusted p = .1308.",
         "prior": "Proposed here",
-        "attribution": "Earlier notebook work inspected the plain endings. The title word is documented. The cipher rule is experimental."
+        "attribution": "Earlier notebook work inspected the plain endings. The title word is documented. The cipher rule is experimental.",
+        "method": "letter-paths",
+        "assessment": "no-support"
       },
       {
         "test": "The Báb’s circle, Cambridge B.6",
@@ -391,7 +470,9 @@
         "significance": "Not applicable",
         "statistic": "A count on a single artifact with a written construction rule.",
         "prior": "Yes · published prescription",
-        "attribution": "MacEoin published the instructions and facsimile. The divisions were measured here."
+        "attribution": "MacEoin published the instructions and facsimile. The divisions were measured here.",
+        "method": "manuscript-layout",
+        "assessment": "observed"
       },
       {
         "test": "Does the same key work in the Súriy-i-Haykal?",
@@ -403,7 +484,9 @@
         "prior": "Follow-up in this study",
         "attribution": "Both keys, the passage and both comparisons were recorded before extracting these letters.",
         "prior_source": "research/plaintext/haykal-protocol/",
-        "prior_link_text": "Fixed protocol"
+        "prior_link_text": "Fixed protocol",
+        "method": "letter-paths",
+        "assessment": "no-support"
       },
       {
         "test": "The dowry numbers in the Persian Bayán, VI.7",
@@ -415,7 +498,9 @@
         "significance": "Not applicable",
         "statistic": "The Báb supplies both numbers in the Persian passage.",
         "prior": "Yes · explicit in the Writings",
-        "attribution": "Flagged in the earlier notebook and verified here against the printed page and transcription."
+        "attribution": "Flagged in the earlier notebook and verified here against the printed page and transcription.",
+        "method": "stated-numbers",
+        "assessment": "observed"
       },
       {
         "test": "The seven allocations in the Aqdas, ¶20",
@@ -427,7 +512,9 @@
         "significance": "Not applicable",
         "statistic": "The passage instructs the reader to take the numbers of the letters.",
         "prior": "Yes · explicit in the Writings",
-        "attribution": "Bahá’u’lláh gives the scale and explains the total of 2,520 in Questions and Answers 5."
+        "attribution": "Bahá’u’lláh gives the scale and explains the total of 2,520 in Questions and Answers 5.",
+        "method": "stated-numbers",
+        "assessment": "observed"
       },
       {
         "test": "19-letter openings in the Book of Names",
@@ -439,7 +526,9 @@
         "significance": "Intent undetermined",
         "statistic": "All 240 follow the same 3 + 4 + 6 + 6 template with a repeated epithet.",
         "prior": "Historical example · total previously reported in the project notebook",
-        "attribution": "The repeated epithet appears in an extract printed in 1864–65. The earlier project notebook reported 240 of 264. We reproduced the tally in INBA 29 and found no earlier publication of that total."
+        "attribution": "The repeated epithet appears in an extract printed in 1864–65. The earlier project notebook reported 240 of 264. We reproduced the tally in INBA 29 and found no earlier publication of that total.",
+        "method": "name-forms",
+        "assessment": "observed"
       },
       {
         "test": "Names and sums in 5 × 5, 9 × 9 and 19 × 19 Arabic grids",
@@ -451,7 +540,9 @@
         "significance": "No",
         "statistic": "All 18 adjusted p-values were 1.000 for diagonal equality, border divisibility and name hits.",
         "prior": "Prior status unverified",
-        "attribution": "This study fixed three names and four paths before scoring the Aqdas and selections from the Báb."
+        "attribution": "This study fixed three names and four paths before scoring the Aqdas and selections from the Báb.",
+        "method": "imposed-grids",
+        "assessment": "no-support"
       },
       {
         "test": "The Báb’s chapter openings divisible by 171",
@@ -461,7 +552,9 @@
         "significance": "No with the prefix held fixed",
         "statistic": "Exact p = .05213 for 3 of 25 distinct prefix-plus-suffix strings. Modulus chosen during exploration.",
         "prior": "Yes · earlier notebook",
-        "attribution": "EXP-05 reported this lead. The six readings were checked in the INBA 3 scan."
+        "attribution": "EXP-05 reported this lead. The six readings were checked in the INBA 3 scan.",
+        "method": "letter-sums",
+        "assessment": "inconclusive"
       },
       {
         "test": "The fifth ring of the Báb’s circle",
@@ -471,7 +564,9 @@
         "significance": "Not applicable",
         "statistic": "The reader knew the expected formula. An independent blind reading is open.",
         "prior": "Yes · published prescription",
-        "attribution": "MacEoin gives the formula. The manuscript was checked against it here."
+        "attribution": "MacEoin gives the formula. The manuscript was checked against it here.",
+        "method": "manuscript-layout",
+        "assessment": "inconclusive"
       },
       {
         "test": "The square inside the circle",
@@ -481,7 +576,9 @@
         "significance": "Not applicable",
         "statistic": "Visual inspection of five of 49 cells.",
         "prior": "Motif prescribed",
-        "attribution": "The tablet specifies the motif. Grid dimensions and cell legibility were checked here."
+        "attribution": "The tablet specifies the motif. Grid dimensions and cell legibility were checked here.",
+        "method": "manuscript-layout",
+        "assessment": "inconclusive"
       },
       {
         "test": "Five refrain counts on the Star Tablet",
@@ -491,7 +588,9 @@
         "significance": "Not applicable",
         "statistic": "One stroke independently counted on the unmarked facsimile.",
         "prior": "Yes · published transcription",
-        "attribution": "Aqiqi and Lawson give counts of 20, 17, 12, 19 and 27 for British Library Or 6887."
+        "attribution": "Aqiqi and Lawson give counts of 20, 17, 12, 19 and 27 for British Library Or 6887.",
+        "method": "manuscript-layout",
+        "assessment": "inconclusive"
       },
       {
         "test": "Names in six chambers of the Star Tablet",
@@ -501,7 +600,9 @@
         "significance": "Not applicable",
         "statistic": "Descriptive recount of published markers and arithmetic on two pairs.",
         "prior": "Map previously published",
-        "attribution": "Aqiqi and Lawson document two pentacles. A prediction for a third is open."
+        "attribution": "Aqiqi and Lawson document two pentacles. A prediction for a third is open.",
+        "method": "manuscript-layout",
+        "assessment": "observed"
       },
       {
         "test": "Two Arabic names in the commentary on Joseph",
@@ -511,7 +612,9 @@
         "significance": "Not applicable",
         "statistic": "Exact arithmetic. Counting the doubled consonant changes the first sum.",
         "prior": "Yes · documented allusion",
-        "attribution": "Browne and Lawson discuss the relationship between the title and Joseph."
+        "attribution": "Browne and Lawson discuss the relationship between the title and Joseph.",
+        "method": "stated-numbers",
+        "assessment": "observed"
       },
       {
         "test": "Ḥín in the Báb’s epistle to Muḥammad Sháh",
@@ -521,7 +624,9 @@
         "significance": "Not applicable",
         "statistic": "The calculation gives 68. The historical date comes from the annotation.",
         "prior": "Yes · edition note",
-        "attribution": "The published edition identifies the word and the date."
+        "attribution": "The published edition identifies the word and the date.",
+        "method": "stated-numbers",
+        "assessment": "observed"
       },
       {
         "test": "Aqdas paragraph sums divisible by 9 or 19",
@@ -531,7 +636,9 @@
         "significance": "No",
         "statistic": "Both Holm-adjusted p-values were .824. The numbered paragraph divisions are editorial.",
         "prior": "Related test in earlier notebook",
-        "attribution": "This study shifted boundaries while preserving the word order and paragraph lengths."
+        "attribution": "This study shifted boundaries while preserving the word order and paragraph lengths.",
+        "method": "letter-sums",
+        "assessment": "no-support"
       },
       {
         "test": "The alternate hamza rule in another work",
@@ -543,7 +650,9 @@
         "significance": "No on follow-up",
         "statistic": "Exploratory Aqdas p = .024 before adjustment. The fixed follow-up rule gave p = .288.",
         "prior": "Prior status unverified",
-        "attribution": "This project specified the second work and rule before scoring it."
+        "attribution": "This project specified the second work and rule before scoring it.",
+        "method": "letter-sums",
+        "assessment": "no-support"
       },
       {
         "test": "Final alif in the commentary on Joseph",
@@ -553,7 +662,9 @@
         "significance": "Descriptive only",
         "statistic": "Arabic grammar, cadence and the editor’s selection affect endings.",
         "prior": "Prior status unverified",
-        "attribution": "Measured here in 58 published excerpts."
+        "attribution": "Measured here in 58 published excerpts.",
+        "method": "letter-paths",
+        "assessment": "observed"
       }
     ]
   },
@@ -569,7 +680,9 @@
         "significance": "No after removing headings",
         "statistic": "Initial nominal p < .001 after a broad search. The cleaned test gave p = .0532.",
         "prior": "Yes · earlier notebook",
-        "attribution": "Audited here using saved outputs and code."
+        "attribution": "Audited here using saved outputs and code.",
+        "method": "letter-sums",
+        "assessment": "no-support"
       },
       {
         "test": "Section totals in the Qayyúmu’l-Asmáʾ",
@@ -579,7 +692,9 @@
         "significance": "No after filtering",
         "statistic": "Zero passed the notebook’s 10% false-discovery threshold, also after deduplicating.",
         "prior": "Yes · earlier notebook",
-        "attribution": "The two exclusions were applied together."
+        "attribution": "The two exclusions were applied together.",
+        "method": "letter-sums",
+        "assessment": "no-support"
       },
       {
         "test": "Equal abjad sums for distinct words in the Book of Names",
@@ -589,7 +704,9 @@
         "significance": "Only at the 10% screen",
         "statistic": "Raw p = .0099. Adjusted q = .0594, above .05. Anagrams share a sum by construction.",
         "prior": "Yes · earlier notebook",
-        "attribution": "Audited here against the notebook’s breakdown of word pairs."
+        "attribution": "Audited here against the notebook’s breakdown of word pairs.",
+        "method": "word-values",
+        "assessment": "no-support"
       },
       {
         "test": "Five names at equal letter skips",
@@ -599,7 +716,9 @@
         "significance": "No",
         "statistic": "Smallest adjusted p = .960.",
         "prior": "Yes · earlier notebook",
-        "attribution": "Audited here using saved outputs and code."
+        "attribution": "Audited here using saved outputs and code.",
+        "method": "letter-paths",
+        "assessment": "no-support"
       },
       {
         "test": "Four references to 202 in Persian passages",
@@ -609,7 +728,9 @@
         "significance": "Not applicable",
         "statistic": "The test is whether the unit and the context fit the reading.",
         "prior": "Yes · earlier notebook",
-        "attribution": "Its four proposed matches were checked against their displayed contexts."
+        "attribution": "Its four proposed matches were checked against their displayed contexts.",
+        "method": "stated-numbers",
+        "assessment": "inconclusive"
       }
     ]
   },
@@ -625,7 +746,9 @@
         "significance": "No, as reported",
         "statistic": "Minimum phrase q = .337. The screen used a 10% false-discovery threshold.",
         "prior": "Contributor report · EXP-08",
-        "attribution": "The later code and output tables were absent from the handoff."
+        "attribution": "The later code and output tables were absent from the handoff.",
+        "method": "other-encodings",
+        "assessment": "reported-only"
       },
       {
         "test": "Letter values of approximate Arabic roots",
@@ -635,7 +758,9 @@
         "significance": "No, as reported",
         "statistic": "All modular q-values were at least .23.",
         "prior": "Contributor report · EXP-09",
-        "attribution": "The root assignments and remaining differences await independent verification."
+        "attribution": "The root assignments and remaining differences await independent verification.",
+        "method": "other-encodings",
+        "assessment": "reported-only"
       },
       {
         "test": "A change of cipher near a word meaning “number” or “letter”",
@@ -645,7 +770,9 @@
         "significance": "No after the control, as reported",
         "statistic": "One adjusted q changed from .0033 to .124.",
         "prior": "Contributor report · EXP-10",
-        "attribution": "These tests count quantities in windows. They do not recover a sequence of words."
+        "attribution": "These tests count quantities in windows. They do not recover a sequence of words.",
+        "method": "other-encodings",
+        "assessment": "reported-only"
       },
       {
         "test": "Changed words in Qur’ánic echoes",
@@ -655,7 +782,9 @@
         "significance": "No bias reported",
         "statistic": "The four textual comparisons are descriptive. Aggregate p ≥ .23 comes from the handoff.",
         "prior": "Yes · four proposed parallels",
-        "attribution": "EXP-11 supplied the examples. The four passages and the alternative parallel were checked here."
+        "attribution": "EXP-11 supplied the examples. The four passages and the alternative parallel were checked here.",
+        "method": "text-links",
+        "assessment": "inconclusive"
       },
       {
         "test": "Doubled letters and the last two letters of a passage",
@@ -665,7 +794,9 @@
         "significance": "No for divisibility, as reported",
         "statistic": "Reported p ≥ .40. Written ending entropy is descriptive.",
         "prior": "Contributor report · EXP-12",
-        "attribution": "Edition-specific diacritics and different passage units limit comparisons."
+        "attribution": "Edition-specific diacritics and different passage units limit comparisons.",
+        "method": "other-encodings",
+        "assessment": "reported-only"
       }
     ]
   },
@@ -681,7 +812,9 @@
         "significance": "No",
         "statistic": "Holm-adjusted p = .230.",
         "prior": "Related test in earlier notebook",
-        "attribution": "This project used numbered passages and shuffled pairs within length groups."
+        "attribution": "This project used numbered passages and shuffled pairs within length groups.",
+        "method": "translation",
+        "assessment": "no-support"
       },
       {
         "test": "Mean letter values in the Arabic Hidden Words",
@@ -691,7 +824,9 @@
         "significance": "No",
         "statistic": "Holm-adjusted p = .619 for a positive association.",
         "prior": "Related test in earlier notebook",
-        "attribution": "The notebook also compared per-letter values. The statistic and sample differ."
+        "attribution": "The notebook also compared per-letter values. The statistic and sample differ.",
+        "method": "translation",
+        "assessment": "no-support"
       },
       {
         "test": "Matching remainders in the Báb’s commentary on Joseph",
@@ -701,7 +836,9 @@
         "significance": "No",
         "statistic": "One-sided shuffle p = .405.",
         "prior": "Prior status unverified",
-        "attribution": "The earlier notebook had no paired English for the Báb. This study paired the selections."
+        "attribution": "The earlier notebook had no paired English for the Báb. This study paired the selections.",
+        "method": "translation",
+        "assessment": "no-support"
       },
       {
         "test": "Seven Arabic grid hits at the same English positions",
@@ -711,7 +848,10 @@
         "significance": "Descriptive only",
         "statistic": "The seven traces were selected because they hit in Arabic.",
         "prior": "Prior status unverified",
-        "attribution": "This study traced the seven Arabic hits cell by cell."
+        "attribution": "This study traced the seven Arabic hits cell by cell.",
+        "method": "translation",
+        "assessment": "fixed-miss",
+        "scope": "At all seven coordinates selected for a name in the Arabic grids, the English text failed to spell the corresponding name under the same grid rule."
       },
       {
         "test": "The singular salutation in the Arabic Hidden Words",
@@ -721,7 +861,9 @@
         "significance": "Not applicable",
         "statistic": "Direct check of the 71 aligned numbered passages.",
         "prior": "Prior status unverified",
-        "attribution": "Counted here using the published editions."
+        "attribution": "Counted here using the published editions.",
+        "method": "translation",
+        "assessment": "observed"
       },
       {
         "test": "Symbolic words compared with ordinary nouns in translation",
@@ -731,7 +873,50 @@
         "significance": "No, as reported",
         "statistic": "Reported p = .53 and .11. The correlations share source material.",
         "prior": "Contributor report · EXP-13",
-        "attribution": "The full comparison has not been independently reproduced."
+        "attribution": "The full comparison has not been independently reproduced.",
+        "method": "translation",
+        "assessment": "reported-only"
+      }
+    ]
+  },
+  {
+    "title": "Notebook comparisons and manuscript eligibility checks",
+    "rows": [
+      {
+        "test": "Do the saved passage series show lag-9, lag-19 or spectral periodicity?",
+        "method": "letter-sums",
+        "assessment": "no-support",
+        "evidence": "research/handoff-review/",
+        "outcome": "No tested period cleared the nominal .05 threshold",
+        "observation": "The comparison covered three saved passage series in notebook cell 13.",
+        "significance": "No nominally significant permutation result",
+        "statistic": "The smallest unadjusted p across the reported lag and spectral comparisons was .0619.",
+        "prior": "Previously recorded in the executed notebook",
+        "attribution": "The contributor crosswalk records this under EXP-03 alongside a separate letter-skip experiment."
+      },
+      {
+        "test": "Does the haykal for the Báb’s uncle specify a calculation and its target?",
+        "method": "manuscript-layout",
+        "assessment": "not-testable",
+        "evidence": "research/manuscript-screening/",
+        "outcome": "The Council could not establish the input, operation and target together",
+        "observation": "The screen concerns INBA 58, manuscript p. 155, a copied witness. The proposed calculation was never run.",
+        "significance": "Eligibility screen only",
+        "statistic": "No count or statistical test was performed.",
+        "prior": "Council handoff",
+        "attribution": "The library identifies the object. The eligibility decision is reported by the Council."
+      },
+      {
+        "test": "Can whitespace in the Bayanic opening independently establish the verse divisions in chapter I of the Qayyúmu’l-Asmáʾ?",
+        "method": "manuscript-layout",
+        "assessment": "not-testable",
+        "evidence": "research/manuscript-screening/",
+        "outcome": "The Council confirmed one of the three required comparison points",
+        "observation": "The Bayanic opening and INBA 3 did not yield enough legible matched controls to classify the spaces. The proposed independent count of 42 remains unresolved.",
+        "significance": "Eligibility screen only",
+        "statistic": "One confirmed control against a minimum of three. No verse count or p-value.",
+        "prior": "Council handoff",
+        "attribution": "These are reported screening decisions. The public report identifies the witnesses and the evidence needed to reopen the count."
       }
     ]
   }

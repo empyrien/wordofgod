@@ -16,8 +16,9 @@ jobs:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - run: python3 scripts/build_research.py
       - run: python3 scripts/build_register.py
+      - run: git diff --exit-code -- research/methods.md research/test-register.md
+      - run: python3 scripts/build_research.py
       - run: python3 scripts/check_site.py
       - uses: actions/upload-pages-artifact@v4
         if: github.event_name != 'pull_request'
