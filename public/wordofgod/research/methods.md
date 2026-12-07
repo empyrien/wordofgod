@@ -1,6 +1,6 @@
 # Which methods have been tested?
 
-The register covers 72 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 73 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -9,7 +9,7 @@ The register covers 72 distinct questions or screening decisions in 14 method fa
 | Letter skips, paragraph endings and repeating keys | 0 | 3 | 0 | 0 | 0 | 1 |
 | Square grids imposed on prose | 0 | 1 | 0 | 0 | 0 | 0 |
 | Manuscript diagrams, marks and spacing | 0 | 0 | 3 | 2 | 0 | 2 |
-| Abjad totals, divisibility and periodicity | 0 | 5 | 1 | 0 | 0 | 0 |
+| Abjad totals, divisibility and periodicity | 0 | 5 | 1 | 1 | 0 | 0 |
 | Name forms, letter changes and order | 1 | 0 | 1 | 2 | 0 | 5 |
 | Calendar order and groups of nineteen | 0 | 2 | 1 | 0 | 0 | 0 |
 | Quotation, vocabulary and passage retrieval | 2 | 1 | 1 | 0 | 0 | 7 |
@@ -105,6 +105,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **No reliable support.** [Do the saved passage series show lag-9, lag-19 or spectral periodicity?](handoff-review.md) No tested period cleared the nominal .05 threshold. The comparison covered three saved passage series in notebook cell 13. No nominally significant permutation result. The smallest unadjusted p across the reported lag and spectral comparisons was .0619.
 
 - **Inconclusive.** [The Báb’s chapter openings divisible by 171](headers-review.md) Arithmetic confirmed in one witness. Six manuscript occurrences reduce to three distinct letter strings. All begin with alif–lām–mīm.
+
+- **Could not test.** [Can the detached-opening abjad rule transfer to the Kitāb al-Rūḥ?](abjad-transfer/eligibility.md) Unscored at eligibility. The source review verified zero fresh chapters with a comparable detached opening. The scorer received neither an edition file nor an opening transcription packet.
 
 ## Name forms, letter changes and order
 

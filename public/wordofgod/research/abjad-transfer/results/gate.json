@@ -1,0 +1,23 @@
+{
+  "protocol": "alm-abjad-171",
+  "protocol_registered_utc": "2026-12-06T15:20:53Z",
+  "protocol_sha256": "fee2340a9050af01c114d5a633c13f73e46bab68154ccee1a019df4c584ad3c7",
+  "manifest_sha256": "c971b3af12cd707b7f94474df7618e5328cab002e43c009d1f8cfed66e2a0e9c",
+  "status": "blocked",
+  "corpus_kind": "real",
+  "work_id": "BB00009",
+  "edition_id": null,
+  "eligible_unit_count": 0,
+  "eligible_unit_ids": [],
+  "exclusions": [],
+  "blockers": [
+    "No identified and SHA-256-pinned original-language edition with a fixed scope.",
+    "Prior exposure and parallel passages have not been resolved for the selected units.",
+    "No complete chapter-boundary and opening-apparatus ledger for the selected scope.",
+    "Zero verified fresh chapters with a comparable detached opening.",
+    "No SHA-256-pinned heading transcription packet."
+  ],
+  "edition_read": false,
+  "headings_read": false,
+  "p": null
+}
