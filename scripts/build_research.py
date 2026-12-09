@@ -23,6 +23,7 @@ PAGE_DESCRIPTIONS = {
     "Findings.md": "Results from independent research on letter patterns, numerical values, and manuscripts in the Writings of the Báb and Bahá’u’lláh.",
     "methods.md": "See which methods the Word of God project has tested, how each result was assessed, and what evidence a fresh test would need.",
     "Reproduce.md": "Find original Arabic and Persian source editions, scripts, and comparison rules for reproducing the Word of God experiments.",
+    "elixir.md": "Read what the Bahá’í texts say about the elixir, copper and gold, and the coming of age of humanity.",
     "plaintext/haykal-result.md": "Read the registered predictions, outcomes, and Arabic prose comparisons for the Qayyúm key test on the Súriy-i-Haykal.",
     "abjad-transfer/eligibility.md": "The Kitāb al-Rūḥ abjad transfer test remains unscored. Read the eligibility requirements and the source evidence reviewed on December 6, 2026.",
 }
@@ -41,7 +42,7 @@ abjad-weights/README.md abjad-weights/protocol.md abjad-weights/name-protocol.md
 abjad-weights/questions.py abjad-weights/model_core.py abjad-weights/controls.py abjad-weights/experiment.py
 abjad-weights/table_check.py abjad-weights/name_check.py abjad-weights/table.json abjad-weights/results.json abjad-weights/name-results.json
 README.md Findings.md Reproduce.md persian-bayan-vi-7.md proposed-original-reading.md measurements.json
-decipherment.md frontiers.md handoff-review.md header_review.py headers-review.md pitfalls.md quotation-review.md ring-passage.md tested-hypotheses-registry.json
+decipherment.md elixir.md frontiers.md handoff-review.md header_review.py headers-review.md pitfalls.md quotation-review.md ring-passage.md tested-hypotheses-registry.json
 plaintext/README.md plaintext/protocol.md plaintext/test_endings.py plaintext/results.json
 plaintext/haykal-protocol.md plaintext/haykal_check.py plaintext/haykal_results.json plaintext/haykal-result.md
 aqdas/followup.md aqdas/original.py aqdas/paragraph_totals.csv aqdas/protocol.md aqdas/results.json aqdas/transfer.py aqdas/transfer_results.json
