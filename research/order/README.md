@@ -4,7 +4,7 @@
 
 We [recorded the name prediction](https://github.com/empyrien/wordofgod/commit/4747131) from the four marked expressions before inspecting the rest of the second tablet and its catalogue references. Shoghi Effendi quotes the tablet in connection with **Mírzá Mihdí, the Purest Branch**, Bahá’u’lláh’s son. The identity was already documented. The experiment asks what a reader can recover from the Arabic markings alone.
 
-[The Báb’s anagram and the Aqdas test](anagram.md) · [Two predictions from an ordered list](stages.md) · [Reproduction and checks](reproduce.md)
+[How the Báb and Bahá’u’lláh interpret a sequence](guidance.md) · [The Báb’s anagram and the Aqdas test](anagram.md) · [Two predictions from an ordered list](stages.md) · [Reproduction and checks](reproduce.md)
 
 ## Follow the addresses
 

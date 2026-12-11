@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+[How the Báb and Bahá’u’lláh read letters and words](order/guidance.md) compares their readings of the Hidden Treasure and documents advice to readers who submitted numerical interpretations.
+
 [A name recovered from four letter addresses](order/README.md) · [The Báb’s 15-letter anagram](order/anagram.md) · [Predicting the order of the seven stages](order/stages.md)
 
 [Recovering a name from an actual numeral and its neighbors](constraints/README.md) · [The Báb’s stone and pen examples](constraints/letters.md) · [How Bahá’u’lláh explains the nineteen temples](constraints/commentary.md)

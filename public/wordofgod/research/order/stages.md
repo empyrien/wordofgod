@@ -12,6 +12,8 @@
 | 6 | أجل | إذن | Fixed term / permission |
 | 7 | كتاب | كتاب | Book |
 
+**Later source comparison.** In the [Báb’s commentary on the Hidden Treasure](guidance.md), the same order as BB00064 organizes an entire saying. Four single words and three two-word expressions each receive a stage. We found this example after the predictions below.
+
 ## From an incomplete result to a checkable prediction
 
 The first program showed six terms at positions 22, 24, 26, 28, 30 and 32 of BH00634 ¶2. The order matched the last six entries of BB00064. We had the sequence and token positions but had not opened the surrounding text. We [committed a prediction](https://github.com/empyrien/wordofgod/commit/9fd6106) that position 20 would be the missing first term and 21 the conjunction و. We allowed a short list of spellings and prefixes. The second prediction specified positions 33, 34, 36 and 37 of ¶11, where the first pass had taken an earlier occurrence of قدر.

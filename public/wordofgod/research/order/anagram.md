@@ -19,6 +19,8 @@ Both totals are 1,154 under the project’s abjad convention. Counting from يو
 
 In the [*Book of Names*, ¶5285](https://portlandiator.github.io/PI_browser/?id=BB00003&paragraph=5285&lang=original), the Báb describes practitioners who extract the answer from the question without adding or subtracting a letter. [The next two paragraphs](https://portlandiator.github.io/PI_browser/?id=BB00003&paragraph=5286&lang=original) refer to the many methods of *jafr* and caution against making such skills proof of religious truth. These passages give a strong test of a candidate reading and good reason to distinguish it from a universal key.
 
+See also [the manuscript of the Book of Names](https://www.datocms-assets.com/74307/1659043717-inba_v029.pdf#page=294), left page, lines 5–11. A [closer reading](guidance.md) distinguishes the reference to a circle in this passage from another circle the Báb names elsewhere.
+
 ## What is still unknown?
 
 The fifteen letters can be arranged in **13,621,608,000** distinct ways before inserting spaces. Even with both readings visible, we cannot tell which of the three identical yāʾs moved to which place in the answer. There are 3! × 2! × 2! × 2! × 2! = **96** compatible maps.

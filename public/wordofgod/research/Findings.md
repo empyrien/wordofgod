@@ -1,5 +1,7 @@
 # Research results on the Báb’s and Bahá’u’lláh’s Writings
 
+[How the Báb and Bahá’u’lláh read letters and words](order/guidance.md) places the Báb’s seven-part analysis of the Hidden Treasure alongside Bahá’u’lláh’s use of the same saying. It also examines His replies to readers who reported numerical correspondences.
+
 In [a tablet commemorating Mírzá Mihdí](order/README.md), four letter addresses spell his name in reading order. The prediction preceded a check against Shoghi Effendi’s identification. A [worked anagram by the Báb](order/anagram.md) preserves all fifteen letters, but none of its positional maps recovered the openings of the eligible Aqdas answers. A [seven-stage sequence](order/stages.md) correctly predicted omitted terms of a known teaching in the search output.
 
 [Bahá’u’lláh’s own commentary](constraints/commentary.md) connects the difference of eleven in the final name of the Báb’s table to its eleven lines and the nineteen stages to nineteen years. The separate difference of twenty remains unresolved. In a [masked test of actual numerical substitutions](constraints/README.md) the number and surrounding words recovered eight distinct number and reading pairs. Three predictions in the Báb’s texts yielded one qualified editorial corroboration. The [initials of three names](constraints/letters.md) in the Long Healing Prayer spell سقم, sickness. A predicted repetition in the closing prayer failed.

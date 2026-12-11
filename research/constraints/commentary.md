@@ -39,6 +39,8 @@ In [¶32](https://portlandiator.github.io/PI_browser/?id=BH00132&paragraph=32&la
 
 **The separate difference of twenty in column seven remains unexplained.** The passage we examined neither singles it out nor gives a rule for choosing one word among equal-valued alternatives. Treating it as an instruction to shift letters or positions would add an assumption. The same caution applies to extending the passage’s warning into a universal statement about all uses of letters.
 
+**A second tablet addresses the interpretation.** In [BH00018, in the Bahá’í Reference Library](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/138668664/1#463278222), Bahá’u’lláh discusses Dayyán, specifies nineteen years before the twentieth, and rejects the assumption that the Book of the Temple concerns alchemy and *jafr*. Look for نوزده سنه and علم اکسیر و جفر. This corroborates the interpretation in a different work. It supplies no second copy of the calculation. Compare [His replies to readers about numerical interpretations](../order/guidance.md).
+
 ## Source limits
 
 The [INBA 33 opening](https://www.datocms-assets.com/74307/1659043536-inba_v033.pdf#page=3) and [early text](https://www.datocms-assets.com/74307/1659043536-inba_v033.pdf#page=7) allow a partial comparison. A [lexicon excerpt, printed p. 276](https://bahai-library.com/bahailib/431.pdf#page=150), also supports the transition into Persian. We could not collate the crucial closing paragraphs 31, 35 and 37 against a second witness. Those readings depend on the PI transcription. A complete second copy would improve this result more than another numerical fit.

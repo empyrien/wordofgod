@@ -20,6 +20,7 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "order/guidance.md": "Read the Báb’s commentary on the Hidden Treasure alongside Bahá’u’lláh’s use of the same saying, His reading of a Persian word and His advice to readers.",
     "order/README.md": "Follow four named letters in an Arabic tablet and check the resulting name against the manuscript and Shoghi Effendi’s account.",
     "order/anagram.md": "Compare a fifteen-letter answer in the Báb’s reply with all 103 questions and answers in the Kitáb-i-Aqdas.",
     "order/stages.md": "See which of two orders predicts the missing terms of a traditional seven-stage sequence.",
@@ -44,7 +45,7 @@ PAGE_DESCRIPTIONS = {
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
 order/README.md order/adjacent.json order/adjacent.md order/adjacent.py
-order/anagram.json order/anagram.md order/anagram.py order/check.py
+order/anagram.json order/anagram.md order/anagram.py order/check.py order/guidance.md
 order/letters-plan.md order/lists.json order/lists.py order/mahdi-plan.md
 order/mahdi.json order/mahdi.py order/protocol.md order/reproduce.md
 order/seventh.json order/seventh.md order/seventh.py order/stages.md
