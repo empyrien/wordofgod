@@ -1067,5 +1067,154 @@
         "prior_link_text": "Translation, section XLVII"
       }
     ]
+  },
+  {
+    "title": "Fourteen stages of alif and the recovery of names",
+    "rows": [
+      {
+        "test": "Do the same fifteen forms account for 32 alifs and for 31 alifs with 17 points?",
+        "method": "stated-numbers",
+        "assessment": "observed",
+        "evidence": "research/fourteen/README/",
+        "outcome": "Omitting 1 is the only single deletion meeting both counts",
+        "observation": "Use ordinary decimal spellings of all nonempty sums of 1, 10, 100 and 1,000, with each place used once at most. Count 1 as a stroke and 0 as a dot.",
+        "significance": "Conditional arithmetic reconstruction",
+        "statistic": "Four deletions preserve 17 zeros and four leave 31 ones. Only one does both. Order cannot be inferred.",
+        "prior": "The fifteen terms and 32 ones are published",
+        "attribution": "MacEoin describes those terms on p. 86. BB00016 and BB00067 supply the exclusion and counts used here."
+      },
+      {
+        "test": "Does the continuation of the prayer on alif give a point total of 17?",
+        "method": "stated-numbers",
+        "assessment": "not-testable",
+        "evidence": "research/fourteen/README/",
+        "outcome": "No explicit point total to score",
+        "observation": "The passage names fourteen stages and 31 alifs. Counting implied dots cannot verify a prediction of an explicit number.",
+        "significance": "Unscored",
+        "statistic": "No equation of a point count with a number in the continuation reviewed. The edition leaves some prayer boundaries uncertain.",
+        "prior": "Partly exposed source",
+        "attribution": "The opening, some later material and the value in BB00067 were known when the prediction was recorded.",
+        "prior_source": "research/fourteen/prayer-check/",
+        "prior_link_text": "Procedure"
+      },
+      {
+        "test": "Do lists in the prayer have the fourteen members described in its opening?",
+        "method": "name-forms",
+        "assessment": "observed",
+        "evidence": "research/fourteen/README/",
+        "outcome": "Fourteen attributes, fourteen parallel forms and fourteen people",
+        "observation": "The second count includes two occurrences of a word with a doubled consonant. A strict six-letter screen finds twelve. The people have seven distinct given names.",
+        "significance": "Exploratory search",
+        "statistic": "Across 107,012 paragraphs the strict adjacent pair had zero hits. The extended rule found the motivating passage alone.",
+        "prior": "The list lengths were seen before the search",
+        "attribution": "The seven names of the Fourteen Pure Ones are discussed in earlier scholarship. No novelty claim for the convention.",
+        "prior_source": "research/fourteen/lists-plan/",
+        "prior_link_text": "Procedure"
+      },
+      {
+        "test": "Does the direction to judge by seven fix a reading after multiplication?",
+        "method": "stated-numbers",
+        "assessment": "inconclusive",
+        "evidence": "research/fourteen/README/",
+        "outcome": "The operation and output remain ambiguous",
+        "observation": "A single subtraction, repeated removal of sevens and prior addition give different results. Historical examples assign remainders different functions.",
+        "significance": "Source comparison",
+        "statistic": "On the decimal example the possible outputs include 993, 6 and 5. No textual rule selecting a word was established.",
+        "prior": "Related historical procedures are known",
+        "attribution": "The Báb gives the pairing in BB00421. Other procedures illustrate possibilities without verifying this application."
+      },
+      {
+        "test": "Does the four-place construction reproduce the nine digit totals and the named sum?",
+        "method": "letter-sums",
+        "assessment": "observed",
+        "evidence": "research/fourteen/table/",
+        "outcome": "The nine sums with the first two lines give 662",
+        "observation": "The limit with the article is 2,041. Adding alif and lám to 662 gives 693, equal to the fourteen distinct disconnected letters.",
+        "significance": "Retrospective reconstruction",
+        "statistic": "Removing the article from the ceiling gives 652. Every limit from 2,022 through 2,199 gives the same included forms.",
+        "prior": "Printed totals and instructions",
+        "attribution": "The scans on pp. 409–410 and the Tablet of Letters supply the numerical targets. The construction differs from one printed cell in the later Ocean of Lights grid."
+      },
+      {
+        "test": "Are the differences in the nineteen temples isolated to numerals?",
+        "method": "letter-sums",
+        "assessment": "observed",
+        "evidence": "research/fourteen/table/",
+        "outcome": "The seventh column has a sustained difference of twenty",
+        "observation": "From row 7 to 19 the number fits 60 times the row plus 20 in twelve cases. The word fits in twelve. Both fit in eleven.",
+        "significance": "Post hoc comparison of every column",
+        "statistic": "The reconstructed baseline reproduces 133 of 209 printed numbers. In 56 cells the number and name agree with each other while differing from the product.",
+        "prior": "Printed data and previously evaluated names",
+        "attribution": "A scan preserves the offset. A propagated calculation error is possible. The two electronic editions may share a source."
+      },
+      {
+        "test": "Do the fourteen stages work as seven pairs of word addresses?",
+        "method": "word-pointers",
+        "assessment": "no-support",
+        "evidence": "research/fourteen/transfer/",
+        "outcome": "No verified reading across 721 eligible BH records",
+        "observation": "Only the six joins between the pairs were scored. In no extraction were all six joins attested, compared with 267 intact prose controls.",
+        "significance": "Overall unadjusted tail .0317, all Holm-adjusted values 1",
+        "statistic": "160 of 5,040 joint orders scored at least as high. One overall comparison and 721 individual comparisons were specified.",
+        "prior": "Test fixed before extraction",
+        "attribution": "The Báb gives the stages. Treating them as word positions was a project hypothesis.",
+        "prior_source": "research/fourteen/protocol/",
+        "prior_link_text": "Procedure"
+      },
+      {
+        "test": "Are the exact fourteen addresses better than nearby positions?",
+        "method": "word-pointers",
+        "assessment": "no-support",
+        "evidence": "research/fourteen/transfer/",
+        "outcome": "Nearby positions often scored as well",
+        "observation": "An offset of one word beat the original even when all distances were preserved.",
+        "significance": "Exploratory position comparison",
+        "statistic": "2,400 of 6,561 configurations equaled or exceeded the original on 719 eligible records.",
+        "prior": "Follow-up after initial scores",
+        "attribution": "The four independent shifts preserve short-range structure. No shifted reading was selected as a message.",
+        "prior_source": "research/fourteen/nearby/",
+        "prior_link_text": "Procedure"
+      },
+      {
+        "test": "Can a supplied numerical value and a common ending identify a missing name in the Long Healing Prayer?",
+        "method": "word-values",
+        "assessment": "observed",
+        "evidence": "research/fourteen/transfer/",
+        "outcome": "Seven correct unique names and one spelling mismatch in 37 lines",
+        "observation": "With either constraint alone no unique correct answer was recovered. The two constraints together left 25 ambiguities and four empty sets.",
+        "significance": "Conditional benchmark using known values",
+        "statistic": "Six of the seven successes are outside the motivating line. The Báb’s normalized vocabulary contains 29 of 37 middle spellings.",
+        "prior": "Retrospective with known answers",
+        "attribution": "The value is supplied from the word being recovered. This measures the ability to resolve ambiguity given that information.",
+        "prior_source": "research/fourteen/rhyme-plan/",
+        "prior_link_text": "Procedure"
+      },
+      {
+        "test": "Do the seven source values replace the missing number in the prayer and other texts?",
+        "method": "word-values",
+        "assessment": "no-support",
+        "evidence": "research/fourteen/transfer/",
+        "outcome": "Only the motivating example was uniquely correct",
+        "observation": "In 37 prayer lines there were four wrong unique answers. The other 14 distinct triples yielded no correct candidate under the seven-value rule.",
+        "significance": "Exploratory followed by a separate sample",
+        "statistic": "Only one of the 14 other triples had a shared ending. Adjacent pair checks in either direction also failed there.",
+        "prior": "The discovery line was already visible",
+        "attribution": "The separate comparison was specified after the Long Healing Prayer benchmark. Some triples are ordinary forms of address.",
+        "prior_source": "research/fourteen/other-prayers/",
+        "prior_link_text": "Procedure"
+      },
+      {
+        "test": "Can the first name’s initial predict the middle value when coupled with a shared ending?",
+        "method": "word-values",
+        "assessment": "no-support",
+        "evidence": "research/fourteen/transfer/",
+        "outcome": "One retrospective recovery and no further matches",
+        "observation": "Qāf and the ending of Qayyúm and ʿAllúm identify Daymúm in the BB vocabulary. The Báb explicitly connects Daymúm with qāf.",
+        "significance": "Exploratory after both samples were seen",
+        "statistic": "Only the discovery line has the numerical equality among 37 prayer lines and 14 other triples. The inputs are overlapping and selected.",
+        "prior": "The names occur in earlier devotional material",
+        "attribution": "BB00067 supplies the association. The rule using the previous initial was devised after observing the answer."
+      }
+    ]
   }
 ]

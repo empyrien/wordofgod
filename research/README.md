@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+[Fourteen stages of alif](fourteen/README.md) · [A difference of twenty in the scanned table](fourteen/table.md) · [Recovering a word by number and rhyme](fourteen/transfer.md)
+
 [Groups of ten and the four decimal letters](groups-of-ten/README.md) · [Opening predictions](groups-of-ten/protocol.md) · [Source-anchored follow-up](groups-of-ten/follow-up.md)
 
 The [Partial Inventory reading guide](partial-inventory/README.md) links original passages to manuscripts. See the [expanded comparison](partial-inventory/comparisons.md) for word order, the Long Healing Prayer, a quotation and chapter-opening candidates.

@@ -1,5 +1,7 @@
 # What does the Báb mean by the head of each ten?
 
+[Follow-up on the fourteen stages](../fourteen/README.md) · The Báb assigns the decimal classes themselves to the four elements in another work. The follow-up traces the numbers into a prayer and tests them as word addresses.
+
 Bahá’u’lláh gives a worked example of counting by tens in His *Commentary on the Disconnected Letters*. He describes **alif** at the levels of units, tens, hundreds and thousands, and names the letter at each level. This gives us four values to which we can apply the Báb’s instruction to multiply the first by the fourth and the third by the second. Both products are **1,000**. Reading the first of every ten letters in running prose produced no persuasive evidence of a message in the four passages tested. [The Báb’s instruction](https://portlandiator.github.io/PI_browser/?id=BB00421&paragraph=1&lang=original) · [Bahá’u’lláh’s example, ¶46](https://portlandiator.github.io/PI_browser/?id=BH00020&paragraph=46&lang=original)
 
 ## Four letters the author actually names

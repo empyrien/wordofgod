@@ -20,6 +20,9 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "fourteen/README.md": "Read the Báb’s fourteen stages of alif through the numbers, the dots and the structure of a prayer.",
+    "fourteen/table.md": "Check the Báb’s nineteen temples against the scanned grid and compare 209 numerals, names and products.",
+    "fourteen/transfer.md": "Test whether the Báb’s numbers and a shared ending can identify a missing word in Bahá’u’lláh’s Long Healing Prayer.",
     "groups-of-ten/README.md": "Compare the Báb’s groups of ten with Bahá’u’lláh’s four decimal letters and test a literal reading in Arabic and Persian.",
     "partial-inventory/README.md": "Find the Báb’s instructions about letters and follow Arabic and Persian passages in the Partial Inventory browser.",
     "partial-inventory/comparisons.md": "Compare three-word sequences and prayer invocations across the original texts, including a quotation of the Báb in the Kitáb-i-Badíʿ.",
@@ -34,6 +37,13 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+fourteen/README.md fourteen/address-results.json fourteen/addresses.py fourteen/counts.json
+fourteen/counts.py fourteen/diagram.py fourteen/initial.json fourteen/initial.py
+fourteen/lists-plan.md fourteen/lists.json fourteen/lists.py fourteen/nearby.json
+fourteen/nearby.md fourteen/nearby.py fourteen/other-prayers.md fourteen/other.json
+fourteen/other.py fourteen/prayer-check.md fourteen/protocol.md fourteen/rhyme-plan.md
+fourteen/rhyme.json fourteen/rhyme.py fourteen/stages.svg fourteen/table.json
+fourteen/table.md fourteen/table.py fourteen/transfer.md
 groups-of-ten/README.md groups-of-ten/protocol.md groups-of-ten/follow-up.md groups-of-ten/test.py
 groups-of-ten/follow.py groups-of-ten/decades.py groups-of-ten/results.json groups-of-ten/follow-results.json groups-of-ten/decades.json
 partial-inventory/README.md partial-inventory/comparisons.md partial-inventory/inventory.py
@@ -91,6 +101,14 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "fourteen/counts.json": ("Fourteen stages, single omissions, names, table sums and word frequencies", "fourteen/README.md"),
+    "fourteen/lists.json": ("Prayer lists and matching paragraphs across BB and BH originals", "fourteen/lists-plan.md"),
+    "fourteen/table.json": ("All 209 temple entries compared with reconstructed products and name values", "fourteen/table.md"),
+    "fourteen/address-results.json": ("Seven pairs from 721 BH records, orders, locations and prose comparisons", "fourteen/protocol.md"),
+    "fourteen/nearby.json": ("Nearby shifts of the fourteen word positions", "fourteen/nearby.md"),
+    "fourteen/rhyme.json": ("Middle words in 37 prayer lines with and without supplied values", "fourteen/rhyme-plan.md"),
+    "fourteen/other.json": ("Invocation triples and predictions in other BH records", "fourteen/other-prayers.md"),
+    "fourteen/initial.json": ("Qāf and Daymúm, first initials and endings in 51 triples", "fourteen/transfer.md"),
     "groups-of-ten/results.json": ("First of each ten across three openings, including letter positions, products and controls", "groups-of-ten/protocol.md"),
     "groups-of-ten/follow-results.json": ("Four-elements passage and catalogue-wide phrase locations", "groups-of-ten/follow-up.md"),
     "groups-of-ten/decades.json": ("Eastern abjad decade heads and matches for their names in the originals", "groups-of-ten/README.md"),

@@ -1,5 +1,7 @@
 # Research results on the Báb’s and Bahá’u’lláh’s Writings
 
+The Báb’s [fourteen stages of alif](fourteen/README.md) give a joint explanation for 31 strokes and 17 points. A prayer takes up the same count of fourteen in its wording. The [scanned tables](fourteen/table.md) preserve a recurring difference of twenty. In Bahá’u’lláh’s Long Healing Prayer, [an initial and a rhyme](fourteen/transfer.md) uniquely identify one name in retrospect. That rule recovered no further name in the other lines tested.
+
 The [groups-of-ten study](groups-of-ten/README.md) traces a decimal example to Bahá’u’lláh’s original commentary. Applying the Báb’s pairings to its four named letters gives equal products by elementary arithmetic. The literal prose tests recovered no verified sentence.
 
 The [Partial Inventory comparison](partial-inventory/comparisons.md) extends two literal searches to 11,659 nonempty BH records. The closest three-word parallels in the *Kitáb-i-Badíʿ* are inside a quotation from the Báb. The [source guide](partial-inventory/README.md) examines an instruction about groups of ten in the Báb’s letter on gematria and alchemy.

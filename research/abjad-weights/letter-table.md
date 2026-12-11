@@ -1,5 +1,7 @@
 # The Báb’s letter tables
 
+[Comparison with the scanned tables](../fourteen/table.md) · The digit rows give an alternative arithmetic baseline. It recovers 133 of 209 printed entries. Column seven has a persistent difference of twenty from row seven onward.
+
 The *Lawḥ-i Ḥurúfát* gives a passage and a row and column order that can be fixed before evaluating a model. This is the tablet beginning **بسم الله الاعلم الاعلم**, which addresses Dayyán by name in the commentary. The text explains the figures through letter values, divine names, and nineteen *hayākil* (temples). Nabíl identifies the tablet by title and recipient. [Original-language transcription](https://oceanoflights.org/bab-japa-11-16-fa/) · [Nabíl’s account](https://reference.bahai.org/en/t/nz/DB/db-36.html)
 
 ## Eleven lines in the first table

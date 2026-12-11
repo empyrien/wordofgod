@@ -1,0 +1,955 @@
+{
+  "commit": "c6ce6b98de1e26023a5470980303ed132289d5c9",
+  "cooccurrences": [
+    {
+      "pin": "BB00067",
+      "paragraph": 40,
+      "qayyum": [
+        16
+      ],
+      "daymum": [
+        24
+      ]
+    },
+    {
+      "pin": "BB00096",
+      "paragraph": 4,
+      "qayyum": [
+        41
+      ],
+      "daymum": [
+        30
+      ]
+    },
+    {
+      "pin": "BB00149",
+      "paragraph": 11,
+      "qayyum": [
+        61
+      ],
+      "daymum": [
+        60
+      ]
+    },
+    {
+      "pin": "BB00038",
+      "paragraph": 77,
+      "qayyum": [
+        87
+      ],
+      "daymum": [
+        35
+      ]
+    },
+    {
+      "pin": "BB00003",
+      "paragraph": 628,
+      "qayyum": [
+        35,
+        63
+      ],
+      "daymum": [
+        68
+      ]
+    },
+    {
+      "pin": "BB00011",
+      "paragraph": 160,
+      "qayyum": [
+        60
+      ],
+      "daymum": [
+        59
+      ]
+    },
+    {
+      "pin": "BB00011",
+      "paragraph": 175,
+      "qayyum": [
+        28
+      ],
+      "daymum": [
+        27
+      ]
+    },
+    {
+      "pin": "BB00011",
+      "paragraph": 297,
+      "qayyum": [
+        148,
+        191
+      ],
+      "daymum": [
+        192
+      ]
+    }
+  ],
+  "rhyme": {
+    "summary": {
+      "rows": 37,
+      "initial_value_equal": 1,
+      "ambiguous": 14,
+      "empty": 22,
+      "right": 1
+    },
+    "rows": [
+      {
+        "triple": [
+          "علي",
+          "وفي",
+          "بهي"
+        ],
+        "initial": "ع",
+        "value": 70,
+        "ending": "ي",
+        "observed": 96,
+        "result": {
+          "n": 17,
+          "includes_answer": false,
+          "candidates": null
+        }
+      },
+      {
+        "triple": [
+          "سلطان",
+          "رفعان",
+          "ديان"
+        ],
+        "initial": "س",
+        "value": 60,
+        "ending": "ان",
+        "observed": 401,
+        "result": {
+          "n": 2,
+          "includes_answer": false,
+          "candidates": [
+            "جوان",
+            "هدان"
+          ]
+        }
+      },
+      {
+        "triple": [
+          "احد",
+          "صمد",
+          "فرد"
+        ],
+        "initial": "ا",
+        "value": 1,
+        "ending": "د",
+        "observed": 134,
+        "result": {
+          "n": 0,
+          "includes_answer": false,
+          "candidates": []
+        }
+      },
+      {
+        "triple": [
+          "سبحان",
+          "قدسان",
+          "مستعان"
+        ],
+        "initial": "س",
+        "value": 60,
+        "ending": "ان",
+        "observed": 215,
+        "result": {
+          "n": 2,
+          "includes_answer": false,
+          "candidates": [
+            "جوان",
+            "هدان"
+          ]
+        }
+      },
+      {
+        "triple": [
+          "عليم",
+          "حكيم",
+          "عظيم"
+        ],
+        "initial": "ع",
+        "value": 70,
+        "ending": "يم",
+        "observed": 78,
+        "result": {
+          "n": 0,
+          "includes_answer": false,
+          "candidates": []
+        }
+      },
+      {
+        "triple": [
+          "رحمن",
+          "عظمان",
+          "قدران"
+        ],
+        "initial": "ر",
+        "value": 200,
+        "ending": "ن",
+        "observed": 1061,
+        "result": {
+          "n": 28,
+          "includes_answer": false,
+          "candidates": null
+        }
+      },
+      {
+        "triple": [
+          "معشوق",
+          "محبوب",
+          "مجذوب"
+        ],
+        "initial": "م",
+        "value": 40,
+        "ending": "",
+        "observed": 58,
+        "result": {
+          "n": 89,
+          "includes_answer": false,
+          "candidates": null
+        }
+      },
+      {
+        "triple": [
+          "عزيز",
+          "نصير",
+          "قدير"
+        ],
+        "initial": "ع",
+        "value": 70,
+        "ending": "",
+        "observed": 350,
+        "result": {
+          "n": 153,
+          "includes_answer": false,
+          "candidates": null
+        }
+      },
+      {
+        "triple": [
+          "حاكم",
+          "قائم",
+          "عالم"
+        ],
+        "initial": "ح",
+        "value": 8,
+        "ending": "م",
+        "observed": 151,
+        "result": {
+          "n": 0,
+          "includes_answer": false,
+          "candidates": []
+        }
+      },
+      {
+        "triple": [
+          "روح",
+          "نور",
+          "ظهور"
+        ],
+        "initial": "ر",
+        "value": 200,
+        "ending": "",
+        "observed": 256,
+        "result": {
+          "n": 123,
+          "includes_answer": false,
+          "candidates": null
+        }
+      },
+      {
+        "triple": [
+          "معمور",
+          "مشهور",
+          "مستور"
+        ],
+        "initial": "م",
+        "value": 40,
+        "ending": "ور",
+        "observed": 551,
+        "result": {
+          "n": 0,
+          "includes_answer": false,
+          "candidates": []
+        }
+      },
+      {
+        "triple": [
+          "غائب",
+          "غالب",
+          "واهب"
+        ],
+        "initial": "غ",
+        "value": 1000,
+        "ending": "ب",
+        "observed": 1033,
+        "result": {
+          "n": 0,
+          "includes_answer": false,
+          "candidates": []
+        }
+      },
+      {
+        "triple": [
+          "قادر",
+          "ناصر",
+          "ساتر"
+        ],
+        "initial": "ق",
+        "value": 100,
+        "ending": "ر",
+        "observed": 341,
+        "result": {
+          "n": 0,
+          "includes_answer": false,
+          "candidates": []
+        }
+      },
+      {
+        "triple": [
+          "صانع",
+          "قانع",
+          "قالع"
+        ],
+        "initial": "ص",
+        "value": 90,
+        "ending": "ع",
+        "observed": 221,
+        "result": {
+          "n": 2,
+          "includes_answer": false,
+          "candidates": [
+            "اطيع",
+            "يطاع"
+          ]
+        }
+      },
+      {
+        "triple": [
+          "طالع",
+          "جامع",
+          "رافع"
+        ],
+        "initial": "ط",
+        "value": 9,
+        "ending": "ع",
+        "observed": 114,
+        "result": {
+          "n": 0,
+          "includes_answer": false,
+          "candidates": []
+        }
+      },
+      {
+        "triple": [
+          "بالغ",
+          "فارغ",
+          "سابغ"
+        ],
+        "initial": "ب",
+        "value": 2,
+        "ending": "غ",
+        "observed": 1281,
+        "result": {
+          "n": 0,
+          "includes_answer": false,
+          "candidates": []
+        }
+      },
+      {
+        "triple": [
+          "نافع",
+          "مانع",
+          "صانع"
+        ],
+        "initial": "ن",
+        "value": 50,
+        "ending": "ع",
+        "observed": 161,
+        "result": {
+          "n": 0,
+          "includes_answer": false,
+          "candidates": []
+        }
+      },
+      {
+        "triple": [
+          "جليل",
+          "جميل",
+          "فضيل"
+        ],
+        "initial": "ج",
+        "value": 3,
+        "ending": "يل",
+        "observed": 83,
+        "result": {
+          "n": 0,
+          "includes_answer": false,
+          "candidates": []
+        }
+      },
+      {
+        "triple": [
+          "عادل",
+          "فاضل",
+          "باذل"
+        ],
+        "initial": "ع",
+        "value": 70,
+        "ending": "ل",
+        "observed": 911,
+        "result": {
+          "n": 18,
+          "includes_answer": false,
+          "candidates": null
+        }
+      },
+      {
+        "triple": [
+          "قيوم",
+          "ديموم",
+          "علوم"
+        ],
+        "initial": "ق",
+        "value": 100,
+        "ending": "وم",
+        "observed": 100,
+        "result": {
+          "n": 1,
+          "includes_answer": true,
+          "candidates": [
+            "ديموم"
+          ]
+        }
+      },
+      {
+        "triple": [
+          "عظوم",
+          "قدوم",
+          "كروم"
+        ],
+        "initial": "ع",
+        "value": 70,
+        "ending": "وم",
+        "observed": 150,
+        "result": {
+          "n": 0,
+          "includes_answer": false,
+          "candidates": []
+        }
+      },
+      {
+        "triple": [
+          "محفوظ",
+          "محظوظ",
+          "ملحوظ"
+        ],
+        "initial": "م",
+        "value": 40,
+        "ending": "وظ",
+        "observed": 1854,
+        "result": {
+          "n": 0,
+          "includes_answer": false,
+          "candidates": []
+        }
+      },
+      {
+        "triple": [
+          "عطوف",
+          "رؤف",
+          "لطوف"
+        ],
+        "initial": "ع",
+        "value": 70,
+        "ending": "وف",
+        "observed": 286,
+        "result": {
+          "n": 0,
+          "includes_answer": false,
+          "candidates": []
+        }
+      },
+      {
+        "triple": [
+          "ملاذ",
+          "معاذ",
+          "مستعاذ"
+        ],
+        "initial": "م",
+        "value": 40,
+        "ending": "اذ",
+        "observed": 811,
+        "result": {
+          "n": 0,
+          "includes_answer": false,
+          "candidates": []
+        }
+      },
+      {
+        "triple": [
+          "غياث",
+          "مستغاث",
+          "نفاث"
+        ],
+        "initial": "غ",
+        "value": 1000,
+        "ending": "اث",
+        "observed": 2001,
+        "result": {
+          "n": 0,
+          "includes_answer": false,
+          "candidates": []
+        }
+      },
+      {
+        "triple": [
+          "كاشف",
+          "ناشف",
+          "عاطف"
+        ],
+        "initial": "ك",
+        "value": 20,
+        "ending": "ف",
+        "observed": 431,
+        "result": {
+          "n": 0,
+          "includes_answer": false,
+          "candidates": []
+        }
+      },
+      {
+        "triple": [
+          "جان",
+          "جانان",
+          "ايمان"
+        ],
+        "initial": "ج",
+        "value": 3,
+        "ending": "ان",
+        "observed": 105,
+        "result": {
+          "n": 0,
+          "includes_answer": false,
+          "candidates": []
+        }
+      },
+      {
+        "triple": [
+          "ساقي",
+          "عالي",
+          "غالي"
+        ],
+        "initial": "س",
+        "value": 60,
+        "ending": "ي",
+        "observed": 111,
+        "result": {
+          "n": 16,
+          "includes_answer": false,
+          "candidates": null
+        }
+      },
+      {
+        "triple": [
+          "سبوح",
+          "قدوس",
+          "نزوه"
+        ],
+        "initial": "س",
+        "value": 60,
+        "ending": "",
+        "observed": 170,
+        "result": {
+          "n": 108,
+          "includes_answer": false,
+          "candidates": null
+        }
+      },
+      {
+        "triple": [
+          "فتاح",
+          "نصاح",
+          "نجاح"
+        ],
+        "initial": "ف",
+        "value": 80,
+        "ending": "اح",
+        "observed": 149,
+        "result": {
+          "n": 0,
+          "includes_answer": false,
+          "candidates": []
+        }
+      },
+      {
+        "triple": [
+          "حبيب",
+          "طبيب",
+          "جذيب"
+        ],
+        "initial": "ح",
+        "value": 8,
+        "ending": "يب",
+        "observed": 23,
+        "result": {
+          "n": 0,
+          "includes_answer": false,
+          "candidates": []
+        }
+      },
+      {
+        "triple": [
+          "جلال",
+          "جمال",
+          "فضال"
+        ],
+        "initial": "ج",
+        "value": 3,
+        "ending": "ال",
+        "observed": 74,
+        "result": {
+          "n": 0,
+          "includes_answer": false,
+          "candidates": []
+        }
+      },
+      {
+        "triple": [
+          "واثق",
+          "عاشق",
+          "فالق"
+        ],
+        "initial": "و",
+        "value": 6,
+        "ending": "ق",
+        "observed": 471,
+        "result": {
+          "n": 0,
+          "includes_answer": false,
+          "candidates": []
+        }
+      },
+      {
+        "triple": [
+          "وهاج",
+          "بلاج",
+          "بهاج"
+        ],
+        "initial": "و",
+        "value": 6,
+        "ending": "اج",
+        "observed": 36,
+        "result": {
+          "n": 0,
+          "includes_answer": false,
+          "candidates": []
+        }
+      },
+      {
+        "triple": [
+          "وهاب",
+          "عطاف",
+          "رءاف"
+        ],
+        "initial": "و",
+        "value": 6,
+        "ending": "",
+        "observed": 160,
+        "result": {
+          "n": 11,
+          "includes_answer": false,
+          "candidates": null
+        }
+      },
+      {
+        "triple": [
+          "ثابت",
+          "نابت",
+          "ذاوت"
+        ],
+        "initial": "ث",
+        "value": 500,
+        "ending": "ت",
+        "observed": 453,
+        "result": {
+          "n": 16,
+          "includes_answer": false,
+          "candidates": null
+        }
+      },
+      {
+        "triple": [
+          "نافذ",
+          "لاحظ",
+          "لافظ"
+        ],
+        "initial": "ن",
+        "value": 50,
+        "ending": "",
+        "observed": 939,
+        "result": {
+          "n": 101,
+          "includes_answer": false,
+          "candidates": null
+        }
+      }
+    ]
+  },
+  "other": {
+    "summary": {
+      "rows": 14,
+      "initial_value_equal": 0,
+      "ambiguous": 13,
+      "empty": 1
+    },
+    "rows": [
+      {
+        "triple": [
+          "اخ",
+          "اخت",
+          "معلم"
+        ],
+        "initial": "ا",
+        "value": 1,
+        "ending": "",
+        "observed": 1001,
+        "result": {
+          "n": 2,
+          "includes_answer": false,
+          "candidates": [
+            "ء",
+            "ا"
+          ]
+        }
+      },
+      {
+        "triple": [
+          "افناني",
+          "امتي",
+          "ايتها"
+        ],
+        "initial": "ا",
+        "value": 1,
+        "ending": "",
+        "observed": 451,
+        "result": {
+          "n": 2,
+          "includes_answer": false,
+          "candidates": [
+            "ء",
+            "ا"
+          ]
+        }
+      },
+      {
+        "triple": [
+          "ام",
+          "اخ",
+          "اخت"
+        ],
+        "initial": "ا",
+        "value": 1,
+        "ending": "",
+        "observed": 601,
+        "result": {
+          "n": 2,
+          "includes_answer": false,
+          "candidates": [
+            "ء",
+            "ا"
+          ]
+        }
+      },
+      {
+        "triple": [
+          "امتي",
+          "ورقتي",
+          "ايها"
+        ],
+        "initial": "ا",
+        "value": 1,
+        "ending": "",
+        "observed": 716,
+        "result": {
+          "n": 2,
+          "includes_answer": false,
+          "candidates": [
+            "ء",
+            "ا"
+          ]
+        }
+      },
+      {
+        "triple": [
+          "امتي",
+          "ورقتي",
+          "عمه"
+        ],
+        "initial": "ا",
+        "value": 1,
+        "ending": "",
+        "observed": 716,
+        "result": {
+          "n": 2,
+          "includes_answer": false,
+          "candidates": [
+            "ء",
+            "ا"
+          ]
+        }
+      },
+      {
+        "triple": [
+          "جواد",
+          "ذاكر",
+          "ايها"
+        ],
+        "initial": "ج",
+        "value": 3,
+        "ending": "",
+        "observed": 921,
+        "result": {
+          "n": 4,
+          "includes_answer": false,
+          "candidates": [
+            "اب",
+            "با",
+            "ج",
+            "پا"
+          ]
+        }
+      },
+      {
+        "triple": [
+          "حافظ",
+          "حافظ",
+          "ناصر"
+        ],
+        "initial": "ح",
+        "value": 8,
+        "ending": "",
+        "observed": 989,
+        "result": {
+          "n": 26,
+          "includes_answer": false,
+          "candidates": null
+        }
+      },
+      {
+        "triple": [
+          "حافظ",
+          "ناصر",
+          "ناصر"
+        ],
+        "initial": "ح",
+        "value": 8,
+        "ending": "",
+        "observed": 341,
+        "result": {
+          "n": 26,
+          "includes_answer": false,
+          "candidates": null
+        }
+      },
+      {
+        "triple": [
+          "حبيب",
+          "ناظر",
+          "دوست"
+        ],
+        "initial": "ح",
+        "value": 8,
+        "ending": "",
+        "observed": 1151,
+        "result": {
+          "n": 26,
+          "includes_answer": false,
+          "candidates": null
+        }
+      },
+      {
+        "triple": [
+          "ضيا",
+          "بديع",
+          "مهد"
+        ],
+        "initial": "ض",
+        "value": 800,
+        "ending": "",
+        "observed": 86,
+        "result": {
+          "n": 58,
+          "includes_answer": false,
+          "candidates": null
+        }
+      },
+      {
+        "triple": [
+          "غافل",
+          "شيخ",
+          "بن"
+        ],
+        "initial": "غ",
+        "value": 1000,
+        "ending": "",
+        "observed": 910,
+        "result": {
+          "n": 50,
+          "includes_answer": false,
+          "candidates": null
+        }
+      },
+      {
+        "triple": [
+          "ناصر",
+          "حافظ",
+          "حافظ"
+        ],
+        "initial": "ن",
+        "value": 50,
+        "ending": "",
+        "observed": 989,
+        "result": {
+          "n": 101,
+          "includes_answer": false,
+          "candidates": null
+        }
+      },
+      {
+        "triple": [
+          "ناصر",
+          "ناصر",
+          "حافظ"
+        ],
+        "initial": "ن",
+        "value": 50,
+        "ending": "",
+        "observed": 341,
+        "result": {
+          "n": 101,
+          "includes_answer": false,
+          "candidates": null
+        }
+      },
+      {
+        "triple": [
+          "ورقتي",
+          "افناني",
+          "امتي"
+        ],
+        "initial": "و",
+        "value": 6,
+        "ending": "تي",
+        "observed": 192,
+        "result": {
+          "n": 0,
+          "includes_answer": false,
+          "candidates": []
+        }
+      }
+    ]
+  }
+}

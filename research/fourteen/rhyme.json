@@ -1,0 +1,1841 @@
+{
+  "commit": "c6ce6b98de1e26023a5470980303ed132289d5c9",
+  "BB_types": 85578,
+  "prayer_words": 935,
+  "forms": [
+    {
+      "word": "هو",
+      "paragraph": 1,
+      "within": 1,
+      "position": 1
+    },
+    {
+      "word": "علي",
+      "paragraph": 2,
+      "within": 3,
+      "position": 9
+    },
+    {
+      "word": "ظهور",
+      "paragraph": 11,
+      "within": 9,
+      "position": 186
+    },
+    {
+      "word": "ديموم",
+      "paragraph": 21,
+      "within": 6,
+      "position": 373
+    },
+    {
+      "word": "علي",
+      "paragraph": 46,
+      "within": 19,
+      "position": 794
+    },
+    {
+      "word": "ظهور",
+      "paragraph": 46,
+      "within": 50,
+      "position": 825
+    }
+  ],
+  "addresses": [
+    {
+      "expected": "حب",
+      "value": 10,
+      "actual": "بك"
+    },
+    {
+      "expected": "هو",
+      "value": 11,
+      "actual": "يا"
+    },
+    {
+      "expected": "ديموم",
+      "value": 100,
+      "actual": "يا"
+    },
+    {
+      "expected": "عال",
+      "value": 101,
+      "actual": "باقي"
+    },
+    {
+      "expected": "علي",
+      "value": 110,
+      "actual": "قدران"
+    },
+    {
+      "expected": "اعلي",
+      "value": 111,
+      "actual": "انت"
+    },
+    {
+      "expected": "مظلل",
+      "value": 1000,
+      "actual": null
+    },
+    {
+      "expected": "ظهور",
+      "value": 1111,
+      "actual": null
+    }
+  ],
+  "groups": {
+    "discovery": {
+      "n": 1,
+      "in_vocabulary": 1,
+      "first_seven": 1,
+      "fourteen": 1,
+      "ending_only": {
+        "correct_unique": 0,
+        "wrong_unique": 0,
+        "multiple": 1,
+        "empty": 0,
+        "includes_answer": 1
+      },
+      "value_only": {
+        "correct_unique": 0,
+        "wrong_unique": 0,
+        "multiple": 1,
+        "empty": 0,
+        "includes_answer": 1
+      },
+      "both": {
+        "correct_unique": 1,
+        "wrong_unique": 0,
+        "multiple": 0,
+        "empty": 0,
+        "includes_answer": 1
+      },
+      "seven": {
+        "correct_unique": 1,
+        "wrong_unique": 0,
+        "multiple": 0,
+        "empty": 0,
+        "includes_answer": 1
+      }
+    },
+    "others": {
+      "n": 36,
+      "in_vocabulary": 28,
+      "first_seven": 1,
+      "fourteen": 1,
+      "ending_only": {
+        "correct_unique": 0,
+        "wrong_unique": 0,
+        "multiple": 36,
+        "empty": 0,
+        "includes_answer": 27
+      },
+      "value_only": {
+        "correct_unique": 0,
+        "wrong_unique": 1,
+        "multiple": 35,
+        "empty": 0,
+        "includes_answer": 28
+      },
+      "both": {
+        "correct_unique": 6,
+        "wrong_unique": 1,
+        "multiple": 25,
+        "empty": 4,
+        "includes_answer": 27
+      },
+      "seven": {
+        "correct_unique": 0,
+        "wrong_unique": 4,
+        "multiple": 28,
+        "empty": 4,
+        "includes_answer": 1
+      }
+    },
+    "all": {
+      "n": 37,
+      "in_vocabulary": 29,
+      "first_seven": 2,
+      "fourteen": 2,
+      "ending_only": {
+        "correct_unique": 0,
+        "wrong_unique": 0,
+        "multiple": 37,
+        "empty": 0,
+        "includes_answer": 28
+      },
+      "value_only": {
+        "correct_unique": 0,
+        "wrong_unique": 1,
+        "multiple": 36,
+        "empty": 0,
+        "includes_answer": 29
+      },
+      "both": {
+        "correct_unique": 7,
+        "wrong_unique": 1,
+        "multiple": 25,
+        "empty": 4,
+        "includes_answer": 28
+      },
+      "seven": {
+        "correct_unique": 1,
+        "wrong_unique": 4,
+        "multiple": 28,
+        "empty": 4,
+        "includes_answer": 2
+      }
+    }
+  },
+  "rows": [
+    {
+      "paragraph": 2,
+      "triple": [
+        "علي",
+        "وفي",
+        "بهي"
+      ],
+      "ending": "ي",
+      "value": 96,
+      "ending_only": {
+        "n": 6217,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 176,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 23,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "seven": {
+        "n": 73,
+        "includes_answer": false,
+        "candidates": null
+      }
+    },
+    {
+      "paragraph": 3,
+      "triple": [
+        "سلطان",
+        "رفعان",
+        "ديان"
+      ],
+      "ending": "ان",
+      "value": 401,
+      "ending_only": {
+        "n": 1444,
+        "includes_answer": false,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 69,
+        "includes_answer": false,
+        "candidates": null
+      },
+      "both": {
+        "n": 5,
+        "includes_answer": false,
+        "candidates": [
+          "الشيطان",
+          "عرفان",
+          "كلشان",
+          "نشان",
+          "نصيران"
+        ]
+      },
+      "seven": {
+        "n": 22,
+        "includes_answer": false,
+        "candidates": null
+      }
+    },
+    {
+      "paragraph": 4,
+      "triple": [
+        "احد",
+        "صمد",
+        "فرد"
+      ],
+      "ending": "د",
+      "value": 134,
+      "ending_only": {
+        "n": 3564,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 141,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 10,
+        "includes_answer": true,
+        "candidates": [
+          "الحصاد",
+          "سعد",
+          "صمد",
+          "عنيد",
+          "لقد",
+          "للسيد",
+          "مفيد",
+          "ميكنيد",
+          "نفد",
+          "نكنيد"
+        ]
+      },
+      "seven": {
+        "n": 52,
+        "includes_answer": false,
+        "candidates": null
+      }
+    },
+    {
+      "paragraph": 5,
+      "triple": [
+        "سبحان",
+        "قدسان",
+        "مستعان"
+      ],
+      "ending": "ان",
+      "value": 215,
+      "ending_only": {
+        "n": 1444,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 147,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 1,
+        "includes_answer": true,
+        "candidates": [
+          "قدسان"
+        ]
+      },
+      "seven": {
+        "n": 22,
+        "includes_answer": false,
+        "candidates": null
+      }
+    },
+    {
+      "paragraph": 6,
+      "triple": [
+        "عليم",
+        "حكيم",
+        "عظيم"
+      ],
+      "ending": "يم",
+      "value": 78,
+      "ending_only": {
+        "n": 231,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 161,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 2,
+        "includes_answer": true,
+        "candidates": [
+          "حكيم",
+          "يحييم"
+        ]
+      },
+      "seven": {
+        "n": 6,
+        "includes_answer": false,
+        "candidates": [
+          "اسيم",
+          "الكيم",
+          "سيم",
+          "كليم",
+          "نظيم",
+          "يمايم"
+        ]
+      }
+    },
+    {
+      "paragraph": 7,
+      "triple": [
+        "رحمن",
+        "عظمان",
+        "قدران"
+      ],
+      "ending": "ن",
+      "value": 1061,
+      "ending_only": {
+        "n": 12635,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 41,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 9,
+        "includes_answer": true,
+        "candidates": [
+          "ارضين",
+          "اعظمن",
+          "تاخدون",
+          "تتجبرون",
+          "خودتان",
+          "راضين",
+          "رضيان",
+          "عظمان",
+          "فالتتقن"
+        ]
+      },
+      "seven": {
+        "n": 117,
+        "includes_answer": false,
+        "candidates": null
+      }
+    },
+    {
+      "paragraph": 8,
+      "triple": [
+        "معشوق",
+        "محبوب",
+        "مجذوب"
+      ],
+      "ending": "",
+      "value": 58,
+      "ending_only": {
+        "n": 85578,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 134,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 134,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "seven": {
+        "n": 913,
+        "includes_answer": false,
+        "candidates": null
+      }
+    },
+    {
+      "paragraph": 9,
+      "triple": [
+        "عزيز",
+        "نصير",
+        "قدير"
+      ],
+      "ending": "",
+      "value": 350,
+      "ending_only": {
+        "n": 85578,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 93,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 93,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "seven": {
+        "n": 913,
+        "includes_answer": false,
+        "candidates": null
+      }
+    },
+    {
+      "paragraph": 10,
+      "triple": [
+        "حاكم",
+        "قائم",
+        "عالم"
+      ],
+      "ending": "م",
+      "value": 151,
+      "ending_only": {
+        "n": 7139,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 208,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 31,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "seven": {
+        "n": 77,
+        "includes_answer": false,
+        "candidates": null
+      }
+    },
+    {
+      "paragraph": 11,
+      "triple": [
+        "روح",
+        "نور",
+        "ظهور"
+      ],
+      "ending": "",
+      "value": 256,
+      "ending_only": {
+        "n": 85578,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 96,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 96,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "seven": {
+        "n": 913,
+        "includes_answer": false,
+        "candidates": null
+      }
+    },
+    {
+      "paragraph": 12,
+      "triple": [
+        "معمور",
+        "مشهور",
+        "مستور"
+      ],
+      "ending": "ور",
+      "value": 551,
+      "ending_only": {
+        "n": 429,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 107,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 1,
+        "includes_answer": true,
+        "candidates": [
+          "مشهور"
+        ]
+      },
+      "seven": {
+        "n": 0,
+        "includes_answer": false,
+        "candidates": []
+      }
+    },
+    {
+      "paragraph": 13,
+      "triple": [
+        "غائب",
+        "غالب",
+        "واهب"
+      ],
+      "ending": "ب",
+      "value": 1033,
+      "ending_only": {
+        "n": 1737,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 31,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 4,
+        "includes_answer": true,
+        "candidates": [
+          "اغلب",
+          "الضرب",
+          "غالب",
+          "غلاب"
+        ]
+      },
+      "seven": {
+        "n": 30,
+        "includes_answer": false,
+        "candidates": null
+      }
+    },
+    {
+      "paragraph": 14,
+      "triple": [
+        "قادر",
+        "ناصر",
+        "ساتر"
+      ],
+      "ending": "ر",
+      "value": 341,
+      "ending_only": {
+        "n": 4205,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 99,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 18,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "seven": {
+        "n": 3,
+        "includes_answer": false,
+        "candidates": [
+          "خرر",
+          "ضر",
+          "فذكر"
+        ]
+      }
+    },
+    {
+      "paragraph": 15,
+      "triple": [
+        "صانع",
+        "قانع",
+        "قالع"
+      ],
+      "ending": "ع",
+      "value": 221,
+      "ending_only": {
+        "n": 1451,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 157,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 4,
+        "includes_answer": true,
+        "candidates": [
+          "صنائع",
+          "صنايع",
+          "قانع",
+          "قناع"
+        ]
+      },
+      "seven": {
+        "n": 9,
+        "includes_answer": false,
+        "candidates": [
+          "اطلاع",
+          "اطلع",
+          "الع",
+          "بالابداع",
+          "تنتفع",
+          "طالع",
+          "طلاع",
+          "كيع",
+          "مع"
+        ]
+      }
+    },
+    {
+      "paragraph": 16,
+      "triple": [
+        "طالع",
+        "جامع",
+        "رافع"
+      ],
+      "ending": "ع",
+      "value": 114,
+      "ending_only": {
+        "n": 1451,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 170,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 8,
+        "includes_answer": true,
+        "candidates": [
+          "اجمع",
+          "البايع",
+          "الزوع",
+          "الوزع",
+          "جامع",
+          "جماع",
+          "دمع",
+          "يدلع"
+        ]
+      },
+      "seven": {
+        "n": 9,
+        "includes_answer": false,
+        "candidates": [
+          "اطلاع",
+          "اطلع",
+          "الع",
+          "بالابداع",
+          "تنتفع",
+          "طالع",
+          "طلاع",
+          "كيع",
+          "مع"
+        ]
+      }
+    },
+    {
+      "paragraph": 17,
+      "triple": [
+        "بالغ",
+        "فارغ",
+        "سابغ"
+      ],
+      "ending": "غ",
+      "value": 1281,
+      "ending_only": {
+        "n": 133,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 16,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 3,
+        "includes_answer": true,
+        "candidates": [
+          "افرغ",
+          "فارغ",
+          "فراغ"
+        ]
+      },
+      "seven": {
+        "n": 1,
+        "includes_answer": false,
+        "candidates": [
+          "غ"
+        ]
+      }
+    },
+    {
+      "paragraph": 18,
+      "triple": [
+        "نافع",
+        "مانع",
+        "صانع"
+      ],
+      "ending": "ع",
+      "value": 161,
+      "ending_only": {
+        "n": 1451,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 201,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 7,
+        "includes_answer": true,
+        "candidates": [
+          "امنع",
+          "صاع",
+          "فاطاع",
+          "فطبع",
+          "لنطبع",
+          "مانع",
+          "مناع"
+        ]
+      },
+      "seven": {
+        "n": 9,
+        "includes_answer": false,
+        "candidates": [
+          "اطلاع",
+          "اطلع",
+          "الع",
+          "بالابداع",
+          "تنتفع",
+          "طالع",
+          "طلاع",
+          "كيع",
+          "مع"
+        ]
+      }
+    },
+    {
+      "paragraph": 19,
+      "triple": [
+        "جليل",
+        "جميل",
+        "فضيل"
+      ],
+      "ending": "يل",
+      "value": 83,
+      "ending_only": {
+        "n": 292,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 151,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 1,
+        "includes_answer": true,
+        "candidates": [
+          "جميل"
+        ]
+      },
+      "seven": {
+        "n": 7,
+        "includes_answer": false,
+        "candidates": [
+          "الليل",
+          "الميل",
+          "سيل",
+          "كميل",
+          "لاميل",
+          "لليل",
+          "والدليل"
+        ]
+      }
+    },
+    {
+      "paragraph": 20,
+      "triple": [
+        "عادل",
+        "فاضل",
+        "باذل"
+      ],
+      "ending": "ل",
+      "value": 911,
+      "ending_only": {
+        "n": 2996,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 59,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 4,
+        "includes_answer": true,
+        "candidates": [
+          "افضل",
+          "المنكرمثل",
+          "فاضل",
+          "فضال"
+        ]
+      },
+      "seven": {
+        "n": 59,
+        "includes_answer": false,
+        "candidates": null
+      }
+    },
+    {
+      "paragraph": 21,
+      "triple": [
+        "قيوم",
+        "ديموم",
+        "علوم"
+      ],
+      "ending": "وم",
+      "value": 100,
+      "ending_only": {
+        "n": 191,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 171,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 1,
+        "includes_answer": true,
+        "candidates": [
+          "ديموم"
+        ]
+      },
+      "seven": {
+        "n": 1,
+        "includes_answer": true,
+        "candidates": [
+          "ديموم"
+        ]
+      }
+    },
+    {
+      "paragraph": 22,
+      "triple": [
+        "عظوم",
+        "قدوم",
+        "كروم"
+      ],
+      "ending": "وم",
+      "value": 150,
+      "ending_only": {
+        "n": 191,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 197,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 1,
+        "includes_answer": true,
+        "candidates": [
+          "قدوم"
+        ]
+      },
+      "seven": {
+        "n": 1,
+        "includes_answer": false,
+        "candidates": [
+          "ديموم"
+        ]
+      }
+    },
+    {
+      "paragraph": 23,
+      "triple": [
+        "محفوظ",
+        "محظوظ",
+        "ملحوظ"
+      ],
+      "ending": "وظ",
+      "value": 1854,
+      "ending_only": {
+        "n": 11,
+        "includes_answer": false,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 1,
+        "includes_answer": false,
+        "candidates": [
+          "ذكرالاشارات"
+        ]
+      },
+      "both": {
+        "n": 0,
+        "includes_answer": false,
+        "candidates": []
+      },
+      "seven": {
+        "n": 0,
+        "includes_answer": false,
+        "candidates": []
+      }
+    },
+    {
+      "paragraph": 24,
+      "triple": [
+        "عطوف",
+        "رؤف",
+        "لطوف"
+      ],
+      "ending": "وف",
+      "value": 286,
+      "ending_only": {
+        "n": 146,
+        "includes_answer": false,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 77,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 1,
+        "includes_answer": false,
+        "candidates": [
+          "روف"
+        ]
+      },
+      "seven": {
+        "n": 1,
+        "includes_answer": false,
+        "candidates": [
+          "ويطوف"
+        ]
+      }
+    },
+    {
+      "paragraph": 25,
+      "triple": [
+        "ملاذ",
+        "معاذ",
+        "مستعاذ"
+      ],
+      "ending": "اذ",
+      "value": 811,
+      "ending_only": {
+        "n": 38,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 75,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 1,
+        "includes_answer": true,
+        "candidates": [
+          "معاذ"
+        ]
+      },
+      "seven": {
+        "n": 0,
+        "includes_answer": false,
+        "candidates": []
+      }
+    },
+    {
+      "paragraph": 26,
+      "triple": [
+        "غياث",
+        "مستغاث",
+        "نفاث"
+      ],
+      "ending": "اث",
+      "value": 2001,
+      "ending_only": {
+        "n": 44,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 4,
+        "includes_answer": true,
+        "candidates": [
+          "اخضرت",
+          "خضرات",
+          "غرضا",
+          "مستغاث"
+        ]
+      },
+      "both": {
+        "n": 1,
+        "includes_answer": true,
+        "candidates": [
+          "مستغاث"
+        ]
+      },
+      "seven": {
+        "n": 0,
+        "includes_answer": false,
+        "candidates": []
+      }
+    },
+    {
+      "paragraph": 27,
+      "triple": [
+        "كاشف",
+        "ناشف",
+        "عاطف"
+      ],
+      "ending": "ف",
+      "value": 431,
+      "ending_only": {
+        "n": 1017,
+        "includes_answer": false,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 76,
+        "includes_answer": false,
+        "candidates": null
+      },
+      "both": {
+        "n": 3,
+        "includes_answer": false,
+        "candidates": [
+          "الكشف",
+          "فاعرف",
+          "وحياةالصرف"
+        ]
+      },
+      "seven": {
+        "n": 11,
+        "includes_answer": false,
+        "candidates": null
+      }
+    },
+    {
+      "paragraph": 28,
+      "triple": [
+        "جان",
+        "جانان",
+        "ايمان"
+      ],
+      "ending": "ان",
+      "value": 105,
+      "ending_only": {
+        "n": 1444,
+        "includes_answer": false,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 192,
+        "includes_answer": false,
+        "candidates": null
+      },
+      "both": {
+        "n": 2,
+        "includes_answer": false,
+        "candidates": [
+          "ميدان",
+          "والبهيان"
+        ]
+      },
+      "seven": {
+        "n": 22,
+        "includes_answer": false,
+        "candidates": null
+      }
+    },
+    {
+      "paragraph": 29,
+      "triple": [
+        "ساقي",
+        "عالي",
+        "غالي"
+      ],
+      "ending": "ي",
+      "value": 111,
+      "ending_only": {
+        "n": 6217,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 226,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 26,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "seven": {
+        "n": 73,
+        "includes_answer": true,
+        "candidates": null
+      }
+    },
+    {
+      "paragraph": 31,
+      "triple": [
+        "سبوح",
+        "قدوس",
+        "نزوه"
+      ],
+      "ending": "",
+      "value": 170,
+      "ending_only": {
+        "n": 85578,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 165,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 165,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "seven": {
+        "n": 913,
+        "includes_answer": false,
+        "candidates": null
+      }
+    },
+    {
+      "paragraph": 32,
+      "triple": [
+        "فتاح",
+        "نصاح",
+        "نجاح"
+      ],
+      "ending": "اح",
+      "value": 149,
+      "ending_only": {
+        "n": 139,
+        "includes_answer": false,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 119,
+        "includes_answer": false,
+        "candidates": null
+      },
+      "both": {
+        "n": 0,
+        "includes_answer": false,
+        "candidates": []
+      },
+      "seven": {
+        "n": 4,
+        "includes_answer": false,
+        "candidates": [
+          "السياح",
+          "الملاح",
+          "النكاح",
+          "صباح"
+        ]
+      }
+    },
+    {
+      "paragraph": 33,
+      "triple": [
+        "حبيب",
+        "طبيب",
+        "جذيب"
+      ],
+      "ending": "يب",
+      "value": 23,
+      "ending_only": {
+        "n": 186,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 60,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 2,
+        "includes_answer": true,
+        "candidates": [
+          "طبيب",
+          "وهيب"
+        ]
+      },
+      "seven": {
+        "n": 4,
+        "includes_answer": false,
+        "candidates": [
+          "الحسيب",
+          "صحيب",
+          "فطيب",
+          "لحسيب"
+        ]
+      }
+    },
+    {
+      "paragraph": 34,
+      "triple": [
+        "جلال",
+        "جمال",
+        "فضال"
+      ],
+      "ending": "ال",
+      "value": 74,
+      "ending_only": {
+        "n": 640,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 158,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 3,
+        "includes_answer": true,
+        "candidates": [
+          "الابطال",
+          "جمال",
+          "مجال"
+        ]
+      },
+      "seven": {
+        "n": 11,
+        "includes_answer": false,
+        "candidates": null
+      }
+    },
+    {
+      "paragraph": 35,
+      "triple": [
+        "واثق",
+        "عاشق",
+        "فالق"
+      ],
+      "ending": "ق",
+      "value": 471,
+      "ending_only": {
+        "n": 1317,
+        "includes_answer": false,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 96,
+        "includes_answer": false,
+        "candidates": null
+      },
+      "both": {
+        "n": 0,
+        "includes_answer": false,
+        "candidates": []
+      },
+      "seven": {
+        "n": 11,
+        "includes_answer": false,
+        "candidates": null
+      }
+    },
+    {
+      "paragraph": 36,
+      "triple": [
+        "وهاج",
+        "بلاج",
+        "بهاج"
+      ],
+      "ending": "اج",
+      "value": 36,
+      "ending_only": {
+        "n": 94,
+        "includes_answer": false,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 52,
+        "includes_answer": false,
+        "candidates": null
+      },
+      "both": {
+        "n": 0,
+        "includes_answer": false,
+        "candidates": []
+      },
+      "seven": {
+        "n": 1,
+        "includes_answer": false,
+        "candidates": [
+          "بمنهاج"
+        ]
+      }
+    },
+    {
+      "paragraph": 37,
+      "triple": [
+        "وهاب",
+        "عطاف",
+        "رءاف"
+      ],
+      "ending": "",
+      "value": 160,
+      "ending_only": {
+        "n": 85578,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 177,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 177,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "seven": {
+        "n": 913,
+        "includes_answer": false,
+        "candidates": null
+      }
+    },
+    {
+      "paragraph": 38,
+      "triple": [
+        "ثابت",
+        "نابت",
+        "ذاوت"
+      ],
+      "ending": "ت",
+      "value": 453,
+      "ending_only": {
+        "n": 5549,
+        "includes_answer": false,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 78,
+        "includes_answer": false,
+        "candidates": null
+      },
+      "both": {
+        "n": 12,
+        "includes_answer": false,
+        "candidates": null
+      },
+      "seven": {
+        "n": 8,
+        "includes_answer": false,
+        "candidates": [
+          "تعقلت",
+          "تعلقت",
+          "تفصلت",
+          "تلعلعت",
+          "خت",
+          "شرقت",
+          "قرشت",
+          "متعطفات"
+        ]
+      }
+    },
+    {
+      "paragraph": 39,
+      "triple": [
+        "نافذ",
+        "لاحظ",
+        "لافظ"
+      ],
+      "ending": "",
+      "value": 939,
+      "ending_only": {
+        "n": 85578,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "value_only": {
+        "n": 17,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "both": {
+        "n": 17,
+        "includes_answer": true,
+        "candidates": null
+      },
+      "seven": {
+        "n": 913,
+        "includes_answer": false,
+        "candidates": null
+      }
+    }
+  ],
+  "matches_in_BB": {
+    "علي وفي بهي": [],
+    "علي بك يا وفي بك يا بهي": [],
+    "علي وفي": [],
+    "علي بك يا وفي": [],
+    "وفي بهي": [],
+    "وفي بك يا بهي": [],
+    "سلطان رفعان ديان": [],
+    "سلطان بك يا رفعان بك يا ديان": [],
+    "سلطان رفعان": [],
+    "سلطان بك يا رفعان": [],
+    "رفعان ديان": [],
+    "رفعان بك يا ديان": [],
+    "احد صمد فرد": [
+      [
+        "BB00017",
+        130
+      ]
+    ],
+    "احد بك يا صمد بك يا فرد": [],
+    "احد صمد": [
+      [
+        "BB00033",
+        4
+      ],
+      [
+        "BB00002",
+        415
+      ],
+      [
+        "BB00017",
+        130
+      ]
+    ],
+    "احد بك يا صمد": [],
+    "صمد فرد": [
+      [
+        "BB00017",
+        130
+      ]
+    ],
+    "صمد بك يا فرد": [],
+    "سبحان قدسان مستعان": [],
+    "سبحان بك يا قدسان بك يا مستعان": [],
+    "سبحان قدسان": [],
+    "سبحان بك يا قدسان": [],
+    "قدسان مستعان": [],
+    "قدسان بك يا مستعان": [],
+    "عليم حكيم عظيم": [],
+    "عليم بك يا حكيم بك يا عظيم": [],
+    "عليم حكيم": [
+      [
+        "BB00009",
+        30
+      ],
+      [
+        "BB00009",
+        88
+      ],
+      [
+        "BB00284",
+        10
+      ],
+      [
+        "BB00376",
+        11
+      ],
+      [
+        "BB00343",
+        9
+      ],
+      [
+        "BB00025",
+        21
+      ],
+      [
+        "BB00025",
+        71
+      ],
+      [
+        "BB00367",
+        5
+      ],
+      [
+        "BB00209",
+        16
+      ],
+      [
+        "BB00319",
+        7
+      ],
+      [
+        "BB00003",
+        1274
+      ],
+      [
+        "BB00665",
+        10
+      ],
+      [
+        "BB00122",
+        23
+      ]
+    ],
+    "عليم بك يا حكيم": [],
+    "حكيم عظيم": [
+      [
+        "BB00269",
+        12
+      ]
+    ],
+    "حكيم بك يا عظيم": [],
+    "رحمن عظمان قدران": [],
+    "رحمن بك يا عظمان بك يا قدران": [],
+    "رحمن عظمان": [],
+    "رحمن بك يا عظمان": [],
+    "عظمان قدران": [],
+    "عظمان بك يا قدران": [],
+    "معشوق محبوب مجذوب": [],
+    "معشوق بك يا محبوب بك يا مجذوب": [],
+    "معشوق محبوب": [],
+    "معشوق بك يا محبوب": [],
+    "محبوب مجذوب": [],
+    "محبوب بك يا مجذوب": [],
+    "عزيز نصير قدير": [],
+    "عزيز بك يا نصير بك يا قدير": [],
+    "عزيز نصير": [],
+    "عزيز بك يا نصير": [],
+    "نصير قدير": [],
+    "نصير بك يا قدير": [],
+    "حاكم قائم عالم": [],
+    "حاكم بك يا قائم بك يا عالم": [],
+    "حاكم قائم": [],
+    "حاكم بك يا قائم": [],
+    "قائم عالم": [],
+    "قائم بك يا عالم": [],
+    "روح نور ظهور": [],
+    "روح بك يا نور بك يا ظهور": [],
+    "روح نور": [],
+    "روح بك يا نور": [],
+    "نور ظهور": [
+      [
+        "BB00005",
+        1085
+      ]
+    ],
+    "نور بك يا ظهور": [],
+    "معمور مشهور مستور": [],
+    "معمور بك يا مشهور بك يا مستور": [],
+    "معمور مشهور": [],
+    "معمور بك يا مشهور": [],
+    "مشهور مستور": [],
+    "مشهور بك يا مستور": [],
+    "غائب غالب واهب": [],
+    "غائب بك يا غالب بك يا واهب": [],
+    "غائب غالب": [],
+    "غائب بك يا غالب": [],
+    "غالب واهب": [],
+    "غالب بك يا واهب": [],
+    "قادر ناصر ساتر": [],
+    "قادر بك يا ناصر بك يا ساتر": [],
+    "قادر ناصر": [],
+    "قادر بك يا ناصر": [],
+    "ناصر ساتر": [],
+    "ناصر بك يا ساتر": [],
+    "صانع قانع قالع": [],
+    "صانع بك يا قانع بك يا قالع": [],
+    "صانع قانع": [],
+    "صانع بك يا قانع": [],
+    "قانع قالع": [],
+    "قانع بك يا قالع": [],
+    "طالع جامع رافع": [],
+    "طالع بك يا جامع بك يا رافع": [],
+    "طالع جامع": [],
+    "طالع بك يا جامع": [],
+    "جامع رافع": [],
+    "جامع بك يا رافع": [],
+    "بالغ فارغ سابغ": [],
+    "بالغ بك يا فارغ بك يا سابغ": [],
+    "بالغ فارغ": [],
+    "بالغ بك يا فارغ": [],
+    "فارغ سابغ": [],
+    "فارغ بك يا سابغ": [],
+    "نافع مانع صانع": [],
+    "نافع بك يا مانع بك يا صانع": [],
+    "نافع مانع": [],
+    "نافع بك يا مانع": [],
+    "مانع صانع": [],
+    "مانع بك يا صانع": [],
+    "جليل جميل فضيل": [],
+    "جليل بك يا جميل بك يا فضيل": [],
+    "جليل جميل": [],
+    "جليل بك يا جميل": [],
+    "جميل فضيل": [],
+    "جميل بك يا فضيل": [],
+    "عادل فاضل باذل": [],
+    "عادل بك يا فاضل بك يا باذل": [],
+    "عادل فاضل": [
+      [
+        "BB00352",
+        2
+      ]
+    ],
+    "عادل بك يا فاضل": [],
+    "فاضل باذل": [],
+    "فاضل بك يا باذل": [],
+    "قيوم ديموم علوم": [],
+    "قيوم بك يا ديموم بك يا علوم": [],
+    "قيوم ديموم": [],
+    "قيوم بك يا ديموم": [],
+    "ديموم علوم": [],
+    "ديموم بك يا علوم": [],
+    "عظوم قدوم كروم": [],
+    "عظوم بك يا قدوم بك يا كروم": [],
+    "عظوم قدوم": [],
+    "عظوم بك يا قدوم": [],
+    "قدوم كروم": [],
+    "قدوم بك يا كروم": [],
+    "محفوظ محظوظ ملحوظ": [],
+    "محفوظ بك يا محظوظ بك يا ملحوظ": [],
+    "محفوظ محظوظ": [],
+    "محفوظ بك يا محظوظ": [],
+    "محظوظ ملحوظ": [],
+    "محظوظ بك يا ملحوظ": [],
+    "عطوف رؤف لطوف": [],
+    "عطوف بك يا رؤف بك يا لطوف": [],
+    "عطوف رؤف": [],
+    "عطوف بك يا رؤف": [],
+    "رؤف لطوف": [],
+    "رؤف بك يا لطوف": [],
+    "ملاذ معاذ مستعاذ": [],
+    "ملاذ بك يا معاذ بك يا مستعاذ": [],
+    "ملاذ معاذ": [],
+    "ملاذ بك يا معاذ": [],
+    "معاذ مستعاذ": [],
+    "معاذ بك يا مستعاذ": [],
+    "غياث مستغاث نفاث": [],
+    "غياث بك يا مستغاث بك يا نفاث": [],
+    "غياث مستغاث": [],
+    "غياث بك يا مستغاث": [],
+    "مستغاث نفاث": [],
+    "مستغاث بك يا نفاث": [],
+    "كاشف ناشف عاطف": [],
+    "كاشف بك يا ناشف بك يا عاطف": [],
+    "كاشف ناشف": [],
+    "كاشف بك يا ناشف": [],
+    "ناشف عاطف": [],
+    "ناشف بك يا عاطف": [],
+    "جان جانان ايمان": [],
+    "جان بك يا جانان بك يا ايمان": [],
+    "جان جانان": [],
+    "جان بك يا جانان": [],
+    "جانان ايمان": [],
+    "جانان بك يا ايمان": [],
+    "ساقي عالي غالي": [],
+    "ساقي بك يا عالي بك يا غالي": [],
+    "ساقي عالي": [],
+    "ساقي بك يا عالي": [],
+    "عالي غالي": [],
+    "عالي بك يا غالي": [],
+    "سبوح قدوس نزوه": [],
+    "سبوح بك يا قدوس بك يا نزوه": [],
+    "سبوح قدوس": [
+      [
+        "BB00005",
+        725
+      ],
+      [
+        "BB00019",
+        125
+      ],
+      [
+        "BB00067",
+        42
+      ],
+      [
+        "BB00047",
+        62
+      ],
+      [
+        "BB00007",
+        46
+      ],
+      [
+        "BB00011",
+        175
+      ]
+    ],
+    "سبوح بك يا قدوس": [],
+    "قدوس نزوه": [],
+    "قدوس بك يا نزوه": [],
+    "فتاح نصاح نجاح": [],
+    "فتاح بك يا نصاح بك يا نجاح": [],
+    "فتاح نصاح": [],
+    "فتاح بك يا نصاح": [],
+    "نصاح نجاح": [],
+    "نصاح بك يا نجاح": [],
+    "حبيب طبيب جذيب": [],
+    "حبيب بك يا طبيب بك يا جذيب": [],
+    "حبيب طبيب": [],
+    "حبيب بك يا طبيب": [],
+    "طبيب جذيب": [],
+    "طبيب بك يا جذيب": [],
+    "جلال جمال فضال": [],
+    "جلال بك يا جمال بك يا فضال": [],
+    "جلال جمال": [
+      [
+        "BB00163",
+        2
+      ]
+    ],
+    "جلال بك يا جمال": [],
+    "جمال فضال": [],
+    "جمال بك يا فضال": [],
+    "واثق عاشق فالق": [],
+    "واثق بك يا عاشق بك يا فالق": [],
+    "واثق عاشق": [],
+    "واثق بك يا عاشق": [],
+    "عاشق فالق": [],
+    "عاشق بك يا فالق": [],
+    "وهاج بلاج بهاج": [],
+    "وهاج بك يا بلاج بك يا بهاج": [],
+    "وهاج بلاج": [],
+    "وهاج بك يا بلاج": [],
+    "بلاج بهاج": [],
+    "بلاج بك يا بهاج": [],
+    "وهاب عطاف رءاف": [],
+    "وهاب بك يا عطاف بك يا رءاف": [],
+    "وهاب عطاف": [],
+    "وهاب بك يا عطاف": [],
+    "عطاف رءاف": [],
+    "عطاف بك يا رءاف": [],
+    "ثابت نابت ذاوت": [],
+    "ثابت بك يا نابت بك يا ذاوت": [],
+    "ثابت نابت": [],
+    "ثابت بك يا نابت": [],
+    "نابت ذاوت": [],
+    "نابت بك يا ذاوت": [],
+    "نافذ لاحظ لافظ": [],
+    "نافذ بك يا لاحظ بك يا لافظ": [],
+    "نافذ لاحظ": [],
+    "نافذ بك يا لاحظ": [],
+    "لاحظ لافظ": [],
+    "لاحظ بك يا لافظ": [],
+    "ديموم قيوم": [
+      [
+        "BB00149",
+        11
+      ],
+      [
+        "BB00011",
+        160
+      ],
+      [
+        "BB00011",
+        175
+      ]
+    ]
+  }
+}

@@ -1,20 +1,20 @@
 # Which methods have been tested?
 
-The register covers 82 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 93 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Numerical word positions and shared openings | 1 | 1 | 1 | 0 | 0 | 0 |
-| Recovering words and word order from abjad values | 1 | 2 | 1 | 0 | 0 | 1 |
+| Numerical word positions and shared openings | 1 | 3 | 1 | 0 | 0 | 0 |
+| Recovering words and word order from abjad values | 1 | 4 | 1 | 0 | 0 | 2 |
 | Letter skips, paragraph endings and repeating keys | 0 | 5 | 0 | 0 | 0 | 2 |
 | Square grids imposed on prose | 0 | 1 | 0 | 0 | 0 | 0 |
 | Manuscript diagrams, marks and spacing | 0 | 0 | 3 | 2 | 0 | 2 |
-| Abjad totals, divisibility and periodicity | 0 | 5 | 1 | 2 | 0 | 1 |
-| Name forms, letter changes and order | 2 | 0 | 1 | 3 | 0 | 5 |
+| Abjad totals, divisibility and periodicity | 0 | 5 | 1 | 2 | 0 | 3 |
+| Name forms, letter changes and order | 2 | 0 | 1 | 3 | 0 | 6 |
 | Calendar order and groups of nineteen | 0 | 2 | 1 | 0 | 0 | 0 |
 | Quotation, vocabulary and passage retrieval | 2 | 1 | 1 | 0 | 0 | 9 |
 | Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 2 |
-| Author-stated numbers, names and units | 0 | 0 | 1 | 0 | 0 | 5 |
+| Author-stated numbers, names and units | 0 | 0 | 2 | 1 | 0 | 6 |
 | Abjad tables as model weights | 0 | 1 | 0 | 0 | 0 | 1 |
 | Transfer of original features into English | 1 | 3 | 0 | 0 | 1 | 1 |
 | Dots, roots, doubled letters and changes of alphabet | 0 | 0 | 0 | 0 | 4 | 0 |
@@ -38,6 +38,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Can Arabic forms of address select a Persian instruction?](bilingual/README.md) 25 words, no connected instruction. “Son of spirit” and “son of man” occur in both parts. Using the Arabic passage numbers as Persian word positions succeeded for 25 of 40 pointers. No. Word order scored below the mean shuffle, p = .8415. The score detected the order in 16 of 20 held-out Persian prose samples.
 
+- **No reliable support.** [Do the fourteen stages work as seven pairs of word addresses?](fourteen/transfer.md) No verified reading across 721 eligible BH records. Only the six joins between the pairs were scored. In no extraction were all six joins attested, compared with 267 intact prose controls. Overall unadjusted tail .0317, all Holm-adjusted values 1. 160 of 5,040 joint orders scored at least as high. One overall comparison and 721 individual comparisons were specified.
+
+- **No reliable support.** [Are the exact fourteen addresses better than nearby positions?](fourteen/transfer.md) Nearby positions often scored as well. An offset of one word beat the original even when all distances were preserved. Exploratory position comparison. 2,400 of 6,561 configurations equaled or exceeded the original on 719 eligible records.
+
 - **Inconclusive.** [Does a shared opening address predict the first word that follows?](opening-pointers/README.md) One of five predicted words matched. The Báb’s most frequent next words supplied predictions for two addresses in Bahá’u’lláh’s Additional Tablets. The only match was a common particle.
 
 ## Recovering words and word order from abjad values
@@ -50,9 +54,15 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Equal abjad sums for distinct words in the Book of Names](audit/audit.md) Small exploratory excess. 2.4% above shuffled words. Anagram pairs were 1.660 times expected and other pairs were 0.987 times expected. Only at the 10% screen. Raw p = .0099. Adjusted q = .0594, above .05. Anagrams share a sum by construction.
 
+- **No reliable support.** [Do the seven source values replace the missing number in the prayer and other texts?](fourteen/transfer.md) Only the motivating example was uniquely correct. In 37 prayer lines there were four wrong unique answers. The other 14 distinct triples yielded no correct candidate under the seven-value rule. Exploratory followed by a separate sample. Only one of the 14 other triples had a shared ending. Adjacent pair checks in either direction also failed there.
+
+- **No reliable support.** [Can the first name’s initial predict the middle value when coupled with a shared ending?](fourteen/transfer.md) One retrospective recovery and no further matches. Qāf and the ending of Qayyúm and ʿAllúm identify Daymúm in the BB vocabulary. The Báb explicitly connects Daymúm with qāf. Exploratory after both samples were seen. Only the discovery line has the numerical equality among 37 prayer lines and 14 other triples. The inputs are overlapping and selected.
+
 - **Inconclusive.** [If words can be drawn from anywhere in the text, how much does knowing the first one help?](word-bags/README.md) Thousands of possible sequences remain. Across 19 four-value bags, the median count in INBA 49 fell from 200,640 ordered sequences to 4,704 with the correct first word.
 
 - **Observed.** [Can four unknown words and their order be recovered from scrambled abjad values?](word-bags/README.md) 15 of 19 passages recovered blind from the complete volume. With the source pages withheld the decoder recovered two. An independently scored scenario supplied the true first word and resolved all 19 in the complete volume.
+
+- **Observed.** [Can a supplied numerical value and a common ending identify a missing name in the Long Healing Prayer?](fourteen/transfer.md) Seven correct unique names and one spelling mismatch in 37 lines. With either constraint alone no unique correct answer was recovered. The two constraints together left 25 ambiguities and four empty sets.
 
 ## Letter skips, paragraph endings and repeating keys
 
@@ -118,6 +128,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [What happens when the Báb’s pairings are applied to the four decimal levels in BH00020 ¶46?](groups-of-ten/README.md) Both products equal 1,000 for the four named letters. The values of alif, yāʾ, qāf and ghayn are 1, 10, 100 and 1,000. Their Eastern elemental classes follow fire, air, water and earth.
 
+- **Observed.** [Does the four-place construction reproduce the nine digit totals and the named sum?](fourteen/table.md) The nine sums with the first two lines give 662. The limit with the article is 2,041. Adding alif and lám to 662 gives 693, equal to the fourteen distinct disconnected letters.
+
+- **Observed.** [Are the differences in the nineteen temples isolated to numerals?](fourteen/table.md) The seventh column has a sustained difference of twenty. From row 7 to 19 the number fits 60 times the row plus 20 in twelve cases. The word fits in twelve. Both fit in eleven.
+
 ## Name forms, letter changes and order
 
 **When to revisit.** Give a source-based transformation and a fresh eligible passage. Specify which written forms must be present and which positions they must occupy.
@@ -143,6 +157,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Can the opening epithet predict three later Arabic words in the Book of Names?](names-order/README.md) Predicted a missing word. The predicted middle word شارفا appears on manuscript p. 132 and is missing in the downloadable transcription. On p. 535 the scan supplies missing letters in the predicted middle word ذاهبا.
 
 - **Observed.** [19-letter openings in the Book of Names](invocations/results.json) Recurring form. 240 of 264 openings have 19 written letters. The count is 76 of 89 distinct formulas.
+
+- **Observed.** [Do lists in the prayer have the fourteen members described in its opening?](fourteen/README.md) Fourteen attributes, fourteen parallel forms and fourteen people. The second count includes two occurrences of a word with a doubled consonant. A strict six-letter screen finds twelve. The people have seven distinct given names.
 
 ## Calendar order and groups of nineteen
 
@@ -204,6 +220,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Inconclusive.** [Four references to 202 in Persian passages](audit/audit.md) One of four fits. Only one cited passage says 202 years. The other three refer to 202 thousand years, a weight or a repetition count.
 
+- **Inconclusive.** [Does the direction to judge by seven fix a reading after multiplication?](fourteen/README.md) The operation and output remain ambiguous. A single subtraction, repeated removal of sevens and prior addition give different results. Historical examples assign remainders different functions.
+
+- **Could not test.** [Does the continuation of the prayer on alif give a point total of 17?](fourteen/README.md) No explicit point total to score. The passage names fourteen stages and 31 alifs. Counting implied dots cannot verify a prediction of an explicit number.
+
 - **Observed.** [Can the Báb’s number instructions recover a name and a recitation count?](value-pointers/README.md) Mustagháth and 700 recovered. Persian Bayán VII.10 gives the arithmetic for Mustagháth, and VIII.14 gives 700 through the named letter dhál.
 
 - **Observed.** [The dowry numbers in the Persian Bayán, VI.7](persian-bayan-vi-7.md) Both values recovered. Váḥid (واحد) gives 19. For للّه, the two written lāms give a total of 65 with the final hāʾ. Expanding the doubled lām gives 95.
@@ -213,6 +233,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Two Arabic names in the commentary on Joseph](bab/README.md) Exact numerical match. Qayyúm (قيوم) and Yúsuf (يوسف) each sum to 156 when counting written consonants.
 
 - **Observed.** [Ḥín in the Báb’s epistle to Muḥammad Sháh](bab/README.md) Exact numerical match. The written letters حين give 8 + 10 + 50 = 68. The edition links the word to 1268 AH.
+
+- **Observed.** [Do the same fifteen forms account for 32 alifs and for 31 alifs with 17 points?](fourteen/README.md) Omitting 1 is the only single deletion meeting both counts. Use ordinary decimal spellings of all nonempty sums of 1, 10, 100 and 1,000, with each place used once at most. Count 1 as a stroke and 0 as a dot.
 
 ## Abjad tables as model weights
 

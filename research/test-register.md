@@ -515,3 +515,71 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **Both products equal 1,000 for the four named letters.** The values of alif, yāʾ, qāf and ghayn are 1, 10, 100 and 1,000. Their Eastern elemental classes follow fire, air, water and earth.
 - **Statistical significance** · Arithmetic identity identified during source review. Both properties follow from the decimal sequence and conventional alphabet. No p-value or decipherment claim.
 - **Previously known?** The letter sequence and elemental classification are already documented. Bahá’u’lláh gives the example directly. Earlier authors discuss the letter classes and the Báb’s instruction. No priority claim for this comparison. [Translation, section XLVII](https://hurqalya.ucmerced.edu/node/451/)
+
+## Fourteen stages of alif and the recovery of names
+
+### [Do the same fifteen forms account for 32 alifs and for 31 alifs with 17 points?](fourteen/README.md)
+
+- **Omitting 1 is the only single deletion meeting both counts.** Use ordinary decimal spellings of all nonempty sums of 1, 10, 100 and 1,000, with each place used once at most. Count 1 as a stroke and 0 as a dot.
+- **Statistical significance** · Conditional arithmetic reconstruction. Four deletions preserve 17 zeros and four leave 31 ones. Only one does both. Order cannot be inferred.
+- **Previously known?** The fifteen terms and 32 ones are published. MacEoin describes those terms on p. 86. BB00016 and BB00067 supply the exclusion and counts used here.
+
+### [Does the continuation of the prayer on alif give a point total of 17?](fourteen/README.md)
+
+- **No explicit point total to score.** The passage names fourteen stages and 31 alifs. Counting implied dots cannot verify a prediction of an explicit number.
+- **Statistical significance** · Unscored. No equation of a point count with a number in the continuation reviewed. The edition leaves some prayer boundaries uncertain.
+- **Previously known?** Partly exposed source. The opening, some later material and the value in BB00067 were known when the prediction was recorded. [Procedure](fourteen/prayer-check.md)
+
+### [Do lists in the prayer have the fourteen members described in its opening?](fourteen/README.md)
+
+- **Fourteen attributes, fourteen parallel forms and fourteen people.** The second count includes two occurrences of a word with a doubled consonant. A strict six-letter screen finds twelve. The people have seven distinct given names.
+- **Statistical significance** · Exploratory search. Across 107,012 paragraphs the strict adjacent pair had zero hits. The extended rule found the motivating passage alone.
+- **Previously known?** The list lengths were seen before the search. The seven names of the Fourteen Pure Ones are discussed in earlier scholarship. No novelty claim for the convention. [Procedure](fourteen/lists-plan.md)
+
+### [Does the direction to judge by seven fix a reading after multiplication?](fourteen/README.md)
+
+- **The operation and output remain ambiguous.** A single subtraction, repeated removal of sevens and prior addition give different results. Historical examples assign remainders different functions.
+- **Statistical significance** · Source comparison. On the decimal example the possible outputs include 993, 6 and 5. No textual rule selecting a word was established.
+- **Previously known?** Related historical procedures are known. The Báb gives the pairing in BB00421. Other procedures illustrate possibilities without verifying this application.
+
+### [Does the four-place construction reproduce the nine digit totals and the named sum?](fourteen/table.md)
+
+- **The nine sums with the first two lines give 662.** The limit with the article is 2,041. Adding alif and lám to 662 gives 693, equal to the fourteen distinct disconnected letters.
+- **Statistical significance** · Retrospective reconstruction. Removing the article from the ceiling gives 652. Every limit from 2,022 through 2,199 gives the same included forms.
+- **Previously known?** Printed totals and instructions. The scans on pp. 409–410 and the Tablet of Letters supply the numerical targets. The construction differs from one printed cell in the later Ocean of Lights grid.
+
+### [Are the differences in the nineteen temples isolated to numerals?](fourteen/table.md)
+
+- **The seventh column has a sustained difference of twenty.** From row 7 to 19 the number fits 60 times the row plus 20 in twelve cases. The word fits in twelve. Both fit in eleven.
+- **Statistical significance** · Post hoc comparison of every column. The reconstructed baseline reproduces 133 of 209 printed numbers. In 56 cells the number and name agree with each other while differing from the product.
+- **Previously known?** Printed data and previously evaluated names. A scan preserves the offset. A propagated calculation error is possible. The two electronic editions may share a source.
+
+### [Do the fourteen stages work as seven pairs of word addresses?](fourteen/transfer.md)
+
+- **No verified reading across 721 eligible BH records.** Only the six joins between the pairs were scored. In no extraction were all six joins attested, compared with 267 intact prose controls.
+- **Statistical significance** · Overall unadjusted tail .0317, all Holm-adjusted values 1. 160 of 5,040 joint orders scored at least as high. One overall comparison and 721 individual comparisons were specified.
+- **Previously known?** Test fixed before extraction. The Báb gives the stages. Treating them as word positions was a project hypothesis. [Procedure](fourteen/protocol.md)
+
+### [Are the exact fourteen addresses better than nearby positions?](fourteen/transfer.md)
+
+- **Nearby positions often scored as well.** An offset of one word beat the original even when all distances were preserved.
+- **Statistical significance** · Exploratory position comparison. 2,400 of 6,561 configurations equaled or exceeded the original on 719 eligible records.
+- **Previously known?** Follow-up after initial scores. The four independent shifts preserve short-range structure. No shifted reading was selected as a message. [Procedure](fourteen/nearby.md)
+
+### [Can a supplied numerical value and a common ending identify a missing name in the Long Healing Prayer?](fourteen/transfer.md)
+
+- **Seven correct unique names and one spelling mismatch in 37 lines.** With either constraint alone no unique correct answer was recovered. The two constraints together left 25 ambiguities and four empty sets.
+- **Statistical significance** · Conditional benchmark using known values. Six of the seven successes are outside the motivating line. The Báb’s normalized vocabulary contains 29 of 37 middle spellings.
+- **Previously known?** Retrospective with known answers. The value is supplied from the word being recovered. This measures the ability to resolve ambiguity given that information. [Procedure](fourteen/rhyme-plan.md)
+
+### [Do the seven source values replace the missing number in the prayer and other texts?](fourteen/transfer.md)
+
+- **Only the motivating example was uniquely correct.** In 37 prayer lines there were four wrong unique answers. The other 14 distinct triples yielded no correct candidate under the seven-value rule.
+- **Statistical significance** · Exploratory followed by a separate sample. Only one of the 14 other triples had a shared ending. Adjacent pair checks in either direction also failed there.
+- **Previously known?** The discovery line was already visible. The separate comparison was specified after the Long Healing Prayer benchmark. Some triples are ordinary forms of address. [Procedure](fourteen/other-prayers.md)
+
+### [Can the first name’s initial predict the middle value when coupled with a shared ending?](fourteen/transfer.md)
+
+- **One retrospective recovery and no further matches.** Qāf and the ending of Qayyúm and ʿAllúm identify Daymúm in the BB vocabulary. The Báb explicitly connects Daymúm with qāf.
+- **Statistical significance** · Exploratory after both samples were seen. Only the discovery line has the numerical equality among 37 prayer lines and 14 other triples. The inputs are overlapping and selected.
+- **Previously known?** The names occur in earlier devotional material. BB00067 supplies the association. The rule using the previous initial was devised after observing the answer.
