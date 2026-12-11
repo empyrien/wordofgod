@@ -1,5 +1,7 @@
 # Kitāb al-Rūḥ abjad transfer test
 
+**December 11 follow-up.** The [Partial Inventory review](../partial-inventory/comparisons.md) located a pinned BB00009 text and 40 possible openings. Their manuscript boundaries and exposure histories still need review. The December 6 record below preserves the earlier decision.
+
 **Unscored as of December 6, 2026.** The eligibility review verified zero previously unexamined chapters of the Báb’s Arabic *Kitāb al-Rūḥ* with a comparable detached letter group at the chapter opening. The scorer received neither an edition file nor a transcription of the openings. The observed hit count, expected count, and p-value remain unevaluated. [Recorded eligibility check](results/gate.json)
 
 ## Proposed test

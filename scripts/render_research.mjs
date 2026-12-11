@@ -12,7 +12,8 @@ function destination(source, target, reference, isImage) {
   if (reference.startsWith('https://')) {
     const url = new URL(reference);
     if (isImage || url.username || url.password) throw new Error('Invalid external citation');
-    return reference;
+    // Keep query separators intact in HTML readers that parse &paragraph as ¶graph.
+    return url.search ? reference.replace(/&(?!amp;)/g, '&amp;') : reference;
   }
   if (!reference || reference.startsWith('/') || /[:\\#?]/.test(reference)) {
     throw new Error(`Unsupported local reference ${reference}`);

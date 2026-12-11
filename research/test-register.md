@@ -457,3 +457,35 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **The Council confirmed one of the three required comparison points.** The Bayanic opening and INBA 3 did not yield enough legible matched controls to classify the spaces. The proposed independent count of 42 remains unresolved.
 - **Statistical significance** · Eligibility screen only. One confirmed control against a minimum of three. No verse count or p-value.
 - **Previously known?** Council handoff. These are reported screening decisions. The public report identifies the witnesses and the evidence needed to reopen the count.
+
+## Partial Inventory original-language comparisons
+
+### [Does the Báb give instructions involving the first letter of a group of ten?](partial-inventory/README.md)
+
+- **The inventory and manuscript identify an instruction in BB00421.** The normalized phrase راس كل عشرة occurs in BB00421 ¶1. The scan places part of the associated list in the margin. The intended input for a cross-author application remains unspecified.
+- **Statistical significance** · Source identification. The three-word search located one original paragraph across 651 standard BB records. The query was chosen after reading the passage.
+- **Previously known?** Previously catalogued. Steven Phelps’s Partial Inventory identifies the letter and the science-of-letters question. INBA 67, manuscript p. 203, preserves the instruction. [Partial Inventory entry](https://bahai-library.com/inventory/BB00421/)
+
+### [Does the literal Book of Names triple appear in the expanded BH corpus?](partial-inventory/comparisons.md)
+
+- **Zero consecutive triples in all six orders.** The Book of Names control gave 119 in the predicted order. Only the Kitáb-i-Badíʿ contained all three required spellings for any root anywhere in one record.
+- **Statistical significance** · Literal transfer with a positive control. 4,516,307 normalized target tokens. Three eligible root sets in one record. All alternative orders also gave zero.
+- **Previously known?** Extension of a previously tested rule. The earlier 875-entry collection supplied no eligible sets. The collections overlap. [Earlier rule](names-transfer/protocol.md)
+
+### [Where do the closest pairs in the Kitáb-i-Badíʿ come from?](partial-inventory/comparisons.md)
+
+- **A quotation of the Báb includes the two adjacent pairs.** BH00004 ¶127 introduces the Báb’s address to the mirrors. Its next paragraph aligns with BB00365 ¶¶1–3.
+- **Statistical significance** · Retrospective attribution check. The longest exact consecutive block spans 92 normalized words. The two records contain overlapping text.
+- **Previously known?** The quotation is explicitly introduced. The project recorded its location and normalized alignment as a control for cross-author comparisons.
+
+### [Can the three yāʾ changes be tested beyond the Long Healing Prayer in the expanded BH corpus?](partial-inventory/comparisons.md)
+
+- **No eligible starting triple outside BH00870.** Five other records supplied 14 four-letter triplets. Each failed the starting-letter condition in at least one name.
+- **Statistical significance** · Eligibility count. The prayer yielded one known pair from four starts. No eligible start appeared in the other 11,658 nonempty records.
+- **Previously known?** Extension of a previously tested rule. The positive control corresponds to original PI paragraphs 19 and 34. [Earlier rule](sequence-echo/transfer-protocol.md)
+
+### [Does PI record BB00009 provide testable chapter openings for the 171 comparison?](partial-inventory/comparisons.md)
+
+- **Forty candidate locations require collation.** The 620 paragraphs include 309 standalone opening formulas. In 40 instances the next token begins with الم and continues. The positions have now been seen.
+- **Statistical significance** · Eligibility screen only. No verified set of fresh chapter boundaries. The divisibility statistic and p-value remain unscored.
+- **Previously known?** Follow-up to the December 6 eligibility check. The pinned transcription now permits source review. Chapter boundaries, independence and prior exposure still need verification. [Original decision](abjad-transfer/eligibility.md)

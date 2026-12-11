@@ -1,18 +1,18 @@
 # Which methods have been tested?
 
-The register covers 73 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 78 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Numerical word positions and shared openings | 1 | 1 | 1 | 0 | 0 | 0 |
 | Recovering words and word order from abjad values | 1 | 2 | 1 | 0 | 0 | 1 |
-| Letter skips, paragraph endings and repeating keys | 0 | 3 | 0 | 0 | 0 | 1 |
+| Letter skips, paragraph endings and repeating keys | 0 | 3 | 0 | 0 | 0 | 2 |
 | Square grids imposed on prose | 0 | 1 | 0 | 0 | 0 | 0 |
 | Manuscript diagrams, marks and spacing | 0 | 0 | 3 | 2 | 0 | 2 |
-| Abjad totals, divisibility and periodicity | 0 | 5 | 1 | 1 | 0 | 0 |
-| Name forms, letter changes and order | 1 | 0 | 1 | 2 | 0 | 5 |
+| Abjad totals, divisibility and periodicity | 0 | 5 | 1 | 2 | 0 | 0 |
+| Name forms, letter changes and order | 2 | 0 | 1 | 3 | 0 | 5 |
 | Calendar order and groups of nineteen | 0 | 2 | 1 | 0 | 0 | 0 |
-| Quotation, vocabulary and passage retrieval | 2 | 1 | 1 | 0 | 0 | 7 |
+| Quotation, vocabulary and passage retrieval | 2 | 1 | 1 | 0 | 0 | 8 |
 | Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 2 |
 | Author-stated numbers, names and units | 0 | 0 | 1 | 0 | 0 | 5 |
 | Abjad tables as model weights | 0 | 1 | 0 | 0 | 0 | 1 |
@@ -66,6 +66,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [Final alif in the commentary on Joseph](bab/README.md) Frequent ending. 112 of 117 selected Arabic paragraphs end in alif. The mean paragraph rate among all words was 18.1%.
 
+- **Observed.** [Does the Báb give instructions involving the first letter of a group of ten?](partial-inventory/README.md) The inventory and manuscript identify an instruction in BB00421. The normalized phrase راس كل عشرة occurs in BB00421 ¶1. The scan places part of the associated list in the margin. The intended input for a cross-author application remains unspecified.
+
 ## Square grids imposed on prose
 
 **When to revisit.** Identify textual or manuscript evidence for the dimensions, orientation, starting point and reading path before scoring another grid.
@@ -108,17 +110,23 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Could not test.** [Can the detached-opening abjad rule transfer to the Kitāb al-Rūḥ?](abjad-transfer/eligibility.md) Unscored at eligibility. The source review verified zero fresh chapters with a comparable detached opening. The scorer received neither an edition file nor an opening transcription packet.
 
+- **Could not test.** [Does PI record BB00009 provide testable chapter openings for the 171 comparison?](partial-inventory/comparisons.md) Forty candidate locations require collation. The 620 paragraphs include 309 standalone opening formulas. In 40 instances the next token begins with الم and continues. The positions have now been seen.
+
 ## Name forms, letter changes and order
 
 **When to revisit.** Give a source-based transformation and a fresh eligible passage. Specify which written forms must be present and which positions they must occupy.
 
 - **Exact prediction missed.** [Do the Báb’s middle name forms predict words in two fresh Bahá’u’lláh passages?](healing-key/README.md) Both predictions missed. The three predicted forms were absent from the two checked editions of the Surah of the Sacrifice. In the fresh prayer the predicted forms also missed the registered 19-word window.
 
+- **Exact prediction missed.** [Does the literal Book of Names triple appear in the expanded BH corpus?](partial-inventory/comparisons.md) Zero consecutive triples in all six orders. The same three written forms, including final alif, never occur consecutively within a paragraph in the 11,659 nonempty five-digit BH records at PI Browser revision c6ce6b9. Only BH00004 had all three forms anywhere in the record for any root.
+
 - **Inconclusive.** [Does the Báb explicitly say to replace yāʾ with alif?](ya-source/README.md) No verified instruction in the sources searched. A digital transcription of Qayyúmu’l-Asmáʾ chapter 48 reads yāʾ at a critical point. Two different manuscript images have bāʾ. The passage describes earlier knowledge of the Book.
 
 - **Could not test.** [Can the prayer’s specific threefold letter change be tried in other Additional Tablets?](sequence-echo/README.md) No eligible comparison outside the prayer. The prayer supplied 22 consecutive groups of three four-letter names under the repeated address rule. None of the other 874 entries supplied one such group.
 
 - **Could not test.** [Does the Book of Names word order recur in Bahá’u’lláh’s Additional Tablets?](names-transfer/README.md) Zero exact triples in 875 entries. The scanner found 60 occurrences across 49 roots in INBA 29 when each triple had to fit on one transcription line. It found none in 914,029 words in the target collection.
+
+- **Could not test.** [Can the three yāʾ changes be tested beyond the Long Healing Prayer in the expanded BH corpus?](partial-inventory/comparisons.md) No eligible starting triple outside BH00870. Five other records supplied 14 four-letter triplets. Each failed the starting-letter condition in at least one name.
 
 - **Observed.** [Do five names associated with the Promised One in the Persian Bayán recur in order in the Long Healing Prayer?](five-attributes/README.md) All five occur in a cyclic rotation. The Long Healing Prayer places Sultan, ‘Álim, Qádir, ‘Ádil and Fáḍil in that order. Earlier prayers already give the first three in order and the final two as an adjacent pair.
 
@@ -165,6 +173,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Do successive passages within chapter 107 also follow the order of the Qur’án?](bab-sequences/README.md) Six references to Qur’án 4 in order. The six references are 4:23, 26, 30, 32, 34 and 36. Each appears in a distinct segment. The wording at 4:34 is less distinctive.
 
 - **Observed.** [Does the switch into Arabic mark a quotation?](switches/README.md) Two quotations confirmed in Persian 51. Both Arabic excerpts match Qur’án 35:15. The nine-word Arabic ending of Persian 77 has no full match in the Qur’án or the Báb’s Qayyúmu’l-Asmáʾ witness.
+
+- **Observed.** [Where do the closest pairs in the Kitáb-i-Badíʿ come from?](partial-inventory/comparisons.md) A quotation of the Báb includes the two adjacent pairs. BH00004 ¶127 introduces the Báb’s address to the mirrors. Its next paragraph aligns with BB00365 ¶¶1–3.
 
 ## Initials and personal identifications
 

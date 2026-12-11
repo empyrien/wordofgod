@@ -933,5 +933,79 @@
         "attribution": "These are reported screening decisions. The public report identifies the witnesses and the evidence needed to reopen the count."
       }
     ]
+  },
+  {
+    "title": "Partial Inventory original-language comparisons",
+    "rows": [
+      {
+        "test": "Does the Báb give instructions involving the first letter of a group of ten?",
+        "method": "letter-paths",
+        "assessment": "observed",
+        "evidence": "research/partial-inventory/README/",
+        "outcome": "The inventory and manuscript identify an instruction in BB00421",
+        "observation": "The normalized phrase راس كل عشرة occurs in BB00421 ¶1. The scan places part of the associated list in the margin. The intended input for a cross-author application remains unspecified.",
+        "significance": "Source identification",
+        "statistic": "The three-word search located one original paragraph across 651 standard BB records. The query was chosen after reading the passage.",
+        "prior": "Previously catalogued",
+        "attribution": "Steven Phelps’s Partial Inventory identifies the letter and the science-of-letters question. INBA 67, manuscript p. 203, preserves the instruction.",
+        "prior_source": "https://bahai-library.com/inventory/BB00421/",
+        "prior_link_text": "Partial Inventory entry"
+      },
+      {
+        "test": "Does the literal Book of Names triple appear in the expanded BH corpus?",
+        "method": "name-forms",
+        "assessment": "fixed-miss",
+        "evidence": "research/partial-inventory/comparisons/",
+        "outcome": "Zero consecutive triples in all six orders",
+        "observation": "The Book of Names control gave 119 in the predicted order. Only the Kitáb-i-Badíʿ contained all three required spellings for any root anywhere in one record.",
+        "scope": "The same three written forms, including final alif, never occur consecutively within a paragraph in the 11,659 nonempty five-digit BH records at PI Browser revision c6ce6b9. Only BH00004 had all three forms anywhere in the record for any root.",
+        "significance": "Literal transfer with a positive control",
+        "statistic": "4,516,307 normalized target tokens. Three eligible root sets in one record. All alternative orders also gave zero.",
+        "prior": "Extension of a previously tested rule",
+        "attribution": "The earlier 875-entry collection supplied no eligible sets. The collections overlap.",
+        "prior_source": "research/names-transfer/protocol/",
+        "prior_link_text": "Earlier rule"
+      },
+      {
+        "test": "Where do the closest pairs in the Kitáb-i-Badíʿ come from?",
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/partial-inventory/comparisons/",
+        "outcome": "A quotation of the Báb includes the two adjacent pairs",
+        "observation": "BH00004 ¶127 introduces the Báb’s address to the mirrors. Its next paragraph aligns with BB00365 ¶¶1–3.",
+        "significance": "Retrospective attribution check",
+        "statistic": "The longest exact consecutive block spans 92 normalized words. The two records contain overlapping text.",
+        "prior": "The quotation is explicitly introduced",
+        "attribution": "The project recorded its location and normalized alignment as a control for cross-author comparisons."
+      },
+      {
+        "test": "Can the three yāʾ changes be tested beyond the Long Healing Prayer in the expanded BH corpus?",
+        "method": "name-forms",
+        "assessment": "not-testable",
+        "evidence": "research/partial-inventory/comparisons/",
+        "outcome": "No eligible starting triple outside BH00870",
+        "observation": "Five other records supplied 14 four-letter triplets. Each failed the starting-letter condition in at least one name.",
+        "significance": "Eligibility count",
+        "statistic": "The prayer yielded one known pair from four starts. No eligible start appeared in the other 11,658 nonempty records.",
+        "prior": "Extension of a previously tested rule",
+        "attribution": "The positive control corresponds to original PI paragraphs 19 and 34.",
+        "prior_source": "research/sequence-echo/transfer-protocol/",
+        "prior_link_text": "Earlier rule"
+      },
+      {
+        "test": "Does PI record BB00009 provide testable chapter openings for the 171 comparison?",
+        "method": "letter-sums",
+        "assessment": "not-testable",
+        "evidence": "research/partial-inventory/comparisons/",
+        "outcome": "Forty candidate locations require collation",
+        "observation": "The 620 paragraphs include 309 standalone opening formulas. In 40 instances the next token begins with الم and continues. The positions have now been seen.",
+        "significance": "Eligibility screen only",
+        "statistic": "No verified set of fresh chapter boundaries. The divisibility statistic and p-value remain unscored.",
+        "prior": "Follow-up to the December 6 eligibility check",
+        "attribution": "The pinned transcription now permits source review. Chapter boundaries, independence and prior exposure still need verification.",
+        "prior_source": "research/abjad-transfer/eligibility/",
+        "prior_link_text": "Original decision"
+      }
+    ]
   }
 ]

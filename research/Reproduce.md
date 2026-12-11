@@ -1,5 +1,24 @@
 # Reproducing the abjad and layout checks
 
+## Search the Partial Inventory originals
+
+The [source guide](partial-inventory/README.md) identifies the catalogue IDs. From this research directory, use the public [PI Browser repository](https://github.com/portlandiator/PI_browser) at the commit below. The commands assume a checkout named PI_browser beside the Word of God repository. Set the collection path to the folder containing the tar files if using a separate checkout.
+
+```sh
+git clone https://github.com/portlandiator/PI_browser.git ../../PI_browser
+git -C ../../PI_browser switch --detach c6ce6b98de1e26023a5470980303ed132289d5c9
+python3 partial-inventory/inventory.py ../../PI_browser/data/collection 'راس كل عشرة' --author BB
+python3 partial-inventory/compare.py ../../PI_browser/data/collection pi-reproduction
+diff partial-inventory/results.json pi-reproduction/results.json
+diff partial-inventory/coverage.csv pi-reproduction/coverage.csv
+```
+
+The search returns the catalogue ID, one-based paragraph number and a link to each matching original paragraph. Use `--author BH` for Bahá’u’lláh, `--author BB` for the Báb, or omit that option to include both. The example returns BB00421 ¶1. Queries use the project’s [Arabic-script normalizer](blind/predict.py) and whole words within one paragraph. The text reader checks the [pinned hashes](partial-inventory/snapshot.json) and reads tar members in memory. A changed input requires review before comparing results.
+
+The [comparison script](partial-inventory/compare.py) reuses the earlier [word-form scanner](names-transfer/transfer.py) and [three-name window rule](sequence-echo/other_tablets.py). Source paragraphs follow the browser’s blank-line convention. Word offsets in the results count normalized tokens from one within each paragraph. The quotation alignment joins BB00365 ¶¶1–3 only for the follow-up comparison with BH00004 ¶128.
+
+## Earlier studies
+
 The [blind identity test](blind/README.md) provides the exact source editions, commitments, two reproducible prediction files, and the separate passage-by-passage adjudication.
 
 Four more experiments each link their exact source editions, code, and results. The [Temple letter study](bab-clue/README.md) checks four explicit addresses. The [Arabic-to-Persian word extraction](bilingual/README.md) checks the words, all failed pointers and the shuffle score. The [sun-and-mirrors trial](mirrors/README.md) checks every block against alternative passages of comparable vocabulary size. The [Arabic quotation search](switches/README.md) compares three phrases against a pinned transcription of the Báb and a pinned Qur’án edition.

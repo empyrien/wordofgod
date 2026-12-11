@@ -20,6 +20,8 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "partial-inventory/README.md": "Find the Báb’s instructions about letters and follow Arabic and Persian passages in the Partial Inventory browser.",
+    "partial-inventory/comparisons.md": "Compare three-word sequences and prayer invocations across the original texts, including a quotation of the Báb in the Kitáb-i-Badíʿ.",
     "Findings.md": "Results from independent research on letter patterns, numerical values, and manuscripts in the Writings of the Báb and Bahá’u’lláh.",
     "methods.md": "See which methods the Word of God project has tested, how each result was assessed, and what evidence a fresh test would need.",
     "Reproduce.md": "Find original Arabic and Persian source editions, scripts, and comparison rules for reproducing the Word of God experiments.",
@@ -31,6 +33,8 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+partial-inventory/README.md partial-inventory/comparisons.md partial-inventory/inventory.py
+partial-inventory/compare.py partial-inventory/snapshot.json partial-inventory/results.json partial-inventory/coverage.csv
 methods.md method-families.json manuscript-screening.md
 abjad-transfer/eligibility.md abjad-transfer/results/gate.json
 hidden-words-order/README.md hidden-words-order/protocol.md hidden-words-order/score.py hidden-words-order/results.json
@@ -84,6 +88,9 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "partial-inventory/snapshot.json": ("PI Browser revision and checksums of 17 original-text and metadata archives", "partial-inventory/README.md"),
+    "partial-inventory/coverage.csv": ("Original file hashes, paragraph counts and PI Browser reading links by catalogue ID", "partial-inventory/comparisons.md"),
+    "partial-inventory/results.json": ("Book of Names and prayer comparisons, quotation alignment and opening candidates", "partial-inventory/comparisons.md"),
     "method-families.json": ("Method families, assessment definitions and conditions for retesting", "methods.md"),
     "abjad-transfer/results/gate.json": ("Kitāb al-Rūḥ eligibility check for the unscored abjad transfer test", "abjad-transfer/eligibility.md"),
     "hidden-words-order/results.json": ("Two ways to restore all 37 pairs of middle sayings", "hidden-words-order/README.md"),

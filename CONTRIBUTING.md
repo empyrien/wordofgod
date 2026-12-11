@@ -10,6 +10,8 @@ For a prediction, identify the unit of analysis and what counts as a hit before 
 
 A replication should reference the earlier claim, record the expected and observed result, and explain differences in normalization, source selection or transcription. Include negative results and uncertainty about damaged or faint writing. A correction can be as small as identifying a misread letter on a particular folio.
 
+When citing the [Partial Inventory browser](https://portlandiator.github.io/PI_browser/), include the catalogue ID, paragraph link in the original language and the manuscript or edition where possible. Check the [source guide](research/partial-inventory/README.md) for examples and record the revision when counting letters.
+
 ## Recording a test or a stopped attempt
 
 Before starting, check the [method ledger](research/methods.md) for the closest earlier run. An independent replication can repeat the same rule. For a new variant, link the earlier result and name the change that could affect the answer, such as a different manuscript, a source-supported key, a corrected transcription or a fresh passage chosen in advance.

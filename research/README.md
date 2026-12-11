@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+The [Partial Inventory reading guide](partial-inventory/README.md) links original passages to manuscripts. See the [expanded comparison](partial-inventory/comparisons.md) for word order, the Long Healing Prayer, a quotation and chapter-opening candidates.
+
 The [method ledger](methods.md) groups tested rules, records the evidence for each outcome and gives conditions for revisiting an approach.
 
 Three new comparisons ask what can be recovered from the original words. [Restoring two neighboring Hidden Words](hidden-words-order/README.md) tests lexical and abjad links in the Arabic and Persian parts. [Locating an Aqdas paragraph](aqdas-question-links/README.md) uses an original question and 190 Arabic candidates. [Comparing the two Bayáns](bayan-gate-retrieval/README.md) tests whether Persian exposition identifies the same-numbered Arabic gate. Each report includes its fixed protocol, all misses and the comparison distribution.
