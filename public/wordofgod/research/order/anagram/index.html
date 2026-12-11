@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/order/anagram/">
+<meta name="description" content="Compare a fifteen-letter answer in the Báb’s reply with all 103 questions and answers in the Kitáb-i-Aqdas.">
+<title>An answer made from the letters of the question · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>An answer made from the letters of the question</h1>
+<p><strong>The Báb gives a worked example.</strong> Open <a href="https://content.staatsbibliothek-berlin.de/dc/1737970457-0278/full/full/0/default.jpg">Berlin, Ms. or. oct. 3655, folio 137v</a>. In lines 6–8, He reports a question about a death, says that the answer came through <em>jafr</em> in the very letters of the question and explains how to count part of the answer. The <a href="https://portlandiator.github.io/PI_browser/?id=BB00506&amp;paragraph=11&amp;lang=original">transcription, BB00506 ¶11</a>, identifies the larger work as a reply to Mírzá Aḥmad-i-Azghandí. This is a report of a particular instance. It does not give a general algorithm.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>PI transcription, with the boundary after الجفر restored</th>
+<th>Without spaces</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Question</td>
+<td>متی یکون موت ا ق اس ی</td>
+<td>متییکونموتاقاسی</td>
+</tr>
+<tr>
+<td>Answer</td>
+<td>یموت یوم کان یقاس ت</td>
+<td>یموتیومکانیقاست</td>
+</tr>
+</tbody></table></div>
+<p>The question begins “When will the death of … be?” The answer begins “He will die on the day …”. The final ت matters. The following instruction refers to the count ending at that letter. We split the run الجفریموت after الجفر. No correction to any letter was needed. Removing spaces alone gives the same fifteen written letters on both sides, including repetitions.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Letters</th>
+<th align="right">Multiplicity in each</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ی</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td>ا ت م و</td>
+<td align="right">2 each</td>
+</tr>
+<tr>
+<td>س ق ک ن</td>
+<td align="right">1 each</td>
+</tr>
+</tbody></table></div>
+<p>Both totals are 1,154 under the project’s abjad convention. Counting from يوم through the final ت gives <strong>56 + 71 + 171 + 400 = 698</strong>. We have no independently verified starting date or time unit for this calculation. We draw no chronological conclusion from 698.</p>
+<p>In the <a href="https://portlandiator.github.io/PI_browser/?id=BB00003&amp;paragraph=5285&amp;lang=original"><em>Book of Names</em>, ¶5285</a>, the Báb describes practitioners who extract the answer from the question without adding or subtracting a letter. <a href="https://portlandiator.github.io/PI_browser/?id=BB00003&amp;paragraph=5286&amp;lang=original">The next two paragraphs</a> refer to the many methods of <em>jafr</em> and caution against making such skills proof of religious truth. These passages give a strong test of a candidate reading and good reason to distinguish it from a universal key.</p>
+<h2>What is still unknown?</h2>
+<p>The fifteen letters can be arranged in <strong>13,621,608,000</strong> distinct ways before inserting spaces. Even with both readings visible, we cannot tell which of the three identical yāʾs moved to which place in the answer. There are 3! × 2! × 2! × 2! × 2! = <strong>96</strong> compatible maps.</p>
+<p>A simple convention sends each occurrence to its counterpart in the same order. Under that convention take the following one-based question positions to write the answer.</p>
+<pre><code class="language-text">3  1  6  2  |  4  9  8  |  5  11  7  |  15  12  13  14  |  10
+</code></pre>
+<p>The bars come from the known answer. They are additional information. The Báb did not specify this particular map. We retained all 96.</p>
+<h2>Transfer to Bahá’u’lláh’s Questions and Answers</h2>
+<p>The <a href="https://github.com/empyrien/wordofgod/commit/e025c53">procedure was public before scoring</a>. We used the <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/kitab-i-aqdas/8">Reference Library original</a>, with headings and question/answer rubrics removed by the <a href="../../abjad-weights/questions.py">existing parser</a>.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Complete question and complete answer</td>
+<td>None of the 103 pairs has equal length after normalization.</td>
+</tr>
+<tr>
+<td>First 15 letters of each</td>
+<td>81 pairs long enough. None of the 96 maps works in any pair.</td>
+</tr>
+<tr>
+<td>Full question anywhere in its own answer, on word boundaries</td>
+<td>One unchanged repetition in 514 comparisons.</td>
+</tr>
+<tr>
+<td>Whole-word spans of 15 letters on both sides</td>
+<td>Eight unchanged repetitions in 2,593 comparisons. No rearrangement.</td>
+</tr>
+</tbody></table></div>
+<p>The three openings with the same letter counts are <a href="https://www.bahai.org/r/816158563">11</a>, <a href="https://www.bahai.org/r/816158566">12</a> and <a href="https://www.bahai.org/r/575655958">36</a>. All three repeat the opening wording. <a href="https://www.bahai.org/r/635880653">Answer 94</a> repeats the question about places of worship. Pairing each question with the other answers produced six unchanged 15-letter repeats in 291,757 comparisons. The 51,822 whole-question comparisons against other answers yielded a five-letter rearrangement sharing a word. It failed the no-common-word criterion.</p>
+<p>The first-occurrence map got 88 of 1,215 positions right. Of the 96 maps, 32 did at least that well. In 9,999 random orders the mean was 87.54 and the one-sided comparison including the observed order gave 0.4774. Leaving the positions unchanged got 161 right, consistent with shared wording. No evidence here supports carrying over the example’s position map.</p>
+<h2>A wider search</h2>
+<p>We compared whole-word spans of 15–30 letters with at least three words, both in the same paragraph, non-overlapping and separated by no more than 20 words. We examined 17,632,841 spans from 4,516,307 normalized tokens in 11,659 BH records. There were 397 equal-letter pairs with changed order, including 77 of length 15. <strong>Every one shared at least one complete word.</strong> None met the stricter condition inspired by the Báb’s example. A planted example with the correct boundary recovered all 96 maps. The search does not split run-together words, cross paragraphs, allow word overlap or test different types of rearrangement. The Báb’s own example illustrates how important a word boundary can be.</p>
+<h2>Can the numbers at least select the first word?</h2>
+<p>Subtracting 698 from 1,154 leaves 456 for یموت. We already knew the answer, the point at which to start counting, the word length and the initial. To see what each contributes, we counted possible first words whose letters can be taken from the question without overdrawing any letter.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Requirements</th>
+<th align="right">Báb vocabulary excluding this reply</th>
+<th align="right">BH vocabulary</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Available letters only</td>
+<td align="right">1,809</td>
+<td align="right">1,573</td>
+</tr>
+<tr>
+<td>Also length four</td>
+<td align="right">494</td>
+<td align="right">422</td>
+</tr>
+<tr>
+<td>Available letters and value 456</td>
+<td align="right">8</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td>Available letters, length and value</td>
+<td align="right">7</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td>Also initial yāʾ</td>
+<td align="right">2</td>
+<td align="right">1</td>
+</tr>
+</tbody></table></div>
+<p>The BH vocabulary now singles out يموت. The Báb’s vocabulary also permits يومت. These are counts of attested spellings, without a judgment about their grammar. A numerical total can restrict a word once we know where a boundary falls. The total by itself cannot tell us that boundary or the internal order of the letters.</p>
+<p><a href="../protocol/">Original plan</a> · <a href="../anagram.json">All 96 maps and 103 results</a> · <a href="../adjacent/">Wider search plan</a> · <a href="../adjacent.json">Wider counts</a> · <a href="../README/">Letters in the tablet for Mírzá Mihdí</a> · <a href="../reproduce/">Reproduction</a></p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

@@ -645,3 +645,71 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **No occurrence of سقم in the specified close.** The three initials spell sickness. Five of 37 triples produce BB spellings in written order. Two alternative orders give six each.
 - **Statistical significance** · Post hoc observation followed by a specified textual prediction. Requiring initial qāf and the shared ending leaves 25 BB spellings. None occurs after standalone yā in that vocabulary.
 - **Previously known?** Meaning noticed after inspecting the initials. The procedure for checking the close was recorded before reviewing it for this question. The prayer was already familiar. [Procedure](constraints/illness-plan.md)
+
+## Reading order in marked letters, anagrams and stages
+
+### [Does the Báb give an answer composed of the letters of its question?](order/anagram.md)
+
+- **All fifteen letters agree exactly in multiplicity.** BB00506 ¶11 reproduces the same written letters in a different order. Berlin folio 137v preserves the example.
+- **Statistical significance** · Source reconstruction using whitespace only. The letters permit 13,621,608,000 arrangements. Even knowing the answer leaves 96 possible position maps.
+- **Previously known?** A worked example of jafr given in the source. The Book of Names describes the conservation condition and also the multiplicity of methods. [Procedure](order/protocol.md)
+
+### [Do the Báb’s compatible maps reproduce any Aqdas answer opening?](order/anagram.md)
+
+- **None of the 96 maps matched in 81 eligible pairs.** No complete question has the length of its complete answer. The three pairs with equal letter counts in their openings repeat the same wording.
+- **Statistical significance** · Fixed positional test and descriptive comparison. The first-occurrence map got 88 of 1,215 positions right, random-order mean 87.54 and reference tail .4774. Eight word-bounded matches of length 15 all repeat text.
+- **Previously known?** New application of a published example. The particular maps were constructed from the example. The Báb does not prescribe one of them as universal. [Procedure](order/protocol.md)
+
+### [Are there disjoint local anagrams like the Báb’s example in the BH originals?](order/anagram.md)
+
+- **All 397 changed-order matches shared a complete word.** There were no strict candidates among 17,632,841 spans. A planted control recovered all 96 maps.
+- **Statistical significance** · Exploratory census. The spans contain 15 to 30 letters in at least three whole words and lie at most 20 intervening words apart within one paragraph.
+- **Previously known?** Search motivated by the Báb’s reply. The explicit source required restoring a word boundary. The corpus search does not split run-together words. [Procedure](order/adjacent.md)
+
+### [What can the answer’s count tell us about its first word?](order/anagram.md)
+
+- **Two BB candidates and one BH candidate after all clues.** Using the available letters, length four, value 456 and initial yāʾ leaves يموت and يومت in other BB records and only يموت in BH.
+- **Statistical significance** · Retrospective ambiguity count. With the available letters alone there are 1,809 BB and 1,573 BH spellings.
+- **Previously known?** The known answer supplies the extra information. A different reference vocabulary changes which spellings survive. No prediction of a historical date was made. [Procedure](order/adjacent.md)
+
+### [Can explicitly marked letters in the Báb’s prayers reconstruct an ordered phrase?](order/README.md)
+
+- **Nineteen named letters recover the opening of the Persian Bayán.** The first letter named after a day or letter marker in BB00070 ¶¶2–38 gives بسم الله الامنع الاقدس in physical order.
+- **Statistical significance** · Exact reconstruction. Identical letters still permit 11,520 orders of the individual prayers given the phrase alone.
+- **Previously known?** The title and the opening formula are known. This measures recovery in the particular transcription. The opening count and one heading are irregular. [Procedure](order/protocol.md)
+
+### [Do the same day or letter markers give an opening formula in Bahá’u’lláh’s records?](order/README.md)
+
+- **Four records had at least three cues and none had the opening.** The longest sequence contained only four letters. Neither long pattern matched even its first two letters.
+- **Statistical significance** · Marker coverage in 11,659 nonempty records. 141 records contained at least one marker. The test took the first match per paragraph.
+- **Previously known?** New comparison with the Báb’s prayers. The subsequent vocative search uses a distinct marker and allows multiple cues per paragraph. [Procedure](order/protocol.md)
+
+### [Which external list predicts the order of theological terms?](order/stages.md)
+
+- **The BB00064 order exactly matched two of five distinct partial lists.** The alternate seven-stage order matched one. The six-name order matched none. Both winning passages matter to the result.
+- **Statistical significance** · Eight of 5,040 permutations did as well, Holm-adjusted tail .00476. Removing BH00634 or BH00610 gives unadjusted tails .124 and .086 respectively. Permutations compare alternative orders of the same terms.
+- **Previously known?** Traditional stages of creation. Earlier Islamic sources contain variant orders. A shared teaching can account for this alignment. [Procedure](order/protocol.md)
+
+### [Can a partial list predict the omitted term and its position?](order/stages.md)
+
+- **Both predictions of Will and the additional prediction of قدر matched.** BH00634 ¶¶2 and 11 have بمشیّة at positions 20 and 33. Paragraph 11 has قدر at 37. The conjunctions matched too.
+- **Statistical significance** · A follow-up based on six visible terms in one tablet. The first program missed the prefixed form. A separate five-stage variant appears in forward and reverse order in two other records.
+- **Previously known?** Known sequence and published passage. The specific positions were committed before the longer context was opened. The second occurrence introduces an earlier saying. [Procedure](order/seventh.md)
+
+### [Do the Báb’s epithet initials and actual words transfer to the four Temple letters?](order/README.md)
+
+- **Two initials and one exact epithet matched.** The four letters occur at positions 1, 3, 1 and 3 within the four Temple words. Only the first is an exact match to BB00504.
+- **Statistical significance** · Targeted comparison with a familiar work. Neither the four initial positions nor the full list of labels worked as predicted.
+- **Previously known?** The authorized English edition already explains these letter positions. The Arabic addresses spell out each named letter. Earlier projects used this text. [Procedure](order/temple-plan.md)
+
+### [Can the Temple title sort four words or recover them from numbers?](order/README.md)
+
+- **One order for four supplied words, 1,083 candidates from their values with exact letter positions.** With 79,698 BB spellings the four unordered totals alone permit 873,610,272 ordered tuples. Requiring each title letter somewhere leaves 2,716,777.
+- **Statistical significance** · Exact counts using known inputs. The smaller vocative vocabulary gives a unique wrong answer. In 19 further trials supplied first letters uniquely sorted 13 groups.
+- **Previously known?** The values came from the known answer. This calculation distinguishes selecting the words from putting known words in order. [Procedure](order/letters-plan.md)
+
+### [Do the four other letter addresses identify a person commemorated by Bahá’u’lláh?](order/README.md)
+
+- **They spell Mírzá Mihdí’s name in order.** The only other eligible quartet in the search is in BH03402. Its four letters occur at positions 1, 1, 3 and 4. The repeated address and the name prediction held. The complete written name and the additional initials prediction missed.
+- **Statistical significance** · One follow-up checked against an Arabic manuscript and an external identification. Mím, Há’, Dál and Yá’ appear in this order in INBA 23 pp. 195–196 and in the continuous Reference Library text. Three orders remain without the explicit labels.
+- **Previously known?** Shoghi Effendi already identified the person commemorated. The prediction used the visible letter names and positions before the surrounding paragraphs and catalogue were reviewed. It does not identify the final recipient. [Procedure](order/mahdi-plan.md)

@@ -1,0 +1,171 @@
+{
+  "agrees": [
+    true,
+    true,
+    false,
+    false
+  ],
+  "alternatives": [
+    [
+      "مجد",
+      "هوية",
+      "ابدية",
+      "قدمية"
+    ],
+    [
+      "مجد",
+      "هوية",
+      "قدمية",
+      "ابدية"
+    ],
+    [
+      "قدمية",
+      "هوية",
+      "مجد",
+      "ابدية"
+    ]
+  ],
+  "assignments": {
+    "any": 24,
+    "contains": 3,
+    "first": 0,
+    "fixed": 0
+  },
+  "commit": "c6ce6b98de1e26023a5470980303ed132289d5c9",
+  "consecutive_official": 0,
+  "key": "مهدي",
+  "marked_openings": [
+    [
+      "ان",
+      "يا"
+    ],
+    [
+      "ان",
+      "يا"
+    ],
+    [
+      "ان",
+      "يا"
+    ],
+    [
+      "ان",
+      "يا"
+    ]
+  ],
+  "markers": [
+    {
+      "at": 2,
+      "gloss": "مجد",
+      "label": "ميم",
+      "letter": "م",
+      "paragraph": 3,
+      "positions": [
+        1
+      ]
+    },
+    {
+      "at": 2,
+      "gloss": "هوية",
+      "label": "هاء",
+      "letter": "ه",
+      "paragraph": 5,
+      "positions": [
+        1
+      ]
+    },
+    {
+      "at": 2,
+      "gloss": "ابدية",
+      "label": "دال",
+      "letter": "د",
+      "paragraph": 7,
+      "positions": [
+        3
+      ]
+    },
+    {
+      "at": 2,
+      "gloss": "قدمية",
+      "label": "ياء",
+      "letter": "ي",
+      "paragraph": 9,
+      "positions": [
+        4
+      ]
+    }
+  ],
+  "next_initials": "طواا",
+  "next_openings": [
+    [
+      "طوبي",
+      "لك"
+    ],
+    [
+      "و",
+      "اشهد"
+    ],
+    [
+      "انك",
+      "وديعة"
+    ],
+    [
+      "انا",
+      "لو"
+    ]
+  ],
+  "normalized_text_agrees": true,
+  "official_markers": [
+    {
+      "at": 16,
+      "gloss": "مجد",
+      "label": "ميم",
+      "letter": "م",
+      "positions": [
+        1
+      ]
+    },
+    {
+      "at": 93,
+      "gloss": "هوية",
+      "label": "هاء",
+      "letter": "ه",
+      "positions": [
+        1
+      ]
+    },
+    {
+      "at": 128,
+      "gloss": "ابدية",
+      "label": "دال",
+      "letter": "د",
+      "positions": [
+        3
+      ]
+    },
+    {
+      "at": 174,
+      "gloss": "قدمية",
+      "label": "ياء",
+      "letter": "ي",
+      "positions": [
+        4
+      ]
+    }
+  ],
+  "official_sha256": "2ae64ab8841adf8d3557f81fd1a33510c583cf38d2946d6200316146c02d889c",
+  "other_name_occurrences": [],
+  "previous_labels": [
+    [
+      "مجد"
+    ],
+    [
+      "هوية"
+    ],
+    [
+      "دوام"
+    ],
+    [
+      "يقين"
+    ]
+  ]
+}

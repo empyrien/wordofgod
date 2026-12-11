@@ -20,6 +20,9 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "order/README.md": "Follow four named letters in an Arabic tablet and check the resulting name against the manuscript and Shoghi Effendi’s account.",
+    "order/anagram.md": "Compare a fifteen-letter answer in the Báb’s reply with all 103 questions and answers in the Kitáb-i-Aqdas.",
+    "order/stages.md": "See which of two orders predicts the missing terms of a traditional seven-stage sequence.",
     "constraints/README.md": "See how abjad and the words beside a written numeral recover names in masked Arabic and Persian passages.",
     "constraints/letters.md": "Test the Báb’s examples of stone and pen against the initials in the Long Healing Prayer.",
     "constraints/commentary.md": "Read Bahá’u’lláh’s explanation of eleven lines, nineteen figures and the final name in the Báb’s table.",
@@ -40,6 +43,12 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+order/README.md order/adjacent.json order/adjacent.md order/adjacent.py
+order/anagram.json order/anagram.md order/anagram.py order/check.py
+order/letters-plan.md order/lists.json order/lists.py order/mahdi-plan.md
+order/mahdi.json order/mahdi.py order/protocol.md order/reproduce.md
+order/seventh.json order/seventh.md order/seventh.py order/stages.md
+order/temple-plan.md order/temple.json order/temple.py
 constraints/README.md constraints/alternatives.json constraints/alternatives.md
 constraints/alternatives.py constraints/check.py constraints/clean.json
 constraints/commentary.md constraints/context.py constraints/follow-up.md
@@ -115,6 +124,12 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "order/anagram.json": ("The fifteen letters, 96 maps and 103 original question pairs", "order/anagram.md"),
+    "order/lists.json": ("Named letters, list sequences and permutation distributions", "order/protocol.md"),
+    "order/seventh.json": ("Predicted terms and seven-stage and five-stage orderings", "order/seventh.md"),
+    "order/adjacent.json": ("Local anagrams in 11,659 BH records and first-word ambiguity", "order/adjacent.md"),
+    "order/temple.json": ("Attribute permutations, numerical filters and 19 ordering benchmarks", "order/letters-plan.md"),
+    "order/mahdi.json": ("Four named letters and their positions in two transcriptions of BH03402", "order/README.md"),
     "constraints/raw.json": ("All original three-digit contexts before removing editorial explanations", "constraints/protocol.md"),
     "constraints/clean.json": ("Three-digit contexts with supplied explanations removed and both reference vocabularies", "constraints/follow-up.md"),
     "constraints/predictions.json": ("Masked predictions for 1,401 numerical groups with supporting passages", "constraints/follow-up.md"),

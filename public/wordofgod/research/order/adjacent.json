@@ -1,0 +1,62 @@
+{
+  "candidates": [],
+  "commit": "c6ce6b98de1e26023a5470980303ed132289d5c9",
+  "counts": {
+    "length_15": 1137396,
+    "paragraphs": 78887,
+    "records": 11659,
+    "reordered": 397,
+    "reordered_15": 77,
+    "spans": 17632841,
+    "tokens": 4516307
+  },
+  "first_word": {
+    "BB": {
+      "both": [
+        "موتي",
+        "ومتي",
+        "وميت",
+        "ويتم",
+        "ويمت",
+        "يموت",
+        "يومت"
+      ],
+      "first_attested": true,
+      "fits": 1809,
+      "length": 494,
+      "types": 85589,
+      "value": [
+        "تون",
+        "موتي",
+        "ومتي",
+        "وميت",
+        "ويتم",
+        "ويمت",
+        "يموت",
+        "يومت"
+      ],
+      "with_initial": [
+        "يموت",
+        "يومت"
+      ]
+    },
+    "BH": {
+      "both": [
+        "موتي",
+        "يموت"
+      ],
+      "first_attested": true,
+      "fits": 1573,
+      "length": 422,
+      "types": 75300,
+      "value": [
+        "موتي",
+        "يموت"
+      ],
+      "with_initial": [
+        "يموت"
+      ]
+    }
+  },
+  "planted_maps": 96
+}

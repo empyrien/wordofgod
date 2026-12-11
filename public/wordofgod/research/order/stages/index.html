@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/order/stages/">
+<meta name="description" content="See which of two orders predicts the missing terms of a traditional seven-stage sequence.">
+<title>Predicting the first word of seven · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Predicting the first word of seven</h1>
+<p><strong>Six words in a Persian tablet by Bahá’u’lláh pointed to a seventh.</strong> The Báb gives one sequence of the stages of creation in <a href="https://portlandiator.github.io/PI_browser/?id=BB00064&amp;paragraph=3&amp;lang=original">BB00064 ¶3</a>. In <a href="https://portlandiator.github.io/PI_browser/?id=BB00029&amp;paragraph=3&amp;lang=original">BB00029 ¶3</a>, He reverses the fifth and sixth terms. We specified both orders before searching Bahá’u’lláh’s records.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th align="right">Place</th>
+<th>BB00064</th>
+<th>BB00029</th>
+<th>Working English gloss</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">1</td>
+<td>مشيّة</td>
+<td>مشيّة</td>
+<td>Will</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td>إرادة</td>
+<td>إرادة</td>
+<td>Purpose</td>
+</tr>
+<tr>
+<td align="right">3</td>
+<td>قدر</td>
+<td>قدر</td>
+<td>Predestination</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td>قضاء</td>
+<td>قضاء</td>
+<td>Decree</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td>إذن</td>
+<td>أجل</td>
+<td>Permission / fixed term</td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td>أجل</td>
+<td>إذن</td>
+<td>Fixed term / permission</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td>كتاب</td>
+<td>كتاب</td>
+<td>Book</td>
+</tr>
+</tbody></table></div>
+<h2>From an incomplete result to a checkable prediction</h2>
+<p>The first program showed six terms at positions 22, 24, 26, 28, 30 and 32 of BH00634 ¶2. The order matched the last six entries of BB00064. We had the sequence and token positions but had not opened the surrounding text. We <a href="https://github.com/empyrien/wordofgod/commit/9fd6106">committed a prediction</a> that position 20 would be the missing first term and 21 the conjunction و. We allowed a short list of spellings and prefixes. The second prediction specified positions 33, 34, 36 and 37 of ¶11, where the first pass had taken an earlier occurrence of قدر.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Location</th>
+<th>Prediction</th>
+<th>Reading after opening</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BH00634&amp;paragraph=2&amp;lang=original">¶2, words 20–21</a></td>
+<td>Will, then “and”</td>
+<td>بمشیّة و</td>
+</tr>
+<tr>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BH00634&amp;paragraph=11&amp;lang=original">¶11, words 33–34</a></td>
+<td>Will, then “and”</td>
+<td>بمشیّة و</td>
+</tr>
+<tr>
+<td>¶11, words 36–37</td>
+<td>“and”, then predestination</td>
+<td>و قدر</td>
+</tr>
+</tbody></table></div>
+<p><strong>All specified positions matched.</strong> In both places a prefixed ب had prevented the first program from recognizing the term for Will. The second passage includes a separate earlier قدر. Both complete runs, read every two words with و between them, are in the BB00064 order. These are two uses in a single tablet. The term was missing from the program’s list, present throughout in the text.</p>
+<p>The opening explicitly mentions seven stages. Paragraph 11 introduces a traditional saying and goes on to explain it. See the <a href="https://oceanoflights.org/bahaullah-pub22-217-fa/">Persian and Arabic excerpt</a> and <a href="https://bahai-library.com/brown_seven_stages_creation">Brown’s provisional translations and source discussion</a>. Earlier reports in <a href="https://thaqalayn.com/ar/chapter/1/3/25">al-Kāfī, book 3, chapter 25</a> use the same terms in variant orders. The first gives Book before fixed term. A shared theological tradition can explain the correspondence.</p>
+<h2>How rare was the original result?</h2>
+<p>The first program retained the first appearance of each term in a paragraph and required at least four distinct terms. Each candidate seven-word order was applied unchanged to every qualifying paragraph, skipping terms absent from that paragraph. We counted exact predictions of distinct observed sequences. This measures the selectivity of an external list relative to rearrangements of the same list.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th align="right">Distinct sequences matched</th>
+<th align="right">Orders at least as successful</th>
+<th align="right">Holm-adjusted tail</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BB00047&amp;paragraph=26&amp;lang=original">Six divine names</a></td>
+<td align="right">0 of 1</td>
+<td align="right">720 of 720</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td>Seven stages in BB00029</td>
+<td align="right">1 of 5</td>
+<td align="right">636 of 5,040</td>
+<td align="right">.2524</td>
+</tr>
+<tr>
+<td>Seven stages in BB00064</td>
+<td align="right">2 of 5</td>
+<td align="right">8 of 5,040</td>
+<td align="right">.00476</td>
+</tr>
+</tbody></table></div>
+<p>The last result is statistically unusual against the stated comparison. It depends on two passages. Excluding the tablet with the seven-stage explanation leaves a raw tail of <strong>623/5,040 = .124</strong>. Excluding the other successful record, BH00610, leaves <strong>434/5,040 = .086</strong>. Neither survives alone. The comparison does not model the frequency of an established religious formula in actual prose. There is no estimate here of the probability of a cipher.</p>
+<p>None of the full sequences was detected in BH on the original first pass. For comparison, in the Báb’s own records the BB00064 order agreed with 21 of 46 distinct sequences of at least four terms, including 15 full occurrences among 23 paragraphs with all seven terms. This comparison includes the passages used to choose the rule.</p>
+<h2>What fixes the direction?</h2>
+<p>There is a second version of the sequence worth distinguishing. In the <a href="https://portlandiator.github.io/PI_browser/?id=BB00175&amp;paragraph=14&amp;lang=original">Báb’s weekday assignments, BB00175 ¶14</a>, the first five are Will, Purpose, Predestination, Decree and <strong>Ratification</strong>, امضاء. The fifth term differs from both lists above. After reading the four-term results we looked for this longer form in both directions.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Passage</th>
+<th>Sequence in reading order</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="https://www.bahai.org/r/419866980">Súriy-i-A‘ráb, BH00610 ¶13</a></td>
+<td>مشيّة → إرادة → قدر → قضاء → إمضاء</td>
+</tr>
+<tr>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BH01636&amp;paragraph=6&amp;lang=original">BH01636 ¶6</a></td>
+<td>إمضاء → قضاء → قدر → إرادة → مشيّة</td>
+</tr>
+</tbody></table></div>
+<p>In the first passage the stages are personified, culminating in Decree being prevented from Ratification. The other traces dependence backwards, repeating <strong>يرجع إلى</strong>, roughly “goes back to”. This is a useful linguistic cue for orientation. The five-term comparison was made after seeing the surrounding words.</p>
+<p>The expanded search allowed prefixes and Persian final ت and examined every consecutive run of relevant terms. It found the full seven twice in BH00634 and the five forward and backward once each, as above. The order of an established list helped to recover words. Where the passage marks the direction, that wording supplies information a bare numerical value lacks.</p>
+<p><a href="../protocol/">Original protocol</a> · <a href="../lists.json">Initial results</a> · <a href="../seventh/">Prediction record</a> · <a href="../seventh.json">Follow-up results</a> · <a href="../README/">The four-letter examples</a> · <a href="../reproduce/">Reproduce</a></p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

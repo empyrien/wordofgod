@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reproduce the ordering experiments</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Reproduce the ordering experiments</h1>
+<p>Use a repository checkout and Python 3.9 or newer. The <a href="../../partial-inventory/snapshot.json">PI Browser revision and hashes</a> identify the source archive. The commands assume a sibling PI_browser checkout at that revision. Keep source downloads outside the published research files. Run from the repository root.</p>
+<pre><code class="language-sh">cd research/order
+collection=../../../PI_browser/data/collection
+inputs=$(mktemp -d)
+base=https://www.bahai.org/fa/library/authoritative-texts/bahaullah
+curl -fL &quot;$base/kitab-i-aqdas/kitab-i-aqdas.xhtml&quot; -o &quot;$inputs/aqdas.xhtml&quot;
+curl -fL &quot;$base/summons-lord-hosts/summons-lord-hosts.xhtml&quot; -o &quot;$inputs/temple.xhtml&quot;
+curl -fL &quot;$base/additional-tablets-bahaullah/138668453/1&quot; -o &quot;$inputs/mihdi.html&quot;
+python3 -B anagram.py &quot;$collection&quot; &quot;$inputs/aqdas.xhtml&quot; anagram.json
+python3 -B lists.py &quot;$collection&quot; lists.json
+python3 -B seventh.py &quot;$collection&quot; seventh.json
+python3 -B adjacent.py &quot;$collection&quot; adjacent.json
+python3 -B temple.py &quot;$collection&quot; &quot;$inputs/temple.xhtml&quot; temple.json
+python3 -B mahdi.py &quot;$collection&quot; &quot;$inputs/mihdi.html&quot; mahdi.json
+python3 -B check.py
+</code></pre>
+<p>The downloaded XHTML editions have pinned checksums. The HTML page for Mírzá Mihdí is a live web page. Its hash in the results may change with markup. The script checks the four addresses and compares normalized body text independently of HTML layout. <a href="../../partial-inventory/inventory.py">Inventory reader</a> · <a href="../../blind/predict.py">Spelling policy</a> · <a href="../../fourteen/counts.py">Letter values</a> · <a href="../../abjad-weights/questions.py">Question parser</a></p>
+<h2>Code and data</h2>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Procedure</th>
+<th>Code</th>
+<th>Data</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../protocol/">Letter conservation and positional maps</a></td>
+<td><a href="../anagram.py">anagram.py</a></td>
+<td><a href="../anagram.json">103 questions, all orders and controls</a></td>
+</tr>
+<tr>
+<td><a href="../protocol/">First letter per prayer and word lists</a></td>
+<td><a href="../lists.py">lists.py</a></td>
+<td><a href="../lists.json">Marked positions and full permutation counts</a></td>
+</tr>
+<tr>
+<td><a href="../seventh/">Missing terms</a></td>
+<td><a href="../seventh.py">seventh.py</a></td>
+<td><a href="../seventh.json">Positions and expanded search</a></td>
+</tr>
+<tr>
+<td><a href="../adjacent/">Local anagrams</a></td>
+<td><a href="../adjacent.py">adjacent.py</a></td>
+<td><a href="../adjacent.json">All counts and first-word candidates</a></td>
+</tr>
+<tr>
+<td><a href="../temple-plan/">Temple predictions</a> and <a href="../letters-plan/">other marked expressions</a></td>
+<td><a href="../temple.py">temple.py</a></td>
+<td><a href="../temple.json">All ten occurrences and nineteen ordering controls</a></td>
+</tr>
+<tr>
+<td><a href="../mahdi-plan/">Name prediction</a></td>
+<td><a href="../mahdi.py">mahdi.py</a></td>
+<td><a href="../mahdi.json">Official comparison and alternatives</a></td>
+</tr>
+</tbody></table></div>
+<p><a href="../check.py">Cross-checks and sensitivity calculations</a> use only the saved files. We also reran all six generators and compared each output byte for byte.</p>
+<h2>Visual source checks</h2>
+<p>The following checks are human readings of the manuscript images. The hashes identify the particular downloads. Readers can verify the order without using the scripts.</p>
+<ul>
+<li><a href="https://digital.staatsbibliothek-berlin.de/werkansicht/?PPN=PPN1737970457">Berlin catalogue</a> · <a href="https://content.staatsbibliothek-berlin.de/dc/1737970457-0278/full/full/0/default.jpg">Folio 137v, image 278</a>, lines 6–8. SHA-256 <code>a4ef8c7fd6517eb0f5a1294eada60f48efd9f2e60980c114b7546f113cdf4f51</code>.</li>
+<li><a href="https://www.datocms-assets.com/74307/1659043060-inba_v023.pdf#page=106">Afnan Library, INBA 23, p. 195</a> and <a href="https://www.datocms-assets.com/74307/1659043060-inba_v023.pdf#page=107">p. 196</a>. These are PDF pages 106–107 in the checked file. SHA-256 <code>a0f911819955212358f6f6804456fb10f002749f59dd8e321ead8663e9b15215</code>.</li>
+</ul>
+<p><a href="../README/">The four-letter name</a> · <a href="../anagram/">The question and answer</a> · <a href="../stages/">The seven stages</a></p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

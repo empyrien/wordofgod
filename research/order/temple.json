@@ -1,0 +1,481 @@
+{
+  "BB": {
+    "missing": [],
+    "results": {
+      "any": {
+        "sizes": [
+          {
+            "26": 81,
+            "270": 108,
+            "314": 73,
+            "910": 57
+          },
+          {
+            "26": 81,
+            "270": 108,
+            "314": 73,
+            "910": 57
+          },
+          {
+            "26": 81,
+            "270": 108,
+            "314": 73,
+            "910": 57
+          },
+          {
+            "26": 81,
+            "270": 108,
+            "314": 73,
+            "910": 57
+          }
+        ],
+        "solutions": 873610272
+      },
+      "contains": {
+        "sizes": [
+          {
+            "26": 38,
+            "270": 13,
+            "314": 17,
+            "910": 5
+          },
+          {
+            "26": 56,
+            "270": 66,
+            "314": 27,
+            "910": 28
+          },
+          {
+            "26": 7,
+            "270": 25,
+            "314": 7,
+            "910": 5
+          },
+          {
+            "26": 0,
+            "270": 28,
+            "314": 12,
+            "910": 17
+          }
+        ],
+        "solutions": 2716777
+      },
+      "fixed": {
+        "sizes": [
+          {
+            "26": 6,
+            "270": 0,
+            "314": 1,
+            "910": 0
+          },
+          {
+            "26": 21,
+            "270": 15,
+            "314": 7,
+            "910": 6
+          },
+          {
+            "26": 4,
+            "270": 3,
+            "314": 1,
+            "910": 0
+          },
+          {
+            "26": 0,
+            "270": 7,
+            "314": 3,
+            "910": 1
+          }
+        ],
+        "solutions": 1083
+      }
+    },
+    "vocab": 79698
+  },
+  "benchmark": [
+    {
+      "all_orders": 24,
+      "contains": 6,
+      "first": 1,
+      "fixed": 2,
+      "id": 1
+    },
+    {
+      "all_orders": 24,
+      "contains": 2,
+      "first": 1,
+      "fixed": 1,
+      "id": 2
+    },
+    {
+      "all_orders": 24,
+      "first": 2,
+      "id": 3
+    },
+    {
+      "all_orders": 24,
+      "first": 1,
+      "id": 4
+    },
+    {
+      "all_orders": 24,
+      "first": 1,
+      "id": 5
+    },
+    {
+      "all_orders": 12,
+      "first": 1,
+      "id": 6
+    },
+    {
+      "all_orders": 24,
+      "first": 1,
+      "id": 7
+    },
+    {
+      "all_orders": 24,
+      "first": 1,
+      "id": 8
+    },
+    {
+      "all_orders": 24,
+      "contains": 1,
+      "first": 1,
+      "fixed": 1,
+      "id": 9
+    },
+    {
+      "all_orders": 24,
+      "contains": 2,
+      "first": 1,
+      "fixed": 1,
+      "id": 10
+    },
+    {
+      "all_orders": 24,
+      "first": 1,
+      "id": 11
+    },
+    {
+      "all_orders": 24,
+      "first": 1,
+      "id": 12
+    },
+    {
+      "all_orders": 24,
+      "contains": 2,
+      "first": 6,
+      "fixed": 1,
+      "id": 13
+    },
+    {
+      "all_orders": 24,
+      "contains": 2,
+      "first": 1,
+      "fixed": 1,
+      "id": 14
+    },
+    {
+      "all_orders": 24,
+      "contains": 2,
+      "first": 6,
+      "fixed": 1,
+      "id": 15
+    },
+    {
+      "all_orders": 24,
+      "first": 1,
+      "id": 16
+    },
+    {
+      "all_orders": 24,
+      "first": 2,
+      "id": 17
+    },
+    {
+      "all_orders": 24,
+      "first": 2,
+      "id": 18
+    },
+    {
+      "all_orders": 24,
+      "first": 2,
+      "id": 19
+    }
+  ],
+  "commit": "c6ce6b98de1e26023a5470980303ed132289d5c9",
+  "examples": {
+    "BH00007": [
+      {
+        "at": 2,
+        "gloss": "هوية",
+        "label": "هاء",
+        "letter": "ه",
+        "paragraph": 39,
+        "positions": [
+          1
+        ]
+      },
+      {
+        "at": 2,
+        "gloss": "قدير",
+        "label": "ياء",
+        "letter": "ي",
+        "paragraph": 40,
+        "positions": [
+          3
+        ]
+      },
+      {
+        "at": 2,
+        "gloss": "كريم",
+        "label": "كاف",
+        "letter": "ك",
+        "paragraph": 41,
+        "positions": [
+          1
+        ]
+      },
+      {
+        "at": 2,
+        "gloss": "فضل",
+        "label": "لام",
+        "letter": "ل",
+        "paragraph": 48,
+        "positions": [
+          3
+        ]
+      }
+    ],
+    "BH00604": [
+      {
+        "at": 2,
+        "gloss": "الهي",
+        "label": "الف",
+        "letter": "ا",
+        "paragraph": 5,
+        "positions": [
+          1
+        ]
+      }
+    ],
+    "BH02485": [
+      {
+        "at": 6,
+        "gloss": "هاوية",
+        "label": "هاء",
+        "letter": "ه",
+        "paragraph": 6,
+        "positions": [
+          1
+        ]
+      }
+    ],
+    "BH03402": [
+      {
+        "at": 2,
+        "gloss": "مجد",
+        "label": "ميم",
+        "letter": "م",
+        "paragraph": 3,
+        "positions": [
+          1
+        ]
+      },
+      {
+        "at": 2,
+        "gloss": "هوية",
+        "label": "هاء",
+        "letter": "ه",
+        "paragraph": 5,
+        "positions": [
+          1
+        ]
+      },
+      {
+        "at": 2,
+        "gloss": "ابدية",
+        "label": "دال",
+        "letter": "د",
+        "paragraph": 7,
+        "positions": [
+          3
+        ]
+      },
+      {
+        "at": 2,
+        "gloss": "قدمية",
+        "label": "ياء",
+        "letter": "ي",
+        "paragraph": 9,
+        "positions": [
+          4
+        ]
+      }
+    ]
+  },
+  "exclusions": [
+    "BH00007"
+  ],
+  "first": 2,
+  "labels": 1,
+  "order_counts": {
+    "any": 24,
+    "contains": 1,
+    "first": 0,
+    "fixed": 1
+  },
+  "other_groups": [
+    {
+      "contains": true,
+      "distinct": 4,
+      "fixed": false,
+      "pin": "BH03402",
+      "start": 1
+    }
+  ],
+  "pairs": [
+    {
+      "anchor": "208535515",
+      "at": 2,
+      "gloss": "هوية",
+      "label": "هاء",
+      "letter": "ه",
+      "positions": [
+        1
+      ]
+    },
+    {
+      "anchor": "208535517",
+      "at": 2,
+      "gloss": "قدير",
+      "label": "ياء",
+      "letter": "ي",
+      "positions": [
+        3
+      ]
+    },
+    {
+      "anchor": "208535519",
+      "at": 2,
+      "gloss": "كريم",
+      "label": "كاف",
+      "letter": "ك",
+      "positions": [
+        1
+      ]
+    },
+    {
+      "anchor": "189132713",
+      "at": 2,
+      "gloss": "فضل",
+      "label": "لام",
+      "letter": "ل",
+      "positions": [
+        3
+      ]
+    }
+  ],
+  "sha256": "ce7e45be5161e22dd09516e413744b8e632033f0d0b986a5af60d866e6589a07",
+  "values": [
+    26,
+    314,
+    270,
+    910
+  ],
+  "vocative": {
+    "missing": [
+      "هوية"
+    ],
+    "results": {
+      "any": {
+        "sizes": [
+          {
+            "26": 2,
+            "270": 2,
+            "314": 1,
+            "910": 1
+          },
+          {
+            "26": 2,
+            "270": 2,
+            "314": 1,
+            "910": 1
+          },
+          {
+            "26": 2,
+            "270": 2,
+            "314": 1,
+            "910": 1
+          },
+          {
+            "26": 2,
+            "270": 2,
+            "314": 1,
+            "910": 1
+          }
+        ],
+        "solutions": 96
+      },
+      "contains": {
+        "sizes": [
+          {
+            "26": 1,
+            "270": 0,
+            "314": 0,
+            "910": 0
+          },
+          {
+            "26": 1,
+            "270": 2,
+            "314": 1,
+            "910": 0
+          },
+          {
+            "26": 1,
+            "270": 1,
+            "314": 0,
+            "910": 0
+          },
+          {
+            "26": 0,
+            "270": 0,
+            "314": 0,
+            "910": 1
+          }
+        ],
+        "solutions": 1
+      },
+      "fixed": {
+        "sizes": [
+          {
+            "26": 1,
+            "270": 0,
+            "314": 0,
+            "910": 0
+          },
+          {
+            "26": 1,
+            "270": 1,
+            "314": 1,
+            "910": 0
+          },
+          {
+            "26": 1,
+            "270": 1,
+            "314": 0,
+            "910": 0
+          },
+          {
+            "26": 0,
+            "270": 0,
+            "314": 0,
+            "910": 1
+          }
+        ],
+        "solutions": 1
+      }
+    },
+    "vocab": 808
+  }
+}
