@@ -1216,5 +1216,151 @@
         "attribution": "BB00067 supplies the association. The rule using the previous initial was devised after observing the answer."
       }
     ]
+  },
+  {
+    "title": "Multiple constraints on names, numbers and initials",
+    "rows": [
+      {
+        "test": "Does Bahá’u’lláh explain the arithmetic of the nineteen temples?",
+        "method": "stated-numbers",
+        "assessment": "observed",
+        "evidence": "research/constraints/commentary/",
+        "outcome": "The last name falls eleven short of the multiple, corresponding to the eleven lines",
+        "observation": "BH00132 describes the original values and relates the nineteen stages to nineteen years. It mentions discrepancies in names without identifying the column-seven difference of twenty.",
+        "significance": "Textual and arithmetic comparison",
+        "statistic": "Nineteen times 108 gives 2,052. The name with its article gives 2,041. The word هو contributes eleven.",
+        "prior": "Explanation in a catalogued commentary",
+        "attribution": "Paragraphs 31, 35 and 37 are read from the PI transcription. A second witness to the closing paragraphs remains needed.",
+        "prior_source": "research/constraints/follow-up/",
+        "prior_link_text": "Procedure"
+      },
+      {
+        "test": "Can the numerical blocks of 669 and 152 be resolved by neighboring words?",
+        "method": "word-values",
+        "assessment": "observed",
+        "evidence": "research/constraints/README/",
+        "outcome": "61 of 79 agreements for 669, five of 274 for 152",
+        "observation": "Removing editorial explanations changed the available neighbors. The BH reference recovered the established phrase for 669 in 38 of 53 distinct contexts.",
+        "significance": "Recognition of published readings",
+        "statistic": "Reversing the blocks gave zero agreements. With the BB reference there were eleven agreements for 669 and 24 for 152.",
+        "prior": "Both numerical conventions are documented",
+        "attribution": "Masumian discusses the conventions. The first uncorrected run retained bracketed explanations and is preserved separately.",
+        "prior_source": "research/constraints/follow-up/",
+        "prior_link_text": "Procedure"
+      },
+      {
+        "test": "Do the digits and the neighboring words together predict bracketed readings?",
+        "method": "word-values",
+        "assessment": "observed",
+        "evidence": "research/constraints/README/",
+        "outcome": "1,064 agreements, six disagreements and 331 abstentions",
+        "observation": "Of the agreements, 1,049 give one of three common forms. Eight of 36 distinct numeral and reading pairs were recovered at least once.",
+        "significance": "Computer masking with a prediction digest saved before scoring",
+        "statistic": "Of 42 less exposed cases, eleven matched two distinct names, one was wrong and 30 gave no answer. No independence assumption.",
+        "prior": "Editorial answers already supplied in the source",
+        "attribution": "The procedure withheld the bracketed readings. Earlier searches had exposed examples and frequent numerical conventions.",
+        "prior_source": "research/constraints/follow-up/",
+        "prior_link_text": "Procedure"
+      },
+      {
+        "test": "Does allowing the sum of two words improve the total number of recoveries?",
+        "method": "word-values",
+        "assessment": "no-support",
+        "evidence": "research/constraints/README/",
+        "outcome": "Two new matches for 333 were offset by two lost matches",
+        "observation": "The number of agreements stayed at 1,064. Disagreements rose from six to eight. Choosing the most frequent editorial answer gave 1,107 agreements and 294 disagreements.",
+        "significance": "Exploratory sensitivity comparison",
+        "statistic": "A two-word sum added one distinct successfully recovered code and reading pair. Neighbors alone gave 138 unique agreements and 44 disagreements.",
+        "prior": "Rule prompted by two observed misses",
+        "attribution": "This comparison uses the same numerical cases and reference vocabulary as the masked test.",
+        "prior_source": "research/constraints/alternatives/",
+        "prior_link_text": "Procedure"
+      },
+      {
+        "test": "Can the full set of constraints propose a name for an unexpanded number?",
+        "method": "word-values",
+        "assessment": "no-support",
+        "evidence": "research/constraints/README/",
+        "outcome": "No proposals passed the full rule in 1,909 locations",
+        "observation": "The BH records had 73 unique local fits and BB had eight. Only twelve locations had an address marker.",
+        "significance": "Eligibility and candidate counts",
+        "statistic": "The test required a single stable spelling, a title and supporting use in a separate record. Numerals include dates and annotations.",
+        "prior": "New application to familiar catalogue records",
+        "attribution": "The failure applies to these filters and vocabulary. The number of genuine substitutions in the sample is unknown.",
+        "prior_source": "research/constraints/transfer-plan/",
+        "prior_link_text": "Procedure"
+      },
+      {
+        "test": "Do the same title and number predict a name in the Báb’s correspondence?",
+        "method": "name-forms",
+        "assessment": "inconclusive",
+        "evidence": "research/constraints/README/",
+        "outcome": "Three predictions, one qualified editorial corroboration and two unresolved",
+        "observation": "The family letter has 92. A note identifies Muḥammad but prints 91. We found no independent copy spelling out the predicted word in place.",
+        "significance": "Exploratory rule fixed before the longer passages were reviewed",
+        "statistic": "Only three of twelve marked locations matched the learned pairs. The title and value 92 alone permitted two words.",
+        "prior": "Prediction based on the previously scored expansions",
+        "attribution": "This follow-up dropped the right neighbor after seeing the first result. The note may use the same arithmetic.",
+        "prior_source": "research/constraints/return/",
+        "prior_link_text": "Procedure"
+      },
+      {
+        "test": "Can forms of address resolve a name written in shortened decimal values?",
+        "method": "letter-sums",
+        "assessment": "observed",
+        "evidence": "research/constraints/letters/",
+        "outcome": "Five spellings for 1454 reduce to Mahdí alone",
+        "observation": "The full spelling of the letter values, 104540, leaves one answer among 68,988 word types. A word following the exact preceding term was unavailable.",
+        "significance": "Reconstruction after seeing the expansion",
+        "statistic": "The broader address list contains 3,304 types. The 30 spellings following the exact preceding term exclude the right answer.",
+        "prior": "The expansion and Reference Library spelling were already known",
+        "attribution": "The shorter representation keeps the first digit of each letter value. The comparison asks what information that loses.",
+        "prior_source": "research/constraints/partials/",
+        "prior_link_text": "Procedure"
+      },
+      {
+        "test": "Do unexplained digits touching a word complete that word?",
+        "method": "letter-paths",
+        "assessment": "no-support",
+        "evidence": "research/constraints/letters/",
+        "outcome": "The only unique candidate depended on a footnote number",
+        "observation": "Of 95 cases, 91 had no match and three had several. The Reference Library edition identifies 45 in BH00115 as a note marker.",
+        "significance": "Source check after a fixed completion search",
+        "statistic": "No additional completion verified in 94 BH locations and one BB location.",
+        "prior": "Test motivated by known numerical endings",
+        "attribution": "The name examples with supplied endings are excluded from the unexpanded search.",
+        "prior_source": "research/constraints/partials/",
+        "prior_link_text": "Procedure"
+      },
+      {
+        "test": "Do initials of consecutive invocations spell an object named nearby?",
+        "method": "letter-paths",
+        "assessment": "no-support",
+        "evidence": "research/constraints/letters/",
+        "outcome": "No match in 79 eligible sequences",
+        "observation": "The Báb associates letters of stone and pen with divine names. Reversing the operation gave no local referent in 33 BB and 46 BH sequences.",
+        "significance": "Exploratory test on familiar material",
+        "statistic": "The rule compared each maximal run with up to ten words on either side. The motivating examples have different syntax.",
+        "prior": "Devotional use is given in the original texts",
+        "attribution": "Applying the operation in reverse to these repeated forms of address was a project hypothesis.",
+        "prior_source": "research/constraints/initials-plan/",
+        "prior_link_text": "Procedure"
+      },
+      {
+        "test": "Does the word for sickness formed by the fourth invocation recur in the closing petitions?",
+        "method": "letter-paths",
+        "assessment": "fixed-miss",
+        "evidence": "research/constraints/letters/",
+        "outcome": "No occurrence of سقم in the specified close",
+        "observation": "The three initials spell sickness. Five of 37 triples produce BB spellings in written order. Two alternative orders give six each.",
+        "significance": "Post hoc observation followed by a specified textual prediction",
+        "statistic": "Requiring initial qāf and the shared ending leaves 25 BB spellings. None occurs after standalone yā in that vocabulary.",
+        "prior": "Meaning noticed after inspecting the initials",
+        "attribution": "The procedure for checking the close was recorded before reviewing it for this question. The prayer was already familiar.",
+        "prior_source": "research/constraints/illness-plan/",
+        "prior_link_text": "Procedure",
+        "scope": "In the normalized PI text of BH00870 paragraphs 46 and 47 the contiguous string سقم occurred zero times, even inside longer words. The test did not accept synonyms."
+      }
+    ]
   }
 ]

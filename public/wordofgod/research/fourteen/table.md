@@ -1,5 +1,7 @@
 # A persistent difference of twenty in the Báb’s table
 
+**Subsequent source check.** [Bahá’u’lláh’s commentary on the Báb’s Seven Proofs](../constraints/commentary.md) explains a difference of **eleven in the final column**, relates the nineteen figures to nineteen years and acknowledges discrepancies in some names. It gives no specific explanation for the **twenty in column seven** examined here. The latter remains a textual question.
+
 Look at the seventh entry in each temple in the *Panj Sha’n*. The base value is **60**. Row 6 has **360**, exactly six times sixty. The next three rows have **440, 500, 560**. The step has returned to sixty, but the numbers are now twenty above the expected products. The last row gives **1,160**, still twenty above 19 × 60.
 
 The accompanying words let us check the numbers a second way. In row 7, مكشف gives 40 + 20 + 300 + 80 = 440. In row 19, نظير gives 50 + 900 + 10 + 200 = 1,160. **In eleven of the thirteen rows from 7 to 19, both the word and the numeral support the same difference of twenty.** The other two rows disagree internally.
@@ -40,7 +42,7 @@ The Báb’s [instructions](https://portlandiator.github.io/PI_browser/?id=BB000
 There are two checks on the construction.
 
 - **The name of the total.** متكبر is 662. Adding ال contributes 31, giving المتكبر = 693. The fourteen distinct Qur’ánic disconnected letters also give 693 under the same values. The Báb discusses the article and counting the letters without repetitions in [¶1421](https://portlandiator.github.io/PI_browser/?id=BB00005&paragraph=1421&lang=original) and [¶1530](https://portlandiator.github.io/PI_browser/?id=BB00005&paragraph=1530&lang=original).
-- **The final cell.** The nineteenth multiple of 108 is 2,052. The last expression هو المستغيث gives exactly 11 + 2,041. This illustrates how a short word changes the result. The initial ceiling applies to constructing the digit rows. It need not truncate the later multiples. [Final temple](https://portlandiator.github.io/PI_browser/?id=BB00005&paragraph=1527&lang=original)
+- **The final cell.** The nineteenth multiple of 108 is 2,052. The last expression هو المستغيث gives exactly 11 + 2,041. [Bahá’u’lláh discusses the eleven-unit shortfall](../constraints/commentary.md) when counting the name المستغيث itself. The initial ceiling applies to constructing the digit rows. It need not truncate the later multiples. [Final temple](https://portlandiator.github.io/PI_browser/?id=BB00005&paragraph=1527&lang=original)
 
 The digital editions differ. For example [PI ¶1428](https://portlandiator.github.io/PI_browser/?id=BB00005&paragraph=1428&lang=original) repeats 1,001, while the Ocean of Lights alif line ends in ٢٣. In the nineteen-temple grid Ocean of Lights has 33 in the third cell of row one. The scan and PI have 32 there. The original project’s [baseline](../abjad-weights/letter-table.md) used the printed Ocean of Lights row unchanged. Its multiples match 118 of 209 cells. Multiplying the reconstructed base, which changes only 33 to 32, matches **133 of 209**. The original data remain unchanged.
 

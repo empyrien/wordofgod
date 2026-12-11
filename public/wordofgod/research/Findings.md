@@ -1,5 +1,7 @@
 # Research results on the Báb’s and Bahá’u’lláh’s Writings
 
+[Bahá’u’lláh’s own commentary](constraints/commentary.md) connects the difference of eleven in the final name of the Báb’s table to its eleven lines and the nineteen stages to nineteen years. The separate difference of twenty remains unresolved. In a [masked test of actual numerical substitutions](constraints/README.md) the number and surrounding words recovered eight distinct number and reading pairs. Three predictions in the Báb’s texts yielded one qualified editorial corroboration. The [initials of three names](constraints/letters.md) in the Long Healing Prayer spell سقم, sickness. A predicted repetition in the closing prayer failed.
+
 The Báb’s [fourteen stages of alif](fourteen/README.md) give a joint explanation for 31 strokes and 17 points. A prayer takes up the same count of fourteen in its wording. The [scanned tables](fourteen/table.md) preserve a recurring difference of twenty. In Bahá’u’lláh’s Long Healing Prayer, [an initial and a rhyme](fourteen/transfer.md) uniquely identify one name in retrospect. That rule recovered no further name in the other lines tested.
 
 The [groups-of-ten study](groups-of-ten/README.md) traces a decimal example to Bahá’u’lláh’s original commentary. Applying the Báb’s pairings to its four named letters gives equal products by elementary arithmetic. The literal prose tests recovered no verified sentence.

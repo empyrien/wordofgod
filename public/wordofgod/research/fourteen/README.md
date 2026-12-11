@@ -1,5 +1,7 @@
 # Fourteen stages of alif
 
+**Later comparison.** [Bahá’u’lláh’s explanation](../constraints/commentary.md) specifies the numerical limit for the eleven lines and gives the meaning of the nineteen stages. The [follow-up on actual numeral substitutions](../constraints/README.md) tests how much additional context contributes.
+
 **The Báb gives two counts that the same construction explains.** Start with the four decimal places 1, 10, 100 and 1,000. Write every sum in which each place appears once or is absent. Leave out the empty sum. There are fifteen numbers, with 32 ones between them. The Báb says to exclude the first in His account of fourteen stages. Remove the single 1. The other numbers contain **31 ones and 17 zeros**. The Báb gives both counts in a reply about those stages.
 
 [See the original number line on p. 409](https://bayanic.com/lib/scan/sacred/Point/PanjModes/panj412.jpg) · [The exclusion](https://portlandiator.github.io/PI_browser/?id=BB00016&paragraph=13&lang=original) · [The 17 points](https://portlandiator.github.io/PI_browser/?id=BB00067&paragraph=20&lang=original) · [The 31 alifs](https://portlandiator.github.io/PI_browser/?id=BB00067&paragraph=28&lang=original)

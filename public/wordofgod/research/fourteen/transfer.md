@@ -1,5 +1,7 @@
 # Can a number and a rhyme recover a missing name?
 
+**Follow-up.** [Number and neighboring words](../constraints/README.md) uses actual written numerals in place of a value supplied by the experiment. [The initials of three invocations](../constraints/letters.md) give a separate test of how much the shared ending can determine.
+
 Cover one name in invocation 20 of Bahá’u’lláh’s [Long Healing Prayer](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/583990308/1). Keep the outer names in their original order.
 
 | First | Middle | Third |

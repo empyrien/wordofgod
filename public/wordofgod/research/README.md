@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+[Recovering a name from an actual numeral and its neighbors](constraints/README.md) · [The Báb’s stone and pen examples](constraints/letters.md) · [How Bahá’u’lláh explains the nineteen temples](constraints/commentary.md)
+
 [Fourteen stages of alif](fourteen/README.md) · [A difference of twenty in the scanned table](fourteen/table.md) · [Recovering a word by number and rhyme](fourteen/transfer.md)
 
 [Groups of ten and the four decimal letters](groups-of-ten/README.md) · [Opening predictions](groups-of-ten/protocol.md) · [Source-anchored follow-up](groups-of-ten/follow-up.md)

@@ -20,6 +20,9 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "constraints/README.md": "See how abjad and the words beside a written numeral recover names in masked Arabic and Persian passages.",
+    "constraints/letters.md": "Test the Báb’s examples of stone and pen against the initials in the Long Healing Prayer.",
+    "constraints/commentary.md": "Read Bahá’u’lláh’s explanation of eleven lines, nineteen figures and the final name in the Báb’s table.",
     "fourteen/README.md": "Read the Báb’s fourteen stages of alif through the numbers, the dots and the structure of a prayer.",
     "fourteen/table.md": "Check the Báb’s nineteen temples against the scanned grid and compare 209 numerals, names and products.",
     "fourteen/transfer.md": "Test whether the Báb’s numbers and a shared ending can identify a missing word in Bahá’u’lláh’s Long Healing Prayer.",
@@ -37,6 +40,17 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+constraints/README.md constraints/alternatives.json constraints/alternatives.md
+constraints/alternatives.py constraints/check.py constraints/clean.json
+constraints/commentary.md constraints/context.py constraints/follow-up.md
+constraints/gloss.py constraints/illness-plan.md constraints/illness.json
+constraints/illness.py constraints/initials-plan.md constraints/initials.json
+constraints/initials.py constraints/letters.md constraints/partials.json
+constraints/partials.md constraints/partials.py constraints/prediction.sha256
+constraints/predictions.json constraints/protocol.md constraints/raw.json
+constraints/return.json constraints/return.md constraints/return_test.py
+constraints/score.json constraints/transfer-plan.md constraints/transfer.json
+constraints/transfer.py
 fourteen/README.md fourteen/address-results.json fourteen/addresses.py fourteen/counts.json
 fourteen/counts.py fourteen/diagram.py fourteen/initial.json fourteen/initial.py
 fourteen/lists-plan.md fourteen/lists.json fourteen/lists.py fourteen/nearby.json
@@ -101,6 +115,16 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "constraints/raw.json": ("All original three-digit contexts before removing editorial explanations", "constraints/protocol.md"),
+    "constraints/clean.json": ("Three-digit contexts with supplied explanations removed and both reference vocabularies", "constraints/follow-up.md"),
+    "constraints/predictions.json": ("Masked predictions for 1,401 numerical groups with supporting passages", "constraints/follow-up.md"),
+    "constraints/score.json": ("Answers and outcomes for four numerical restoration rules", "constraints/README.md"),
+    "constraints/alternatives.json": ("Context alone, two-word sums and the constant answer compared", "constraints/alternatives.md"),
+    "constraints/partials.json": ("Short and full letter codes, 34 spellings and 95 unexplained suffixes", "constraints/letters.md"),
+    "constraints/transfer.json": ("All 1,909 unexpanded number groups and their candidate counts", "constraints/transfer-plan.md"),
+    "constraints/return.json": ("Twelve address contexts in the transfer by title and code", "constraints/return.md"),
+    "constraints/initials.json": ("Initials of 79 sequences of invocations and the names associated with pen", "constraints/initials-plan.md"),
+    "constraints/illness.json": ("Six orders of prayer initials, closing words and possible middle names", "constraints/illness-plan.md"),
     "fourteen/counts.json": ("Fourteen stages, single omissions, names, table sums and word frequencies", "fourteen/README.md"),
     "fourteen/lists.json": ("Prayer lists and matching paragraphs across BB and BH originals", "fourteen/lists-plan.md"),
     "fourteen/table.json": ("All 209 temple entries compared with reconstructed products and name values", "fourteen/table.md"),

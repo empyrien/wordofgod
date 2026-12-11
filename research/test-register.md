@@ -583,3 +583,65 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **One retrospective recovery and no further matches.** Qāf and the ending of Qayyúm and ʿAllúm identify Daymúm in the BB vocabulary. The Báb explicitly connects Daymúm with qāf.
 - **Statistical significance** · Exploratory after both samples were seen. Only the discovery line has the numerical equality among 37 prayer lines and 14 other triples. The inputs are overlapping and selected.
 - **Previously known?** The names occur in earlier devotional material. BB00067 supplies the association. The rule using the previous initial was devised after observing the answer.
+
+## Multiple constraints on names, numbers and initials
+
+### [Does Bahá’u’lláh explain the arithmetic of the nineteen temples?](constraints/commentary.md)
+
+- **The last name falls eleven short of the multiple, corresponding to the eleven lines.** BH00132 describes the original values and relates the nineteen stages to nineteen years. It mentions discrepancies in names without identifying the column-seven difference of twenty.
+- **Statistical significance** · Textual and arithmetic comparison. Nineteen times 108 gives 2,052. The name with its article gives 2,041. The word هو contributes eleven.
+- **Previously known?** Explanation in a catalogued commentary. Paragraphs 31, 35 and 37 are read from the PI transcription. A second witness to the closing paragraphs remains needed. [Procedure](constraints/follow-up.md)
+
+### [Can the numerical blocks of 669 and 152 be resolved by neighboring words?](constraints/README.md)
+
+- **61 of 79 agreements for 669, five of 274 for 152.** Removing editorial explanations changed the available neighbors. The BH reference recovered the established phrase for 669 in 38 of 53 distinct contexts.
+- **Statistical significance** · Recognition of published readings. Reversing the blocks gave zero agreements. With the BB reference there were eleven agreements for 669 and 24 for 152.
+- **Previously known?** Both numerical conventions are documented. Masumian discusses the conventions. The first uncorrected run retained bracketed explanations and is preserved separately. [Procedure](constraints/follow-up.md)
+
+### [Do the digits and the neighboring words together predict bracketed readings?](constraints/README.md)
+
+- **1,064 agreements, six disagreements and 331 abstentions.** Of the agreements, 1,049 give one of three common forms. Eight of 36 distinct numeral and reading pairs were recovered at least once.
+- **Statistical significance** · Computer masking with a prediction digest saved before scoring. Of 42 less exposed cases, eleven matched two distinct names, one was wrong and 30 gave no answer. No independence assumption.
+- **Previously known?** Editorial answers already supplied in the source. The procedure withheld the bracketed readings. Earlier searches had exposed examples and frequent numerical conventions. [Procedure](constraints/follow-up.md)
+
+### [Does allowing the sum of two words improve the total number of recoveries?](constraints/README.md)
+
+- **Two new matches for 333 were offset by two lost matches.** The number of agreements stayed at 1,064. Disagreements rose from six to eight. Choosing the most frequent editorial answer gave 1,107 agreements and 294 disagreements.
+- **Statistical significance** · Exploratory sensitivity comparison. A two-word sum added one distinct successfully recovered code and reading pair. Neighbors alone gave 138 unique agreements and 44 disagreements.
+- **Previously known?** Rule prompted by two observed misses. This comparison uses the same numerical cases and reference vocabulary as the masked test. [Procedure](constraints/alternatives.md)
+
+### [Can the full set of constraints propose a name for an unexpanded number?](constraints/README.md)
+
+- **No proposals passed the full rule in 1,909 locations.** The BH records had 73 unique local fits and BB had eight. Only twelve locations had an address marker.
+- **Statistical significance** · Eligibility and candidate counts. The test required a single stable spelling, a title and supporting use in a separate record. Numerals include dates and annotations.
+- **Previously known?** New application to familiar catalogue records. The failure applies to these filters and vocabulary. The number of genuine substitutions in the sample is unknown. [Procedure](constraints/transfer-plan.md)
+
+### [Do the same title and number predict a name in the Báb’s correspondence?](constraints/README.md)
+
+- **Three predictions, one qualified editorial corroboration and two unresolved.** The family letter has 92. A note identifies Muḥammad but prints 91. We found no independent copy spelling out the predicted word in place.
+- **Statistical significance** · Exploratory rule fixed before the longer passages were reviewed. Only three of twelve marked locations matched the learned pairs. The title and value 92 alone permitted two words.
+- **Previously known?** Prediction based on the previously scored expansions. This follow-up dropped the right neighbor after seeing the first result. The note may use the same arithmetic. [Procedure](constraints/return.md)
+
+### [Can forms of address resolve a name written in shortened decimal values?](constraints/letters.md)
+
+- **Five spellings for 1454 reduce to Mahdí alone.** The full spelling of the letter values, 104540, leaves one answer among 68,988 word types. A word following the exact preceding term was unavailable.
+- **Statistical significance** · Reconstruction after seeing the expansion. The broader address list contains 3,304 types. The 30 spellings following the exact preceding term exclude the right answer.
+- **Previously known?** The expansion and Reference Library spelling were already known. The shorter representation keeps the first digit of each letter value. The comparison asks what information that loses. [Procedure](constraints/partials.md)
+
+### [Do unexplained digits touching a word complete that word?](constraints/letters.md)
+
+- **The only unique candidate depended on a footnote number.** Of 95 cases, 91 had no match and three had several. The Reference Library edition identifies 45 in BH00115 as a note marker.
+- **Statistical significance** · Source check after a fixed completion search. No additional completion verified in 94 BH locations and one BB location.
+- **Previously known?** Test motivated by known numerical endings. The name examples with supplied endings are excluded from the unexpanded search. [Procedure](constraints/partials.md)
+
+### [Do initials of consecutive invocations spell an object named nearby?](constraints/letters.md)
+
+- **No match in 79 eligible sequences.** The Báb associates letters of stone and pen with divine names. Reversing the operation gave no local referent in 33 BB and 46 BH sequences.
+- **Statistical significance** · Exploratory test on familiar material. The rule compared each maximal run with up to ten words on either side. The motivating examples have different syntax.
+- **Previously known?** Devotional use is given in the original texts. Applying the operation in reverse to these repeated forms of address was a project hypothesis. [Procedure](constraints/initials-plan.md)
+
+### [Does the word for sickness formed by the fourth invocation recur in the closing petitions?](constraints/letters.md)
+
+- **No occurrence of سقم in the specified close.** The three initials spell sickness. Five of 37 triples produce BB spellings in written order. Two alternative orders give six each.
+- **Statistical significance** · Post hoc observation followed by a specified textual prediction. Requiring initial qāf and the shared ending leaves 25 BB spellings. None occurs after standalone yā in that vocabulary.
+- **Previously known?** Meaning noticed after inspecting the initials. The procedure for checking the close was recorded before reviewing it for this question. The prayer was already familiar. [Procedure](constraints/illness-plan.md)

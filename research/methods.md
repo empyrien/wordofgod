@@ -1,20 +1,20 @@
 # Which methods have been tested?
 
-The register covers 93 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 103 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Numerical word positions and shared openings | 1 | 3 | 1 | 0 | 0 | 0 |
-| Recovering words and word order from abjad values | 1 | 4 | 1 | 0 | 0 | 2 |
-| Letter skips, paragraph endings and repeating keys | 0 | 5 | 0 | 0 | 0 | 2 |
+| Recovering words and word order from abjad values | 1 | 6 | 1 | 0 | 0 | 4 |
+| Letter skips, paragraph endings and repeating keys | 1 | 7 | 0 | 0 | 0 | 2 |
 | Square grids imposed on prose | 0 | 1 | 0 | 0 | 0 | 0 |
 | Manuscript diagrams, marks and spacing | 0 | 0 | 3 | 2 | 0 | 2 |
-| Abjad totals, divisibility and periodicity | 0 | 5 | 1 | 2 | 0 | 3 |
-| Name forms, letter changes and order | 2 | 0 | 1 | 3 | 0 | 6 |
+| Abjad totals, divisibility and periodicity | 0 | 5 | 1 | 2 | 0 | 4 |
+| Name forms, letter changes and order | 2 | 0 | 2 | 3 | 0 | 6 |
 | Calendar order and groups of nineteen | 0 | 2 | 1 | 0 | 0 | 0 |
 | Quotation, vocabulary and passage retrieval | 2 | 1 | 1 | 0 | 0 | 9 |
 | Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 2 |
-| Author-stated numbers, names and units | 0 | 0 | 2 | 1 | 0 | 6 |
+| Author-stated numbers, names and units | 0 | 0 | 2 | 1 | 0 | 7 |
 | Abjad tables as model weights | 0 | 1 | 0 | 0 | 0 | 1 |
 | Transfer of original features into English | 1 | 3 | 0 | 0 | 1 | 1 |
 | Dots, roots, doubled letters and changes of alphabet | 0 | 0 | 0 | 0 | 4 | 0 |
@@ -58,15 +58,25 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Can the first name’s initial predict the middle value when coupled with a shared ending?](fourteen/transfer.md) One retrospective recovery and no further matches. Qāf and the ending of Qayyúm and ʿAllúm identify Daymúm in the BB vocabulary. The Báb explicitly connects Daymúm with qāf. Exploratory after both samples were seen. Only the discovery line has the numerical equality among 37 prayer lines and 14 other triples. The inputs are overlapping and selected.
 
+- **No reliable support.** [Does allowing the sum of two words improve the total number of recoveries?](constraints/README.md) Two new matches for 333 were offset by two lost matches. The number of agreements stayed at 1,064. Disagreements rose from six to eight. Choosing the most frequent editorial answer gave 1,107 agreements and 294 disagreements. Exploratory sensitivity comparison. A two-word sum added one distinct successfully recovered code and reading pair. Neighbors alone gave 138 unique agreements and 44 disagreements.
+
+- **No reliable support.** [Can the full set of constraints propose a name for an unexpanded number?](constraints/README.md) No proposals passed the full rule in 1,909 locations. The BH records had 73 unique local fits and BB had eight. Only twelve locations had an address marker. Eligibility and candidate counts. The test required a single stable spelling, a title and supporting use in a separate record. Numerals include dates and annotations.
+
 - **Inconclusive.** [If words can be drawn from anywhere in the text, how much does knowing the first one help?](word-bags/README.md) Thousands of possible sequences remain. Across 19 four-value bags, the median count in INBA 49 fell from 200,640 ordered sequences to 4,704 with the correct first word.
 
 - **Observed.** [Can four unknown words and their order be recovered from scrambled abjad values?](word-bags/README.md) 15 of 19 passages recovered blind from the complete volume. With the source pages withheld the decoder recovered two. An independently scored scenario supplied the true first word and resolved all 19 in the complete volume.
 
 - **Observed.** [Can a supplied numerical value and a common ending identify a missing name in the Long Healing Prayer?](fourteen/transfer.md) Seven correct unique names and one spelling mismatch in 37 lines. With either constraint alone no unique correct answer was recovered. The two constraints together left 25 ambiguities and four empty sets.
 
+- **Observed.** [Can the numerical blocks of 669 and 152 be resolved by neighboring words?](constraints/README.md) 61 of 79 agreements for 669, five of 274 for 152. Removing editorial explanations changed the available neighbors. The BH reference recovered the established phrase for 669 in 38 of 53 distinct contexts.
+
+- **Observed.** [Do the digits and the neighboring words together predict bracketed readings?](constraints/README.md) 1,064 agreements, six disagreements and 331 abstentions. Of the agreements, 1,049 give one of three common forms. Eight of 36 distinct numeral and reading pairs were recovered at least once.
+
 ## Letter skips, paragraph endings and repeating keys
 
 **When to revisit.** Fix the key, alphabet, direction, offsets and target text before opening a fresh sample. Include all tried keys and compare the entire output with ordinary Arabic or Persian.
+
+- **Exact prediction missed.** [Does the word for sickness formed by the fourth invocation recur in the closing petitions?](constraints/letters.md) No occurrence of سقم in the specified close. In the normalized PI text of BH00870 paragraphs 46 and 47 the contiguous string سقم occurred zero times, even inside longer words. The test did not accept synonyms.
 
 - **No reliable support.** [Does the Báb’s Qayyúm key unlock the Arabic Hidden Words?](plaintext/README.md) No sentence recovered. We decoded all 71 final letters using the Báb’s four-letter title word as a repeating key. The result scored below all 39 ordinary Arabic prose samples. No after three tests. Raw p = .0436 for the keyed reading. Holm-adjusted p = .1308.
 
@@ -77,6 +87,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **No reliable support.** [Does the first of each ten favor readable letter sequences or the four traditional elemental classes?](groups-of-ten/README.md) Neither prediction passed in any of the three openings. This comparison covers the first 1,600 normalized PI letters in BH00020, BH00386 and BH00113, counting across paragraphs and keeping the introductions. Different editions or units are outside its scope. Six prespecified one-sided comparisons. Smallest unadjusted reference tail .2172. All six Holm-adjusted tails were 1.000.
 
 - **No reliable support.** [Does the same ten-letter rule work at the four-elements paragraph in the commentary?](groups-of-ten/README.md) The interior passage also gave an ordinary result. BH00020 ¶73 gives a start anchored by subject matter. A total of 42 out of 160 positions matched the proposed classes. Two descriptive follow-up comparisons. Reference tails .2066 for language and .4361 for elements.
+
+- **No reliable support.** [Do unexplained digits touching a word complete that word?](constraints/letters.md) The only unique candidate depended on a footnote number. Of 95 cases, 91 had no match and three had several. The Reference Library edition identifies 45 in BH00115 as a note marker. Source check after a fixed completion search. No additional completion verified in 94 BH locations and one BB location.
+
+- **No reliable support.** [Do initials of consecutive invocations spell an object named nearby?](constraints/letters.md) No match in 79 eligible sequences. The Báb associates letters of stone and pen with divine names. Reversing the operation gave no local referent in 33 BB and 46 BH sequences. Exploratory test on familiar material. The rule compared each maximal run with up to ten words on either side. The motivating examples have different syntax.
 
 - **Observed.** [Final alif in the commentary on Joseph](bab/README.md) Frequent ending. 112 of 117 selected Arabic paragraphs end in alif. The mean paragraph rate among all words was 18.1%.
 
@@ -132,6 +146,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [Are the differences in the nineteen temples isolated to numerals?](fourteen/table.md) The seventh column has a sustained difference of twenty. From row 7 to 19 the number fits 60 times the row plus 20 in twelve cases. The word fits in twelve. Both fit in eleven.
 
+- **Observed.** [Can forms of address resolve a name written in shortened decimal values?](constraints/letters.md) Five spellings for 1454 reduce to Mahdí alone. The full spelling of the letter values, 104540, leaves one answer among 68,988 word types. A word following the exact preceding term was unavailable.
+
 ## Name forms, letter changes and order
 
 **When to revisit.** Give a source-based transformation and a fresh eligible passage. Specify which written forms must be present and which positions they must occupy.
@@ -141,6 +157,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Exact prediction missed.** [Does the literal Book of Names triple appear in the expanded BH corpus?](partial-inventory/comparisons.md) Zero consecutive triples in all six orders. The same three written forms, including final alif, never occur consecutively within a paragraph in the 11,659 nonempty five-digit BH records at PI Browser revision c6ce6b9. Only BH00004 had all three forms anywhere in the record for any root.
 
 - **Inconclusive.** [Does the Báb explicitly say to replace yāʾ with alif?](ya-source/README.md) No verified instruction in the sources searched. A digital transcription of Qayyúmu’l-Asmáʾ chapter 48 reads yāʾ at a critical point. Two different manuscript images have bāʾ. The passage describes earlier knowledge of the Book.
+
+- **Inconclusive.** [Do the same title and number predict a name in the Báb’s correspondence?](constraints/README.md) Three predictions, one qualified editorial corroboration and two unresolved. The family letter has 92. A note identifies Muḥammad but prints 91. We found no independent copy spelling out the predicted word in place.
 
 - **Could not test.** [Can the prayer’s specific threefold letter change be tried in other Additional Tablets?](sequence-echo/README.md) No eligible comparison outside the prayer. The prayer supplied 22 consecutive groups of three four-letter names under the repeated address rule. None of the other 874 entries supplied one such group.
 
@@ -235,6 +253,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Ḥín in the Báb’s epistle to Muḥammad Sháh](bab/README.md) Exact numerical match. The written letters حين give 8 + 10 + 50 = 68. The edition links the word to 1268 AH.
 
 - **Observed.** [Do the same fifteen forms account for 32 alifs and for 31 alifs with 17 points?](fourteen/README.md) Omitting 1 is the only single deletion meeting both counts. Use ordinary decimal spellings of all nonempty sums of 1, 10, 100 and 1,000, with each place used once at most. Count 1 as a stroke and 0 as a dot.
+
+- **Observed.** [Does Bahá’u’lláh explain the arithmetic of the nineteen temples?](constraints/commentary.md) The last name falls eleven short of the multiple, corresponding to the eleven lines. BH00132 describes the original values and relates the nineteen stages to nineteen years. It mentions discrepancies in names without identifying the column-seven difference of twenty.
 
 ## Abjad tables as model weights
 
