@@ -10,6 +10,8 @@ In [BB00421, paragraph 1](https://portlandiator.github.io/PI_browser/?id=BB00421
 
 The first unresolved question is what constitutes a group of ten. A series of letters in a table and a running passage would give different inputs. Look for a worked example that fixes the units, starting point and expected output independently. The wording alone does not identify a passage of Bahá’u’lláh to read by counting every tenth character. [The Báb’s letter tables](../abjad-weights/letter-table.md) · [The project’s elixir study](../elixir.md)
 
+The [groups-of-ten study](../groups-of-ten/README.md) now compares this letter with a worked example in Bahá’u’lláh’s commentary and tests the first of each ten letters in three original-language works.
+
 ## A reading list for the current experiments
 
 | Question | Primary reading in PI Browser | Companion source |

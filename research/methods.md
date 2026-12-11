@@ -1,18 +1,18 @@
 # Which methods have been tested?
 
-The register covers 78 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 82 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Numerical word positions and shared openings | 1 | 1 | 1 | 0 | 0 | 0 |
 | Recovering words and word order from abjad values | 1 | 2 | 1 | 0 | 0 | 1 |
-| Letter skips, paragraph endings and repeating keys | 0 | 3 | 0 | 0 | 0 | 2 |
+| Letter skips, paragraph endings and repeating keys | 0 | 5 | 0 | 0 | 0 | 2 |
 | Square grids imposed on prose | 0 | 1 | 0 | 0 | 0 | 0 |
 | Manuscript diagrams, marks and spacing | 0 | 0 | 3 | 2 | 0 | 2 |
-| Abjad totals, divisibility and periodicity | 0 | 5 | 1 | 2 | 0 | 0 |
+| Abjad totals, divisibility and periodicity | 0 | 5 | 1 | 2 | 0 | 1 |
 | Name forms, letter changes and order | 2 | 0 | 1 | 3 | 0 | 5 |
 | Calendar order and groups of nineteen | 0 | 2 | 1 | 0 | 0 | 0 |
-| Quotation, vocabulary and passage retrieval | 2 | 1 | 1 | 0 | 0 | 8 |
+| Quotation, vocabulary and passage retrieval | 2 | 1 | 1 | 0 | 0 | 9 |
 | Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 2 |
 | Author-stated numbers, names and units | 0 | 0 | 1 | 0 | 0 | 5 |
 | Abjad tables as model weights | 0 | 1 | 0 | 0 | 0 | 1 |
@@ -64,6 +64,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Five names at equal letter skips](audit/audit.md) No excess detected. Three corpora, both directions and steps of 2–100, compared with shuffled whole words. No. Smallest adjusted p = .960.
 
+- **No reliable support.** [Does the first of each ten favor readable letter sequences or the four traditional elemental classes?](groups-of-ten/README.md) Neither prediction passed in any of the three openings. This comparison covers the first 1,600 normalized PI letters in BH00020, BH00386 and BH00113, counting across paragraphs and keeping the introductions. Different editions or units are outside its scope. Six prespecified one-sided comparisons. Smallest unadjusted reference tail .2172. All six Holm-adjusted tails were 1.000.
+
+- **No reliable support.** [Does the same ten-letter rule work at the four-elements paragraph in the commentary?](groups-of-ten/README.md) The interior passage also gave an ordinary result. BH00020 ¶73 gives a start anchored by subject matter. A total of 42 out of 160 positions matched the proposed classes. Two descriptive follow-up comparisons. Reference tails .2066 for language and .4361 for elements.
+
 - **Observed.** [Final alif in the commentary on Joseph](bab/README.md) Frequent ending. 112 of 117 selected Arabic paragraphs end in alif. The mean paragraph rate among all words was 18.1%.
 
 - **Observed.** [Does the Báb give instructions involving the first letter of a group of ten?](partial-inventory/README.md) The inventory and manuscript identify an instruction in BB00421. The normalized phrase راس كل عشرة occurs in BB00421 ¶1. The scan places part of the associated list in the margin. The intended input for a cross-author application remains unspecified.
@@ -111,6 +115,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Could not test.** [Can the detached-opening abjad rule transfer to the Kitāb al-Rūḥ?](abjad-transfer/eligibility.md) Unscored at eligibility. The source review verified zero fresh chapters with a comparable detached opening. The scorer received neither an edition file nor an opening transcription packet.
 
 - **Could not test.** [Does PI record BB00009 provide testable chapter openings for the 171 comparison?](partial-inventory/comparisons.md) Forty candidate locations require collation. The 620 paragraphs include 309 standalone opening formulas. In 40 instances the next token begins with الم and continues. The positions have now been seen.
+
+- **Observed.** [What happens when the Báb’s pairings are applied to the four decimal levels in BH00020 ¶46?](groups-of-ten/README.md) Both products equal 1,000 for the four named letters. The values of alif, yāʾ, qāf and ghayn are 1, 10, 100 and 1,000. Their Eastern elemental classes follow fire, air, water and earth.
 
 ## Name forms, letter changes and order
 
@@ -175,6 +181,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Does the switch into Arabic mark a quotation?](switches/README.md) Two quotations confirmed in Persian 51. Both Arabic excerpts match Qur’án 35:15. The nine-word Arabic ending of Persian 77 has no full match in the Qur’án or the Báb’s Qayyúmu’l-Asmáʾ witness.
 
 - **Observed.** [Where do the closest pairs in the Kitáb-i-Badíʿ come from?](partial-inventory/comparisons.md) A quotation of the Báb includes the two adjacent pairs. BH00004 ¶127 introduces the Báb’s address to the mirrors. Its next paragraph aligns with BB00365 ¶¶1–3.
+
+- **Observed.** [Do other original paragraphs repeat the Báb’s four instructions about tens?](groups-of-ten/README.md) Two Báb paragraphs matched the specified Arabic wording. BB00421 ¶1 has all four cues. BB00175 ¶15 has a related expression about the head of each ten. No BH paragraph matched any cue.
 
 ## Initials and personal identifications
 

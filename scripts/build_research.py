@@ -20,6 +20,7 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "groups-of-ten/README.md": "Compare the Báb’s groups of ten with Bahá’u’lláh’s four decimal letters and test a literal reading in Arabic and Persian.",
     "partial-inventory/README.md": "Find the Báb’s instructions about letters and follow Arabic and Persian passages in the Partial Inventory browser.",
     "partial-inventory/comparisons.md": "Compare three-word sequences and prayer invocations across the original texts, including a quotation of the Báb in the Kitáb-i-Badíʿ.",
     "Findings.md": "Results from independent research on letter patterns, numerical values, and manuscripts in the Writings of the Báb and Bahá’u’lláh.",
@@ -33,6 +34,8 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+groups-of-ten/README.md groups-of-ten/protocol.md groups-of-ten/follow-up.md groups-of-ten/test.py
+groups-of-ten/follow.py groups-of-ten/decades.py groups-of-ten/results.json groups-of-ten/follow-results.json groups-of-ten/decades.json
 partial-inventory/README.md partial-inventory/comparisons.md partial-inventory/inventory.py
 partial-inventory/compare.py partial-inventory/snapshot.json partial-inventory/results.json partial-inventory/coverage.csv
 methods.md method-families.json manuscript-screening.md
@@ -88,6 +91,9 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "groups-of-ten/results.json": ("First of each ten across three openings, including letter positions, products and controls", "groups-of-ten/protocol.md"),
+    "groups-of-ten/follow-results.json": ("Four-elements passage and catalogue-wide phrase locations", "groups-of-ten/follow-up.md"),
+    "groups-of-ten/decades.json": ("Eastern abjad decade heads and matches for their names in the originals", "groups-of-ten/README.md"),
     "partial-inventory/snapshot.json": ("PI Browser revision and checksums of 17 original-text and metadata archives", "partial-inventory/README.md"),
     "partial-inventory/coverage.csv": ("Original file hashes, paragraph counts and PI Browser reading links by catalogue ID", "partial-inventory/comparisons.md"),
     "partial-inventory/results.json": ("Book of Names and prayer comparisons, quotation alignment and opening candidates", "partial-inventory/comparisons.md"),

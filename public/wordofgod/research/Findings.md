@@ -1,5 +1,7 @@
 # Research results on the Báb’s and Bahá’u’lláh’s Writings
 
+The [groups-of-ten study](groups-of-ten/README.md) traces a decimal example to Bahá’u’lláh’s original commentary. Applying the Báb’s pairings to its four named letters gives equal products by elementary arithmetic. The literal prose tests recovered no verified sentence.
+
 The [Partial Inventory comparison](partial-inventory/comparisons.md) extends two literal searches to 11,659 nonempty BH records. The closest three-word parallels in the *Kitáb-i-Badíʿ* are inside a quotation from the Báb. The [source guide](partial-inventory/README.md) examines an instruction about groups of ten in the Báb’s letter on gematria and alchemy.
 
 Word of God investigates patterns in the original Arabic and Persian Writings of the Báb and Bahá’u’lláh. The research has yet to establish a cipher or decode a message. This report brings together textual observations, experimental comparisons, and source checks from an independent project with no Bahá’í institutional affiliation. [Experiment register](https://github.com/empyrien/wordofgod/blob/main/research/test-register.md) · [Reproduction instructions](Reproduce.md)

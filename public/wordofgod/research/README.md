@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+[Groups of ten and the four decimal letters](groups-of-ten/README.md) · [Opening predictions](groups-of-ten/protocol.md) · [Source-anchored follow-up](groups-of-ten/follow-up.md)
+
 The [Partial Inventory reading guide](partial-inventory/README.md) links original passages to manuscripts. See the [expanded comparison](partial-inventory/comparisons.md) for word order, the Long Healing Prayer, a quotation and chapter-opening candidates.
 
 The [method ledger](methods.md) groups tested rules, records the evidence for each outcome and gives conditions for revisiting an approach.

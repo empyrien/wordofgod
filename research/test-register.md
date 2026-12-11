@@ -489,3 +489,29 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **Forty candidate locations require collation.** The 620 paragraphs include 309 standalone opening formulas. In 40 instances the next token begins with الم and continues. The positions have now been seen.
 - **Statistical significance** · Eligibility screen only. No verified set of fresh chapter boundaries. The divisibility statistic and p-value remain unscored.
 - **Previously known?** Follow-up to the December 6 eligibility check. The pinned transcription now permits source review. Chapter boundaries, independence and prior exposure still need verification. [Original decision](abjad-transfer/eligibility.md)
+
+## Groups of ten and decimal letters
+
+### [Does the first of each ten favor readable letter sequences or the four traditional elemental classes?](groups-of-ten/README.md)
+
+- **Neither prediction passed in any of the three openings.** The commentary and both original Hidden Words supplied 160 selected letters each. All planted signals were recovered.
+- **Statistical significance** · Six prespecified one-sided comparisons. Smallest unadjusted reference tail .2172. All six Holm-adjusted tails were 1.000.
+- **Previously known?** New transfer test of a previously translated instruction. The texts were familiar and the protocol was published before the extraction. [Opening protocol](groups-of-ten/protocol.md)
+
+### [Does the same ten-letter rule work at the four-elements paragraph in the commentary?](groups-of-ten/README.md)
+
+- **The interior passage also gave an ordinary result.** BH00020 ¶73 gives a start anchored by subject matter. A total of 42 out of 160 positions matched the proposed classes.
+- **Statistical significance** · Two descriptive follow-up comparisons. Reference tails .2066 for language and .4361 for elements.
+- **Previously known?** Exploratory follow-up. The opening results and the subject of the target paragraph were already known. [Follow-up definition](groups-of-ten/follow-up.md)
+
+### [Do other original paragraphs repeat the Báb’s four instructions about tens?](groups-of-ten/README.md)
+
+- **Two Báb paragraphs matched the specified Arabic wording.** BB00421 ¶1 has all four cues. BB00175 ¶15 has a related expression about the head of each ten. No BH paragraph matched any cue.
+- **Statistical significance** · Catalogue search without an inferential test. 651 nonempty BB and 11,659 nonempty BH records. The queries allow an initial conjunction and two spellings of ten.
+- **Previously known?** Previously catalogued texts. The pointers and restricted phrase coverage are recorded for future comparisons. Paraphrases are outside the search.
+
+### [What happens when the Báb’s pairings are applied to the four decimal levels in BH00020 ¶46?](groups-of-ten/README.md)
+
+- **Both products equal 1,000 for the four named letters.** The values of alif, yāʾ, qāf and ghayn are 1, 10, 100 and 1,000. Their Eastern elemental classes follow fire, air, water and earth.
+- **Statistical significance** · Arithmetic identity identified during source review. Both properties follow from the decimal sequence and conventional alphabet. No p-value or decipherment claim.
+- **Previously known?** The letter sequence and elemental classification are already documented. Bahá’u’lláh gives the example directly. Earlier authors discuss the letter classes and the Báb’s instruction. No priority claim for this comparison. [Translation, section XLVII](https://hurqalya.ucmerced.edu/node/451/)

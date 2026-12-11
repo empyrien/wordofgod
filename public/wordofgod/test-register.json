@@ -1007,5 +1007,65 @@
         "prior_link_text": "Original decision"
       }
     ]
+  },
+  {
+    "title": "Groups of ten and decimal letters",
+    "rows": [
+      {
+        "test": "Does the first of each ten favor readable letter sequences or the four traditional elemental classes?",
+        "method": "letter-paths",
+        "assessment": "no-support",
+        "evidence": "research/groups-of-ten/README/",
+        "outcome": "Neither prediction passed in any of the three openings",
+        "observation": "The commentary and both original Hidden Words supplied 160 selected letters each. All planted signals were recovered.",
+        "significance": "Six prespecified one-sided comparisons",
+        "statistic": "Smallest unadjusted reference tail .2172. All six Holm-adjusted tails were 1.000.",
+        "prior": "New transfer test of a previously translated instruction",
+        "attribution": "The texts were familiar and the protocol was published before the extraction.",
+        "scope": "This comparison covers the first 1,600 normalized PI letters in BH00020, BH00386 and BH00113, counting across paragraphs and keeping the introductions. Different editions or units are outside its scope.",
+        "prior_source": "research/groups-of-ten/protocol/",
+        "prior_link_text": "Opening protocol"
+      },
+      {
+        "test": "Does the same ten-letter rule work at the four-elements paragraph in the commentary?",
+        "method": "letter-paths",
+        "assessment": "no-support",
+        "evidence": "research/groups-of-ten/README/",
+        "outcome": "The interior passage also gave an ordinary result",
+        "observation": "BH00020 ¶73 gives a start anchored by subject matter. A total of 42 out of 160 positions matched the proposed classes.",
+        "significance": "Two descriptive follow-up comparisons",
+        "statistic": "Reference tails .2066 for language and .4361 for elements.",
+        "prior": "Exploratory follow-up",
+        "attribution": "The opening results and the subject of the target paragraph were already known.",
+        "prior_source": "research/groups-of-ten/follow-up/",
+        "prior_link_text": "Follow-up definition"
+      },
+      {
+        "test": "Do other original paragraphs repeat the Báb’s four instructions about tens?",
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/groups-of-ten/README/",
+        "outcome": "Two Báb paragraphs matched the specified Arabic wording",
+        "observation": "BB00421 ¶1 has all four cues. BB00175 ¶15 has a related expression about the head of each ten. No BH paragraph matched any cue.",
+        "significance": "Catalogue search without an inferential test",
+        "statistic": "651 nonempty BB and 11,659 nonempty BH records. The queries allow an initial conjunction and two spellings of ten.",
+        "prior": "Previously catalogued texts",
+        "attribution": "The pointers and restricted phrase coverage are recorded for future comparisons. Paraphrases are outside the search."
+      },
+      {
+        "test": "What happens when the Báb’s pairings are applied to the four decimal levels in BH00020 ¶46?",
+        "method": "letter-sums",
+        "assessment": "observed",
+        "evidence": "research/groups-of-ten/README/",
+        "outcome": "Both products equal 1,000 for the four named letters",
+        "observation": "The values of alif, yāʾ, qāf and ghayn are 1, 10, 100 and 1,000. Their Eastern elemental classes follow fire, air, water and earth.",
+        "significance": "Arithmetic identity identified during source review",
+        "statistic": "Both properties follow from the decimal sequence and conventional alphabet. No p-value or decipherment claim.",
+        "prior": "The letter sequence and elemental classification are already documented",
+        "attribution": "Bahá’u’lláh gives the example directly. Earlier authors discuss the letter classes and the Báb’s instruction. No priority claim for this comparison.",
+        "prior_source": "https://hurqalya.ucmerced.edu/node/451/",
+        "prior_link_text": "Translation, section XLVII"
+      }
+    ]
   }
 ]
