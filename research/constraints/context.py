@@ -17,11 +17,19 @@ THREE = re.compile(r"(?<!\d)\d{3}(?!\d)")
 READINGS = {"152": {"بها", "بهاء"}, "669": {"بها الله", "بهاء الله"}}
 
 
-def gaps(folder):
+BRACKETS = re.compile(r"\[[^\[\]]*\]")
+
+
+def gaps(folder, clean=False):
     for pin, meta, raw in records(folder, "BH"):
-        for i, line in enumerate(paragraphs(raw), 1):
+        paras = paragraphs(raw)
+        for i, line in enumerate(paras, 1):
             if not THREE.search(line):
                 continue
+            if clean:
+                ranges = [m.span() for m in BRACKETS.finditer(line)]
+                originals = [m.start() for m in THREE.finditer(line)]
+                line = BRACKETS.sub(lambda m: re.sub(r"\D"," ",m.group()),line)
             pieces = re.split(r"(\d+)", line)
             n = 0
             for j in range(1, len(pieces), 2):
@@ -30,9 +38,15 @@ def gaps(folder):
                 n += 1
                 left = normalize(pieces[j-1]).split()
                 right = normalize(pieces[j+1]).split()
-                yield dict(pin=pin, paragraph=i, occurrence=n, digits=str(int(pieces[j])).zfill(3),
+                flags = {}
+                if clean:
+                    inside = any(a<=originals[n-1]<b for a,b in ranges)
+                    flags["editorial"] = inside
+                    if inside:
+                        left = right = []
+                yield dict(**flags, pin=pin, paragraph=i, occurrence=n, digits=str(int(pieces[j])).zfill(3),
                            left=left[-2:], right=right[:2], only_number=not normalize(line),
-                           last_paragraph=i==len(paragraphs(raw)))
+                           last_paragraph=i==len(paras))
 
 
 def window(row, width):
@@ -68,7 +82,7 @@ class Support:
         return dict(records=len(self.pins), occurrences=self.n, example=self.first)
 
 
-def reference(folder, author, rows):
+def reference(folder, author, rows, clean=False):
     """Collect all code-compatible candidates. Cap unrestricted context counts at two."""
     codes = {t["digits"] for t in rows}
     encoders = {k:partitions(codes, k=="rtl") for k in ("rtl", "ltr")}
@@ -91,6 +105,8 @@ def reference(folder, author, rows):
             continue
         references += 1
         for para, text in enumerate(paragraphs(raw), 1):
+            if clean:
+                text = BRACKETS.sub(" ",text)
             for part in DIGITS.split(text):
                 words = normalize(part).split()
                 values = [abjad(w) for w in words]
@@ -194,11 +210,11 @@ def score(rows, result, distinct=False):
     return summary
 
 
-def run(folder):
-    rows = sorted(gaps(folder), key=lambda x:(x["pin"],x["paragraph"],x["occurrence"]))
+def run(folder, clean=False):
+    rows = sorted(gaps(folder,clean), key=lambda x:(x["pin"],x["paragraph"],x["occurrence"]))
     result = dict(commit=SNAPSHOT["commit"],locations=rows)
     for author in ("BH","BB"):
-        x = reference(folder, author, rows)
+        x = reference(folder, author, rows, clean)
         x["score"] = score(rows,x)
         x["distinct"] = score(rows,x,True)
         result[author]=x
@@ -209,6 +225,7 @@ if __name__=="__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("collection", type=Path)
     p.add_argument("out", type=Path)
+    p.add_argument("--clean",action="store_true")
     args = p.parse_args()
-    args.out.write_text(json.dumps(run(args.collection), sort_keys=True, ensure_ascii=False,
+    args.out.write_text(json.dumps(run(args.collection,args.clean), sort_keys=True, ensure_ascii=False,
                                    separators=(",",":"))+"\n", encoding="utf8")
