@@ -1,0 +1,7 @@
+# Does a sum spanning two words improve the recovery?
+
+Exploratory check after reviewing the masked benchmark. The edition has 110 and 223 beside ʿAlí Akbar and also has 333 beside the same name. Our original one-number rule allowed a single word or a concatenation of the values of two consecutive words. It did not allow a single sum for two separately written words.
+
+Keep the original cases, vocabulary, context and comparison with the editor’s normalized reading. For every single-number input, also admit every two-word phrase whose two values add to it. Deduplicate different segmentations of an otherwise identical normalized answer, since the answer key removes spaces. Give all changed outcomes. This check has already been motivated by misses. Do not treat it as further holdout evidence.
+
+For scale, compare the original rule against the same neighboring words alone. Enumerate every distinct spelling of one or two words attested between those neighbors (one side when the other is unavailable). If the same words recur, count the number of distinct supporting records per phrase and report the most common answer, abstaining on ties. Count how often a recovered phrase would already have been the most frequent reading of the context. Also give a constant-answer comparison that always returns the modal normalized editorial reading, a deliberately favorable benchmark using the answer distribution. Count results by distinct input and answer as well as occurrences. The 1,401 editorial brackets are highly repetitive and are not 1,401 independent predictions.
