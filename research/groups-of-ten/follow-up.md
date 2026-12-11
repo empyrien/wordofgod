@@ -1,0 +1,9 @@
+# Testing the passage that names the four elements
+
+This exploratory follow-up was written after seeing the six opening results, before extracting from the interior of the commentary or counting the phrases below. The [opening protocol](protocol.md) remains unchanged.
+
+In [BH00020 ¶73](https://portlandiator.github.io/PI_browser/?id=BH00020&paragraph=73&lang=original), Bahá’u’lláh lists fire, air, water and earth, followed by heat, moisture, cold and dryness. He explicitly joins heat and dryness in fire. The Báb also pairs positions one and four, although His multiplication and Bahá’u’lláh’s description of physical qualities are different operations. This passage gives a specific place to check the literal reading, pinned to subject matter independently of any letter output.
+
+Start with the first normalized letter of PI paragraph 73, continue into subsequent paragraphs until 1,600 letters have been read, and stop. Use the same two scores, references, preprocessing, products and source maps as in the opening study. Report both raw reference tails descriptively, alongside the earlier six. Do not treat this follow-up as an independent replication or pick a different paragraph if it misses.
+
+Separately, search every nonempty standard BB and BH record in the [pinned index](../partial-inventory/snapshot.json) for four Arabic strings within individual normalized paragraphs. The expressions are (1) راس كل عشر or راس كل عشرة, (2) من الاول في الرابع, (3) من الثالث في الثاني and (4) اطرح السبعة. Match whole tokens, allowing one conjunction و or ف attached to the first token. Report every location, counts per cue and paragraphs sharing multiple cues. Do not count translations of these phrases, and do not infer that a zero excludes paraphrases or different spellings. Source paragraphs were known when these queries were selected.
