@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+[The word after a Qurʾānic phrase](index-table/README.md) · [What changes in a circle](index-table/circle.md) · [Three excerpts](index-table/leaves.md) · [The index tables](index-table/readings.md) · [Two copying orders](index-table/ends.md) · [Checks](index-table/results.md)
+
 [Two directions to copy](copy-orders/README.md) · [Six marginal notes](copy-orders/rubrics.md) · [Two travellers](copy-orders/travellers.md) · [The names and Qurʾānic order](copy-orders/roots.md) · [Six anniversaries](copy-orders/road.md)
 
 [The seal on the letter to ‘Alí](attestations/README.md) · [The Qazvín family](attestations/family.md) · [A second negative in the Bayán](attestations/bayan.md) · [Quotation controls](attestations/controls.md)

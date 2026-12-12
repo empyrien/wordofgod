@@ -20,6 +20,12 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "index-table/README.md": "Check a direction to look beyond a phrase in the Qurʾān against two manuscripts and conflicting genealogies.",
+    "index-table/readings.md": "Compare seven gaps in the index and the order of the prayer, essay and letter tables.",
+    "index-table/circle.md": "Trace the former first inscription of a circle from a Persian letter to two prescriptions by the Báb.",
+    "index-table/leaves.md": "Locate three excerpts from the work between the shrines in two handwritten collections.",
+    "index-table/ends.md": "Check the two instructions to write and convey a book in a further witness.",
+    "index-table/results.md": "Repeat the direction search and check ordinary phrases, verse neighbours and manuscript order.",
     "copy-orders/README.md": "Read the conditional directions about writing and sending a book at the ends of two neighbouring gates.",
     "copy-orders/rubrics.md": "Check six locations against two Cambridge catalogues and a numbered manuscript.",
     "copy-orders/travellers.md": "Test the names of two travellers against the Báb’s index and two early prayers.",
@@ -117,6 +123,14 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+index-table/bands.md
+index-table/README.md index-table/before.md index-table/circle.md
+index-table/compare.json index-table/compare.py index-table/directions.md
+index-table/ends.md index-table/fath.md index-table/fragments.md
+index-table/harvard.md index-table/leaves.md index-table/neighbours.md
+index-table/readings.md index-table/results.md index-table/rings.md
+index-table/screen.json index-table/screen.py index-table/second.md
+index-table/two-ends.md index-table/witnesses.csv
 copy-orders/README.md copy-orders/alignment.md copy-orders/catalogue.md
 copy-orders/context_check.py copy-orders/contexts.json copy-orders/contexts.md
 copy-orders/delivery.md copy-orders/friends.md copy-orders/index-plan.md
@@ -365,6 +379,9 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "index-table/screen.json": ("Direction markers, neighbours and parallels to the index", "index-table/results.md"),
+    "index-table/compare.json": ("Title crosswalk, phrase locations and circle alignment", "index-table/results.md"),
+    "index-table/witnesses.csv": ("Manuscript images and printed sources for the index study", "index-table/README.md"),
     "copy-orders/orders.json": ("Five addresses and the copying vocabulary", "copy-orders/README.md"),
     "copy-orders/lengths.json": ("Estimated locations in F.18", "copy-orders/rubrics.md"),
     "copy-orders/roots.json": ("The names, root matches and controls", "copy-orders/roots.md"),

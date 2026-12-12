@@ -1,0 +1,5 @@
+# A rival conclusion in another writing
+
+A reader sent to find a genealogy independently of BB00128 reports both a literal Naṣru’lláh attributed in translation to the *Ṣaḥīfih bayna’l-Ḥaramayn* and a genealogical chart giving Fatḥu’lláh. The possibility of applying 110.1 is already known in the literature. We have not yet compared the actual Arabic of the second work. The Princeton and Berlin images of the index have been seen.
+
+Predict that the parallel will include **بعد** between the father and the words نصر الله, with the Qurʾān specified. Require the same two generations and compare at least the preceding self-identification, the two dates and a following instruction to identify a borrowed page, extract or duplicate recension. If it comes from a second copy of the index embedded in another manuscript, count the two texts as one. Look also for an explicit bin, a different family formula or absence of the parallel. Check 110.1 against the independent records for the actual person's name. If the chart is based on the index or its own interpretation, its match is not an independent control.

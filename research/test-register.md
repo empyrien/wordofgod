@@ -1817,3 +1817,65 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **No hits at the available targets.** Five complete comparisons, one partial and one discovery case were searchable. Three positions were unavailable.
 - **Statistical significance** · Fixed text comparison. Removing spaces and later checking four alternative spellings did not recover any target.
 - **Previously known?** New test of source language. Other occurrences across both authors are tabulated.
+
+## The index, directions to other texts and the reading of a circle
+
+### [Does a direction in the Báb’s index give a name by the next Qurʾānic word?](index-table/README.md)
+
+- **A real direction with a disputed answer.** Princeton and Berlin support “after” and Naṣr. The prediction Fatḥ fits part of one genealogy. Published sources disagree about the person.
+- **Statistical significance** · Documentary comparison. Three exact instances have three different continuations. The proposed name requires choosing one and interpreting part of it.
+- **Previously known?** Published in 1905. Nicolas, printed p. 189 n. 129 and Note B, gives the Arabic and Q 110.1.
+
+### [Who is named in the chapter before the surah of unity?](index-table/README.md)
+
+- **The previous chapter supplies Abū Lahab.** Two related letters explicitly use the predicted example. They are not independent answer keys. The positive counterpart Zayd was absent.
+- **Statistical significance** · Contextual comparison. One designation in Q 111.1. The withheld half refers to believers collectively.
+- **Previously known?** Published passages. Compare the letter to the Sultan, the reply to Mullá Ṣádiq and the Persian Bayán.
+
+### [Do more references give exact instructions to look up a word relative to a Qurʾānic phrase?](index-table/results.md)
+
+- **No new exact instruction in the narrow screen.** A marker and a nearby book name occur with temporal expressions and common formulas.
+- **Statistical significance** · Descriptive search across 12,312 documents. None of eight strict cases in uncorrected text. The damaged control returns only after restoration.
+- **Previously known?** Known control. The wider search gave directions to whole passages and to a diagram.
+
+### [Can the seven gaps of the electronic index be restored in two other witnesses?](index-table/readings.md)
+
+- **Three of six lexical predictions and the structural check agreed.** Two lexical successes were known quotations. Only one of the remaining four matched.
+- **Statistical significance** · Manuscript collation. Age and chronology did not supply the exact missing words.
+- **Previously known?** Attested text. Princeton 4 and Berlin 3655.
+
+### [Do the eleven prayer titles determine the order of a collected manuscript?](index-table/readings.md)
+
+- **All eleven candidates in INBA 91 occur in a different sequence.** The other catalogued groups have both forward and reverse pairs.
+- **Statistical significance** · Order check. 28 forward and 27 reverse pairs in INBA 91.
+- **Previously known?** Inventory crosswalk. Candidate identities may rely on editorial labels.
+
+### [What is copied inside the Princeton 3 interval for the work between the shrines?](index-table/leaves.md)
+
+- **Three excerpts occur in descending order of their source positions.** The final gate precedes the Friday and dawn prayers. Other works intervene. One predicted opening word appears absent.
+- **Statistical significance** · Manuscript alignment. Both outside boundaries failed. Separate internal markers located the three selections.
+- **Previously known?** Catalogued collection. Princeton 3 and 4. Priority for the detailed comparison is undetermined.
+
+### [Does the earlier inscription mentioned in a Persian letter match a first field in the Báb’s instructions?](index-table/circle.md)
+
+- **The Throne Verse comes first and names second.** BH11677 records a replacement. Persian Bayán VI.10 specifies the earlier verse and the position of the names. More than one construction fits.
+- **Statistical significance** · Title and position check. Six paragraphs matched the title probe. A separate seven-circle prescription also fits. The prayer at the centre remains unidentified.
+- **Previously known?** Published prescriptions. MacEoin describes the Báb’s arrangements. The three later letters require manuscript verification.
+
+### [Do the nineteen joined words of BB00632 correspond to nineteen physical sectors?](index-table/circle.md)
+
+- **No circular grid in the cited Harvard collection.** A Cambridge print instead groups clauses of different lengths in its outer fields.
+- **Statistical significance** · Physical check. Harvard has fourteen images. The PI source assignment is uncertain.
+- **Previously known?** Known pictures. Rouhi collection and Browne’s illustrated example.
+
+### [Can a second copy settle the number of copies and the addressees in X.4 and X.5?](index-table/ends.md)
+
+- **Clear copying instructions with unresolved addresses.** A new reader recovered the backward reference and conditional command. The number and both addresses remain uncertain.
+- **Statistical significance** · Second manuscript. The digital and original scans are the same witness.
+- **Previously known?** Prior text. Book of Names, Internet Archive pp. 240–246 and INBA 29.
+
+### [Do nineteen verse boundaries transfer between two Cambridge illustrations?](index-table/circle.md)
+
+- **The second diagram has a different arrangement.** The second object appears to have five bands. The first name pair and the split around the word for throne cannot be securely read in that reproduction.
+- **Statistical significance** · No independent boundary score. Nineteen endpoints were fixed from the first illustration.
+- **Previously known?** Both published. MacEoin, figures 4 and 5, pp. 22–23.

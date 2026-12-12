@@ -3883,5 +3883,132 @@
         "scope": "Ten specified phrases at the matching BB00003 headings. Missing gates VII.15–16, IX.17, XIII.10–11 and XVI.11–12 were excluded from scoring."
       }
     ]
+  },
+  {
+    "title": "The index, directions to other texts and the reading of a circle",
+    "rows": [
+      {
+        "method": "word-pointers",
+        "assessment": "inconclusive",
+        "evidence": "research/index-table/README/",
+        "test": "Does a direction in the Báb’s index give a name by the next Qurʾānic word?",
+        "outcome": "A real direction with a disputed answer",
+        "observation": "Princeton and Berlin support “after” and Naṣr. The prediction Fatḥ fits part of one genealogy. Published sources disagree about the person.",
+        "significance": "Documentary comparison",
+        "statistic": "Three exact instances have three different continuations. The proposed name requires choosing one and interpreting part of it.",
+        "prior": "Published in 1905",
+        "attribution": "Nicolas, printed p. 189 n. 129 and Note B, gives the Arabic and Q 110.1."
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/index-table/README/",
+        "test": "Who is named in the chapter before the surah of unity?",
+        "outcome": "The previous chapter supplies Abū Lahab",
+        "observation": "Two related letters explicitly use the predicted example. They are not independent answer keys. The positive counterpart Zayd was absent.",
+        "significance": "Contextual comparison",
+        "statistic": "One designation in Q 111.1. The withheld half refers to believers collectively.",
+        "prior": "Published passages",
+        "attribution": "Compare the letter to the Sultan, the reply to Mullá Ṣádiq and the Persian Bayán."
+      },
+      {
+        "method": "word-pointers",
+        "assessment": "no-support",
+        "evidence": "research/index-table/results/",
+        "test": "Do more references give exact instructions to look up a word relative to a Qurʾānic phrase?",
+        "outcome": "No new exact instruction in the narrow screen",
+        "observation": "A marker and a nearby book name occur with temporal expressions and common formulas.",
+        "significance": "Descriptive search across 12,312 documents",
+        "statistic": "None of eight strict cases in uncorrected text. The damaged control returns only after restoration.",
+        "prior": "Known control",
+        "attribution": "The wider search gave directions to whole passages and to a diagram."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "observed",
+        "evidence": "research/index-table/readings/",
+        "test": "Can the seven gaps of the electronic index be restored in two other witnesses?",
+        "outcome": "Three of six lexical predictions and the structural check agreed",
+        "observation": "Two lexical successes were known quotations. Only one of the remaining four matched.",
+        "significance": "Manuscript collation",
+        "statistic": "Age and chronology did not supply the exact missing words.",
+        "prior": "Attested text",
+        "attribution": "Princeton 4 and Berlin 3655."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "fixed-miss",
+        "evidence": "research/index-table/readings/",
+        "test": "Do the eleven prayer titles determine the order of a collected manuscript?",
+        "outcome": "All eleven candidates in INBA 91 occur in a different sequence",
+        "observation": "The other catalogued groups have both forward and reverse pairs.",
+        "significance": "Order check",
+        "statistic": "28 forward and 27 reverse pairs in INBA 91.",
+        "prior": "Inventory crosswalk",
+        "attribution": "Candidate identities may rely on editorial labels.",
+        "scope": "BB00128 ¶¶25–35 and the title or addressee links for INBA 91. Neither identifying a person nor a title by position was allowed."
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/index-table/leaves/",
+        "test": "What is copied inside the Princeton 3 interval for the work between the shrines?",
+        "outcome": "Three excerpts occur in descending order of their source positions",
+        "observation": "The final gate precedes the Friday and dawn prayers. Other works intervene. One predicted opening word appears absent.",
+        "significance": "Manuscript alignment",
+        "statistic": "Both outside boundaries failed. Separate internal markers located the three selections.",
+        "prior": "Catalogued collection",
+        "attribution": "Princeton 3 and 4. Priority for the detailed comparison is undetermined."
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/index-table/circle/",
+        "test": "Does the earlier inscription mentioned in a Persian letter match a first field in the Báb’s instructions?",
+        "outcome": "The Throne Verse comes first and names second",
+        "observation": "BH11677 records a replacement. Persian Bayán VI.10 specifies the earlier verse and the position of the names. More than one construction fits.",
+        "significance": "Title and position check",
+        "statistic": "Six paragraphs matched the title probe. A separate seven-circle prescription also fits. The prayer at the centre remains unidentified.",
+        "prior": "Published prescriptions",
+        "attribution": "MacEoin describes the Báb’s arrangements. The three later letters require manuscript verification."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "fixed-miss",
+        "evidence": "research/index-table/circle/",
+        "test": "Do the nineteen joined words of BB00632 correspond to nineteen physical sectors?",
+        "outcome": "No circular grid in the cited Harvard collection",
+        "observation": "A Cambridge print instead groups clauses of different lengths in its outer fields.",
+        "significance": "Physical check",
+        "statistic": "Harvard has fourteen images. The PI source assignment is uncertain.",
+        "prior": "Known pictures",
+        "attribution": "Rouhi collection and Browne’s illustrated example.",
+        "scope": "BB00632 with conjunctions joined, Harvard digital album 31786009, in particular image 4. No identification of the individual text on that leaf is claimed."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "inconclusive",
+        "evidence": "research/index-table/ends/",
+        "test": "Can a second copy settle the number of copies and the addressees in X.4 and X.5?",
+        "outcome": "Clear copying instructions with unresolved addresses",
+        "observation": "A new reader recovered the backward reference and conditional command. The number and both addresses remain uncertain.",
+        "significance": "Second manuscript",
+        "statistic": "The digital and original scans are the same witness.",
+        "prior": "Prior text",
+        "attribution": "Book of Names, Internet Archive pp. 240–246 and INBA 29."
+      },
+      {
+        "test": "Do nineteen verse boundaries transfer between two Cambridge illustrations?",
+        "method": "manuscript-layout",
+        "assessment": "not-testable",
+        "evidence": "research/index-table/circle/",
+        "outcome": "The second diagram has a different arrangement",
+        "observation": "The second object appears to have five bands. The first name pair and the split around the word for throne cannot be securely read in that reproduction.",
+        "significance": "No independent boundary score",
+        "statistic": "Nineteen endpoints were fixed from the first illustration.",
+        "prior": "Both published",
+        "attribution": "MacEoin, figures 4 and 5, pp. 22–23."
+      }
+    ]
   }
 ]

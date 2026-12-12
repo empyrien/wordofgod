@@ -1,0 +1,41 @@
+# When the Báb points to another text
+
+There is a remarkably close precedent for a proposed experiment here. In a short account of His ancestry the Báb names His grandfather and gives the reader **a phrase in a second book and a direction to look after it**. Restoring one missing word and checking one letter against the manuscripts changes what a reader can do with the line.
+
+The direction is real. What to read from it remains contested. A. L. M. Nicolas printed the key connection in **1905**. We recovered it independently within this test. We have no new message and no basis for claiming historical priority. A second example in another work points to an entire preceding chapter.
+
+## What the words permit
+
+Read the first three lines at the top right of [Princeton, Third Series 4, f. 4v](https://iiif-cloud.princeton.edu/iiif/2/68%2F2d%2F92%2F682d925bf1aa495391b725bd02ebb1cd%2Fintermediate_file/full/full/0/default.jpg) and the last lines of [Berlin, Ms. or. oct. 3655, f. 4r](https://content.staatsbibliothek-berlin.de/dc/1737970457-0011/full/full/0/default.jpg). The [electronic index, ¶17](https://portlandiator.github.io/PI_browser/?id=BB00128&paragraph=17&lang=original) has question marks and نظر. The important sequence in the two copies reads **بعد كلمة نصر الله في القران**. The direction is *after*, and the phrase means the help or victory of God. In the same paragraph two earlier uses of “after” give the order of the components of ‘Alí-Muḥammad and Muḥammad-Riḍá. Then comes Ibráhím. For his father, the reference moves outside the text.
+
+| Where the exact two words occur | Immediately before | Immediately after |
+| --- | --- | --- |
+| [Q 2.214, first occurrence](https://quran.com/2/214) | متى | ألا |
+| Q 2.214, second occurrence | إن | قريب |
+| [Q 110.1](https://quran.com/110/1) | جاء | **والفتح** |
+
+The third continuation is *and the victory*. If the direction concerns a name, **Fatḥ** is a plausible element. That choice uses semantic judgement. There are three candidates. The compound Fatḥu’lláh is not the next word. Reading backwards at the same locations does not produce it either. [Q 30.5](https://quran.com/30/5) attaches a preposition and continues with a verb. [Q 61.13](https://quran.com/61/13) gives the same association in a different construction with من. The printed electronic alternative نظر الله gives no exact pair.
+
+## Does it predict the person?
+
+The [first prediction](before.md) was بعد. The [second prediction](fath.md), before the family comparison, was only Fatḥ and explicitly counted a longer name as partial. A separate reader sought Ibráhím’s father without being given that choice. The sources disagree.
+
+- In [Ahang Rabbani’s edition, appendix 5, p. 293 n. 434](https://bahai-library.com/pdf/a/afnan_rabbani_genesis_faiths.pdf#page=314), the father of Ibráhím is Mír Fatḥu’lláh. Compare [chapter 1, p. 3 and n. 16](https://bahai-library.com/pdf/a/afnan_rabbani_genesis_faiths.pdf#page=24). The body text has different generations, while the note gives Naṣru’lláh with a parenthetical Fatḥu’lláh and refers to 61.13. These cannot be counted as independent confirmations.
+- [Stephen Lambden’s provisional translation](https://hurqalya.ucmerced.edu/node/891) gives Naṣr-Allāh. [The Persian history ʿAhd-i-Aʿlá](https://oceanoflights.org/file/ahdeh-aala_fa.pdf#page=37) discusses Fatḥu’lláh with the wording of 61.13. [Peter Terry’s survey](https://bahai-library.com/pdf/t/terry_nicolas_prophet_modern.pdf#page=16) compares conflicting genealogies, including Abu’l-Qásim Afnán’s reading of the index. Acceptance of a reading of this very passage is insufficient as a separate identification.
+- Most decisively for priority, [Nicolas, p. 189 n. 129](https://bahai-library.com/pdf/n/nicolas_seyyed_ali_mohammed.pdf#page=192) considers both names. His [Note B](https://bahai-library.com/pdf/n/nicolas_seyyed_ali_mohammed.pdf#page=453) gives the Arabic, the direction and **110.1** together. His heading refers to the work between the shrines. The two manuscripts above put it in the index. The [comparison of the three works](leaves.md) explains why this matters.
+
+Treat the name as a **partial fit with contradictory testimony**. A family document independent of these interpretations, with two linked generations and a secure date, would have much more force.
+
+## A chapter instead of a word
+
+In [the answer to the Mufti of Baghdad, ¶17](https://portlandiator.github.io/PI_browser/?id=BB00085&paragraph=17&lang=original), the adverse example is someone named before the surah of unity. Taking that title to be [Q 112](https://quran.com/112) and moving back one chapter gives [Q 111.1](https://quran.com/111/1), **أبي لهب**. No other chapter in 109–114 supplies this designation. The instructions narrowly determine a familiar allusion. The print of [Miftāḥ Bāb al-Abwāb, p. 305](https://mc.dlib.nyu.edu/files/books/aub_aco000380/aub_aco000380_lo.pdf#page=319) and [another transcription, p. 2](https://oceanoflights.org/file/autogenerated/bab-pub07-08_ar.pdf#page=2) give a shorter construction than PI, with one قبل. It can still be read as “before the surah of unity”.
+
+We [specified the name](neighbours.md) after seeing the clue and before searching the other letters. Compare the Báb’s [letter to the Ottoman Sultan](https://oceanoflights.org/bab-misc-004-ar/) and [letter to Mullá Ṣádiq, printed p. 4](https://bahai-library.com/bahailib/1484.pdf#page=21). Both explicitly use Abū Lahab in the same kind of warning and both refer nearby to writing in gold. The second also mentions his wife. The two share language and cannot be treated as two independent tests. [The Persian Bayán, ¶755](https://portlandiator.github.io/PI_browser/?id=BB00001&paragraph=755&lang=original) explains the point about how long a name endures in the sight of readers. The proposed counterpart Zayd in the withheld continuation **failed**. The text refers to believers collectively. These are literary parallels, with no answer key naming the referent in the Mufti’s letter itself.
+
+## Other tests and sources
+
+- [What happened to the seven gaps and the order of the tables](readings.md)
+- [Three separate excerpts copied in a different order](leaves.md)
+- [The instructions for a circle in Persian letters and the Bayán](circle.md)
+- [The two copying directions in another Book of Names manuscript](ends.md)
+- [Reproduction, control results and limitations](results.md) · [Source links and hashes](witnesses.csv)

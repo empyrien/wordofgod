@@ -1,18 +1,18 @@
 # Which methods have been tested?
 
-The register covers 291 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 301 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Numerical word positions and shared openings | 1 | 9 | 2 | 0 | 0 | 2 |
+| Numerical word positions and shared openings | 1 | 10 | 3 | 0 | 0 | 2 |
 | Recovering words and word order from abjad values | 4 | 13 | 4 | 0 | 0 | 12 |
 | Letter skips, paragraph endings and repeating keys | 4 | 15 | 0 | 0 | 0 | 11 |
 | Square grids imposed on prose | 0 | 2 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 10 | 1 | 8 | 4 | 0 | 13 |
+| Manuscript diagrams, marks and spacing | 12 | 1 | 9 | 5 | 0 | 14 |
 | Abjad totals, divisibility and periodicity | 1 | 7 | 1 | 2 | 0 | 9 |
 | Name forms, letter changes and order | 3 | 8 | 5 | 3 | 0 | 13 |
 | Calendar order and groups of nineteen | 1 | 3 | 2 | 0 | 0 | 1 |
-| Quotation, vocabulary and passage retrieval | 17 | 19 | 10 | 0 | 0 | 29 |
+| Quotation, vocabulary and passage retrieval | 17 | 19 | 10 | 0 | 0 | 32 |
 | Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 2 |
 | Author-stated numbers, names and units | 4 | 0 | 4 | 1 | 0 | 8 |
 | Abjad tables as model weights | 1 | 1 | 0 | 0 | 0 | 2 |
@@ -54,9 +54,13 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Does selecting the start and divisor predict a later stretch of the same work?](word-steps/README.md) No corrected advantage in 80 BH and 68 BB interiors. After choosing among 76 paths the program advanced beyond every candidate prefix before scoring the next 13 selections. Gap reshuffling with family correction. BH p = .0118 and BB p = .2240 with threshold .00179.
 
+- **No reliable support.** [Do more references give exact instructions to look up a word relative to a Qurʾānic phrase?](index-table/results.md) No new exact instruction in the narrow screen. A marker and a nearby book name occur with temporal expressions and common formulas. Descriptive search across 12,312 documents. None of eight strict cases in uncorrected text. The damaged control returns only after restoration.
+
 - **Inconclusive.** [Does a shared opening address predict the first word that follows?](opening-pointers/README.md) One of five predicted words matched. The Báb’s most frequent next words supplied predictions for two addresses in Bahá’u’lláh’s Additional Tablets. The only match was a common particle.
 
 - **Inconclusive.** [Does the number eleven address a particular gate of the Book of Names?](one-and-he/stages.md) Ten available eleventh headings. The instruction about the prayer comes under IX.19. The parallel promise comes under III.11. XV.11 is absent from the available headings.
+
+- **Inconclusive.** [Does a direction in the Báb’s index give a name by the next Qurʾānic word?](index-table/README.md) A real direction with a disputed answer. Princeton and Berlin support “after” and Naṣr. The prediction Fatḥ fits part of one genealogy. Published sources disagree about the person.
 
 - **Observed.** [Can the procedure recover concealed continuations without matching known sentences?](fragments/README.md) 94 of 115 planted 25-word continuations recovered exactly. Among 30 controls without any five-word overlap in the training paragraphs, 20 were recovered exactly.
 
@@ -230,6 +234,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Can page numbers alone place the six F.18 delivery notes in INBA 29?](copy-orders/rubrics.md) No full match. INBA 29 within one written page of 273, 430, 466, 510, 526 and 536. The proportional check used VIII.1 and XI.8 to forecast XI.10.
 
+- **Exact prediction missed.** [Do the eleven prayer titles determine the order of a collected manuscript?](index-table/readings.md) All eleven candidates in INBA 91 occur in a different sequence. BB00128 ¶¶25–35 and the title or addressee links for INBA 91. Neither identifying a person nor a title by position was allowed.
+
+- **Exact prediction missed.** [Do the nineteen joined words of BB00632 correspond to nineteen physical sectors?](index-table/circle.md) No circular grid in the cited Harvard collection. BB00632 with conjunctions joined, Harvard digital album 31786009, in particular image 4. No identification of the individual text on that leaf is claimed.
+
 - **No reliable support.** [Can the address at the opening predict the sparrow at the end?](third-letter/README.md) Both short copies also contain the sparrow. All four have five instructions after a first farewell. Two of four predictions of presence or absence succeeded. Always keeping the bird gets all four. The exact second imperative in INBA 33 is less clear.
 
 - **Inconclusive.** [The fifth ring of the Báb’s circle](geometry/circle/README.md) Partial reading. Three alifs and four lāms fall in the expected places in the 19-letter invocation. Some dots are faint.
@@ -248,6 +256,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Inconclusive.** [Does the named seal independently establish the composer of BH09762?](attestations/README.md) Authorship remains open. The unreviewed published record gives no seal. A retrospective account attributes two Qazvín tablets in the son’s name to his father but gives no incipits for them.
 
+- **Inconclusive.** [Can a second copy settle the number of copies and the addressees in X.4 and X.5?](index-table/ends.md) Clear copying instructions with unresolved addresses. A new reader recovered the backward reference and conditional command. The number and both addresses remain uncertain.
+
 - **Could not test.** [Does the haykal for the Báb’s uncle specify a calculation and its target?](manuscript-screening.md) The Council could not establish the input, operation and target together. The screen concerns INBA 58, manuscript p. 155, a copied witness. The proposed calculation was never run.
 
 - **Could not test.** [Can whitespace in the Bayanic opening independently establish the verse divisions in chapter I of the Qayyúmu’l-Asmáʾ?](manuscript-screening.md) The Council confirmed one of the three required comparison points. The Bayanic opening and INBA 3 did not yield enough legible matched controls to classify the spaces. The proposed independent count of 42 remains unresolved.
@@ -255,6 +265,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Could not test.** [Do the names continue around a separate figure in the predicted order?](letter-points/witnesses.md) No matching image identified. Two incomplete grids give no access to a full column. The nearby stars are catalogued separately.
 
 - **Could not test.** [Does another copy give recitation directions after Q 20.8 and 20.98 in the prayer for Niʿma?](verse-spans/witnesses.md) Two directions outstanding. The Cambridge catalogue gives the opening. It does not give the words at either join.
+
+- **Could not test.** [Do nineteen verse boundaries transfer between two Cambridge illustrations?](index-table/circle.md) The second diagram has a different arrangement. The second object appears to have five bands. The first name pair and the split around the word for throne cannot be securely read in that reproduction.
 
 - **Observed.** [The Báb’s circle, Cambridge B.6](geometry/circle/README.md) Matched both counts. 19 sectors, each with one sign group in the third ring.
 
@@ -281,6 +293,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Does the one-place displacement identify a lost section boundary?](last-gate/README.md) A gap within paragraph 2339. Both numbers skip one across Princeton images 284–285. Bayanic D 7 shows gate VI.2 with the predicted epithet and D 140–141 shows VI.19.
 
 - **Observed.** [Is BH08663 a single copied address through the closing prayer, despite a sharp change of typing?](parallel-tablets/README.md) One invocation and a collation note. INBA 27 pp. 80–81 give the sequence continuously, with the Qurʾān and the Bayán reading where the royal text speaks of books. The precise spelling after the word for sweetness remains open.
+
+- **Observed.** [Can the seven gaps of the electronic index be restored in two other witnesses?](index-table/readings.md) Three of six lexical predictions and the structural check agreed. Two lexical successes were known quotations. Only one of the remaining four matched.
 
 ## Abjad totals, divisibility and periodicity
 
@@ -565,6 +579,12 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Are AB00014 and AB00021 independent evidence for the two Bayán readings?](attestations/bayan.md) One commentary is embedded in the other record. The common material starts at paragraph 38 and reaches the end of both records. A printed edition already describes the join.
 
 - **Observed.** [Do the endings of X.4 and X.5 connect two addresses with instructions for copying?](copy-orders/README.md) The second refers back to the first. INBA 29 shows the succession and conditional copying. Some numerical readings are uncertain. BB00314 gives a practical parallel.
+
+- **Observed.** [Who is named in the chapter before the surah of unity?](index-table/README.md) The previous chapter supplies Abū Lahab. Two related letters explicitly use the predicted example. They are not independent answer keys. The positive counterpart Zayd was absent.
+
+- **Observed.** [What is copied inside the Princeton 3 interval for the work between the shrines?](index-table/leaves.md) Three excerpts occur in descending order of their source positions. The final gate precedes the Friday and dawn prayers. Other works intervene. One predicted opening word appears absent.
+
+- **Observed.** [Does the earlier inscription mentioned in a Persian letter match a first field in the Báb’s instructions?](index-table/circle.md) The Throne Verse comes first and names second. BH11677 records a replacement. Persian Bayán VI.10 specifies the earlier verse and the position of the names. More than one construction fits.
 
 ## Initials and personal identifications
 
