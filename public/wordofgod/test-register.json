@@ -3470,5 +3470,109 @@
         "scope": "Recorded 209 cells in fourteen/table.json with and without deduction in figure 19 at line 11."
       }
     ]
+  },
+  {
+    "title": "Three passages in the commentary on Joseph",
+    "rows": [
+      {
+        "method": "manuscript-layout",
+        "assessment": "not-testable",
+        "evidence": "research/verse-spans/witnesses/",
+        "test": "Does another copy give recitation directions after Q 20.8 and 20.98 in the prayer for Niʿma?",
+        "outcome": "Two directions outstanding",
+        "observation": "The Cambridge catalogue gives the opening. It does not give the words at either join.",
+        "significance": "Unscored",
+        "statistic": "No independent interior reading obtained.",
+        "prior": "Earlier marginal direction",
+        "attribution": "The earlier Bayanic witness motivated this check."
+      },
+      {
+        "method": "text-links",
+        "assessment": "no-support",
+        "evidence": "research/verse-spans/results/",
+        "test": "Can ordered Qurʾānic matches choose two missing words better than local, near or reversed readings?",
+        "outcome": "No unique ordered success",
+        "observation": "QA 66–88 gave 8 of 32, QA 89–111 gave 7 of 57 and BH gave 29 of 49. Near matches equalled or exceeded the ordered rule.",
+        "significance": "No reliable advantage",
+        "statistic": "All nine adjusted sign-test probabilities equal 1.",
+        "prior": "New prediction task",
+        "attribution": "The underlying use of scripture is well known."
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/verse-spans/results/",
+        "test": "Do ordered references beyond Joseph continue into the following 40 verses?",
+        "outcome": "10 of 17 then 3 of 14",
+        "observation": "The QA 66 and later Q 18 forecasts both succeeded. The second block weakened. BH had only one consecutive qualifying pair and no successful continuation.",
+        "significance": "Descriptive",
+        "statistic": "The two comparison windows scored 0 and 0 in the first test, 1 and 2 in the second.",
+        "prior": "Partly known",
+        "attribution": "Lawson describes QA 80–91. Lambden identifies the story in QA 76."
+      },
+      {
+        "method": "text-links",
+        "assessment": "fixed-miss",
+        "evidence": "research/verse-spans/results/",
+        "test": "Do at least two of five fixed eight-word continuations in QA 96 recur at the same anchors in QA 101?",
+        "outcome": "Only one full continuation",
+        "observation": "Only the passage at Q 8.72 agrees throughout. The extra words precede familiar Qurʾānic wording.",
+        "significance": "Minimum missed",
+        "statistic": "Matching prefix lengths 4, 4, 0, 2 and 8.",
+        "prior": "Prompted by the mapped traces",
+        "attribution": "The five common verse references were visible before the test.",
+        "scope": "First eight normalized words after the winning fragments of Q 8.45, 47, 64, 65 and 72 in chapters 96 and 101 of BB00002."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "fixed-miss",
+        "evidence": "research/verse-spans/witnesses/",
+        "test": "Do QA 96 and 97 both include the second part of Q 12.96 in the photographed copies?",
+        "outcome": "All three split the verse",
+        "observation": "The inventory gives the whole verse in 96. The photographs stop at the recovery of sight and give the speech in 97.",
+        "significance": "Direct readings",
+        "statistic": "Three copies, possible shared ancestry.",
+        "prior": "Textual comparison",
+        "attribution": "The same position also carries a divider in an unrelated Qurʾān manuscript.",
+        "scope": "INBA 3 images 196 and 198, Princeton 41 images 168 and 170, Bayanic images 177 and 179."
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/verse-spans/README/",
+        "test": "Where else do the clauses of QA 101 that distinguish it from QA 96 appear?",
+        "outcome": "Five returns to QA 17",
+        "observation": "The six-word comparison covers 318 words in 101, including 65 shared with 17. The corresponding passages survive in the copies with variants.",
+        "significance": "Exploratory",
+        "statistic": "One backward jump in 32 spans. Shortening or lengthening the phrase changes coverage.",
+        "prior": "Priority unresolved",
+        "attribution": "The general practice of scriptural rewriting is well studied."
+      },
+      {
+        "method": "text-links",
+        "assessment": "fixed-miss",
+        "evidence": "research/verse-spans/controls/",
+        "test": "Do two counterparts advance without exception over at least eight alternating stretches?",
+        "outcome": "No strict six-word example",
+        "observation": "A short expression returns to an earlier place in 96. The comparable BB and BH searches found no other qualifying case.",
+        "significance": "Strict order missed",
+        "statistic": "126 QA triples, 2,313 other BB and 260 BH candidates.",
+        "prior": "Follow-up to the pair search",
+        "attribution": "The ten stretches were identified before testing the stricter requirement.",
+        "scope": "Twice occurring six-word strings outside the Qurʾān, at least 40 words per counterpart, two spans each and no overlap or reversal. QA chapters and 900-word BB and BH blocks."
+      },
+      {
+        "method": "text-links",
+        "assessment": "inconclusive",
+        "evidence": "research/verse-spans/controls/",
+        "test": "Does removing phrases with common four-word parts preserve the ten stretches?",
+        "outcome": "245 words remain in order",
+        "observation": "The stricter collection-wide check preserves the ten stretches. It removes the observed exception. No other eligible triple reaches the threshold.",
+        "significance": "Selected after inspection",
+        "statistic": "One flag among 8 QA, 60 other BB and 55 BH candidates. No independent probability assigned.",
+        "prior": "New sensitivity check",
+        "attribution": "Familiar paraphrase and differences among related copies remain competing explanations."
+      }
+    ]
   }
 ]

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/verse-spans/controls/">
+<meta name="description" content="Test word order, recurring language, alternative spacing and related quotations across both authors.">
+<title>Testing whether the order is unusual · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Testing whether the order is unusual</h1>
+<p>The first comparison asked whether one passage continues in the words of another. After those <a href="../results/">predictions</a> failed, the all-pairs table suggested a more complicated relationship. Everything involving the selection of chapters 17, 96 and 101 is exploratory. Neither the number of switches nor the choice of those chapters is an independent prediction.</p>
+<h2>Is it just a very long quotation?</h2>
+<p>Of 6,105 chapter pairs, 164 share a run of ten or more normalized words. Chapters 50 and 53 have the longest single run, 69 words. Chapters 108 and 111 share 28, then 96 and 101 share 24. The last pair has <strong>eleven separate runs of ten or more</strong>, covering 157 words in each. Chapters 50 and 53 have 114 such words in each. For the doubled ending <a href="../../text-families/endings/">a single missing letter matters</a>. Both methods find a long agreement there.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Pair</th>
+<th>Same verses in qualifying traces</th>
+<th align="right">Longest letter match</th>
+<th align="right">Longest word match</th>
+<th align="right">Aligned words in blocks of at least five</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>37 and 73</td>
+<td>Q 18.9</td>
+<td align="right">28</td>
+<td align="right">7</td>
+<td align="right">13</td>
+</tr>
+<tr>
+<td>50 and 53</td>
+<td>None, earlier benchmark</td>
+<td align="right">326</td>
+<td align="right">69</td>
+<td align="right">131</td>
+</tr>
+<tr>
+<td>93 and 94</td>
+<td>Q 16.90</td>
+<td align="right">28</td>
+<td align="right">9</td>
+<td align="right">32</td>
+</tr>
+<tr>
+<td>96 and 101</td>
+<td>Q 8.45, 47, 64, 65 and 72</td>
+<td align="right">103</td>
+<td align="right">24</td>
+<td align="right">291</td>
+</tr>
+</tbody></table></div>
+<p>The longest matches are exact after normalization. The last column uses a greedy alignment and excludes its shorter matches. In a separate screen excluding five-word strings found in the Qurʾān or in a third QA chapter, 96 and 101 still share 281 and 274 covered words respectively. The next pair has 84 each. The totals allow the same wording more than once in a chapter. See <a href="../pairs.json">all pairs with positive coverage and the five forecasts</a>.</p>
+<h2>Can two other chapters be followed in order?</h2>
+<p>The <a href="../alternation/">fixed six-word test</a> retains a phrase only if it occurs exactly twice in the population and in two different units. It joins neighbouring hits with the same relative positions. A candidate requires at least two resulting spans with each of two other units. A run means one or more successive spans matching the same other unit. A flag needs eight or more runs and at least 40 covered words from each, without overlaps in the receiving text or overlaps or reversals in either counterpart. For authors BB and BH, the across-work tests require three <a href="../../text-families/README/">distinct families</a>. The test inside a single work counts occurrences in that work. All comparison units outside QA are blocks of 900 words, including final partial blocks. The populations differ substantially in subject, length and structure.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Population</th>
+<th align="right">Candidate triples</th>
+<th align="right">Disjoint and ordered</th>
+<th align="right">Most runs ignoring order</th>
+<th align="right">Most after requiring order</th>
+<th align="right">Flags</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>QA</td>
+<td align="right">126</td>
+<td align="right">21</td>
+<td align="right">10</td>
+<td align="right">3</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>Other BB, within 99 works</td>
+<td align="right">1,870</td>
+<td align="right">288</td>
+<td align="right">11</td>
+<td align="right">6</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>Other BB, across 1,964 units</td>
+<td align="right">443</td>
+<td align="right">143</td>
+<td align="right">26</td>
+<td align="right">7</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>BH, within 342 works</td>
+<td align="right">93</td>
+<td align="right">27</td>
+<td align="right">5</td>
+<td align="right">4</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>BH, across 13,510 units</td>
+<td align="right">167</td>
+<td align="right">94</td>
+<td align="right">8</td>
+<td align="right">4</td>
+<td align="right">0</td>
+</tr>
+</tbody></table></div>
+<p>In QA the next highest raw count is five. The ten runs in 101 remain at five and seven words but fail the disjoint order check both times. With six words, 101 words 312–317 return to 96 words 40–45. The expression <strong>وقد كان الأمر في</strong> occurs in 21 QA chapters. Five words give another inversion and an overlap. All conflicts are retained in the <a href="../alternations.json">rankings and diagnostics</a>. The thresholds were chosen after seeing the example. Triples reuse many of the same passages. No independent sampling probability follows from the ranks.</p>
+<h2>Spacing and familiar language</h2>
+<ul>
+<li>A separate implementation given only the chapter and Qurʾān loaders replicated the 32 merged spans and the six-word exception. Both implementations found ten runs with 30 or 35 consecutive letters after removing spaces. Starts increase in both sources, with one letter shared at a boundary in chapter 101 and one shared in 17. With 40 letters only five runs survive. <a href="../sensitivity.json">Positions and checks</a>.</li>
+<li>Excluding all six-word matches containing even a four-word sequence in the reference Qurʾān retains 303 words and all ten runs. The inversion remains. Requiring every four-word part to be absent outside the pair across the collection retains 245 and removes the inversion. These filters were added after seeing the exception. They cannot rescue the first prediction.</li>
+<li>In a <a href="../rarity/">further comparison</a>, every four-word part must occur exactly twice across both authors and the 111 chapters together. Each occurrence must be in a different unit. Six words remain the minimum span. Only eight QA triples are eligible. Three are disjoint and ordered. The sole flag is 101 with 17 and 96, with 28 spans covering 53 and 192 words. Of the other candidates, 5 of 9 in single BB works, 40 of 51 across BB and 50 of 55 across BH are ordered, with maxima of three, five and six runs. There are no eligible triples in single BH works. None of these outside comparisons meets the flag. <a href="../rarity.json">Results</a>.</li>
+</ul>
+<h2>How apparent alternation can arise</h2>
+<p>Before applying order, the BB example with 26 runs compares the prayers of affirmation, negation and affirmation of affirmation (BB00127, BB00178, BB00192). The invocations repeatedly return to the same construction around letter names. In the stricter comparison the top across-work BB example concerns red, green and white light. Allow all shared strings of six words back in. Of 437 words in the red prayer covered by either parallel, <strong>289</strong> are covered by both.</p>
+<p>In the strongest stricter BH example, <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/epistle-son-wolf/3">the Epistle to the Son of the Wolf</a> openly quotes the Tablet to the Czar. A second inventory record, <a href="https://portlandiator.github.io/PI_browser/?id=BH08663&amp;lang=original">BH08663</a>, shares part of the same passage. In the long tablet, <a href="https://portlandiator.github.io/PI_browser/?id=BH01042&amp;lang=original">BH01042</a>, the renewed address includes <strong>مرّة أخرى</strong>. The short record jumps straight into the words concerning the prison. Small differences between overlapping versions make the closest match change sides. In the matched blocks, 44 of 311 covered words belong to both.</p>
+<p>For 101, only <strong>6 of 372</strong> covered words belong to both at six words. At four words the proportion rises to 85 of 477. <a href="../overlap.json">Overlap counts</a>. The two parallels are more distinct at the longer length. This benchmark cannot distinguish all possible sources. In particular, <a href="https://quran.com/8/53">Q 8.53–54</a>, <a href="https://quran.com/8/61">8.61–63</a> and <a href="https://quran.com/8/74">8.74–75</a> provide an ordinary reason to move through related subjects in that order. Some common wording is paraphrase of the same source even when every exact four-word match to the source is removed.</p>
+<h2>Evidence and reproduction</h2>
+<p>Use the <a href="../../partial-inventory/snapshot.json">pinned collection</a>, the unchanged text-family assignments and <a href="https://cdn.jsdelivr.net/npm/quran-json@3.1.2/dist/quran.json">Qurʾān 3.1.2</a>. The scripts check the archive and source hashes. Run from the repository root with Python 3.9 or later. The following commands compare outputs with the stored data. Add --write to an individual command only to regenerate its files.</p>
+<pre><code>for program in forecast check double interleave audit rarity overlap
+do
+  python3 research/verse-spans/$program.py ../PI_browser/data/collection quran.json || break
+done
+</code></pre>
+<p>The pre-score choices are saved separately from the observed words. <a href="../split/">The initial plan</a>, <a href="../rules/">masking rules</a>, <a href="../double/">paired forecast</a>, <a href="../copies/">manuscript checks</a>, <a href="../alternation/">two-source test</a> and <a href="../rarity/">rarity test</a> distinguish advance choices from follow-up work. Source letters for the verse map are folded more aggressively than words for the comparisons. Matching positions for the latter use the normalized tokens of the <a href="../../quotation-windows/windows.py">quotation study</a>, including its treatment of separated conjunctions.</p>
+<p>The literature search included the chapter numbers and titles, Q 8 and al-Anfāl, the Arabic counsel about the deniers, and Persian searches for repetition in the Sūrat al-Bāb, Sūrat al-Qitāl and Sūrat al-ʿIbāda. See the <a href="../witnesses/">chapter studies</a> and <a href="../results/">known examples</a>. The searches recovered source text and general discussions of exegetical rewriting. I did not locate an analysis of these exact alternating passages. Unindexed scholarship and other recensions remain open questions.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

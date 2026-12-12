@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+[Three tellings in the Qayyúmu’l-Asmá’](verse-spans/README.md) · [The manuscript readings](verse-spans/witnesses.md) · [Forecasting the next passage](verse-spans/results.md) · [Controls and reproduction](verse-spans/controls.md)
+
 [The seventeen directions](friday-counts/README.md) · [The wall and the chapter of Unity](friday-counts/arithmetic.md) · [Two sermons](friday-counts/sermons.md) · [Evidence and reproduction](friday-counts/reproduce.md)
 
 [The eleven stages](one-and-he/README.md) · [The order of the gates](one-and-he/stages.md) · [Two disputed letter names](one-and-he/names.md) · [Five and six invocations](one-and-he/recitations.md)

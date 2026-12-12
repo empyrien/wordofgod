@@ -1,0 +1,6162 @@
+{
+ "blocks": {
+  "BH": 13510,
+  "first": 23,
+  "second": 23,
+  "train": 65
+ },
+ "edges": [
+  {
+   "after": null,
+   "back": false,
+   "before": "3.64",
+   "distance": null,
+   "far": false,
+   "group": "train",
+   "prior": "3",
+   "success": false,
+   "unit": "4"
+  },
+  {
+   "after": null,
+   "back": false,
+   "before": "67.29",
+   "distance": null,
+   "far": false,
+   "group": "train",
+   "prior": "22",
+   "success": false,
+   "unit": "23"
+  },
+  {
+   "after": null,
+   "back": false,
+   "before": "17.60",
+   "distance": null,
+   "far": false,
+   "group": "train",
+   "prior": "29",
+   "success": false,
+   "unit": "30"
+  },
+  {
+   "after": "18.1",
+   "back": false,
+   "before": "22.54",
+   "distance": -508,
+   "far": false,
+   "group": "train",
+   "prior": "36",
+   "success": false,
+   "unit": "37"
+  },
+  {
+   "after": "33.6",
+   "back": false,
+   "before": "18.51",
+   "distance": 1348,
+   "far": false,
+   "group": "train",
+   "prior": "37",
+   "success": false,
+   "unit": "38"
+  },
+  {
+   "after": "33.17",
+   "back": false,
+   "before": "33.10",
+   "distance": 7,
+   "far": false,
+   "group": "train",
+   "prior": "38",
+   "success": true,
+   "unit": "39"
+  },
+  {
+   "after": null,
+   "back": false,
+   "before": "33.48",
+   "distance": null,
+   "far": false,
+   "group": "train",
+   "prior": "39",
+   "success": false,
+   "unit": "40"
+  },
+  {
+   "after": "4.56",
+   "back": false,
+   "before": "3.103",
+   "distance": 153,
+   "far": false,
+   "group": "train",
+   "prior": "46",
+   "success": false,
+   "unit": "47"
+  },
+  {
+   "after": "3.164",
+   "back": false,
+   "before": "4.100",
+   "distance": -136,
+   "far": false,
+   "group": "train",
+   "prior": "47",
+   "success": false,
+   "unit": "48"
+  },
+  {
+   "after": "2.183",
+   "back": false,
+   "before": "3.191",
+   "distance": -294,
+   "far": false,
+   "group": "train",
+   "prior": "48",
+   "success": false,
+   "unit": "49"
+  },
+  {
+   "after": null,
+   "back": false,
+   "before": "2.277",
+   "distance": null,
+   "far": false,
+   "group": "train",
+   "prior": "49",
+   "success": false,
+   "unit": "50"
+  },
+  {
+   "after": "2.8",
+   "back": false,
+   "before": "4.87",
+   "distance": -565,
+   "far": false,
+   "group": "train",
+   "prior": "51",
+   "success": false,
+   "unit": "52"
+  },
+  {
+   "after": null,
+   "back": false,
+   "before": "2.28",
+   "distance": null,
+   "far": false,
+   "group": "train",
+   "prior": "52",
+   "success": false,
+   "unit": "53"
+  },
+  {
+   "after": "2.79",
+   "back": false,
+   "before": "18.80",
+   "distance": -2134,
+   "far": false,
+   "group": "train",
+   "prior": "54",
+   "success": false,
+   "unit": "55"
+  },
+  {
+   "after": "2.130",
+   "back": false,
+   "before": "2.125",
+   "distance": 5,
+   "far": false,
+   "group": "train",
+   "prior": "55",
+   "success": true,
+   "unit": "56"
+  },
+  {
+   "after": null,
+   "back": false,
+   "before": "2.189",
+   "distance": null,
+   "far": false,
+   "group": "train",
+   "prior": "56",
+   "success": false,
+   "unit": "57"
+  },
+  {
+   "after": "4.105",
+   "back": false,
+   "before": "21.87",
+   "distance": -1972,
+   "far": false,
+   "group": "train",
+   "prior": "59",
+   "success": false,
+   "unit": "60"
+  },
+  {
+   "after": "4.145",
+   "back": false,
+   "before": "4.136",
+   "distance": 9,
+   "far": false,
+   "group": "train",
+   "prior": "60",
+   "success": true,
+   "unit": "61"
+  },
+  {
+   "after": "5.18",
+   "back": false,
+   "before": "4.175",
+   "distance": 19,
+   "far": false,
+   "group": "train",
+   "prior": "61",
+   "success": true,
+   "unit": "62"
+  },
+  {
+   "after": null,
+   "back": false,
+   "before": "5.73",
+   "distance": null,
+   "far": false,
+   "group": "train",
+   "prior": "62",
+   "success": false,
+   "unit": "63"
+  },
+  {
+   "after": "6.44",
+   "back": false,
+   "before": "6.34",
+   "distance": 10,
+   "far": false,
+   "group": "train",
+   "prior": "64",
+   "success": true,
+   "unit": "65"
+  },
+  {
+   "after": "6.89",
+   "back": false,
+   "before": "6.79",
+   "distance": 10,
+   "far": false,
+   "group": "first",
+   "prior": "65",
+   "success": true,
+   "unit": "66"
+  },
+  {
+   "after": "7.8",
+   "back": false,
+   "before": "6.153",
+   "distance": 20,
+   "far": false,
+   "group": "first",
+   "prior": "66",
+   "success": true,
+   "unit": "67"
+  },
+  {
+   "after": "7.59",
+   "back": false,
+   "before": "7.50",
+   "distance": 9,
+   "far": false,
+   "group": "first",
+   "prior": "67",
+   "success": true,
+   "unit": "68"
+  },
+  {
+   "after": "7.158",
+   "back": false,
+   "before": "7.137",
+   "distance": 21,
+   "far": false,
+   "group": "first",
+   "prior": "68",
+   "success": true,
+   "unit": "69"
+  },
+  {
+   "after": "9.31",
+   "back": false,
+   "before": "7.194",
+   "distance": 118,
+   "far": false,
+   "group": "first",
+   "prior": "69",
+   "success": false,
+   "unit": "70"
+  },
+  {
+   "after": "9.107",
+   "back": false,
+   "before": "9.102",
+   "distance": 5,
+   "far": false,
+   "group": "first",
+   "prior": "70",
+   "success": true,
+   "unit": "71"
+  },
+  {
+   "after": "10.18",
+   "back": false,
+   "before": "9.129",
+   "distance": 18,
+   "far": false,
+   "group": "first",
+   "prior": "71",
+   "success": true,
+   "unit": "72"
+  },
+  {
+   "after": "18.9",
+   "back": false,
+   "before": "10.31",
+   "distance": 754,
+   "far": false,
+   "group": "first",
+   "prior": "72",
+   "success": false,
+   "unit": "73"
+  },
+  {
+   "after": "10.39",
+   "back": false,
+   "before": "18.49",
+   "distance": -786,
+   "far": false,
+   "group": "first",
+   "prior": "73",
+   "success": false,
+   "unit": "74"
+  },
+  {
+   "after": null,
+   "back": false,
+   "before": "10.53",
+   "distance": null,
+   "far": false,
+   "group": "first",
+   "prior": "74",
+   "success": false,
+   "unit": "75"
+  },
+  {
+   "after": null,
+   "back": false,
+   "before": "18.90",
+   "distance": null,
+   "far": false,
+   "group": "first",
+   "prior": "76",
+   "success": false,
+   "unit": "77"
+  },
+  {
+   "after": null,
+   "back": false,
+   "before": "10.87",
+   "distance": null,
+   "far": false,
+   "group": "first",
+   "prior": "80",
+   "success": false,
+   "unit": "81"
+  },
+  {
+   "after": "11.88",
+   "back": false,
+   "before": "11.54",
+   "distance": 34,
+   "far": false,
+   "group": "first",
+   "prior": "82",
+   "success": true,
+   "unit": "83"
+  },
+  {
+   "after": "11.118",
+   "back": false,
+   "before": "11.103",
+   "distance": 15,
+   "far": false,
+   "group": "first",
+   "prior": "83",
+   "success": true,
+   "unit": "84"
+  },
+  {
+   "after": null,
+   "back": false,
+   "before": "11.121",
+   "distance": null,
+   "far": false,
+   "group": "first",
+   "prior": "84",
+   "success": false,
+   "unit": "85"
+  },
+  {
+   "after": "14.17",
+   "back": false,
+   "before": "13.39",
+   "distance": 21,
+   "far": false,
+   "group": "first",
+   "prior": "86",
+   "success": true,
+   "unit": "87"
+  },
+  {
+   "after": "15.13",
+   "back": false,
+   "before": "14.50",
+   "distance": 15,
+   "far": false,
+   "group": "first",
+   "prior": "87",
+   "success": true,
+   "unit": "88"
+  },
+  {
+   "after": "15.94",
+   "back": false,
+   "before": "15.26",
+   "distance": 68,
+   "far": true,
+   "group": "second",
+   "prior": "88",
+   "success": false,
+   "unit": "89"
+  },
+  {
+   "after": "16.23",
+   "back": false,
+   "before": "15.98",
+   "distance": 24,
+   "far": false,
+   "group": "second",
+   "prior": "89",
+   "success": true,
+   "unit": "90"
+  },
+  {
+   "after": null,
+   "back": false,
+   "before": "16.40",
+   "distance": null,
+   "far": false,
+   "group": "second",
+   "prior": "90",
+   "success": false,
+   "unit": "91"
+  },
+  {
+   "after": "16.80",
+   "back": true,
+   "before": "16.90",
+   "distance": -10,
+   "far": false,
+   "group": "second",
+   "prior": "93",
+   "success": false,
+   "unit": "94"
+  },
+  {
+   "after": "17.72",
+   "back": false,
+   "before": "16.127",
+   "distance": 73,
+   "far": true,
+   "group": "second",
+   "prior": "94",
+   "success": false,
+   "unit": "95"
+  },
+  {
+   "after": "8.45",
+   "back": false,
+   "before": "17.88",
+   "distance": -912,
+   "far": false,
+   "group": "second",
+   "prior": "95",
+   "success": false,
+   "unit": "96"
+  },
+  {
+   "after": "33.23",
+   "back": false,
+   "before": "8.72",
+   "distance": 2324,
+   "far": false,
+   "group": "second",
+   "prior": "96",
+   "success": false,
+   "unit": "97"
+  },
+  {
+   "after": "4.61",
+   "back": false,
+   "before": "33.39",
+   "distance": -3018,
+   "far": false,
+   "group": "second",
+   "prior": "97",
+   "success": false,
+   "unit": "98"
+  },
+  {
+   "after": "2.249",
+   "back": false,
+   "before": "4.84",
+   "distance": -321,
+   "far": false,
+   "group": "second",
+   "prior": "98",
+   "success": false,
+   "unit": "99"
+  },
+  {
+   "after": "8.8",
+   "back": false,
+   "before": "2.256",
+   "distance": 905,
+   "far": false,
+   "group": "second",
+   "prior": "99",
+   "success": false,
+   "unit": "100"
+  },
+  {
+   "after": "8.33",
+   "back": false,
+   "before": "8.24",
+   "distance": 9,
+   "far": false,
+   "group": "second",
+   "prior": "100",
+   "success": true,
+   "unit": "101"
+  },
+  {
+   "after": "9.25",
+   "back": false,
+   "before": "8.72",
+   "distance": 28,
+   "far": false,
+   "group": "second",
+   "prior": "101",
+   "success": true,
+   "unit": "102"
+  },
+  {
+   "after": null,
+   "back": false,
+   "before": "9.117",
+   "distance": null,
+   "far": false,
+   "group": "second",
+   "prior": "102",
+   "success": false,
+   "unit": "103"
+  },
+  {
+   "after": null,
+   "back": false,
+   "before": "4.41",
+   "distance": null,
+   "far": false,
+   "group": "second",
+   "prior": "107",
+   "success": false,
+   "unit": "108"
+  },
+  {
+   "after": null,
+   "back": false,
+   "before": "2.12",
+   "distance": null,
+   "far": false,
+   "group": "BH",
+   "prior": "BH00020.5",
+   "success": false,
+   "unit": "BH00020.6"
+  },
+  {
+   "after": "10.36",
+   "back": false,
+   "before": "17.93",
+   "distance": -722,
+   "far": false,
+   "group": "BH",
+   "prior": "BH00095.2",
+   "success": false,
+   "unit": "BH00095.3"
+  },
+  {
+   "after": null,
+   "back": false,
+   "before": "10.43",
+   "distance": null,
+   "far": false,
+   "group": "BH",
+   "prior": "BH00095.3",
+   "success": false,
+   "unit": "BH00095.4"
+  },
+  {
+   "after": null,
+   "back": false,
+   "before": "17.95",
+   "distance": null,
+   "far": false,
+   "group": "BH",
+   "prior": "BH00168.2",
+   "success": false,
+   "unit": "BH00168.3"
+  },
+  {
+   "after": null,
+   "back": false,
+   "before": "3.99",
+   "distance": null,
+   "far": false,
+   "group": "BH",
+   "prior": "BH00002.2",
+   "success": false,
+   "unit": "BH00002.3"
+  },
+  {
+   "after": null,
+   "back": false,
+   "before": "26.21",
+   "distance": null,
+   "far": false,
+   "group": "BH",
+   "prior": "BH00002.8",
+   "success": false,
+   "unit": "BH00002.9"
+  },
+  {
+   "after": null,
+   "back": false,
+   "before": "50.21",
+   "distance": null,
+   "far": false,
+   "group": "BH",
+   "prior": "BH00002.16",
+   "success": false,
+   "unit": "BH00002.17"
+  },
+  {
+   "after": null,
+   "back": false,
+   "before": "45.25",
+   "distance": null,
+   "far": false,
+   "group": "BH",
+   "prior": "BH00002.29",
+   "success": false,
+   "unit": "BH00002.30"
+  },
+  {
+   "after": null,
+   "back": false,
+   "before": "40.27",
+   "distance": null,
+   "far": false,
+   "group": "BH",
+   "prior": "BH00005.10",
+   "success": false,
+   "unit": "BH00005.11"
+  },
+  {
+   "after": null,
+   "back": false,
+   "before": "20.14",
+   "distance": null,
+   "far": false,
+   "group": "BH",
+   "prior": "BH00005.18",
+   "success": false,
+   "unit": "BH00005.19"
+  },
+  {
+   "after": null,
+   "back": false,
+   "before": "24.19",
+   "distance": null,
+   "far": false,
+   "group": "BH",
+   "prior": "BH00717.1",
+   "success": false,
+   "unit": "BH00717.2"
+  }
+ ],
+ "traces": [
+  {
+   "chapter": "1",
+   "family": "1",
+   "first": 3,
+   "group": "train",
+   "last": 19,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 179,
+     "paragraph": 4,
+     "src": 4,
+     "stop": 11,
+     "verse": 18,
+     "width": 22,
+     "word": 174
+    }
+   ],
+   "surah": 3,
+   "tokens": 746
+  },
+  {
+   "chapter": "2",
+   "family": "2",
+   "first": 22,
+   "group": "train",
+   "last": 33,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 514,
+     "paragraph": 31,
+     "src": 2,
+     "stop": 6,
+     "verse": 281,
+     "width": 17,
+     "word": 510
+    },
+    {
+     "end": 546,
+     "paragraph": 31,
+     "src": 3,
+     "stop": 12,
+     "verse": 285,
+     "width": 30,
+     "word": 537
+    }
+   ],
+   "surah": 2,
+   "tokens": 683
+  },
+  {
+   "chapter": "3",
+   "family": "3",
+   "first": 36,
+   "group": "train",
+   "last": 58,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 118,
+     "paragraph": 38,
+     "src": 3,
+     "stop": 11,
+     "verse": 5,
+     "width": 23,
+     "word": 110
+    },
+    {
+     "end": 175,
+     "paragraph": 39,
+     "src": 27,
+     "stop": 32,
+     "verse": 7,
+     "width": 16,
+     "word": 170
+    },
+    {
+     "end": 202,
+     "paragraph": 40,
+     "src": 5,
+     "stop": 11,
+     "verse": 8,
+     "width": 20,
+     "word": 196
+    },
+    {
+     "end": 446,
+     "paragraph": 45,
+     "src": 7,
+     "stop": 10,
+     "verse": 28,
+     "width": 12,
+     "word": 443
+    },
+    {
+     "end": 770,
+     "paragraph": 56,
+     "src": 6,
+     "stop": 8,
+     "verse": 55,
+     "width": 13,
+     "word": 768
+    },
+    {
+     "end": 935,
+     "paragraph": 58,
+     "src": 21,
+     "stop": 25,
+     "verse": 64,
+     "width": 14,
+     "word": 931
+    }
+   ],
+   "surah": 3,
+   "tokens": 947
+  },
+  {
+   "chapter": "4",
+   "family": "4",
+   "first": 61,
+   "group": "train",
+   "last": 70,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 612,
+     "paragraph": 69,
+     "src": 6,
+     "stop": 15,
+     "verse": 37,
+     "width": 29,
+     "word": 603
+    }
+   ],
+   "surah": 18,
+   "tokens": 634
+  },
+  {
+   "chapter": "5",
+   "family": "5",
+   "first": 73,
+   "group": "train",
+   "last": 82,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 520,
+     "paragraph": 81,
+     "src": 1,
+     "stop": 6,
+     "verse": 20,
+     "width": 19,
+     "word": 515
+    }
+   ],
+   "surah": 13,
+   "tokens": 629
+  },
+  {
+   "chapter": "6",
+   "family": "6",
+   "first": 85,
+   "group": "train",
+   "last": 91,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 74,
+     "paragraph": 86,
+     "src": 1,
+     "stop": 4,
+     "verse": 7,
+     "width": 14,
+     "word": 71
+    },
+    {
+     "end": 89,
+     "paragraph": 86,
+     "src": 1,
+     "stop": 4,
+     "verse": 8,
+     "width": 14,
+     "word": 86
+    }
+   ],
+   "surah": 99,
+   "tokens": 597
+  },
+  {
+   "chapter": "7",
+   "family": "7",
+   "first": 94,
+   "group": "train",
+   "last": 104,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 34,
+     "paragraph": 95,
+     "src": 7,
+     "stop": 8,
+     "verse": 1,
+     "width": 12,
+     "word": 33
+    },
+    {
+     "end": 430,
+     "paragraph": 101,
+     "src": 1,
+     "stop": 5,
+     "verse": 26,
+     "width": 19,
+     "word": 426
+    }
+   ],
+   "surah": 25,
+   "tokens": 586
+  },
+  {
+   "chapter": "8",
+   "family": "8",
+   "first": 107,
+   "group": "train",
+   "last": 116,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 516,
+     "paragraph": 116,
+     "src": 3,
+     "stop": 7,
+     "verse": 114,
+     "width": 15,
+     "word": 512
+    }
+   ],
+   "surah": 11,
+   "tokens": 531
+  },
+  {
+   "chapter": "9",
+   "family": "9",
+   "first": 119,
+   "group": "train",
+   "last": 128,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 393,
+     "paragraph": 124,
+     "src": 3,
+     "stop": 11,
+     "verse": 88,
+     "width": 26,
+     "word": 385
+    }
+   ],
+   "surah": 17,
+   "tokens": 630
+  },
+  {
+   "chapter": "10",
+   "family": "10",
+   "first": 131,
+   "group": "train",
+   "last": 145,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 374,
+     "paragraph": 139,
+     "src": 6,
+     "stop": 12,
+     "verse": 21,
+     "width": 22,
+     "word": 368
+    }
+   ],
+   "surah": 57,
+   "tokens": 595
+  },
+  {
+   "chapter": "11",
+   "family": "11",
+   "first": 148,
+   "group": "train",
+   "last": 162,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 198,
+     "paragraph": 152,
+     "src": 13,
+     "stop": 21,
+     "verse": 12,
+     "width": 22,
+     "word": 190
+    }
+   ],
+   "surah": 65,
+   "tokens": 628
+  },
+  {
+   "chapter": "12",
+   "family": "12",
+   "first": 165,
+   "group": "train",
+   "last": 182,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 260,
+     "paragraph": 172,
+     "src": 4,
+     "stop": 12,
+     "verse": 72,
+     "width": 36,
+     "word": 252
+    }
+   ],
+   "surah": 33,
+   "tokens": 742
+  },
+  {
+   "chapter": "13",
+   "family": "13",
+   "first": 185,
+   "group": "train",
+   "last": 206,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 128,
+     "paragraph": 189,
+     "src": 23,
+     "stop": 25,
+     "verse": 35,
+     "width": 12,
+     "word": 126
+    },
+    {
+     "end": 198,
+     "paragraph": 191,
+     "src": 20,
+     "stop": 23,
+     "verse": 62,
+     "width": 15,
+     "word": 195
+    }
+   ],
+   "surah": 24,
+   "tokens": 668
+  },
+  {
+   "chapter": "14",
+   "family": "14",
+   "first": 209,
+   "group": "train",
+   "last": 229,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 512,
+     "paragraph": 226,
+     "src": 1,
+     "stop": 7,
+     "verse": 13,
+     "width": 28,
+     "word": 506
+    }
+   ],
+   "surah": 13,
+   "tokens": 655
+  },
+  {
+   "chapter": "15",
+   "family": "15",
+   "first": 232,
+   "group": "train",
+   "last": 259,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 303,
+     "paragraph": 243,
+     "src": 6,
+     "stop": 11,
+     "verse": 17,
+     "width": 18,
+     "word": 298
+    }
+   ],
+   "surah": 8,
+   "tokens": 649
+  },
+  {
+   "chapter": "16",
+   "family": "16",
+   "first": 262,
+   "group": "train",
+   "last": 290,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 647,
+     "paragraph": 289,
+     "src": 26,
+     "stop": 31,
+     "verse": 7,
+     "width": 25,
+     "word": 642
+    }
+   ],
+   "surah": 59,
+   "tokens": 672
+  },
+  {
+   "chapter": "17",
+   "family": "17",
+   "first": 293,
+   "group": "train",
+   "last": 311,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 403,
+     "paragraph": 298,
+     "src": 1,
+     "stop": 11,
+     "verse": 14,
+     "width": 26,
+     "word": 393
+    }
+   ],
+   "surah": 20,
+   "tokens": 837
+  },
+  {
+   "chapter": "18",
+   "family": "18",
+   "first": 314,
+   "group": "train",
+   "last": 338,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 318,
+     "paragraph": 325,
+     "src": 14,
+     "stop": 18,
+     "verse": 167,
+     "width": 20,
+     "word": 314
+    }
+   ],
+   "surah": 2,
+   "tokens": 634
+  },
+  {
+   "chapter": "19",
+   "family": "19",
+   "first": 341,
+   "group": "train",
+   "last": 364,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 442,
+     "paragraph": 359,
+     "src": 1,
+     "stop": 4,
+     "verse": 26,
+     "width": 18,
+     "word": 439
+    }
+   ],
+   "surah": 25,
+   "tokens": 565
+  },
+  {
+   "chapter": "20",
+   "family": "20",
+   "first": 367,
+   "group": "train",
+   "last": 394,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 572,
+     "paragraph": 389,
+     "src": 16,
+     "stop": 21,
+     "verse": 9,
+     "width": 19,
+     "word": 567
+    }
+   ],
+   "surah": 33,
+   "tokens": 768
+  },
+  {
+   "chapter": "21",
+   "family": "21",
+   "first": 397,
+   "group": "train",
+   "last": 419,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 698,
+     "paragraph": 416,
+     "src": 33,
+     "stop": 39,
+     "verse": 94,
+     "width": 19,
+     "word": 693
+    }
+   ],
+   "surah": 4,
+   "tokens": 743
+  },
+  {
+   "chapter": "22",
+   "family": "22",
+   "first": 422,
+   "group": "train",
+   "last": 445,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 216,
+     "paragraph": 428,
+     "src": 1,
+     "stop": 4,
+     "verse": 12,
+     "width": 14,
+     "word": 213
+    },
+    {
+     "end": 243,
+     "paragraph": 429,
+     "src": 1,
+     "stop": 6,
+     "verse": 14,
+     "width": 14,
+     "word": 238
+    },
+    {
+     "end": 379,
+     "paragraph": 433,
+     "src": 2,
+     "stop": 6,
+     "verse": 29,
+     "width": 12,
+     "word": 375
+    }
+   ],
+   "surah": 67,
+   "tokens": 806
+  },
+  {
+   "chapter": "23",
+   "family": "23",
+   "first": 448,
+   "group": "train",
+   "last": 471,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 108,
+     "paragraph": 453,
+     "src": 9,
+     "stop": 16,
+     "verse": 15,
+     "width": 29,
+     "word": 101
+    }
+   ],
+   "surah": 3,
+   "tokens": 601
+  },
+  {
+   "chapter": "24",
+   "family": "24",
+   "first": 474,
+   "group": "train",
+   "last": 504,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 128,
+     "paragraph": 478,
+     "src": 1,
+     "stop": 5,
+     "verse": 3,
+     "width": 14,
+     "word": 124
+    },
+    {
+     "end": 172,
+     "paragraph": 480,
+     "src": 1,
+     "stop": 4,
+     "verse": 4,
+     "width": 17,
+     "word": 169
+    }
+   ],
+   "surah": 97,
+   "tokens": 890
+  },
+  {
+   "chapter": "25",
+   "family": "25",
+   "first": 507,
+   "group": "train",
+   "last": 526,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 354,
+     "paragraph": 511,
+     "src": 8,
+     "stop": 10,
+     "verse": 7,
+     "width": 14,
+     "word": 352
+    },
+    {
+     "end": 574,
+     "paragraph": 516,
+     "src": 11,
+     "stop": 13,
+     "verse": 43,
+     "width": 14,
+     "word": 572
+    }
+   ],
+   "surah": 33,
+   "tokens": 838
+  },
+  {
+   "chapter": "26",
+   "family": "26",
+   "first": 529,
+   "group": "train",
+   "last": 569,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 312,
+     "paragraph": 548,
+     "src": 13,
+     "stop": 28,
+     "verse": 35,
+     "width": 40,
+     "word": 297
+    }
+   ],
+   "surah": 10,
+   "tokens": 742
+  },
+  {
+   "chapter": "27",
+   "family": "27",
+   "first": 572,
+   "group": "train",
+   "last": 598,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 650,
+     "paragraph": 586,
+     "src": 4,
+     "stop": 7,
+     "verse": 12,
+     "width": 12,
+     "word": 647
+    },
+    {
+     "end": 1015,
+     "paragraph": 593,
+     "src": 2,
+     "stop": 7,
+     "verse": 24,
+     "width": 15,
+     "word": 1010
+    }
+   ],
+   "surah": 17,
+   "tokens": 1234
+  },
+  {
+   "chapter": "28",
+   "family": "28",
+   "first": 601,
+   "group": "train",
+   "last": 633,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 1324,
+     "paragraph": 630,
+     "src": 1,
+     "stop": 9,
+     "verse": 30,
+     "width": 31,
+     "word": 1316
+    }
+   ],
+   "surah": 50,
+   "tokens": 1401
+  },
+  {
+   "chapter": "29",
+   "family": "29",
+   "first": 636,
+   "group": "train",
+   "last": 670,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 69,
+     "paragraph": 638,
+     "src": 6,
+     "stop": 8,
+     "verse": 35,
+     "width": 16,
+     "word": 67
+    },
+    {
+     "end": 94,
+     "paragraph": 638,
+     "src": 8,
+     "stop": 11,
+     "verse": 36,
+     "width": 15,
+     "word": 91
+    },
+    {
+     "end": 795,
+     "paragraph": 650,
+     "src": 7,
+     "stop": 10,
+     "verse": 55,
+     "width": 13,
+     "word": 792
+    },
+    {
+     "end": 813,
+     "paragraph": 651,
+     "src": 2,
+     "stop": 6,
+     "verse": 58,
+     "width": 16,
+     "word": 809
+    },
+    {
+     "end": 837,
+     "paragraph": 652,
+     "src": 16,
+     "stop": 17,
+     "verse": 60,
+     "width": 12,
+     "word": 836
+    }
+   ],
+   "surah": 17,
+   "tokens": 1286
+  },
+  {
+   "chapter": "30",
+   "family": "30",
+   "first": 673,
+   "group": "train",
+   "last": 702,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 363,
+     "paragraph": 690,
+     "src": 14,
+     "stop": 18,
+     "verse": 11,
+     "width": 14,
+     "word": 359
+    },
+    {
+     "end": 724,
+     "paragraph": 700,
+     "src": 2,
+     "stop": 5,
+     "verse": 17,
+     "width": 12,
+     "word": 722
+    }
+   ],
+   "surah": 42,
+   "tokens": 817
+  },
+  {
+   "chapter": "31",
+   "family": "31",
+   "first": 705,
+   "group": "train",
+   "last": 727,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 421,
+     "paragraph": 717,
+     "src": 1,
+     "stop": 5,
+     "verse": 29,
+     "width": 19,
+     "word": 417
+    }
+   ],
+   "surah": 45,
+   "tokens": 724
+  },
+  {
+   "chapter": "32",
+   "family": "32",
+   "first": 730,
+   "group": "train",
+   "last": 759,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 337,
+     "paragraph": 737,
+     "src": 1,
+     "stop": 8,
+     "verse": 23,
+     "width": 15,
+     "word": 330
+    }
+   ],
+   "surah": 59,
+   "tokens": 844
+  },
+  {
+   "chapter": "33",
+   "family": "33",
+   "first": 762,
+   "group": "train",
+   "last": 783,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 447,
+     "paragraph": 776,
+     "src": 6,
+     "stop": 10,
+     "verse": 60,
+     "width": 19,
+     "word": 443
+    }
+   ],
+   "surah": 40,
+   "tokens": 780
+  },
+  {
+   "chapter": "34",
+   "family": "34",
+   "first": 786,
+   "group": "train",
+   "last": 817,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 636,
+     "paragraph": 809,
+     "src": 1,
+     "stop": 6,
+     "verse": 15,
+     "width": 21,
+     "word": 631
+    }
+   ],
+   "surah": 13,
+   "tokens": 793
+  },
+  {
+   "chapter": "35",
+   "family": "35",
+   "first": 820,
+   "group": "train",
+   "last": 839,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 101,
+     "paragraph": 823,
+     "src": 7,
+     "stop": 10,
+     "verse": 60,
+     "width": 18,
+     "word": 98
+    },
+    {
+     "end": 166,
+     "paragraph": 824,
+     "src": 4,
+     "stop": 10,
+     "verse": 62,
+     "width": 13,
+     "word": 160
+    }
+   ],
+   "surah": 40,
+   "tokens": 592
+  },
+  {
+   "chapter": "36",
+   "family": "36",
+   "first": 842,
+   "group": "train",
+   "last": 854,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 166,
+     "paragraph": 845,
+     "src": 4,
+     "stop": 8,
+     "verse": 48,
+     "width": 15,
+     "word": 162
+    },
+    {
+     "end": 202,
+     "paragraph": 845,
+     "src": 16,
+     "stop": 20,
+     "verse": 52,
+     "width": 18,
+     "word": 197
+    },
+    {
+     "end": 273,
+     "paragraph": 847,
+     "src": 1,
+     "stop": 5,
+     "verse": 54,
+     "width": 16,
+     "word": 269
+    }
+   ],
+   "surah": 22,
+   "tokens": 657
+  },
+  {
+   "chapter": "37",
+   "family": "37",
+   "first": 857,
+   "group": "train",
+   "last": 873,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 34,
+     "paragraph": 858,
+     "src": 1,
+     "stop": 7,
+     "verse": 1,
+     "width": 24,
+     "word": 29
+    },
+    {
+     "end": 51,
+     "paragraph": 858,
+     "src": 7,
+     "stop": 15,
+     "verse": 2,
+     "width": 34,
+     "word": 43
+    },
+    {
+     "end": 185,
+     "paragraph": 860,
+     "src": 8,
+     "stop": 14,
+     "verse": 5,
+     "width": 25,
+     "word": 179
+    },
+    {
+     "end": 200,
+     "paragraph": 860,
+     "src": 2,
+     "stop": 7,
+     "verse": 7,
+     "width": 16,
+     "word": 195
+    },
+    {
+     "end": 211,
+     "paragraph": 861,
+     "src": 1,
+     "stop": 6,
+     "verse": 9,
+     "width": 19,
+     "word": 206
+    },
+    {
+     "end": 293,
+     "paragraph": 862,
+     "src": 16,
+     "stop": 19,
+     "verse": 22,
+     "width": 13,
+     "word": 290
+    },
+    {
+     "end": 321,
+     "paragraph": 862,
+     "src": 5,
+     "stop": 10,
+     "verse": 29,
+     "width": 20,
+     "word": 316
+    },
+    {
+     "end": 374,
+     "paragraph": 863,
+     "src": 10,
+     "stop": 16,
+     "verse": 31,
+     "width": 23,
+     "word": 368
+    },
+    {
+     "end": 565,
+     "paragraph": 867,
+     "src": 2,
+     "stop": 8,
+     "verse": 51,
+     "width": 21,
+     "word": 559
+    }
+   ],
+   "surah": 18,
+   "tokens": 822
+  },
+  {
+   "chapter": "38",
+   "family": "38",
+   "first": 876,
+   "group": "train",
+   "last": 894,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 523,
+     "paragraph": 889,
+     "src": 7,
+     "stop": 16,
+     "verse": 6,
+     "width": 31,
+     "word": 515
+    },
+    {
+     "end": 563,
+     "paragraph": 890,
+     "src": 1,
+     "stop": 5,
+     "verse": 8,
+     "width": 15,
+     "word": 559
+    },
+    {
+     "end": 605,
+     "paragraph": 892,
+     "src": 8,
+     "stop": 13,
+     "verse": 10,
+     "width": 23,
+     "word": 600
+    }
+   ],
+   "surah": 33,
+   "tokens": 722
+  },
+  {
+   "chapter": "39",
+   "family": "39",
+   "first": 897,
+   "group": "train",
+   "last": 916,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 176,
+     "paragraph": 900,
+     "src": 1,
+     "stop": 5,
+     "verse": 17,
+     "width": 14,
+     "word": 172
+    },
+    {
+     "end": 213,
+     "paragraph": 900,
+     "src": 6,
+     "stop": 15,
+     "verse": 21,
+     "width": 31,
+     "word": 204
+    },
+    {
+     "end": 272,
+     "paragraph": 901,
+     "src": 1,
+     "stop": 11,
+     "verse": 43,
+     "width": 44,
+     "word": 263
+    },
+    {
+     "end": 325,
+     "paragraph": 903,
+     "src": 2,
+     "stop": 7,
+     "verse": 47,
+     "width": 20,
+     "word": 320
+    },
+    {
+     "end": 340,
+     "paragraph": 903,
+     "src": 5,
+     "stop": 11,
+     "verse": 48,
+     "width": 26,
+     "word": 334
+    }
+   ],
+   "surah": 33,
+   "tokens": 856
+  },
+  {
+   "chapter": "40",
+   "family": "40",
+   "first": 919,
+   "group": "train",
+   "last": 929,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 431,
+     "paragraph": 926,
+     "src": 16,
+     "stop": 20,
+     "verse": 12,
+     "width": 20,
+     "word": 427
+    }
+   ],
+   "surah": 17,
+   "tokens": 655
+  },
+  {
+   "chapter": "41",
+   "family": "41",
+   "first": 932,
+   "group": "train",
+   "last": 955,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 541,
+     "paragraph": 943,
+     "src": 1,
+     "stop": 7,
+     "verse": 33,
+     "width": 21,
+     "word": 534
+    }
+   ],
+   "surah": 55,
+   "tokens": 1296
+  },
+  {
+   "chapter": "42",
+   "family": "42",
+   "first": 958,
+   "group": "train",
+   "last": 967,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 98,
+     "paragraph": 959,
+     "src": 4,
+     "stop": 10,
+     "verse": 45,
+     "width": 24,
+     "word": 92
+    }
+   ],
+   "surah": 17,
+   "tokens": 662
+  },
+  {
+   "chapter": "43",
+   "family": "43",
+   "first": 970,
+   "group": "train",
+   "last": 981,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 518,
+     "paragraph": 978,
+     "src": 6,
+     "stop": 12,
+     "verse": 21,
+     "width": 25,
+     "word": 512
+    }
+   ],
+   "surah": 59,
+   "tokens": 728
+  },
+  {
+   "chapter": "44",
+   "family": "44",
+   "first": 984,
+   "group": "train",
+   "last": 1006,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 106,
+     "paragraph": 988,
+     "src": 1,
+     "stop": 6,
+     "verse": 185,
+     "width": 20,
+     "word": 101
+    }
+   ],
+   "surah": 2,
+   "tokens": 839
+  },
+  {
+   "chapter": "45",
+   "family": "45",
+   "first": 1009,
+   "group": "train",
+   "last": 1019,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 236,
+     "paragraph": 1013,
+     "src": 1,
+     "stop": 5,
+     "verse": 1,
+     "width": 17,
+     "word": 233
+    }
+   ],
+   "surah": 16,
+   "tokens": 642
+  },
+  {
+   "chapter": "46",
+   "family": "46",
+   "first": 1022,
+   "group": "train",
+   "last": 1036,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 205,
+     "paragraph": 1027,
+     "src": 1,
+     "stop": 8,
+     "verse": 79,
+     "width": 25,
+     "word": 198
+    },
+    {
+     "end": 281,
+     "paragraph": 1029,
+     "src": 4,
+     "stop": 10,
+     "verse": 83,
+     "width": 20,
+     "word": 275
+    },
+    {
+     "end": 526,
+     "paragraph": 1033,
+     "src": 9,
+     "stop": 17,
+     "verse": 97,
+     "width": 27,
+     "word": 518
+    },
+    {
+     "end": 666,
+     "paragraph": 1035,
+     "src": 1,
+     "stop": 3,
+     "verse": 103,
+     "width": 12,
+     "word": 664
+    }
+   ],
+   "surah": 3,
+   "tokens": 768
+  },
+  {
+   "chapter": "47",
+   "family": "47",
+   "first": 1039,
+   "group": "train",
+   "last": 1063,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 264,
+     "paragraph": 1043,
+     "src": 17,
+     "stop": 20,
+     "verse": 56,
+     "width": 13,
+     "word": 261
+    },
+    {
+     "end": 481,
+     "paragraph": 1048,
+     "src": 56,
+     "stop": 59,
+     "verse": 92,
+     "width": 12,
+     "word": 478
+    },
+    {
+     "end": 857,
+     "paragraph": 1054,
+     "src": 23,
+     "stop": 26,
+     "verse": 100,
+     "width": 12,
+     "word": 854
+    }
+   ],
+   "surah": 4,
+   "tokens": 1355
+  },
+  {
+   "chapter": "48",
+   "family": "48",
+   "first": 1066,
+   "group": "train",
+   "last": 1085,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 199,
+     "paragraph": 1070,
+     "src": 1,
+     "stop": 8,
+     "verse": 164,
+     "width": 26,
+     "word": 192
+    },
+    {
+     "end": 270,
+     "paragraph": 1071,
+     "src": 9,
+     "stop": 11,
+     "verse": 174,
+     "width": 12,
+     "word": 268
+    },
+    {
+     "end": 341,
+     "paragraph": 1072,
+     "src": 14,
+     "stop": 20,
+     "verse": 176,
+     "width": 17,
+     "word": 336
+    },
+    {
+     "end": 379,
+     "paragraph": 1073,
+     "src": 23,
+     "stop": 27,
+     "verse": 180,
+     "width": 18,
+     "word": 375
+    },
+    {
+     "end": 388,
+     "paragraph": 1073,
+     "src": 4,
+     "stop": 11,
+     "verse": 181,
+     "width": 25,
+     "word": 381
+    },
+    {
+     "end": 484,
+     "paragraph": 1075,
+     "src": 1,
+     "stop": 3,
+     "verse": 191,
+     "width": 13,
+     "word": 482
+    }
+   ],
+   "surah": 3,
+   "tokens": 1054
+  },
+  {
+   "chapter": "49",
+   "family": "49",
+   "first": 1088,
+   "group": "train",
+   "last": 1114,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 62,
+     "paragraph": 1090,
+     "src": 4,
+     "stop": 6,
+     "verse": 183,
+     "width": 12,
+     "word": 60
+    },
+    {
+     "end": 71,
+     "paragraph": 1090,
+     "src": 1,
+     "stop": 6,
+     "verse": 185,
+     "width": 20,
+     "word": 66
+    },
+    {
+     "end": 335,
+     "paragraph": 1093,
+     "src": 54,
+     "stop": 58,
+     "verse": 187,
+     "width": 18,
+     "word": 331
+    },
+    {
+     "end": 348,
+     "paragraph": 1094,
+     "src": 1,
+     "stop": 3,
+     "verse": 196,
+     "width": 13,
+     "word": 346
+    },
+    {
+     "end": 373,
+     "paragraph": 1094,
+     "src": 15,
+     "stop": 18,
+     "verse": 198,
+     "width": 13,
+     "word": 370
+    },
+    {
+     "end": 495,
+     "paragraph": 1096,
+     "src": 1,
+     "stop": 6,
+     "verse": 221,
+     "width": 21,
+     "word": 490
+    },
+    {
+     "end": 522,
+     "paragraph": 1097,
+     "src": 7,
+     "stop": 11,
+     "verse": 222,
+     "width": 13,
+     "word": 518
+    },
+    {
+     "end": 647,
+     "paragraph": 1099,
+     "src": 8,
+     "stop": 15,
+     "verse": 228,
+     "width": 22,
+     "word": 640
+    },
+    {
+     "end": 702,
+     "paragraph": 1100,
+     "src": 35,
+     "stop": 41,
+     "verse": 235,
+     "width": 15,
+     "word": 697
+    },
+    {
+     "end": 737,
+     "paragraph": 1101,
+     "src": 14,
+     "stop": 22,
+     "verse": 237,
+     "width": 27,
+     "word": 729
+    },
+    {
+     "end": 781,
+     "paragraph": 1102,
+     "src": 6,
+     "stop": 10,
+     "verse": 277,
+     "width": 16,
+     "word": 777
+    }
+   ],
+   "surah": 2,
+   "tokens": 1185
+  },
+  {
+   "chapter": "50",
+   "family": "50",
+   "first": 1117,
+   "group": "train",
+   "last": 1138,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 499,
+     "paragraph": 1126,
+     "src": 3,
+     "stop": 7,
+     "verse": 37,
+     "width": 21,
+     "word": 495
+    },
+    {
+     "end": 542,
+     "paragraph": 1127,
+     "src": 1,
+     "stop": 7,
+     "verse": 41,
+     "width": 21,
+     "word": 535
+    }
+   ],
+   "surah": 8,
+   "tokens": 1047
+  },
+  {
+   "chapter": "51",
+   "family": "51",
+   "first": 1141,
+   "group": "train",
+   "last": 1159,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 57,
+     "paragraph": 1142,
+     "src": 1,
+     "stop": 5,
+     "verse": 52,
+     "width": 18,
+     "word": 53
+    },
+    {
+     "end": 269,
+     "paragraph": 1146,
+     "src": 11,
+     "stop": 17,
+     "verse": 59,
+     "width": 19,
+     "word": 263
+    },
+    {
+     "end": 434,
+     "paragraph": 1150,
+     "src": 27,
+     "stop": 30,
+     "verse": 83,
+     "width": 16,
+     "word": 431
+    },
+    {
+     "end": 505,
+     "paragraph": 1151,
+     "src": 10,
+     "stop": 16,
+     "verse": 87,
+     "width": 18,
+     "word": 500
+    }
+   ],
+   "surah": 4,
+   "tokens": 1012
+  },
+  {
+   "chapter": "52",
+   "family": "52",
+   "first": 1162,
+   "group": "train",
+   "last": 1178,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 225,
+     "paragraph": 1166,
+     "src": 1,
+     "stop": 7,
+     "verse": 8,
+     "width": 20,
+     "word": 219
+    },
+    {
+     "end": 237,
+     "paragraph": 1166,
+     "src": 5,
+     "stop": 9,
+     "verse": 9,
+     "width": 15,
+     "word": 233
+    },
+    {
+     "end": 307,
+     "paragraph": 1167,
+     "src": 17,
+     "stop": 19,
+     "verse": 20,
+     "width": 15,
+     "word": 305
+    },
+    {
+     "end": 354,
+     "paragraph": 1168,
+     "src": 6,
+     "stop": 8,
+     "verse": 21,
+     "width": 12,
+     "word": 352
+    },
+    {
+     "end": 371,
+     "paragraph": 1168,
+     "src": 18,
+     "stop": 21,
+     "verse": 22,
+     "width": 12,
+     "word": 369
+    },
+    {
+     "end": 397,
+     "paragraph": 1169,
+     "src": 1,
+     "stop": 5,
+     "verse": 23,
+     "width": 13,
+     "word": 393
+    },
+    {
+     "end": 591,
+     "paragraph": 1172,
+     "src": 6,
+     "stop": 13,
+     "verse": 25,
+     "width": 24,
+     "word": 584
+    },
+    {
+     "end": 665,
+     "paragraph": 1173,
+     "src": 15,
+     "stop": 18,
+     "verse": 26,
+     "width": 14,
+     "word": 662
+    },
+    {
+     "end": 810,
+     "paragraph": 1176,
+     "src": 1,
+     "stop": 12,
+     "verse": 28,
+     "width": 45,
+     "word": 799
+    }
+   ],
+   "surah": 2,
+   "tokens": 929
+  },
+  {
+   "chapter": "53",
+   "family": "53",
+   "first": 1181,
+   "group": "train",
+   "last": 1199,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 287,
+     "paragraph": 1186,
+     "src": 7,
+     "stop": 11,
+     "verse": 41,
+     "width": 12,
+     "word": 283
+    },
+    {
+     "end": 783,
+     "paragraph": 1195,
+     "src": 7,
+     "stop": 14,
+     "verse": 74,
+     "width": 24,
+     "word": 776
+    }
+   ],
+   "surah": 2,
+   "tokens": 1013
+  },
+  {
+   "chapter": "54",
+   "family": "54",
+   "first": 1202,
+   "group": "train",
+   "last": 1222,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 131,
+     "paragraph": 1204,
+     "src": 1,
+     "stop": 8,
+     "verse": 60,
+     "width": 22,
+     "word": 124
+    },
+    {
+     "end": 219,
+     "paragraph": 1204,
+     "src": 1,
+     "stop": 5,
+     "verse": 69,
+     "width": 13,
+     "word": 216
+    },
+    {
+     "end": 264,
+     "paragraph": 1205,
+     "src": 1,
+     "stop": 4,
+     "verse": 71,
+     "width": 12,
+     "word": 261
+    },
+    {
+     "end": 331,
+     "paragraph": 1207,
+     "src": 1,
+     "stop": 6,
+     "verse": 77,
+     "width": 16,
+     "word": 326
+    },
+    {
+     "end": 409,
+     "paragraph": 1208,
+     "src": 2,
+     "stop": 5,
+     "verse": 78,
+     "width": 14,
+     "word": 406
+    },
+    {
+     "end": 503,
+     "paragraph": 1210,
+     "src": 6,
+     "stop": 8,
+     "verse": 80,
+     "width": 12,
+     "word": 501
+    }
+   ],
+   "surah": 18,
+   "tokens": 1188
+  },
+  {
+   "chapter": "55",
+   "family": "55",
+   "first": 1225,
+   "group": "train",
+   "last": 1244,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 81,
+     "paragraph": 1226,
+     "src": 2,
+     "stop": 5,
+     "verse": 79,
+     "width": 20,
+     "word": 78
+    },
+    {
+     "end": 95,
+     "paragraph": 1226,
+     "src": 1,
+     "stop": 5,
+     "verse": 80,
+     "width": 14,
+     "word": 91
+    },
+    {
+     "end": 171,
+     "paragraph": 1227,
+     "src": 1,
+     "stop": 6,
+     "verse": 86,
+     "width": 26,
+     "word": 166
+    },
+    {
+     "end": 272,
+     "paragraph": 1229,
+     "src": 3,
+     "stop": 8,
+     "verse": 89,
+     "width": 17,
+     "word": 268
+    },
+    {
+     "end": 332,
+     "paragraph": 1230,
+     "src": 19,
+     "stop": 23,
+     "verse": 93,
+     "width": 15,
+     "word": 328
+    },
+    {
+     "end": 357,
+     "paragraph": 1230,
+     "src": 1,
+     "stop": 6,
+     "verse": 98,
+     "width": 22,
+     "word": 352
+    },
+    {
+     "end": 415,
+     "paragraph": 1231,
+     "src": 3,
+     "stop": 6,
+     "verse": 100,
+     "width": 13,
+     "word": 412
+    },
+    {
+     "end": 430,
+     "paragraph": 1231,
+     "src": 2,
+     "stop": 7,
+     "verse": 102,
+     "width": 22,
+     "word": 425
+    },
+    {
+     "end": 761,
+     "paragraph": 1239,
+     "src": 11,
+     "stop": 16,
+     "verse": 124,
+     "width": 15,
+     "word": 756
+    },
+    {
+     "end": 797,
+     "paragraph": 1240,
+     "src": 16,
+     "stop": 21,
+     "verse": 125,
+     "width": 23,
+     "word": 792
+    }
+   ],
+   "surah": 2,
+   "tokens": 932
+  },
+  {
+   "chapter": "56",
+   "family": "56",
+   "first": 1247,
+   "group": "train",
+   "last": 1275,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 89,
+     "paragraph": 1250,
+     "src": 6,
+     "stop": 11,
+     "verse": 130,
+     "width": 17,
+     "word": 84
+    },
+    {
+     "end": 177,
+     "paragraph": 1252,
+     "src": 15,
+     "stop": 16,
+     "verse": 137,
+     "width": 12,
+     "word": 176
+    },
+    {
+     "end": 234,
+     "paragraph": 1254,
+     "src": 30,
+     "stop": 33,
+     "verse": 143,
+     "width": 14,
+     "word": 231
+    },
+    {
+     "end": 264,
+     "paragraph": 1255,
+     "src": 8,
+     "stop": 12,
+     "verse": 146,
+     "width": 20,
+     "word": 260
+    },
+    {
+     "end": 300,
+     "paragraph": 1256,
+     "src": 7,
+     "stop": 12,
+     "verse": 148,
+     "width": 16,
+     "word": 296
+    },
+    {
+     "end": 331,
+     "paragraph": 1257,
+     "src": 19,
+     "stop": 24,
+     "verse": 150,
+     "width": 17,
+     "word": 326
+    },
+    {
+     "end": 391,
+     "paragraph": 1258,
+     "src": 1,
+     "stop": 8,
+     "verse": 163,
+     "width": 20,
+     "word": 384
+    },
+    {
+     "end": 420,
+     "paragraph": 1260,
+     "src": 1,
+     "stop": 7,
+     "verse": 165,
+     "width": 18,
+     "word": 414
+    },
+    {
+     "end": 464,
+     "paragraph": 1261,
+     "src": 1,
+     "stop": 8,
+     "verse": 166,
+     "width": 23,
+     "word": 457
+    },
+    {
+     "end": 485,
+     "paragraph": 1261,
+     "src": 6,
+     "stop": 9,
+     "verse": 167,
+     "width": 14,
+     "word": 482
+    },
+    {
+     "end": 562,
+     "paragraph": 1264,
+     "src": 3,
+     "stop": 8,
+     "verse": 168,
+     "width": 16,
+     "word": 557
+    },
+    {
+     "end": 595,
+     "paragraph": 1265,
+     "src": 1,
+     "stop": 3,
+     "verse": 171,
+     "width": 12,
+     "word": 593
+    },
+    {
+     "end": 662,
+     "paragraph": 1267,
+     "src": 6,
+     "stop": 11,
+     "verse": 186,
+     "width": 18,
+     "word": 657
+    },
+    {
+     "end": 682,
+     "paragraph": 1268,
+     "src": 11,
+     "stop": 18,
+     "verse": 189,
+     "width": 24,
+     "word": 675
+    }
+   ],
+   "surah": 2,
+   "tokens": 919
+  },
+  {
+   "chapter": "57",
+   "family": "57",
+   "first": 1278,
+   "group": "train",
+   "last": 1295,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 52,
+     "paragraph": 1280,
+     "src": 13,
+     "stop": 16,
+     "verse": 126,
+     "width": 13,
+     "word": 50
+    },
+    {
+     "end": 754,
+     "paragraph": 1295,
+     "src": 6,
+     "stop": 10,
+     "verse": 171,
+     "width": 12,
+     "word": 750
+    }
+   ],
+   "surah": 3,
+   "tokens": 779
+  },
+  {
+   "chapter": "58",
+   "family": "58",
+   "first": 1298,
+   "group": "train",
+   "last": 1321,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 282,
+     "paragraph": 1304,
+     "src": 3,
+     "stop": 6,
+     "verse": 17,
+     "width": 12,
+     "word": 279
+    },
+    {
+     "end": 762,
+     "paragraph": 1314,
+     "src": 6,
+     "stop": 11,
+     "verse": 24,
+     "width": 15,
+     "word": 757
+    }
+   ],
+   "surah": 72,
+   "tokens": 965
+  },
+  {
+   "chapter": "59",
+   "family": "59",
+   "first": 1324,
+   "group": "train",
+   "last": 1338,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 393,
+     "paragraph": 1330,
+     "src": 8,
+     "stop": 10,
+     "verse": 29,
+     "width": 13,
+     "word": 391
+    },
+    {
+     "end": 608,
+     "paragraph": 1335,
+     "src": 1,
+     "stop": 3,
+     "verse": 57,
+     "width": 13,
+     "word": 606
+    },
+    {
+     "end": 719,
+     "paragraph": 1337,
+     "src": 14,
+     "stop": 20,
+     "verse": 87,
+     "width": 13,
+     "word": 713
+    }
+   ],
+   "surah": 21,
+   "tokens": 777
+  },
+  {
+   "chapter": "60",
+   "family": "60",
+   "first": 1341,
+   "group": "train",
+   "last": 1368,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 336,
+     "paragraph": 1354,
+     "src": 3,
+     "stop": 8,
+     "verse": 105,
+     "width": 20,
+     "word": 331
+    },
+    {
+     "end": 393,
+     "paragraph": 1356,
+     "src": 6,
+     "stop": 9,
+     "verse": 110,
+     "width": 12,
+     "word": 390
+    },
+    {
+     "end": 447,
+     "paragraph": 1357,
+     "src": 29,
+     "stop": 32,
+     "verse": 113,
+     "width": 12,
+     "word": 444
+    },
+    {
+     "end": 544,
+     "paragraph": 1359,
+     "src": 11,
+     "stop": 13,
+     "verse": 119,
+     "width": 12,
+     "word": 542
+    },
+    {
+     "end": 596,
+     "paragraph": 1361,
+     "src": 16,
+     "stop": 20,
+     "verse": 122,
+     "width": 13,
+     "word": 592
+    },
+    {
+     "end": 638,
+     "paragraph": 1362,
+     "src": 8,
+     "stop": 12,
+     "verse": 126,
+     "width": 15,
+     "word": 634
+    },
+    {
+     "end": 736,
+     "paragraph": 1366,
+     "src": 17,
+     "stop": 20,
+     "verse": 136,
+     "width": 12,
+     "word": 733
+    }
+   ],
+   "surah": 4,
+   "tokens": 821
+  },
+  {
+   "chapter": "61",
+   "family": "61",
+   "first": 1371,
+   "group": "train",
+   "last": 1395,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 262,
+     "paragraph": 1378,
+     "src": 3,
+     "stop": 8,
+     "verse": 145,
+     "width": 16,
+     "word": 257
+    },
+    {
+     "end": 278,
+     "paragraph": 1378,
+     "src": 4,
+     "stop": 7,
+     "verse": 146,
+     "width": 12,
+     "word": 275
+    },
+    {
+     "end": 307,
+     "paragraph": 1379,
+     "src": 6,
+     "stop": 11,
+     "verse": 150,
+     "width": 19,
+     "word": 302
+    },
+    {
+     "end": 378,
+     "paragraph": 1380,
+     "src": 16,
+     "stop": 21,
+     "verse": 153,
+     "width": 20,
+     "word": 373
+    },
+    {
+     "end": 546,
+     "paragraph": 1385,
+     "src": 2,
+     "stop": 6,
+     "verse": 163,
+     "width": 15,
+     "word": 542
+    },
+    {
+     "end": 559,
+     "paragraph": 1385,
+     "src": 4,
+     "stop": 11,
+     "verse": 165,
+     "width": 24,
+     "word": 552
+    },
+    {
+     "end": 744,
+     "paragraph": 1391,
+     "src": 34,
+     "stop": 41,
+     "verse": 171,
+     "width": 21,
+     "word": 737
+    },
+    {
+     "end": 785,
+     "paragraph": 1393,
+     "src": 4,
+     "stop": 9,
+     "verse": 172,
+     "width": 14,
+     "word": 780
+    },
+    {
+     "end": 869,
+     "paragraph": 1394,
+     "src": 8,
+     "stop": 11,
+     "verse": 175,
+     "width": 13,
+     "word": 866
+    }
+   ],
+   "surah": 4,
+   "tokens": 937
+  },
+  {
+   "chapter": "62",
+   "family": "62",
+   "first": 1398,
+   "group": "train",
+   "last": 1427,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 290,
+     "paragraph": 1406,
+     "src": 1,
+     "stop": 5,
+     "verse": 18,
+     "width": 19,
+     "word": 286
+    },
+    {
+     "end": 345,
+     "paragraph": 1408,
+     "src": 8,
+     "stop": 11,
+     "verse": 19,
+     "width": 13,
+     "word": 342
+    },
+    {
+     "end": 381,
+     "paragraph": 1409,
+     "src": 16,
+     "stop": 22,
+     "verse": 20,
+     "width": 20,
+     "word": 376
+    },
+    {
+     "end": 501,
+     "paragraph": 1413,
+     "src": 7,
+     "stop": 9,
+     "verse": 62,
+     "width": 14,
+     "word": 499
+    },
+    {
+     "end": 575,
+     "paragraph": 1415,
+     "src": 3,
+     "stop": 7,
+     "verse": 67,
+     "width": 12,
+     "word": 571
+    },
+    {
+     "end": 767,
+     "paragraph": 1421,
+     "src": 21,
+     "stop": 24,
+     "verse": 72,
+     "width": 13,
+     "word": 764
+    },
+    {
+     "end": 801,
+     "paragraph": 1422,
+     "src": 3,
+     "stop": 14,
+     "verse": 73,
+     "width": 30,
+     "word": 790
+    }
+   ],
+   "surah": 5,
+   "tokens": 975
+  },
+  {
+   "chapter": "63",
+   "family": "63",
+   "first": 1430,
+   "group": "train",
+   "last": 1458,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 220,
+     "paragraph": 1439,
+     "src": 2,
+     "stop": 8,
+     "verse": 6,
+     "width": 17,
+     "word": 214
+    },
+    {
+     "end": 690,
+     "paragraph": 1451,
+     "src": 1,
+     "stop": 8,
+     "verse": 14,
+     "width": 15,
+     "word": 683
+    }
+   ],
+   "surah": 20,
+   "tokens": 984
+  },
+  {
+   "chapter": "64",
+   "family": "64",
+   "first": 1461,
+   "group": "train",
+   "last": 1494,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 660,
+     "paragraph": 1485,
+     "src": 4,
+     "stop": 12,
+     "verse": 27,
+     "width": 29,
+     "word": 651
+    },
+    {
+     "end": 711,
+     "paragraph": 1487,
+     "src": 13,
+     "stop": 17,
+     "verse": 31,
+     "width": 16,
+     "word": 706
+    },
+    {
+     "end": 795,
+     "paragraph": 1489,
+     "src": 3,
+     "stop": 8,
+     "verse": 34,
+     "width": 18,
+     "word": 790
+    }
+   ],
+   "surah": 6,
+   "tokens": 934
+  },
+  {
+   "chapter": "65",
+   "family": "65",
+   "first": 1497,
+   "group": "train",
+   "last": 1532,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 172,
+     "paragraph": 1502,
+     "src": 6,
+     "stop": 10,
+     "verse": 44,
+     "width": 16,
+     "word": 168
+    },
+    {
+     "end": 352,
+     "paragraph": 1509,
+     "src": 8,
+     "stop": 11,
+     "verse": 58,
+     "width": 14,
+     "word": 349
+    },
+    {
+     "end": 413,
+     "paragraph": 1511,
+     "src": 3,
+     "stop": 10,
+     "verse": 62,
+     "width": 24,
+     "word": 406
+    },
+    {
+     "end": 538,
+     "paragraph": 1514,
+     "src": 17,
+     "stop": 20,
+     "verse": 68,
+     "width": 13,
+     "word": 535
+    },
+    {
+     "end": 691,
+     "paragraph": 1520,
+     "src": 11,
+     "stop": 14,
+     "verse": 73,
+     "width": 14,
+     "word": 688
+    },
+    {
+     "end": 769,
+     "paragraph": 1523,
+     "src": 1,
+     "stop": 4,
+     "verse": 79,
+     "width": 12,
+     "word": 766
+    }
+   ],
+   "surah": 6,
+   "tokens": 972
+  },
+  {
+   "chapter": "66",
+   "family": "66",
+   "first": 1535,
+   "group": "first",
+   "last": 1563,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 167,
+     "paragraph": 1541,
+     "src": 1,
+     "stop": 4,
+     "verse": 89,
+     "width": 14,
+     "word": 164
+    },
+    {
+     "end": 257,
+     "paragraph": 1545,
+     "src": 20,
+     "stop": 25,
+     "verse": 91,
+     "width": 18,
+     "word": 252
+    },
+    {
+     "end": 371,
+     "paragraph": 1549,
+     "src": 3,
+     "stop": 8,
+     "verse": 94,
+     "width": 18,
+     "word": 366
+    },
+    {
+     "end": 410,
+     "paragraph": 1550,
+     "src": 1,
+     "stop": 5,
+     "verse": 95,
+     "width": 15,
+     "word": 406
+    },
+    {
+     "end": 569,
+     "paragraph": 1553,
+     "src": 1,
+     "stop": 8,
+     "verse": 103,
+     "width": 26,
+     "word": 563
+    },
+    {
+     "end": 586,
+     "paragraph": 1554,
+     "src": 6,
+     "stop": 12,
+     "verse": 104,
+     "width": 24,
+     "word": 580
+    },
+    {
+     "end": 617,
+     "paragraph": 1555,
+     "src": 1,
+     "stop": 4,
+     "verse": 108,
+     "width": 15,
+     "word": 615
+    },
+    {
+     "end": 651,
+     "paragraph": 1555,
+     "src": 6,
+     "stop": 10,
+     "verse": 115,
+     "width": 15,
+     "word": 648
+    },
+    {
+     "end": 682,
+     "paragraph": 1556,
+     "src": 1,
+     "stop": 6,
+     "verse": 118,
+     "width": 18,
+     "word": 677
+    },
+    {
+     "end": 912,
+     "paragraph": 1562,
+     "src": 4,
+     "stop": 5,
+     "verse": 153,
+     "width": 12,
+     "word": 911
+    }
+   ],
+   "surah": 6,
+   "tokens": 973
+  },
+  {
+   "chapter": "67",
+   "family": "67",
+   "first": 1566,
+   "group": "first",
+   "last": 1596,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 330,
+     "paragraph": 1580,
+     "src": 1,
+     "stop": 4,
+     "verse": 8,
+     "width": 13,
+     "word": 327
+    },
+    {
+     "end": 471,
+     "paragraph": 1583,
+     "src": 12,
+     "stop": 16,
+     "verse": 28,
+     "width": 13,
+     "word": 468
+    },
+    {
+     "end": 496,
+     "paragraph": 1583,
+     "src": 1,
+     "stop": 6,
+     "verse": 32,
+     "width": 15,
+     "word": 491
+    },
+    {
+     "end": 637,
+     "paragraph": 1586,
+     "src": 9,
+     "stop": 15,
+     "verse": 40,
+     "width": 23,
+     "word": 632
+    },
+    {
+     "end": 688,
+     "paragraph": 1587,
+     "src": 16,
+     "stop": 22,
+     "verse": 43,
+     "width": 18,
+     "word": 681
+    },
+    {
+     "end": 719,
+     "paragraph": 1588,
+     "src": 3,
+     "stop": 6,
+     "verse": 46,
+     "width": 16,
+     "word": 716
+    },
+    {
+     "end": 756,
+     "paragraph": 1589,
+     "src": 7,
+     "stop": 10,
+     "verse": 50,
+     "width": 12,
+     "word": 753
+    }
+   ],
+   "surah": 7,
+   "tokens": 1000
+  },
+  {
+   "chapter": "68",
+   "family": "68",
+   "first": 1599,
+   "group": "first",
+   "last": 1632,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 225,
+     "paragraph": 1607,
+     "src": 10,
+     "stop": 15,
+     "verse": 59,
+     "width": 14,
+     "word": 221
+    },
+    {
+     "end": 266,
+     "paragraph": 1608,
+     "src": 1,
+     "stop": 6,
+     "verse": 62,
+     "width": 21,
+     "word": 261
+    },
+    {
+     "end": 379,
+     "paragraph": 1612,
+     "src": 10,
+     "stop": 14,
+     "verse": 71,
+     "width": 18,
+     "word": 375
+    },
+    {
+     "end": 625,
+     "paragraph": 1619,
+     "src": 1,
+     "stop": 5,
+     "verse": 101,
+     "width": 16,
+     "word": 621
+    },
+    {
+     "end": 829,
+     "paragraph": 1624,
+     "src": 6,
+     "stop": 8,
+     "verse": 137,
+     "width": 13,
+     "word": 827
+    }
+   ],
+   "surah": 7,
+   "tokens": 1049
+  },
+  {
+   "chapter": "69",
+   "family": "69",
+   "first": 1635,
+   "group": "first",
+   "last": 1659,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 196,
+     "paragraph": 1641,
+     "src": 12,
+     "stop": 16,
+     "verse": 158,
+     "width": 13,
+     "word": 193
+    },
+    {
+     "end": 256,
+     "paragraph": 1644,
+     "src": 12,
+     "stop": 15,
+     "verse": 161,
+     "width": 12,
+     "word": 253
+    },
+    {
+     "end": 355,
+     "paragraph": 1649,
+     "src": 1,
+     "stop": 4,
+     "verse": 170,
+     "width": 16,
+     "word": 352
+    },
+    {
+     "end": 439,
+     "paragraph": 1651,
+     "src": 12,
+     "stop": 20,
+     "verse": 176,
+     "width": 31,
+     "word": 431
+    },
+    {
+     "end": 521,
+     "paragraph": 1653,
+     "src": 4,
+     "stop": 10,
+     "verse": 180,
+     "width": 27,
+     "word": 515
+    },
+    {
+     "end": 537,
+     "paragraph": 1653,
+     "src": 5,
+     "stop": 10,
+     "verse": 187,
+     "width": 15,
+     "word": 532
+    },
+    {
+     "end": 559,
+     "paragraph": 1653,
+     "src": 3,
+     "stop": 10,
+     "verse": 188,
+     "width": 18,
+     "word": 553
+    },
+    {
+     "end": 582,
+     "paragraph": 1654,
+     "src": 3,
+     "stop": 9,
+     "verse": 194,
+     "width": 22,
+     "word": 576
+    }
+   ],
+   "surah": 7,
+   "tokens": 816
+  },
+  {
+   "chapter": "70",
+   "family": "70",
+   "first": 1662,
+   "group": "first",
+   "last": 1693,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 323,
+     "paragraph": 1672,
+     "src": 10,
+     "stop": 15,
+     "verse": 31,
+     "width": 14,
+     "word": 318
+    },
+    {
+     "end": 526,
+     "paragraph": 1681,
+     "src": 1,
+     "stop": 4,
+     "verse": 72,
+     "width": 20,
+     "word": 524
+    },
+    {
+     "end": 628,
+     "paragraph": 1685,
+     "src": 2,
+     "stop": 6,
+     "verse": 78,
+     "width": 14,
+     "word": 624
+    },
+    {
+     "end": 732,
+     "paragraph": 1690,
+     "src": 7,
+     "stop": 11,
+     "verse": 101,
+     "width": 18,
+     "word": 728
+    },
+    {
+     "end": 754,
+     "paragraph": 1691,
+     "src": 2,
+     "stop": 3,
+     "verse": 102,
+     "width": 12,
+     "word": 753
+    }
+   ],
+   "surah": 9,
+   "tokens": 880
+  },
+  {
+   "chapter": "71",
+   "family": "71",
+   "first": 1696,
+   "group": "first",
+   "last": 1728,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 146,
+     "paragraph": 1700,
+     "src": 1,
+     "stop": 3,
+     "verse": 107,
+     "width": 13,
+     "word": 144
+    },
+    {
+     "end": 286,
+     "paragraph": 1704,
+     "src": 1,
+     "stop": 4,
+     "verse": 109,
+     "width": 13,
+     "word": 283
+    },
+    {
+     "end": 324,
+     "paragraph": 1705,
+     "src": 1,
+     "stop": 5,
+     "verse": 114,
+     "width": 15,
+     "word": 320
+    },
+    {
+     "end": 478,
+     "paragraph": 1709,
+     "src": 7,
+     "stop": 17,
+     "verse": 116,
+     "width": 30,
+     "word": 469
+    },
+    {
+     "end": 657,
+     "paragraph": 1714,
+     "src": 6,
+     "stop": 12,
+     "verse": 129,
+     "width": 18,
+     "word": 651
+    }
+   ],
+   "surah": 9,
+   "tokens": 1092
+  },
+  {
+   "chapter": "72",
+   "family": "72",
+   "first": 1731,
+   "group": "first",
+   "last": 1750,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 126,
+     "paragraph": 1733,
+     "src": 25,
+     "stop": 27,
+     "verse": 18,
+     "width": 13,
+     "word": 124
+    },
+    {
+     "end": 182,
+     "paragraph": 1734,
+     "src": 1,
+     "stop": 7,
+     "verse": 19,
+     "width": 20,
+     "word": 176
+    },
+    {
+     "end": 597,
+     "paragraph": 1743,
+     "src": 8,
+     "stop": 12,
+     "verse": 30,
+     "width": 15,
+     "word": 593
+    },
+    {
+     "end": 617,
+     "paragraph": 1743,
+     "src": 12,
+     "stop": 22,
+     "verse": 31,
+     "width": 37,
+     "word": 607
+    }
+   ],
+   "surah": 10,
+   "tokens": 888
+  },
+  {
+   "chapter": "73",
+   "family": "73",
+   "first": 1753,
+   "group": "first",
+   "last": 1771,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 42,
+     "paragraph": 1755,
+     "src": 3,
+     "stop": 6,
+     "verse": 9,
+     "width": 14,
+     "word": 39
+    },
+    {
+     "end": 81,
+     "paragraph": 1755,
+     "src": 1,
+     "stop": 5,
+     "verse": 11,
+     "width": 14,
+     "word": 77
+    },
+    {
+     "end": 206,
+     "paragraph": 1758,
+     "src": 1,
+     "stop": 7,
+     "verse": 17,
+     "width": 19,
+     "word": 200
+    },
+    {
+     "end": 616,
+     "paragraph": 1767,
+     "src": 9,
+     "stop": 14,
+     "verse": 49,
+     "width": 14,
+     "word": 612
+    }
+   ],
+   "surah": 18,
+   "tokens": 850
+  },
+  {
+   "chapter": "74",
+   "family": "74",
+   "first": 1774,
+   "group": "first",
+   "last": 1800,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 174,
+     "paragraph": 1781,
+     "src": 2,
+     "stop": 6,
+     "verse": 39,
+     "width": 18,
+     "word": 170
+    },
+    {
+     "end": 230,
+     "paragraph": 1784,
+     "src": 1,
+     "stop": 4,
+     "verse": 43,
+     "width": 14,
+     "word": 227
+    },
+    {
+     "end": 363,
+     "paragraph": 1789,
+     "src": 2,
+     "stop": 8,
+     "verse": 53,
+     "width": 16,
+     "word": 357
+    }
+   ],
+   "surah": 10,
+   "tokens": 809
+  },
+  {
+   "chapter": "75",
+   "family": "75",
+   "first": 1803,
+   "group": "first",
+   "last": 1827,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 539,
+     "paragraph": 1824,
+     "src": 15,
+     "stop": 21,
+     "verse": 12,
+     "width": 18,
+     "word": 533
+    }
+   ],
+   "surah": 65,
+   "tokens": 673
+  },
+  {
+   "chapter": "76",
+   "family": "76",
+   "first": 1830,
+   "group": "first",
+   "last": 1847,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 421,
+     "paragraph": 1838,
+     "src": 2,
+     "stop": 5,
+     "verse": 83,
+     "width": 12,
+     "word": 418
+    },
+    {
+     "end": 456,
+     "paragraph": 1838,
+     "src": 3,
+     "stop": 7,
+     "verse": 84,
+     "width": 13,
+     "word": 452
+    },
+    {
+     "end": 548,
+     "paragraph": 1840,
+     "src": 9,
+     "stop": 14,
+     "verse": 90,
+     "width": 15,
+     "word": 543
+    }
+   ],
+   "surah": 18,
+   "tokens": 909
+  },
+  {
+   "chapter": "77",
+   "family": "77",
+   "first": 1850,
+   "group": "first",
+   "last": 1874,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 103,
+     "paragraph": 1853,
+     "src": 8,
+     "stop": 11,
+     "verse": 6,
+     "width": 14,
+     "word": 100
+    },
+    {
+     "end": 332,
+     "paragraph": 1864,
+     "src": 4,
+     "stop": 9,
+     "verse": 45,
+     "width": 14,
+     "word": 328
+    }
+   ],
+   "surah": 10,
+   "tokens": 617
+  },
+  {
+   "chapter": "78",
+   "family": "78",
+   "first": 1877,
+   "group": "first",
+   "last": 1886,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 37,
+     "paragraph": 1878,
+     "src": 7,
+     "stop": 11,
+     "verse": 60,
+     "width": 14,
+     "word": 34
+    }
+   ],
+   "surah": 16,
+   "tokens": 477
+  },
+  {
+   "chapter": "79",
+   "family": "79",
+   "first": 1889,
+   "group": "first",
+   "last": 1904,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 515,
+     "paragraph": 1899,
+     "src": 3,
+     "stop": 7,
+     "verse": 62,
+     "width": 15,
+     "word": 511
+    }
+   ],
+   "surah": 6,
+   "tokens": 790
+  },
+  {
+   "chapter": "80",
+   "family": "80",
+   "first": 1907,
+   "group": "first",
+   "last": 1923,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 339,
+     "paragraph": 1912,
+     "src": 1,
+     "stop": 10,
+     "verse": 64,
+     "width": 33,
+     "word": 331
+    },
+    {
+     "end": 427,
+     "paragraph": 1914,
+     "src": 3,
+     "stop": 7,
+     "verse": 68,
+     "width": 15,
+     "word": 423
+    },
+    {
+     "end": 470,
+     "paragraph": 1915,
+     "src": 1,
+     "stop": 4,
+     "verse": 71,
+     "width": 12,
+     "word": 467
+    },
+    {
+     "end": 497,
+     "paragraph": 1915,
+     "src": 5,
+     "stop": 9,
+     "verse": 75,
+     "width": 21,
+     "word": 493
+    },
+    {
+     "end": 542,
+     "paragraph": 1916,
+     "src": 2,
+     "stop": 7,
+     "verse": 78,
+     "width": 21,
+     "word": 537
+    },
+    {
+     "end": 614,
+     "paragraph": 1917,
+     "src": 1,
+     "stop": 5,
+     "verse": 82,
+     "width": 16,
+     "word": 610
+    },
+    {
+     "end": 656,
+     "paragraph": 1918,
+     "src": 1,
+     "stop": 4,
+     "verse": 87,
+     "width": 14,
+     "word": 653
+    }
+   ],
+   "surah": 10,
+   "tokens": 887
+  },
+  {
+   "chapter": "81",
+   "family": "81",
+   "first": 1926,
+   "group": "first",
+   "last": 1954,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 116,
+     "paragraph": 1928,
+     "src": 9,
+     "stop": 13,
+     "verse": 94,
+     "width": 19,
+     "word": 112
+    },
+    {
+     "end": 136,
+     "paragraph": 1929,
+     "src": 1,
+     "stop": 4,
+     "verse": 95,
+     "width": 12,
+     "word": 134
+    }
+   ],
+   "surah": 10,
+   "tokens": 999
+  },
+  {
+   "chapter": "82",
+   "family": "82",
+   "first": 1957,
+   "group": "first",
+   "last": 1985,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 259,
+     "paragraph": 1964,
+     "src": 7,
+     "stop": 12,
+     "verse": 20,
+     "width": 15,
+     "word": 254
+    },
+    {
+     "end": 271,
+     "paragraph": 1965,
+     "src": 1,
+     "stop": 4,
+     "verse": 24,
+     "width": 19,
+     "word": 268
+    },
+    {
+     "end": 642,
+     "paragraph": 1978,
+     "src": 1,
+     "stop": 6,
+     "verse": 49,
+     "width": 19,
+     "word": 637
+    },
+    {
+     "end": 760,
+     "paragraph": 1981,
+     "src": 10,
+     "stop": 13,
+     "verse": 54,
+     "width": 13,
+     "word": 757
+    }
+   ],
+   "surah": 11,
+   "tokens": 933
+  },
+  {
+   "chapter": "83",
+   "family": "83",
+   "first": 1988,
+   "group": "first",
+   "last": 2018,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 348,
+     "paragraph": 2004,
+     "src": 5,
+     "stop": 10,
+     "verse": 88,
+     "width": 21,
+     "word": 343
+    },
+    {
+     "end": 450,
+     "paragraph": 2008,
+     "src": 1,
+     "stop": 6,
+     "verse": 100,
+     "width": 19,
+     "word": 445
+    },
+    {
+     "end": 493,
+     "paragraph": 2009,
+     "src": 9,
+     "stop": 14,
+     "verse": 101,
+     "width": 21,
+     "word": 488
+    },
+    {
+     "end": 535,
+     "paragraph": 2010,
+     "src": 1,
+     "stop": 8,
+     "verse": 103,
+     "width": 21,
+     "word": 528
+    }
+   ],
+   "surah": 11,
+   "tokens": 805
+  },
+  {
+   "chapter": "84",
+   "family": "84",
+   "first": 2021,
+   "group": "first",
+   "last": 2061,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 122,
+     "paragraph": 2025,
+     "src": 6,
+     "stop": 10,
+     "verse": 118,
+     "width": 20,
+     "word": 118
+    },
+    {
+     "end": 144,
+     "paragraph": 2026,
+     "src": 2,
+     "stop": 6,
+     "verse": 120,
+     "width": 15,
+     "word": 140
+    },
+    {
+     "end": 175,
+     "paragraph": 2028,
+     "src": 4,
+     "stop": 7,
+     "verse": 121,
+     "width": 15,
+     "word": 172
+    }
+   ],
+   "surah": 11,
+   "tokens": 760
+  },
+  {
+   "chapter": "85",
+   "family": "85",
+   "first": 2064,
+   "group": "first",
+   "last": 2093,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 181,
+     "paragraph": 2074,
+     "src": 1,
+     "stop": 6,
+     "verse": 15,
+     "width": 18,
+     "word": 176
+    },
+    {
+     "end": 515,
+     "paragraph": 2087,
+     "src": 35,
+     "stop": 37,
+     "verse": 16,
+     "width": 14,
+     "word": 513
+    }
+   ],
+   "surah": 13,
+   "tokens": 806
+  },
+  {
+   "chapter": "86",
+   "family": "86",
+   "first": 2096,
+   "group": "first",
+   "last": 2121,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 218,
+     "paragraph": 2102,
+     "src": 20,
+     "stop": 27,
+     "verse": 30,
+     "width": 22,
+     "word": 211
+    },
+    {
+     "end": 366,
+     "paragraph": 2106,
+     "src": 15,
+     "stop": 20,
+     "verse": 33,
+     "width": 15,
+     "word": 362
+    },
+    {
+     "end": 541,
+     "paragraph": 2110,
+     "src": 1,
+     "stop": 6,
+     "verse": 39,
+     "width": 16,
+     "word": 536
+    }
+   ],
+   "surah": 13,
+   "tokens": 1021
+  },
+  {
+   "chapter": "87",
+   "family": "87",
+   "first": 2124,
+   "group": "first",
+   "last": 2156,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 308,
+     "paragraph": 2133,
+     "src": 4,
+     "stop": 15,
+     "verse": 17,
+     "width": 35,
+     "word": 297
+    },
+    {
+     "end": 386,
+     "paragraph": 2136,
+     "src": 24,
+     "stop": 27,
+     "verse": 22,
+     "width": 19,
+     "word": 383
+    },
+    {
+     "end": 484,
+     "paragraph": 2139,
+     "src": 4,
+     "stop": 7,
+     "verse": 26,
+     "width": 16,
+     "word": 481
+    },
+    {
+     "end": 573,
+     "paragraph": 2142,
+     "src": 2,
+     "stop": 5,
+     "verse": 33,
+     "width": 14,
+     "word": 570
+    },
+    {
+     "end": 634,
+     "paragraph": 2144,
+     "src": 17,
+     "stop": 21,
+     "verse": 37,
+     "width": 14,
+     "word": 630
+    },
+    {
+     "end": 727,
+     "paragraph": 2148,
+     "src": 1,
+     "stop": 3,
+     "verse": 50,
+     "width": 13,
+     "word": 725
+    }
+   ],
+   "surah": 14,
+   "tokens": 983
+  },
+  {
+   "chapter": "88",
+   "family": "88",
+   "first": 2159,
+   "group": "first",
+   "last": 2194,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 233,
+     "paragraph": 2167,
+     "src": 4,
+     "stop": 7,
+     "verse": 13,
+     "width": 13,
+     "word": 230
+    },
+    {
+     "end": 347,
+     "paragraph": 2172,
+     "src": 6,
+     "stop": 9,
+     "verse": 21,
+     "width": 13,
+     "word": 344
+    },
+    {
+     "end": 699,
+     "paragraph": 2181,
+     "src": 1,
+     "stop": 5,
+     "verse": 26,
+     "width": 16,
+     "word": 695
+    }
+   ],
+   "surah": 15,
+   "tokens": 1084
+  },
+  {
+   "chapter": "89",
+   "family": "89",
+   "first": 2197,
+   "group": "second",
+   "last": 2218,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 518,
+     "paragraph": 2213,
+     "src": 2,
+     "stop": 6,
+     "verse": 94,
+     "width": 19,
+     "word": 514
+    },
+    {
+     "end": 532,
+     "paragraph": 2214,
+     "src": 1,
+     "stop": 6,
+     "verse": 96,
+     "width": 19,
+     "word": 527
+    },
+    {
+     "end": 552,
+     "paragraph": 2214,
+     "src": 2,
+     "stop": 5,
+     "verse": 97,
+     "width": 14,
+     "word": 549
+    },
+    {
+     "end": 565,
+     "paragraph": 2214,
+     "src": 1,
+     "stop": 4,
+     "verse": 98,
+     "width": 12,
+     "word": 562
+    }
+   ],
+   "surah": 15,
+   "tokens": 794
+  },
+  {
+   "chapter": "90",
+   "family": "90",
+   "first": 2221,
+   "group": "second",
+   "last": 2245,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 363,
+     "paragraph": 2231,
+     "src": 1,
+     "stop": 6,
+     "verse": 23,
+     "width": 13,
+     "word": 359
+    },
+    {
+     "end": 675,
+     "paragraph": 2240,
+     "src": 5,
+     "stop": 9,
+     "verse": 37,
+     "width": 12,
+     "word": 672
+    },
+    {
+     "end": 698,
+     "paragraph": 2240,
+     "src": 7,
+     "stop": 10,
+     "verse": 40,
+     "width": 13,
+     "word": 695
+    }
+   ],
+   "surah": 16,
+   "tokens": 901
+  },
+  {
+   "chapter": "91",
+   "family": "91",
+   "first": 2248,
+   "group": "second",
+   "last": 2273,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 484,
+     "paragraph": 2261,
+     "src": 3,
+     "stop": 10,
+     "verse": 51,
+     "width": 23,
+     "word": 475
+    }
+   ],
+   "surah": 16,
+   "tokens": 897
+  },
+  {
+   "chapter": "92",
+   "family": "92",
+   "first": 2276,
+   "group": "second",
+   "last": 2309,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 516,
+     "paragraph": 2291,
+     "src": 2,
+     "stop": 4,
+     "verse": 21,
+     "width": 13,
+     "word": 514
+    },
+    {
+     "end": 589,
+     "paragraph": 2293,
+     "src": 3,
+     "stop": 16,
+     "verse": 27,
+     "width": 43,
+     "word": 576
+    }
+   ],
+   "surah": 5,
+   "tokens": 1125
+  },
+  {
+   "chapter": "93",
+   "family": "93",
+   "first": 2312,
+   "group": "second",
+   "last": 2341,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 74,
+     "paragraph": 2314,
+     "src": 14,
+     "stop": 18,
+     "verse": 69,
+     "width": 16,
+     "word": 70
+    },
+    {
+     "end": 499,
+     "paragraph": 2327,
+     "src": 1,
+     "stop": 4,
+     "verse": 74,
+     "width": 14,
+     "word": 496
+    },
+    {
+     "end": 522,
+     "paragraph": 2328,
+     "src": 3,
+     "stop": 6,
+     "verse": 90,
+     "width": 14,
+     "word": 519
+    }
+   ],
+   "surah": 16,
+   "tokens": 937
+  },
+  {
+   "chapter": "94",
+   "family": "94",
+   "first": 2344,
+   "group": "second",
+   "last": 2375,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 262,
+     "paragraph": 2352,
+     "src": 18,
+     "stop": 21,
+     "verse": 80,
+     "width": 17,
+     "word": 259
+    },
+    {
+     "end": 361,
+     "paragraph": 2355,
+     "src": 4,
+     "stop": 7,
+     "verse": 89,
+     "width": 12,
+     "word": 357
+    },
+    {
+     "end": 462,
+     "paragraph": 2358,
+     "src": 10,
+     "stop": 13,
+     "verse": 90,
+     "width": 17,
+     "word": 459
+    },
+    {
+     "end": 555,
+     "paragraph": 2361,
+     "src": 1,
+     "stop": 6,
+     "verse": 96,
+     "width": 16,
+     "word": 551
+    },
+    {
+     "end": 829,
+     "paragraph": 2370,
+     "src": 4,
+     "stop": 8,
+     "verse": 127,
+     "width": 14,
+     "word": 826
+    }
+   ],
+   "surah": 16,
+   "tokens": 951
+  },
+  {
+   "chapter": "95",
+   "family": "95",
+   "first": 2378,
+   "group": "second",
+   "last": 2408,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 94,
+     "paragraph": 2383,
+     "src": 5,
+     "stop": 9,
+     "verse": 72,
+     "width": 13,
+     "word": 90
+    },
+    {
+     "end": 251,
+     "paragraph": 2389,
+     "src": 2,
+     "stop": 6,
+     "verse": 77,
+     "width": 14,
+     "word": 247
+    },
+    {
+     "end": 367,
+     "paragraph": 2394,
+     "src": 6,
+     "stop": 11,
+     "verse": 88,
+     "width": 14,
+     "word": 362
+    }
+   ],
+   "surah": 17,
+   "tokens": 752
+  },
+  {
+   "chapter": "96",
+   "family": "96",
+   "first": 2411,
+   "group": "second",
+   "last": 2437,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 54,
+     "paragraph": 2413,
+     "src": 1,
+     "stop": 6,
+     "verse": 45,
+     "width": 19,
+     "word": 48
+    },
+    {
+     "end": 95,
+     "paragraph": 2414,
+     "src": 1,
+     "stop": 6,
+     "verse": 47,
+     "width": 22,
+     "word": 91
+    },
+    {
+     "end": 249,
+     "paragraph": 2420,
+     "src": 4,
+     "stop": 8,
+     "verse": 64,
+     "width": 17,
+     "word": 245
+    },
+    {
+     "end": 261,
+     "paragraph": 2420,
+     "src": 3,
+     "stop": 6,
+     "verse": 65,
+     "width": 17,
+     "word": 258
+    },
+    {
+     "end": 320,
+     "paragraph": 2422,
+     "src": 1,
+     "stop": 4,
+     "verse": 72,
+     "width": 13,
+     "word": 317
+    }
+   ],
+   "surah": 8,
+   "tokens": 888
+  },
+  {
+   "chapter": "97",
+   "family": "97",
+   "first": 2440,
+   "group": "second",
+   "last": 2465,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 430,
+     "paragraph": 2454,
+     "src": 9,
+     "stop": 16,
+     "verse": 23,
+     "width": 27,
+     "word": 423
+    },
+    {
+     "end": 444,
+     "paragraph": 2455,
+     "src": 9,
+     "stop": 14,
+     "verse": 25,
+     "width": 24,
+     "word": 439
+    },
+    {
+     "end": 460,
+     "paragraph": 2456,
+     "src": 1,
+     "stop": 8,
+     "verse": 36,
+     "width": 23,
+     "word": 453
+    },
+    {
+     "end": 487,
+     "paragraph": 2456,
+     "src": 5,
+     "stop": 10,
+     "verse": 39,
+     "width": 14,
+     "word": 482
+    }
+   ],
+   "surah": 33,
+   "tokens": 807
+  },
+  {
+   "chapter": "98",
+   "family": "98",
+   "first": 2468,
+   "group": "second",
+   "last": 2499,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 455,
+     "paragraph": 2478,
+     "src": 10,
+     "stop": 13,
+     "verse": 61,
+     "width": 16,
+     "word": 452
+    },
+    {
+     "end": 552,
+     "paragraph": 2480,
+     "src": 19,
+     "stop": 22,
+     "verse": 64,
+     "width": 12,
+     "word": 549
+    },
+    {
+     "end": 596,
+     "paragraph": 2482,
+     "src": 12,
+     "stop": 16,
+     "verse": 66,
+     "width": 13,
+     "word": 592
+    },
+    {
+     "end": 660,
+     "paragraph": 2485,
+     "src": 12,
+     "stop": 16,
+     "verse": 69,
+     "width": 23,
+     "word": 656
+    },
+    {
+     "end": 794,
+     "paragraph": 2490,
+     "src": 9,
+     "stop": 13,
+     "verse": 76,
+     "width": 18,
+     "word": 790
+    },
+    {
+     "end": 827,
+     "paragraph": 2492,
+     "src": 39,
+     "stop": 42,
+     "verse": 77,
+     "width": 12,
+     "word": 824
+    },
+    {
+     "end": 844,
+     "paragraph": 2493,
+     "src": 1,
+     "stop": 4,
+     "verse": 84,
+     "width": 13,
+     "word": 841
+    }
+   ],
+   "surah": 4,
+   "tokens": 1049
+  },
+  {
+   "chapter": "99",
+   "family": "99",
+   "first": 2502,
+   "group": "second",
+   "last": 2522,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 447,
+     "paragraph": 2512,
+     "src": 49,
+     "stop": 58,
+     "verse": 249,
+     "width": 31,
+     "word": 439
+    },
+    {
+     "end": 480,
+     "paragraph": 2513,
+     "src": 7,
+     "stop": 19,
+     "verse": 254,
+     "width": 32,
+     "word": 469
+    },
+    {
+     "end": 558,
+     "paragraph": 2515,
+     "src": 42,
+     "stop": 49,
+     "verse": 255,
+     "width": 28,
+     "word": 551
+    },
+    {
+     "end": 595,
+     "paragraph": 2516,
+     "src": 15,
+     "stop": 22,
+     "verse": 256,
+     "width": 26,
+     "word": 588
+    }
+   ],
+   "surah": 2,
+   "tokens": 800
+  },
+  {
+   "chapter": "100",
+   "family": "100",
+   "first": 2525,
+   "group": "second",
+   "last": 2562,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 544,
+     "paragraph": 2542,
+     "src": 1,
+     "stop": 4,
+     "verse": 8,
+     "width": 13,
+     "word": 541
+    },
+    {
+     "end": 674,
+     "paragraph": 2548,
+     "src": 9,
+     "stop": 11,
+     "verse": 15,
+     "width": 12,
+     "word": 672
+    },
+    {
+     "end": 685,
+     "paragraph": 2548,
+     "src": 12,
+     "stop": 17,
+     "verse": 16,
+     "width": 14,
+     "word": 680
+    },
+    {
+     "end": 813,
+     "paragraph": 2554,
+     "src": 12,
+     "stop": 17,
+     "verse": 24,
+     "width": 15,
+     "word": 808
+    }
+   ],
+   "surah": 8,
+   "tokens": 1003
+  },
+  {
+   "chapter": "101",
+   "family": "101",
+   "first": 2565,
+   "group": "second",
+   "last": 2590,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 119,
+     "paragraph": 2566,
+     "src": 1,
+     "stop": 5,
+     "verse": 33,
+     "width": 16,
+     "word": 114
+    },
+    {
+     "end": 184,
+     "paragraph": 2567,
+     "src": 6,
+     "stop": 9,
+     "verse": 39,
+     "width": 14,
+     "word": 181
+    },
+    {
+     "end": 203,
+     "paragraph": 2568,
+     "src": 1,
+     "stop": 6,
+     "verse": 45,
+     "width": 19,
+     "word": 197
+    },
+    {
+     "end": 263,
+     "paragraph": 2569,
+     "src": 1,
+     "stop": 6,
+     "verse": 47,
+     "width": 22,
+     "word": 259
+    },
+    {
+     "end": 411,
+     "paragraph": 2571,
+     "src": 6,
+     "stop": 11,
+     "verse": 61,
+     "width": 17,
+     "word": 406
+    },
+    {
+     "end": 490,
+     "paragraph": 2573,
+     "src": 4,
+     "stop": 8,
+     "verse": 64,
+     "width": 17,
+     "word": 486
+    },
+    {
+     "end": 495,
+     "paragraph": 2573,
+     "src": 3,
+     "stop": 6,
+     "verse": 65,
+     "width": 17,
+     "word": 492
+    },
+    {
+     "end": 552,
+     "paragraph": 2575,
+     "src": 1,
+     "stop": 4,
+     "verse": 72,
+     "width": 13,
+     "word": 549
+    }
+   ],
+   "surah": 8,
+   "tokens": 1093
+  },
+  {
+   "chapter": "102",
+   "family": "102",
+   "first": 2593,
+   "group": "second",
+   "last": 2625,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 111,
+     "paragraph": 2596,
+     "src": 1,
+     "stop": 4,
+     "verse": 25,
+     "width": 13,
+     "word": 108
+    },
+    {
+     "end": 139,
+     "paragraph": 2597,
+     "src": 4,
+     "stop": 7,
+     "verse": 28,
+     "width": 14,
+     "word": 136
+    },
+    {
+     "end": 184,
+     "paragraph": 2598,
+     "src": 1,
+     "stop": 7,
+     "verse": 29,
+     "width": 22,
+     "word": 179
+    },
+    {
+     "end": 212,
+     "paragraph": 2599,
+     "src": 18,
+     "stop": 20,
+     "verse": 34,
+     "width": 15,
+     "word": 210
+    },
+    {
+     "end": 291,
+     "paragraph": 2602,
+     "src": 26,
+     "stop": 30,
+     "verse": 36,
+     "width": 17,
+     "word": 287
+    },
+    {
+     "end": 312,
+     "paragraph": 2603,
+     "src": 9,
+     "stop": 12,
+     "verse": 38,
+     "width": 13,
+     "word": 309
+    },
+    {
+     "end": 360,
+     "paragraph": 2604,
+     "src": 36,
+     "stop": 41,
+     "verse": 40,
+     "width": 20,
+     "word": 355
+    },
+    {
+     "end": 451,
+     "paragraph": 2607,
+     "src": 2,
+     "stop": 8,
+     "verse": 51,
+     "width": 17,
+     "word": 445
+    },
+    {
+     "end": 616,
+     "paragraph": 2612,
+     "src": 8,
+     "stop": 11,
+     "verse": 84,
+     "width": 12,
+     "word": 613
+    },
+    {
+     "end": 918,
+     "paragraph": 2620,
+     "src": 1,
+     "stop": 4,
+     "verse": 90,
+     "width": 14,
+     "word": 915
+    },
+    {
+     "end": 995,
+     "paragraph": 2623,
+     "src": 6,
+     "stop": 9,
+     "verse": 117,
+     "width": 20,
+     "word": 992
+    }
+   ],
+   "surah": 9,
+   "tokens": 1115
+  },
+  {
+   "chapter": "103",
+   "family": "103",
+   "first": 2628,
+   "group": "second",
+   "last": 2656,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 443,
+     "paragraph": 2642,
+     "src": 11,
+     "stop": 13,
+     "verse": 43,
+     "width": 14,
+     "word": 441
+    },
+    {
+     "end": 715,
+     "paragraph": 2652,
+     "src": 7,
+     "stop": 11,
+     "verse": 56,
+     "width": 16,
+     "word": 710
+    }
+   ],
+   "surah": 33,
+   "tokens": 881
+  },
+  {
+   "chapter": "104",
+   "family": "104",
+   "first": 2659,
+   "group": "second",
+   "last": 2691,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 292,
+     "paragraph": 2669,
+     "src": 18,
+     "stop": 24,
+     "verse": 30,
+     "width": 29,
+     "word": 286
+    },
+    {
+     "end": 591,
+     "paragraph": 2679,
+     "src": 4,
+     "stop": 8,
+     "verse": 34,
+     "width": 18,
+     "word": 587
+    }
+   ],
+   "surah": 22,
+   "tokens": 869
+  },
+  {
+   "chapter": "105",
+   "family": "105",
+   "first": 2694,
+   "group": "second",
+   "last": 2720,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 264,
+     "paragraph": 2701,
+     "src": 13,
+     "stop": 22,
+     "verse": 12,
+     "width": 23,
+     "word": 256
+    }
+   ],
+   "surah": 65,
+   "tokens": 826
+  },
+  {
+   "chapter": "106",
+   "family": "106",
+   "first": 2723,
+   "group": "second",
+   "last": 2747,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 857,
+     "paragraph": 2744,
+     "src": 34,
+     "stop": 42,
+     "verse": 11,
+     "width": 27,
+     "word": 849
+    },
+    {
+     "end": 907,
+     "paragraph": 2745,
+     "src": 35,
+     "stop": 40,
+     "verse": 12,
+     "width": 14,
+     "word": 902
+    }
+   ],
+   "surah": 4,
+   "tokens": 1020
+  },
+  {
+   "chapter": "107",
+   "family": "107",
+   "first": 2750,
+   "group": "second",
+   "last": 2779,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 94,
+     "paragraph": 2753,
+     "src": 5,
+     "stop": 8,
+     "verse": 17,
+     "width": 14,
+     "word": 91
+    },
+    {
+     "end": 191,
+     "paragraph": 2756,
+     "src": 8,
+     "stop": 12,
+     "verse": 23,
+     "width": 15,
+     "word": 187
+    },
+    {
+     "end": 294,
+     "paragraph": 2759,
+     "src": 5,
+     "stop": 10,
+     "verse": 26,
+     "width": 21,
+     "word": 289
+    },
+    {
+     "end": 323,
+     "paragraph": 2761,
+     "src": 7,
+     "stop": 9,
+     "verse": 27,
+     "width": 15,
+     "word": 321
+    },
+    {
+     "end": 440,
+     "paragraph": 2764,
+     "src": 1,
+     "stop": 4,
+     "verse": 30,
+     "width": 14,
+     "word": 437
+    },
+    {
+     "end": 489,
+     "paragraph": 2766,
+     "src": 1,
+     "stop": 6,
+     "verse": 32,
+     "width": 16,
+     "word": 484
+    },
+    {
+     "end": 534,
+     "paragraph": 2767,
+     "src": 37,
+     "stop": 40,
+     "verse": 34,
+     "width": 12,
+     "word": 531
+    },
+    {
+     "end": 578,
+     "paragraph": 2769,
+     "src": 6,
+     "stop": 12,
+     "verse": 36,
+     "width": 34,
+     "word": 572
+    },
+    {
+     "end": 664,
+     "paragraph": 2772,
+     "src": 4,
+     "stop": 8,
+     "verse": 41,
+     "width": 12,
+     "word": 660
+    }
+   ],
+   "surah": 4,
+   "tokens": 943
+  },
+  {
+   "chapter": "108",
+   "family": "108",
+   "first": 2782,
+   "group": "second",
+   "last": 2806,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 189,
+     "paragraph": 2787,
+     "src": 16,
+     "stop": 18,
+     "verse": 28,
+     "width": 12,
+     "word": 187
+    }
+   ],
+   "surah": 10,
+   "tokens": 968
+  },
+  {
+   "chapter": "109",
+   "family": "109",
+   "first": 2809,
+   "group": "second",
+   "last": 2851,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 64,
+     "paragraph": 2810,
+     "src": 2,
+     "stop": 7,
+     "verse": 2,
+     "width": 14,
+     "word": 59
+    },
+    {
+     "end": 506,
+     "paragraph": 2822,
+     "src": 16,
+     "stop": 18,
+     "verse": 6,
+     "width": 12,
+     "word": 504
+    }
+   ],
+   "surah": 33,
+   "tokens": 1467
+  },
+  {
+   "chapter": "110",
+   "family": "110",
+   "first": 2854,
+   "group": "second",
+   "last": 2882,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 674,
+     "paragraph": 2872,
+     "src": 3,
+     "stop": 11,
+     "verse": 51,
+     "width": 24,
+     "word": 666
+    }
+   ],
+   "surah": 16,
+   "tokens": 1043
+  },
+  {
+   "chapter": "111",
+   "family": "111",
+   "first": 2885,
+   "group": "second",
+   "last": 2904,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 329,
+     "paragraph": 2891,
+     "src": 7,
+     "stop": 10,
+     "verse": 13,
+     "width": 12,
+     "word": 326
+    },
+    {
+     "end": 857,
+     "paragraph": 2900,
+     "src": 3,
+     "stop": 7,
+     "verse": 53,
+     "width": 12,
+     "word": 854
+    },
+    {
+     "end": 974,
+     "paragraph": 2903,
+     "src": 1,
+     "stop": 6,
+     "verse": 56,
+     "width": 23,
+     "word": 969
+    }
+   ],
+   "surah": 33,
+   "tokens": 999
+  },
+  {
+   "chapter": "BH00020.5",
+   "family": "BH00020",
+   "first": 39,
+   "group": "BH",
+   "last": 47,
+   "offset": 3600,
+   "ordered": [
+    {
+     "end": 157,
+     "paragraph": 41,
+     "src": 1,
+     "stop": 7,
+     "verse": 2,
+     "width": 24,
+     "word": 151
+    },
+    {
+     "end": 161,
+     "paragraph": 41,
+     "src": 1,
+     "stop": 4,
+     "verse": 3,
+     "width": 16,
+     "word": 158
+    },
+    {
+     "end": 560,
+     "paragraph": 44,
+     "src": 4,
+     "stop": 7,
+     "verse": 12,
+     "width": 13,
+     "word": 557
+    }
+   ],
+   "surah": 2,
+   "tokens": 900
+  },
+  {
+   "chapter": "BH00460.2",
+   "family": "BH00460",
+   "first": 14,
+   "group": "BH",
+   "last": 19,
+   "offset": 900,
+   "ordered": [
+    {
+     "end": 75,
+     "paragraph": 14,
+     "src": 1,
+     "stop": 5,
+     "verse": 6,
+     "width": 19,
+     "word": 71
+    },
+    {
+     "end": 87,
+     "paragraph": 14,
+     "src": 1,
+     "stop": 4,
+     "verse": 11,
+     "width": 18,
+     "word": 84
+    },
+    {
+     "end": 94,
+     "paragraph": 14,
+     "src": 1,
+     "stop": 7,
+     "verse": 12,
+     "width": 18,
+     "word": 88
+    }
+   ],
+   "surah": 83,
+   "tokens": 520
+  },
+  {
+   "chapter": "BH02335.1",
+   "family": "BH02335",
+   "first": 1,
+   "group": "BH",
+   "last": 8,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 489,
+     "paragraph": 8,
+     "src": 1,
+     "stop": 10,
+     "verse": 155,
+     "width": 44,
+     "word": 480
+    },
+    {
+     "end": 501,
+     "paragraph": 8,
+     "src": 1,
+     "stop": 10,
+     "verse": 156,
+     "width": 32,
+     "word": 492
+    },
+    {
+     "end": 510,
+     "paragraph": 8,
+     "src": 1,
+     "stop": 9,
+     "verse": 157,
+     "width": 38,
+     "word": 502
+    }
+   ],
+   "surah": 2,
+   "tokens": 510
+  },
+  {
+   "chapter": "BH00095.2",
+   "family": "BH00095",
+   "first": 10,
+   "group": "BH",
+   "last": 20,
+   "offset": 900,
+   "ordered": [
+    {
+     "end": 273,
+     "paragraph": 14,
+     "src": 1,
+     "stop": 10,
+     "verse": 90,
+     "width": 31,
+     "word": 264
+    },
+    {
+     "end": 284,
+     "paragraph": 14,
+     "src": 1,
+     "stop": 11,
+     "verse": 91,
+     "width": 38,
+     "word": 274
+    },
+    {
+     "end": 296,
+     "paragraph": 14,
+     "src": 1,
+     "stop": 12,
+     "verse": 92,
+     "width": 40,
+     "word": 285
+    },
+    {
+     "end": 314,
+     "paragraph": 14,
+     "src": 1,
+     "stop": 18,
+     "verse": 93,
+     "width": 57,
+     "word": 297
+    }
+   ],
+   "surah": 17,
+   "tokens": 900
+  },
+  {
+   "chapter": "BH00095.3",
+   "family": "BH00095",
+   "first": 20,
+   "group": "BH",
+   "last": 31,
+   "offset": 1800,
+   "ordered": [
+    {
+     "end": 149,
+     "paragraph": 23,
+     "src": 1,
+     "stop": 12,
+     "verse": 36,
+     "width": 30,
+     "word": 138
+    },
+    {
+     "end": 184,
+     "paragraph": 23,
+     "src": 1,
+     "stop": 11,
+     "verse": 42,
+     "width": 40,
+     "word": 173
+    },
+    {
+     "end": 196,
+     "paragraph": 23,
+     "src": 1,
+     "stop": 11,
+     "verse": 43,
+     "width": 38,
+     "word": 185
+    }
+   ],
+   "surah": 10,
+   "tokens": 900
+  },
+  {
+   "chapter": "BH00336.2",
+   "family": "BB00060",
+   "first": 12,
+   "group": "BH",
+   "last": 22,
+   "offset": 900,
+   "ordered": [
+    {
+     "end": 135,
+     "paragraph": 13,
+     "src": 16,
+     "stop": 39,
+     "verse": 28,
+     "width": 73,
+     "word": 112
+    },
+    {
+     "end": 154,
+     "paragraph": 14,
+     "src": 1,
+     "stop": 3,
+     "verse": 57,
+     "width": 13,
+     "word": 151
+    },
+    {
+     "end": 878,
+     "paragraph": 22,
+     "src": 10,
+     "stop": 14,
+     "verse": 65,
+     "width": 17,
+     "word": 874
+    }
+   ],
+   "surah": 40,
+   "tokens": 878
+  },
+  {
+   "chapter": "BH00168.2",
+   "family": "BH00168",
+   "first": 17,
+   "group": "BH",
+   "last": 30,
+   "offset": 900,
+   "ordered": [
+    {
+     "end": 804,
+     "paragraph": 30,
+     "src": 1,
+     "stop": 19,
+     "verse": 88,
+     "width": 62,
+     "word": 786
+    },
+    {
+     "end": 818,
+     "paragraph": 30,
+     "src": 1,
+     "stop": 14,
+     "verse": 89,
+     "width": 41,
+     "word": 805
+    },
+    {
+     "end": 828,
+     "paragraph": 30,
+     "src": 1,
+     "stop": 10,
+     "verse": 90,
+     "width": 31,
+     "word": 819
+    },
+    {
+     "end": 839,
+     "paragraph": 30,
+     "src": 1,
+     "stop": 11,
+     "verse": 91,
+     "width": 38,
+     "word": 829
+    },
+    {
+     "end": 851,
+     "paragraph": 30,
+     "src": 1,
+     "stop": 12,
+     "verse": 92,
+     "width": 40,
+     "word": 840
+    },
+    {
+     "end": 877,
+     "paragraph": 30,
+     "src": 1,
+     "stop": 26,
+     "verse": 93,
+     "width": 79,
+     "word": 852
+    },
+    {
+     "end": 892,
+     "paragraph": 30,
+     "src": 1,
+     "stop": 15,
+     "verse": 94,
+     "width": 40,
+     "word": 878
+    },
+    {
+     "end": 900,
+     "paragraph": 30,
+     "src": 1,
+     "stop": 8,
+     "verse": 95,
+     "width": 28,
+     "word": 893
+    }
+   ],
+   "surah": 17,
+   "tokens": 900
+  },
+  {
+   "chapter": "BH00002.2",
+   "family": "BH00002",
+   "first": 11,
+   "group": "BH",
+   "last": 17,
+   "offset": 900,
+   "ordered": [
+    {
+     "end": 816,
+     "paragraph": 16,
+     "src": 1,
+     "stop": 8,
+     "verse": 70,
+     "width": 31,
+     "word": 808
+    },
+    {
+     "end": 829,
+     "paragraph": 16,
+     "src": 1,
+     "stop": 10,
+     "verse": 71,
+     "width": 43,
+     "word": 819
+    },
+    {
+     "end": 842,
+     "paragraph": 16,
+     "src": 1,
+     "stop": 8,
+     "verse": 99,
+     "width": 25,
+     "word": 834
+    }
+   ],
+   "surah": 3,
+   "tokens": 900
+  },
+  {
+   "chapter": "BH00002.8",
+   "family": "BH00002",
+   "first": 57,
+   "group": "BH",
+   "last": 65,
+   "offset": 6300,
+   "ordered": [
+    {
+     "end": 286,
+     "paragraph": 58,
+     "src": 1,
+     "stop": 7,
+     "verse": 19,
+     "width": 28,
+     "word": 280
+    },
+    {
+     "end": 292,
+     "paragraph": 58,
+     "src": 1,
+     "stop": 6,
+     "verse": 20,
+     "width": 17,
+     "word": 287
+    },
+    {
+     "end": 303,
+     "paragraph": 58,
+     "src": 1,
+     "stop": 11,
+     "verse": 21,
+     "width": 43,
+     "word": 293
+    }
+   ],
+   "surah": 26,
+   "tokens": 900
+  },
+  {
+   "chapter": "BH00002.16",
+   "family": "BH00002",
+   "first": 120,
+   "group": "BH",
+   "last": 127,
+   "offset": 13500,
+   "ordered": [
+    {
+     "end": 307,
+     "paragraph": 122,
+     "src": 1,
+     "stop": 10,
+     "verse": 15,
+     "width": 31,
+     "word": 298
+    },
+    {
+     "end": 380,
+     "paragraph": 123,
+     "src": 1,
+     "stop": 6,
+     "verse": 20,
+     "width": 21,
+     "word": 375
+    },
+    {
+     "end": 386,
+     "paragraph": 123,
+     "src": 1,
+     "stop": 6,
+     "verse": 21,
+     "width": 19,
+     "word": 381
+    }
+   ],
+   "surah": 50,
+   "tokens": 900
+  },
+  {
+   "chapter": "BH00002.29",
+   "family": "BH00002",
+   "first": 226,
+   "group": "BH",
+   "last": 233,
+   "offset": 25200,
+   "ordered": [
+    {
+     "end": 297,
+     "paragraph": 229,
+     "src": 1,
+     "stop": 12,
+     "verse": 6,
+     "width": 44,
+     "word": 286
+    },
+    {
+     "end": 379,
+     "paragraph": 230,
+     "src": 1,
+     "stop": 14,
+     "verse": 8,
+     "width": 49,
+     "word": 366
+    },
+    {
+     "end": 507,
+     "paragraph": 231,
+     "src": 1,
+     "stop": 5,
+     "verse": 9,
+     "width": 12,
+     "word": 503
+    },
+    {
+     "end": 759,
+     "paragraph": 232,
+     "src": 1,
+     "stop": 16,
+     "verse": 25,
+     "width": 48,
+     "word": 744
+    }
+   ],
+   "surah": 45,
+   "tokens": 900
+  },
+  {
+   "chapter": "BH00005.10",
+   "family": "BB00060",
+   "first": 101,
+   "group": "BH",
+   "last": 110,
+   "offset": 8100,
+   "ordered": [
+    {
+     "end": 618,
+     "paragraph": 108,
+     "src": 1,
+     "stop": 7,
+     "verse": 24,
+     "width": 26,
+     "word": 612
+    },
+    {
+     "end": 631,
+     "paragraph": 108,
+     "src": 1,
+     "stop": 13,
+     "verse": 25,
+     "width": 43,
+     "word": 619
+    },
+    {
+     "end": 655,
+     "paragraph": 108,
+     "src": 1,
+     "stop": 18,
+     "verse": 26,
+     "width": 57,
+     "word": 638
+    },
+    {
+     "end": 668,
+     "paragraph": 108,
+     "src": 1,
+     "stop": 13,
+     "verse": 27,
+     "width": 43,
+     "word": 656
+    }
+   ],
+   "surah": 40,
+   "tokens": 900
+  },
+  {
+   "chapter": "BH00005.18",
+   "family": "BB00060",
+   "first": 168,
+   "group": "BH",
+   "last": 171,
+   "offset": 15300,
+   "ordered": [
+    {
+     "end": 790,
+     "paragraph": 171,
+     "src": 3,
+     "stop": 18,
+     "verse": 10,
+     "width": 47,
+     "word": 775
+    },
+    {
+     "end": 804,
+     "paragraph": 171,
+     "src": 1,
+     "stop": 9,
+     "verse": 12,
+     "width": 29,
+     "word": 796
+    },
+    {
+     "end": 809,
+     "paragraph": 171,
+     "src": 1,
+     "stop": 5,
+     "verse": 13,
+     "width": 18,
+     "word": 805
+    },
+    {
+     "end": 818,
+     "paragraph": 171,
+     "src": 1,
+     "stop": 9,
+     "verse": 14,
+     "width": 19,
+     "word": 810
+    }
+   ],
+   "surah": 20,
+   "tokens": 900
+  },
+  {
+   "chapter": "BH00717.1",
+   "family": "BH00717",
+   "first": 1,
+   "group": "BH",
+   "last": 20,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 792,
+     "paragraph": 20,
+     "src": 1,
+     "stop": 16,
+     "verse": 11,
+     "width": 46,
+     "word": 777
+    },
+    {
+     "end": 817,
+     "paragraph": 20,
+     "src": 1,
+     "stop": 12,
+     "verse": 12,
+     "width": 48,
+     "word": 805
+    },
+    {
+     "end": 832,
+     "paragraph": 20,
+     "src": 1,
+     "stop": 14,
+     "verse": 13,
+     "width": 48,
+     "word": 818
+    },
+    {
+     "end": 847,
+     "paragraph": 20,
+     "src": 1,
+     "stop": 15,
+     "verse": 14,
+     "width": 54,
+     "word": 833
+    },
+    {
+     "end": 863,
+     "paragraph": 20,
+     "src": 1,
+     "stop": 16,
+     "verse": 15,
+     "width": 63,
+     "word": 848
+    },
+    {
+     "end": 878,
+     "paragraph": 20,
+     "src": 1,
+     "stop": 14,
+     "verse": 16,
+     "width": 47,
+     "word": 864
+    },
+    {
+     "end": 887,
+     "paragraph": 20,
+     "src": 1,
+     "stop": 9,
+     "verse": 17,
+     "width": 32,
+     "word": 879
+    },
+    {
+     "end": 894,
+     "paragraph": 20,
+     "src": 1,
+     "stop": 7,
+     "verse": 18,
+     "width": 26,
+     "word": 888
+    },
+    {
+     "end": 900,
+     "paragraph": 20,
+     "src": 1,
+     "stop": 6,
+     "verse": 19,
+     "width": 20,
+     "word": 895
+    }
+   ],
+   "surah": 24,
+   "tokens": 900
+  },
+  {
+   "chapter": "BH01137.1",
+   "family": "BH01137",
+   "first": 1,
+   "group": "BH",
+   "last": 8,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 151,
+     "paragraph": 4,
+     "src": 1,
+     "stop": 10,
+     "verse": 90,
+     "width": 31,
+     "word": 142
+    },
+    {
+     "end": 162,
+     "paragraph": 4,
+     "src": 1,
+     "stop": 11,
+     "verse": 91,
+     "width": 38,
+     "word": 152
+    },
+    {
+     "end": 174,
+     "paragraph": 4,
+     "src": 1,
+     "stop": 12,
+     "verse": 92,
+     "width": 40,
+     "word": 163
+    },
+    {
+     "end": 192,
+     "paragraph": 4,
+     "src": 1,
+     "stop": 18,
+     "verse": 93,
+     "width": 55,
+     "word": 175
+    }
+   ],
+   "surah": 17,
+   "tokens": 662
+  },
+  {
+   "chapter": "BH01506.1",
+   "family": "BH01506",
+   "first": 1,
+   "group": "BH",
+   "last": 10,
+   "offset": 0,
+   "ordered": [
+    {
+     "end": 169,
+     "paragraph": 4,
+     "src": 1,
+     "stop": 5,
+     "verse": 6,
+     "width": 19,
+     "word": 165
+    },
+    {
+     "end": 302,
+     "paragraph": 6,
+     "src": 1,
+     "stop": 4,
+     "verse": 11,
+     "width": 18,
+     "word": 299
+    },
+    {
+     "end": 309,
+     "paragraph": 6,
+     "src": 1,
+     "stop": 7,
+     "verse": 12,
+     "width": 18,
+     "word": 303
+    }
+   ],
+   "surah": 83,
+   "tokens": 520
+  }
+ ]
+}

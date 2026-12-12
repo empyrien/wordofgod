@@ -22,6 +22,10 @@ def matches(units,exclude,d):
         if not isinstance(t,tuple) or g in exclude:continue
         a,b=t
         bypair[names[a>>16],names[b>>16]].append((a%65536+1,b%65536+1))
+    return combine(bypair,d)
+
+
+def combine(bypair,d):
     links=defaultdict(dict)
     for (a,b),result in bypair.items():
         seg=[]
@@ -36,7 +40,10 @@ def matches(units,exclude,d):
 
 
 def triples(units,fam,exclude,d):
-    links=matches(units,exclude,d)
+    return score_links(matches(units,exclude,d),fam)
+
+
+def score_links(links,fam):
     for n,sources in links.items():
         for a,b in combinations(sorted(sources),2):
             if fam and len({fam[n],fam[a],fam[b]})!=3:continue

@@ -1617,3 +1617,53 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **The final written expression already contains the eleven.** All eleven base values agree with the existing study. The newly specified deduction loses the last cell.
 - **Statistical significance** · Replication. 132/209 numbers matched, against 133/209 with plain products.
 - **Previously known?** Already examined by the project. An apparent new test was recognized as a replication and excluded from independent evidence.
+
+## Three passages in the commentary on Joseph
+
+### [Does another copy give recitation directions after Q 20.8 and 20.98 in the prayer for Niʿma?](verse-spans/witnesses.md)
+
+- **Two directions outstanding.** The Cambridge catalogue gives the opening. It does not give the words at either join.
+- **Statistical significance** · Unscored. No independent interior reading obtained.
+- **Previously known?** Earlier marginal direction. The earlier Bayanic witness motivated this check.
+
+### [Can ordered Qurʾānic matches choose two missing words better than local, near or reversed readings?](verse-spans/results.md)
+
+- **No unique ordered success.** QA 66–88 gave 8 of 32, QA 89–111 gave 7 of 57 and BH gave 29 of 49. Near matches equalled or exceeded the ordered rule.
+- **Statistical significance** · No reliable advantage. All nine adjusted sign-test probabilities equal 1.
+- **Previously known?** New prediction task. The underlying use of scripture is well known.
+
+### [Do ordered references beyond Joseph continue into the following 40 verses?](verse-spans/results.md)
+
+- **10 of 17 then 3 of 14.** The QA 66 and later Q 18 forecasts both succeeded. The second block weakened. BH had only one consecutive qualifying pair and no successful continuation.
+- **Statistical significance** · Descriptive. The two comparison windows scored 0 and 0 in the first test, 1 and 2 in the second.
+- **Previously known?** Partly known. Lawson describes QA 80–91. Lambden identifies the story in QA 76.
+
+### [Do at least two of five fixed eight-word continuations in QA 96 recur at the same anchors in QA 101?](verse-spans/results.md)
+
+- **Only one full continuation.** Only the passage at Q 8.72 agrees throughout. The extra words precede familiar Qurʾānic wording.
+- **Statistical significance** · Minimum missed. Matching prefix lengths 4, 4, 0, 2 and 8.
+- **Previously known?** Prompted by the mapped traces. The five common verse references were visible before the test.
+
+### [Do QA 96 and 97 both include the second part of Q 12.96 in the photographed copies?](verse-spans/witnesses.md)
+
+- **All three split the verse.** The inventory gives the whole verse in 96. The photographs stop at the recovery of sight and give the speech in 97.
+- **Statistical significance** · Direct readings. Three copies, possible shared ancestry.
+- **Previously known?** Textual comparison. The same position also carries a divider in an unrelated Qurʾān manuscript.
+
+### [Where else do the clauses of QA 101 that distinguish it from QA 96 appear?](verse-spans/README.md)
+
+- **Five returns to QA 17.** The six-word comparison covers 318 words in 101, including 65 shared with 17. The corresponding passages survive in the copies with variants.
+- **Statistical significance** · Exploratory. One backward jump in 32 spans. Shortening or lengthening the phrase changes coverage.
+- **Previously known?** Priority unresolved. The general practice of scriptural rewriting is well studied.
+
+### [Do two counterparts advance without exception over at least eight alternating stretches?](verse-spans/controls.md)
+
+- **No strict six-word example.** A short expression returns to an earlier place in 96. The comparable BB and BH searches found no other qualifying case.
+- **Statistical significance** · Strict order missed. 126 QA triples, 2,313 other BB and 260 BH candidates.
+- **Previously known?** Follow-up to the pair search. The ten stretches were identified before testing the stricter requirement.
+
+### [Does removing phrases with common four-word parts preserve the ten stretches?](verse-spans/controls.md)
+
+- **245 words remain in order.** The stricter collection-wide check preserves the ten stretches. It removes the observed exception. No other eligible triple reaches the threshold.
+- **Statistical significance** · Selected after inspection. One flag among 8 QA, 60 other BB and 55 BH candidates. No independent probability assigned.
+- **Previously known?** New sensitivity check. Familiar paraphrase and differences among related copies remain competing explanations.

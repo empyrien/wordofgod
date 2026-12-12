@@ -1,6 +1,6 @@
 # Which methods have been tested?
 
-The register covers 259 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 267 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,11 +8,11 @@ The register covers 259 distinct questions or screening decisions in 14 method f
 | Recovering words and word order from abjad values | 4 | 13 | 3 | 0 | 0 | 12 |
 | Letter skips, paragraph endings and repeating keys | 4 | 15 | 0 | 0 | 0 | 11 |
 | Square grids imposed on prose | 0 | 2 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 6 | 1 | 6 | 3 | 0 | 12 |
+| Manuscript diagrams, marks and spacing | 7 | 1 | 6 | 4 | 0 | 12 |
 | Abjad totals, divisibility and periodicity | 1 | 7 | 1 | 2 | 0 | 9 |
 | Name forms, letter changes and order | 3 | 8 | 5 | 3 | 0 | 13 |
 | Calendar order and groups of nineteen | 1 | 3 | 2 | 0 | 0 | 1 |
-| Quotation, vocabulary and passage retrieval | 12 | 15 | 5 | 0 | 0 | 20 |
+| Quotation, vocabulary and passage retrieval | 14 | 16 | 6 | 0 | 0 | 22 |
 | Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 2 |
 | Author-stated numbers, names and units | 4 | 0 | 4 | 1 | 0 | 8 |
 | Abjad tables as model weights | 1 | 1 | 0 | 0 | 0 | 2 |
@@ -220,6 +220,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Is the absence of gate V.3 a jump in both sets of folio numbers?](one-and-he/reproduce.md) Five page faces without body text. Princeton 30 images 221–228 with both pencil and ink sequences.
 
+- **Exact prediction missed.** [Do QA 96 and 97 both include the second part of Q 12.96 in the photographed copies?](verse-spans/witnesses.md) All three split the verse. INBA 3 images 196 and 198, Princeton 41 images 168 and 170, Bayanic images 177 and 179.
+
 - **No reliable support.** [Can the address at the opening predict the sparrow at the end?](third-letter/README.md) Both short copies also contain the sparrow. All four have five instructions after a first farewell. Two of four predictions of presence or absence succeeded. Always keeping the bird gets all four. The exact second imperative in INBA 33 is less clear.
 
 - **Inconclusive.** [The fifth ring of the Báb’s circle](geometry/circle/README.md) Partial reading. Three alifs and four lāms fall in the expected places in the 19-letter invocation. Some dots are faint.
@@ -239,6 +241,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Could not test.** [Can whitespace in the Bayanic opening independently establish the verse divisions in chapter I of the Qayyúmu’l-Asmáʾ?](manuscript-screening.md) The Council confirmed one of the three required comparison points. The Bayanic opening and INBA 3 did not yield enough legible matched controls to classify the spaces. The proposed independent count of 42 remains unresolved.
 
 - **Could not test.** [Do the names continue around a separate figure in the predicted order?](letter-points/witnesses.md) No matching image identified. Two incomplete grids give no access to a full column. The nearby stars are catalogued separately.
+
+- **Could not test.** [Does another copy give recitation directions after Q 20.8 and 20.98 in the prayer for Niʿma?](verse-spans/witnesses.md) Two directions outstanding. The Cambridge catalogue gives the opening. It does not give the words at either join.
 
 - **Observed.** [The Báb’s circle, Cambridge B.6](geometry/circle/README.md) Matched both counts. 19 sectors, each with one sign group in the third ring.
 
@@ -422,6 +426,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Does the ʿArafa prayer in Iqbāl preserve Q 40.65 and yield 34?](friday-counts/README.md) Both checked versions skip Q 40.65. Q 2.163 through Q 73.9 in Iqbāl pp. 380–381 and II pp. 132–134 compared with Biḥār 95 pp. 249–251.
 
+- **Exact prediction missed.** [Do at least two of five fixed eight-word continuations in QA 96 recur at the same anchors in QA 101?](verse-spans/results.md) Only one full continuation. First eight normalized words after the winning fragments of Q 8.45, 47, 64, 65 and 72 in chapters 96 and 101 of BB00002.
+
+- **Exact prediction missed.** [Do two counterparts advance without exception over at least eight alternating stretches?](verse-spans/controls.md) No strict six-word example. Twice occurring six-word strings outside the Qurʾān, at least 40 words per counterpart, two spans each and no overlap or reversal. QA chapters and 900-word BB and BH blocks.
+
 - **No reliable support.** [Can Persian exposition identify the same-numbered neighboring Arabic Bayán gate?](bayan-gate-retrieval/README.md) 4 of 9 reserved gates retrieved from three candidates each. The exact-word rule retrieved 8 of 15 development gates. In the reserved ninth unity some matching chapter numbers concern different subjects. Exact local permutation p = .333. 72 of 216 relabelings retrieved at least four reserved gates. Masking exact four-word runs did not affect that outcome.
 
 - **No reliable support.** [Can a local object pick out the associated predicate in the praise sequence BB00445?](semantics/README.md) Neither the actual nor displaced subjects recovered a word. Two forecasters each saw 14 real subjects and 14 displaced ones with the same letter and suffix constraints. One sequence with a shared grammatical form. 0/28 versus 0/28. Omitting the uncertain label leaves 0/27 in both arms.
@@ -452,6 +460,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Can the next Qurʾānic declaration supply the next two words in a different writing?](friday-counts/sermons.md) All successes are in the same ordered litany. Four of five in BB00041 and zero of ten elsewhere. No BH pair met the unique source condition. Dependent trials. 4/15 after deduplication. Copying gave zero, the modal pair and the previous pair one each. The ordinary list order explains all hits.
 
+- **No reliable support.** [Can ordered Qurʾānic matches choose two missing words better than local, near or reversed readings?](verse-spans/results.md) No unique ordered success. QA 66–88 gave 8 of 32, QA 89–111 gave 7 of 57 and BH gave 29 of 49. Near matches equalled or exceeded the ordered rule. No reliable advantage. All nine adjusted sign-test probabilities equal 1.
+
 - **Inconclusive.** [Changed words in Qur’ánic echoes](quotation-review.md) Four passages located. Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
 
 - **Inconclusive.** [Can a quotation resolve readings in three selected source comparisons?](text-families/witnesses.md) Evidence for the separate word حيث and two contrasting prayer prepositions. The fish gloss failed. A printed version has من الحد حيث but the earlier pronoun differs. INBA 86 and 92 preserve near-identical prayers.
@@ -461,6 +471,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Inconclusive.** [Can the three variant readings and continuation identify the Arabic version of Letter III?](third-letter/sources.md) The Sulaymān print agrees at three loci and in all four subsequent images. An equivalent passage appears in Persian Letter II.
 
 - **Inconclusive.** [Are the four words paired with the seven letters explicitly the basmala?](two-counts/nine.md) No exclusive identification. The formula has the right order. Four words of creation occur with seven letters in the same commentary.
+
+- **Inconclusive.** [Does removing phrases with common four-word parts preserve the ten stretches?](verse-spans/controls.md) 245 words remain in order. The stricter collection-wide check preserves the ten stretches. It removes the observed exception. No other eligible triple reaches the threshold.
 
 - **Observed.** [Can original questions locate the Arabic Aqdas paragraphs linked by the editors?](aqdas-question-links/README.md) 20 of 65 eligible holdout questions ranked a linked paragraph first. Among 190 Arabic paragraphs, 40 of 65 also placed a linked paragraph in the top five. English supplied editorial reference labels only.
 
@@ -501,6 +513,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Can the three final positions in the Prayer of the Tens be identified?](friday-counts/arithmetic.md) The three named instructions follow fourteen. The dawn label also corresponds to section 17 of a separate prayer. The value of its label does not transfer to the same ending in the prayer.
 
 - **Observed.** [Do two sermons account for the missing words in the Friday directions?](friday-counts/sermons.md) Two longer Moses passages and two wall continuations confirmed. The seven short BH quotations stop at the Mount. The literal three-word Ghadīr forecast missed. Nearness is a rival reading of the clue.
+
+- **Observed.** [Do ordered references beyond Joseph continue into the following 40 verses?](verse-spans/results.md) 10 of 17 then 3 of 14. The QA 66 and later Q 18 forecasts both succeeded. The second block weakened. BH had only one consecutive qualifying pair and no successful continuation.
+
+- **Observed.** [Where else do the clauses of QA 101 that distinguish it from QA 96 appear?](verse-spans/README.md) Five returns to QA 17. The six-word comparison covers 318 words in 101, including 65 shared with 17. The corresponding passages survive in the copies with variants.
 
 ## Initials and personal identifications
 

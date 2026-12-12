@@ -20,6 +20,10 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "verse-spans/README.md": "Follow the changing parallels between chapters 17, 96 and 101 of the Báb’s commentary on Joseph.",
+    "verse-spans/witnesses.md": "Check the opening verse, shared passages and variant words in the Princeton, INBA and Bayanic copies.",
+    "verse-spans/results.md": "Two predictions of source intervals and a comparison of 138 masked word pairs in the writings of the Báb and Bahá’u’lláh.",
+    "verse-spans/controls.md": "Test word order, recurring language, alternative spacing and related quotations across both authors.",
     "friday-counts/README.md": "Follow the ending of the Friday instructions to seventeen recitation groups, a marginal line and three competing verse lists.",
     "friday-counts/arithmetic.md": "How an isolated word points to Q 112, and which other calculations fail in the source images.",
     "friday-counts/sermons.md": "Compare the words after the speaker to Moses and the next three words at the wall in two sermons.",
@@ -100,6 +104,17 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+verse-spans/README.md verse-spans/alternation.md verse-spans/alternations.json
+verse-spans/audit.py verse-spans/check.py verse-spans/controls.md
+verse-spans/copies.md verse-spans/double.md verse-spans/double.py
+verse-spans/forecast.py verse-spans/forecasts.json verse-spans/interleave.py
+verse-spans/locate.py verse-spans/map.csv verse-spans/mapdev.py
+verse-spans/overlap.json verse-spans/overlap.py verse-spans/pairs.json
+verse-spans/rarity.json verse-spans/rarity.md verse-spans/rarity.py
+verse-spans/restore.py verse-spans/results.md verse-spans/rules.md
+verse-spans/scores.json verse-spans/sensitivity.json verse-spans/split.md
+verse-spans/traces.json verse-spans/witness-plan.md verse-spans/witnesses.csv
+verse-spans/witnesses.md
 friday-counts/README.md friday-counts/align.json friday-counts/align.py
 friday-counts/arafa.md friday-counts/arithmetic.md friday-counts/before.md
 friday-counts/counts.py friday-counts/eleven.md friday-counts/fourteen.md
@@ -315,6 +330,16 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "verse-spans/forecasts.json": ("Predictions and three alternatives for each masked pair", "verse-spans/results.md"),
+    "verse-spans/scores.json": ("Observed pairs, group scores and sign tests", "verse-spans/results.md"),
+    "verse-spans/map.csv": ("Chapter map with verse numbers, words and paragraphs", "verse-spans/results.md"),
+    "verse-spans/traces.json": ("Fragment widths and every tested chapter transition", "verse-spans/results.md"),
+    "verse-spans/pairs.json": ("Continuations and pairwise coverage", "verse-spans/results.md"),
+    "verse-spans/alternations.json": ("Positions and coverage of alternating matches", "verse-spans/README.md"),
+    "verse-spans/sensitivity.json": ("Continuous letters and phrase exclusions", "verse-spans/controls.md"),
+    "verse-spans/rarity.json": ("Rare phrases shared across pairs of units", "verse-spans/controls.md"),
+    "verse-spans/overlap.json": ("Words in common to both counterparts", "verse-spans/controls.md"),
+    "verse-spans/witnesses.csv": ("Scans, image positions and fingerprints", "verse-spans/witnesses.md"),
     "friday-counts/values.json": ("Chapter sums, all declarations and competing totals", "friday-counts/arithmetic.md"),
     "friday-counts/transfer.json": ("Following words, controls and numeral searches in both authors", "friday-counts/sermons.md"),
     "friday-counts/align.json": ("Verse order, tenfold directions and quotation endings", "friday-counts/README.md"),
