@@ -9,3 +9,15 @@ A separate researcher mechanically selected four consecutive words, positions 20
 The complete-volume case measures the ability to recover a known present passage. Removing the pages measures how much repetition and coincidental agreement remain in the same book. The comparison collection measures transfer to a different compilation, which may overlap with the original volume. We will report coverage and exact hits, wrong guesses and abstentions in all three. A unique candidate in a different source can be wrong; scores use the withheld spellings, not a reader's impression.
 
 **Decoys.** For each of the 19 challenge rows, combine its smallest value with the second-smallest from the following row, third-smallest from the row two ahead and largest from the row three ahead, wrapping at 19. Sort and search these 19 new bags by the identical rule. Mark any duplicate of a real query. These decoys preserve the marginal values in each rank; they do not approximate every possible authorial encoding. No p-value is prespecified. Publish all alternatives and all decisions before opening the answers. No passage from this exercise constitutes new guidance.
+
+## Post-hoc decoy audit (2026-12-09)
+
+The original protocol is reproduced above. Its rank-preservation claim holds for the four intermediate slots before sorting. In the actual search inputs, sorting changed the slot order in 12 of the 19 decoys and changed the value multiset at each of the four sorted ranks. The pooled multiset of all 76 values was preserved. The mean within-bag spread (largest minus smallest) rose from 627.63 in the challenge bags to 693.42 in the decoys.
+
+A synthetic fixture with four disjoint rank ranges preserves the exact value multiset at every sorted rank. The historical index and predictor recover all 19 known-present synthetic sequences and find zero matching sequences for the 19 synthetic decoys. Exact rank matching and zero decoy hits can therefore coexist in a known-present setup. The historical 15/19 result remains a known-present retrieval result in the full-volume condition.
+
+Run the [verification script](check_decoy_ranks.py) using Python 3 from the repository root. It reads the public challenge numbers and runs the historical index and predictor on synthetic text.
+
+```sh
+python3 -B research/word-bags/check_decoy_ranks.py
+```
