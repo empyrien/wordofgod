@@ -1,0 +1,9 @@
+# Does the 744 and 775 reading survive an edition change?
+
+The 19-step search led to BB00116 ¶6. The [cross-work search](square-plan.md) returned only two other records at size 19, BB00227 and BH00870. In BH00870 the PI text has 38 regular 19-token full invocations plus one expanded 22-token invocation (29). Their 744 tokens equal مقتدر. The six-word introduction and 25-word closing section contribute another 31, the value of ال, bringing the number to 775, المقتدر. BB00116 ¶7 mentions two verses and the number of المقتدر. We had seen these counts and the name before writing this comparison. We have worked with other editions previously, including a known missing بك in a parallel edition. The new question is exactly which editions support both totals.
+
+## Exact boundaries
+
+In the Arabic Long Healing Prayer, count the whole portion from هو الشافي including the invocation of attributes to the last word before سبحانك اللهم, excluding the supplication itself. For the interior start at بك يا علي and stop before يا قاتل, retaining the last full refrain before that turn. No replacing omitted words. Use the project normalizer and space-delimited tokens in each edition. Separately report the result with conjunction و split off before انت in the refrain, if a witness joins it. Separately show the count when standalone و is joined to the following word. Do not assert graphic token boundaries from a manuscript pen lift. Verify against the Bahá’í Reference Library, available earlier editions and at least one manuscript image where possible.
+
+This is a retrospective observation discovered among multiple possible counts. There is no foreknowledge claim. Assess the prior literature. Record what happens under other boundaries, and whether the name itself occurs in this prayer. No presumption of a link between the two works, a word-count instruction, a concealed message or authorial intention.
