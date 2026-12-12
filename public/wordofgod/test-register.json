@@ -2395,5 +2395,96 @@
         "scope": "BB00005 paragraphs 1221–1304, openings سبحان الله and الحمد لله, with optional قل"
       }
     ]
+  },
+  {
+    "title": "Orders of divine attributes and the stages of creation",
+    "rows": [
+      {
+        "method": "text-links",
+        "assessment": "fixed-miss",
+        "evidence": "research/paired-invocations/README/",
+        "test": "Does the new ولله series in BB00296 continue in the calendar order?",
+        "outcome": "None of fifteen later positions matched",
+        "observation": "The next selected word was الامر. Five later positions were present, and the other ten were missing.",
+        "significance": "Exact forecast missed",
+        "statistic": "The other three proposed orders also scored zero.",
+        "prior": "Familiar four-name opening",
+        "attribution": "The repeated formula gave no reliable evidence for the rest of the calendar.",
+        "scope": "BB00296 from paragraph 32 through the end, after بهاء جلال جمال العظمة"
+      },
+      {
+        "method": "calendar",
+        "assessment": "observed",
+        "evidence": "research/paired-invocations/README/",
+        "test": "How far does each of four orders of attributes run without interruption?",
+        "outcome": "Nineteen positions in the Báb and four in Bahá’u’lláh",
+        "observation": "After removing four sources, BB00011 and BB00096 still have complete calendar runs. The seven-position cutoff missed shorter quotations.",
+        "significance": "Maximum across texts and four orders",
+        "statistic": "Randomizing the positions of the four lists jointly gave p = .0001 for each BB sample and .4189 for BH.",
+        "prior": "The devotional calendar is established",
+        "attribution": "The comparison measures liturgical order and cannot establish additional meaning."
+      },
+      {
+        "method": "calendar",
+        "assessment": "no-support",
+        "evidence": "research/paired-invocations/README/",
+        "test": "Do the first seven names identify the later words of the alternate blessing list?",
+        "outcome": "Eight of 35 attributes in three visitations",
+        "observation": "Seven were exact written forms with the article. Standard calendar order scored zero at those positions.",
+        "significance": "Below the required 75 percent",
+        "statistic": "A separate 44 calendar continuations gave 67 of 462 positions. Missing positions counted as failures.",
+        "prior": "Alternative list from BB00678",
+        "attribution": "Shared prefixes often have different continuations and sometimes end early."
+      },
+      {
+        "method": "text-links",
+        "assessment": "no-support",
+        "evidence": "research/paired-invocations/README/",
+        "test": "Do eight noun and modifier pairs transfer to two other prayers after Will?",
+        "outcome": "Three of sixteen complete pairs",
+        "observation": "The first three pairs matched in BB00435. The specified من wording missed the entire list in BB00451.",
+        "significance": "Exact word comparison",
+        "statistic": "Changing the grammar to a conjunction uncovered related lists afterward. The original score is unchanged.",
+        "prior": "Form based on BB00395",
+        "attribution": "The fourteen prayers form one related cycle."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "observed",
+        "evidence": "research/paired-invocations/witnesses/",
+        "test": "Does the earlier divine attribute in BB00395 read قدرك before the later قدرتك?",
+        "outcome": "Princeton and Collection 3 support both forms",
+        "observation": "The corresponding adjectives have masculine and feminine endings. The first reading in INBA remains less clear.",
+        "significance": "Direct manuscript comparison",
+        "statistic": "The prediction combines the sequence of creation stages with ordinary grammatical agreement.",
+        "prior": "Both contributing lists were already known",
+        "attribution": "The forecast addresses an ambiguous digital form. Priority has not been established."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "fixed-miss",
+        "evidence": "research/paired-invocations/witnesses/",
+        "test": "Does the decree appear between measure and permission in both copies of the Káẓim prayer?",
+        "outcome": "One of the two copies includes it",
+        "observation": "Collection 3 p. 77 has قضائك while INBA 58 p. 109 proceeds directly to اذنك. Neither inserts بداء.",
+        "significance": "The prediction for both failed",
+        "statistic": "A difference of reading alone cannot determine which came first.",
+        "prior": "Order predicted from the seven stages",
+        "attribution": "The sources require separate records of the variant.",
+        "scope": "BB00451 paragraph 2 and two photographed copies"
+      },
+      {
+        "method": "text-links",
+        "assessment": "no-support",
+        "evidence": "research/paired-invocations/README/",
+        "test": "Does the sequence of seven stages return to Knowledge and Power outside the fourteen prayers?",
+        "outcome": "The only further match overlaps extensively with a development prayer",
+        "observation": "BB00261 shares 577 aligned words with BB00257 after excluding the entire selected paragraph in both. The two BH examples return to Persian prose.",
+        "significance": "No independent confirmation",
+        "statistic": "The search covered 637 further BB records and 11,661 BH records. Two examples within the cycle suggested the test.",
+        "prior": "The two lists were familiar separately",
+        "attribution": "The proposed combination remains confined to related sources. Two inventory numbers do not establish independence."
+      }
+    ]
   }
 ]

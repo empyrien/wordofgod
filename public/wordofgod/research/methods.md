@@ -1,6 +1,6 @@
 # Which methods have been tested?
 
-The register covers 175 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 182 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,11 +8,11 @@ The register covers 175 distinct questions or screening decisions in 14 method f
 | Recovering words and word order from abjad values | 3 | 12 | 3 | 0 | 0 | 10 |
 | Letter skips, paragraph endings and repeating keys | 4 | 13 | 0 | 0 | 0 | 11 |
 | Square grids imposed on prose | 0 | 1 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 1 | 0 | 3 | 2 | 0 | 5 |
+| Manuscript diagrams, marks and spacing | 2 | 0 | 3 | 2 | 0 | 6 |
 | Abjad totals, divisibility and periodicity | 1 | 7 | 1 | 2 | 0 | 6 |
 | Name forms, letter changes and order | 2 | 6 | 4 | 3 | 0 | 11 |
-| Calendar order and groups of nineteen | 0 | 2 | 1 | 0 | 0 | 0 |
-| Quotation, vocabulary and passage retrieval | 3 | 4 | 1 | 0 | 0 | 10 |
+| Calendar order and groups of nineteen | 0 | 3 | 1 | 0 | 0 | 1 |
+| Quotation, vocabulary and passage retrieval | 4 | 6 | 1 | 0 | 0 | 10 |
 | Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 2 |
 | Author-stated numbers, names and units | 0 | 0 | 2 | 1 | 0 | 7 |
 | Abjad tables as model weights | 0 | 1 | 0 | 0 | 0 | 2 |
@@ -194,6 +194,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Does the BB00057 gap require both الملك with dāl and العلاء with sīn?](bab-structure/README.md) The dāl pairing is present but the second noun differs. BB00057 paragraph 10 compared with BYC p. 150 and MKI 4494 image 37
 
+- **Exact prediction missed.** [Does the decree appear between measure and permission in both copies of the Káẓim prayer?](paired-invocations/witnesses.md) One of the two copies includes it. BB00451 paragraph 2 and two photographed copies
+
 - **Inconclusive.** [The fifth ring of the Báb’s circle](geometry/circle/README.md) Partial reading. Three alifs and four lāms fall in the expected places in the 19-letter invocation. Some dots are faint.
 
 - **Inconclusive.** [The square inside the circle](geometry/circle/README.md) Partly verified. A 7 × 7 grid is visible. Of five sampled cells, two clearly show the 1114 motif, two are partly obscured and one is unreadable.
@@ -213,6 +215,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Does the apparently missing ‘ayn petition occur between sīn and fāʾ?](nineteen/friday.md) Both the expected letter and attribute appear. The manuscript and PI paragraph 17 agree. The original calculation took only one marker per paragraph.
 
 - **Observed.** [Do the two copies of BH01570 have the same transition from qāf to wāw?](letter-streams/visits.md) Four whole rhyme sections and part of qāf differ. INBA 73 p. 60 goes directly from صاحب يوم الطلاق to ثم عليك يا رافع العلو. Majlis 210461 pp. 177–178 includes kāf, lām, mīm and nūn.
+
+- **Observed.** [Does the earlier divine attribute in BB00395 read قدرك before the later قدرتك?](paired-invocations/witnesses.md) Princeton and Collection 3 support both forms. The corresponding adjectives have masculine and feminine endings. The first reading in INBA remains less clear.
 
 ## Abjad totals, divisibility and periodicity
 
@@ -316,7 +320,11 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Do eighteen sayings reflect the words of the first?](mirrors/README.md) Scattered echoes in both languages. A rule inspired by the Báb’s sun-and-mirrors image recovered 5 words in 54 Arabic positions and 26 in 72 Persian positions. No connected instruction emerged. No excess of shared words. Compared with alternative passages of similar vocabulary size, adjusted p = .8480 in Arabic and .7904 in Persian.
 
+- **No reliable support.** [Do the first seven names identify the later words of the alternate blessing list?](paired-invocations/README.md) Eight of 35 attributes in three visitations. Seven were exact written forms with the article. Standard calendar order scored zero at those positions. Below the required 75 percent. A separate 44 calendar continuations gave 67 of 462 positions. Missing positions counted as failures.
+
 - **Inconclusive.** [Does the Báb’s calendar organize the couplets of Bahá’u’lláh’s Rashḥ-i-‘Amá?](calendar-poem/README.md) No positional matches. The official Persian edition has 20 couplets, so a one-to-one alignment with 19 months fails its entry condition. A published 19-couplet transcription matched zero assigned months.
+
+- **Observed.** [How far does each of four orders of attributes run without interruption?](paired-invocations/README.md) Nineteen positions in the Báb and four in Bahá’u’lláh. After removing four sources, BB00011 and BB00096 still have complete calendar runs. The seven-position cutoff missed shorter quotations.
 
 ## Quotation, vocabulary and passage retrieval
 
@@ -328,6 +336,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Do the next sections repeat sixteen endings under each of two suggested formulas?](panj-forms/README.md) Neither series appeared. BB00005 paragraphs 1221–1304, openings سبحان الله and الحمد لله, with optional قل
 
+- **Exact prediction missed.** [Does the new ولله series in BB00296 continue in the calendar order?](paired-invocations/README.md) None of fifteen later positions matched. BB00296 from paragraph 32 through the end, after بهاء جلال جمال العظمة
+
 - **No reliable support.** [Can Persian exposition identify the same-numbered neighboring Arabic Bayán gate?](bayan-gate-retrieval/README.md) 4 of 9 reserved gates retrieved from three candidates each. The exact-word rule retrieved 8 of 15 development gates. In the reserved ninth unity some matching chapter numbers concern different subjects. Exact local permutation p = .333. 72 of 216 relabelings retrieved at least four reserved gates. Masking exact four-word runs did not affect that outcome.
 
 - **No reliable support.** [Can a local object pick out the associated predicate in the praise sequence BB00445?](semantics/README.md) Neither the actual nor displaced subjects recovered a word. Two forecasters each saw 14 real subjects and 14 displaced ones with the same letter and suffix constraints. One sequence with a shared grammatical form. 0/28 versus 0/28. Omitting the uncertain label leaves 0/27 in both arms.
@@ -335,6 +345,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **No reliable support.** [Can preceding images identify the exact words in a new series?](imagery/README.md) 8 of 621 words in the first screen and 245 of 897 in the tighter follow-up. Seven of the first eight words were already visible. In 11 fresh selected passages only one of 41 words matched. Within-author clue displacement, 9,999 permutations. First p = .4153. Follow-up p = .4662, with 246 hits for plain frequency.
 
 - **No reliable support.** [Do corresponding alphabetic sections predict identical terminal words?](letter-streams/visits.md) One of 56 exact endings after editorial alignment. The literal split in the Báb texts mostly returns the final response. The only precise match after realignment is المستغاث. No matching terminal pair. Seven and four terminal words respectively occurred somewhere inside the corresponding sections.
+
+- **No reliable support.** [Do eight noun and modifier pairs transfer to two other prayers after Will?](paired-invocations/README.md) Three of sixteen complete pairs. The first three pairs matched in BB00435. The specified من wording missed the entire list in BB00451. Exact word comparison. Changing the grammar to a conjunction uncovered related lists afterward. The original score is unchanged.
+
+- **No reliable support.** [Does the sequence of seven stages return to Knowledge and Power outside the fourteen prayers?](paired-invocations/README.md) The only further match overlaps extensively with a development prayer. BB00261 shares 577 aligned words with BB00257 after excluding the entire selected paragraph in both. The two BH examples return to Persian prose. No independent confirmation. The search covered 637 further BB records and 11,661 BH records. Two examples within the cycle suggested the test.
 
 - **Inconclusive.** [Changed words in Qur’ánic echoes](quotation-review.md) Four passages located. Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
 

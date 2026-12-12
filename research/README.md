@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+[The stages of creation inside a litany](paired-invocations/README.md) · [Measure and power in the manuscripts](paired-invocations/witnesses.md)
+
 [The six headings in the third prayer](letter-streams/six.md) · [Three alphabetic visitations](letter-streams/visits.md) · [The letter searches](letter-streams/README.md)
 
 [Addresses and rhyme](parallel-composition/README.md) · [Nineteen blessings](bab-structure/README.md) · [The Book of Five Modes](panj-forms/README.md) · [Standards and evidence log](continuation/README.md)

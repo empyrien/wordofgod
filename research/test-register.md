@@ -1095,3 +1095,47 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **Neither series appeared.** There were no matching introductory formulas at the beginning of the specified paragraphs. The conditional comparison has no aligned rows.
 - **Statistical significance** · Both location predictions failed. Each proposed run scored zero of sixteen predicted positions.
 - **Previously known?** Prompted by a passage on derivation. The two adjacent lists of 60 and 59 also do not support the proposed reading at position 52 of the latter.
+
+## Orders of divine attributes and the stages of creation
+
+### [Does the new ولله series in BB00296 continue in the calendar order?](paired-invocations/README.md)
+
+- **None of fifteen later positions matched.** The next selected word was الامر. Five later positions were present, and the other ten were missing.
+- **Statistical significance** · Exact forecast missed. The other three proposed orders also scored zero.
+- **Previously known?** Familiar four-name opening. The repeated formula gave no reliable evidence for the rest of the calendar.
+
+### [How far does each of four orders of attributes run without interruption?](paired-invocations/README.md)
+
+- **Nineteen positions in the Báb and four in Bahá’u’lláh.** After removing four sources, BB00011 and BB00096 still have complete calendar runs. The seven-position cutoff missed shorter quotations.
+- **Statistical significance** · Maximum across texts and four orders. Randomizing the positions of the four lists jointly gave p = .0001 for each BB sample and .4189 for BH.
+- **Previously known?** The devotional calendar is established. The comparison measures liturgical order and cannot establish additional meaning.
+
+### [Do the first seven names identify the later words of the alternate blessing list?](paired-invocations/README.md)
+
+- **Eight of 35 attributes in three visitations.** Seven were exact written forms with the article. Standard calendar order scored zero at those positions.
+- **Statistical significance** · Below the required 75 percent. A separate 44 calendar continuations gave 67 of 462 positions. Missing positions counted as failures.
+- **Previously known?** Alternative list from BB00678. Shared prefixes often have different continuations and sometimes end early.
+
+### [Do eight noun and modifier pairs transfer to two other prayers after Will?](paired-invocations/README.md)
+
+- **Three of sixteen complete pairs.** The first three pairs matched in BB00435. The specified من wording missed the entire list in BB00451.
+- **Statistical significance** · Exact word comparison. Changing the grammar to a conjunction uncovered related lists afterward. The original score is unchanged.
+- **Previously known?** Form based on BB00395. The fourteen prayers form one related cycle.
+
+### [Does the earlier divine attribute in BB00395 read قدرك before the later قدرتك?](paired-invocations/witnesses.md)
+
+- **Princeton and Collection 3 support both forms.** The corresponding adjectives have masculine and feminine endings. The first reading in INBA remains less clear.
+- **Statistical significance** · Direct manuscript comparison. The prediction combines the sequence of creation stages with ordinary grammatical agreement.
+- **Previously known?** Both contributing lists were already known. The forecast addresses an ambiguous digital form. Priority has not been established.
+
+### [Does the decree appear between measure and permission in both copies of the Káẓim prayer?](paired-invocations/witnesses.md)
+
+- **One of the two copies includes it.** Collection 3 p. 77 has قضائك while INBA 58 p. 109 proceeds directly to اذنك. Neither inserts بداء.
+- **Statistical significance** · The prediction for both failed. A difference of reading alone cannot determine which came first.
+- **Previously known?** Order predicted from the seven stages. The sources require separate records of the variant.
+
+### [Does the sequence of seven stages return to Knowledge and Power outside the fourteen prayers?](paired-invocations/README.md)
+
+- **The only further match overlaps extensively with a development prayer.** BB00261 shares 577 aligned words with BB00257 after excluding the entire selected paragraph in both. The two BH examples return to Persian prose.
+- **Statistical significance** · No independent confirmation. The search covered 637 further BB records and 11,661 BH records. Two examples within the cycle suggested the test.
+- **Previously known?** The two lists were familiar separately. The proposed combination remains confined to related sources. Two inventory numbers do not establish independence.

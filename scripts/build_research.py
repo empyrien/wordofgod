@@ -20,6 +20,8 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "paired-invocations/README.md": "At the word Will, two prayers of the Báb take up a second order before returning to Knowledge and Power. Check the manuscripts and independent controls.",
+    "paired-invocations/witnesses.md": "Locate the different words for measure and power in the Princeton, INBA and Collection 3 copies of the Báb’s prayers.",
     "letter-streams/six.md": "Compare the six headings of the Báb’s prayers with nineteen paired initials inside the third prayer and check the Princeton copy.",
     "letter-streams/README.md": "Search the Arabic and Persian originals for letters that spell whole words elsewhere, including words dispersed through the same work.",
     "letter-streams/visits.md": "Compare three alphabetic visitations, their shared Arabic epithets and the different transitions in two copies of Bahá’u’lláh’s visitation for the Báb.",
@@ -67,6 +69,11 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+paired-invocations/README.md paired-invocations/check.json paired-invocations/check.py
+paired-invocations/forecasts.json paired-invocations/joint-plan.md paired-invocations/joint.json
+paired-invocations/joint.py paired-invocations/litany.json paired-invocations/litany.py
+paired-invocations/plan.md paired-invocations/splice-plan.md paired-invocations/splice.json
+paired-invocations/splice.py paired-invocations/tail-plan.md paired-invocations/witnesses.md
 letter-streams/README.md letter-streams/bab-witnesses.md letter-streams/development.json letter-streams/inside-plan.md
 letter-streams/inside.json letter-streams/inside.py letter-streams/plan.md letter-streams/read.py
 letter-streams/repetitions.json letter-streams/reserve-plan.md letter-streams/reserve.json letter-streams/reserve.py
@@ -207,6 +214,11 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "paired-invocations/forecasts.json": ("Continuations recorded after the first seven attributes in 47 texts", "paired-invocations/tail-plan.md"),
+    "paired-invocations/litany.json": ("Four devotional orders, all extended matches and shuffled list comparisons", "paired-invocations/README.md"),
+    "paired-invocations/splice.json": ("Exact forecasts in the fourteen prayers and their comparison to calendar order", "paired-invocations/README.md"),
+    "paired-invocations/joint.json": ("Full sequences of creation stages with their two following words", "paired-invocations/README.md"),
+    "paired-invocations/check.json": ("Aligned passages of the Qá’im prayer and other records to check for overlap", "paired-invocations/README.md"),
     "letter-streams/six.json": ("Six headings and thirty-eight attribute initials in the Princeton manuscript", "letter-streams/six.md"),
     "letter-streams/inside.json": ("All internal matches to dispersed words and the source positions used", "letter-streams/README.md"),
     "letter-streams/development.json": ("Letter streams matching complete words in the development inventory", "letter-streams/README.md"),
