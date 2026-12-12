@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+[Can the subject predict the Arabic words?](semantics/README.md) · [126 forecasts and source readings](semantics/forecasts.md)
+
 [How the Báb and Bahá’u’lláh read letters and words](order/guidance.md) compares their readings of the Hidden Treasure and documents advice to readers who submitted numerical interpretations.
 
 [A name recovered from four letter addresses](order/README.md) · [The Báb’s 15-letter anagram](order/anagram.md) · [Predicting the order of the seven stages](order/stages.md)

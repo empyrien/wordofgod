@@ -1,5 +1,7 @@
 # How the Báb and Bahá’u’lláh read letters and words
 
+[Follow-up experiment](../semantics/README.md) · We recorded predictions of the Arabic words before reading the explanations and compared them with guesses made without each subject clue.
+
 **What fixes the order of a reading?** In one example the Báb divides a saying into seven parts. In another, Bahá’u’lláh unfolds five instructions from a single word. In both, a reader can point to the source of the order before interpreting anything. Two of Bahá’u’lláh’s replies also tell us what He valued when readers submitted their own findings.
 
 This is a source study. English summaries and glosses are our working readings unless an authorized translation is identified. The [Partial Inventory](../partial-inventory/README.md) numbers locate transcriptions. Where possible we link the published original or the manuscript page so readers can check the evidence.
@@ -85,6 +87,6 @@ On [INBA 29, p. 586, left page, lines 5–11](https://www.datocms-assets.com/743
 
 The [inventory transcription](https://portlandiator.github.io/PI_browser/?id=BB00003&paragraph=5285&lang=original) reads بدائره نضعيه. The name of the circle needs a second manuscript reading. We cannot identify it with the [Ayqagh circle named elsewhere](https://portlandiator.github.io/PI_browser/?id=BB00067&paragraph=18&lang=original) or use it to choose among the [96 possible mappings of the Báb’s example](anagram.md).
 
-**Our next question would be narrower.** Given a named word or saying, can we predict how a passage divides it, which way to read it and what role a repeated letter or word takes, before seeing the explanation? We would record those predictions separately from any prediction of the exact words. In the examples above, one can often recover an order while the wording remains open.
+**A question for testing.** Given a named word or saying, can we predict how a passage divides it, which way to read it and what role a repeated letter or word takes, before seeing the explanation? A prediction of order should be scored separately from a prediction of the exact words. In the examples above, one can often recover an order while the wording remains open.
 
 [Previous ordering study](README.md) · [The Báb’s seven stages](stages.md) · [The nineteen temples](../constraints/commentary.md) · [Research index](../README.md)

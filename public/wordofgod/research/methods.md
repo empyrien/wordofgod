@@ -1,6 +1,6 @@
 # Which methods have been tested?
 
-The register covers 114 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 117 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -10,9 +10,9 @@ The register covers 114 distinct questions or screening decisions in 14 method f
 | Square grids imposed on prose | 0 | 1 | 0 | 0 | 0 | 0 |
 | Manuscript diagrams, marks and spacing | 0 | 0 | 3 | 2 | 0 | 2 |
 | Abjad totals, divisibility and periodicity | 0 | 5 | 1 | 2 | 0 | 4 |
-| Name forms, letter changes and order | 2 | 1 | 2 | 3 | 0 | 7 |
+| Name forms, letter changes and order | 2 | 3 | 2 | 3 | 0 | 7 |
 | Calendar order and groups of nineteen | 0 | 2 | 1 | 0 | 0 | 0 |
-| Quotation, vocabulary and passage retrieval | 2 | 1 | 1 | 0 | 0 | 10 |
+| Quotation, vocabulary and passage retrieval | 2 | 2 | 1 | 0 | 0 | 10 |
 | Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 2 |
 | Author-stated numbers, names and units | 0 | 0 | 2 | 1 | 0 | 7 |
 | Abjad tables as model weights | 0 | 1 | 0 | 0 | 0 | 1 |
@@ -174,6 +174,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Do the Báb’s epithet initials and actual words transfer to the four Temple letters?](order/README.md) Two initials and one exact epithet matched. The four letters occur at positions 1, 3, 1 and 3 within the four Temple words. Only the first is an exact match to BB00504. Targeted comparison with a familiar work. Neither the four initial positions nor the full list of labels worked as predicted.
 
+- **No reliable support.** [Does the subject help predict exact Arabic glosses of letters?](semantics/README.md) 3 of 34 with a subject clue and 8 without. The Báb’s three household names were correct in order. One long prayer accounts for six comparison hits. Only one fresh Bahá’u’lláh reading qualified. Five selected readings with dependent words. Equal weight per reading gives 20.0% versus 18.0%. The top-three counts were 5/34 versus 14/34.
+
+- **No reliable support.** [With more word-form information, does the subject improve two new letter sequences?](semantics/README.md) Both forecasters recovered 2/9 words. The same two words were correct in a prayer and the two words assigned to Rá’ were reversed. Three further guesses occurred later in BB00344, outside the required slots. Two additional Báb sequences after inspecting the first results. 4/9 within three choices on both sides. In BB00247 both frequency rules got 2/6.
+
 - **Inconclusive.** [Does the Báb explicitly say to replace yāʾ with alif?](ya-source/README.md) No verified instruction in the sources searched. A digital transcription of Qayyúmu’l-Asmáʾ chapter 48 reads yāʾ at a critical point. Two different manuscript images have bāʾ. The passage describes earlier knowledge of the Book.
 
 - **Inconclusive.** [Do the same title and number predict a name in the Báb’s correspondence?](constraints/README.md) Three predictions, one qualified editorial corroboration and two unresolved. The family letter has 92. A note identifies Muḥammad but prints 91. We found no independent copy spelling out the predicted word in place.
@@ -217,6 +221,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Exact prediction missed.** [Do the words changed by the Báb in six Qur’ánic paraphrases point to text in Bahá’u’lláh?](changed-words/README.md) All six positions empty. For these six allusions, neither the nine altered five-word windows nor their nine Qur’ánic counterparts occurred in the 875 Additional Tablets entries searched under the stated normalization.
 
 - **No reliable support.** [Can Persian exposition identify the same-numbered neighboring Arabic Bayán gate?](bayan-gate-retrieval/README.md) 4 of 9 reserved gates retrieved from three candidates each. The exact-word rule retrieved 8 of 15 development gates. In the reserved ninth unity some matching chapter numbers concern different subjects. Exact local permutation p = .333. 72 of 216 relabelings retrieved at least four reserved gates. Masking exact four-word runs did not affect that outcome.
+
+- **No reliable support.** [Can a local object pick out the associated predicate in the praise sequence BB00445?](semantics/README.md) Neither the actual nor displaced subjects recovered a word. Two forecasters each saw 14 real subjects and 14 displaced ones with the same letter and suffix constraints. One sequence with a shared grammatical form. 0/28 versus 0/28. Omitting the uncertain label leaves 0/27 in both arms.
 
 - **Inconclusive.** [Changed words in Qur’ánic echoes](quotation-review.md) Four passages located. Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
 

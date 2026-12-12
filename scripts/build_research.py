@@ -20,6 +20,8 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "semantics/README.md": "Two rounds of Arabic forecasts test whether knowing the subject helps predict how the Báb and Bahá’u’lláh interpreted letters.",
+    "semantics/forecasts.md": "Inspect 126 original-language forecasts beside the answers and their source locations.",
     "order/guidance.md": "Read the Báb’s commentary on the Hidden Treasure alongside Bahá’u’lláh’s use of the same saying, His reading of a Persian word and His advice to readers.",
     "order/README.md": "Follow four named letters in an Arabic tablet and check the resulting name against the manuscript and Shoghi Effendi’s account.",
     "order/anagram.md": "Compare a fifteen-letter answer in the Báb’s reply with all 103 questions and answers in the Kitáb-i-Aqdas.",
@@ -44,6 +46,10 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+semantics/README.md semantics/protocol.md semantics/cues.json semantics/letters.txt semantics/theme.txt
+semantics/paired.json semantics/forecasts.md semantics/reproduce.md semantics/results.json semantics/score.py
+semantics/retry.md semantics/retry-cues.json semantics/retry-letters.txt semantics/retry-theme.txt
+semantics/targets.json semantics/usage.py semantics/usage.json
 order/README.md order/adjacent.json order/adjacent.md order/adjacent.py
 order/anagram.json order/anagram.md order/anagram.py order/check.py order/guidance.md
 order/letters-plan.md order/lists.json order/lists.py order/mahdi-plan.md
@@ -125,6 +131,12 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "semantics/results.json": ("Masked Arabic forecasts and scores with and without the subject", "semantics/README.md"),
+    "semantics/cues.json": ("Letter sequences and subject prompts supplied to the forecaster", "semantics/protocol.md"),
+    "semantics/paired.json": ("Mixed local subjects and predictions from two additional readers", "semantics/protocol.md"),
+    "semantics/retry-cues.json": ("Second-round prompts with grammatical details", "semantics/retry.md"),
+    "semantics/targets.json": ("Gloss words with paragraph and token positions in the original texts", "semantics/reproduce.md"),
+    "semantics/usage.json": ("Frequency forecasts for six letter positions in the Báb’s prayer", "semantics/retry.md"),
     "order/anagram.json": ("The fifteen letters, 96 maps and 103 original question pairs", "order/anagram.md"),
     "order/lists.json": ("Named letters, list sequences and permutation distributions", "order/protocol.md"),
     "order/seventh.json": ("Predicted terms and seven-stage and five-stage orderings", "order/seventh.md"),

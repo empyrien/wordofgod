@@ -1520,6 +1520,48 @@
         "attribution": "The prediction used the visible letter names and positions before the surrounding paragraphs and catalogue were reviewed. It does not identify the final recipient.",
         "prior_source": "research/order/mahdi-plan/",
         "prior_link_text": "Procedure"
+      },
+      {
+        "test": "Does the subject help predict exact Arabic glosses of letters?",
+        "method": "name-forms",
+        "assessment": "no-support",
+        "evidence": "research/semantics/README/",
+        "outcome": "3 of 34 with a subject clue and 8 without",
+        "observation": "The Báb’s three household names were correct in order. One long prayer accounts for six comparison hits. Only one fresh Bahá’u’lláh reading qualified.",
+        "significance": "Five selected readings with dependent words",
+        "statistic": "Equal weight per reading gives 20.0% versus 18.0%. The top-three counts were 5/34 versus 14/34.",
+        "prior": "The names are discussed in Todd Lawson’s study of the commentary",
+        "attribution": "The first predictions were public before unmasking. The forecasters differed and published readings may be familiar.",
+        "prior_source": "research/semantics/protocol/",
+        "prior_link_text": "Protocol"
+      },
+      {
+        "test": "Can a local object pick out the associated predicate in the praise sequence BB00445?",
+        "method": "text-links",
+        "assessment": "no-support",
+        "evidence": "research/semantics/README/",
+        "outcome": "Neither the actual nor displaced subjects recovered a word",
+        "observation": "Two forecasters each saw 14 real subjects and 14 displaced ones with the same letter and suffix constraints.",
+        "significance": "One sequence with a shared grammatical form",
+        "statistic": "0/28 versus 0/28. Omitting the uncertain label leaves 0/27 in both arms.",
+        "prior": "The passage is catalogued in the Partial Inventory",
+        "attribution": "A floor effect limits the comparison. The forecasts often assumed the named letter was the initial.",
+        "prior_source": "research/semantics/protocol/",
+        "prior_link_text": "Protocol"
+      },
+      {
+        "test": "With more word-form information, does the subject improve two new letter sequences?",
+        "method": "name-forms",
+        "assessment": "no-support",
+        "evidence": "research/semantics/README/",
+        "outcome": "Both forecasters recovered 2/9 words",
+        "observation": "The same two words were correct in a prayer and the two words assigned to Rá’ were reversed. Three further guesses occurred later in BB00344, outside the required slots.",
+        "significance": "Two additional Báb sequences after inspecting the first results",
+        "statistic": "4/9 within three choices on both sides. In BB00247 both frequency rules got 2/6.",
+        "prior": "The three direct glosses in BB00344 are also in Stephen Lambden’s study",
+        "attribution": "Later occurrences of predicted words earn no credit. The shared grammar alone gave the same scores.",
+        "prior_source": "research/semantics/retry/",
+        "prior_link_text": "Protocol"
       }
     ]
   }

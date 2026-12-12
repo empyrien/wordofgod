@@ -1,5 +1,7 @@
 # Research results on the Báb’s and Bahá’u’lláh’s Writings
 
+In a [masked prediction test](semantics/README.md), a household clue led to all three names assigned to Alif, Lám and Mím in the Báb’s commentary. Across the five main readings, the forecaster given the subject recovered 3 of 34 words and the comparison recovered 8. They tied at 2 of 9 on additional letter sequences.
+
 [How the Báb and Bahá’u’lláh read letters and words](order/guidance.md) places the Báb’s seven-part analysis of the Hidden Treasure alongside Bahá’u’lláh’s use of the same saying. It also examines His replies to readers who reported numerical correspondences.
 
 In [a tablet commemorating Mírzá Mihdí](order/README.md), four letter addresses spell his name in reading order. The prediction preceded a check against Shoghi Effendi’s identification. A [worked anagram by the Báb](order/anagram.md) preserves all fifteen letters, but none of its positional maps recovered the openings of the eligible Aqdas answers. A [seven-stage sequence](order/stages.md) correctly predicted omitted terms of a known teaching in the search output.

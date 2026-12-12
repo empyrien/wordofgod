@@ -713,3 +713,21 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **They spell Mírzá Mihdí’s name in order.** The only other eligible quartet in the search is in BH03402. Its four letters occur at positions 1, 1, 3 and 4. The repeated address and the name prediction held. The complete written name and the additional initials prediction missed.
 - **Statistical significance** · One follow-up checked against an Arabic manuscript and an external identification. Mím, Há’, Dál and Yá’ appear in this order in INBA 23 pp. 195–196 and in the continuous Reference Library text. Three orders remain without the explicit labels.
 - **Previously known?** Shoghi Effendi already identified the person commemorated. The prediction used the visible letter names and positions before the surrounding paragraphs and catalogue were reviewed. It does not identify the final recipient. [Procedure](order/mahdi-plan.md)
+
+### [Does the subject help predict exact Arabic glosses of letters?](semantics/README.md)
+
+- **3 of 34 with a subject clue and 8 without.** The Báb’s three household names were correct in order. One long prayer accounts for six comparison hits. Only one fresh Bahá’u’lláh reading qualified.
+- **Statistical significance** · Five selected readings with dependent words. Equal weight per reading gives 20.0% versus 18.0%. The top-three counts were 5/34 versus 14/34.
+- **Previously known?** The names are discussed in Todd Lawson’s study of the commentary. The first predictions were public before unmasking. The forecasters differed and published readings may be familiar. [Protocol](semantics/protocol.md)
+
+### [Can a local object pick out the associated predicate in the praise sequence BB00445?](semantics/README.md)
+
+- **Neither the actual nor displaced subjects recovered a word.** Two forecasters each saw 14 real subjects and 14 displaced ones with the same letter and suffix constraints.
+- **Statistical significance** · One sequence with a shared grammatical form. 0/28 versus 0/28. Omitting the uncertain label leaves 0/27 in both arms.
+- **Previously known?** The passage is catalogued in the Partial Inventory. A floor effect limits the comparison. The forecasts often assumed the named letter was the initial. [Protocol](semantics/protocol.md)
+
+### [With more word-form information, does the subject improve two new letter sequences?](semantics/README.md)
+
+- **Both forecasters recovered 2/9 words.** The same two words were correct in a prayer and the two words assigned to Rá’ were reversed. Three further guesses occurred later in BB00344, outside the required slots.
+- **Statistical significance** · Two additional Báb sequences after inspecting the first results. 4/9 within three choices on both sides. In BB00247 both frequency rules got 2/6.
+- **Previously known?** The three direct glosses in BB00344 are also in Stephen Lambden’s study. Later occurrences of predicted words earn no credit. The shared grammar alone gave the same scores. [Protocol](semantics/retry.md)
