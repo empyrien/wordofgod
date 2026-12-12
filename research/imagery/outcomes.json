@@ -1,0 +1,4837 @@
+{
+  "lock": "af61a33c0114f0071bd82f242b89c454dc86c4bdff330344389729c5b6d8e05f",
+  "stats": {
+    "BB": {
+      "abjad": 1,
+      "abjad_available": 95,
+      "abjad_new": 0,
+      "abjad_sets": 0,
+      "combined": 0,
+      "combined_unique": 27,
+      "combined_unique_hits": 0,
+      "conditioned": 13,
+      "conditioned_unique": 24,
+      "conditioned_unique_hits": 11,
+      "has_image_token": 32,
+      "image": 3,
+      "image_available": 96,
+      "image_new": 0,
+      "image_sets": 0,
+      "n_orders": 96,
+      "neutral": 11,
+      "neutral_unique": 24,
+      "neutral_unique_hits": 9,
+      "order_changed": 2,
+      "order_gained": 2,
+      "order_lost": 0,
+      "order_support": 29,
+      "plain": 0,
+      "plain_available": 96,
+      "plain_new": 0,
+      "plain_sets": 0,
+      "positions": 96,
+      "prior_words": 8,
+      "readings": 32,
+      "reuse": 3,
+      "reuse_available": 56,
+      "reuse_new": 0,
+      "reuse_sets": 0,
+      "vocabulary": 90
+    },
+    "BB_fresh": {
+      "abjad": 0,
+      "abjad_available": 21,
+      "abjad_new": 0,
+      "abjad_sets": 0,
+      "combined": 0,
+      "combined_unique": 5,
+      "combined_unique_hits": 0,
+      "conditioned": 0,
+      "conditioned_unique": 2,
+      "conditioned_unique_hits": 0,
+      "has_image_token": 5,
+      "image": 1,
+      "image_available": 21,
+      "image_new": 0,
+      "image_sets": 0,
+      "n_orders": 21,
+      "neutral": 0,
+      "neutral_unique": 1,
+      "neutral_unique_hits": 0,
+      "order_changed": 1,
+      "order_gained": 0,
+      "order_lost": 0,
+      "order_support": 4,
+      "plain": 1,
+      "plain_available": 21,
+      "plain_new": 0,
+      "plain_sets": 0,
+      "positions": 21,
+      "prior_words": 1,
+      "readings": 5,
+      "reuse": 0,
+      "reuse_available": 9,
+      "reuse_new": 0,
+      "reuse_sets": 0,
+      "vocabulary": 19
+    },
+    "BH": {
+      "abjad": 2,
+      "abjad_available": 515,
+      "abjad_new": 2,
+      "abjad_sets": 0,
+      "combined": 0,
+      "combined_unique": 159,
+      "combined_unique_hits": 0,
+      "conditioned": 62,
+      "conditioned_unique": 113,
+      "conditioned_unique_hits": 49,
+      "has_image_token": 175,
+      "image": 5,
+      "image_available": 525,
+      "image_new": 1,
+      "image_sets": 0,
+      "n_orders": 525,
+      "neutral": 63,
+      "neutral_unique": 107,
+      "neutral_unique_hits": 48,
+      "order_changed": 17,
+      "order_gained": 5,
+      "order_lost": 6,
+      "order_support": 153,
+      "plain": 0,
+      "plain_available": 525,
+      "plain_new": 0,
+      "plain_sets": 0,
+      "positions": 525,
+      "prior_words": 18,
+      "readings": 175,
+      "reuse": 3,
+      "reuse_available": 364,
+      "reuse_new": 0,
+      "reuse_sets": 0,
+      "vocabulary": 499
+    },
+    "BH_fresh": {
+      "abjad": 0,
+      "abjad_available": 20,
+      "abjad_new": 0,
+      "abjad_sets": 0,
+      "combined": 0,
+      "combined_unique": 6,
+      "combined_unique_hits": 0,
+      "conditioned": 3,
+      "conditioned_unique": 4,
+      "conditioned_unique_hits": 2,
+      "has_image_token": 6,
+      "image": 0,
+      "image_available": 20,
+      "image_new": 0,
+      "image_sets": 0,
+      "n_orders": 20,
+      "neutral": 3,
+      "neutral_unique": 3,
+      "neutral_unique_hits": 1,
+      "order_changed": 3,
+      "order_gained": 1,
+      "order_lost": 1,
+      "order_support": 5,
+      "plain": 0,
+      "plain_available": 20,
+      "plain_new": 0,
+      "plain_sets": 0,
+      "positions": 20,
+      "prior_words": 1,
+      "readings": 6,
+      "reuse": 1,
+      "reuse_available": 9,
+      "reuse_new": 0,
+      "reuse_sets": 0,
+      "vocabulary": 19
+    },
+    "auto": {
+      "abjad": 3,
+      "abjad_available": 610,
+      "abjad_new": 2,
+      "abjad_sets": 0,
+      "combined": 0,
+      "combined_unique": 186,
+      "combined_unique_hits": 0,
+      "conditioned": 75,
+      "conditioned_unique": 137,
+      "conditioned_unique_hits": 60,
+      "has_image_token": 207,
+      "image": 8,
+      "image_available": 621,
+      "image_new": 1,
+      "image_sets": 0,
+      "n_orders": 621,
+      "neutral": 74,
+      "neutral_unique": 131,
+      "neutral_unique_hits": 57,
+      "order_changed": 19,
+      "order_gained": 7,
+      "order_lost": 6,
+      "order_support": 182,
+      "plain": 0,
+      "plain_available": 621,
+      "plain_new": 0,
+      "plain_sets": 0,
+      "positions": 621,
+      "prior_words": 26,
+      "readings": 207,
+      "reuse": 6,
+      "reuse_available": 420,
+      "reuse_new": 0,
+      "reuse_sets": 0,
+      "vocabulary": 589
+    },
+    "fresh": {
+      "abjad": 0,
+      "abjad_available": 41,
+      "abjad_new": 0,
+      "abjad_sets": 0,
+      "combined": 0,
+      "combined_unique": 11,
+      "combined_unique_hits": 0,
+      "conditioned": 3,
+      "conditioned_unique": 6,
+      "conditioned_unique_hits": 2,
+      "has_image_token": 11,
+      "image": 1,
+      "image_available": 41,
+      "image_new": 0,
+      "image_sets": 0,
+      "n_orders": 41,
+      "neutral": 3,
+      "neutral_unique": 4,
+      "neutral_unique_hits": 1,
+      "order_changed": 4,
+      "order_gained": 1,
+      "order_lost": 1,
+      "order_support": 9,
+      "plain": 1,
+      "plain_available": 41,
+      "plain_new": 0,
+      "plain_sets": 0,
+      "positions": 41,
+      "prior_words": 2,
+      "readings": 11,
+      "reuse": 1,
+      "reuse_available": 18,
+      "reuse_new": 0,
+      "reuse_sets": 0,
+      "vocabulary": 38
+    },
+    "readers": {
+      "abjad": 0,
+      "abjad_available": 44,
+      "abjad_new": 0,
+      "abjad_sets": 0,
+      "combined": 0,
+      "combined_unique": 11,
+      "combined_unique_hits": 0,
+      "conditioned": 3,
+      "conditioned_unique": 7,
+      "conditioned_unique_hits": 2,
+      "has_image_token": 12,
+      "image": 1,
+      "image_available": 44,
+      "image_new": 0,
+      "image_sets": 0,
+      "n_orders": 44,
+      "neutral": 3,
+      "neutral_unique": 5,
+      "neutral_unique_hits": 1,
+      "order_changed": 4,
+      "order_gained": 1,
+      "order_lost": 1,
+      "order_support": 10,
+      "plain": 1,
+      "plain_available": 44,
+      "plain_new": 0,
+      "plain_sets": 0,
+      "positions": 44,
+      "prior_words": 3,
+      "readings": 12,
+      "reuse": 1,
+      "reuse_available": 19,
+      "reuse_new": 0,
+      "reuse_sets": 0,
+      "vocabulary": 41
+    }
+  },
+  "tests": {
+    "conditioned": {
+      "count": 9999,
+      "distribution": {
+        "64": 1,
+        "65": 2,
+        "66": 7,
+        "67": 21,
+        "68": 50,
+        "69": 132,
+        "70": 208,
+        "71": 374,
+        "72": 573,
+        "73": 843,
+        "74": 1096,
+        "75": 1223,
+        "76": 1305,
+        "77": 1222,
+        "78": 971,
+        "79": 767,
+        "80": 526,
+        "81": 344,
+        "82": 166,
+        "83": 108,
+        "84": 36,
+        "85": 11,
+        "86": 8,
+        "87": 5
+      },
+      "mean": 75.85918591859186,
+      "obs": 75,
+      "p": 0.6693,
+      "tail": 6692
+    },
+    "image": {
+      "count": 9999,
+      "distribution": {
+        "0": 5,
+        "1": 31,
+        "2": 168,
+        "3": 434,
+        "4": 845,
+        "5": 1211,
+        "6": 1536,
+        "7": 1617,
+        "8": 1456,
+        "9": 1129,
+        "10": 705,
+        "11": 417,
+        "12": 261,
+        "13": 122,
+        "14": 44,
+        "15": 14,
+        "16": 2,
+        "17": 1,
+        "18": 1
+      },
+      "mean": 7.07030703070307,
+      "obs": 8,
+      "p": 0.4153,
+      "tail": 4152
+    }
+  },
+  "truth": {
+    "B1": {
+      "answer": [
+        "الله",
+        "محمد",
+        "فاطمة",
+        "الائمة",
+        "علي"
+      ],
+      "image_tokens": [
+        "ارض",
+        "اشجار"
+      ],
+      "paragraph": 25,
+      "pin": "BB00076",
+      "positions": [
+        96,
+        104,
+        109,
+        116,
+        120
+      ],
+      "previous_matches": [
+        "الله"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00076&paragraph=25&lang=original"
+    },
+    "B2": {
+      "answer": [
+        "السماء",
+        "الجبال",
+        "الارض"
+      ],
+      "image_tokens": [
+        "الماء"
+      ],
+      "paragraph": 513,
+      "pin": "BB00002",
+      "positions": [
+        2,
+        13,
+        24
+      ],
+      "previous_matches": [
+        "الارض"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00002&paragraph=513&lang=original"
+    },
+    "B3": {
+      "answer": [
+        "شارب",
+        "راحل",
+        "قائم"
+      ],
+      "image_tokens": [
+        "لالي",
+        "ابحر",
+        "اغصان",
+        "لجج"
+      ],
+      "paragraph": 29,
+      "pin": "BB00049",
+      "positions": [
+        21,
+        33,
+        48
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00049&paragraph=29&lang=original"
+    },
+    "B4": {
+      "answer": [
+        "محبوب",
+        "انيس",
+        "منتهي"
+      ],
+      "image_tokens": [
+        "دار",
+        "خمر"
+      ],
+      "paragraph": 17,
+      "pin": "BB00121",
+      "positions": [
+        17,
+        21,
+        25
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00121&paragraph=17&lang=original"
+    },
+    "B5": {
+      "answer": [
+        "لذة",
+        "راحة",
+        "سرور",
+        "بقا"
+      ],
+      "image_tokens": [
+        "النار"
+      ],
+      "paragraph": 17,
+      "pin": "BB00018",
+      "positions": [
+        9,
+        15,
+        21,
+        27
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00018&paragraph=17&lang=original"
+    },
+    "B6": {
+      "answer": [
+        "قوي",
+        "عزيز",
+        "شديد",
+        "البطش",
+        "قاهر",
+        "قهار"
+      ],
+      "image_tokens": [
+        "نار"
+      ],
+      "paragraph": 40,
+      "pin": "BB00059",
+      "positions": [
+        68,
+        70,
+        72,
+        75,
+        81,
+        83
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00059&paragraph=40&lang=original"
+    },
+    "BB00021": {
+      "answer": [
+        "الايات",
+        "الدعوات",
+        "الخطب"
+      ],
+      "image_tokens": [
+        "نور"
+      ],
+      "paragraph": 65,
+      "pin": "BB00021",
+      "positions": [
+        14,
+        16,
+        18
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00021&paragraph=65&lang=original"
+    },
+    "BB00023": {
+      "answer": [
+        "الاكبر",
+        "الصلوة",
+        "السلام"
+      ],
+      "image_tokens": [
+        "بيت"
+      ],
+      "paragraph": 2,
+      "pin": "BB00023",
+      "positions": [
+        38,
+        40,
+        42
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00023&paragraph=2&lang=original"
+    },
+    "BB00025": {
+      "answer": [
+        "العرفات",
+        "المشعر",
+        "المني"
+      ],
+      "image_tokens": [
+        "البحر"
+      ],
+      "paragraph": 71,
+      "pin": "BB00025",
+      "positions": [
+        54,
+        56,
+        58
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00025&paragraph=71&lang=original"
+    },
+    "BB00026": {
+      "answer": [
+        "الارض",
+        "البحر",
+        "الهواء"
+      ],
+      "image_tokens": [
+        "الجبل"
+      ],
+      "paragraph": 35,
+      "pin": "BB00026",
+      "positions": [
+        32,
+        34,
+        36
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00026&paragraph=35&lang=original"
+    },
+    "BB00036": {
+      "answer": [
+        "البهاء",
+        "الثناء",
+        "السناء"
+      ],
+      "image_tokens": [
+        "ياقوت",
+        "شمس",
+        "يم"
+      ],
+      "paragraph": 5,
+      "pin": "BB00036",
+      "positions": [
+        2,
+        4,
+        6
+      ],
+      "previous_matches": [
+        "البهاء"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00036&paragraph=5&lang=original"
+    },
+    "BB00039": {
+      "answer": [
+        "الرجال",
+        "النساء",
+        "الاطفال"
+      ],
+      "image_tokens": [
+        "الوجه",
+        "السنة"
+      ],
+      "paragraph": 20,
+      "pin": "BB00039",
+      "positions": [
+        33,
+        34,
+        35
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00039&paragraph=20&lang=original"
+    },
+    "BB00040": {
+      "answer": [
+        "الكلمات",
+        "الايات",
+        "الاشارات"
+      ],
+      "image_tokens": [
+        "شمس",
+        "ظلمات",
+        "الظلام",
+        "شجرة"
+      ],
+      "paragraph": 12,
+      "pin": "BB00040",
+      "positions": [
+        43,
+        45,
+        47
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00040&paragraph=12&lang=original"
+    },
+    "BB00042": {
+      "answer": [
+        "المشية",
+        "الارادة",
+        "القدر"
+      ],
+      "image_tokens": [
+        "السبيل"
+      ],
+      "paragraph": 26,
+      "pin": "BB00042",
+      "positions": [
+        30,
+        32,
+        34
+      ],
+      "previous_matches": [
+        "القدر"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00042&paragraph=26&lang=original"
+    },
+    "BB00044": {
+      "answer": [
+        "التاء",
+        "القاف",
+        "الياء"
+      ],
+      "image_tokens": [
+        "ارض",
+        "طرق",
+        "البحر",
+        "السبل"
+      ],
+      "paragraph": 56,
+      "pin": "BB00044",
+      "positions": [
+        10,
+        12,
+        14
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00044&paragraph=56&lang=original"
+    },
+    "BB00046": {
+      "answer": [
+        "الظاهر",
+        "الاخر",
+        "الاول"
+      ],
+      "image_tokens": [
+        "النار",
+        "النور"
+      ],
+      "paragraph": 13,
+      "pin": "BB00046",
+      "positions": [
+        34,
+        36,
+        38
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00046&paragraph=13&lang=original"
+    },
+    "BB00053": {
+      "answer": [
+        "السموات",
+        "العرش",
+        "الكرسي"
+      ],
+      "image_tokens": [
+        "السموات",
+        "الارض",
+        "الجبال"
+      ],
+      "paragraph": 44,
+      "pin": "BB00053",
+      "positions": [
+        4,
+        6,
+        8
+      ],
+      "previous_matches": [
+        "السموات"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00053&paragraph=44&lang=original"
+    },
+    "BB00057": {
+      "answer": [
+        "السموات",
+        "العلي",
+        "الارضين"
+      ],
+      "image_tokens": [
+        "الشجرة"
+      ],
+      "paragraph": 23,
+      "pin": "BB00057",
+      "positions": [
+        19,
+        21,
+        23
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00057&paragraph=23&lang=original"
+    },
+    "BB00058": {
+      "answer": [
+        "الارض",
+        "السموات",
+        "الممتنع"
+      ],
+      "image_tokens": [
+        "النار"
+      ],
+      "paragraph": 12,
+      "pin": "BB00058",
+      "positions": [
+        140,
+        142,
+        144
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00058&paragraph=12&lang=original"
+    },
+    "BB00061": {
+      "answer": [
+        "القضاء",
+        "الامضاء",
+        "البداء"
+      ],
+      "image_tokens": [
+        "النور",
+        "بيت"
+      ],
+      "paragraph": 23,
+      "pin": "BB00061",
+      "positions": [
+        25,
+        26,
+        27
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00061&paragraph=23&lang=original"
+    },
+    "BB00062": {
+      "answer": [
+        "السموات",
+        "الارض",
+        "المطاع"
+      ],
+      "image_tokens": [
+        "السموات",
+        "الارض"
+      ],
+      "paragraph": 8,
+      "pin": "BB00062",
+      "positions": [
+        41,
+        43,
+        45
+      ],
+      "previous_matches": [
+        "السموات",
+        "الارض"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00062&paragraph=8&lang=original"
+    },
+    "BB00081": {
+      "answer": [
+        "الركن",
+        "المقام",
+        "الحسين"
+      ],
+      "image_tokens": [
+        "الاقدام"
+      ],
+      "paragraph": 12,
+      "pin": "BB00081",
+      "positions": [
+        65,
+        67,
+        69
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00081&paragraph=12&lang=original"
+    },
+    "BB00084": {
+      "answer": [
+        "الحمد",
+        "العظمة",
+        "الثناء"
+      ],
+      "image_tokens": [
+        "الانوار",
+        "بماء",
+        "ماء",
+        "بماء",
+        "البحر",
+        "ماء"
+      ],
+      "paragraph": 15,
+      "pin": "BB00084",
+      "positions": [
+        2,
+        4,
+        6
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00084&paragraph=15&lang=original"
+    },
+    "BB00102": {
+      "answer": [
+        "الشك",
+        "الالحاد",
+        "الوسوسة"
+      ],
+      "image_tokens": [
+        "اركان"
+      ],
+      "paragraph": 7,
+      "pin": "BB00102",
+      "positions": [
+        75,
+        77,
+        79
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00102&paragraph=7&lang=original"
+    },
+    "BB00107": {
+      "answer": [
+        "الشمس",
+        "القمر",
+        "الكواكب"
+      ],
+      "image_tokens": [
+        "السموات",
+        "الكرسي",
+        "العرش",
+        "السموات"
+      ],
+      "paragraph": 15,
+      "pin": "BB00107",
+      "positions": [
+        6,
+        8,
+        10
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00107&paragraph=15&lang=original"
+    },
+    "BB00109": {
+      "answer": [
+        "الابتهال",
+        "التخشع",
+        "الانقطاع"
+      ],
+      "image_tokens": [
+        "بلسان"
+      ],
+      "paragraph": 7,
+      "pin": "BB00109",
+      "positions": [
+        9,
+        11,
+        13
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00109&paragraph=7&lang=original"
+    },
+    "BB00174": {
+      "answer": [
+        "الكتاب",
+        "السنه",
+        "العقل"
+      ],
+      "image_tokens": [
+        "مقر",
+        "واليم"
+      ],
+      "paragraph": 9,
+      "pin": "BB00174",
+      "positions": [
+        45,
+        46,
+        47
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00174&paragraph=9&lang=original"
+    },
+    "BB00180": {
+      "answer": [
+        "العزة",
+        "الجلال",
+        "المليك"
+      ],
+      "image_tokens": [
+        "شجرة"
+      ],
+      "paragraph": 31,
+      "pin": "BB00180",
+      "positions": [
+        9,
+        10,
+        11
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00180&paragraph=31&lang=original"
+    },
+    "BB00185": {
+      "answer": [
+        "الجود",
+        "الفضل",
+        "العطاء"
+      ],
+      "image_tokens": [
+        "النور",
+        "بيت",
+        "السطر"
+      ],
+      "paragraph": 33,
+      "pin": "BB00185",
+      "positions": [
+        88,
+        89,
+        90
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00185&paragraph=33&lang=original"
+    },
+    "BB00204": {
+      "answer": [
+        "البدء",
+        "الختم",
+        "الكل"
+      ],
+      "image_tokens": [
+        "يم"
+      ],
+      "paragraph": 7,
+      "pin": "BB00204",
+      "positions": [
+        136,
+        138,
+        140
+      ],
+      "previous_matches": [
+        "الكل"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00204&paragraph=7&lang=original"
+    },
+    "BB00237": {
+      "answer": [
+        "الحمراء",
+        "الالف",
+        "الواو"
+      ],
+      "image_tokens": [
+        "الطور",
+        "الارض"
+      ],
+      "paragraph": 14,
+      "pin": "BB00237",
+      "positions": [
+        25,
+        27,
+        29
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00237&paragraph=14&lang=original"
+    },
+    "BB00249": {
+      "answer": [
+        "الام",
+        "العمه",
+        "الخاله"
+      ],
+      "image_tokens": [
+        "سبل",
+        "ماء",
+        "ماء",
+        "ماء",
+        "ماء",
+        "سبل"
+      ],
+      "paragraph": 7,
+      "pin": "BB00249",
+      "positions": [
+        72,
+        74,
+        76
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00249&paragraph=7&lang=original"
+    },
+    "BB00273": {
+      "answer": [
+        "النبيين",
+        "الصديقيين",
+        "الشهداء"
+      ],
+      "image_tokens": [
+        "وجه",
+        "الوجه",
+        "ابواب"
+      ],
+      "paragraph": 5,
+      "pin": "BB00273",
+      "positions": [
+        64,
+        66,
+        68
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00273&paragraph=5&lang=original"
+    },
+    "BB00289": {
+      "answer": [
+        "الحرام",
+        "الهدي",
+        "القلائد"
+      ],
+      "image_tokens": [
+        "الجبل",
+        "البيت"
+      ],
+      "paragraph": 3,
+      "pin": "BB00289",
+      "positions": [
+        14,
+        16,
+        18
+      ],
+      "previous_matches": [
+        "الحرام"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00289&paragraph=3&lang=original"
+    },
+    "BB00301": {
+      "answer": [
+        "التاء",
+        "الدال",
+        "الطاء"
+      ],
+      "image_tokens": [
+        "اللسان",
+        "اللسان"
+      ],
+      "paragraph": 8,
+      "pin": "BB00301",
+      "positions": [
+        112,
+        114,
+        116
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00301&paragraph=8&lang=original"
+    },
+    "BB00645": {
+      "answer": [
+        "الملك",
+        "الملكوت",
+        "الحمد"
+      ],
+      "image_tokens": [
+        "اذن"
+      ],
+      "paragraph": 4,
+      "pin": "BB00645",
+      "positions": [
+        58,
+        60,
+        62
+      ],
+      "previous_matches": [
+        "الحمد"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00645&paragraph=4&lang=original"
+    },
+    "BB00651": {
+      "answer": [
+        "النبيين",
+        "الصديقين",
+        "الصالحين"
+      ],
+      "image_tokens": [
+        "عين",
+        "شجرة"
+      ],
+      "paragraph": 41,
+      "pin": "BB00651",
+      "positions": [
+        46,
+        47,
+        48
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00651&paragraph=41&lang=original"
+    },
+    "BB00652": {
+      "answer": [
+        "العدل",
+        "الذوات",
+        "الايقان"
+      ],
+      "image_tokens": [
+        "السبيل"
+      ],
+      "paragraph": 2,
+      "pin": "BB00652",
+      "positions": [
+        56,
+        57,
+        58
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BB00652&paragraph=2&lang=original"
+    },
+    "BH00005": {
+      "answer": [
+        "الكتب",
+        "الزبر",
+        "الالواح"
+      ],
+      "image_tokens": [
+        "الافق",
+        "لسان",
+        "لوجه",
+        "الاذان"
+      ],
+      "paragraph": 4,
+      "pin": "BH00005",
+      "positions": [
+        37,
+        39,
+        41
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00005&paragraph=4&lang=original"
+    },
+    "BH00007": {
+      "answer": [
+        "القوة",
+        "القدرة",
+        "الاقتدار"
+      ],
+      "image_tokens": [
+        "اللوح",
+        "افق",
+        "ايادي",
+        "سماء",
+        "ايادي",
+        "ايادي"
+      ],
+      "paragraph": 33,
+      "pin": "BH00007",
+      "positions": [
+        86,
+        88,
+        90
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00007&paragraph=33&lang=original"
+    },
+    "BH00009": {
+      "answer": [
+        "الحكمة",
+        "البيان",
+        "السدره"
+      ],
+      "image_tokens": [
+        "البحر"
+      ],
+      "paragraph": 9,
+      "pin": "BH00009",
+      "positions": [
+        100,
+        102,
+        104
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00009&paragraph=9&lang=original"
+    },
+    "BH00011": {
+      "answer": [
+        "الكتب",
+        "الصحف",
+        "الزبر"
+      ],
+      "image_tokens": [
+        "السموات",
+        "الارض"
+      ],
+      "paragraph": 42,
+      "pin": "BH00011",
+      "positions": [
+        90,
+        92,
+        94
+      ],
+      "previous_matches": [
+        "الكتب"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00011&paragraph=42&lang=original"
+    },
+    "BH00014": {
+      "answer": [
+        "المكاشفة",
+        "اللقاء",
+        "الموحدون"
+      ],
+      "image_tokens": [
+        "السحاب",
+        "قميص"
+      ],
+      "paragraph": 2,
+      "pin": "BH00014",
+      "positions": [
+        28,
+        30,
+        32
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00014&paragraph=2&lang=original"
+    },
+    "BH00034": {
+      "answer": [
+        "البغي",
+        "الفحشاء",
+        "الشهوات"
+      ],
+      "image_tokens": [
+        "الالواح",
+        "قميص",
+        "برداء"
+      ],
+      "paragraph": 13,
+      "pin": "BH00034",
+      "positions": [
+        52,
+        54,
+        56
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00034&paragraph=13&lang=original"
+    },
+    "BH00039": {
+      "answer": [
+        "العزة",
+        "القدرة",
+        "العظمة"
+      ],
+      "image_tokens": [
+        "الارضين",
+        "السموات",
+        "فم"
+      ],
+      "paragraph": 4,
+      "pin": "BH00039",
+      "positions": [
+        69,
+        71,
+        73
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00039&paragraph=4&lang=original"
+    },
+    "BH00042": {
+      "answer": [
+        "الديانة",
+        "العفة",
+        "الوفاء"
+      ],
+      "image_tokens": [
+        "اللوح"
+      ],
+      "paragraph": 46,
+      "pin": "BH00042",
+      "positions": [
+        12,
+        14,
+        16
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00042&paragraph=46&lang=original"
+    },
+    "BH00055": {
+      "answer": [
+        "التوراة",
+        "الانجيل",
+        "الزبور"
+      ],
+      "image_tokens": [
+        "يد",
+        "ارض",
+        "الافق"
+      ],
+      "paragraph": 29,
+      "pin": "BH00055",
+      "positions": [
+        74,
+        76,
+        78
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00055&paragraph=29&lang=original"
+    },
+    "BH00068": {
+      "answer": [
+        "الارض",
+        "السماء",
+        "الناس"
+      ],
+      "image_tokens": [
+        "الارض",
+        "الطريق",
+        "السبيل",
+        "الصراط"
+      ],
+      "paragraph": 7,
+      "pin": "BH00068",
+      "positions": [
+        97,
+        99,
+        101
+      ],
+      "previous_matches": [
+        "الارض"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00068&paragraph=7&lang=original"
+    },
+    "BH00077": {
+      "answer": [
+        "البهاء",
+        "الذكر",
+        "الثناء"
+      ],
+      "image_tokens": [
+        "سموات",
+        "ارض"
+      ],
+      "paragraph": 69,
+      "pin": "BH00077",
+      "positions": [
+        96,
+        98,
+        100
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00077&paragraph=69&lang=original"
+    },
+    "BH00078": {
+      "answer": [
+        "الديانة",
+        "الصدق",
+        "الوفاء"
+      ],
+      "image_tokens": [
+        "السماء"
+      ],
+      "paragraph": 5,
+      "pin": "BH00078",
+      "positions": [
+        80,
+        82,
+        84
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00078&paragraph=5&lang=original"
+    },
+    "BH00100": {
+      "answer": [
+        "التورئة",
+        "الانجيل",
+        "الفرقان"
+      ],
+      "image_tokens": [
+        "بحر"
+      ],
+      "paragraph": 3,
+      "pin": "BH00100",
+      "positions": [
+        5,
+        7,
+        9
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00100&paragraph=3&lang=original"
+    },
+    "BH00106": {
+      "answer": [
+        "العلماء",
+        "العرفاء",
+        "الامراء"
+      ],
+      "image_tokens": [
+        "افق",
+        "السموات",
+        "الارض"
+      ],
+      "paragraph": 23,
+      "pin": "BH00106",
+      "positions": [
+        52,
+        54,
+        56
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00106&paragraph=23&lang=original"
+    },
+    "BH00116": {
+      "answer": [
+        "السموات",
+        "الارضين",
+        "الحمد"
+      ],
+      "image_tokens": [
+        "لوجه"
+      ],
+      "paragraph": 53,
+      "pin": "BH00116",
+      "positions": [
+        86,
+        88,
+        90
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00116&paragraph=53&lang=original"
+    },
+    "BH00123": {
+      "answer": [
+        "الجوامع",
+        "المساجد",
+        "الهياكل"
+      ],
+      "image_tokens": [
+        "شمس",
+        "غمام"
+      ],
+      "paragraph": 5,
+      "pin": "BH00123",
+      "positions": [
+        42,
+        44,
+        46
+      ],
+      "previous_matches": [
+        "المساجد"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00123&paragraph=5&lang=original"
+    },
+    "BH00127": {
+      "answer": [
+        "الزبور",
+        "التورية",
+        "الانجيل"
+      ],
+      "image_tokens": [
+        "بيد",
+        "الارض"
+      ],
+      "paragraph": 17,
+      "pin": "BH00127",
+      "positions": [
+        40,
+        42,
+        44
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00127&paragraph=17&lang=original"
+    },
+    "BH00135": {
+      "answer": [
+        "البلايا",
+        "المصايب",
+        "الرزايا"
+      ],
+      "image_tokens": [
+        "ايدي"
+      ],
+      "paragraph": 4,
+      "pin": "BH00135",
+      "positions": [
+        41,
+        43,
+        45
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00135&paragraph=4&lang=original"
+    },
+    "BH00173": {
+      "answer": [
+        "الكتب",
+        "الصحف",
+        "الالواح"
+      ],
+      "image_tokens": [
+        "الصراط",
+        "الارض",
+        "الوجه"
+      ],
+      "paragraph": 22,
+      "pin": "BH00173",
+      "positions": [
+        55,
+        57,
+        59
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00173&paragraph=22&lang=original"
+    },
+    "BH00181": {
+      "answer": [
+        "الرفعة",
+        "السناء",
+        "السمو"
+      ],
+      "image_tokens": [
+        "النور",
+        "عرش",
+        "لاركان"
+      ],
+      "paragraph": 8,
+      "pin": "BH00181",
+      "positions": [
+        51,
+        53,
+        55
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00181&paragraph=8&lang=original"
+    },
+    "BH00208": {
+      "answer": [
+        "الذكر",
+        "البيان",
+        "القلب"
+      ],
+      "image_tokens": [
+        "اللسان"
+      ],
+      "paragraph": 37,
+      "pin": "BH00208",
+      "positions": [
+        41,
+        43,
+        45
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00208&paragraph=37&lang=original"
+    },
+    "BH00212": {
+      "answer": [
+        "النار",
+        "الماء",
+        "المنفعلين"
+      ],
+      "image_tokens": [
+        "النار",
+        "النار",
+        "القمر",
+        "الماء",
+        "الماء"
+      ],
+      "paragraph": 23,
+      "pin": "BH00212",
+      "positions": [
+        136,
+        138,
+        140
+      ],
+      "previous_matches": [
+        "النار",
+        "الماء"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00212&paragraph=23&lang=original"
+    },
+    "BH00221": {
+      "answer": [
+        "القدرة",
+        "القوة",
+        "العناية"
+      ],
+      "image_tokens": [
+        "رداء",
+        "ورد",
+        "ايادي"
+      ],
+      "paragraph": 5,
+      "pin": "BH00221",
+      "positions": [
+        102,
+        104,
+        106
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00221&paragraph=5&lang=original"
+    },
+    "BH00223": {
+      "answer": [
+        "الزينة",
+        "الثروة",
+        "المال"
+      ],
+      "image_tokens": [
+        "صحيفة"
+      ],
+      "paragraph": 5,
+      "pin": "BH00223",
+      "positions": [
+        63,
+        65,
+        67
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00223&paragraph=5&lang=original"
+    },
+    "BH00246": {
+      "answer": [
+        "الحطيمة",
+        "السقر",
+        "السعير"
+      ],
+      "image_tokens": [
+        "شجرة",
+        "الشجرة"
+      ],
+      "paragraph": 6,
+      "pin": "BH00246",
+      "positions": [
+        57,
+        59,
+        61
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00246&paragraph=6&lang=original"
+    },
+    "BH00271": {
+      "answer": [
+        "المكاشفة",
+        "الحضور",
+        "المخلصون"
+      ],
+      "image_tokens": [
+        "البحر",
+        "الماء",
+        "عين"
+      ],
+      "paragraph": 2,
+      "pin": "BH00271",
+      "positions": [
+        92,
+        94,
+        96
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00271&paragraph=2&lang=original"
+    },
+    "BH00280": {
+      "answer": [
+        "الرحمة",
+        "التكبير",
+        "البهاء"
+      ],
+      "image_tokens": [
+        "انوار",
+        "السموات",
+        "الارضين"
+      ],
+      "paragraph": 27,
+      "pin": "BH00280",
+      "positions": [
+        2,
+        4,
+        6
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00280&paragraph=27&lang=original"
+    },
+    "BH00296": {
+      "answer": [
+        "الشبه",
+        "الضد",
+        "المثال"
+      ],
+      "image_tokens": [
+        "فلك",
+        "فلك",
+        "فلك",
+        "فلك"
+      ],
+      "paragraph": 13,
+      "pin": "BH00296",
+      "positions": [
+        37,
+        39,
+        41
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00296&paragraph=13&lang=original"
+    },
+    "BH00309": {
+      "answer": [
+        "التوكل",
+        "التوسل",
+        "الانقطاع"
+      ],
+      "image_tokens": [
+        "الافق",
+        "ببحر",
+        "الوجه"
+      ],
+      "paragraph": 20,
+      "pin": "BH00309",
+      "positions": [
+        74,
+        76,
+        78
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00309&paragraph=20&lang=original"
+    },
+    "BH00317": {
+      "answer": [
+        "القدرة",
+        "العظمة",
+        "الاقتدار"
+      ],
+      "image_tokens": [
+        "السماء",
+        "القلم",
+        "اللسان"
+      ],
+      "paragraph": 2,
+      "pin": "BH00317",
+      "positions": [
+        94,
+        96,
+        98
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00317&paragraph=2&lang=original"
+    },
+    "BH00324": {
+      "answer": [
+        "الوداد",
+        "الشفقة",
+        "الاتحاد"
+      ],
+      "image_tokens": [
+        "الريحان",
+        "نور",
+        "نور"
+      ],
+      "paragraph": 15,
+      "pin": "BH00324",
+      "positions": [
+        39,
+        41,
+        43
+      ],
+      "previous_matches": [
+        "الوداد"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00324&paragraph=15&lang=original"
+    },
+    "BH00327": {
+      "answer": [
+        "العز",
+        "الانس",
+        "البها"
+      ],
+      "image_tokens": [
+        "الاقمار",
+        "انوار"
+      ],
+      "paragraph": 6,
+      "pin": "BH00327",
+      "positions": [
+        5,
+        7,
+        9
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00327&paragraph=6&lang=original"
+    },
+    "BH00349": {
+      "answer": [
+        "العلم",
+        "الزبر",
+        "الصحف"
+      ],
+      "image_tokens": [
+        "السماء",
+        "الواح",
+        "امطار"
+      ],
+      "paragraph": 2,
+      "pin": "BH00349",
+      "positions": [
+        11,
+        13,
+        15
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00349&paragraph=2&lang=original"
+    },
+    "BH00352": {
+      "answer": [
+        "العلماء",
+        "العرفاء",
+        "الادباء"
+      ],
+      "image_tokens": [
+        "مقر",
+        "بالبحر",
+        "الرحيق"
+      ],
+      "paragraph": 14,
+      "pin": "BH00352",
+      "positions": [
+        68,
+        70,
+        72
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00352&paragraph=14&lang=original"
+    },
+    "BH00363": {
+      "answer": [
+        "الفضل",
+        "الحكمة",
+        "العدل"
+      ],
+      "image_tokens": [
+        "الابصار",
+        "الارض",
+        "السماء"
+      ],
+      "paragraph": 4,
+      "pin": "BH00363",
+      "positions": [
+        105,
+        107,
+        109
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00363&paragraph=4&lang=original"
+    },
+    "BH00368": {
+      "answer": [
+        "المبدء",
+        "الماب",
+        "الامر"
+      ],
+      "image_tokens": [
+        "السماء"
+      ],
+      "paragraph": 2,
+      "pin": "BH00368",
+      "positions": [
+        50,
+        52,
+        54
+      ],
+      "previous_matches": [
+        "الامر"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00368&paragraph=2&lang=original"
+    },
+    "BH00387": {
+      "answer": [
+        "الحكمة",
+        "البيان",
+        "الظهور"
+      ],
+      "image_tokens": [
+        "الكرسي",
+        "سحر",
+        "البحر",
+        "امواج"
+      ],
+      "paragraph": 6,
+      "pin": "BH00387",
+      "positions": [
+        78,
+        80,
+        82
+      ],
+      "previous_matches": [
+        "الحكمة",
+        "البيان"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00387&paragraph=6&lang=original"
+    },
+    "BH00401": {
+      "answer": [
+        "الارضين",
+        "السموات",
+        "الناس"
+      ],
+      "image_tokens": [
+        "فجر",
+        "الطور",
+        "عرش",
+        "الحجر"
+      ],
+      "paragraph": 6,
+      "pin": "BH00401",
+      "positions": [
+        88,
+        90,
+        92
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00401&paragraph=6&lang=original"
+    },
+    "BH00402": {
+      "answer": [
+        "الروح",
+        "العز",
+        "البهاء"
+      ],
+      "image_tokens": [
+        "بحجاب",
+        "العرش"
+      ],
+      "paragraph": 24,
+      "pin": "BH00402",
+      "positions": [
+        33,
+        35,
+        37
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00402&paragraph=24&lang=original"
+    },
+    "BH00403": {
+      "answer": [
+        "الحسن",
+        "الحسين",
+        "الكاظم"
+      ],
+      "image_tokens": [
+        "دار",
+        "البيوت"
+      ],
+      "paragraph": 17,
+      "pin": "BH00403",
+      "positions": [
+        78,
+        80,
+        82
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00403&paragraph=17&lang=original"
+    },
+    "BH00405": {
+      "answer": [
+        "المشية",
+        "الالطاف",
+        "التكبير"
+      ],
+      "image_tokens": [
+        "ابواب",
+        "النور",
+        "افق",
+        "افق"
+      ],
+      "paragraph": 4,
+      "pin": "BH00405",
+      "positions": [
+        14,
+        16,
+        18
+      ],
+      "previous_matches": [
+        "الالطاف"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00405&paragraph=4&lang=original"
+    },
+    "BH00407": {
+      "answer": [
+        "القرب",
+        "القدس",
+        "الجمال"
+      ],
+      "image_tokens": [
+        "الحجاب",
+        "بحر",
+        "الافق"
+      ],
+      "paragraph": 9,
+      "pin": "BH00407",
+      "positions": [
+        70,
+        72,
+        74
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00407&paragraph=9&lang=original"
+    },
+    "BH00431": {
+      "answer": [
+        "الروح",
+        "التكبير",
+        "البقاء"
+      ],
+      "image_tokens": [
+        "الواح",
+        "بلسان",
+        "القلم",
+        "القلم",
+        "افق"
+      ],
+      "paragraph": 11,
+      "pin": "BH00431",
+      "positions": [
+        106,
+        108,
+        110
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00431&paragraph=11&lang=original"
+    },
+    "BH00442": {
+      "answer": [
+        "الاولياء",
+        "الاصفياء",
+        "الملا"
+      ],
+      "image_tokens": [
+        "افق",
+        "انوار",
+        "البحر"
+      ],
+      "paragraph": 3,
+      "pin": "BH00442",
+      "positions": [
+        57,
+        59,
+        61
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00442&paragraph=3&lang=original"
+    },
+    "BH00454": {
+      "answer": [
+        "القدس",
+        "الحفظ",
+        "الجلال"
+      ],
+      "image_tokens": [
+        "عرش",
+        "انوار",
+        "شمس",
+        "انوار",
+        "انوار"
+      ],
+      "paragraph": 3,
+      "pin": "BH00454",
+      "positions": [
+        68,
+        70,
+        72
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00454&paragraph=3&lang=original"
+    },
+    "BH00477": {
+      "answer": [
+        "المحبة",
+        "الوداد",
+        "القيام"
+      ],
+      "image_tokens": [
+        "كوثر",
+        "طير"
+      ],
+      "paragraph": 4,
+      "pin": "BH00477",
+      "positions": [
+        41,
+        43,
+        45
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00477&paragraph=4&lang=original"
+    },
+    "BH00482": {
+      "answer": [
+        "الرفعة",
+        "البقاء",
+        "الجالس"
+      ],
+      "image_tokens": [
+        "بانوار",
+        "شمس",
+        "كرسي"
+      ],
+      "paragraph": 4,
+      "pin": "BH00482",
+      "positions": [
+        19,
+        20,
+        21
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00482&paragraph=4&lang=original"
+    },
+    "BH00511": {
+      "answer": [
+        "العلماء",
+        "العرفاء",
+        "الفقهاء"
+      ],
+      "image_tokens": [
+        "الوجه",
+        "التراب"
+      ],
+      "paragraph": 15,
+      "pin": "BH00511",
+      "positions": [
+        23,
+        25,
+        27
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00511&paragraph=15&lang=original"
+    },
+    "BH00558": {
+      "answer": [
+        "العفة",
+        "العدل",
+        "الاصطبار"
+      ],
+      "image_tokens": [
+        "الجبال",
+        "زمام",
+        "القلم"
+      ],
+      "paragraph": 6,
+      "pin": "BH00558",
+      "positions": [
+        133,
+        135,
+        137
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00558&paragraph=6&lang=original"
+    },
+    "BH00564": {
+      "answer": [
+        "اللغز",
+        "الاحاجي",
+        "المقلوب"
+      ],
+      "image_tokens": [
+        "اللسان",
+        "العيون"
+      ],
+      "paragraph": 5,
+      "pin": "BH00564",
+      "positions": [
+        19,
+        21,
+        23
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00564&paragraph=5&lang=original"
+    },
+    "BH00574": {
+      "answer": [
+        "العنايق",
+        "الفضل",
+        "العطاء"
+      ],
+      "image_tokens": [
+        "الاقلام",
+        "ابواب"
+      ],
+      "paragraph": 9,
+      "pin": "BH00574",
+      "positions": [
+        13,
+        15,
+        17
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00574&paragraph=9&lang=original"
+    },
+    "BH00598": {
+      "answer": [
+        "الظن",
+        "الوهم",
+        "الشقا"
+      ],
+      "image_tokens": [
+        "ابصار"
+      ],
+      "paragraph": 16,
+      "pin": "BH00598",
+      "positions": [
+        39,
+        41,
+        43
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00598&paragraph=16&lang=original"
+    },
+    "BH00612": {
+      "answer": [
+        "الفقر",
+        "المذلة",
+        "البستني"
+      ],
+      "image_tokens": [
+        "قميص"
+      ],
+      "paragraph": 3,
+      "pin": "BH00612",
+      "positions": [
+        29,
+        31,
+        33
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00612&paragraph=3&lang=original"
+    },
+    "BH00626": {
+      "answer": [
+        "العرش",
+        "الثري",
+        "الفردوس"
+      ],
+      "image_tokens": [
+        "سبيل"
+      ],
+      "paragraph": 6,
+      "pin": "BH00626",
+      "positions": [
+        30,
+        32,
+        34
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00626&paragraph=6&lang=original"
+    },
+    "BH00629": {
+      "answer": [
+        "العزة",
+        "السنا",
+        "القينا"
+      ],
+      "image_tokens": [
+        "يم"
+      ],
+      "paragraph": 7,
+      "pin": "BH00629",
+      "positions": [
+        70,
+        72,
+        74
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00629&paragraph=7&lang=original"
+    },
+    "BH00636": {
+      "answer": [
+        "الراحة",
+        "الالفة",
+        "الاتحاد"
+      ],
+      "image_tokens": [
+        "الالواح"
+      ],
+      "paragraph": 27,
+      "pin": "BH00636",
+      "positions": [
+        15,
+        16,
+        17
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00636&paragraph=27&lang=original"
+    },
+    "BH00652": {
+      "answer": [
+        "الارض",
+        "السماء",
+        "القيت"
+      ],
+      "image_tokens": [
+        "البحار",
+        "الانوار",
+        "بقميص"
+      ],
+      "paragraph": 13,
+      "pin": "BH00652",
+      "positions": [
+        26,
+        28,
+        30
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00652&paragraph=13&lang=original"
+    },
+    "BH00756": {
+      "answer": [
+        "السلام",
+        "الذكر",
+        "البهاء"
+      ],
+      "image_tokens": [
+        "اللوح"
+      ],
+      "paragraph": 6,
+      "pin": "BH00756",
+      "positions": [
+        51,
+        53,
+        55
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00756&paragraph=6&lang=original"
+    },
+    "BH00799": {
+      "answer": [
+        "الغفلة",
+        "الضلالة",
+        "الجهل"
+      ],
+      "image_tokens": [
+        "باب",
+        "بعين"
+      ],
+      "paragraph": 12,
+      "pin": "BH00799",
+      "positions": [
+        23,
+        24,
+        26
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00799&paragraph=12&lang=original"
+    },
+    "BH00843": {
+      "answer": [
+        "العلويات",
+        "السفليات",
+        "الاسطقسات"
+      ],
+      "image_tokens": [
+        "انجم",
+        "كواكب",
+        "الشمس",
+        "القمر"
+      ],
+      "paragraph": 2,
+      "pin": "BH00843",
+      "positions": [
+        198,
+        200,
+        202
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00843&paragraph=2&lang=original"
+    },
+    "BH00845": {
+      "answer": [
+        "الشدائد",
+        "الخوف",
+        "القتل"
+      ],
+      "image_tokens": [
+        "لوح",
+        "اللوح",
+        "الارض"
+      ],
+      "paragraph": 15,
+      "pin": "BH00845",
+      "positions": [
+        41,
+        43,
+        45
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00845&paragraph=15&lang=original"
+    },
+    "BH00856": {
+      "answer": [
+        "السمع",
+        "البصر",
+        "الفؤاد"
+      ],
+      "image_tokens": [
+        "العين"
+      ],
+      "paragraph": 2,
+      "pin": "BH00856",
+      "positions": [
+        25,
+        27,
+        28
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00856&paragraph=2&lang=original"
+    },
+    "BH00957": {
+      "answer": [
+        "الحق",
+        "الخلق",
+        "الحجبات"
+      ],
+      "image_tokens": [
+        "سماء",
+        "السموات",
+        "الارضين"
+      ],
+      "paragraph": 5,
+      "pin": "BH00957",
+      "positions": [
+        40,
+        42,
+        44
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00957&paragraph=5&lang=original"
+    },
+    "BH01002": {
+      "answer": [
+        "العظمة",
+        "العطاء",
+        "النور"
+      ],
+      "image_tokens": [
+        "سبيل",
+        "افق",
+        "سماء"
+      ],
+      "paragraph": 4,
+      "pin": "BH01002",
+      "positions": [
+        46,
+        48,
+        50
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01002&paragraph=4&lang=original"
+    },
+    "BH01016": {
+      "answer": [
+        "المقربين",
+        "الصلوة",
+        "السلام"
+      ],
+      "image_tokens": [
+        "الصحف",
+        "الالواح"
+      ],
+      "paragraph": 2,
+      "pin": "BH01016",
+      "positions": [
+        48,
+        50,
+        52
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01016&paragraph=2&lang=original"
+    },
+    "BH01089": {
+      "answer": [
+        "الحكيم",
+        "الصلوة",
+        "السلام"
+      ],
+      "image_tokens": [
+        "القلم",
+        "الارض",
+        "السماء"
+      ],
+      "paragraph": 2,
+      "pin": "BH01089",
+      "positions": [
+        25,
+        27,
+        29
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01089&paragraph=2&lang=original"
+    },
+    "BH01111": {
+      "answer": [
+        "الرقة",
+        "اللطافة",
+        "الضياء"
+      ],
+      "image_tokens": [
+        "الارض",
+        "الاشجار",
+        "نسائم"
+      ],
+      "paragraph": 7,
+      "pin": "BH01111",
+      "positions": [
+        59,
+        61,
+        63
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01111&paragraph=7&lang=original"
+    },
+    "BH01121": {
+      "answer": [
+        "النبيين",
+        "الصلوة",
+        "السلام"
+      ],
+      "image_tokens": [
+        "الارض",
+        "السماء"
+      ],
+      "paragraph": 2,
+      "pin": "BH01121",
+      "positions": [
+        35,
+        37,
+        39
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01121&paragraph=2&lang=original"
+    },
+    "BH01135": {
+      "answer": [
+        "الديانة",
+        "الصدق",
+        "الصفاء"
+      ],
+      "image_tokens": [
+        "السماء",
+        "صراط",
+        "ورد"
+      ],
+      "paragraph": 4,
+      "pin": "BH01135",
+      "positions": [
+        41,
+        43,
+        45
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01135&paragraph=4&lang=original"
+    },
+    "BH01146": {
+      "answer": [
+        "المتعال",
+        "الصلوة",
+        "السلام"
+      ],
+      "image_tokens": [
+        "السماء",
+        "الارض",
+        "الجبال"
+      ],
+      "paragraph": 2,
+      "pin": "BH01146",
+      "positions": [
+        47,
+        49,
+        51
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01146&paragraph=2&lang=original"
+    },
+    "BH01169": {
+      "answer": [
+        "الامم",
+        "الصلوة",
+        "السلام"
+      ],
+      "image_tokens": [
+        "بلسان",
+        "بحر"
+      ],
+      "paragraph": 3,
+      "pin": "BH01169",
+      "positions": [
+        53,
+        55,
+        57
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01169&paragraph=3&lang=original"
+    },
+    "BH01189": {
+      "answer": [
+        "العناية",
+        "الجود",
+        "الكرم"
+      ],
+      "image_tokens": [
+        "امواج",
+        "بحر",
+        "بمفتاح",
+        "ابواب"
+      ],
+      "paragraph": 6,
+      "pin": "BH01189",
+      "positions": [
+        52,
+        54,
+        56
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01189&paragraph=6&lang=original"
+    },
+    "BH01201": {
+      "answer": [
+        "الغيب",
+        "الشهود",
+        "القي"
+      ],
+      "image_tokens": [
+        "مقر",
+        "عرش",
+        "العرش"
+      ],
+      "paragraph": 4,
+      "pin": "BH01201",
+      "positions": [
+        66,
+        68,
+        70
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01201&paragraph=4&lang=original"
+    },
+    "BH01217": {
+      "answer": [
+        "العلماء",
+        "الفضلاء",
+        "الادباء"
+      ],
+      "image_tokens": [
+        "باذن"
+      ],
+      "paragraph": 6,
+      "pin": "BH01217",
+      "positions": [
+        21,
+        23,
+        25
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01217&paragraph=6&lang=original"
+    },
+    "BH01250": {
+      "answer": [
+        "التوراة",
+        "الانجيل",
+        "الفرقان"
+      ],
+      "image_tokens": [
+        "سبيل"
+      ],
+      "paragraph": 9,
+      "pin": "BH01250",
+      "positions": [
+        16,
+        18,
+        20
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01250&paragraph=9&lang=original"
+    },
+    "BH01269": {
+      "answer": [
+        "العرش",
+        "الثري",
+        "المهمين"
+      ],
+      "image_tokens": [
+        "القلم",
+        "اللوح",
+        "وجه",
+        "سبيل"
+      ],
+      "paragraph": 4,
+      "pin": "BH01269",
+      "positions": [
+        15,
+        17,
+        19
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01269&paragraph=4&lang=original"
+    },
+    "BH01289": {
+      "answer": [
+        "العالمين",
+        "البهاء",
+        "الروح"
+      ],
+      "image_tokens": [
+        "قميص",
+        "اثواب"
+      ],
+      "paragraph": 2,
+      "pin": "BH01289",
+      "positions": [
+        129,
+        131,
+        133
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01289&paragraph=2&lang=original"
+    },
+    "BH01297": {
+      "answer": [
+        "المبين",
+        "الصلوة",
+        "السلام"
+      ],
+      "image_tokens": [
+        "لسان",
+        "السموات",
+        "الارض"
+      ],
+      "paragraph": 2,
+      "pin": "BH01297",
+      "positions": [
+        26,
+        28,
+        30
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01297&paragraph=2&lang=original"
+    },
+    "BH01300": {
+      "answer": [
+        "الاسماء",
+        "الصلوة",
+        "السلام"
+      ],
+      "image_tokens": [
+        "القلم"
+      ],
+      "paragraph": 2,
+      "pin": "BH01300",
+      "positions": [
+        19,
+        21,
+        23
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01300&paragraph=2&lang=original"
+    },
+    "BH01319": {
+      "answer": [
+        "المعاد",
+        "الصلوة",
+        "السلام"
+      ],
+      "image_tokens": [
+        "المائدة"
+      ],
+      "paragraph": 2,
+      "pin": "BH01319",
+      "positions": [
+        54,
+        56,
+        58
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01319&paragraph=2&lang=original"
+    },
+    "BH01377": {
+      "answer": [
+        "المختار",
+        "الصلوة",
+        "السلام"
+      ],
+      "image_tokens": [
+        "الصحف",
+        "الالواح",
+        "الارياح"
+      ],
+      "paragraph": 2,
+      "pin": "BH01377",
+      "positions": [
+        40,
+        42,
+        44
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01377&paragraph=2&lang=original"
+    },
+    "BH01397": {
+      "answer": [
+        "الارواح",
+        "الاجسام",
+        "المهيمن"
+      ],
+      "image_tokens": [
+        "الديار"
+      ],
+      "paragraph": 4,
+      "pin": "BH01397",
+      "positions": [
+        4,
+        6,
+        8
+      ],
+      "previous_matches": [
+        "المهيمن"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01397&paragraph=4&lang=original"
+    },
+    "BH01456": {
+      "answer": [
+        "الفضال",
+        "الصلوة",
+        "السلام"
+      ],
+      "image_tokens": [
+        "سماء"
+      ],
+      "paragraph": 2,
+      "pin": "BH01456",
+      "positions": [
+        45,
+        47,
+        49
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01456&paragraph=2&lang=original"
+    },
+    "BH01477": {
+      "answer": [
+        "الاخرة",
+        "الاولي",
+        "الحمد"
+      ],
+      "image_tokens": [
+        "السماء",
+        "سفينة"
+      ],
+      "paragraph": 2,
+      "pin": "BH01477",
+      "positions": [
+        65,
+        67,
+        69
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01477&paragraph=2&lang=original"
+    },
+    "BH01483": {
+      "answer": [
+        "الروح",
+        "النور",
+        "البهاء"
+      ],
+      "image_tokens": [
+        "كالجبال",
+        "بايدي"
+      ],
+      "paragraph": 9,
+      "pin": "BH01483",
+      "positions": [
+        2,
+        4,
+        6
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01483&paragraph=9&lang=original"
+    },
+    "BH01503": {
+      "answer": [
+        "السلام",
+        "الذكر",
+        "الثناء"
+      ],
+      "image_tokens": [
+        "العيون"
+      ],
+      "paragraph": 6,
+      "pin": "BH01503",
+      "positions": [
+        97,
+        99,
+        101
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01503&paragraph=6&lang=original"
+    },
+    "BH01517": {
+      "answer": [
+        "الصلوة",
+        "السلام",
+        "النور"
+      ],
+      "image_tokens": [
+        "ببحر",
+        "الارض"
+      ],
+      "paragraph": 9,
+      "pin": "BH01517",
+      "positions": [
+        1,
+        3,
+        5
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01517&paragraph=9&lang=original"
+    },
+    "BH01539": {
+      "answer": [
+        "الوهاب",
+        "الصلوة",
+        "السلام"
+      ],
+      "image_tokens": [
+        "الارض",
+        "السماء"
+      ],
+      "paragraph": 2,
+      "pin": "BH01539",
+      "positions": [
+        84,
+        86,
+        88
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01539&paragraph=2&lang=original"
+    },
+    "BH01540": {
+      "answer": [
+        "الروح",
+        "التكبير",
+        "البهاء"
+      ],
+      "image_tokens": [
+        "كوثر"
+      ],
+      "paragraph": 2,
+      "pin": "BH01540",
+      "positions": [
+        47,
+        49,
+        51
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01540&paragraph=2&lang=original"
+    },
+    "BH01570": {
+      "answer": [
+        "اللائح",
+        "المقبض",
+        "الفاتح"
+      ],
+      "image_tokens": [
+        "نور",
+        "ماء",
+        "القلم",
+        "نور"
+      ],
+      "paragraph": 7,
+      "pin": "BH01570",
+      "positions": [
+        5,
+        7,
+        9
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01570&paragraph=7&lang=original"
+    },
+    "BH01582": {
+      "answer": [
+        "الاعداء",
+        "المحن",
+        "البلايا"
+      ],
+      "image_tokens": [
+        "الافق"
+      ],
+      "paragraph": 2,
+      "pin": "BH01582",
+      "positions": [
+        110,
+        112,
+        114
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01582&paragraph=2&lang=original"
+    },
+    "BH01617": {
+      "answer": [
+        "السموات",
+        "الارضين",
+        "البهاء"
+      ],
+      "image_tokens": [
+        "الوجه"
+      ],
+      "paragraph": 9,
+      "pin": "BH01617",
+      "positions": [
+        41,
+        43,
+        45
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01617&paragraph=9&lang=original"
+    },
+    "BH01646": {
+      "answer": [
+        "القرب",
+        "الوصال",
+        "المخلصون"
+      ],
+      "image_tokens": [
+        "السدرة",
+        "سماء"
+      ],
+      "paragraph": 3,
+      "pin": "BH01646",
+      "positions": [
+        45,
+        47,
+        49
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01646&paragraph=3&lang=original"
+    },
+    "BH01656": {
+      "answer": [
+        "الامانة",
+        "الصدق",
+        "الوفاء"
+      ],
+      "image_tokens": [
+        "سماء",
+        "عيون",
+        "ورد"
+      ],
+      "paragraph": 6,
+      "pin": "BH01656",
+      "positions": [
+        24,
+        26,
+        28
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01656&paragraph=6&lang=original"
+    },
+    "BH01660": {
+      "answer": [
+        "الاحوال",
+        "الصلوة",
+        "السلام"
+      ],
+      "image_tokens": [
+        "مائدة"
+      ],
+      "paragraph": 2,
+      "pin": "BH01660",
+      "positions": [
+        43,
+        45,
+        47
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01660&paragraph=2&lang=original"
+    },
+    "BH01663": {
+      "answer": [
+        "المحسنين",
+        "الروح",
+        "البهاء"
+      ],
+      "image_tokens": [
+        "كوثر",
+        "اللوح",
+        "ارض"
+      ],
+      "paragraph": 8,
+      "pin": "BH01663",
+      "positions": [
+        38,
+        40,
+        42
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01663&paragraph=8&lang=original"
+    },
+    "BH01675": {
+      "answer": [
+        "الوحي",
+        "الالهام",
+        "الوسائط"
+      ],
+      "image_tokens": [
+        "ازمة"
+      ],
+      "paragraph": 4,
+      "pin": "BH01675",
+      "positions": [
+        5,
+        6,
+        7
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01675&paragraph=4&lang=original"
+    },
+    "BH01676": {
+      "answer": [
+        "الرحمة",
+        "العزة",
+        "الثناء"
+      ],
+      "image_tokens": [
+        "نور",
+        "الافاق",
+        "النور",
+        "افق",
+        "سماء"
+      ],
+      "paragraph": 2,
+      "pin": "BH01676",
+      "positions": [
+        42,
+        44,
+        46
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01676&paragraph=2&lang=original"
+    },
+    "BH01694": {
+      "answer": [
+        "السموات",
+        "الارض",
+        "الجبال"
+      ],
+      "image_tokens": [
+        "وقصور"
+      ],
+      "paragraph": 3,
+      "pin": "BH01694",
+      "positions": [
+        12,
+        13,
+        14
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01694&paragraph=3&lang=original"
+    },
+    "BH01730": {
+      "answer": [
+        "النار",
+        "الماء",
+        "الفت"
+      ],
+      "image_tokens": [
+        "فلك"
+      ],
+      "paragraph": 2,
+      "pin": "BH01730",
+      "positions": [
+        15,
+        17,
+        19
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01730&paragraph=2&lang=original"
+    },
+    "BH01770": {
+      "answer": [
+        "الظنون",
+        "الاوهام",
+        "البيانات"
+      ],
+      "image_tokens": [
+        "بالبحر"
+      ],
+      "paragraph": 10,
+      "pin": "BH01770",
+      "positions": [
+        35,
+        37,
+        39
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01770&paragraph=10&lang=original"
+    },
+    "BH01808": {
+      "answer": [
+        "العز",
+        "الحكمة",
+        "الوفاء"
+      ],
+      "image_tokens": [
+        "نور",
+        "افق",
+        "بدرر"
+      ],
+      "paragraph": 3,
+      "pin": "BH01808",
+      "positions": [
+        68,
+        70,
+        72
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01808&paragraph=3&lang=original"
+    },
+    "BH01867": {
+      "answer": [
+        "الفضل",
+        "العلم",
+        "الحكمة"
+      ],
+      "image_tokens": [
+        "جواهر"
+      ],
+      "paragraph": 4,
+      "pin": "BH01867",
+      "positions": [
+        3,
+        5,
+        7
+      ],
+      "previous_matches": [
+        "العلم",
+        "الحكمة"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01867&paragraph=4&lang=original"
+    },
+    "BH01876": {
+      "answer": [
+        "الامر",
+        "الخلق",
+        "الذينهم"
+      ],
+      "image_tokens": [
+        "قلم",
+        "عين",
+        "الشمس"
+      ],
+      "paragraph": 6,
+      "pin": "BH01876",
+      "positions": [
+        59,
+        61,
+        63
+      ],
+      "previous_matches": [
+        "الامر"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01876&paragraph=6&lang=original"
+    },
+    "BH01897": {
+      "answer": [
+        "البيان",
+        "الصلوة",
+        "السلام"
+      ],
+      "image_tokens": [
+        "سحاب",
+        "مائدة"
+      ],
+      "paragraph": 2,
+      "pin": "BH01897",
+      "positions": [
+        17,
+        19,
+        21
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01897&paragraph=2&lang=original"
+    },
+    "BH01899": {
+      "answer": [
+        "العز",
+        "القرب",
+        "الجمال"
+      ],
+      "image_tokens": [
+        "لوجه",
+        "الطور"
+      ],
+      "paragraph": 8,
+      "pin": "BH01899",
+      "positions": [
+        44,
+        46,
+        48
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01899&paragraph=8&lang=original"
+    },
+    "BH01974": {
+      "answer": [
+        "العزة",
+        "العظمة",
+        "الاجلال"
+      ],
+      "image_tokens": [
+        "قلم",
+        "الالواح",
+        "ابواب",
+        "شمس"
+      ],
+      "paragraph": 1,
+      "pin": "BH01974",
+      "positions": [
+        49,
+        51,
+        53
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH01974&paragraph=1&lang=original"
+    },
+    "BH02032": {
+      "answer": [
+        "الخائنين",
+        "المعتدين",
+        "المفترين"
+      ],
+      "image_tokens": [
+        "العرش",
+        "ارض",
+        "سماء"
+      ],
+      "paragraph": 7,
+      "pin": "BH02032",
+      "positions": [
+        31,
+        33,
+        35
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH02032&paragraph=7&lang=original"
+    },
+    "BH02048": {
+      "answer": [
+        "الايات",
+        "الصحف",
+        "الزبر"
+      ],
+      "image_tokens": [
+        "ارياح"
+      ],
+      "paragraph": 5,
+      "pin": "BH02048",
+      "positions": [
+        71,
+        73,
+        75
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH02048&paragraph=5&lang=original"
+    },
+    "BH02186": {
+      "answer": [
+        "العزة",
+        "العظمة",
+        "الجلال"
+      ],
+      "image_tokens": [
+        "افق",
+        "بحر",
+        "نور"
+      ],
+      "paragraph": 2,
+      "pin": "BH02186",
+      "positions": [
+        31,
+        33,
+        35
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH02186&paragraph=2&lang=original"
+    },
+    "BH02216": {
+      "answer": [
+        "المقام",
+        "الزمزم",
+        "الصفا"
+      ],
+      "image_tokens": [
+        "العيون"
+      ],
+      "paragraph": 4,
+      "pin": "BH02216",
+      "positions": [
+        17,
+        19,
+        21
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH02216&paragraph=4&lang=original"
+    },
+    "BH02229": {
+      "answer": [
+        "العلم",
+        "الحكمة",
+        "الشمس"
+      ],
+      "image_tokens": [
+        "السدرة",
+        "البحر"
+      ],
+      "paragraph": 4,
+      "pin": "BH02229",
+      "positions": [
+        31,
+        33,
+        35
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH02229&paragraph=4&lang=original"
+    },
+    "BH02235": {
+      "answer": [
+        "الممدود",
+        "الروح",
+        "البهاء"
+      ],
+      "image_tokens": [
+        "الارض",
+        "اركان"
+      ],
+      "paragraph": 7,
+      "pin": "BH02235",
+      "positions": [
+        24,
+        26,
+        28
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH02235&paragraph=7&lang=original"
+    },
+    "BH02259": {
+      "answer": [
+        "الفضل",
+        "العطاء",
+        "الفوحات"
+      ],
+      "image_tokens": [
+        "النور",
+        "افق",
+        "قميص"
+      ],
+      "paragraph": 2,
+      "pin": "BH02259",
+      "positions": [
+        17,
+        19,
+        21
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH02259&paragraph=2&lang=original"
+    },
+    "BH02280": {
+      "answer": [
+        "القرب",
+        "الجلال",
+        "المجرمون"
+      ],
+      "image_tokens": [
+        "السموات",
+        "الارض",
+        "السحاب",
+        "السموات",
+        "الارض"
+      ],
+      "paragraph": 3,
+      "pin": "BH02280",
+      "positions": [
+        5,
+        7,
+        9
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH02280&paragraph=3&lang=original"
+    },
+    "BH02281": {
+      "answer": [
+        "المحمود",
+        "الروح",
+        "البهاء"
+      ],
+      "image_tokens": [
+        "الوجه",
+        "وجه",
+        "صراط"
+      ],
+      "paragraph": 7,
+      "pin": "BH02281",
+      "positions": [
+        17,
+        19,
+        21
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH02281&paragraph=7&lang=original"
+    },
+    "BH02308": {
+      "answer": [
+        "الرحمة",
+        "العناية",
+        "السلام"
+      ],
+      "image_tokens": [
+        "سماء"
+      ],
+      "paragraph": 6,
+      "pin": "BH02308",
+      "positions": [
+        2,
+        4,
+        6
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH02308&paragraph=6&lang=original"
+    },
+    "BH02368": {
+      "answer": [
+        "العليا",
+        "الصلوة",
+        "السلام"
+      ],
+      "image_tokens": [
+        "السبل"
+      ],
+      "paragraph": 2,
+      "pin": "BH02368",
+      "positions": [
+        39,
+        41,
+        43
+      ],
+      "previous_matches": [
+        "العليا"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH02368&paragraph=2&lang=original"
+    },
+    "BH02429": {
+      "answer": [
+        "الوهاج",
+        "الصلوة",
+        "السلام"
+      ],
+      "image_tokens": [
+        "بسراج"
+      ],
+      "paragraph": 2,
+      "pin": "BH02429",
+      "positions": [
+        8,
+        10,
+        12
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH02429&paragraph=2&lang=original"
+    },
+    "BH02437": {
+      "answer": [
+        "المحبوب",
+        "الروح",
+        "البهاء"
+      ],
+      "image_tokens": [
+        "الستر",
+        "ببصر",
+        "لحمامة"
+      ],
+      "paragraph": 7,
+      "pin": "BH02437",
+      "positions": [
+        27,
+        29,
+        31
+      ],
+      "previous_matches": [
+        "الروح"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH02437&paragraph=7&lang=original"
+    },
+    "BH02467": {
+      "answer": [
+        "القدرة",
+        "القوة",
+        "الجلال"
+      ],
+      "image_tokens": [
+        "حمامة",
+        "الافاق"
+      ],
+      "paragraph": 2,
+      "pin": "BH02467",
+      "positions": [
+        34,
+        36,
+        38
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH02467&paragraph=2&lang=original"
+    },
+    "BH02468": {
+      "answer": [
+        "العز",
+        "الوصل",
+        "الوصال"
+      ],
+      "image_tokens": [
+        "سماء"
+      ],
+      "paragraph": 1,
+      "pin": "BH02468",
+      "positions": [
+        25,
+        27,
+        29
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH02468&paragraph=1&lang=original"
+    },
+    "BH02474": {
+      "answer": [
+        "الفضل",
+        "العلم",
+        "العطاء"
+      ],
+      "image_tokens": [
+        "ايدي",
+        "بحر",
+        "باب",
+        "وجوه",
+        "باب",
+        "ابواب"
+      ],
+      "paragraph": 6,
+      "pin": "BH02474",
+      "positions": [
+        55,
+        57,
+        59
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH02474&paragraph=6&lang=original"
+    },
+    "BH02578": {
+      "answer": [
+        "السلام",
+        "الثناء",
+        "البهاء"
+      ],
+      "image_tokens": [
+        "مائدة"
+      ],
+      "paragraph": 7,
+      "pin": "BH02578",
+      "positions": [
+        1,
+        3,
+        5
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH02578&paragraph=7&lang=original"
+    },
+    "BH02581": {
+      "answer": [
+        "المنان",
+        "الصلوة",
+        "السلام"
+      ],
+      "image_tokens": [
+        "اللسان"
+      ],
+      "paragraph": 2,
+      "pin": "BH02581",
+      "positions": [
+        28,
+        30,
+        32
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH02581&paragraph=2&lang=original"
+    },
+    "BH02613": {
+      "answer": [
+        "الزبور",
+        "الفرقان",
+        "الانجيل"
+      ],
+      "image_tokens": [
+        "القلم",
+        "الليل",
+        "النهار"
+      ],
+      "paragraph": 3,
+      "pin": "BH02613",
+      "positions": [
+        41,
+        43,
+        45
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH02613&paragraph=3&lang=original"
+    },
+    "BH02633": {
+      "answer": [
+        "الاشارات",
+        "الحجبات",
+        "الدلالات"
+      ],
+      "image_tokens": [
+        "لسان",
+        "باب",
+        "قميص"
+      ],
+      "paragraph": 7,
+      "pin": "BH02633",
+      "positions": [
+        39,
+        41,
+        43
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH02633&paragraph=7&lang=original"
+    },
+    "BH02745": {
+      "answer": [
+        "الشوق",
+        "الجذب",
+        "البقاء"
+      ],
+      "image_tokens": [
+        "العرش"
+      ],
+      "paragraph": 2,
+      "pin": "BH02745",
+      "positions": [
+        21,
+        23,
+        25
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH02745&paragraph=2&lang=original"
+    },
+    "BH02787": {
+      "answer": [
+        "الظلم",
+        "الجهل",
+        "الاعتساف"
+      ],
+      "image_tokens": [
+        "ورد",
+        "نار",
+        "اثواب"
+      ],
+      "paragraph": 4,
+      "pin": "BH02787",
+      "positions": [
+        87,
+        89,
+        91
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH02787&paragraph=4&lang=original"
+    },
+    "BH02919": {
+      "answer": [
+        "العاملين",
+        "الروح",
+        "العز"
+      ],
+      "image_tokens": [
+        "القلم",
+        "اللوح"
+      ],
+      "paragraph": 9,
+      "pin": "BH02919",
+      "positions": [
+        21,
+        23,
+        25
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH02919&paragraph=9&lang=original"
+    },
+    "BH03010": {
+      "answer": [
+        "الاصنام",
+        "التوراة",
+        "الانجيل"
+      ],
+      "image_tokens": [
+        "الافق"
+      ],
+      "paragraph": 5,
+      "pin": "BH03010",
+      "positions": [
+        23,
+        25,
+        27
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH03010&paragraph=5&lang=original"
+    },
+    "BH03059": {
+      "answer": [
+        "الاذكار",
+        "الاسرار",
+        "الانوار"
+      ],
+      "image_tokens": [
+        "ايادي",
+        "السفينة",
+        "رحيق",
+        "يد"
+      ],
+      "paragraph": 4,
+      "pin": "BH03059",
+      "positions": [
+        31,
+        33,
+        35
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH03059&paragraph=4&lang=original"
+    },
+    "BH03087": {
+      "answer": [
+        "البلايا",
+        "المحن",
+        "الرزايا"
+      ],
+      "image_tokens": [
+        "صراط"
+      ],
+      "paragraph": 4,
+      "pin": "BH03087",
+      "positions": [
+        20,
+        22,
+        24
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH03087&paragraph=4&lang=original"
+    },
+    "BH03151": {
+      "answer": [
+        "الراقدون",
+        "الروح",
+        "التكبير"
+      ],
+      "image_tokens": [
+        "الجبال",
+        "الاحجار",
+        "الانهار",
+        "باذن"
+      ],
+      "paragraph": 6,
+      "pin": "BH03151",
+      "positions": [
+        48,
+        50,
+        52
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH03151&paragraph=6&lang=original"
+    },
+    "BH03157": {
+      "answer": [
+        "التوجه",
+        "الاستقامة",
+        "الاقبال"
+      ],
+      "image_tokens": [
+        "الافق",
+        "البحر",
+        "وجوه"
+      ],
+      "paragraph": 3,
+      "pin": "BH03157",
+      "positions": [
+        34,
+        36,
+        38
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH03157&paragraph=3&lang=original"
+    },
+    "BH03313": {
+      "answer": [
+        "الانشاء",
+        "الصلوة",
+        "السلام"
+      ],
+      "image_tokens": [
+        "طيور"
+      ],
+      "paragraph": 2,
+      "pin": "BH03313",
+      "positions": [
+        83,
+        85,
+        87
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH03313&paragraph=2&lang=original"
+    },
+    "BH03488": {
+      "answer": [
+        "الشاكرين",
+        "الروح",
+        "البهاء"
+      ],
+      "image_tokens": [
+        "سماء"
+      ],
+      "paragraph": 7,
+      "pin": "BH03488",
+      "positions": [
+        13,
+        15,
+        17
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH03488&paragraph=7&lang=original"
+    },
+    "BH03572": {
+      "answer": [
+        "الاولين",
+        "الاخرين",
+        "الحمد"
+      ],
+      "image_tokens": [
+        "افق",
+        "سماء",
+        "اللوح",
+        "بشمس"
+      ],
+      "paragraph": 5,
+      "pin": "BH03572",
+      "positions": [
+        13,
+        15,
+        17
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH03572&paragraph=5&lang=original"
+    },
+    "BH03677": {
+      "answer": [
+        "القدس",
+        "القرب",
+        "البقاء"
+      ],
+      "image_tokens": [
+        "بيت"
+      ],
+      "paragraph": 2,
+      "pin": "BH03677",
+      "positions": [
+        30,
+        32,
+        34
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH03677&paragraph=2&lang=original"
+    },
+    "BH03743": {
+      "answer": [
+        "العناية",
+        "الانقطاع",
+        "المخلصون"
+      ],
+      "image_tokens": [
+        "ورد",
+        "المائدة",
+        "سماء"
+      ],
+      "paragraph": 4,
+      "pin": "BH03743",
+      "positions": [
+        11,
+        13,
+        15
+      ],
+      "previous_matches": [
+        "العناية"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH03743&paragraph=4&lang=original"
+    },
+    "BH03811": {
+      "answer": [
+        "القرب",
+        "القدس",
+        "الوصال"
+      ],
+      "image_tokens": [
+        "السموات",
+        "الارض"
+      ],
+      "paragraph": 6,
+      "pin": "BH03811",
+      "positions": [
+        10,
+        12,
+        14
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH03811&paragraph=6&lang=original"
+    },
+    "BH03921": {
+      "answer": [
+        "القرب",
+        "القدس",
+        "اللقاء"
+      ],
+      "image_tokens": [
+        "مقر"
+      ],
+      "paragraph": 2,
+      "pin": "BH03921",
+      "positions": [
+        12,
+        14,
+        16
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH03921&paragraph=2&lang=original"
+    },
+    "BH04126": {
+      "answer": [
+        "العناية",
+        "المواهب",
+        "الالطاف"
+      ],
+      "image_tokens": [
+        "ايادي",
+        "افق",
+        "ابواب"
+      ],
+      "paragraph": 2,
+      "pin": "BH04126",
+      "positions": [
+        48,
+        50,
+        52
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH04126&paragraph=2&lang=original"
+    },
+    "BH04354": {
+      "answer": [
+        "الرحمة",
+        "العناية",
+        "الكرم"
+      ],
+      "image_tokens": [
+        "ابواب",
+        "حمامة",
+        "الاغصان"
+      ],
+      "paragraph": 2,
+      "pin": "BH04354",
+      "positions": [
+        43,
+        45,
+        47
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH04354&paragraph=2&lang=original"
+    },
+    "BH04588": {
+      "answer": [
+        "الاشهر",
+        "السنين",
+        "الاعصار"
+      ],
+      "image_tokens": [
+        "لسان"
+      ],
+      "paragraph": 4,
+      "pin": "BH04588",
+      "positions": [
+        9,
+        11,
+        13
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH04588&paragraph=4&lang=original"
+    },
+    "BH04592": {
+      "answer": [
+        "السكون",
+        "الامانة",
+        "الوفاء"
+      ],
+      "image_tokens": [
+        "اللوح"
+      ],
+      "paragraph": 3,
+      "pin": "BH04592",
+      "positions": [
+        39,
+        41,
+        43
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH04592&paragraph=3&lang=original"
+    },
+    "BH04620": {
+      "answer": [
+        "المحبة",
+        "المودة",
+        "الجواهر"
+      ],
+      "image_tokens": [
+        "شمس",
+        "شمس",
+        "نور",
+        "الجوهر"
+      ],
+      "paragraph": 1,
+      "pin": "BH04620",
+      "positions": [
+        98,
+        100,
+        102
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH04620&paragraph=1&lang=original"
+    },
+    "BH04845": {
+      "answer": [
+        "الديانة",
+        "التقوي",
+        "الناس"
+      ],
+      "image_tokens": [
+        "الارض",
+        "بعين",
+        "شمس"
+      ],
+      "paragraph": 3,
+      "pin": "BH04845",
+      "positions": [
+        6,
+        8,
+        10
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH04845&paragraph=3&lang=original"
+    },
+    "BH05180": {
+      "answer": [
+        "الشفقة",
+        "الديانة",
+        "الاتحاد"
+      ],
+      "image_tokens": [
+        "الالواح"
+      ],
+      "paragraph": 4,
+      "pin": "BH05180",
+      "positions": [
+        50,
+        52,
+        54
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH05180&paragraph=4&lang=original"
+    },
+    "BH05265": {
+      "answer": [
+        "الرفعة",
+        "العظمة",
+        "الجلال"
+      ],
+      "image_tokens": [
+        "افنان",
+        "سدرة",
+        "الارض",
+        "السموات"
+      ],
+      "paragraph": 2,
+      "pin": "BH05265",
+      "positions": [
+        81,
+        83,
+        85
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH05265&paragraph=2&lang=original"
+    },
+    "BH05369": {
+      "answer": [
+        "الاصطبار",
+        "السكون",
+        "الوقار"
+      ],
+      "image_tokens": [
+        "الطير",
+        "بيت",
+        "سماء"
+      ],
+      "paragraph": 4,
+      "pin": "BH05369",
+      "positions": [
+        5,
+        7,
+        9
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH05369&paragraph=4&lang=original"
+    },
+    "BH05760": {
+      "answer": [
+        "الرحيم",
+        "الصلوة",
+        "السلام"
+      ],
+      "image_tokens": [
+        "الارض"
+      ],
+      "paragraph": 3,
+      "pin": "BH05760",
+      "positions": [
+        31,
+        33,
+        35
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH05760&paragraph=3&lang=original"
+    },
+    "BH05907": {
+      "answer": [
+        "الارضين",
+        "السموات",
+        "الروح"
+      ],
+      "image_tokens": [
+        "اللوح"
+      ],
+      "paragraph": 3,
+      "pin": "BH05907",
+      "positions": [
+        75,
+        77,
+        79
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH05907&paragraph=3&lang=original"
+    },
+    "BH06280": {
+      "answer": [
+        "الارض",
+        "السماء",
+        "القوم"
+      ],
+      "image_tokens": [
+        "بحر",
+        "انوار"
+      ],
+      "paragraph": 2,
+      "pin": "BH06280",
+      "positions": [
+        54,
+        56,
+        58
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH06280&paragraph=2&lang=original"
+    },
+    "BH06392": {
+      "answer": [
+        "العاملين",
+        "السلام",
+        "البهاء"
+      ],
+      "image_tokens": [
+        "للسان",
+        "ابواب",
+        "سماء"
+      ],
+      "paragraph": 2,
+      "pin": "BH06392",
+      "positions": [
+        42,
+        44,
+        46
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH06392&paragraph=2&lang=original"
+    },
+    "BH06627": {
+      "answer": [
+        "السلام",
+        "النور",
+        "الضياء"
+      ],
+      "image_tokens": [
+        "باب"
+      ],
+      "paragraph": 2,
+      "pin": "BH06627",
+      "positions": [
+        99,
+        101,
+        103
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH06627&paragraph=2&lang=original"
+    },
+    "BH06648": {
+      "answer": [
+        "الاشجار",
+        "الاثمار",
+        "الجبال"
+      ],
+      "image_tokens": [
+        "الارض"
+      ],
+      "paragraph": 1,
+      "pin": "BH06648",
+      "positions": [
+        34,
+        36,
+        38
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH06648&paragraph=1&lang=original"
+    },
+    "BH06771": {
+      "answer": [
+        "القرب",
+        "القدس",
+        "الجلال"
+      ],
+      "image_tokens": [
+        "السموات",
+        "الارض",
+        "لجناح"
+      ],
+      "paragraph": 3,
+      "pin": "BH06771",
+      "positions": [
+        15,
+        17,
+        19
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH06771&paragraph=3&lang=original"
+    },
+    "BH07168": {
+      "answer": [
+        "الليالي",
+        "الايام",
+        "الحمد"
+      ],
+      "image_tokens": [
+        "سمائه",
+        "بوجه"
+      ],
+      "paragraph": 3,
+      "pin": "BH07168",
+      "positions": [
+        60,
+        62,
+        64
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH07168&paragraph=3&lang=original"
+    },
+    "BH07862": {
+      "answer": [
+        "المشعر",
+        "الزمزم",
+        "البهاء"
+      ],
+      "image_tokens": [
+        "القلم",
+        "القلم",
+        "ورد",
+        "عيون"
+      ],
+      "paragraph": 3,
+      "pin": "BH07862",
+      "positions": [
+        44,
+        46,
+        48
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH07862&paragraph=3&lang=original"
+    },
+    "BH08038": {
+      "answer": [
+        "السموات",
+        "الارضين",
+        "القلم"
+      ],
+      "image_tokens": [
+        "الورقاء",
+        "افنان",
+        "سدرة"
+      ],
+      "paragraph": 3,
+      "pin": "BH08038",
+      "positions": [
+        28,
+        30,
+        32
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH08038&paragraph=3&lang=original"
+    },
+    "BH08050": {
+      "answer": [
+        "البركة",
+        "المواهب",
+        "الالطاف"
+      ],
+      "image_tokens": [
+        "اقدام",
+        "اللوح",
+        "ابواب"
+      ],
+      "paragraph": 3,
+      "pin": "BH08050",
+      "positions": [
+        23,
+        25,
+        27
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH08050&paragraph=3&lang=original"
+    },
+    "BH08181": {
+      "answer": [
+        "البهاء",
+        "الرحمة",
+        "الثناء"
+      ],
+      "image_tokens": [
+        "بحر",
+        "شمس",
+        "سماء"
+      ],
+      "paragraph": 4,
+      "pin": "BH08181",
+      "positions": [
+        6,
+        8,
+        10
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH08181&paragraph=4&lang=original"
+    },
+    "BH08946": {
+      "answer": [
+        "الاخرة",
+        "الاولي",
+        "التوجه"
+      ],
+      "image_tokens": [
+        "رحيق",
+        "بايادي",
+        "كوثر"
+      ],
+      "paragraph": 3,
+      "pin": "BH08946",
+      "positions": [
+        40,
+        42,
+        44
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH08946&paragraph=3&lang=original"
+    },
+    "BH09283": {
+      "answer": [
+        "السموات",
+        "الارض",
+        "المقتدر"
+      ],
+      "image_tokens": [
+        "ظلمات",
+        "الارض"
+      ],
+      "paragraph": 3,
+      "pin": "BH09283",
+      "positions": [
+        3,
+        5,
+        7
+      ],
+      "previous_matches": [
+        "الارض"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH09283&paragraph=3&lang=original"
+    },
+    "BH09390": {
+      "answer": [
+        "الارض",
+        "السماء",
+        "الناظر"
+      ],
+      "image_tokens": [
+        "رحيق",
+        "ايادي"
+      ],
+      "paragraph": 2,
+      "pin": "BH09390",
+      "positions": [
+        41,
+        43,
+        45
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH09390&paragraph=2&lang=original"
+    },
+    "BH09584": {
+      "answer": [
+        "البغي",
+        "الطغي",
+        "الروح"
+      ],
+      "image_tokens": [
+        "العرش"
+      ],
+      "paragraph": 2,
+      "pin": "BH09584",
+      "positions": [
+        75,
+        77,
+        79
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH09584&paragraph=2&lang=original"
+    },
+    "BH09767": {
+      "answer": [
+        "التقديس",
+        "التقوي",
+        "المستوي"
+      ],
+      "image_tokens": [
+        "بالنور"
+      ],
+      "paragraph": 2,
+      "pin": "BH09767",
+      "positions": [
+        68,
+        70,
+        72
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH09767&paragraph=2&lang=original"
+    },
+    "BH10059": {
+      "answer": [
+        "القيام",
+        "القعود",
+        "السجود"
+      ],
+      "image_tokens": [
+        "كوثر"
+      ],
+      "paragraph": 4,
+      "pin": "BH10059",
+      "positions": [
+        16,
+        18,
+        20
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH10059&paragraph=4&lang=original"
+    },
+    "BH11064": {
+      "answer": [
+        "العناية",
+        "العز",
+        "العلي"
+      ],
+      "image_tokens": [
+        "الوجوه",
+        "سحاب",
+        "امطار"
+      ],
+      "paragraph": 2,
+      "pin": "BH11064",
+      "positions": [
+        15,
+        17,
+        19
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH11064&paragraph=2&lang=original"
+    },
+    "BH11628": {
+      "answer": [
+        "الصفات",
+        "الافعال",
+        "العبادة"
+      ],
+      "image_tokens": [
+        "الليالي"
+      ],
+      "paragraph": 9,
+      "pin": "BH11628",
+      "positions": [
+        16,
+        18,
+        20
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH11628&paragraph=9&lang=original"
+    },
+    "BH11641": {
+      "answer": [
+        "العزة",
+        "الهيبة",
+        "الجمال"
+      ],
+      "image_tokens": [
+        "باب"
+      ],
+      "paragraph": 1,
+      "pin": "BH11641",
+      "positions": [
+        65,
+        67,
+        69
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH11641&paragraph=1&lang=original"
+    },
+    "BH11694": {
+      "answer": [
+        "المتعال",
+        "التكبير",
+        "البهاء"
+      ],
+      "image_tokens": [
+        "لسان"
+      ],
+      "paragraph": 2,
+      "pin": "BH11694",
+      "positions": [
+        80,
+        82,
+        84
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH11694&paragraph=2&lang=original"
+    },
+    "BH11805": {
+      "answer": [
+        "الهدي",
+        "الروح",
+        "البهاء"
+      ],
+      "image_tokens": [
+        "افق",
+        "بنور",
+        "العرش"
+      ],
+      "paragraph": 4,
+      "pin": "BH11805",
+      "positions": [
+        12,
+        14,
+        16
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH11805&paragraph=4&lang=original"
+    },
+    "BH11866": {
+      "answer": [
+        "الاجتماع",
+        "السؤال",
+        "الجواب"
+      ],
+      "image_tokens": [
+        "وجه",
+        "ورقاء",
+        "غصن",
+        "سدرة"
+      ],
+      "paragraph": 16,
+      "pin": "BH11866",
+      "positions": [
+        18,
+        20,
+        22
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH11866&paragraph=16&lang=original"
+    },
+    "H1": {
+      "answer": [
+        "البحر",
+        "الشمس",
+        "الارياح"
+      ],
+      "image_tokens": [
+        "الارياح",
+        "الليل",
+        "النهار"
+      ],
+      "paragraph": 3,
+      "pin": "BH04155",
+      "positions": [
+        23,
+        34,
+        57
+      ],
+      "previous_matches": [
+        "الارياح"
+      ],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH04155&paragraph=3&lang=original"
+    },
+    "H2": {
+      "answer": [
+        "العليم",
+        "الرحيم",
+        "الفياض",
+        "المبين",
+        "الاعظم"
+      ],
+      "image_tokens": [
+        "كوثر",
+        "يد"
+      ],
+      "paragraph": 21,
+      "pin": "BH00224",
+      "positions": [
+        13,
+        27,
+        39,
+        54,
+        72
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00224&paragraph=21&lang=original"
+    },
+    "H3": {
+      "answer": [
+        "الكريم",
+        "الرحيم",
+        "العليم"
+      ],
+      "image_tokens": [
+        "زمام"
+      ],
+      "paragraph": 7,
+      "pin": "BH11130",
+      "positions": [
+        94,
+        98,
+        102
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH11130&paragraph=7&lang=original"
+    },
+    "H4": {
+      "answer": [
+        "الحمد",
+        "الشكر",
+        "البهاء"
+      ],
+      "image_tokens": [
+        "العرش",
+        "كوثر"
+      ],
+      "paragraph": 72,
+      "pin": "BH00019",
+      "positions": [
+        5,
+        10,
+        15
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00019&paragraph=72&lang=original"
+    },
+    "H5": {
+      "answer": [
+        "الطوريون",
+        "البيانيون",
+        "الوجود"
+      ],
+      "image_tokens": [
+        "البحر"
+      ],
+      "paragraph": 3,
+      "pin": "BH00264",
+      "positions": [
+        31,
+        36,
+        41
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00264&paragraph=3&lang=original"
+    },
+    "H6": {
+      "answer": [
+        "عينه",
+        "قلبه",
+        "ذاته"
+      ],
+      "image_tokens": [
+        "بنار",
+        "حمامة",
+        "سماء"
+      ],
+      "paragraph": 3,
+      "pin": "BH00611",
+      "positions": [
+        40,
+        44,
+        48
+      ],
+      "previous_matches": [],
+      "source": "https://portlandiator.github.io/PI_browser/?id=BH00611&paragraph=3&lang=original"
+    }
+  }
+}
