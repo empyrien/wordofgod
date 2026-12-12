@@ -20,6 +20,10 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "quotation-windows/README.md": "Can other verses supply a changed word in a quotation?",
+    "parallel-gaps/README.md": "Test unknown-length gaps and check two short readings in manuscript images.",
+    "dotted-verse/README.md": "Three devices in the address to writers and tests of alternating dots and reversed letters.",
+    "reordered-sets/README.md": "A single circuit in a search for complete tables of symbols.",
     "text-families/README.md": "A map of related inventory texts and a sensitivity check for the earlier rhyme study.",
     "text-families/order.md": "Find the corresponding pages in two scans of the Qayyúmu’l-Asmá’ and the inventory.",
     "text-families/endings.md": "A comparison of long and short passages copied twice around chapter 53 in two Arabic manuscripts.",
@@ -73,6 +77,16 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+dotted-verse/README.md dotted-verse/plan.md dotted-verse/results.json
+dotted-verse/scan.py dotted-verse/shuffle.cpp parallel-gaps/README.md
+parallel-gaps/evaluation.json parallel-gaps/length.json parallel-gaps/length_control.py
+parallel-gaps/plan.md parallel-gaps/proposals.json parallel-gaps/restore.py
+quotation-windows/README.md quotation-windows/forecast.py quotation-windows/forecasts.json
+quotation-windows/plan.md quotation-windows/rules.md quotation-windows/score.py
+quotation-windows/scores.json quotation-windows/windows.py reordered-sets/README.md
+reordered-sets/control-plan.md reordered-sets/controls.json reordered-sets/controls.py
+reordered-sets/discovery.json reordered-sets/plan.md reordered-sets/reserve.json
+reordered-sets/search.py reordered-sets/tables.cpp
 text-families/README.md text-families/components.csv text-families/cross.csv
 text-families/ending-plan.md text-families/endings.md text-families/families.py
 text-families/folios.csv text-families/folios.py text-families/gaps.csv
@@ -227,6 +241,15 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "dotted-verse/results.json": ("Recorded maxima and within-paragraph shuffles", "dotted-verse/README.md"),
+    "parallel-gaps/evaluation.json": ("Artificial gaps and checks", "parallel-gaps/README.md"),
+    "parallel-gaps/length.json": ("Length-matched single-boundary control", "parallel-gaps/README.md"),
+    "parallel-gaps/proposals.json": ("Proposals at printed and artificial gaps", "parallel-gaps/README.md"),
+    "quotation-windows/forecasts.json": ("Predictions based on Qur’ánic frames", "quotation-windows/README.md"),
+    "quotation-windows/scores.json": ("Answers at Qur’ánic frames", "quotation-windows/README.md"),
+    "reordered-sets/controls.json": ("Expected circuit counts", "reordered-sets/README.md"),
+    "reordered-sets/discovery.json": ("First search for complete arrangements", "reordered-sets/README.md"),
+    "reordered-sets/reserve.json": ("Search in reserved groups", "reordered-sets/README.md"),
     "text-families/sources.csv": ("Checksums for source files and witness images", "text-families/order.md"),
     "text-families/scans.csv": ("First comparison of two INBA 3 scans", "text-families/order.md"),
     "text-families/repair.csv": ("Review of candidate repetitions and unmatched pages", "text-families/order.md"),

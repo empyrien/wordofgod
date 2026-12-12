@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/quotation-windows/README/">
+<meta name="description" content="Can other verses supply a changed word in a quotation?">
+<title>What changes when a Qur’ánic passage appears in another setting? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>What changes when a Qur’ánic passage appears in another setting?</h1>
+<p>One forecast looked promising until we read the passage. In <a href="https://quran.com/76/9">Qur’án 76:9</a>, those who give food say they seek neither reward nor thanks. In <a href="https://portlandiator.github.io/PI_browser/?id=BH05873&amp;paragraph=3&amp;lang=original">BH05873 ¶3</a>, a writer gives counsel. The verb conveying this change is <strong>نوصيكم</strong>, “we counsel you,” where the verse has <strong>نطعمكم</strong>, “we feed you.” The algorithm correctly anticipated the extra conjunction <strong>و</strong> before the negative particle. It made <strong>no prediction about the verb</strong>. This distinction matters when evaluating success at restoring language.</p>
+<h2>Checking that reading</h2>
+<ul>
+<li>The inventory lists British Library Or. 15716, folio 132a for BH05873. A manuscript check remains outstanding. There is a close, independently accessible parallel in <a href="https://www.bahai.org/r/406658487">Súriy-i-Ṣabr</a>. The advice of a well-wisher is followed by the denial of a wish for reward or thanks, in the third person.</li>
+<li>The <a href="https://www.bahai.org/r/359425624">Kitáb-i-Íqán</a> quotes the verse with its feeding verb and goes on to interpret the food. A <a href="https://www.bahai.org/r/540097902">further tablet</a> uses a related closing after giving drink, and <a href="https://www.bahai.org/r/549517797">the tablet to Sarráj</a> has a third-person plural object in the closing. These comparisons came after scoring. The verb cannot be chosen simply by identifying the end of the phrase.</li>
+<li>Reworking scripture is a known subject of study. See <a href="https://bahai-library.com/lewis_scripture_literature">Franklin Lewis on scripture and literature</a>, <a href="https://hurqalya.ucmerced.edu/node/1101">Stephen Lambden’s notes</a> and <a href="../../quotation-review/">earlier examples in the project</a>. No priority claim is made for the parallels.</li>
+</ul>
+<h2>The complete test</h2>
+<p>The <a href="../plan/">plan</a> split 12,312 records by <a href="../../text-families/README/">groups of related texts</a>. The 6,380 development records include the Báb’s writings. The 5,932 test records are all BH. The <a href="../rules/">rules</a> fixed the exact comparisons before the test. The full corpus was familiar from other studies. We recorded <a href="../forecasts.json">1,608 locations</a> before <a href="../scores.json">checking the answers</a>. For one mask there are two other words on each side. For the other mask there are four words immediately before it. The four visible words must identify a unique source position. Only a change with a unique leading vote and support in two other verses is proposed.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Mask</th>
+<th align="right">Locations before deduplication</th>
+<th align="right">First per source position</th>
+<th align="right">Changes proposed</th>
+<th align="right">Correct change</th>
+<th align="right">Source correct</th>
+<th align="right">Nearby words correct</th>
+<th align="right">Most common change correct</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Inside</td>
+<td align="right">2,049</td>
+<td align="right">749</td>
+<td align="right">72</td>
+<td align="right">7</td>
+<td align="right">63</td>
+<td align="right">48</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>Following</td>
+<td align="right">1,923</td>
+<td align="right">858</td>
+<td align="right">97</td>
+<td align="right">4</td>
+<td align="right">58</td>
+<td align="right">36</td>
+<td align="right">0</td>
+</tr>
+</tbody></table></div>
+<p>The last four columns count <strong>only positions with a proposed change</strong>. The rule abstained at 677 interior and 761 following positions. Ten of the eleven successful predictions amount to spelling or encoding differences, including a separately represented hamza. Three answer positions occur in both tests, leaving eight distinct hits. Only the conjunction at BH05873 goes beyond spelling. Its frame occurred in training. The raw first-occurrence count of source matches, including abstentions, is 639 of 749 inside and 572 of 858 following.</p>
+<p>Restricting attention to words that actually changed under the locator spelling gives 7/9 and 4/39. This filters by the answer and is an unsafe estimate of prediction accuracy. For the planned comparison, keeping only the first issued prediction per group, surah and input word leaves nine and nineteen trials. On discordant answers the proposed change wins 2–6 and 2–10. The respective one-sided sign probabilities are .96484 and .99683. Both are 1 after adjusting for the three comparisons.</p>
+<h2>The one eligible gap</h2>
+<p>In <a href="https://www.bahai.org/r/935500985">BH00095 ¶23</a>, the anchors in <a href="https://quran.com/10/36">10:36</a> and <a href="https://quran.com/10/42">10:42</a> leave 18 words between them. In Persian the reader is invited to reflect on the verse. The next quotation is introduced with reference to those deprived of seeing and hearing. The prediction from the intervening verses was <strong>يحيطوا</strong>. Neither this word nor the two controls <strong>فذلكم</strong> and <strong>يتعارفون</strong> occurs in the gap. This was the only eligible interval. All rotations tie. There is too little evidence to evaluate a general rule for ordering such echoes.</p>
+<h2>Reproduce</h2>
+<p>Use Python 3.9 or later from the checkout root. Download the <a href="https://cdn.jsdelivr.net/npm/quran-json@3.1.2/dist/quran.json">Arabic Qur’án data, release 3.1.2</a> as quran.json. The locator verifies its SHA-256 and 6,236 verse count. The <a href="../rules/">earlier exploratory counts</a> predate removal of two miniature reading signs. The final development counts in <a href="../forecasts.json">the forecasts</a> include the cleaning.</p>
+<pre><code>python3 research/quotation-windows/forecast.py ../PI_browser/data/collection quran.json
+python3 research/quotation-windows/score.py ../PI_browser/data/collection quran.json
+</code></pre>
+<p>The scripts check the stored files without replacing them. <a href="../windows.py">Locator</a> · <a href="../forecast.py">Predictions</a> · <a href="../score.py">Scoring</a>. The one-based row numbers in the checks refer to the forecast list in order. A frame across a paragraph break can qualify. The unique source position is a property of this particular edition, and alone cannot prove an intentional allusion.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

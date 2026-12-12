@@ -2578,5 +2578,130 @@
         "scope": "A uniform one-chapter advance for five closing pairs in Princeton 41."
       }
     ]
+  },
+  {
+    "title": "Scriptural echoes, literary devices and parallel readings",
+    "rows": [
+      {
+        "method": "text-links",
+        "assessment": "no-support",
+        "evidence": "research/quotation-windows/README/",
+        "test": "Can changes learned from other Qur’ánic verses restore an interior word?",
+        "outcome": "7 of 72 changes correct against 63 source matches",
+        "observation": "Six spelling differences and one conjunction. The relevant change of verb is outside the mask.",
+        "significance": "Corrected one-sided probability 1",
+        "statistic": "Restricting group, source word and surah gives two wins and six losses.",
+        "prior": "Reworked allusions are known",
+        "attribution": "The test measured transfer to new source positions."
+      },
+      {
+        "method": "text-links",
+        "assessment": "no-support",
+        "evidence": "research/quotation-windows/README/",
+        "test": "Do four source words predict how the following word changes?",
+        "outcome": "4 of 97 changes correct against 58 source matches",
+        "observation": "All four changes are orthographic.",
+        "significance": "Corrected one-sided probability 1",
+        "statistic": "Two wins and ten losses after removing repeated groups, source words and surahs.",
+        "prior": "Scriptural quotation is familiar",
+        "attribution": "The project tested the following word separately."
+      },
+      {
+        "method": "text-links",
+        "assessment": "inconclusive",
+        "evidence": "research/quotation-windows/README/",
+        "test": "Does the longest unique word in skipped verses occur between two quotations?",
+        "outcome": "One eligible test and no hit",
+        "observation": "Neither control matched either.",
+        "significance": "All rotations tie",
+        "statistic": "Only BH00095 paragraph 23 qualified.",
+        "prior": "Ordered echoes occur elsewhere",
+        "attribution": "Sparse coverage prevents a broader conclusion."
+      },
+      {
+        "method": "imposed-grids",
+        "assessment": "no-support",
+        "evidence": "research/reordered-sets/README/",
+        "test": "Do naturally ordered symbol streams contain complete permutation tables or Latin squares?",
+        "outcome": "No such tables in 572,432 streams",
+        "observation": "Tested all orders on three and four symbols and Latin squares from four to nineteen.",
+        "significance": "Exact screening only",
+        "statistic": "The compiled search passed synthetic controls.",
+        "prior": "The mathematical objects are familiar",
+        "attribution": "The test used markers in both authors."
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "no-support",
+        "evidence": "research/reordered-sets/README/",
+        "test": "Do ordered pairs cycle systematically through all combinations?",
+        "outcome": "One complete circuit after ثم بما",
+        "observation": "Twelve edges in BB00003 connect four initials.",
+        "significance": "1.666 circuits expected in discovery under within-stream shuffles",
+        "statistic": "49,362,824 starts. The reserve had no eligible starts for this marker.",
+        "prior": "Euler circuits are known",
+        "attribution": "The marker and start were found by scanning the texts."
+      },
+      {
+        "method": "other-encodings",
+        "assessment": "no-support",
+        "evidence": "research/dotted-verse/README/",
+        "test": "Are words of entirely dotted and entirely undotted letters unusually likely to alternate?",
+        "outcome": "Maxima of 21 letters in each corpus",
+        "observation": "One sequence lists letter names. The other depends on final yā.",
+        "significance": "At least 51 of 99 shuffled maxima equal or exceed each observed value",
+        "statistic": "The spelling convention affects both maxima.",
+        "prior": "Bahá’u’lláh names khayfāʾ",
+        "attribution": "This screen measures normalized letters."
+      },
+      {
+        "method": "other-encodings",
+        "assessment": "no-support",
+        "evidence": "research/dotted-verse/README/",
+        "test": "Does alternation of dotted and undotted letters yield extended new language?",
+        "outcome": "All six 36-letter continuous BH maxima are the same invocation",
+        "observation": "Nine repeats of ای رب account for this result.",
+        "significance": "Minimum adjusted fraction .08",
+        "statistic": "Both shuffles break the repeated invocation.",
+        "prior": "Raqṭāʾ is a traditional device",
+        "attribution": "The study checked word joins and alternate spellings."
+      },
+      {
+        "method": "other-encodings",
+        "assessment": "no-support",
+        "evidence": "research/dotted-verse/README/",
+        "test": "Are extended palindromes exceptional at word boundaries?",
+        "outcome": "Maxima of eleven letters in BB and nine in BH",
+        "observation": "The BB phrase repeats a noun with a prefix.",
+        "significance": "At least 71 of 99 controls reach the observed maximum",
+        "statistic": "Reversals require two words and four distinct letters.",
+        "prior": "The device is named in BH00564",
+        "attribution": "The screen preserves paragraph boundaries."
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/parallel-gaps/README/",
+        "test": "Can two three-word boundaries restore a missing phrase of unknown width?",
+        "outcome": "2,585 exact hits across 87,652 artificial gaps",
+        "observation": "There were 5,350 proposals from other record groups. Every success has a literal parallel.",
+        "significance": "Descriptive restoration benchmark",
+        "statistic": "1,063 hits were at least three words. Shared passages limit independence.",
+        "prior": "Textual parallels are familiar",
+        "attribution": "The project also supplied exact length to the one-sided rivals."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "observed",
+        "evidence": "research/parallel-gaps/README/",
+        "test": "Do parallel texts supply readings at printed ellipses?",
+        "outcome": "Two short readings supported, one long miss and one unresolved",
+        "observation": "Images support جان and منك اقدمه. A repeated declaration is absent.",
+        "significance": "Selected image checks only",
+        "statistic": "Four of 44 proposals inspected. No accuracy estimate for the rest.",
+        "prior": "The readings are present in extant witnesses",
+        "attribution": "The comparisons identify source locations for inventory gaps."
+      }
+    ]
   }
 ]

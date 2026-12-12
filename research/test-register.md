@@ -1183,3 +1183,65 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **Zero of five word pairs came one chapter early.** The ordinary order fits four clear readings and one with cramped lettering. The paraphrase at 53 also ends 54 in two copies.
 - **Statistical significance** · A fixed four-line comparison with the unshifted order. A second reader checked the manuscript boundaries without the target list. The earlier appearance is a repetition.
 - **Previously known?** The words are known from other versions. This test concerned the location of existing language.
+
+## Scriptural echoes, literary devices and parallel readings
+
+### [Can changes learned from other Qur’ánic verses restore an interior word?](quotation-windows/README.md)
+
+- **7 of 72 changes correct against 63 source matches.** Six spelling differences and one conjunction. The relevant change of verb is outside the mask.
+- **Statistical significance** · Corrected one-sided probability 1. Restricting group, source word and surah gives two wins and six losses.
+- **Previously known?** Reworked allusions are known. The test measured transfer to new source positions.
+
+### [Do four source words predict how the following word changes?](quotation-windows/README.md)
+
+- **4 of 97 changes correct against 58 source matches.** All four changes are orthographic.
+- **Statistical significance** · Corrected one-sided probability 1. Two wins and ten losses after removing repeated groups, source words and surahs.
+- **Previously known?** Scriptural quotation is familiar. The project tested the following word separately.
+
+### [Does the longest unique word in skipped verses occur between two quotations?](quotation-windows/README.md)
+
+- **One eligible test and no hit.** Neither control matched either.
+- **Statistical significance** · All rotations tie. Only BH00095 paragraph 23 qualified.
+- **Previously known?** Ordered echoes occur elsewhere. Sparse coverage prevents a broader conclusion.
+
+### [Do naturally ordered symbol streams contain complete permutation tables or Latin squares?](reordered-sets/README.md)
+
+- **No such tables in 572,432 streams.** Tested all orders on three and four symbols and Latin squares from four to nineteen.
+- **Statistical significance** · Exact screening only. The compiled search passed synthetic controls.
+- **Previously known?** The mathematical objects are familiar. The test used markers in both authors.
+
+### [Do ordered pairs cycle systematically through all combinations?](reordered-sets/README.md)
+
+- **One complete circuit after ثم بما.** Twelve edges in BB00003 connect four initials.
+- **Statistical significance** · 1.666 circuits expected in discovery under within-stream shuffles. 49,362,824 starts. The reserve had no eligible starts for this marker.
+- **Previously known?** Euler circuits are known. The marker and start were found by scanning the texts.
+
+### [Are words of entirely dotted and entirely undotted letters unusually likely to alternate?](dotted-verse/README.md)
+
+- **Maxima of 21 letters in each corpus.** One sequence lists letter names. The other depends on final yā.
+- **Statistical significance** · At least 51 of 99 shuffled maxima equal or exceed each observed value. The spelling convention affects both maxima.
+- **Previously known?** Bahá’u’lláh names khayfāʾ. This screen measures normalized letters.
+
+### [Does alternation of dotted and undotted letters yield extended new language?](dotted-verse/README.md)
+
+- **All six 36-letter continuous BH maxima are the same invocation.** Nine repeats of ای رب account for this result.
+- **Statistical significance** · Minimum adjusted fraction .08. Both shuffles break the repeated invocation.
+- **Previously known?** Raqṭāʾ is a traditional device. The study checked word joins and alternate spellings.
+
+### [Are extended palindromes exceptional at word boundaries?](dotted-verse/README.md)
+
+- **Maxima of eleven letters in BB and nine in BH.** The BB phrase repeats a noun with a prefix.
+- **Statistical significance** · At least 71 of 99 controls reach the observed maximum. Reversals require two words and four distinct letters.
+- **Previously known?** The device is named in BH00564. The screen preserves paragraph boundaries.
+
+### [Can two three-word boundaries restore a missing phrase of unknown width?](parallel-gaps/README.md)
+
+- **2,585 exact hits across 87,652 artificial gaps.** There were 5,350 proposals from other record groups. Every success has a literal parallel.
+- **Statistical significance** · Descriptive restoration benchmark. 1,063 hits were at least three words. Shared passages limit independence.
+- **Previously known?** Textual parallels are familiar. The project also supplied exact length to the one-sided rivals.
+
+### [Do parallel texts supply readings at printed ellipses?](parallel-gaps/README.md)
+
+- **Two short readings supported, one long miss and one unresolved.** Images support جان and منك اقدمه. A repeated declaration is absent.
+- **Statistical significance** · Selected image checks only. Four of 44 proposals inspected. No accuracy estimate for the rest.
+- **Previously known?** The readings are present in extant witnesses. The comparisons identify source locations for inventory gaps.

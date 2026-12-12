@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+[Restoring gaps from parallels](parallel-gaps/README.md) · [Three devices named in a tablet](dotted-verse/README.md) · [Reordered sets](reordered-sets/README.md) · [Forecasts around quotations](quotation-windows/README.md)
+
 [Repeated passages at chapter 53](text-families/endings.md) · [A page concordance](text-families/order.md) · [Related records](text-families/README.md)
 
 [The stages of creation inside a litany](paired-invocations/README.md) · [Measure and power in the manuscripts](paired-invocations/witnesses.md)

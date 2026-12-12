@@ -1,23 +1,23 @@
 # Which methods have been tested?
 
-The register covers 189 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 199 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Numerical word positions and shared openings | 1 | 9 | 1 | 0 | 0 | 2 |
 | Recovering words and word order from abjad values | 3 | 12 | 3 | 0 | 0 | 10 |
-| Letter skips, paragraph endings and repeating keys | 4 | 13 | 0 | 0 | 0 | 11 |
-| Square grids imposed on prose | 0 | 1 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 3 | 0 | 3 | 2 | 0 | 6 |
+| Letter skips, paragraph endings and repeating keys | 4 | 14 | 0 | 0 | 0 | 11 |
+| Square grids imposed on prose | 0 | 2 | 0 | 0 | 0 | 1 |
+| Manuscript diagrams, marks and spacing | 3 | 0 | 3 | 2 | 0 | 7 |
 | Abjad totals, divisibility and periodicity | 1 | 7 | 1 | 2 | 0 | 6 |
 | Name forms, letter changes and order | 2 | 6 | 4 | 3 | 0 | 11 |
 | Calendar order and groups of nineteen | 0 | 3 | 1 | 0 | 0 | 1 |
-| Quotation, vocabulary and passage retrieval | 6 | 6 | 2 | 0 | 0 | 13 |
+| Quotation, vocabulary and passage retrieval | 6 | 8 | 3 | 0 | 0 | 14 |
 | Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 2 |
 | Author-stated numbers, names and units | 0 | 0 | 2 | 1 | 0 | 7 |
 | Abjad tables as model weights | 0 | 1 | 0 | 0 | 0 | 2 |
 | Transfer of original features into English | 1 | 3 | 0 | 0 | 1 | 1 |
-| Dots, roots, doubled letters and changes of alphabet | 0 | 0 | 0 | 0 | 4 | 1 |
+| Dots, roots, doubled letters and changes of alphabet | 0 | 3 | 0 | 0 | 4 | 1 |
 
 ## How to read a result
 
@@ -158,6 +158,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Do stable markers yield long readings attested as consecutive words in a reference text?](letter-streams/README.md) No match in 3,504 reserved BH records. The development search found alphabets, invocations and familiar phrases. The sole development BH record with hits was BH01570. Overlapping starts in three searches. The reserve had 1,404,600 direct starts and 1,044,149 starts under each run rule. Unattested sentences are outside this search.
 
+- **No reliable support.** [Do ordered pairs cycle systematically through all combinations?](reordered-sets/README.md) One complete circuit after ثم بما. Twelve edges in BB00003 connect four initials. 1.666 circuits expected in discovery under within-stream shuffles. 49,362,824 starts. The reserve had no eligible starts for this marker.
+
 - **Observed.** [Final alif in the commentary on Joseph](bab/README.md) Frequent ending. 112 of 117 selected Arabic paragraphs end in alif. The mean paragraph rate among all words was 18.1%.
 
 - **Observed.** [Does the Báb give instructions involving the first letter of a group of ten?](partial-inventory/README.md) The inventory and manuscript identify an instruction in BB00421. The normalized phrase راس كل عشرة occurs in BB00421 ¶1. The scan places part of the associated list in the margin. The intended input for a cross-author application remains unspecified.
@@ -185,6 +187,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 **When to revisit.** Identify textual or manuscript evidence for the dimensions, orientation, starting point and reading path before scoring another grid.
 
 - **No reliable support.** [Names and sums in 5 × 5, 9 × 9 and 19 × 19 Arabic grids](geometry/grids.json) No excess detected. 521 opening grids yielded no equal-line square. One Aqdas diagonal spells Bahá. No. All 18 adjusted p-values were 1.000 for diagonal equality, border divisibility and name hits.
+
+- **No reliable support.** [Do naturally ordered symbol streams contain complete permutation tables or Latin squares?](reordered-sets/README.md) No such tables in 572,432 streams. Tested all orders on three and four symbols and Latin squares from four to nineteen. Exact screening only. The compiled search passed synthetic controls.
 
 - **Observed.** [Where else do nineteen rows of nineteen words have two changing positions?](nineteen/README.md) Only BB00116 met the single-paragraph rule. Across breaks, the rule also found the Red prayer and the Long Healing Prayer.
 
@@ -219,6 +223,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Do the two copies of BH01570 have the same transition from qāf to wāw?](letter-streams/visits.md) Four whole rhyme sections and part of qāf differ. INBA 73 p. 60 goes directly from صاحب يوم الطلاق to ثم عليك يا رافع العلو. Majlis 210461 pp. 177–178 includes kāf, lām, mīm and nūn.
 
 - **Observed.** [Does the earlier divine attribute in BB00395 read قدرك before the later قدرتك?](paired-invocations/witnesses.md) Princeton and Collection 3 support both forms. The corresponding adjectives have masculine and feminine endings. The first reading in INBA remains less clear.
+
+- **Observed.** [Do parallel texts supply readings at printed ellipses?](parallel-gaps/README.md) Two short readings supported, one long miss and one unresolved. Images support جان and منك اقدمه. A repeated declaration is absent.
 
 ## Abjad totals, divisibility and periodicity
 
@@ -356,9 +362,15 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Does the sequence of seven stages return to Knowledge and Power outside the fourteen prayers?](paired-invocations/README.md) The only further match overlaps extensively with a development prayer. BB00261 shares 577 aligned words with BB00257 after excluding the entire selected paragraph in both. The two BH examples return to Persian prose. No independent confirmation. The search covered 637 further BB records and 11,661 BH records. Two examples within the cycle suggested the test.
 
+- **No reliable support.** [Can changes learned from other Qur’ánic verses restore an interior word?](quotation-windows/README.md) 7 of 72 changes correct against 63 source matches. Six spelling differences and one conjunction. The relevant change of verb is outside the mask. Corrected one-sided probability 1. Restricting group, source word and surah gives two wins and six losses.
+
+- **No reliable support.** [Do four source words predict how the following word changes?](quotation-windows/README.md) 4 of 97 changes correct against 58 source matches. All four changes are orthographic. Corrected one-sided probability 1. Two wins and ten losses after removing repeated groups, source words and surahs.
+
 - **Inconclusive.** [Changed words in Qur’ánic echoes](quotation-review.md) Four passages located. Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
 
 - **Inconclusive.** [Can a quotation resolve readings in three selected source comparisons?](text-families/witnesses.md) Evidence for the separate word حيث and two contrasting prayer prepositions. The fish gloss failed. A printed version has من الحد حيث but the earlier pronoun differs. INBA 86 and 92 preserve near-identical prayers.
+
+- **Inconclusive.** [Does the longest unique word in skipped verses occur between two quotations?](quotation-windows/README.md) One eligible test and no hit. Neither control matched either.
 
 - **Observed.** [Can original questions locate the Arabic Aqdas paragraphs linked by the editors?](aqdas-question-links/README.md) 20 of 65 eligible holdout questions ranked a linked paragraph first. Among 190 Arabic paragraphs, 40 of 65 also placed a linked paragraph in the top five. English supplied editorial reference labels only.
 
@@ -385,6 +397,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Does withholding related records erase the earlier address ending result?](text-families/README.md) 10 of 92 endings remain correct after removing one test row. BH03587 and BH10972 connect through BH00022 despite sharing no seven-word string directly.
 
 - **Observed.** [Which long passages occur in records with both catalogue prefixes?](text-families/README.md) 105 stretches across 62 pairs, with ten short differences flanked by matches. The longest exact match is a 145-word quotation in the Book of Wonder. Cross-prefix matches span 24 BB and 30 BH records.
+
+- **Observed.** [Can two three-word boundaries restore a missing phrase of unknown width?](parallel-gaps/README.md) 2,585 exact hits across 87,652 artificial gaps. There were 5,350 proposals from other record groups. Every success has a literal parallel.
 
 ## Initials and personal identifications
 
@@ -453,6 +467,12 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 ## Dots, roots, doubled letters and changes of alphabet
 
 **When to revisit.** Recover the source inputs, executable analysis and complete search space for the reported runs. Compare fully specified rules against matched original-language controls.
+
+- **No reliable support.** [Are words of entirely dotted and entirely undotted letters unusually likely to alternate?](dotted-verse/README.md) Maxima of 21 letters in each corpus. One sequence lists letter names. The other depends on final yā. At least 51 of 99 shuffled maxima equal or exceed each observed value. The spelling convention affects both maxima.
+
+- **No reliable support.** [Does alternation of dotted and undotted letters yield extended new language?](dotted-verse/README.md) All six 36-letter continuous BH maxima are the same invocation. Nine repeats of ای رب account for this result. Minimum adjusted fraction .08. Both shuffles break the repeated invocation.
+
+- **No reliable support.** [Are extended palindromes exceptional at word boundaries?](dotted-verse/README.md) Maxima of eleven letters in BB and nine in BH. The BB phrase repeats a noun with a prefix. At least 71 of 99 controls reach the observed maximum. Reversals require two words and four distinct letters.
 
 - **Reported only.** [Do letter dots, alternate alphabets or date-like sums reveal a pattern?](handoff-review.md) No corrected positives reported. The handoff reports 0/48 modular comparisons and 0/35 distinct-phrase comparisons clearing its screen.
 
