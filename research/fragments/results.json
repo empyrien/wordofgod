@@ -1,0 +1,157 @@
+{
+  "ar": {
+    "by_prefix": {
+      "BB": 81,
+      "BH": 177
+    },
+    "choice": {
+      "examples": {
+        "fixed": {
+          "pin": "BH00021",
+          "positions": [
+            3,
+            26,
+            39,
+            63,
+            88
+          ],
+          "sum": 5.03868,
+          "words": "هذا بما عندهم التي فيها"
+        },
+        "flexible": {
+          "pin": "BB00272",
+          "positions": [
+            6,
+            32,
+            42,
+            61,
+            80
+          ],
+          "sum": 24.0,
+          "words": "الملك والملكوت ولك القوة والامتناع"
+        },
+        "shuffled": {
+          "pin": "BB00272",
+          "positions": [
+            8,
+            32,
+            42,
+            68,
+            86
+          ],
+          "sum": 24.0,
+          "words": "الملك والملكوت ولك القوة والارتفاع"
+        }
+      },
+      "losses": 115,
+      "mean": {
+        "fixed": -2.5921748691860467,
+        "flexible": 3.8291739273255816,
+        "shuffled": 3.9322475184108527
+      },
+      "ties": 61,
+      "wins": 82
+    },
+    "original": {
+      "at_least_observed": 5648,
+      "mean": -2.4977153705426356,
+      "p": 0.5649,
+      "shifted_mean": -2.4904631773786208
+    },
+    "planted": {
+      "at_least_observed": 0,
+      "exact_key": true,
+      "key": [
+        12,
+        16,
+        8,
+        8,
+        0
+      ],
+      "mean": 2.47005688624031,
+      "p": 0.0001,
+      "recovered": 1290,
+      "shifted_mean": -2.422573047392901,
+      "total": 1290
+    },
+    "validation": 258
+  },
+  "fa": {
+    "by_prefix": {
+      "BB": 3,
+      "BH": 89
+    },
+    "choice": {
+      "examples": {
+        "fixed": {
+          "pin": "BH00931",
+          "positions": [
+            16,
+            26,
+            57,
+            73,
+            85
+          ],
+          "sum": 4.174376,
+          "words": "و لائح زمن ابصار از"
+        },
+        "flexible": {
+          "pin": "BH00278",
+          "positions": [
+            11,
+            27,
+            41,
+            68,
+            91
+          ],
+          "sum": 20.719117,
+          "words": "الذكر الذي به في الارض"
+        },
+        "shuffled": {
+          "pin": "BH00278",
+          "positions": [
+            8,
+            36,
+            48,
+            64,
+            81
+          ],
+          "sum": 20.719117,
+          "words": "الذكر الذي به في الارض"
+        }
+      },
+      "losses": 44,
+      "mean": {
+        "fixed": -1.869835347826087,
+        "flexible": 3.5253556413043476,
+        "shuffled": 3.653424543478261
+      },
+      "ties": 24,
+      "wins": 24
+    },
+    "original": {
+      "at_least_observed": 4685,
+      "mean": -2.0322256070652176,
+      "p": 0.4686,
+      "shifted_mean": -2.036798925463387
+    },
+    "planted": {
+      "at_least_observed": 0,
+      "exact_key": true,
+      "key": [
+        3,
+        1,
+        6,
+        6,
+        9
+      ],
+      "mean": 1.6774448027173914,
+      "p": 0.0001,
+      "recovered": 460,
+      "shifted_mean": -2.012481627837529,
+      "total": 460
+    },
+    "validation": 92
+  },
+  "rules": 1125199
+}
