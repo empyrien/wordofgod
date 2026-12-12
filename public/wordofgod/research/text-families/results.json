@@ -1,0 +1,160 @@
+{
+  "cross": {
+    "bb": 24,
+    "bh": 30,
+    "gaps": 10,
+    "longest": 145,
+    "maximal": 105,
+    "pairs": 62
+  },
+  "index": {
+    "distinct": 5635649,
+    "pairs_contact": 323098,
+    "too_frequent": 780
+  },
+  "records": 12312,
+  "tests": {
+    "main": {
+      "address": {
+        "common": 1,
+        "removed": [
+          [
+            "BH03587",
+            "BH00022",
+            "trained"
+          ]
+        ],
+        "retained": {
+          "groups": 5,
+          "hits": 10,
+          "mean": 2.044905956112853,
+          "n": 92,
+          "p": 4.215681891789344e-06,
+          "probability": "42983894024340887/10196190112934826000000"
+        },
+        "test_groups": 93,
+        "training_groups": 190,
+        "unrestricted": {
+          "groups": 5,
+          "hits": 11,
+          "mean": 2.2484632683658172,
+          "n": 93,
+          "p": 1.0613498527769502e-06,
+          "probability": "1472779125033911/1387647175133142000000"
+        }
+      },
+      "summary": {
+        "counts": {
+          "BB": 34,
+          "BH": 243,
+          "both": 6
+        },
+        "cross_groups": 2,
+        "links": 283,
+        "max_size": 27,
+        "sets": 12034,
+        "singleton": 11861,
+        "size_hist": {
+          "1": 11861,
+          "2": 139,
+          "3": 18,
+          "4": 7,
+          "5": 3,
+          "7": 1,
+          "8": 1,
+          "9": 2,
+          "16": 1,
+          "27": 1
+        }
+      }
+    },
+    "strict": {
+      "address": {
+        "common": 0,
+        "removed": [],
+        "retained": {
+          "groups": 5,
+          "hits": 11,
+          "mean": 2.2484632683658172,
+          "n": 93,
+          "p": 1.0613498527769502e-06,
+          "probability": "1472779125033911/1387647175133142000000"
+        },
+        "test_groups": 93,
+        "training_groups": 190,
+        "unrestricted": {
+          "groups": 5,
+          "hits": 11,
+          "mean": 2.2484632683658172,
+          "n": 93,
+          "p": 1.0613498527769502e-06,
+          "probability": "1472779125033911/1387647175133142000000"
+        }
+      },
+      "summary": {
+        "counts": {
+          "BB": 2,
+          "BH": 178,
+          "both": 3
+        },
+        "cross_groups": 3,
+        "links": 183,
+        "max_size": 9,
+        "sets": 12130,
+        "singleton": 12010,
+        "size_hist": {
+          "1": 12010,
+          "2": 91,
+          "3": 15,
+          "4": 7,
+          "5": 2,
+          "6": 1,
+          "7": 2,
+          "8": 1,
+          "9": 1
+        }
+      }
+    },
+    "symmetric": {
+      "address": {
+        "common": 0,
+        "removed": [],
+        "retained": {
+          "groups": 5,
+          "hits": 11,
+          "mean": 2.2484632683658172,
+          "n": 93,
+          "p": 1.0613498527769502e-06,
+          "probability": "1472779125033911/1387647175133142000000"
+        },
+        "test_groups": 93,
+        "training_groups": 190,
+        "unrestricted": {
+          "groups": 5,
+          "hits": 11,
+          "mean": 2.2484632683658172,
+          "n": 93,
+          "p": 1.0613498527769502e-06,
+          "probability": "1472779125033911/1387647175133142000000"
+        }
+      },
+      "summary": {
+        "counts": {
+          "BB": 5,
+          "BH": 52,
+          "both": 1
+        },
+        "cross_groups": 1,
+        "links": 58,
+        "max_size": 2,
+        "sets": 12254,
+        "singleton": 12196,
+        "size_hist": {
+          "1": 12196,
+          "2": 58
+        }
+      }
+    }
+  },
+  "words": 6155977
+}

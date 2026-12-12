@@ -1139,3 +1139,47 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **The only further match overlaps extensively with a development prayer.** BB00261 shares 577 aligned words with BB00257 after excluding the entire selected paragraph in both. The two BH examples return to Persian prose.
 - **Statistical significance** · No independent confirmation. The search covered 637 further BB records and 11,661 BH records. Two examples within the cycle suggested the test.
 - **Previously known?** The two lists were familiar separately. The proposed combination remains confined to related sources. Two inventory numbers do not establish independence.
+
+## Related texts and the order of the Qayyúmu’l-Asmá’
+
+### [How often do inventory records share enough consecutive wording to compromise a test split?](text-families/README.md)
+
+- **283 links among 12,312 records under the main rule.** At least fifteen uncommon seven-word strings must cover 30% of the smaller set. The other two rules give 183 and 58 links.
+- **Statistical significance** · A descriptive screen with known controls. All three positive controls linked. One anthology can connect otherwise distinct works.
+- **Previously known?** Parallel texts and collections are familiar. The project supplies group labels and direct edges for future split checks.
+
+### [Does withholding related records erase the earlier address ending result?](text-families/README.md)
+
+- **10 of 92 endings remain correct after removing one test row.** BH03587 and BH10972 connect through BH00022 despite sharing no seven-word string directly.
+- **Statistical significance** · Conditional upper tail .00000422 with 2.045 expected. The original test had 11 of 93 correct. The two stricter thresholds remove no rows.
+- **Previously known?** Recheck of a previously measured rhyme effect. The same data were reused. This gives no independent evidence about new words.
+
+### [Which long passages occur in records with both catalogue prefixes?](text-families/README.md)
+
+- **105 stretches across 62 pairs, with ten short differences flanked by matches.** The longest exact match is a 145-word quotation in the Book of Wonder. Cross-prefix matches span 24 BB and 30 BH records.
+- **Statistical significance** · No inferential test. The 21-word minimum, coordinate pairs and all qualifying gaps are retained. Quotations and prayers contribute.
+- **Previously known?** The quoted passages are already accessible. The comparison identifies variants to check against source images.
+
+### [Can a quotation resolve readings in three selected source comparisons?](text-families/witnesses.md)
+
+- **Evidence for the separate word حيث and two contrasting prayer prepositions.** The fish gloss failed. A printed version has من الحد حيث but the earlier pronoun differs. INBA 86 and 92 preserve near-identical prayers.
+- **Statistical significance** · Selected comparisons with mixed outcomes. Readings were predicted before the images, after both digital versions were seen. Uncertain handwriting remains unscored.
+- **Previously known?** Existing editions supply these readings. The records BB00577 and BH08307 should be grouped. Their catalogue differences alone do not settle authorship.
+
+### [Does the apparent jump from chapter 4 to 18 reverse at the expected location?](text-families/order.md)
+
+- **The standard file repeats image 34 at 14 and supplies the missing passage at 239.** Matching the original and rescan recovered the text from the additional leaves. The prediction of absence from the first file also failed.
+- **Statistical significance** · Direct documentary comparison. Four of six proposed repetitions at offset twenty held. All three predicted exceptions differed.
+- **Previously known?** The Afnan Library already supplies both scans and the typescript. The project relates all 232 logical pages to scan images and inventory anchors.
+
+### [Does Qur’ánic sequence place the long address only at the end of chapter 53?](text-families/endings.md)
+
+- **Princeton and Bayanic both give it in chapters 50 and 53.** INBA 3 gives it in 53. In BB00002 the two passages differ by one letter in 465 after normalization and removal of spaces.
+- **Statistical significance** · The prediction required both placements. Both photographed witnesses contradict the exclusion of chapter 50. Their ancestry is unresolved.
+- **Previously known?** Both digital readings predate the test. No priority or intentional doubling can be inferred from this comparison.
+
+### [Does a closing paraphrase anticipate the next chapter five more times?](text-families/endings.md)
+
+- **Zero of five word pairs came one chapter early.** The ordinary order fits four clear readings and one with cramped lettering. The paraphrase at 53 also ends 54 in two copies.
+- **Statistical significance** · A fixed four-line comparison with the unshifted order. A second reader checked the manuscript boundaries without the target list. The earlier appearance is a repetition.
+- **Previously known?** The words are known from other versions. This test concerned the location of existing language.

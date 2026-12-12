@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/text-families/order/">
+<meta name="description" content="Find the corresponding pages in two scans of the Qayyúmu’l-Asmá’ and the inventory.">
+<title>Reading the two scans of INBA 3 in order · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Reading the two scans of INBA 3 in order</h1>
+<p><a href="../folios.csv">Page concordance for the entire work</a> · <a href="https://afnanlibrary.org/qayyum-al-asma/">Afnan Library originals</a> · <a href="../endings/">What the restored order let us compare</a></p>
+<p>A search for a word in the Báb’s <em>Qayyúmu’l-Asmá’</em> ran into a jump from chapter 4 to chapter 18 and back to 5. The missing passage is in the original download, after the colophon. The matching page in the rescan is in its expected place.</p>
+<h2>Guide for readers</h2>
+<p>All image numbers count from one, including preliminary leaves. For each page numbered 3–234 the table gives a preferred image in each PDF, an alternate if present, and the first and last <strong>matched</strong> word and paragraph positions within BB00002. A match can start inside a word. A page boundary may split a paragraph. Positions locate passages and should not be used as verbatim transcriptions.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Logical page</th>
+<th>Standard PDF</th>
+<th>Rescan PDF</th>
+<th>Check</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4 and 6</td>
+<td>8 and 10, also 244 and 245</td>
+<td>5 and 7</td>
+<td>The final copies help where contrast is poor</td>
+</tr>
+<tr>
+<td>10</td>
+<td><a href="https://afnanlibrary.org/d/inba_v003/?page=239">239</a></td>
+<td><a href="https://afnanlibrary.org/d/inba_v003-rescan-compressed/?page=11">11</a></td>
+<td>Image 14 of the standard file repeats 34</td>
+</tr>
+<tr>
+<td>14, 16, 18</td>
+<td>241, 242, 243</td>
+<td>15, 17, 19</td>
+<td>Standard images 18, 20, 22 repeat 38, 40, 42</td>
+</tr>
+<tr>
+<td>30 and 31</td>
+<td>34 and 35</td>
+<td>32 and 31</td>
+<td>Rescan puts 31 before 30</td>
+</tr>
+<tr>
+<td>32</td>
+<td>36, also 240</td>
+<td>33</td>
+<td>Both standard images begin بأمرنا فاتبعوا</td>
+</tr>
+<tr>
+<td>56–61</td>
+<td>62–67</td>
+<td>57–62</td>
+<td>A pair of pages comes early in the standard scan</td>
+</tr>
+<tr>
+<td>62–63</td>
+<td>60–61</td>
+<td>63–64</td>
+<td>Read these after standard image 67</td>
+</tr>
+<tr>
+<td>All others</td>
+<td>Add four</td>
+<td>Add one</td>
+<td>Use the numbers on the pages to distinguish the two files</td>
+</tr>
+</tbody></table></div>
+<p>The standard file&#39;s pages numbered 235–241 supply the text of 10, 32, 14, 16, 18, 4 and 6 respectively. The number at the top of a photographed page does not by itself identify the passage. There is no evidence here of missing chapters in the work itself.</p>
+<h2>Which predictions failed?</h2>
+<p>The <a href="../page-plan/">first prediction</a> posited an exchange with a page near image 35. Images 33 and 35 framed the predicted passage exactly, but 34 was a second copy of the same material as 14. The <a href="../scan-plan/">next check</a> predicted the passage absent from the standard file. Matching it to 239 disproved that as well. The passage there begins with أخذنا على الحق شديدا, includes the fourth and fifth chapters, and ends near the start of ¶77 as expected.</p>
+<p>The <a href="../repair-plan/">six proposed +20 pairs</a> gave four matches. Images 8 and 10 have extra copies at the end, but they do not duplicate 28 and 30. The three predicted exceptions differed. Among all 219 forward offsets of 20 only the four listed above met the second-pass image rule. The photographed words in the paired areas confirm the matches. Evidence that someone supplied additional copies at the end precludes a claim of priority for noticing the underlying problem.</p>
+<h2>Verification and reproduction</h2>
+<ul>
+<li><a href="../scans.py">First pass</a> and <a href="../scans.csv">image pairs</a>. Render at 1,580 pixels on the long side with Poppler 26.11. Use up to 850 SIFT features, a nearest-neighbor distance ratio below .77 and a common similarity transformation with five-pixel tolerance. Require ten distinct points spanning at least 32% of the smaller relative height coverage and horizontal extent at least 13% of image height in each. Search nearby pages, one distant control per page and then the entire opposite set for unassigned images. There were 223 accepted pairings among 14,934 comparisons. None of the 239 distant controls matched. Image 14 matched 34 and no other standard body page among 237 alternatives.</li>
+<li><a href="../repair.py">Second pass</a> and <a href="../repair.csv">rechecks</a>. Increase the target to 2,200 features. Nine more standard images passed directly. Four could be linked via verified duplicates. Images 8, 10 and 238 still failed the span requirement with 65, 87 and 271 matching points respectively. They were checked visually, including the distinctive triangular end of the text at 238. The table labels these three primary pages as reviewed. Front matter is excluded.</li>
+<li><a href="../folios.py">Alignment</a>. Use the separate typed file and the pinned BB00002. After normalization and removal of spaces, look for exact sequences of 23 letters unique in both texts. Take the longest subsequence in which those starting positions keep increasing in both. All 232 pages had anchors, 306,103 in order out of 306,667. At 35 letters all pages still had anchors and 227 first-paragraph locations stayed the same. These overlap extensively. They measure coverage, with no associated significance test. The text and image comparisons serve different purposes. We did not transcribe every line of the images.</li>
+</ul>
+<p>Download the <a href="https://www.datocms-assets.com/74307/1659043985-inba_v003.pdf">standard PDF</a>, <a href="https://www.datocms-assets.com/74307/1729679603-inba_v003-rescan-compressed.pdf">rescan</a> and <a href="https://www.datocms-assets.com/74307/1662988390-inba-typed-bwc-003.doc">typed file</a> as vol3.pdf, rescan3.pdf and type3.doc. In this directory with NumPy 1.26.4 and opencv-python-headless 4.10.0.84 run the following. The text conversion used the macOS textutil command. Other conversions should preserve the ص page markers. Set COLLECTION to the pinned PI_browser/data/collection directory.</p>
+<pre><code class="language-sh">mkdir -p frames
+pdftoppm -scale-to 1580 -gray -f 7 -l 245 vol3.pdf frames/a
+pdftoppm -scale-to 1580 -gray -f 1 -l 235 rescan3.pdf frames/b
+textutil -convert txt -stdout type3.doc &gt; type3.txt
+python3 scans.py frames
+python3 repair.py frames
+python3 folios.py &quot;$COLLECTION&quot; type3.txt
+python3 readings.py &quot;$COLLECTION&quot; type3.txt
+</code></pre>
+<p><a href="../sources.csv">Source checksums</a> identify the files checked. No manuscript images are bundled. The second scan and typescript document the same textual source and do not constitute two independent copies.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

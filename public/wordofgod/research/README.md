@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+[Repeated passages at chapter 53](text-families/endings.md) · [A page concordance](text-families/order.md) · [Related records](text-families/README.md)
+
 [The stages of creation inside a litany](paired-invocations/README.md) · [Measure and power in the manuscripts](paired-invocations/witnesses.md)
 
 [The six headings in the third prayer](letter-streams/six.md) · [Three alphabetic visitations](letter-streams/visits.md) · [The letter searches](letter-streams/README.md)

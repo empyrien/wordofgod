@@ -2486,5 +2486,97 @@
         "attribution": "The proposed combination remains confined to related sources. Two inventory numbers do not establish independence."
       }
     ]
+  },
+  {
+    "title": "Related texts and the order of the Qayyúmu’l-Asmá’",
+    "rows": [
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/text-families/README/",
+        "test": "How often do inventory records share enough consecutive wording to compromise a test split?",
+        "outcome": "283 links among 12,312 records under the main rule",
+        "observation": "At least fifteen uncommon seven-word strings must cover 30% of the smaller set. The other two rules give 183 and 58 links.",
+        "significance": "A descriptive screen with known controls",
+        "statistic": "All three positive controls linked. One anthology can connect otherwise distinct works.",
+        "prior": "Parallel texts and collections are familiar",
+        "attribution": "The project supplies group labels and direct edges for future split checks."
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/text-families/README/",
+        "test": "Does withholding related records erase the earlier address ending result?",
+        "outcome": "10 of 92 endings remain correct after removing one test row",
+        "observation": "BH03587 and BH10972 connect through BH00022 despite sharing no seven-word string directly.",
+        "significance": "Conditional upper tail .00000422 with 2.045 expected",
+        "statistic": "The original test had 11 of 93 correct. The two stricter thresholds remove no rows.",
+        "prior": "Recheck of a previously measured rhyme effect",
+        "attribution": "The same data were reused. This gives no independent evidence about new words."
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/text-families/README/",
+        "test": "Which long passages occur in records with both catalogue prefixes?",
+        "outcome": "105 stretches across 62 pairs, with ten short differences flanked by matches",
+        "observation": "The longest exact match is a 145-word quotation in the Book of Wonder. Cross-prefix matches span 24 BB and 30 BH records.",
+        "significance": "No inferential test",
+        "statistic": "The 21-word minimum, coordinate pairs and all qualifying gaps are retained. Quotations and prayers contribute.",
+        "prior": "The quoted passages are already accessible",
+        "attribution": "The comparison identifies variants to check against source images."
+      },
+      {
+        "method": "text-links",
+        "assessment": "inconclusive",
+        "evidence": "research/text-families/witnesses/",
+        "test": "Can a quotation resolve readings in three selected source comparisons?",
+        "outcome": "Evidence for the separate word حيث and two contrasting prayer prepositions",
+        "observation": "The fish gloss failed. A printed version has من الحد حيث but the earlier pronoun differs. INBA 86 and 92 preserve near-identical prayers.",
+        "significance": "Selected comparisons with mixed outcomes",
+        "statistic": "Readings were predicted before the images, after both digital versions were seen. Uncertain handwriting remains unscored.",
+        "prior": "Existing editions supply these readings",
+        "attribution": "The records BB00577 and BH08307 should be grouped. Their catalogue differences alone do not settle authorship."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "fixed-miss",
+        "evidence": "research/text-families/order/",
+        "test": "Does the apparent jump from chapter 4 to 18 reverse at the expected location?",
+        "outcome": "The standard file repeats image 34 at 14 and supplies the missing passage at 239",
+        "observation": "Matching the original and rescan recovered the text from the additional leaves. The prediction of absence from the first file also failed.",
+        "significance": "Direct documentary comparison",
+        "statistic": "Four of six proposed repetitions at offset twenty held. All three predicted exceptions differed.",
+        "prior": "The Afnan Library already supplies both scans and the typescript",
+        "attribution": "The project relates all 232 logical pages to scan images and inventory anchors.",
+        "scope": "The reciprocal exchange forecast and the later prediction of complete absence from the standard PDF."
+      },
+      {
+        "method": "text-links",
+        "assessment": "fixed-miss",
+        "evidence": "research/text-families/endings/",
+        "test": "Does Qur’ánic sequence place the long address only at the end of chapter 53?",
+        "outcome": "Princeton and Bayanic both give it in chapters 50 and 53",
+        "observation": "INBA 3 gives it in 53. In BB00002 the two passages differ by one letter in 465 after normalization and removal of spaces.",
+        "significance": "The prediction required both placements",
+        "statistic": "Both photographed witnesses contradict the exclusion of chapter 50. Their ancestry is unresolved.",
+        "prior": "Both digital readings predate the test",
+        "attribution": "No priority or intentional doubling can be inferred from this comparison.",
+        "scope": "Exclusive placement in chapter 53 in the tested witnesses."
+      },
+      {
+        "method": "text-links",
+        "assessment": "fixed-miss",
+        "evidence": "research/text-families/endings/",
+        "test": "Does a closing paraphrase anticipate the next chapter five more times?",
+        "outcome": "Zero of five word pairs came one chapter early",
+        "observation": "The ordinary order fits four clear readings and one with cramped lettering. The paraphrase at 53 also ends 54 in two copies.",
+        "significance": "A fixed four-line comparison with the unshifted order",
+        "statistic": "A second reader checked the manuscript boundaries without the target list. The earlier appearance is a repetition.",
+        "prior": "The words are known from other versions",
+        "attribution": "This test concerned the location of existing language.",
+        "scope": "A uniform one-chapter advance for five closing pairs in Princeton 41."
+      }
+    ]
   }
 ]

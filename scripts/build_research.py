@@ -20,6 +20,10 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "text-families/README.md": "A map of related inventory texts and a sensitivity check for the earlier rhyme study.",
+    "text-families/order.md": "Find the corresponding pages in two scans of the Qayyúmu’l-Asmá’ and the inventory.",
+    "text-families/endings.md": "A comparison of long and short passages copied twice around chapter 53 in two Arabic manuscripts.",
+    "text-families/witnesses.md": "Compare the Gulf passage, a letter and a shared prayer in sources catalogued under both authors.",
     "paired-invocations/README.md": "At the word Will, two prayers of the Báb take up a second order before returning to Knowledge and Power. Check the manuscripts and independent controls.",
     "paired-invocations/witnesses.md": "Locate the different words for measure and power in the Princeton, INBA and Collection 3 copies of the Báb’s prayers.",
     "letter-streams/six.md": "Compare the six headings of the Báb’s prayers with nineteen paired initials inside the third prayer and check the Princeton copy.",
@@ -69,6 +73,15 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+text-families/README.md text-families/components.csv text-families/cross.csv
+text-families/ending-plan.md text-families/endings.md text-families/families.py
+text-families/folios.csv text-families/folios.py text-families/gaps.csv
+text-families/links.csv text-families/order.md text-families/page-plan.md
+text-families/plan.md text-families/readings.json text-families/readings.py
+text-families/repair-plan.md text-families/repair.csv text-families/repair.py
+text-families/results.json text-families/scan-plan.md text-families/scans.csv
+text-families/scans.py text-families/shift-plan.md text-families/sources.csv
+text-families/witness-plan.md text-families/witnesses.md
 paired-invocations/README.md paired-invocations/check.json paired-invocations/check.py
 paired-invocations/forecasts.json paired-invocations/joint-plan.md paired-invocations/joint.json
 paired-invocations/joint.py paired-invocations/litany.json paired-invocations/litany.py
@@ -214,6 +227,16 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "text-families/sources.csv": ("Checksums for source files and witness images", "text-families/order.md"),
+    "text-families/scans.csv": ("First comparison of two INBA 3 scans", "text-families/order.md"),
+    "text-families/repair.csv": ("Review of candidate repetitions and unmatched pages", "text-families/order.md"),
+    "text-families/folios.csv": ("Concordance of 232 pages with manuscript images and paragraph locations", "text-families/order.md"),
+    "text-families/readings.json": ("Arabic variants and the two long addresses", "text-families/README.md"),
+    "text-families/gaps.csv": ("Ten sites between shared stretches", "text-families/README.md"),
+    "text-families/cross.csv": ("Shared passages of 21 words or more", "text-families/README.md"),
+    "text-families/components.csv": ("Comparison groups under three thresholds", "text-families/README.md"),
+    "text-families/links.csv": ("Direct links between records", "text-families/README.md"),
+    "text-families/results.json": ("Group sizes and sensitivity of the address test", "text-families/README.md"),
     "paired-invocations/forecasts.json": ("Continuations recorded after the first seven attributes in 47 texts", "paired-invocations/tail-plan.md"),
     "paired-invocations/litany.json": ("Four devotional orders, all extended matches and shuffled list comparisons", "paired-invocations/README.md"),
     "paired-invocations/splice.json": ("Exact forecasts in the fourteen prayers and their comparison to calendar order", "paired-invocations/README.md"),

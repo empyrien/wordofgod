@@ -1,6 +1,6 @@
 # Which methods have been tested?
 
-The register covers 182 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 189 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,11 +8,11 @@ The register covers 182 distinct questions or screening decisions in 14 method f
 | Recovering words and word order from abjad values | 3 | 12 | 3 | 0 | 0 | 10 |
 | Letter skips, paragraph endings and repeating keys | 4 | 13 | 0 | 0 | 0 | 11 |
 | Square grids imposed on prose | 0 | 1 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 2 | 0 | 3 | 2 | 0 | 6 |
+| Manuscript diagrams, marks and spacing | 3 | 0 | 3 | 2 | 0 | 6 |
 | Abjad totals, divisibility and periodicity | 1 | 7 | 1 | 2 | 0 | 6 |
 | Name forms, letter changes and order | 2 | 6 | 4 | 3 | 0 | 11 |
 | Calendar order and groups of nineteen | 0 | 3 | 1 | 0 | 0 | 1 |
-| Quotation, vocabulary and passage retrieval | 4 | 6 | 1 | 0 | 0 | 10 |
+| Quotation, vocabulary and passage retrieval | 6 | 6 | 2 | 0 | 0 | 13 |
 | Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 2 |
 | Author-stated numbers, names and units | 0 | 0 | 2 | 1 | 0 | 7 |
 | Abjad tables as model weights | 0 | 1 | 0 | 0 | 0 | 2 |
@@ -196,6 +196,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Does the decree appear between measure and permission in both copies of the Káẓim prayer?](paired-invocations/witnesses.md) One of the two copies includes it. BB00451 paragraph 2 and two photographed copies
 
+- **Exact prediction missed.** [Does the apparent jump from chapter 4 to 18 reverse at the expected location?](text-families/order.md) The standard file repeats image 34 at 14 and supplies the missing passage at 239. The reciprocal exchange forecast and the later prediction of complete absence from the standard PDF.
+
 - **Inconclusive.** [The fifth ring of the Báb’s circle](geometry/circle/README.md) Partial reading. Three alifs and four lāms fall in the expected places in the 19-letter invocation. Some dots are faint.
 
 - **Inconclusive.** [The square inside the circle](geometry/circle/README.md) Partly verified. A 7 × 7 grid is visible. Of five sampled cells, two clearly show the 1114 motif, two are partly obscured and one is unreadable.
@@ -338,6 +340,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Does the new ولله series in BB00296 continue in the calendar order?](paired-invocations/README.md) None of fifteen later positions matched. BB00296 from paragraph 32 through the end, after بهاء جلال جمال العظمة
 
+- **Exact prediction missed.** [Does Qur’ánic sequence place the long address only at the end of chapter 53?](text-families/endings.md) Princeton and Bayanic both give it in chapters 50 and 53. Exclusive placement in chapter 53 in the tested witnesses.
+
+- **Exact prediction missed.** [Does a closing paraphrase anticipate the next chapter five more times?](text-families/endings.md) Zero of five word pairs came one chapter early. A uniform one-chapter advance for five closing pairs in Princeton 41.
+
 - **No reliable support.** [Can Persian exposition identify the same-numbered neighboring Arabic Bayán gate?](bayan-gate-retrieval/README.md) 4 of 9 reserved gates retrieved from three candidates each. The exact-word rule retrieved 8 of 15 development gates. In the reserved ninth unity some matching chapter numbers concern different subjects. Exact local permutation p = .333. 72 of 216 relabelings retrieved at least four reserved gates. Masking exact four-word runs did not affect that outcome.
 
 - **No reliable support.** [Can a local object pick out the associated predicate in the praise sequence BB00445?](semantics/README.md) Neither the actual nor displaced subjects recovered a word. Two forecasters each saw 14 real subjects and 14 displaced ones with the same letter and suffix constraints. One sequence with a shared grammatical form. 0/28 versus 0/28. Omitting the uncertain label leaves 0/27 in both arms.
@@ -351,6 +357,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **No reliable support.** [Does the sequence of seven stages return to Knowledge and Power outside the fourteen prayers?](paired-invocations/README.md) The only further match overlaps extensively with a development prayer. BB00261 shares 577 aligned words with BB00257 after excluding the entire selected paragraph in both. The two BH examples return to Persian prose. No independent confirmation. The search covered 637 further BB records and 11,661 BH records. Two examples within the cycle suggested the test.
 
 - **Inconclusive.** [Changed words in Qur’ánic echoes](quotation-review.md) Four passages located. Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
+
+- **Inconclusive.** [Can a quotation resolve readings in three selected source comparisons?](text-families/witnesses.md) Evidence for the separate word حيث and two contrasting prayer prepositions. The fish gloss failed. A printed version has من الحد حيث but the earlier pronoun differs. INBA 86 and 92 preserve near-identical prayers.
 
 - **Observed.** [Can original questions locate the Arabic Aqdas paragraphs linked by the editors?](aqdas-question-links/README.md) 20 of 65 eligible holdout questions ranked a linked paragraph first. Among 190 Arabic paragraphs, 40 of 65 also placed a linked paragraph in the top five. English supplied editorial reference labels only.
 
@@ -371,6 +379,12 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Do other original paragraphs repeat the Báb’s four instructions about tens?](groups-of-ten/README.md) Two Báb paragraphs matched the specified Arabic wording. BB00421 ¶1 has all four cues. BB00175 ¶15 has a related expression about the head of each ten. No BH paragraph matched any cue.
 
 - **Observed.** [Can a partial list predict the omitted term and its position?](order/stages.md) Both predictions of Will and the additional prediction of قدر matched. BH00634 ¶¶2 and 11 have بمشیّة at positions 20 and 33. Paragraph 11 has قدر at 37. The conjunctions matched too.
+
+- **Observed.** [How often do inventory records share enough consecutive wording to compromise a test split?](text-families/README.md) 283 links among 12,312 records under the main rule. At least fifteen uncommon seven-word strings must cover 30% of the smaller set. The other two rules give 183 and 58 links.
+
+- **Observed.** [Does withholding related records erase the earlier address ending result?](text-families/README.md) 10 of 92 endings remain correct after removing one test row. BH03587 and BH10972 connect through BH00022 despite sharing no seven-word string directly.
+
+- **Observed.** [Which long passages occur in records with both catalogue prefixes?](text-families/README.md) 105 stretches across 62 pairs, with ten short differences flanked by matches. The longest exact match is a 145-word quotation in the Book of Wonder. Cross-prefix matches span 24 BB and 30 BH records.
 
 ## Initials and personal identifications
 

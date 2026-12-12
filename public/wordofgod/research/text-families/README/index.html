@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/text-families/README/">
+<meta name="description" content="A map of related inventory texts and a sensitivity check for the earlier rhyme study.">
+<title>When a second passage is a second copy · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>When a second passage is a second copy</h1>
+<p><a href="../endings/">Two doublings at the same chapter ending</a> · <a href="../order/">Page concordance for the Qayyúmu’l-Asmá’</a> · <a href="../witnesses/">Three readings checked in other copies</a></p>
+<p>The first question was whether a prediction could look successful because the test text had already appeared under a different identifier. Finding related passages led to a separate textual question. In two manuscripts of the Báb’s <em>Qayyúmu’l-Asmá’</em>, a long address appears in chapters 50 and 53 and a shorter passage in 53 and 54. The copy reproduced in INBA 3 gives each once. Treat these passages as related in any future test. The evidence does not establish a cipher or settle which wording came first.</p>
+<h2>Finding related records</h2>
+<p>The <a href="../plan/">plan</a> specified whole-library comparisons in the <a href="../../partial-inventory/snapshot.json">pinned inventory</a>. The <a href="../families.py">index</a> assigns an exact integer rank to each string of seven consecutive normalized words. It never counts a window crossing from one record to another. A paragraph break inside a record does not interrupt a match. The 12,312 records contain 6,155,977 words and 5,635,649 distinct seven-word strings. We excluded 780 strings appearing in more than 24 records from the shared count only.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>At least 15 shared strings plus this fraction</th>
+<th>Links</th>
+<th>Groups including singletons</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>30% of the smaller set</td>
+<td>283</td>
+<td>12,034</td>
+</tr>
+<tr>
+<td>60% of the smaller set</td>
+<td>183</td>
+<td>12,130</td>
+</tr>
+<tr>
+<td>30% of the larger set</td>
+<td>58</td>
+<td>12,254</td>
+</tr>
+</tbody></table></div>
+<p>The primary rule finds 34 BB pairs, 243 BH pairs and six cross-prefix pairs. The largest group has 27 members. The known pairs BB00257 with BB00261 and BB00233 with BB00667 were linked. Use <a href="../components.csv">group identifiers</a> to withhold related texts together. Follow the <a href="../links.csv">direct links</a> when investigating why two records are grouped. An anthology can join unrelated extracts. Failure to link cannot prove independence.</p>
+<h3>Checking an earlier result</h3>
+<p>The <a href="../../parallel-composition/README/">address and rhyme study</a> used BH10972 in training and BH03587 in testing. Both link to BH00022. They share <strong>zero</strong> seven-word strings directly. Removing the test row nevertheless changes 11/93 correct suffixes to 10/92, with 2.045 expected and an exact upper tail of .00000422 under the original conditional comparison. The two stricter maps remove no rows. This <a href="../results.json">sensitivity analysis</a> concerns the rhyme result only. It does not independently replicate that study or recover a hidden sentence.</p>
+<h2>Where the two bodies of writing overlap</h2>
+<p>A second screen with no frequency exclusion found <a href="../cross.csv">105 maximal exact stretches</a> of at least 21 words across 62 BB–BH pairs, spanning 24 BB and 30 BH records. BH00004 alone contributes 21 stretches, BH00005 thirteen and BH00008 seven. The longest spans 145 words of BB00365 from paragraph 3, word 145, and the quotation in BH00004 from paragraph 128, word 11953. Positions count from one within the <strong>whole record</strong>. Large quoted passages and familiar prayers are expected to overlap.</p>
+<p>The <a href="../gaps.csv">ten sites</a> between two such stretches differ by at most eight words on either side. Row identifiers count data rows of cross.csv from one. <a href="../readings.json">Direct comparison</a> verifies the 21 words on each side of each gap. We <a href="../witness-plan/">selected three pairs</a> after reading the digital differences. Those checks are exploratory. No probability is attached to overlapping windows, the subject matter of a quotation or a match to a known variant.</p>
+<p>Run <code>python3 families.py &quot;$COLLECTION&quot;</code> using NumPy and the pinned PI_browser/data/collection folder. This rechecks the files and synthetic cases without rewriting the observations. See <a href="../order/">reproduction of the manuscript comparison</a> for the remaining commands.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>
