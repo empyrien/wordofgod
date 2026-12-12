@@ -1,0 +1,7 @@
+# Alphabetic rhyme without a repeated marker
+
+The three known visitations are positive controls. They have distinct rhyming words in a short span for several consecutive letters. A different text may follow this plan without using the same invocation. No target names or genres are needed for this search. Earlier methods have passed over this entire collection.
+
+For each of ب ت ث ج ح خ د ذ ر ز س ش ص mark the first of three different words of at least three letters ending in that character inside a 32-word window. At each eligible starting word look for the next eligible start for any later letter of this ordered set, at least 3 and at most 80 words later. Keep the longest chain of distinct letters, allowing skips, and print only the source ID, count, starting and ending positions and letters participating. Seek at least ten of the thirteen. In a new example predict the continuation will include at least 8 of ض ط ظ ع غ ف ق ك ل م ن و in order by the identical rule, starting 3 to 160 words after the final matched start. Report every case. Do not try new cutoffs on the same data as confirmation.
+
+For each new case, separately predict exact words in two late clusters. In the ق cluster look for يوم الطلاق in sequence. In و look for the ordered subsequence العلو السمو المحو الصحو. Count these within the 32-word window, with zero credit if that cluster is absent. These are difficult exploratory predictions based on the three visitations, with no claim that criteria on letters guarantee the words.
