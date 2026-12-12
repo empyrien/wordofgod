@@ -10,8 +10,9 @@ S=['مؤمنون موقنون محيون مميتون راضيون','مؤمنو�
 LISTS=[s.split() for s in S]
 END=sorted(set(sum(LISTS,[])),key=lambda x:(-len(x),x))
 def endings(w,allowed):
-    return [(i,next(e for e in END if a.endswith(e) and e in allowed))
-            for i,a in enumerate(w) if a.endswith(tuple(allowed))]
+    suffix=tuple(sorted(allowed,key=lambda x:(-len(x),x)))
+    return [(i,next(e for e in suffix if a.endswith(e)))
+            for i,a in enumerate(w) if a.endswith(suffix)]
 def runs(e,labels):
     def extend(t):
         if len(t)==len(labels):
