@@ -1,0 +1,486 @@
+{
+ "summary": {
+  "link": {
+   "all": {
+    "n": 11,
+    "hits": 3,
+    "controls": [
+     [
+      11,
+      0,
+      3,
+      0,
+      1
+     ],
+     [
+      11,
+      0,
+      3,
+      0,
+      1
+     ],
+     [
+      11,
+      0,
+      3,
+      0,
+      1
+     ],
+     [
+      11,
+      0,
+      3,
+      0,
+      1
+     ]
+    ],
+    "passed": false
+   },
+   "distinct_positions": 11,
+   "retained": [
+    3,
+    4,
+    7,
+    8,
+    12,
+    14,
+    17,
+    18
+   ],
+   "distinct": {
+    "n": 8,
+    "hits": 2,
+    "controls": [
+     [
+      8,
+      0,
+      2,
+      0,
+      1
+     ],
+     [
+      8,
+      0,
+      2,
+      0,
+      1
+     ],
+     [
+      8,
+      0,
+      2,
+      0,
+      1
+     ],
+     [
+      8,
+      0,
+      2,
+      0,
+      1
+     ]
+    ],
+    "passed": false
+   }
+  },
+  "reverse": {
+   "all": {
+    "n": 10,
+    "hits": 0,
+    "controls": [
+     [
+      10,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      10,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      10,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      10,
+      2,
+      0,
+      2,
+      1
+     ]
+    ],
+    "passed": false
+   },
+   "distinct_positions": 9,
+   "retained": [
+    1,
+    6,
+    9,
+    10,
+    13,
+    19,
+    21
+   ],
+   "distinct": {
+    "n": 7,
+    "hits": 0,
+    "controls": [
+     [
+      7,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      7,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      7,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      7,
+      2,
+      0,
+      2,
+      1
+     ]
+    ],
+    "passed": false
+   }
+  }
+ },
+ "results": [
+  {
+   "row": 1,
+   "pin": "BH00007",
+   "target": 55,
+   "proposal": "الابدع",
+   "method": "reverse",
+   "word": "لقوم",
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "row": 2,
+   "pin": "BH00007",
+   "target": 59,
+   "proposal": "العالمين",
+   "method": "reverse",
+   "word": "ينطق",
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "row": 3,
+   "pin": "BH00011",
+   "target": 5147,
+   "proposal": "اكتساء",
+   "method": "link",
+   "word": "يبلغ",
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "row": 4,
+   "pin": "BH00012",
+   "target": 8334,
+   "proposal": "يدعون",
+   "method": "link",
+   "word": "يدعون",
+   "scores": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "row": 5,
+   "pin": "BH00012",
+   "target": 8343,
+   "proposal": "كانهم",
+   "method": "link",
+   "word": "المقامات",
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "row": 6,
+   "pin": "BH00066",
+   "target": 4336,
+   "proposal": "موهوم",
+   "method": "reverse",
+   "word": "فوق",
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "row": 7,
+   "pin": "BH00117",
+   "target": 3336,
+   "proposal": "سلمان",
+   "method": "link",
+   "word": "به",
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "row": 8,
+   "pin": "BH00132",
+   "target": 2841,
+   "proposal": "رابع",
+   "method": "link",
+   "word": "طاءات",
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "row": 9,
+   "pin": "BH00271",
+   "target": 1376,
+   "proposal": "صنفين",
+   "method": "reverse",
+   "word": "الباطن",
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "row": 10,
+   "pin": "BH00311",
+   "target": 1277,
+   "proposal": "يقوم",
+   "method": "reverse",
+   "word": "و",
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "row": 11,
+   "pin": "BH00496",
+   "target": 1212,
+   "proposal": "يقوم",
+   "method": "reverse",
+   "word": "باينمضامين",
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "row": 12,
+   "pin": "BH00621",
+   "target": 956,
+   "proposal": "اقبل",
+   "method": "link",
+   "word": "حضر",
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "row": 13,
+   "pin": "BH00675",
+   "target": 678,
+   "proposal": "يظهر",
+   "method": "reverse",
+   "word": "از",
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "row": 14,
+   "pin": "BH01442",
+   "target": 426,
+   "proposal": "امر",
+   "method": "link",
+   "word": "امر",
+   "scores": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "row": 15,
+   "pin": "BH01442",
+   "target": 430,
+   "proposal": "كتب",
+   "method": "link",
+   "word": "كتب",
+   "scores": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "row": 16,
+   "pin": "BH01442",
+   "target": 434,
+   "proposal": "صحايف",
+   "method": "link",
+   "word": "قيوم",
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "row": 17,
+   "pin": "BH01638",
+   "target": 471,
+   "proposal": "خالفتم",
+   "method": "link",
+   "word": "عهدكم",
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "row": 18,
+   "pin": "BH02082",
+   "target": 350,
+   "proposal": "سيف",
+   "method": "link",
+   "word": "عليا",
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "row": 19,
+   "pin": "BH02150",
+   "target": 216,
+   "proposal": "ميرزا",
+   "method": "reverse",
+   "word": "تومان",
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "row": 20,
+   "pin": "BH02150",
+   "target": 216,
+   "proposal": "جمال",
+   "method": "reverse",
+   "word": "تومان",
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "row": 21,
+   "pin": "BH02186",
+   "target": 1733,
+   "proposal": "ساكنند",
+   "method": "reverse",
+   "word": "جود",
+   "scores": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

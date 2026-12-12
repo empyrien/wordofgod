@@ -20,6 +20,9 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "third-letter/README.md": "Follow the opening, marginal note and five closing instructions through four copies of the Seven Valleys.",
+    "third-letter/sources.md": "Identify the parallel in two orders of the Fifteen Letters and test 170 additional verse forecasts.",
+    "word-chains/README.md": "Check a succession of verbs in a lament, a count in the Book of Five Modes and two exact word tests.",
     "second-alphabet/README.md": "Compare two orders in prayers and check lām-alif in four endings.",
     "shadow-words/README.md": "How the Báb alludes to an unnamed epithet in his commentary on Light.",
     "unfinished-verses/README.md": "A parallel in Letter III and a variant in the preamble of the Seven Valleys.",
@@ -80,6 +83,14 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+third-letter/README.md third-letter/anchor.py third-letter/between.json
+third-letter/check.py third-letter/comparisons.json third-letter/layers.md
+third-letter/letters.json third-letter/letters.md third-letter/migration.md
+third-letter/plan.md third-letter/prefixes.json third-letter/sources.md
+word-chains/README.md word-chains/answers.json word-chains/compare.py
+word-chains/continuations.md word-chains/development.json word-chains/forecasts.json
+word-chains/local.py word-chains/paths.py word-chains/plan.md
+word-chains/predict.py word-chains/remaining.json
 second-alphabet/README.md second-alphabet/check.py second-alphabet/forecast.json
 second-alphabet/forecast.py second-alphabet/further.md second-alphabet/plan.md
 second-alphabet/readings.json shadow-words/README.md shadow-words/checks.json
@@ -253,6 +264,14 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "third-letter/letters.json": ("Positions and digests of fifteen letters", "third-letter/sources.md"),
+    "third-letter/prefixes.json": ("Proposed third quotations and alternatives", "third-letter/sources.md"),
+    "third-letter/comparisons.json": ("Every forecast and broader triple", "third-letter/sources.md"),
+    "third-letter/between.json": ("Phrases entirely between the quoted blocks", "third-letter/sources.md"),
+    "word-chains/development.json": ("Initial chains and opposite orders", "word-chains/README.md"),
+    "word-chains/forecasts.json": ("Exact proposed words and controls", "word-chains/README.md"),
+    "word-chains/answers.json": ("Word answers and paired scores", "word-chains/README.md"),
+    "word-chains/remaining.json": ("Descriptive results after the forecasts", "word-chains/README.md"),
     "second-alphabet/forecast.json": ("The ten forecasts and votes", "second-alphabet/README.md"),
     "second-alphabet/readings.json": ("Readings of ten words", "second-alphabet/README.md"),
     "shadow-words/checks.json": ("Substitution choices and nearby pairs", "shadow-words/README.md"),

@@ -2804,5 +2804,134 @@
         "attribution": "The continuation is a candidate literary echo."
       }
     ]
+  },
+  {
+    "title": "Four copies of the Seven Valleys, the Fifteen Letters and linked clauses",
+    "rows": [
+      {
+        "method": "manuscript-layout",
+        "assessment": "fixed-miss",
+        "evidence": "research/third-letter/README/",
+        "test": "Does the NLI preamble include the whole quotation and the lights of the Essence?",
+        "outcome": "The passage is absent",
+        "observation": "A different explanation, ending in Q 6:103, appears in the margin.",
+        "significance": "One new page comparison",
+        "statistic": "The British Library check remains pending.",
+        "prior": "Two opening forms were already known",
+        "attribution": "No date can be assigned to the marginal note from the image alone.",
+        "scope": "NLI 32 f. 61v, from the blessing into the Persian stages."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "no-support",
+        "evidence": "research/third-letter/README/",
+        "test": "Can the address at the opening predict the sparrow at the end?",
+        "outcome": "Both short copies also contain the sparrow",
+        "observation": "All four have five instructions after a first farewell.",
+        "significance": "Two of four predictions of presence or absence succeeded",
+        "statistic": "Always keeping the bird gets all four. The exact second imperative in INBA 33 is less clear.",
+        "prior": "The printed ending is known",
+        "attribution": "The four manuscripts may be related."
+      },
+      {
+        "method": "name-forms",
+        "assessment": "no-support",
+        "evidence": "research/third-letter/README/",
+        "test": "Does a short opening predict spelled names of the sparrow’s five letters?",
+        "outcome": "One of two predictions correct",
+        "observation": "NLI and Princeton both use single-letter labels.",
+        "significance": "Single letters everywhere give two of two",
+        "statistic": "The two INBA copies supplied the proposed contrast.",
+        "prior": "Letter interpretation is explicit",
+        "attribution": "Only INBA 35 spells out all five labels among the four checked."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "observed",
+        "evidence": "research/third-letter/README/",
+        "test": "Do the doctrinal and legal cautions recur across the four copies?",
+        "outcome": "Both occur in all four",
+        "observation": "The phrase about ascent and descent differs in NLI 32.",
+        "significance": "Eight of eight phrase checks and three of four neighboring controls",
+        "statistic": "One short reading omits the ascent at f. 72r.",
+        "prior": "The warnings are published",
+        "attribution": "No generalized removal can be inferred."
+      },
+      {
+        "method": "text-links",
+        "assessment": "inconclusive",
+        "evidence": "research/third-letter/sources/",
+        "test": "Can the three variant readings and continuation identify the Arabic version of Letter III?",
+        "outcome": "The Sulaymān print agrees at three loci and in all four subsequent images",
+        "observation": "An equivalent passage appears in Persian Letter II.",
+        "significance": "Common descent remains possible",
+        "statistic": "The version ascribed to ‘Alī al-Muttaqī is unresolved.",
+        "prior": "The first Arabic web text supplied the variants",
+        "attribution": "No dated exemplar has been identified."
+      },
+      {
+        "method": "text-links",
+        "assessment": "no-support",
+        "evidence": "research/third-letter/sources/",
+        "test": "Does adding one to the Persian letter number identify the Arabic passage?",
+        "outcome": "One success in eleven after the first three",
+        "observation": "The wraparound also fails. Two Persian pages are missing.",
+        "significance": "Unshifted order gives zero of eleven",
+        "statistic": "Only the two specified verse locations in order qualify.",
+        "prior": "The initial three pairs were exposed",
+        "attribution": "The revised correspondence table is retrospective."
+      },
+      {
+        "method": "text-links",
+        "assessment": "fixed-miss",
+        "evidence": "research/third-letter/sources/",
+        "test": "Can two verse references carried over from the Fifteen Letters predict a third?",
+        "outcome": "Zero of 170 outside the Seven Valleys",
+        "observation": "The only qualifying triple in a broader search also belongs to the known passage.",
+        "significance": "125 proposals in fifteen BB records and 45 in twenty-two BH records",
+        "statistic": "A following alternative gives 36 hits, all continuing Q 24:35.",
+        "prior": "One quotation was already identified",
+        "attribution": "The control includes six shared three-word sequences entirely between quotations.",
+        "scope": "Fifteen Arabic letters and the pinned two-author inventory, first eligible four-word target completing a triple across at least two surahs within the stated windows."
+      },
+      {
+        "method": "text-links",
+        "assessment": "no-support",
+        "evidence": "research/word-chains/README/",
+        "test": "Can the next link in a chain of clauses predict a word in another group?",
+        "outcome": "Three of eleven, two of eight retained",
+        "observation": "Copying the word two positions back gives exactly the same successes.",
+        "significance": "Adjusted paired sign probability 1",
+        "statistic": "Eight successes and superiority to all controls required.",
+        "prior": "Repeating verbs and names are familiar",
+        "attribution": "The short control was checked after scoring."
+      },
+      {
+        "method": "text-links",
+        "assessment": "fixed-miss",
+        "evidence": "research/word-chains/README/",
+        "test": "Do three matching pairs in reverse order predict a fourth?",
+        "outcome": "Zero of ten proposals",
+        "observation": "Seven distinct group and word rows remain. The forward control scores two.",
+        "significance": "Adjusted paired sign probability 1",
+        "statistic": "The distinct set alone cannot meet the eight-hit threshold.",
+        "prior": "Flexible reversals often reflect periodicity",
+        "attribution": "The six longer descriptive paths in reserve all come from one list.",
+        "scope": "Constant steps of one to five, centers at most sixty positions apart, on 5,820 remaining BH records."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "fixed-miss",
+        "evidence": "research/word-chains/README/",
+        "test": "Does the printed Book of Five Modes preserve the alternating run of thirteen and twelve?",
+        "outcome": "The page shows fifteen and fourteen",
+        "observation": "An independent count and an online text agree with the page.",
+        "significance": "Single passage with possible textual dependence",
+        "statistic": "The proposed count of thirteen depends on the transcription.",
+        "prior": "The inventory informed the forecast",
+        "attribution": "No inference about a sum of nineteen survives this check.",
+        "scope": "BB00005 paragraph 1467 compared with pp. 419–420 of the Bayanic scan."
+      }
+    ]
   }
 ]

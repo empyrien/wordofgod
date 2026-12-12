@@ -1295,3 +1295,65 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **INBA 33 supports the sequence, Princeton 19 lacks the middle lights.** INBA 35 skips this section. The edition includes the four terms.
 - **Statistical significance** · Selected after seeing the parallel. Only BH00047 contains all four selected word families within forty words.
 - **Previously known?** The quoted verse reversal was known. The continuation is a candidate literary echo.
+
+## Four copies of the Seven Valleys, the Fifteen Letters and linked clauses
+
+### [Does the NLI preamble include the whole quotation and the lights of the Essence?](third-letter/README.md)
+
+- **The passage is absent.** A different explanation, ending in Q 6:103, appears in the margin.
+- **Statistical significance** · One new page comparison. The British Library check remains pending.
+- **Previously known?** Two opening forms were already known. No date can be assigned to the marginal note from the image alone.
+
+### [Can the address at the opening predict the sparrow at the end?](third-letter/README.md)
+
+- **Both short copies also contain the sparrow.** All four have five instructions after a first farewell.
+- **Statistical significance** · Two of four predictions of presence or absence succeeded. Always keeping the bird gets all four. The exact second imperative in INBA 33 is less clear.
+- **Previously known?** The printed ending is known. The four manuscripts may be related.
+
+### [Does a short opening predict spelled names of the sparrow’s five letters?](third-letter/README.md)
+
+- **One of two predictions correct.** NLI and Princeton both use single-letter labels.
+- **Statistical significance** · Single letters everywhere give two of two. The two INBA copies supplied the proposed contrast.
+- **Previously known?** Letter interpretation is explicit. Only INBA 35 spells out all five labels among the four checked.
+
+### [Do the doctrinal and legal cautions recur across the four copies?](third-letter/README.md)
+
+- **Both occur in all four.** The phrase about ascent and descent differs in NLI 32.
+- **Statistical significance** · Eight of eight phrase checks and three of four neighboring controls. One short reading omits the ascent at f. 72r.
+- **Previously known?** The warnings are published. No generalized removal can be inferred.
+
+### [Can the three variant readings and continuation identify the Arabic version of Letter III?](third-letter/sources.md)
+
+- **The Sulaymān print agrees at three loci and in all four subsequent images.** An equivalent passage appears in Persian Letter II.
+- **Statistical significance** · Common descent remains possible. The version ascribed to ‘Alī al-Muttaqī is unresolved.
+- **Previously known?** The first Arabic web text supplied the variants. No dated exemplar has been identified.
+
+### [Does adding one to the Persian letter number identify the Arabic passage?](third-letter/sources.md)
+
+- **One success in eleven after the first three.** The wraparound also fails. Two Persian pages are missing.
+- **Statistical significance** · Unshifted order gives zero of eleven. Only the two specified verse locations in order qualify.
+- **Previously known?** The initial three pairs were exposed. The revised correspondence table is retrospective.
+
+### [Can two verse references carried over from the Fifteen Letters predict a third?](third-letter/sources.md)
+
+- **Zero of 170 outside the Seven Valleys.** The only qualifying triple in a broader search also belongs to the known passage.
+- **Statistical significance** · 125 proposals in fifteen BB records and 45 in twenty-two BH records. A following alternative gives 36 hits, all continuing Q 24:35.
+- **Previously known?** One quotation was already identified. The control includes six shared three-word sequences entirely between quotations.
+
+### [Can the next link in a chain of clauses predict a word in another group?](word-chains/README.md)
+
+- **Three of eleven, two of eight retained.** Copying the word two positions back gives exactly the same successes.
+- **Statistical significance** · Adjusted paired sign probability 1. Eight successes and superiority to all controls required.
+- **Previously known?** Repeating verbs and names are familiar. The short control was checked after scoring.
+
+### [Do three matching pairs in reverse order predict a fourth?](word-chains/README.md)
+
+- **Zero of ten proposals.** Seven distinct group and word rows remain. The forward control scores two.
+- **Statistical significance** · Adjusted paired sign probability 1. The distinct set alone cannot meet the eight-hit threshold.
+- **Previously known?** Flexible reversals often reflect periodicity. The six longer descriptive paths in reserve all come from one list.
+
+### [Does the printed Book of Five Modes preserve the alternating run of thirteen and twelve?](word-chains/README.md)
+
+- **The page shows fifteen and fourteen.** An independent count and an online text agree with the page.
+- **Statistical significance** · Single passage with possible textual dependence. The proposed count of thirteen depends on the transcription.
+- **Previously known?** The inventory informed the forecast. No inference about a sum of nineteen survives this check.
