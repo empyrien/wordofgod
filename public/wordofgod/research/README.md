@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+[Can scattered words be read as part of a longer sentence?](fragments/README.md) · [Positions fixed in advance](fragments/local-forecast.json) · [Reproduce both tests](fragments/reproduce.md)
+
 [Can an image supply the words and theology put them in order?](imagery/README.md) · [Selected readings](imagery/selected.md) · [All predictions and answers](imagery/comparisons.csv)
 
 [Can the subject predict the Arabic words?](semantics/README.md) · [126 forecasts and source readings](semantics/forecasts.md)

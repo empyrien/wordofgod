@@ -1,5 +1,7 @@
 # Research results on the Báb’s and Bahá’u’lláh’s Writings
 
+[Reading scattered words in their printed order](fragments/README.md) recovered 94 of 115 deliberately concealed 25-word continuations in altered copies. Neither a shared pattern nor a separate pattern for each work showed a reliable advantage on the unaltered Arabic and Persian records.
+
 [Two masked tests of imagery and order](imagery/README.md) found no reliable improvement from the proposed clues. Given three words in a scrambled set, ordinary pair counts recovered 66 of 131 sequences absent as complete sets in the training triples. The thematic rule recovered 63.
 
 In a [masked prediction test](semantics/README.md), a household clue led to all three names assigned to Alif, Lám and Mím in the Báb’s commentary. Across the five main readings, the forecaster given the subject recovered 3 of 34 words and the comparison recovered 8. They tied at 2 of 9 on additional letter sequences.

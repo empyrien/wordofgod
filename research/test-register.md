@@ -755,3 +755,23 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **66 of 131 orders recovered, including 46 with a unique maximum.** A check restricted to paragraph endings recovered 36 of 64 with 27 unique correct maxima.
 - **Statistical significance** · Descriptive held-out subgroup, with deterministic tie-breaking. The subject-weighted comparison recovered 63 of the same 131. No complete new set was recovered by the imagery rule.
 - **Previously known?** Prompted by the Báb’s explanation of the tree, link and fire in BB00344. A conditional benchmark for conventional Arabic composition. All three words were supplied out of order. [Protocol](imagery/second.md)
+
+## Reading nonconsecutive words in their original order
+
+### [Does a shared pattern in five blocks of 19 retrieve fragments in other works?](fragments/README.md)
+
+- **Neither shared pattern beat shifted starts reliably.** Five ordered words per 95, with gaps of at least ten positions. The two planted keys recovered 1,750 control fragments.
+- **Statistical significance** · 9,999 independent sets of shifts at record level. Arabic p = .5649 across 258 records. Persian p = .4686 across 92.
+- **Previously known?** Experimental spacing chosen for this project. These two learned keys apply only to the specified normalized openings. [Method](fragments/protocol.md)
+
+### [Can positions learned in one opening predict the next 25 words farther into the same work?](fragments/README.md)
+
+- **No reliable advantage on 115 unaltered continuations.** Each work had its own rule fixed on words 1 through 475. Validation began at word 571.
+- **Statistical significance** · 9,999 independent sets of shifts at record level. Arabic p = .2006 across 91 works. Persian p = .9453 across 24.
+- **Previously known?** Follow-up to the shared position test. The two studies share source records. The second reserves later stretches for scoring. [Method](fragments/continuation.md)
+
+### [Can the procedure recover concealed continuations without matching known sentences?](fragments/README.md)
+
+- **94 of 115 planted 25-word continuations recovered exactly.** Among 30 controls without any five-word overlap in the training paragraphs, 20 were recovered exactly.
+- **Statistical significance** · Blinded positive control with separate keys. Overlap subset checked later. 81 of 91 Arabic and 13 of 24 Persian copies. Both planted shift comparisons gave p = .0001.
+- **Previously known?** Artificial control constructed for this study. The allowed pattern family was supplied in advance. This measures recovery on deliberately altered copies. [Method](fragments/continuation.md)

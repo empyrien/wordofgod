@@ -1,10 +1,10 @@
 # Which methods have been tested?
 
-The register covers 121 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 124 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Numerical word positions and shared openings | 1 | 3 | 1 | 0 | 0 | 0 |
+| Numerical word positions and shared openings | 1 | 5 | 1 | 0 | 0 | 1 |
 | Recovering words and word order from abjad values | 1 | 6 | 1 | 0 | 0 | 6 |
 | Letter skips, paragraph endings and repeating keys | 2 | 9 | 0 | 0 | 0 | 5 |
 | Square grids imposed on prose | 0 | 1 | 0 | 0 | 0 | 0 |
@@ -42,7 +42,13 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Are the exact fourteen addresses better than nearby positions?](fourteen/transfer.md) Nearby positions often scored as well. An offset of one word beat the original even when all distances were preserved. Exploratory position comparison. 2,400 of 6,561 configurations equaled or exceeded the original on 719 eligible records.
 
+- **No reliable support.** [Does a shared pattern in five blocks of 19 retrieve fragments in other works?](fragments/README.md) Neither shared pattern beat shifted starts reliably. Five ordered words per 95, with gaps of at least ten positions. The two planted keys recovered 1,750 control fragments. 9,999 independent sets of shifts at record level. Arabic p = .5649 across 258 records. Persian p = .4686 across 92.
+
+- **No reliable support.** [Can positions learned in one opening predict the next 25 words farther into the same work?](fragments/README.md) No reliable advantage on 115 unaltered continuations. Each work had its own rule fixed on words 1 through 475. Validation began at word 571. 9,999 independent sets of shifts at record level. Arabic p = .2006 across 91 works. Persian p = .9453 across 24.
+
 - **Inconclusive.** [Does a shared opening address predict the first word that follows?](opening-pointers/README.md) One of five predicted words matched. The Báb’s most frequent next words supplied predictions for two addresses in Bahá’u’lláh’s Additional Tablets. The only match was a common particle.
+
+- **Observed.** [Can the procedure recover concealed continuations without matching known sentences?](fragments/README.md) 94 of 115 planted 25-word continuations recovered exactly. Among 30 controls without any five-word overlap in the training paragraphs, 20 were recovered exactly.
 
 ## Recovering words and word order from abjad values
 

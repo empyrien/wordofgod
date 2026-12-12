@@ -5,11 +5,65 @@
   "repository": "https://github.com/empyrien/wordofgod",
   "archive": {
     "url": "../research.zip",
-    "sha256": "9e6faf3a17b73620daf49c8a9fb850a8761b1af7cd7c17a0bd8fe945231b2dd6",
-    "bytes": 1849227
+    "sha256": "a0eb276a3525040af348152991539cd9b8e3b1b9403a5f9f18927f1f56817edd",
+    "bytes": 1877908
   },
   "usage": "Resolve relative URLs against this index. Public locators in data tables refer to the cited editions.",
   "datasets": [
+    {
+      "title": "Four frozen position sequences for Arabic and Persian fragments",
+      "path": "fragments/forecast.json",
+      "format": "json",
+      "url": "../research/fragments/forecast.json",
+      "sha256": "fb40706f1ac4422afe3044f96990341782ba87c26faf6dc6b5e8bd3f72d7c2db",
+      "bytes": 820,
+      "methodology": "../research/fragments/protocol/"
+    },
+    {
+      "title": "Shared rules, planted fragment recovery and block shuffles",
+      "path": "fragments/results.json",
+      "format": "json",
+      "url": "../research/fragments/results.json",
+      "sha256": "422e9f757dfaace9f243412d30798423501b9637776e72c938154954e38bed22",
+      "bytes": 3233,
+      "methodology": "../research/fragments/README/"
+    },
+    {
+      "title": "Tied readings of the opening of BB00272",
+      "path": "fragments/ambiguity.json",
+      "format": "json",
+      "url": "../research/fragments/ambiguity.json",
+      "sha256": "4ab8a9676fb472fd99c48721e279c7fb9d7983d1bcd1a543e34f9c02dca60ae5",
+      "bytes": 444,
+      "methodology": "../research/fragments/README/"
+    },
+    {
+      "title": "Frozen positions for 115 separate continuations and their controls",
+      "path": "fragments/local-forecast.json",
+      "format": "json",
+      "url": "../research/fragments/local-forecast.json",
+      "sha256": "de4efa81270026077c1898f6dc2e481eb44c7623e030a95dbcee46e9fecda432",
+      "bytes": 21013,
+      "methodology": "../research/fragments/continuation/"
+    },
+    {
+      "title": "Testing each work’s positions on a further 25 words",
+      "path": "fragments/continuations.json",
+      "format": "json",
+      "url": "../research/fragments/continuations.json",
+      "sha256": "a936b6a637d99d5e1d947e4b365794672f308afc45c7932f458ba01a22489c67",
+      "bytes": 3270,
+      "methodology": "../research/fragments/README/"
+    },
+    {
+      "title": "Training overlap and highest individual continuation scores",
+      "path": "fragments/audit.json",
+      "format": "json",
+      "url": "../research/fragments/audit.json",
+      "sha256": "e8844d49845dca88c594d2ae2a62cb73e9bbfc2afd69d82c66431ef443525f90",
+      "bytes": 1046,
+      "methodology": "../research/fragments/reproduce/"
+    },
     {
       "title": "Arabic image and order predictions alongside 1,002 source readings",
       "path": "imagery/comparisons.csv",
@@ -1310,6 +1364,7 @@
     "https://github.com/empyrien/wordofgod/commit/46695d80e49a4bb05e507f5f5fcac7a16d2f48e5",
     "https://github.com/empyrien/wordofgod/commit/4747131",
     "https://github.com/empyrien/wordofgod/commit/55f1972",
+    "https://github.com/empyrien/wordofgod/commit/64b269ef28fdc7b1e7df71af29c7350779d8fb0b",
     "https://github.com/empyrien/wordofgod/commit/90a15c1",
     "https://github.com/empyrien/wordofgod/commit/90c0344",
     "https://github.com/empyrien/wordofgod/commit/9fc5889",
@@ -1317,6 +1372,7 @@
     "https://github.com/empyrien/wordofgod/commit/b2eb28d",
     "https://github.com/empyrien/wordofgod/commit/b90c456",
     "https://github.com/empyrien/wordofgod/commit/bc76940",
+    "https://github.com/empyrien/wordofgod/commit/c041e20cbe85e5ea8efb8af0690cd1a66b3c92ed",
     "https://github.com/empyrien/wordofgod/commit/c1a614f0562410d64992434996176526b86d0d4b",
     "https://github.com/empyrien/wordofgod/commit/c2a1b843eae50fe6e08a77a1fc1a41537644e7c4",
     "https://github.com/empyrien/wordofgod/commit/e025c53",
@@ -1467,6 +1523,7 @@
     "https://portlandiator.github.io/PI_browser/?id=BB00175&paragraph=14&lang=original",
     "https://portlandiator.github.io/PI_browser/?id=BB00175&paragraph=15&lang=original",
     "https://portlandiator.github.io/PI_browser/?id=BB00247&paragraph=20&lang=original",
+    "https://portlandiator.github.io/PI_browser/?id=BB00272&paragraph=3&lang=original",
     "https://portlandiator.github.io/PI_browser/?id=BB00344&paragraph=3&lang=original",
     "https://portlandiator.github.io/PI_browser/?id=BB00365&paragraph=1&lang=original",
     "https://portlandiator.github.io/PI_browser/?id=BB00365&paragraph=3&lang=original",
@@ -1509,6 +1566,7 @@
     "https://portlandiator.github.io/PI_browser/?id=BH00224&paragraph=21&lang=original",
     "https://portlandiator.github.io/PI_browser/?id=BH00264&paragraph=3&lang=original",
     "https://portlandiator.github.io/PI_browser/?id=BH00275&paragraph=23&lang=original",
+    "https://portlandiator.github.io/PI_browser/?id=BH00278&paragraph=2&lang=original",
     "https://portlandiator.github.io/PI_browser/?id=BH00310&paragraph=19&lang=original",
     "https://portlandiator.github.io/PI_browser/?id=BH00380&paragraph=21&lang=original",
     "https://portlandiator.github.io/PI_browser/?id=BH00380&paragraph=22&lang=original",
@@ -1535,9 +1593,11 @@
     "https://portlandiator.github.io/PI_browser/?id=BH01733&paragraph=4&lang=original",
     "https://portlandiator.github.io/PI_browser/?id=BH02136&paragraph=5&lang=original",
     "https://portlandiator.github.io/PI_browser/?id=BH02581&paragraph=2&lang=original",
+    "https://portlandiator.github.io/PI_browser/?id=BH03265&paragraph=3&lang=original",
     "https://portlandiator.github.io/PI_browser/?id=BH03402&paragraph=3&lang=original",
     "https://portlandiator.github.io/PI_browser/?id=BH04155&paragraph=3&lang=original",
     "https://portlandiator.github.io/PI_browser/?id=BH04823&paragraph=3&lang=original",
+    "https://portlandiator.github.io/PI_browser/?id=BH06940&paragraph=2&lang=original",
     "https://portlandiator.github.io/PI_browser/?id=BH09291&paragraph=3&lang=original",
     "https://portlandiator.github.io/PI_browser/?id=BH11130&paragraph=7&lang=original",
     "https://portlandiator.github.io/PI_browser/subjects.html",

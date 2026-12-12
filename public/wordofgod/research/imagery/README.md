@@ -1,5 +1,7 @@
 # Can an image supply the words and theology put them in order?
 
+A [separate test of incomplete sentences](../fragments/README.md) preserves the order on the page and asks which words to keep.
+
 **We found a useful way to order some groups of three Arabic words. The two proposed clues did not improve it.** Ordinary observations of which word preceded which in other texts recovered 212 of 299 orders. Giving more weight to passages on a related theological subject recovered 206. The preceding images did not reliably identify the words.
 
 We asked two different questions. Could a program supply the exact words, given only the imagery, word count and broad grammatical frame? If given the right words in scrambled order, could it put them back? Only the second task had access to the correct words. A third check required the program to do both.

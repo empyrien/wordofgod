@@ -20,6 +20,7 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "fragments/README.md": "A blinded test of reading words in order, with gaps. Compare 115 concealed continuations with the unaltered Arabic and Persian texts.",
     "imagery/README.md": "Test whether preceding images supply Arabic words and whether the theological subject improves their order across two held-out samples.",
     "imagery/selected.md": "Compare twelve masked image and order forecasts with the original passages attributed to the Báb and Bahá’u’lláh.",
     "semantics/README.md": "Two rounds of Arabic forecasts test whether knowing the subject helps predict how the Báb and Bahá’u’lláh interpreted letters.",
@@ -48,6 +49,11 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+fragments/README.md fragments/protocol.md fragments/continuation.md fragments/reproduce.md
+fragments/sample.py fragments/learn.py fragments/plant.py fragments/test.py fragments/ambiguity.py
+fragments/local.py fragments/plant_local.py fragments/continue_test.py fragments/audit.py
+fragments/forecast.json fragments/results.json fragments/ambiguity.json
+fragments/local-forecast.json fragments/continuations.json fragments/audit.json
 imagery/README.md imagery/selected.md imagery/protocol.md imagery/reproduce.md imagery/second.md
 imagery/fit.py imagery/sources.py imagery/score.py imagery/epithets.py imagery/audit.py imagery/export.py
 imagery/prior.txt imagery/cues.json imagery/coordinates.json imagery/frozen.json imagery/outcomes.json
@@ -137,6 +143,12 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "fragments/forecast.json": ("Four frozen position sequences for Arabic and Persian fragments", "fragments/protocol.md"),
+    "fragments/results.json": ("Shared rules, planted fragment recovery and block shuffles", "fragments/README.md"),
+    "fragments/ambiguity.json": ("Tied readings of the opening of BB00272", "fragments/README.md"),
+    "fragments/local-forecast.json": ("Frozen positions for 115 separate continuations and their controls", "fragments/continuation.md"),
+    "fragments/continuations.json": ("Testing each work’s positions on a further 25 words", "fragments/README.md"),
+    "fragments/audit.json": ("Training overlap and highest individual continuation scores", "fragments/reproduce.md"),
     "imagery/comparisons.csv": ("Arabic image and order predictions alongside 1,002 source readings", "imagery/README.md"),
     "imagery/cues.json": ("Images, theological subjects and grammatical forms supplied before forecasting", "imagery/protocol.md"),
     "imagery/coordinates.json": ("Positions of the selected glosses and parallel words in the inventory", "imagery/selected.md"),

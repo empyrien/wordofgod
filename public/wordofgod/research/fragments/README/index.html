@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/fragments/README/">
+<meta name="description" content="A blinded test of reading words in order, with gaps. Compare 115 concealed continuations with the unaltered Arabic and Persian texts.">
+<title>Can scattered words be read as part of a longer sentence? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Can scattered words be read as part of a longer sentence?</h1>
+<p><strong>The program recovered 94 of 115 deliberately hidden 25-word continuations. In the unaltered Writings, we found no reliable evidence for either of the two reading rules we tested.</strong> The most useful distinction was between finding words that sound right once and predicting where the next words will be.</p>
+<p><a href="../protocol/">First protocol</a> · <a href="../continuation/">Continuation protocol</a> · <a href="../reproduce/">Reproduce both tests</a> · <a href="../continuations.json">Results for individual rules</a></p>
+<h2>Two endings for the same thought</h2>
+<p>Take the first 95 words of <a href="https://portlandiator.github.io/PI_browser/?id=BB00272&amp;paragraph=3&amp;lang=original">BB00272, attributed to the Báb</a>. Start counting at the first word of the record, including the heading. Pick words 6, 32, 42 and 61, then try either 80 or 83. Both paths preserve the order on the page. Both earned the highest possible score.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Positions</th>
+<th>Words selected in order</th>
+<th>Approximate sense of the ending</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>6, 32, 42, 61, 80</td>
+<td>الملك والملكوت ولك القوة والامتناع</td>
+<td>…and Thine are power and inviolability…</td>
+</tr>
+<tr>
+<td>6, 32, 42, 61, 83</td>
+<td>الملك والملكوت ولك القوة والارتفاع</td>
+<td>…and Thine are power and exaltation…</td>
+</tr>
+</tbody></table></div>
+<p><strong>These are our constructions from nonconsecutive words.</strong> The printed passage contains a sequence of praises. It gives the reader several plausible ways to join them. The first path even picks its first word from the heading. In a <a href="../ambiguity.json">count of all ties</a> after scoring, 14 paths produced three distinct readings at the maximum. The program chose the earliest positions by convention. That decision gives no reason to prefer one meaning.</p>
+<p>Repeat that first path exactly 95 words later. Positions 101, 127, 137, 156 and 175 give <strong>كنت مرتفعا دائما تزل تحول</strong>. The attractive opening does not provide an obvious way to join those words. This example suggested testing continuations across many works.</p>
+<p>We found this example by taking the highest score in the Arabic group under a rule that could change with each opening. Even after shuffling within blocks, the same search reached the same maximum in this record. Across the 258 Arabic openings the unshuffled version won 82 times, tied 61 and lost 115. In the 92 Persian-classified openings the counts were 24, 24 and 44. The leading example in that group comes from <a href="https://portlandiator.github.io/PI_browser/?id=BH00278&amp;paragraph=2&amp;lang=original">an Arabic opening to a mixed text</a>.</p>
+<h2>How we guessed without knowing the sentence</h2>
+<p>We allowed missing context at both ends. The program learned how often one word follows another from other records. It could skip words but could never change their order or supply a missing word. It did not look up sentences, interpret their theology or look for references to technology.</p>
+<p>Each guess picked one word from each of five successive groups of 19, leaving at least nine unselected words between picks. Those restrictions leave <strong>1,125,199</strong> possible patterns. We chose this family to make the problem testable. We have no independent instruction that establishes this particular spacing. The score measures how familiar neighboring word pairs are in the training material. It cannot establish the grammar or meaning of a longer reading.</p>
+<h3>One pattern for a whole language</h3>
+<p>The program learned one pattern from 242 Arabic-classified records and another from 88 Persian-classified records. We <a href="https://github.com/empyrien/wordofgod/commit/64b269ef28fdc7b1e7df71af29c7350779d8fb0b">recorded the predictions</a> before testing 350 other records. Each pattern repeats every 95 words.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Group</th>
+<th>One-based positions within 95 words</th>
+<th align="right">Validation records</th>
+<th align="right">p against shifted starts</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Arabic</td>
+<td>3, 26, 39, 63, 88</td>
+<td align="right">258</td>
+<td align="right">.5649</td>
+</tr>
+<tr>
+<td>Persian</td>
+<td>16, 26, 57, 73, 85</td>
+<td align="right">92</td>
+<td align="right">.4686</td>
+</tr>
+</tbody></table></div>
+<p>For comparison, a separate agent made altered copies and concealed fragments using a secret pattern for each language. The program recovered both patterns exactly. Those two successes gave all <strong>1,290 Arabic and 460 Persian</strong> five-word fragments on the validation copies. The fragments share two keys, so the count is not 1,750 independent successes. <a href="../forecast.json">Predictions</a> · <a href="../results.json">Scores and shuffled examples</a></p>
+<h3>A different pattern for every work</h3>
+<p>We then let 115 longer works each have a separate pattern. We used words 1 through 475 to choose it. We <a href="https://github.com/empyrien/wordofgod/commit/c041e20cbe85e5ea8efb8af0690cd1a66b3c92ed">froze the positions</a>, skipped 95 words and began again at word 571. This time we scored the full 25 words, including the four places where one fragment joins the next.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Group</th>
+<th align="right">Unaltered records</th>
+<th align="right">p against shifted starts</th>
+<th align="right">Exact 25-word recoveries in altered copies</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Arabic</td>
+<td align="right">91</td>
+<td align="right">.2006</td>
+<td align="right">81 of 91</td>
+</tr>
+<tr>
+<td>Persian</td>
+<td align="right">24</td>
+<td align="right">.9453</td>
+<td align="right">13 of 24</td>
+</tr>
+</tbody></table></div>
+<p>Each comparison asks how often moving the start while keeping the gaps fixed does at least as well as the prediction. We drew 9,999 sets of shifted starts. All four p-values for unaltered texts exceeded the planned threshold of .025 and the stricter .0125 across both studies. A later check of the single strongest work in each group also gave no reliable advantage after allowing for the number searched. <a href="../local-forecast.json">All positions</a> · <a href="../continuations.json">Scores</a> · <a href="../audit.json">Follow-up checks</a></p>
+<h2>Did the program have to recognize an existing sentence?</h2>
+<p>In the second control, a separate agent hid 60 consecutive words from another paragraph in each copy. The method had to infer the spacing from the first 25 selections and predict selections 31 through 55. It had no access to a list of candidate sentences.</p>
+<p>For example, in an <strong>altered copy</strong> of BB00046 the program took words 587, 601, 622, 633 and 649. It read <strong>يتكلم و يقول طوبي لي</strong>, roughly “speaks and says, ‘Blessed am I…’” The subject is outside this fragment. The next 20 words also matched the <a href="https://portlandiator.github.io/PI_browser/?id=BH06940&amp;paragraph=2&amp;lang=original">donor text, BH06940 ¶2, starting at word 38</a>. This demonstrates recovery from the artificial copy only.</p>
+<p>In a Persian control the first five selections were <strong>و انچه سزاوار اليومست بان</strong>, roughly “and that which is fitting today, by it…” The rest of the construction follows in the <a href="https://portlandiator.github.io/PI_browser/?id=BH03265&amp;paragraph=3&amp;lang=original">donor text, BH03265 ¶3, starting at word 97</a>.</p>
+<p>We checked every overlapping run of five words in each target continuation against both training languages. <strong>In 30 cases none of the 21 runs had appeared in any eligible training paragraph. The program still recovered 20 of those continuations exactly</strong>, 15 of 20 Arabic and 5 of 10 Persian. This was a follow-up check. Familiar pairs can help recover a longer sequence that never occurred in training.</p>
+<h2>What remains open</h2>
+<p>A strong, uninterrupted rule of this kind left a detectable trace in our controls. The method was less sensitive in Persian, and some works change language partway through. This result leaves open rarer insertions, different units of counting and keys that vary with the text. It gives no evidence for additional guidance or a prediction of AI.</p>
+<p>A useful next constraint would identify <strong>which of two equally plausible words to take</strong> before seeing either continuation. A reader proposing such a clue can specify the manuscript, starting point, counting convention and tie-break, then reserve another stretch of text to test it.</p>
+<p><a href="../../methods/">Methods already tested</a> · <a href="../../imagery/README/">Earlier experiment on imagery and word order</a></p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>
