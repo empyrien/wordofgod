@@ -1,0 +1,13 @@
+# Do the bodies of nineteen prayers preserve the named letters?
+
+The prior [source study](../order/README.md) gives the labels and positions. We have seen the answers and examples of the wording. These are tests of association in a single known sequence. A separate work would be required for independent validation.
+
+For BB00070, remove the complete beginning of each prayer through its first marker and named letter. Strip any further standalone letter name and any word present in at least ten of the nineteen suffixes. Retain the order of the rest. Repeat descriptively before removing the frequent words. Count in the pinned normalized spelling and use the project's Eastern values for word totals.
+
+The 18 pairs sharing a letter are dependent. Compare their mean similarity to pairs without the same letter. Give equal weight to four cosine similarities between word frequencies, written character frequencies, two-character word endings and histograms of word values modulo 19. In a second test ask whether the named character itself is unusually frequent. Sum each prayer's share of its named letter among its characters. Give component scores descriptively, also count the number of the 13 repeated-label prayers whose most similar other prayer has its label (earliest on ties). Do not supply the invocation, prayer number or other labels as features.
+
+Shuffle whole labels with multiplicities retained within consecutive groups of sizes 5, 5, 5, 4, 49,999 times using Python Random(19261211), resampling from the original at each step. Require an upper tail at or below .025 for each of the two primary tests including ties and a plus-one correction. An unrestricted shuffle from a fresh generator with the same seed is a sensitivity check. The restricted shuffle partly preserves proximity. Neither shuffle is an exact historical model.
+
+## Independent structural screen
+
+Investigate repetitions over longer distances without assigning target words. In normalized paragraph sequences of at least 190 tokens use disjoint 19-word blocks starting at token one. Measure the fraction of identical token pairs exactly 19 places apart compared with the mean of distances 18 and 20 on the same starting positions. Use every start that permits all three distances in the complete blocks. Aggregate by record. Summarize across nonduplicate records and identify what contributes most to each excess. Repeat for the abjad residue modulo 19, counting only unequal words with defined values. Match arbitrary letter-value maps and ordinary prose if warranted. Exploratory findings require a new test. In a separate open-ended search for explicit combinatorial patterns, preserve the original reading order and distinguish discovery from a prediction on text kept back.
