@@ -20,6 +20,9 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "second-alphabet/README.md": "Compare two orders in prayers and check lām-alif in four endings.",
+    "shadow-words/README.md": "How the Báb alludes to an unnamed epithet in his commentary on Light.",
+    "unfinished-verses/README.md": "A parallel in Letter III and a variant in the preamble of the Seven Valleys.",
     "quotation-windows/README.md": "Can other verses supply a changed word in a quotation?",
     "parallel-gaps/README.md": "Test unknown-length gaps and check two short readings in manuscript images.",
     "dotted-verse/README.md": "Three devices in the address to writers and tests of alternating dots and reversed letters.",
@@ -77,6 +80,15 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+second-alphabet/README.md second-alphabet/check.py second-alphabet/forecast.json
+second-alphabet/forecast.py second-alphabet/further.md second-alphabet/plan.md
+second-alphabet/readings.json shadow-words/README.md shadow-words/checks.json
+shadow-words/plan.md shadow-words/shadow.py unfinished-verses/README.md
+unfinished-verses/broad.json unfinished-verses/broad.py unfinished-verses/check.py
+unfinished-verses/copies.md unfinished-verses/development.json unfinished-verses/forecast.json
+unfinished-verses/garden-plan.md unfinished-verses/garden.json unfinished-verses/garden.py
+unfinished-verses/plan.md unfinished-verses/rules.md unfinished-verses/scores.json
+unfinished-verses/tails.py
 dotted-verse/README.md dotted-verse/plan.md dotted-verse/results.json
 dotted-verse/scan.py dotted-verse/shuffle.cpp parallel-gaps/README.md
 parallel-gaps/evaluation.json parallel-gaps/length.json parallel-gaps/length_control.py
@@ -241,6 +253,14 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "second-alphabet/forecast.json": ("The ten forecasts and votes", "second-alphabet/README.md"),
+    "second-alphabet/readings.json": ("Readings of ten words", "second-alphabet/README.md"),
+    "shadow-words/checks.json": ("Substitution choices and nearby pairs", "shadow-words/README.md"),
+    "unfinished-verses/broad.json": ("Alternative spelling comparisons", "unfinished-verses/README.md"),
+    "unfinished-verses/development.json": ("Verse development cases", "unfinished-verses/README.md"),
+    "unfinished-verses/forecast.json": ("Forecasts at the remaining breaks", "unfinished-verses/README.md"),
+    "unfinished-verses/garden.json": ("Six source segments and the four images", "unfinished-verses/README.md"),
+    "unfinished-verses/scores.json": ("Scores for each delayed pair", "unfinished-verses/README.md"),
     "dotted-verse/results.json": ("Recorded maxima and within-paragraph shuffles", "dotted-verse/README.md"),
     "parallel-gaps/evaluation.json": ("Artificial gaps and checks", "parallel-gaps/README.md"),
     "parallel-gaps/length.json": ("Length-matched single-boundary control", "parallel-gaps/README.md"),

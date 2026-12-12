@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/shadow-words/README/">
+<meta name="description" content="How the Báb alludes to an unnamed epithet in his commentary on Light.">
+<title>A word the Báb declines to name · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>A word the Báb declines to name</h1>
+<p>The <a href="https://portlandiator.github.io/PI_browser/?id=BB00046&amp;paragraph=13&amp;lang=original">Commentary on the Verse of Light, ¶13</a> gives a striking example of an actual constraint on an unprinted word. The Báb compares <strong>الرحيم</strong>, the Merciful, to its shadow. Their difference is five, just as the value of light exceeds that of fire by five. He alludes to <a href="https://quran.com/36/60">Qur’án 36:60</a> and refrains from naming the other term. We <a href="../plan/">recorded a proposed answer</a> before looking for a published solution. A reader working independently from the clue gave the same answer.</p>
+<p><strong>الرجيم</strong>, the accursed. Compare the epithet of Satan in <a href="https://quran.com/16/98">Qur’án 16:98</a>. The two words look almost identical. The extra dot under ح changes it to ج.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Terms without article</th>
+<th align="right">First sum</th>
+<th align="right">Second sum</th>
+<th align="right">Difference</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>نور → نار</td>
+<td align="right">256</td>
+<td align="right">251</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td>رحيم → رجيم</td>
+<td align="right">258</td>
+<td align="right">253</td>
+<td align="right">5</td>
+</tr>
+</tbody></table></div>
+<p>The value of باب is five. Adding the shared article to both words changes neither difference. The arithmetic alone leaves eleven forms of value 253 in the <a href="https://cdn.jsdelivr.net/npm/quran-json@3.1.2/dist/quran.json">comparison vocabulary</a>, including prefixed forms. Requiring the change of only one letter in رحيم leaves رجيم and رحهم. Only رجيم occurs, four times bare and twice with the article. Adding five instead produces no single-letter substitution. The analogy suggested the one-letter rule. The author need not have specified that rule for a reader to guess the epithet.</p>
+<h2>An existing explanation and a fuller citation</h2>
+<p><strong>This solution was already published.</strong> See F. Rádmihr, <em>تفسیر آیۀ نور از آثار حضرت نقطه اولی</em>, <a href="https://oceanoflights.org/file/Publications-02_11.pdf#page=57">Safíniy-i-‘Irfán 11, p. 57</a>, which also connects the pair to the invocation of protection and the basmala. On fire and light see <a href="https://portlandiator.github.io/PI_browser/?id=BB00170&amp;paragraph=18&amp;lang=original">the Báb’s Persian explanation</a>, <a href="https://hurqalya.ucmerced.edu/node/405">Lambden</a> and <a href="https://chupin.ru/library/NaderSaiedi/Gate_of_the_Heart.pdf#page=84">Saiedi, Gate of the Heart, p. 78</a>.</p>
+<p><a href="https://iiif-cloud.princeton.edu/iiif/2/b0%2Fd9%2F2e%2Fb0d92eedd02842bf95522634ea6312d0%2Fintermediate_file/full/full/0/default.jpg">Princeton 7, image 50</a> gives more information than the transcript. In the lower third of the right page the quotation continues to the warning about Satan, where the inventory has الخ after يا بني. The manuscript names the referent within the quotation. It still leaves the epithet for the reader to supply. <a href="https://catalog.princeton.edu/catalog/99131595489006421">Catalogue</a> · <a href="https://figgy.princeton.edu/iiif/lookup/ark:/88435/3197xr17w">Manifest</a> · SHA-256 <code>ff77108a9d3b3170352fef451e5ffff9bbd6b7192c22579405dea3394778afd1</code>.</p>
+<p>The adjacent calculations have different conventions. In ¶14 كن فيكون gives 236, to which four times five adds up to نور. In ¶16, subtracting five from ق gives 95. A mechanical tally of لله gives 65. Counting an additional lām gives 95. Compare <a href="../../persian-bayan-vi-7/">the Bayán discussion</a> and <a href="https://oceanoflights.org/articles-111-fa/">the Persian explanation</a>. Any new general rule must fix such conventions before the calculation.</p>
+<h2>Did the prediction transfer?</h2>
+<p>Across 651 BB records there were 864 instances of رحيم and two of رجيم under the allowed prefixes. Across 11,661 BH records the counts were 2,001 and 27. There is just one same-paragraph crossing within 40 words. In <a href="https://portlandiator.github.io/PI_browser/?id=BH03895&amp;paragraph=7&amp;lang=original">BH03895 ¶7</a>, words 15 and 29, Bahá’u’lláh warns against the doubts of an accursed devil and closes with divine epithets. Neither a transformation between the words nor the numerical relation is stated. <a href="https://www.datocms-assets.com/74307/1663876254-inba_v051.pdf#page=187">INBA 51 p. 184</a> and <a href="https://bahai-library.com/bahailib/620.pdf#page=177">the second scan p. 177</a> show the same writing and layout at lines 7–8. Count that evidence once.</p>
+<p>The transfer prediction failed. This illustrates how an explicit numerical relation, an analogy and a verbal clue can jointly identify a conventional epithet. It provides no reliable method for predicting a second, unknown passage.</p>
+<p><a href="../shadow.py">Search code</a> · <a href="../checks.json">All competing spellings, counts and sums</a>. Use the <a href="../../partial-inventory/snapshot.json">pinned texts</a> and save the linked Qur’án data as quran.json. From the repository root run</p>
+<pre><code>python3 research/shadow-words/shadow.py ../PI_browser/data/collection quran.json
+</code></pre>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

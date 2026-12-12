@@ -1245,3 +1245,53 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **Two short readings supported, one long miss and one unresolved.** Images support جان and منك اقدمه. A repeated declaration is absent.
 - **Statistical significance** · Selected image checks only. Four of 44 proposals inspected. No accuracy estimate for the rest.
 - **Previously known?** The readings are present in extant witnesses. The comparisons identify source locations for inventory gaps.
+
+## Two alphabets, an unnamed epithet and a quotation in the Seven Valleys
+
+### [Does choosing the alphabet for each prayer restore the entire missing attribute?](second-alphabet/README.md)
+
+- **2 of 8 confirmed, tied by a single alphabet.** Seven readings support the initial and one is disputed. Neither predicate matched.
+- **Statistical significance** · Six and a lead over all controls required. Immediate neighbors gave one and abjad alone gave zero.
+- **Previously known?** Alphabetic prayers are familiar. Ten forecasts were saved before the page checks.
+
+### [Does lām-alif have a separate petition between hā and yā?](second-alphabet/README.md)
+
+- **Present in Miscellaneous B, variable in INBA 6007C.** BB00180 shows an earlier lām, a later lā and the corresponding attribute.
+- **Statistical significance** · Two strict label predictions failed before this check. One prayer lacks the middle petition and one has a doubtful lām.
+- **Previously known?** The longer alphabet is historical. The study compares four endings.
+
+### [Can the difference of five identify the unnamed shadow of the Merciful?](shadow-words/README.md)
+
+- **الرجيم was predicted and is already explained in print.** One of the two single substitutions is attested in the comparison vocabulary.
+- **Statistical significance** · One stated riddle. Eleven forms meet the numerical condition alone.
+- **Previously known?** Published by Rádmihr. The verse and familiar epithet also give semantic clues.
+
+### [Does Bahá’u’lláh explicitly link the two epithets by the same operation?](shadow-words/README.md)
+
+- **One nearby pair, no transformation.** BH03895 closes a warning with divine epithets.
+- **Statistical significance** · All 12,312 records searched. Same paragraph within forty words under selected prefixes.
+- **Previously known?** Both expressions are traditional. One passage survives in two reproductions.
+
+### [Do the two rarest eligible words from a broken verse reappear in order after eight words?](unfinished-verses/README.md)
+
+- **2 of 2,261 BH pairs, both quotations.** No isolated success remained.
+- **Statistical significance** · All three paired tests tie. Thirty-three trials remained after controlling for prior exposure, dependence and length.
+- **Previously known?** Quotation and commentary are familiar. The comparison predicted a delayed ordered pair.
+
+### [Where is the passage quoted near the start of the Seven Valleys?](unfinished-verses/README.md)
+
+- **A close parallel in Letter III of the Fifteen Letters.** Both online transcriptions have the prose and the same three Qur’ánic fragments.
+- **Statistical significance** · Documentary lead only. The genealogy of the transcriptions and their manuscript readings remain open.
+- **Previously known?** Attribution to Gílání already published. Lambden had distinguished a different work of similar title.
+
+### [Does the later series from Joseph predict Arabic in the Valley of Search?](unfinished-verses/README.md)
+
+- **No exact four-word matches.** The transition to Love evokes the scent of Joseph in Persian.
+- **Statistical significance** · Six selected source segments. The theme was familiar before scoring.
+- **Previously known?** Joseph imagery is known. No Arabic sequence was recovered.
+
+### [Do four images in reverse order persist after the quotation across two further witnesses?](unfinished-verses/README.md)
+
+- **INBA 33 supports the sequence, Princeton 19 lacks the middle lights.** INBA 35 skips this section. The edition includes the four terms.
+- **Statistical significance** · Selected after seeing the parallel. Only BH00047 contains all four selected word families within forty words.
+- **Previously known?** The quoted verse reversal was known. The continuation is a candidate literary echo.

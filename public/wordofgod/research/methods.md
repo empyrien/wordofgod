@@ -1,18 +1,18 @@
 # Which methods have been tested?
 
-The register covers 199 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 207 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Numerical word positions and shared openings | 1 | 9 | 1 | 0 | 0 | 2 |
-| Recovering words and word order from abjad values | 3 | 12 | 3 | 0 | 0 | 10 |
-| Letter skips, paragraph endings and repeating keys | 4 | 14 | 0 | 0 | 0 | 11 |
+| Recovering words and word order from abjad values | 3 | 13 | 3 | 0 | 0 | 11 |
+| Letter skips, paragraph endings and repeating keys | 4 | 15 | 0 | 0 | 0 | 11 |
 | Square grids imposed on prose | 0 | 2 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 3 | 0 | 3 | 2 | 0 | 7 |
+| Manuscript diagrams, marks and spacing | 3 | 0 | 4 | 2 | 0 | 8 |
 | Abjad totals, divisibility and periodicity | 1 | 7 | 1 | 2 | 0 | 6 |
 | Name forms, letter changes and order | 2 | 6 | 4 | 3 | 0 | 11 |
 | Calendar order and groups of nineteen | 0 | 3 | 1 | 0 | 0 | 1 |
-| Quotation, vocabulary and passage retrieval | 6 | 8 | 3 | 0 | 0 | 14 |
+| Quotation, vocabulary and passage retrieval | 6 | 10 | 3 | 0 | 0 | 15 |
 | Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 2 |
 | Author-stated numbers, names and units | 0 | 0 | 2 | 1 | 0 | 7 |
 | Abjad tables as model weights | 0 | 1 | 0 | 0 | 0 | 2 |
@@ -94,6 +94,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Do identical words or equal remainders recur more often at distance 19?](nineteen/other.md) The pooled results gave no consistent advantage. BB00116 had a large local peak in repeated words. Descriptive comparison with 18 and 20. For unequal words, 206 Bahá’u’lláh records had positive differences and 205 negative.
 
+- **No reliable support.** [Does Bahá’u’lláh explicitly link the two epithets by the same operation?](shadow-words/README.md) One nearby pair, no transformation. BH03895 closes a warning with divine epithets. All 12,312 records searched. Same paragraph within forty words under selected prefixes.
+
 - **Inconclusive.** [If words can be drawn from anywhere in the text, how much does knowing the first one help?](word-bags/README.md) Thousands of possible sequences remain. Across 19 four-value bags, the median count in INBA 49 fell from 200,640 ordered sequences to 4,704 with the correct first word.
 
 - **Inconclusive.** [Do six names totaling 800 and the initials of the circle predict words after the opening formula?](three-sources/README.md) Zero near and one far window matched in only six pairs. The formula itself was excluded. The additional pair check yielded no matches.
@@ -119,6 +121,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [What if the inserted words were chosen for the name value without requiring the source letters?](three-sources/README.md) Six of 120 older triples recovered under the fixed source clues. Of 83 cases with a sourced clue, seven targets contained the required letters.
 
 - **Observed.** [Does abjad improve assignment of two words to two blanks?](choice/README.md) A small gain in probability estimates met the advance criterion. The net gain in accuracy was three pairs in 14,226, with half credit for ties.
+
+- **Observed.** [Can the difference of five identify the unnamed shadow of the Merciful?](shadow-words/README.md) الرجيم was predicted and is already explained in print. One of the two single substitutions is attested in the comparison vocabulary.
 
 ## Letter skips, paragraph endings and repeating keys
 
@@ -159,6 +163,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **No reliable support.** [Do stable markers yield long readings attested as consecutive words in a reference text?](letter-streams/README.md) No match in 3,504 reserved BH records. The development search found alphabets, invocations and familiar phrases. The sole development BH record with hits was BH01570. Overlapping starts in three searches. The reserve had 1,404,600 direct starts and 1,044,149 starts under each run rule. Unattested sentences are outside this search.
 
 - **No reliable support.** [Do ordered pairs cycle systematically through all combinations?](reordered-sets/README.md) One complete circuit after ثم بما. Twelve edges in BB00003 connect four initials. 1.666 circuits expected in discovery under within-stream shuffles. 49,362,824 starts. The reserve had no eligible starts for this marker.
+
+- **No reliable support.** [Does choosing the alphabet for each prayer restore the entire missing attribute?](second-alphabet/README.md) 2 of 8 confirmed, tied by a single alphabet. Seven readings support the initial and one is disputed. Neither predicate matched. Six and a lead over all controls required. Immediate neighbors gave one and abjad alone gave zero.
 
 - **Observed.** [Final alif in the commentary on Joseph](bab/README.md) Frequent ending. 112 of 117 selected Arabic paragraphs end in alif. The mean paragraph rate among all words was 18.1%.
 
@@ -208,6 +214,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Inconclusive.** [Five refrain counts on the Star Tablet](geometry/manuscript/README.md) One stroke verified. 12 terminal words on the near-horizontal stroke. The five published counts total 95.
 
+- **Inconclusive.** [Do four images in reverse order persist after the quotation across two further witnesses?](unfinished-verses/README.md) INBA 33 supports the sequence, Princeton 19 lacks the middle lights. INBA 35 skips this section. The edition includes the four terms.
+
 - **Could not test.** [Does the haykal for the Báb’s uncle specify a calculation and its target?](manuscript-screening.md) The Council could not establish the input, operation and target together. The screen concerns INBA 58, manuscript p. 155, a copied witness. The proposed calculation was never run.
 
 - **Could not test.** [Can whitespace in the Bayanic opening independently establish the verse divisions in chapter I of the Qayyúmu’l-Asmáʾ?](manuscript-screening.md) The Council confirmed one of the three required comparison points. The Bayanic opening and INBA 3 did not yield enough legible matched controls to classify the spaces. The proposed independent count of 42 remains unresolved.
@@ -225,6 +233,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Does the earlier divine attribute in BB00395 read قدرك before the later قدرتك?](paired-invocations/witnesses.md) Princeton and Collection 3 support both forms. The corresponding adjectives have masculine and feminine endings. The first reading in INBA remains less clear.
 
 - **Observed.** [Do parallel texts supply readings at printed ellipses?](parallel-gaps/README.md) Two short readings supported, one long miss and one unresolved. Images support جان and منك اقدمه. A repeated declaration is absent.
+
+- **Observed.** [Does lām-alif have a separate petition between hā and yā?](second-alphabet/README.md) Present in Miscellaneous B, variable in INBA 6007C. BB00180 shows an earlier lām, a later lā and the corresponding attribute.
 
 ## Abjad totals, divisibility and periodicity
 
@@ -366,6 +376,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Do four source words predict how the following word changes?](quotation-windows/README.md) 4 of 97 changes correct against 58 source matches. All four changes are orthographic. Corrected one-sided probability 1. Two wins and ten losses after removing repeated groups, source words and surahs.
 
+- **No reliable support.** [Do the two rarest eligible words from a broken verse reappear in order after eight words?](unfinished-verses/README.md) 2 of 2,261 BH pairs, both quotations. No isolated success remained. All three paired tests tie. Thirty-three trials remained after controlling for prior exposure, dependence and length.
+
+- **No reliable support.** [Does the later series from Joseph predict Arabic in the Valley of Search?](unfinished-verses/README.md) No exact four-word matches. The transition to Love evokes the scent of Joseph in Persian. Six selected source segments. The theme was familiar before scoring.
+
 - **Inconclusive.** [Changed words in Qur’ánic echoes](quotation-review.md) Four passages located. Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
 
 - **Inconclusive.** [Can a quotation resolve readings in three selected source comparisons?](text-families/witnesses.md) Evidence for the separate word حيث and two contrasting prayer prepositions. The fish gloss failed. A printed version has من الحد حيث but the earlier pronoun differs. INBA 86 and 92 preserve near-identical prayers.
@@ -399,6 +413,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Which long passages occur in records with both catalogue prefixes?](text-families/README.md) 105 stretches across 62 pairs, with ten short differences flanked by matches. The longest exact match is a 145-word quotation in the Book of Wonder. Cross-prefix matches span 24 BB and 30 BH records.
 
 - **Observed.** [Can two three-word boundaries restore a missing phrase of unknown width?](parallel-gaps/README.md) 2,585 exact hits across 87,652 artificial gaps. There were 5,350 proposals from other record groups. Every success has a literal parallel.
+
+- **Observed.** [Where is the passage quoted near the start of the Seven Valleys?](unfinished-verses/README.md) A close parallel in Letter III of the Fifteen Letters. Both online transcriptions have the prose and the same three Qur’ánic fragments.
 
 ## Initials and personal identifications
 

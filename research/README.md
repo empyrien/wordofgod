@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+[The quotation in the Seven Valleys](unfinished-verses/README.md) · [The unnamed epithet](shadow-words/README.md) · [A second alphabet](second-alphabet/README.md)
+
 [Restoring gaps from parallels](parallel-gaps/README.md) · [Three devices named in a tablet](dotted-verse/README.md) · [Reordered sets](reordered-sets/README.md) · [Forecasts around quotations](quotation-windows/README.md)
 
 [Repeated passages at chapter 53](text-families/endings.md) · [A page concordance](text-families/order.md) · [Related records](text-families/README.md)
