@@ -1,0 +1,3 @@
+# Where does the next speaker begin?
+
+BH00367 ¶2 does move to نفس, as forecast, but the third pair of testimony verbs does not occur. It ends instead with a call, using the third person three times in في نفسه بنفسه لنفسه. The text of ¶3 has not been read in this comparison. As a separate, weaker forecast after the miss, look within the first 30 tokens of ¶3 for the verb انادي, then **في نفسي بنفسي لنفسي** (in that order), as the answer to the call. Check the shorter pronoun string even on a verb miss. Check for other occurrences of this alternation in either direction, with the same prepositions, within 120 words, with and without a change of verb. There is no credit toward the previous forecast for moving the cutoff. Check variant pronouns against the handwriting.
