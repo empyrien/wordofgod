@@ -1,0 +1,7 @@
+# Two orders in the letter sermon
+
+We have read BB00175 in PI, including an earlier study of the phrase about units and tens and another of the order of the stages. INBA 67 p. 150 in the typescript was cited there. An independent reader has been asked for the manuscript of INBA 91. No report or image has been seen yet.
+
+Test the possibility that the seven letter formulas in ¶12 align positionally with ¶14 rather than by the actual nouns. On that hypothesis the two manuscripts of the earlier paragraph should give مشيئة for the first term, امضاء for the fifth, اجل before كتاب, and thus ل rather than ق with the term for the end. Against that, PI has فردوس, اذن, كتاب and اجل in these slots. Require actual words near each letter in **two** copies. Check that the letter names themselves remain ا ه ع ط ك ل ق, that the number attached to the mnemonic is fourteen, and that the later weekdays and the associated terms run in the same order as PI. Distinguish use of the earlier letter-order from a weekday cipher. Seek explicit directions to use either. No interchangeable readings by taste.
+
+The especially difficult arithmetic words in ¶15 are a second issue. Before attempting any transformation, compare the phrase after the reference to the first of every ten, the phrase with the addition, and the instruction before discarding tens in each source. Flag variations that change a number. Without unambiguous inputs and an independent answer do not treat a chosen arithmetic output as an instruction. The test concerns words and textual transmission.
