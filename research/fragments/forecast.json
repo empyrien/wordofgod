@@ -1,0 +1,53 @@
+{
+  "ar": {
+    "original": {
+      "discovery": 242,
+      "mean": -2.3291881117768596,
+      "offsets": [
+        2,
+        6,
+        0,
+        5,
+        11
+      ]
+    },
+    "planted": {
+      "discovery": 242,
+      "mean": 2.3938092026859503,
+      "offsets": [
+        12,
+        16,
+        8,
+        8,
+        0
+      ]
+    },
+    "training_transitions": 1475403
+  },
+  "commit": "c6ce6b98de1e26023a5470980303ed132289d5c9",
+  "fa": {
+    "original": {
+      "discovery": 88,
+      "mean": -1.7566227318181817,
+      "offsets": [
+        15,
+        6,
+        18,
+        15,
+        8
+      ]
+    },
+    "planted": {
+      "discovery": 88,
+      "mean": 1.6014053857954544,
+      "offsets": [
+        3,
+        1,
+        6,
+        6,
+        9
+      ]
+    },
+    "training_transitions": 432404
+  }
+}
