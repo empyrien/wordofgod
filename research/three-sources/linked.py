@@ -31,7 +31,8 @@ def table(w, key):
         tokens = w[a],w[b],w[c]
         flat = "".join(tokens)
         strict = 8 <= len(flat) <= 12 and len(flat) == len(set(flat))
-        v = (values[a] or -100000) + (values[b] or -100000) + (values[c] or -100000)
+        terms = values[a], values[b], values[c]
+        v = sum(terms) if None not in terms else None
         has = letters <= set(flat)
         init = initial_letters[a]+initial_letters[b]+initial_letters[c]
         checks = (["letters"] if has else []) + ([init] if init in orders else [])

@@ -1,0 +1,788 @@
+{
+  "disconnected": {
+    "before_value": 8535,
+    "hits": [],
+    "sizes": [
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      24
+    ],
+    "stages": {
+      "full": {
+        "paths": 0,
+        "readings": 0
+      },
+      "letters": {
+        "paths": 0,
+        "readings": 0
+      },
+      "value": {
+        "paths": 0,
+        "readings": 0
+      }
+    },
+    "words": 7434
+  },
+  "feasible": {
+    "2041": 1805,
+    "2052": 1917
+  },
+  "follow_up": {
+    "consecutive": [
+      [
+        "BH00027",
+        6180
+      ]
+    ],
+    "tested": {
+      "hits": [
+        [
+          "BH00098",
+          [
+            898
+          ]
+        ]
+      ],
+      "opportunities": 70
+    },
+    "training": {
+      "hits": [],
+      "opportunities": 33
+    }
+  },
+  "table": {
+    "86": {
+      "length": 113,
+      "relaxed": {
+        "2041": {
+          "paths": 23,
+          "readings": 21
+        },
+        "2041letters": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041حشط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041حطش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041شحط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041شطح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041طحش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041طشح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052": {
+          "paths": 19,
+          "readings": 18
+        },
+        "2052letters": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052حشط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052حطش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052شحط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052شطح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052طحش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052طشح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "letters": {
+          "paths": 48,
+          "readings": 48
+        },
+        "paths_checked": 221815,
+        "حشط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "حطش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "شحط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "شطح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "طحش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "طشح": {
+          "paths": 0,
+          "readings": 0
+        }
+      },
+      "strict": {
+        "2041": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041letters": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041حشط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041حطش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041شحط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041شطح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041طحش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041طشح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052letters": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052حشط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052حطش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052شحط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052شطح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052طحش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052طشح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "letters": {
+          "paths": 3,
+          "readings": 3
+        },
+        "paths_checked": 13208,
+        "حشط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "حطش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "شحط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "شطح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "طحش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "طشح": {
+          "paths": 0,
+          "readings": 0
+        }
+      },
+      "strict_totals_or_relaxed_joint": [],
+      "unvalued": [
+        79
+      ]
+    },
+    "87": {
+      "length": 142,
+      "relaxed": {
+        "2041": {
+          "paths": 31,
+          "readings": 25
+        },
+        "2041letters": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041حشط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041حطش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041شحط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041شطح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041طحش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041طشح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052": {
+          "paths": 27,
+          "readings": 24
+        },
+        "2052letters": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052حشط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052حطش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052شحط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052شطح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052طحش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052طشح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "letters": {
+          "paths": 94,
+          "readings": 82
+        },
+        "paths_checked": 447580,
+        "حشط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "حطش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "شحط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "شطح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "طحش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "طشح": {
+          "paths": 0,
+          "readings": 0
+        }
+      },
+      "strict": {
+        "2041": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041letters": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041حشط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041حطش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041شحط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041شطح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041طحش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041طشح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052letters": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052حشط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052حطش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052شحط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052شطح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052طحش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052طشح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "letters": {
+          "paths": 0,
+          "readings": 0
+        },
+        "paths_checked": 14982,
+        "حشط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "حطش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "شحط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "شطح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "طحش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "طشح": {
+          "paths": 0,
+          "readings": 0
+        }
+      },
+      "strict_totals_or_relaxed_joint": [],
+      "unvalued": [
+        56
+      ]
+    },
+    "88": {
+      "length": 157,
+      "relaxed": {
+        "2041": {
+          "paths": 39,
+          "readings": 36
+        },
+        "2041letters": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041حشط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041حطش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041شحط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041شطح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041طحش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041طشح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052": {
+          "paths": 118,
+          "readings": 80
+        },
+        "2052letters": {
+          "paths": 1,
+          "readings": 1
+        },
+        "2052حشط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052حطش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052شحط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052شطح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052طحش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052طشح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "letters": {
+          "paths": 616,
+          "readings": 567
+        },
+        "paths_checked": 608685,
+        "حشط": {
+          "paths": 2,
+          "readings": 2
+        },
+        "حطش": {
+          "paths": 3,
+          "readings": 3
+        },
+        "شحط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "شطح": {
+          "paths": 4,
+          "readings": 4
+        },
+        "طحش": {
+          "paths": 1,
+          "readings": 1
+        },
+        "طشح": {
+          "paths": 5,
+          "readings": 5
+        }
+      },
+      "strict": {
+        "2041": {
+          "paths": 1,
+          "readings": 1
+        },
+        "2041letters": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041حشط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041حطش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041شحط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041شطح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041طحش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2041طشح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052": {
+          "paths": 2,
+          "readings": 2
+        },
+        "2052letters": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052حشط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052حطش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052شحط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052شطح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052طحش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "2052طشح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "letters": {
+          "paths": 43,
+          "readings": 37
+        },
+        "paths_checked": 18052,
+        "حشط": {
+          "paths": 1,
+          "readings": 1
+        },
+        "حطش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "شحط": {
+          "paths": 0,
+          "readings": 0
+        },
+        "شطح": {
+          "paths": 0,
+          "readings": 0
+        },
+        "طحش": {
+          "paths": 0,
+          "readings": 0
+        },
+        "طشح": {
+          "paths": 0,
+          "readings": 0
+        }
+      },
+      "strict_totals_or_relaxed_joint": [
+        {
+          "initials": "غكط",
+          "letters": false,
+          "positions": [
+            2,
+            19,
+            55
+          ],
+          "strict": true,
+          "value": 2052,
+          "words": [
+            "غرض",
+            "كه",
+            "طوبي"
+          ]
+        },
+        {
+          "initials": "غطك",
+          "letters": false,
+          "positions": [
+            2,
+            55,
+            110
+          ],
+          "strict": true,
+          "value": 2052,
+          "words": [
+            "غرض",
+            "طوبي",
+            "كه"
+          ]
+        },
+        {
+          "initials": "شفر",
+          "letters": false,
+          "positions": [
+            26,
+            63,
+            150
+          ],
+          "strict": true,
+          "value": 2041,
+          "words": [
+            "شد",
+            "فتوي",
+            "رغما"
+          ]
+        },
+        {
+          "initials": "شخح",
+          "letters": true,
+          "positions": [
+            65,
+            78,
+            82
+          ],
+          "strict": false,
+          "value": 2052,
+          "words": [
+            "شهادتش",
+            "خطيئات",
+            "حد"
+          ]
+        }
+      ],
+      "unvalued": [
+        48,
+        141
+      ]
+    }
+  }
+}

@@ -3,8 +3,8 @@ from collections import Counter, defaultdict
 import csv
 import io
 from random import Random
-from keys import records, paragraphs, normalize, lang, split, OPENING
 from forecast import find
+from keys import records, paragraphs, normalize, lang, split, OPENING
 
 SCREENS = ("total", "cue", "both_positive", "ordered")
 
@@ -91,16 +91,18 @@ def stats(rows):
     return result
 
 
-def score(folder, ks, models):
+def score(folder, ks, models, sampler=windows, collect=None):
     book = ks.keys() - {"table", "circle"}
     exclusions = {"book":Counter(), "circle":Counter()}
     rows, matches = [], []
-    for group, pin, name, code, start, near, far in windows(folder, book, exclusions):
+    for group, pin, name, code, start, near, far in sampler(folder, book, exclusions):
         row = dict(series=group, pin=pin, label=name, language=code,
                    near_start=start+1, far_start=start+96)
         for side, w in (("near", near), ("far", far)):
             counts = Counter()
             for _, path, cue, positive, ordered in find(w, ks[name], models[code]):
+                if collect is not None and group == "book":
+                    collect(pin, name, side, tuple(w[i] for i in path), cue, positive)
                 counts["total"] += 1
                 counts["cue"] += cue
                 counts["both_positive"] += cue and positive

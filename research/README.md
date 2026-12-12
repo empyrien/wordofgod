@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+[Can a number and three initials from separate texts identify a fragment?](three-sources/README.md) · [Later occurrences](three-sources/later.md) · [Reproduction and data](three-sources/reproduce.md)
+
 [Do names identify scattered words?](name-fragments/README.md) · [Candidate letter sets](name-fragments/source.json) · [Reproduce both blind tests](name-fragments/reproduce.md)
 
 [Does each word point to the next?](word-steps/README.md) · [The Báb’s instructions and the fourteen-letter mnemonic](word-steps/sources.md) · [All reading positions](word-steps/paths.csv)

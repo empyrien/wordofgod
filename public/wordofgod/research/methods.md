@@ -1,11 +1,11 @@
 # Which methods have been tested?
 
-The register covers 134 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 141 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Numerical word positions and shared openings | 1 | 9 | 1 | 0 | 0 | 2 |
-| Recovering words and word order from abjad values | 1 | 8 | 1 | 0 | 0 | 7 |
+| Recovering words and word order from abjad values | 3 | 10 | 2 | 0 | 0 | 9 |
 | Letter skips, paragraph endings and repeating keys | 2 | 9 | 0 | 0 | 0 | 5 |
 | Square grids imposed on prose | 0 | 1 | 0 | 0 | 0 | 0 |
 | Manuscript diagrams, marks and spacing | 0 | 0 | 3 | 2 | 0 | 2 |
@@ -66,6 +66,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Do the Báb’s five attributes supply five numerical word pointers?](attribute-pointers/README.md) Zero matching five-word windows. Across INBA 61, INBA 49 and the Additional Tablets, no five consecutive words within the tested boundaries had the five prescribed values in any order. The separate order test in INBA 61 had no eligible cases.
 
+- **Exact prediction missed.** [Do the first three column initials and the final name value fit the linked tablet?](three-sources/README.md) No selection met both requirements for 2,041 or 2,052. BH00018 ¶88 with initials ح ط ش, 8–12 distinct letters and three separated words. Neighboring ¶¶86–87 also missed.
+
+- **Exact prediction missed.** [Does the commentary contain four separated words forming the fourteen letters worth 693?](three-sources/README.md) None of the 8,535 selections of fourteen distinct standard letters gave the sum. BH00020 in successive blocks of 95 words including the final short block. Require four nonadjacent words in order.
+
 - **No reliable support.** [Do equal abjad values restore those same local positions?](hidden-words-order/README.md) 8 wins, 8 losses and 21 ties. The rule linked different words only when they had equal abjad sums and equal lengths, excluding rearrangements of the same letters. Exact one-sided p = .598. The rule selected an order for 16 of 37 quartets and picked the printed order in 8 of them.
 
 - **No reliable support.** [Equal abjad sums for distinct words in the Book of Names](audit/audit.md) Small exploratory excess. 2.4% above shuffled words. Anagram pairs were 1.660 times expected and other pairs were 0.987 times expected. Only at the 10% screen. Raw p = .0099. Adjusted q = .0594, above .05. Anagrams share a sum by construction.
@@ -82,7 +86,13 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Do the Báb’s candidate letter sets identify a new group of words following a name?](name-fragments/README.md) Seven matches to a set and none passing both the novelty and pair checks. Three reused or reordered the original group. The other four lacked two positive pair scores. 9,999 alternative assignments. Matching set p = .2576. The final screen was empty on both sides.
 
+- **No reliable support.** [Do a name value and three initials from another text identify nearby words?](three-sources/README.md) 29 of 3,222 near windows and 34 comparison windows matched. Only one near and one far window also passed both word-pair checks. No ordered initials matched the strict numerical rules. One-sided sign tests by inventory number, threshold .0125. Letters p = .7844 and both pairs p = .75.
+
+- **No reliable support.** [Does the same method work at later mentions outside the first search windows?](three-sources/README.md) 26 near and 19 far matches in 1,180 later pairs. The previously selected Arabic fragment did not recur in nine later pairs for its name. One-sided sign tests by inventory number, threshold .025. Letters p = .1943 and both pairs p = 1, with zero near and two far windows passing the latter.
+
 - **Inconclusive.** [If words can be drawn from anywhere in the text, how much does knowing the first one help?](word-bags/README.md) Thousands of possible sequences remain. Across 19 four-value bags, the median count in INBA 49 fell from 200,640 ordered sequences to 4,704 with the correct first word.
+
+- **Inconclusive.** [Do six names totaling 800 and the initials of the circle predict words after the opening formula?](three-sources/README.md) Zero near and one far window matched in only six pairs. The formula itself was excluded. The additional pair check yielded no matches.
 
 - **Observed.** [Can four unknown words and their order be recovered from scrambled abjad values?](word-bags/README.md) 15 of 19 passages recovered blind from the complete volume. With the source pages withheld the decoder recovered two. An independently scored scenario supplied the true first word and resolved all 19 in the complete volume.
 
@@ -97,6 +107,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Can the Temple title sort four words or recover them from numbers?](order/README.md) One order for four supplied words, 1,083 candidates from their values with exact letter positions. With 79,698 BB spellings the four unordered totals alone permit 873,610,272 ordered tuples. Requiring each title letter somewhere leaves 2,716,777.
 
 - **Observed.** [How much does a three-letter clue improve recovery of a fragment in a wider passage?](name-fragments/README.md) 55 of 120 planted triples recovered by sum and 106 with distinctness and three correct letters. Requiring no repeats alone recovered 94. Three correct letters left 16 background matches, the full set two.
+
+- **Observed.** [Do source initials help recover planted fragments when both clues are correct?](three-sources/README.md) 33 of 37 planted triples recovered with the letters and 28 without them. The method chose all 37 altered copies with the letters, recovered exact positions in nine and allowed matches in six clean copies.
+
+- **Observed.** [What if the inserted words were chosen for the name value without requiring the source letters?](three-sources/README.md) Six of 120 older triples recovered under the fixed source clues. Of 83 cases with a sourced clue, seven targets contained the required letters.
 
 ## Letter skips, paragraph endings and repeating keys
 

@@ -839,3 +839,47 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **Two exact windows in BB and none in BH.** Allowing articles separately gave four BB occurrences, all in the same order.
 - **Statistical significance** · Descriptive census of normalized paragraphs. The nineteen written letters sum to 800 before adding articles.
 - **Previously known?** The six names and nineteen initials were previously documented. The comparison allowing definite articles was added after the exact test. [Method](name-fragments/reproduce.md)
+
+## A value, three initials and a reading location
+
+### [Do a name value and three initials from another text identify nearby words?](three-sources/README.md)
+
+- **29 of 3,222 near windows and 34 comparison windows matched.** Only one near and one far window also passed both word-pair checks. No ordered initials matched the strict numerical rules.
+- **Statistical significance** · One-sided sign tests by inventory number, threshold .0125. Letters p = .7844 and both pairs p = .75.
+- **Previously known?** Builds on the earlier name study. The initial rule is experimental. Three records supporting the Arabic example repeat one quotation. [Method](three-sources/protocol.md)
+
+### [Does the same method work at later mentions outside the first search windows?](three-sources/README.md)
+
+- **26 near and 19 far matches in 1,180 later pairs.** The previously selected Arabic fragment did not recur in nine later pairs for its name.
+- **Statistical significance** · One-sided sign tests by inventory number, threshold .025. Letters p = .1943 and both pairs p = 1, with zero near and two far windows passing the latter.
+- **Previously known?** Second study after seeing the first matches. New spans can belong to previously studied documents. [Method](three-sources/later.md)
+
+### [Do the first three column initials and the final name value fit the linked tablet?](three-sources/README.md)
+
+- **No selection met both requirements for 2,041 or 2,052.** One selection gave 2,041 and 43 contained the three letters. None met both.
+- **Statistical significance** · Exhaustive enumeration in the target paragraph and two preceding paragraphs. One relaxed match at 2,052 repeats letters and misses the initials.
+- **Previously known?** The column and numerical interpretation appear in Bahá’u’lláh’s commentary. The scattered-word prediction is experimental. [Method](three-sources/protocol.md)
+
+### [Do six names totaling 800 and the initials of the circle predict words after the opening formula?](three-sources/README.md)
+
+- **Zero near and one far window matched in only six pairs.** The formula itself was excluded. The additional pair check yielded no matches.
+- **Statistical significance** · Exact one-sided record sign tests. Both p values were 1. Only one record contributed any difference.
+- **Previously known?** Previous six-name census. The proposed location and letter constraint require further evidence. [Method](three-sources/protocol.md)
+
+### [Does the commentary contain four separated words forming the fourteen letters worth 693?](three-sources/README.md)
+
+- **None of the 8,535 selections of fourteen distinct standard letters gave the sum.** The three proposed initials and full set had no qualifying selection to distinguish.
+- **Statistical significance** · Complete search within 79 fixed blocks. No inferential claim.
+- **Previously known?** The mnemonic and numerical equivalence predate this project. The source for the first three letters already contains the mnemonic. [Method](three-sources/protocol.md)
+
+### [Do source initials help recover planted fragments when both clues are correct?](three-sources/README.md)
+
+- **33 of 37 planted triples recovered with the letters and 28 without them.** The method chose all 37 altered copies with the letters, recovered exact positions in nine and allowed matches in six clean copies.
+- **Statistical significance** · Blinded positive controls. Donor selection required agreement with both clues.
+- **Previously known?** Extends the earlier synthetic trial. This measures conditional recovery only. [Method](three-sources/protocol.md)
+
+### [What if the inserted words were chosen for the name value without requiring the source letters?](three-sources/README.md)
+
+- **Six of 120 older triples recovered under the fixed source clues.** Of 83 cases with a sourced clue, seven targets contained the required letters.
+- **Statistical significance** · Retrospective calibration. The total and distinctness recovered 94 of 120 and three correct letters taken from each answer recovered 106.
+- **Previously known?** Previously scored artificial cases. These insertions had no intended link to the additional source. [Method](three-sources/recheck.md)

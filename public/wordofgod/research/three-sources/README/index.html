@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/three-sources/README/">
+<meta name="description" content="Can a name, three initials and a location in a separate text identify Arabic or Persian words? Follow one fragment through 4,402 comparisons and two artificial trials.">
+<title>Can one passage supply a number and another the letters? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Can one passage supply a number and another the letters?</h1>
+<p><strong>The rule selected a recognizable Arabic fragment. It did not reliably distinguish the proposed reading locations from comparison passages.</strong> In 3,222 comparisons, the number and letters matched 29 times near the name and 34 times farther away. We fixed the rule again for later occurrences and found 26 near matches and 19 farther away. Neither difference met its statistical threshold.</p>
+<p><a href="../protocol/">Original protocol</a> · <a href="../later/">Later occurrences</a> · <a href="../matches.json">All matching positions</a> · <a href="../reproduce/">Reproduction and data</a></p>
+<h2>A fragment we can trace</h2>
+<p>Start with <strong>السميع</strong>, the All-Hearing, from the <a href="https://portlandiator.github.io/PI_browser/?id=BB00003&amp;paragraph=505&amp;lang=original">Báb’s Book of Names, ¶505</a>. Counting its written letters including the article gives <strong>211</strong>. In a <a href="https://portlandiator.github.io/PI_browser/?id=BB00014&amp;paragraph=196&amp;lang=original">different work, ¶196</a>, the next three names are البصير الحكيم العزيز. Take their initials after removing the articles. They give <strong>ب ح ع</strong>.</p>
+<p>Now take the first occurrence of السميع in <a href="https://portlandiator.github.io/PI_browser/?id=BH00098&amp;paragraph=17&amp;lang=original">BH00098, ¶17</a>. Of five ways to choose three separated words in the next 95 that pass the total and distinctness rules, only one contains all three letters.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th align="right">Word in the record</th>
+<th>Place in the paragraph</th>
+<th>Word as normalized</th>
+<th align="right">Abjad</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">910</td>
+<td>¶17, word 53</td>
+<td>علي</td>
+<td align="right">110</td>
+</tr>
+<tr>
+<td align="right">925</td>
+<td>¶17, word 68</td>
+<td>ما</td>
+<td align="right">41</td>
+</tr>
+<tr>
+<td align="right">951</td>
+<td>¶18, word 6</td>
+<td>نحب</td>
+<td align="right">60</td>
+</tr>
+<tr>
+<td align="right"></td>
+<td></td>
+<td><strong>Total</strong></td>
+<td align="right"><strong>211</strong></td>
+</tr>
+</tbody></table></div>
+<p>A working gloss of <strong>على ما نحبّ</strong> is “according to what We love.” The words are separated in the source, and the third comes from <a href="https://portlandiator.github.io/PI_browser/?id=BH00098&amp;paragraph=18&amp;lang=original">the next paragraph</a>. The <strong>ع</strong> is in the first word, and <strong>ح</strong> and <strong>ب</strong> are both in the last. The separate test requiring the three initials in order failed.</p>
+<p>We found these same three words <strong>together</strong> in <a href="https://portlandiator.github.io/PI_browser/?id=BH00027&amp;paragraph=92&amp;lang=original">BH00027, ¶92, beginning at word 104</a>, in the expression ونؤيّدهم على ما نحبّ ونرضى. We looked for this parallel <strong>after</strong> scoring. The ranking program had learned word pairs from a different group of records. It had no lookup table of complete phrases. The calculation shows how an ordinary expression can pass several tests at once.</p>
+<h3>How much weight should it carry?</h3>
+<ul>
+<li><strong>The source repeats a quotation.</strong> The same initials won the vote in three records. <a href="https://portlandiator.github.io/PI_browser/?id=BB00014&amp;paragraph=196&amp;lang=original">BB00014 ¶196</a>, <a href="https://portlandiator.github.io/PI_browser/?id=BB00023&amp;paragraph=59&amp;lang=original">BB00023 ¶59</a> and <a href="https://portlandiator.github.io/PI_browser/?id=BB00128&amp;paragraph=14&amp;lang=original">BB00128 ¶14</a> share the same 22 normalized words around the name. The first explicitly introduces a tradition attributed to Imam Jaʿfar al-Ṣādiq. Compare <a href="https://thaqalayn.com/ar/chapter/1/3/15">al-Kāfī, Book of Divine Unity, chapter on the origination of the names</a>. Three inventory identifiers here supply one repeated sequence.</li>
+<li><strong>The fragment did not repeat as predicted.</strong> It occurred in just one of 70 original pairs after السميع, and in none of the nine additional pairs at later occurrences of that name. The latter sample is small. The 33 comparable first-occurrence pairs in the training group also yielded none in an exploratory check.</li>
+<li><strong>Familiar phrases can occur in the comparisons too.</strong> Across the first sample, 28 distinct near readings and 26 far readings passing the sum and distinctness rules appeared verbatim in other records. Adding the letters left one such reading near and none far. In the later sample, the letters left none near and two far, both in one comparison window. We never required a fragment to be a known sentence.</li>
+</ul>
+<p>This was the only nearby selection in the first sample with two positive word-pair scores. We did not specify this particular name, record or wording in advance. It would be misleading to calculate its odds as though we had.</p>
+<h2>How the comparison worked</h2>
+<p>We extracted <a href="../../name-fragments/README/">73 labels</a> from a repeated heading in the Book of Names. In the Báb’s other inventory records we took the initials of the next three words after the same label, skipping standalone و and removing one leading article for initials only. The most widely attested eligible triple won, with a fixed rule for ties. Of 54 labels with a clue, just 19 had support from multiple records. Only 31 of the 54 combinations are possible with 8–12 distinct letters drawn from the basic 28. The search retained the original spelling variants allowed by the project.</p>
+<p>In Bahá’u’lláh’s records we took the next 95 words after the name, then the following 95 as a comparison. The words had to occur in order, with at least one intervening word at each step, contain 8–12 letters without repeats and total the value of the name. We asked whether all three specified letters appeared anywhere. Separately, we required that both neighboring pairs in the extracted fragment occur more often than expected in the training data. This is a measure of familiarity. It cannot establish grammar, meaning or intent.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Sample and requirement</th>
+<th align="right">Pairs</th>
+<th align="right">Near</th>
+<th align="right">Far</th>
+<th align="right">One-sided p</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>First occurrence, total and distinctness</td>
+<td align="right">3,222</td>
+<td align="right">706</td>
+<td align="right">698</td>
+<td align="right">Descriptive</td>
+</tr>
+<tr>
+<td>Also all three letters</td>
+<td align="right">3,222</td>
+<td align="right">29</td>
+<td align="right">34</td>
+<td align="right">.7844</td>
+</tr>
+<tr>
+<td>Also both pairs favored</td>
+<td align="right">3,222</td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">.7500</td>
+</tr>
+<tr>
+<td>Later occurrence, total and distinctness</td>
+<td align="right">1,180</td>
+<td align="right">169</td>
+<td align="right">158</td>
+<td align="right">Descriptive</td>
+</tr>
+<tr>
+<td>Also all three letters</td>
+<td align="right">1,180</td>
+<td align="right">26</td>
+<td align="right">19</td>
+<td align="right">.1943</td>
+</tr>
+<tr>
+<td>Also both pairs favored</td>
+<td align="right">1,180</td>
+<td align="right">0</td>
+<td align="right">2</td>
+<td align="right">1.0000</td>
+</tr>
+</tbody></table></div>
+<p>Each cell counts windows with a match, regardless of how many ways the words could be chosen. No selection matched both the number and the three required initials in the specified order under the strict rules. The later test excluded the original search spans, including those of other names. The two samples can still share authorship, documents and ordinary expressions. See <a href="../pairs.csv">paired counts</a>, <a href="../later.csv">later counts</a> and <a href="../reproduce/">statistical details</a>.</p>
+<h2>Three specific textual links</h2>
+<p><strong>The nineteen temples.</strong> The Báb’s <a href="https://portlandiator.github.io/PI_browser/?id=BB00005&amp;paragraph=1527&amp;lang=original">last entry</a> supplies المستغيث, worth 2,041. <a href="../../constraints/commentary/">Bahá’u’lláh’s explanation</a> follows حق, طرز and شيدود in the same column. We used <strong>ح ط ش</strong> to search <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/138668664/1#463278222">a separate tablet, ¶88</a>. One selection totaled 2,041. Forty-three selections contained the letters. None did both. Including هو gives 2,052, again with no strict joint match. The tablet cautions against reading alchemy and <em>jafr</em> into the Book of the Temple. The three-word test is our conjecture.</p>
+<p><strong>The circle and the opening formula.</strong> <a href="https://portlandiator.github.io/PI_browser/?id=BB00067&amp;paragraph=25&amp;lang=original">Six names</a> connected to the <em>basmala</em> total 800. The <a href="https://portlandiator.github.io/PI_browser/?id=BB00032&amp;paragraph=67&amp;lang=original">first three names in another passage</a> give <strong>ب س م</strong> after removing the articles. These letters repeat the opening itself. We excluded the formula. Only six eligible pairs remained. There were zero near and one far match, with no positive pair matches on either side. Both p values were 1. This sample tells us very little.</p>
+<p><strong>The fourteen disconnected letters.</strong> The <a href="../../word-steps/sources/">worked example</a> gives 693. The first three terms of <a href="https://portlandiator.github.io/PI_browser/?id=BB00008&amp;paragraph=255&amp;lang=original">an ordered list</a> supply <strong>م ا ق</strong>. That same passage already contains the familiar mnemonic, so it cannot serve as a blind answer. Across 79 fixed blocks in <a href="https://portlandiator.github.io/PI_browser/?id=BH00020&amp;paragraph=1&amp;lang=original">Bahá’u’lláh’s commentary</a>, 8,535 ways of choosing four separated words used 14 distinct standard letters. None totaled 693. There was no candidate on which the additional letters could discriminate.</p>
+<h2>Can the method detect anything when a fragment really is present?</h2>
+<p>A separate agent made pairs of 95-word copies. In one copy, it replaced three separated words with an authentic three-word fragment <strong>chosen to fit both clues</strong>. The scorer ranked each copy separately, without comparing changed positions. We <a href="https://github.com/empyrien/wordofgod/commit/70c792131f4dd04ad01cbf4d6579aa8ba12cfe34">saved the decisions</a> before opening the answers.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>In 37 deliberately favorable trials</th>
+<th align="right">Total and distinctness</th>
+<th align="right">Also the three letters</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Chose the altered copy</td>
+<td align="right">35</td>
+<td align="right">37</td>
+</tr>
+<tr>
+<td>Recovered the first word</td>
+<td align="right">30</td>
+<td align="right">35</td>
+</tr>
+<tr>
+<td>Recovered all three words in order</td>
+<td align="right">28</td>
+<td align="right">33</td>
+</tr>
+<tr>
+<td>Located all three exact positions</td>
+<td align="right">7</td>
+<td align="right">9</td>
+</tr>
+<tr>
+<td>Found any candidate in the untouched copy</td>
+<td align="right">24</td>
+<td align="right">6</td>
+</tr>
+</tbody></table></div>
+<p>Repeated words make very different position choices sound identical. The method recovered the words much more often than it recovered the route.</p>
+<p>We then <a href="../recheck/">replayed 120 earlier cases</a> that fit a name value without requiring a clue from another passage. The total and distinctness alone recovered <strong>94</strong>. Three letters sampled from the answer recovered <strong>106</strong>. With the fixed initials from the Báb’s other texts, <strong>83</strong> cases had a clue, <strong>seven</strong> answers contained it and <strong>six</strong> were recovered. These artificial insertions had no intended historical link to the second source. The replay measures the cost of imposing an unrelated clue.</p>
+<p>The next useful evidence would be a passage that specifies how to select a second source or where to start reading. The numerical fit, a familiar phrase and multiple copies of the same quotation are insufficient to establish that relationship.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

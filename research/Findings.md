@@ -1,5 +1,7 @@
 # Research results on the Báb’s and Bahá’u’lláh’s Writings
 
+[Combining a name value with three letters from a second source](three-sources/README.md) selected one Arabic fragment that appears intact elsewhere. In 3,222 pairs, the clues matched 29 nearby windows and 34 farther away. A follow-up on 1,180 pairs found no reliable advantage, and the fragment did not recur in nine later pairs for the same name.
+
 [Testing 73 name labels from the Báb’s Book of Names](name-fragments/README.md) found seven places where later words in Bahá’u’lláh’s texts matched a predicted letter set. The rate did not exceed control assignments reliably. In altered copies, supplying three correct letters helped recover 106 of 120 planted fragments. The sets drawn from the Báb’s texts recovered 21.
 
 [Making each selected word determine the next position](word-steps/README.md) produced a significant advantage for decimal units in two samples. The same advantage survived scrambling the words and failed a stricter comparison. The [Báb’s worked examples](word-steps/sources.md) show how different a number and a set of permitted letters can be as clues.

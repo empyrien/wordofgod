@@ -1817,5 +1817,110 @@
         "prior_link_text": "Method"
       }
     ]
+  },
+  {
+    "title": "A value, three initials and a reading location",
+    "rows": [
+      {
+        "test": "Do a name value and three initials from another text identify nearby words?",
+        "method": "word-values",
+        "assessment": "no-support",
+        "evidence": "research/three-sources/README/",
+        "outcome": "29 of 3,222 near windows and 34 comparison windows matched",
+        "observation": "Only one near and one far window also passed both word-pair checks. No ordered initials matched the strict numerical rules.",
+        "significance": "One-sided sign tests by inventory number, threshold .0125",
+        "statistic": "Letters p = .7844 and both pairs p = .75.",
+        "prior": "Builds on the earlier name study",
+        "attribution": "The initial rule is experimental. Three records supporting the Arabic example repeat one quotation.",
+        "prior_source": "research/three-sources/protocol/",
+        "prior_link_text": "Method"
+      },
+      {
+        "test": "Does the same method work at later mentions outside the first search windows?",
+        "method": "word-values",
+        "assessment": "no-support",
+        "evidence": "research/three-sources/README/",
+        "outcome": "26 near and 19 far matches in 1,180 later pairs",
+        "observation": "The previously selected Arabic fragment did not recur in nine later pairs for its name.",
+        "significance": "One-sided sign tests by inventory number, threshold .025",
+        "statistic": "Letters p = .1943 and both pairs p = 1, with zero near and two far windows passing the latter.",
+        "prior": "Second study after seeing the first matches",
+        "attribution": "New spans can belong to previously studied documents.",
+        "prior_source": "research/three-sources/later/",
+        "prior_link_text": "Method"
+      },
+      {
+        "test": "Do the first three column initials and the final name value fit the linked tablet?",
+        "method": "word-values",
+        "assessment": "fixed-miss",
+        "evidence": "research/three-sources/README/",
+        "outcome": "No selection met both requirements for 2,041 or 2,052",
+        "observation": "One selection gave 2,041 and 43 contained the three letters. None met both.",
+        "significance": "Exhaustive enumeration in the target paragraph and two preceding paragraphs",
+        "statistic": "One relaxed match at 2,052 repeats letters and misses the initials.",
+        "prior": "The column and numerical interpretation appear in Bahá’u’lláh’s commentary",
+        "attribution": "The scattered-word prediction is experimental.",
+        "prior_source": "research/three-sources/protocol/",
+        "prior_link_text": "Method",
+        "scope": "BH00018 ¶88 with initials ح ط ش, 8–12 distinct letters and three separated words. Neighboring ¶¶86–87 also missed."
+      },
+      {
+        "test": "Do six names totaling 800 and the initials of the circle predict words after the opening formula?",
+        "method": "word-values",
+        "assessment": "inconclusive",
+        "evidence": "research/three-sources/README/",
+        "outcome": "Zero near and one far window matched in only six pairs",
+        "observation": "The formula itself was excluded. The additional pair check yielded no matches.",
+        "significance": "Exact one-sided record sign tests",
+        "statistic": "Both p values were 1. Only one record contributed any difference.",
+        "prior": "Previous six-name census",
+        "attribution": "The proposed location and letter constraint require further evidence.",
+        "prior_source": "research/three-sources/protocol/",
+        "prior_link_text": "Method"
+      },
+      {
+        "test": "Does the commentary contain four separated words forming the fourteen letters worth 693?",
+        "method": "word-values",
+        "assessment": "fixed-miss",
+        "evidence": "research/three-sources/README/",
+        "outcome": "None of the 8,535 selections of fourteen distinct standard letters gave the sum",
+        "observation": "The three proposed initials and full set had no qualifying selection to distinguish.",
+        "significance": "Complete search within 79 fixed blocks",
+        "statistic": "No inferential claim.",
+        "prior": "The mnemonic and numerical equivalence predate this project",
+        "attribution": "The source for the first three letters already contains the mnemonic.",
+        "prior_source": "research/three-sources/protocol/",
+        "prior_link_text": "Method",
+        "scope": "BH00020 in successive blocks of 95 words including the final short block. Require four nonadjacent words in order."
+      },
+      {
+        "test": "Do source initials help recover planted fragments when both clues are correct?",
+        "method": "word-values",
+        "assessment": "observed",
+        "evidence": "research/three-sources/README/",
+        "outcome": "33 of 37 planted triples recovered with the letters and 28 without them",
+        "observation": "The method chose all 37 altered copies with the letters, recovered exact positions in nine and allowed matches in six clean copies.",
+        "significance": "Blinded positive controls",
+        "statistic": "Donor selection required agreement with both clues.",
+        "prior": "Extends the earlier synthetic trial",
+        "attribution": "This measures conditional recovery only.",
+        "prior_source": "research/three-sources/protocol/",
+        "prior_link_text": "Method"
+      },
+      {
+        "test": "What if the inserted words were chosen for the name value without requiring the source letters?",
+        "method": "word-values",
+        "assessment": "observed",
+        "evidence": "research/three-sources/README/",
+        "outcome": "Six of 120 older triples recovered under the fixed source clues",
+        "observation": "Of 83 cases with a sourced clue, seven targets contained the required letters.",
+        "significance": "Retrospective calibration",
+        "statistic": "The total and distinctness recovered 94 of 120 and three correct letters taken from each answer recovered 106.",
+        "prior": "Previously scored artificial cases",
+        "attribution": "These insertions had no intended link to the additional source.",
+        "prior_source": "research/three-sources/recheck/",
+        "prior_link_text": "Method"
+      }
+    ]
   }
 ]

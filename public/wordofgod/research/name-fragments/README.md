@@ -2,6 +2,8 @@
 
 **A numerical total and three correct letters were enough to recover 106 of 120 deliberately hidden fragments in a blind test. We have not found a way to obtain those letters reliably from the Writings.** In the unaltered texts of Bahá’u’lláh, the names under study did not identify a second reading more often than alternative assignments did.
 
+[Follow-up using three initials from a second source](../three-sources/README.md) · [All paired comparisons](../three-sources/pairs.csv)
+
 [First protocol](protocol.md) · [Wider blind test](wide.md) · [All matching positions in the originals](paths.csv) · [Data and reproduction](reproduce.md)
 
 ## One match in the unaltered texts

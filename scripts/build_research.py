@@ -20,6 +20,7 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "three-sources/README.md": "Can a name, three initials and a location in a separate text identify Arabic or Persian words? Follow one fragment through 4,402 comparisons and two artificial trials.",
     "name-fragments/README.md": "Can a name identify a fragment through its value and letters? Check 73 names from the Báb’s Book of Names and two blinded Arabic and Persian trials.",
     "word-steps/README.md": "Does a word’s numerical value predict where to read next? Test six rules on the Writings of Bahá’u’lláh and the Báb, then check the apparent success in shorter works.",
     "word-steps/sources.md": "Compare the Báb’s numerical instructions with the fourteen disconnected letters, a traditional Arabic phrase and their abjad sum of 693.",
@@ -52,6 +53,12 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+three-sources/README.md three-sources/protocol.md three-sources/later.md three-sources/recheck.md three-sources/reproduce.md
+three-sources/keys.py three-sources/forecast.py three-sources/paired_plant.py three-sources/paired_trial.py three-sources/windows.py
+three-sources/linked.py three-sources/replay.py three-sources/later.py three-sources/witness.py
+three-sources/keys.json three-sources/predictions.json three-sources/answers.json three-sources/results.json
+three-sources/pairs.csv three-sources/matches.json three-sources/linked.json three-sources/replay.json
+three-sources/later.json three-sources/later.csv three-sources/witness.json
 name-fragments/README.md name-fragments/protocol.md name-fragments/reproduce.md name-fragments/wide.md
 name-fragments/model.py name-fragments/transfer.py name-fragments/generator.py name-fragments/forecast_names.py
 name-fragments/calibrate.py name-fragments/wide.py name-fragments/wide_generator.py name-fragments/wide_score.py
@@ -155,6 +162,17 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "three-sources/keys.json": ("Name values, ordered initials, sources and possible letter sets", "three-sources/protocol.md"),
+    "three-sources/predictions.json": ("Predicted copies and position choices in the paired trial", "three-sources/protocol.md"),
+    "three-sources/answers.json": ("Answers to the 37 paired trials with the seed and source coordinates", "three-sources/reproduce.md"),
+    "three-sources/results.json": ("Blind recovery and paired comparisons for names and the opening formula", "three-sources/README.md"),
+    "three-sources/pairs.csv": ("Every first marker and comparison window by inventory number", "three-sources/protocol.md"),
+    "three-sources/matches.json": ("All three-word selections meeting the numerical and letter rules", "three-sources/README.md"),
+    "three-sources/linked.json": ("Table and disconnected letters results, plus one phrase check", "three-sources/reproduce.md"),
+    "three-sources/replay.json": ("Earlier insertions scored with initials from the Báb’s texts", "three-sources/recheck.md"),
+    "three-sources/later.json": ("Later windows, repetitions of the fragment and comparison with consecutive text", "three-sources/later.md"),
+    "three-sources/later.csv": ("Paired counts from later markers outside the original spans", "three-sources/later.md"),
+    "three-sources/witness.json": ("Repeated wording around the initial clues and coordinates for the Arabic example", "three-sources/reproduce.md"),
     "name-fragments/source.json": ("Name labels and candidate letter sets in the Báb’s texts", "name-fragments/protocol.md"),
     "name-fragments/transfer.json": ("Divine names and candidate sets in the unaltered texts", "name-fragments/README.md"),
     "name-fragments/paths.csv": ("Ordered selections following the name labels", "name-fragments/reproduce.md"),
