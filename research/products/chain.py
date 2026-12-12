@@ -60,7 +60,7 @@ def best_gram(seq,n):
 
 def blocks(d,k):
     # First collect unique k-grams on the shortest witness, then intersect.
-    ref=min(range(3),key=lambda i:len(d[i]['z']))
+    ref=min(range(len(d)),key=lambda i:len(d[i]['z']))
     s=d[ref]['z'];c=Counter(s[i:i+k]for i in range(len(s)-k+1))
     grams={g for g,n in c.items()if n==1}
     table=[]
