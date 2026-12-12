@@ -1,0 +1,5 @@
+# Before two more copies
+
+INBA 35 p. 293 proceeds directly from the salutation to Persian. Neither the quotation nor the response under investigation appears at the expected point. That is consistent with an abridged version omitting the material addressed to the correspondent. It does not date this version or establish the absence of that material from any original.
+
+Predict in advance that **INBA 33 p. 101ff. and Princeton 19 folio 24b onward** both retain the address, the passage with the two parts of Q 16 verse 69, and the four terms خضر تجلي انوار مرايا in that order after the fruit. Count only words between that quotation and the start of the Persian treatment of the seven stages. Check whether the preamble ends with the same blessing on Muḥammad in the short reading. A second omission or a different order is a miss. If either copy is unavailable leave it pending. An exact match would establish the presence of the printed reading in those copies. This cannot resolve the attribution or demonstrate unprinted language.

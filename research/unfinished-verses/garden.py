@@ -1,8 +1,7 @@
 """Recheck the six citations and describe the density and order of four selected words."""
 import re,sys,json
-from collections import Counter,defaultdict
-from itertools import permutations
-from tails import HERE,quran,records,paragraphs,tokens,Path,sk
+from collections import Counter
+from tails import HERE,quran,records,paragraphs,tokens,Path
 from inventory import normalize
 
 # Positions from the first word of each verse, inclusive. Q 12:96 starts with the verb of casting.
@@ -10,7 +9,6 @@ segments={94:(6,12),95:(2,6),96:(5,9),97:(3,8),91:(2,6),101:(1,100)}
 # Deliberately inclusive surface strings for the four groups. No upper-case distinction.
 groups=['مرات|مراة|مرايا|مرءات','انوار','تجلي','خضر']
 pat=re.compile('|'.join('('+g+')' for g in groups))
-orders=[''.join(x) for x in permutations('1234')]
 
 def search(w,width):
     hits=[]
@@ -25,7 +23,7 @@ def search(w,width):
             if j-i>=width:break
             if d not in seen:order+=d;seen.add(d);places.append(j)
             if len(order)==4:break
-        if len(order)>=3:out.append([order,places])
+        if len(order)==4:out.append([order,places])
     return out
 
 def quotes(q,paras):
@@ -55,11 +53,13 @@ def run(f,q):
         obj=results.setdefault(a,dict(records=0,words=0,groups=[0]*4))
         obj['records']+=1
         w=[]
-        for j,p in enumerate(paras,1):
+        for p in paras:
             items=normalize(p).split()
             w.extend(items)
         obj['words']+=len(w)
-        for z,r in enumerate(groups):rx=re.compile(r);obj["groups"][z]+=sum(1 for v in w if (rx.search(v)))
+        for z,r in enumerate(groups):
+            rx=re.compile(r)
+            obj["groups"][z]+=sum(1 for v in w if rx.search(v))
         for seq,places in search(w,40):
             if len(seq)==4:
                 matches.append([k,seq,[i+1 for i in places],[w[i] for i in places]])
