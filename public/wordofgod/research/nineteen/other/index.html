@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/nineteen/other/">
+<meta name="description" content="Can nineteen prayers be identified after their letter markers are removed? See the results and checks on other works.">
+<title>Can the bodies of nineteen prayers identify their letters? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Can the bodies of nineteen prayers identify their letters?</h1>
+<p>The Báb’s <a href="../../prayer-witness/README/">nineteen prayer openings</a> explicitly name successive letters of بسم الله الامنع الاقدس. Does the language after the opening identify the letter once the clue is removed? Neither primary test met the threshold set in the <a href="../protocol/">protocol</a>.</p>
+<p>We removed each opening through the first letter marker, the remaining standalone letter names and words found in ten or more of the nineteen passages. We compared the 18 pairs assigned the same letter with the other 153 pairs. To keep nearby prayers relatively close together, we shuffled the actual labels within consecutive groups of five, five, five and four, 49,999 times. Both primary tests had an upper-tail threshold of .025. The answers were known in advance. This is an association study.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Measure</th>
+<th align="right">Local shuffle p</th>
+<th align="right">Unrestricted p</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Average similarity of words, letters, endings and remainders</td>
+<td align="right">.04730</td>
+<td align="right">.08670</td>
+</tr>
+<tr>
+<td>Share of each prayer’s own named letter</td>
+<td align="right">.64518</td>
+<td align="right">.77100</td>
+</tr>
+<tr>
+<td>Remainders alone, exploratory component</td>
+<td align="right">.00312</td>
+<td align="right">.01812</td>
+</tr>
+</tbody></table></div>
+<p>Five of the 13 prayers with a repeated letter had the same label as their nearest neighbor. <a href="../prayers.json">Measurements</a></p>
+<h2>Why the small p-value merits caution</h2>
+<p>For each remaining word we divided its abjad value by 19 and counted how often each remainder occurred. We used cosine similarity to compare the resulting profiles. Same-letter pairs were on average .08452 more similar. This was one of several components. We selected it after the primary tests missed.</p>
+<ul>
+<li><a href="../challenge.json">Additional comparisons</a> gave .00688 when labels were shuffled among prayers of similar length and .00540 when each pair’s shared words were excluded. Keeping the frequent words in the original local test gave .00750. Of 10,000 mappings including Eastern abjad, 196 matched or exceeded its result. One of 19 rotations did so. Dividing by 25, 35 or 39 gave larger raw differences than 19.</li>
+<li>Sixteen of the 18 same-letter pairs involve <strong>alif or lám</strong>. With their nine positions fixed, 2 of 126 assignments of five alifs and four láms gave at least the observed separation within that subset. <a href="../diagnostics.json">Letter-by-letter breakdown</a></li>
+<li>The <a href="../challenge/">follow-up</a> assigned two possible nineteen-letter formulas to the first nineteen numbered <em>Kitáb al-Váḥid</em> epistles. Neither assignment is stated in the source. The local permutation results were .46184 and .24408. Scrambling the alphabet gave .4349 and .1312. Neither analogy transferred.</li>
+</ul>
+<p>The component is worth testing again in a separately attested sequence of letter prayers. It currently supplies no dependable way to predict an unknown letter.</p>
+<h2>Looking nineteen words ahead</h2>
+<p>The <a href="../lag.json">distance comparison</a> used complete 19-token blocks in paragraphs of at least 190 tokens. The score is the rate at distance 19 minus the mean rate at 18 and 20. The second comparison excludes identical words and requires abjad values for both words. These differences are proportions. We kept one copy per normalized text and required usable comparisons at all three distances.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Records contributing</th>
+<th align="right">Identical words</th>
+<th align="right">Equal remainders for different words</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Báb, 79</td>
+<td align="right">−.031124</td>
+<td align="right">−.001525</td>
+</tr>
+<tr>
+<td>Bahá’u’lláh, 414</td>
+<td align="right">−.000524</td>
+<td align="right">+.000446</td>
+</tr>
+<tr>
+<td>Two nineteenth-century Arabic prose comparisons, separately</td>
+<td align="right">−.003203, −.001296</td>
+<td align="right">+.001627, −.001809</td>
+</tr>
+<tr>
+<td>Ṣaḥīfa Sajjādiyya, Arabic prayers</td>
+<td align="right">+.000093</td>
+<td align="right">+.003421</td>
+</tr>
+</tbody></table></div>
+<p>Among the 414 Bahá’u’lláh records, 206 had a positive remainder difference and 205 had a negative one. Three tied. The comparison texts illustrate variation in ordinary texts. They are a small set and cannot control for genre or period.</p>
+<p><strong>A local result was much clearer.</strong> The largest positive contribution for identical words in the Báb’s records came from BB00116, with 298 matches at 19 versus 3 at 18 and 105 at 20 over 1,022 starting positions. Its sixth paragraph alone accounted for 296 of the 298. <a href="../README/">Following that lead</a> uncovered the paired assurances and led to the <a href="../friday/">Friday prayers</a>.</p>
+<p><a href="../../choice/README/">Testing the contribution of abjad to word choice</a> · <a href="../../prayer-witness/dotless/">The previously described dotless prayer</a> · <a href="../reproduce/">Reproduce</a></p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

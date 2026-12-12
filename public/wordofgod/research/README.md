@@ -1,5 +1,9 @@
 # Reading and reproducing the research
 
+[The Báb’s Friday prayers](nineteen/friday.md) · [Four prayers of light](nineteen/lights.md) · [Two counts in the Long Healing Prayer](nineteen/README.md) · [Reproduce the studies](nineteen/reproduce.md)
+
+[The nineteen masked prayers](nineteen/other.md) · [A dotless prayer](prayer-witness/dotless.md) · [Restoring words with abjad](choice/README.md)
+
 [Can a number and three initials from separate texts identify a fragment?](three-sources/README.md) · [Later occurrences](three-sources/later.md) · [Reproduction and data](three-sources/reproduce.md)
 
 [Do names identify scattered words?](name-fragments/README.md) · [Candidate letter sets](name-fragments/source.json) · [Reproduce both blind tests](name-fragments/reproduce.md)

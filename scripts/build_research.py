@@ -20,6 +20,12 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "nineteen/friday.md": "Compare the two Arabic Friday prayers of the Báb. An attribute and a named letter exchange positions in the day and eve petitions.",
+    "nineteen/README.md": "Nineteen paired assurances of the Báb lead to two counts in the Long Healing Prayer. Compare the Arabic editions, manuscript readings and illustrated counts.",
+    "nineteen/lights.md": "Recover the abjad alphabet in the Báb’s prayers of light and check five predictions against the Prayer of Affirmation.",
+    "nineteen/other.md": "Can nineteen prayers be identified after their letter markers are removed? See the results and checks on other works.",
+    "choice/README.md": "Does Eastern abjad help put missing words back? A model compares 14,226 Arabic and Persian word pairs with 199 shuffled alphabets.",
+    "prayer-witness/dotless.md": "Check a previously described dotless prayer of the Báb against its manuscript and over three million other windows.",
     "three-sources/README.md": "Can a name, three initials and a location in a separate text identify Arabic or Persian words? Follow one fragment through 4,402 comparisons and two artificial trials.",
     "name-fragments/README.md": "Can a name identify a fragment through its value and letters? Check 73 names from the Báb’s Book of Names and two blinded Arabic and Persian trials.",
     "word-steps/README.md": "Does a word’s numerical value predict where to read next? Test six rules on the Writings of Bahá’u’lláh and the Báb, then check the apparent success in shorter works.",
@@ -53,6 +59,22 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+nineteen/README.md nineteen/friday.md nineteen/friday.svg nineteen/lights.md nineteen/other.md
+nineteen/reproduce.md nineteen/protocol.md nineteen/comparisons.py nineteen/prayers.py nineteen/prayers.json
+nineteen/lag.py nineteen/lag.json nineteen/challenge.md nineteen/challenge.py nineteen/challenge.json
+nineteen/diagnostics.py nineteen/diagnostics.json nineteen/square-plan.md nineteen/square.py nineteen/square.json
+nineteen/figures.py nineteen/pairs.svg nineteen/witness.md nineteen/healing.svg nineteen/healing-plan.md
+nineteen/healing.py nineteen/healing.json nineteen/healing-editions.md nineteen/healing-witness.md
+nineteen/double-plan.md nineteen/double.py nineteen/double.json nineteen/colors-plan.md nineteen/colors.py
+nineteen/colors.json nineteen/anchor-plan.md nineteen/anchor.py nineteen/anchor.json
+nineteen/affirmation-plan.md nineteen/affirmation.py nineteen/affirmation.json
+nineteen/attributes-plan.md nineteen/attributes.py nineteen/attributes.json
+nineteen/mirror-plan.md nineteen/mirror.py nineteen/mirror.json nineteen/alignment.py nineteen/alignment.json
+prayer-witness/README.md prayer-witness/check.py prayer-witness/dotless.md
+prayer-witness/constraint.py prayer-witness/constraint.json
+choice/README.md choice/protocol.md choice/check.py choice/sample.py choice/study.py choice/results.json
+choice/diagnose.py choice/diagnose.json choice/sensitivity.py choice/sensitivity.json
+choice/transfer.py choice/transfer.json
 three-sources/README.md three-sources/protocol.md three-sources/later.md three-sources/recheck.md three-sources/reproduce.md
 three-sources/keys.py three-sources/forecast.py three-sources/paired_plant.py three-sources/paired_trial.py three-sources/windows.py
 three-sources/linked.py three-sources/replay.py three-sources/later.py three-sources/witness.py
@@ -162,6 +184,24 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "nineteen/mirror.json": ("Day and eve predictions of initial letters and complete Arabic words", "nineteen/friday.md"),
+    "nineteen/alignment.json": ("Alignment of all petitions and comparison with 27 cyclic shifts", "nineteen/friday.md"),
+    "nineteen/attributes.json": ("Predictions of named letters from attributes before relative pronouns", "nineteen/attributes-plan.md"),
+    "nineteen/affirmation.json": ("Five predicted letters and fourteen comparisons of alphabet order", "nineteen/affirmation-plan.md"),
+    "nineteen/anchor.json": ("Recurring word markers and the alphabet in four prayers of light", "nineteen/anchor-plan.md"),
+    "nineteen/colors.json": ("Initial predictions and fixed positions in the four color prayers", "nineteen/colors-plan.md"),
+    "nineteen/double.json": ("Pairs of columns giving the same letter over successive paragraphs", "nineteen/double-plan.md"),
+    "nineteen/square.json": ("Locations of repeated forms of widths 5 through 40 and paired verbs", "nineteen/square-plan.md"),
+    "nineteen/healing.json": ("Counts in two Arabic settings of the Long Healing Prayer", "nineteen/healing-editions.md"),
+    "nineteen/lag.json": ("Rates of repetition at distances 18, 19 and 20", "nineteen/protocol.md"),
+    "nineteen/prayers.json": ("Masked prayer bodies and letter labels", "nineteen/protocol.md"),
+    "nineteen/challenge.json": ("Shuffled letter values and transfer to the Kitáb al-Váḥid", "nineteen/challenge.md"),
+    "nineteen/diagnostics.json": ("Repeated prayer labels and two alphabet readings in the Red prayer", "nineteen/other.md"),
+    "prayer-witness/constraint.json": ("The dotless prayer and all other 320-token windows", "prayer-witness/dotless.md"),
+    "choice/results.json": ("Paired word assignment and 199 alternative letter mappings", "choice/protocol.md"),
+    "choice/diagnose.json": ("Spelling controls for paired word restoration", "choice/README.md"),
+    "choice/sensitivity.json": ("Shuffling within decimal bands and removing feature groups", "choice/README.md"),
+    "choice/transfer.json": ("Paired word choices in an additional author and longer contexts", "choice/README.md"),
     "three-sources/keys.json": ("Name values, ordered initials, sources and possible letter sets", "three-sources/protocol.md"),
     "three-sources/predictions.json": ("Predicted copies and position choices in the paired trial", "three-sources/protocol.md"),
     "three-sources/answers.json": ("Answers to the 37 paired trials with the seed and source coordinates", "three-sources/reproduce.md"),

@@ -1,23 +1,23 @@
 # Which methods have been tested?
 
-The register covers 141 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 161 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Numerical word positions and shared openings | 1 | 9 | 1 | 0 | 0 | 2 |
-| Recovering words and word order from abjad values | 3 | 10 | 2 | 0 | 0 | 9 |
-| Letter skips, paragraph endings and repeating keys | 2 | 9 | 0 | 0 | 0 | 5 |
-| Square grids imposed on prose | 0 | 1 | 0 | 0 | 0 | 0 |
-| Manuscript diagrams, marks and spacing | 0 | 0 | 3 | 2 | 0 | 2 |
-| Abjad totals, divisibility and periodicity | 0 | 6 | 1 | 2 | 0 | 5 |
-| Name forms, letter changes and order | 2 | 4 | 2 | 3 | 0 | 9 |
+| Recovering words and word order from abjad values | 3 | 12 | 3 | 0 | 0 | 10 |
+| Letter skips, paragraph endings and repeating keys | 3 | 11 | 0 | 0 | 0 | 9 |
+| Square grids imposed on prose | 0 | 1 | 0 | 0 | 0 | 1 |
+| Manuscript diagrams, marks and spacing | 0 | 0 | 3 | 2 | 0 | 4 |
+| Abjad totals, divisibility and periodicity | 1 | 7 | 1 | 2 | 0 | 6 |
+| Name forms, letter changes and order | 2 | 4 | 4 | 3 | 0 | 9 |
 | Calendar order and groups of nineteen | 0 | 2 | 1 | 0 | 0 | 0 |
 | Quotation, vocabulary and passage retrieval | 2 | 3 | 1 | 0 | 0 | 10 |
 | Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 2 |
 | Author-stated numbers, names and units | 0 | 0 | 2 | 1 | 0 | 7 |
 | Abjad tables as model weights | 0 | 1 | 0 | 0 | 0 | 1 |
 | Transfer of original features into English | 1 | 3 | 0 | 0 | 1 | 1 |
-| Dots, roots, doubled letters and changes of alphabet | 0 | 0 | 0 | 0 | 4 | 0 |
+| Dots, roots, doubled letters and changes of alphabet | 0 | 0 | 0 | 0 | 4 | 1 |
 
 ## How to read a result
 
@@ -90,9 +90,15 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Does the same method work at later mentions outside the first search windows?](three-sources/README.md) 26 near and 19 far matches in 1,180 later pairs. The previously selected Arabic fragment did not recur in nine later pairs for its name. One-sided sign tests by inventory number, threshold .025. Letters p = .1943 and both pairs p = 1, with zero near and two far windows passing the latter.
 
+- **No reliable support.** [Does the apparent remainder signal identify the order of another collection?](nineteen/other.md) Neither prescribed invocation transferred to nineteen epistles. The exploratory component in the first work gave p = .00312. Sixteen of eighteen matched pairs shared alif or lám. Threshold .025 on each comparison. Local p = .46184 and .24408. Alphabet p = .4349 and .1312.
+
+- **No reliable support.** [Do identical words or equal remainders recur more often at distance 19?](nineteen/other.md) The pooled results gave no consistent advantage. BB00116 had a large local peak in repeated words. Descriptive comparison with 18 and 20. For unequal words, 206 Bahá’u’lláh records had positive differences and 205 negative.
+
 - **Inconclusive.** [If words can be drawn from anywhere in the text, how much does knowing the first one help?](word-bags/README.md) Thousands of possible sequences remain. Across 19 four-value bags, the median count in INBA 49 fell from 200,640 ordered sequences to 4,704 with the correct first word.
 
 - **Inconclusive.** [Do six names totaling 800 and the initials of the circle predict words after the opening formula?](three-sources/README.md) Zero near and one far window matched in only six pairs. The formula itself was excluded. The additional pair check yielded no matches.
+
+- **Inconclusive.** [Does the paired word result isolate modular arithmetic?](choice/README.md) The interval for equality and remainder features alone includes zero. With richer spelling controls the probability gain remained but the gain in accuracy disappeared.
 
 - **Observed.** [Can four unknown words and their order be recovered from scrambled abjad values?](word-bags/README.md) 15 of 19 passages recovered blind from the complete volume. With the source pages withheld the decoder recovered two. An independently scored scenario supplied the true first word and resolved all 19 in the complete volume.
 
@@ -112,6 +118,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [What if the inserted words were chosen for the name value without requiring the source letters?](three-sources/README.md) Six of 120 older triples recovered under the fixed source clues. Of 83 cases with a sourced clue, seven targets contained the required letters.
 
+- **Observed.** [Does abjad improve assignment of two words to two blanks?](choice/README.md) A small gain in probability estimates met the advance criterion. The net gain in accuracy was three pairs in 14,226, with half credit for ties.
+
 ## Letter skips, paragraph endings and repeating keys
 
 **When to revisit.** Fix the key, alphabet, direction, offsets and target text before opening a fresh sample. Include all tried keys and compare the entire output with ordinary Arabic or Persian.
@@ -119,6 +127,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Exact prediction missed.** [Does the word for sickness formed by the fourth invocation recur in the closing petitions?](constraints/letters.md) No occurrence of سقم in the specified close. In the normalized PI text of BH00870 paragraphs 46 and 47 the contiguous string سقم occurred zero times, even inside longer words. The test did not accept synonyms.
 
 - **Exact prediction missed.** [Do the Báb’s compatible maps reproduce any Aqdas answer opening?](order/anagram.md) None of the 96 maps matched in 81 eligible pairs. In the first 15 normalized letters of each of 81 sufficiently long original Questions and Answers pairs, no compatible positional map reproduces the full answer opening.
+
+- **Exact prediction missed.** [Can the opening formula locate the sequence in Yellow and White?](nineteen/lights.md) Both opening predictions missed. Neither BB00212 nor BB00254 begins the sequence with the specified three tokens in the pinned text.
 
 - **No reliable support.** [Does the Báb’s Qayyúm key unlock the Arabic Hidden Words?](plaintext/README.md) No sentence recovered. We decoded all 71 final letters using the Báb’s four-letter title word as a repeating key. The result scored below all 39 ordinary Arabic prose samples. No after three tests. Raw p = .0436 for the keyed reading. Holm-adjusted p = .1308.
 
@@ -138,6 +148,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Do the same day or letter markers give an opening formula in Bahá’u’lláh’s records?](order/README.md) Four records had at least three cues and none had the opening. The longest sequence contained only four letters. Neither long pattern matched even its first two letters. Marker coverage in 11,659 nonempty records. 141 records contained at least one marker. The test took the first match per paragraph.
 
+- **No reliable support.** [Does a word before a common marker reproduce the abjad alphabet elsewhere?](nineteen/lights.md) No external record reached 26 letters under the rule. The four development prayers supplied 109 of 112. The best outside result was BB00681 at 23. Fixed score threshold. The two nineteen-letter formulas also fell short. No Bahá’u’lláh record gave enough merged endings.
+
+- **No reliable support.** [Do affirmation titles imply forward order and negation titles reverse order?](nineteen/lights.md) None of fourteen met the specified order and threshold. One negation prayer gives all 28 letters in forward abjad order. At least 26 letters required. Missing markers can shift later entries. BB00127 uses a different alphabet order.
+
 - **Observed.** [Final alif in the commentary on Joseph](bab/README.md) Frequent ending. 112 of 117 selected Arabic paragraphs end in alif. The mean paragraph rate among all words was 18.1%.
 
 - **Observed.** [Does the Báb give instructions involving the first letter of a group of ten?](partial-inventory/README.md) The inventory and manuscript identify an instruction in BB00421. The normalized phrase راس كل عشرة occurs in BB00421 ¶1. The scan places part of the associated list in the margin. The intended input for a cross-author application remains unspecified.
@@ -148,11 +162,21 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [Do the four other letter addresses identify a person commemorated by Bahá’u’lláh?](order/README.md) They spell Mírzá Mihdí’s name in order. The only other eligible quartet in the search is in BH03402. Its four letters occur at positions 1, 1, 3 and 4. The repeated address and the name prediction held. The complete written name and the additional initials prediction missed.
 
+- **Observed.** [Can the Red prayer’s two letter positions detect another ordered sequence?](nineteen/lights.md) The primary rule located the Green prayer. Each position supplies 27 correct initials in each prayer. The mismatches differ.
+
+- **Observed.** [Can the five departures in BB00681 predict the later named letters?](nineteen/lights.md) All five named letters matched the recorded predictions. The explicit series gives all 28 letters in Eastern abjad order.
+
+- **Observed.** [Does the attribute before a relative pronoun predict the letter after dhát?](nineteen/friday.md) 55 correct predictions and 39 abstentions in six further Báb records. All attempts came from two related day texts. One Bahá’u’lláh paragraph qualified but gave no prediction.
+
+- **Observed.** [Do letter and attribute exchange places in the companion Friday prayer?](nineteen/friday.md) 26 of 28 initials agreed after reversing the positions. The named alphabet proceeds forward in both prayers. The overlapping excerpt gave nine of nine.
+
 ## Square grids imposed on prose
 
 **When to revisit.** Identify textual or manuscript evidence for the dimensions, orientation, starting point and reading path before scoring another grid.
 
 - **No reliable support.** [Names and sums in 5 × 5, 9 × 9 and 19 × 19 Arabic grids](geometry/grids.json) No excess detected. 521 opening grids yielded no equal-line square. One Aqdas diagonal spells Bahá. No. All 18 adjusted p-values were 1.000 for diagonal equality, border divisibility and name hits.
+
+- **Observed.** [Where else do nineteen rows of nineteen words have two changing positions?](nineteen/README.md) Only BB00116 met the single-paragraph rule. Across breaks, the rule also found the Red prayer and the Long Healing Prayer.
 
 ## Manuscript diagrams, marks and spacing
 
@@ -172,9 +196,15 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [Names in six chambers of the Star Tablet](geometry/manuscript/README.md) Matched counts, unequal sums. 19 designated positions. Mirrored arm pairs have 3 and 3, then 4 and 4 positions. Their name values differ in both pairs.
 
+- **Observed.** [Do the named letters in the nineteen prayer openings survive a manuscript check?](prayer-witness/README.md) All nineteen markers are legible in sequence. The headings include an uncertain numeral, but the markers form the same nineteen-letter invocation.
+
+- **Observed.** [Does the apparently missing ‘ayn petition occur between sīn and fāʾ?](nineteen/friday.md) Both the expected letter and attribute appear. The manuscript and PI paragraph 17 agree. The original calculation took only one marker per paragraph.
+
 ## Abjad totals, divisibility and periodicity
 
 **When to revisit.** Specify the modulus or period and normalization from a source independent of the observed peak. Fix passage boundaries, repeated formulas and corrections for the full search.
+
+- **Exact prediction missed.** [Do both Long Healing Prayer counts hold across copies and word divisions?](nineteen/healing-editions.md) Both counts change. The 744 and 775 totals fail for the 40-response printed version and when the Reference Library conjunctions are attached.
 
 - **No reliable support.** [Aqdas paragraph sums divisible by 9 or 19](aqdas/results.json) No excess detected. 18 of 190 paragraphs were multiples of 9 and 11 were multiples of 19. Shifted boundaries averaged 21.07 and 9.97. No. Both Holm-adjusted p-values were .824. The numbered paragraph divisions are editorial.
 
@@ -187,6 +217,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **No reliable support.** [Do the saved passage series show lag-9, lag-19 or spectral periodicity?](handoff-review.md) No tested period cleared the nominal .05 threshold. The comparison covered three saved passage series in notebook cell 13. No nominally significant permutation result. The smallest unadjusted p across the reported lag and spectral comparisons was .0619.
 
 - **No reliable support.** [Do different words with the same abjad totals as the preceding images predict the sequence?](imagery/README.md) 7 of 897 slots against 6.08 expected under displaced clues. The constrained method supplied 407 guesses. Empty slots count as misses. Exact copies of the image term after article removal were excluded. Within-author clue displacement, 9,999 permutations. Follow-up p = .4046. No full set recovered.
+
+- **No reliable support.** [Can prayer bodies identify their letters after removing the opening?](nineteen/other.md) Neither primary measure met the .025 threshold. Five of thirteen repeated-label prayers had a nearest neighbor with their own label. Local label permutation. Joint similarity p = .04730 and own-letter share p = .64518.
 
 - **Inconclusive.** [The Báb’s chapter openings divisible by 171](headers-review.md) Arithmetic confirmed in one witness. Six manuscript occurrences reduce to three distinct letter strings. All begin with alif–lām–mīm.
 
@@ -203,6 +235,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Can forms of address resolve a name written in shortened decimal values?](constraints/letters.md) Five spellings for 1454 reduce to Mahdí alone. The full spelling of the letter values, 104540, leaves one answer among 68,988 word types. A word following the exact preceding term was unavailable.
 
 - **Observed.** [How well does 693 identify the Báb’s four-word mnemonic?](word-steps/sources.md) 138 matching totals narrowed to nine BB occurrences without repeated letters. Eight show the familiar phrase and one interchanges two letters. The corresponding BH screen has 338 totals and no repeat-free match.
+
+- **Observed.** [Do the two forms of Muqtadir match counts in the Long Healing Prayer?](nineteen/README.md) 744 and 775 in the Reference Library Arabic under a specific convention. The article adds 31, equal to the introduction and short coda combined.
 
 ## Name forms, letter changes and order
 
@@ -223,6 +257,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Inconclusive.** [Does the Báb explicitly say to replace yāʾ with alif?](ya-source/README.md) No verified instruction in the sources searched. A digital transcription of Qayyúmu’l-Asmáʾ chapter 48 reads yāʾ at a critical point. Two different manuscript images have bāʾ. The passage describes earlier knowledge of the Book.
 
 - **Inconclusive.** [Do the same title and number predict a name in the Báb’s correspondence?](constraints/README.md) Three predictions, one qualified editorial corroboration and two unresolved. The family letter has 92. A note identifies Muḥammad but prints 91. We found no independent copy spelling out the predicted word in place.
+
+- **Inconclusive.** [Can the past verb give the exact future verb in each pair?](nineteen/README.md) The mechanical spelling change recovered 13 of 19. It gave six of seven and seven of twelve forms in the two runs.
+
+- **Inconclusive.** [Does the day prayer supply the complete Arabic attribute on the eve?](nineteen/friday.md) 17 of 28 complete forms and 8 of 9 in a related excerpt. The longer comparison missed its 24-word threshold. The shorter met its eight-word threshold.
 
 - **Could not test.** [Can the prayer’s specific threefold letter change be tried in other Additional Tablets?](sequence-echo/README.md) No eligible comparison outside the prayer. The prayer supplied 22 consecutive groups of three four-letter names under the repeated address rule. None of the other 874 entries supplied one such group.
 
@@ -367,3 +405,5 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Reported only.** [A change of cipher near a word meaning “number” or “letter”](handoff-review.md) Initial signal weakened. The handoff reports 0/25 comparisons passed once cue windows were separated and compared with shifted positions.
 
 - **Reported only.** [Doubled letters and the last two letters of a passage](handoff-review.md) Written endings vary. The contributor reports different ending-letter distributions across the Arabic Bayán, Aqdas and Qur’án and no modular result for doubled letters.
+
+- **Observed.** [Is the 320-word dotless passage distinctive elsewhere?](prayer-witness/dotless.md) No other 320-token window met this restriction. BB00432 has 141 distinct forms across the restricted portion under the stated spelling convention.

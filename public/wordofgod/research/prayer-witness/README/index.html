@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nineteen letter prayers in INBA 1</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Nineteen letter prayers in INBA 1</h1>
+<p><strong>The photographed copy supports the sequence</strong> بسم الله الامنع الاقدس, with spaces supplied. There are nineteen successive prayer openings with explicit letter names. The count survives uncertain ordinal headings. This checks <a href="../../order/README/">the inventory result</a> against its cited source, so the two readings do not constitute independent manuscript witnesses.</p>
+<p>The <a href="https://afnanlibrary.org/d/inba_v001/?page=70">Afnan Library volume</a> has 82 PDF images. <a href="https://portlandiator.github.io/PI_browser/?id=BB00070&amp;paragraph=1&amp;lang=original">BB00070</a> gives INBA01:129.05–147.08 and links to viewer page 131. Use <a href="https://www.datocms-assets.com/74307/1659038320-inba_v001.pdf#page=70">PDF images 70–79</a> to find the passage. R and L mean the right and left text blocks as displayed, read in that order. These locators avoid assuming a constant offset or independently verified manuscript pagination.</p>
+<h2>Reading map</h2>
+<p>The table locates the <strong>letter</strong>. Three openings cross a page boundary. The first identifier uses يوم and the rest use حرف. Letter names are normalized. Positions count physical units without sorting by the headings.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>PDF</th>
+<th>Position</th>
+<th>PI body ¶</th>
+<th>Name in order</th>
+<th>Observation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>70R</td>
+<td>1</td>
+<td>2</td>
+<td>الباء</td>
+<td>Second heading low on 70R</td>
+</tr>
+<tr>
+<td>70L</td>
+<td>2, 3</td>
+<td>4, 6</td>
+<td>السين، الميم</td>
+<td>Second identifier at top, third heading near middle</td>
+</tr>
+<tr>
+<td>71R, L</td>
+<td>4, 5</td>
+<td>8, 10</td>
+<td>الألف، اللام</td>
+<td>Fourth and fifth</td>
+</tr>
+<tr>
+<td>72R, L</td>
+<td>6, 7</td>
+<td>12, 14</td>
+<td>اللام، الهاء</td>
+<td>Similar headings on facing pages</td>
+</tr>
+<tr>
+<td>73R, L</td>
+<td>8, 9</td>
+<td>16, 18</td>
+<td>الألف، اللام</td>
+<td>Eighth and ninth</td>
+</tr>
+<tr>
+<td>74R, L</td>
+<td>10, 11</td>
+<td>20, 22</td>
+<td>الألف، الميم</td>
+<td>Eleventh heading low on 74R</td>
+</tr>
+<tr>
+<td>75R</td>
+<td>12, 13</td>
+<td>24, 26</td>
+<td>النون، العين</td>
+<td>Twelfth heading low on 74L</td>
+</tr>
+<tr>
+<td>75L</td>
+<td>14</td>
+<td>28</td>
+<td>الألف</td>
+<td>Continues onto 76R</td>
+</tr>
+<tr>
+<td>76R, L</td>
+<td>15, 16</td>
+<td>30, 32</td>
+<td>اللام، الألف</td>
+<td>Fifteenth opens هو الله</td>
+</tr>
+<tr>
+<td>77R, L</td>
+<td>17, 18</td>
+<td>34, 36</td>
+<td>القاف، الدال</td>
+<td>Eighteenth heading on 77L</td>
+</tr>
+<tr>
+<td>78R</td>
+<td>19</td>
+<td>38</td>
+<td>السين</td>
+<td>Followed by a different instruction on 78L</td>
+</tr>
+</tbody></table></div>
+<h2>What the headings establish</h2>
+<ul>
+<li><strong>70R, first line.</strong> PI ¶1 reads اربعة عشر (fourteen). The compressed hand is compatible with that reading, with moderate confidence. Its scope is unclear. On 75L–76R the fourteenth prayer runs into the fifteenth in the same format. I see no closing formula or new collection heading there. The images establish neither why the numeral occurs nor whether the last five were added later.</li>
+<li><strong>72R and 72L.</strong> Both headings appear to read السادس (sixth), with similar final strokes. PI ¶13 gives السابع (seventh) on the left. Treat the apparent repetition as probable, pending a second reader. The two bodies clearly distinguish lām and hāʾ.</li>
+<li><strong>74L and 77L.</strong> PI ¶¶23 and 35 both give الثامن قبل عشر. The former looks closer to الثاني قبل عشر (compare الثاني on 70R), but the letters run together. Confidence in that distinction is limited. Retain PI&#39;s reading in the data. The nūn at the top of 75R and dāl on 77L are distinct whatever the ordinal.</li>
+<li><strong>78L–79R.</strong> PI ¶39 directs that the following prayer be read after each day&#39;s prayer. The next line of text after the invocation includes حروف تسعة قبل عشر (¶40). This supports nineteen letters. The text tapers to a close on 79R at the end of ¶41. I did not find ¶¶42–43 in this continuous passage. They do not enter the count.</li>
+</ul>
+<h2>Repeat the comparison</h2>
+<p>From the site root run Python 3.9 or later with the <a href="../../partial-inventory/snapshot.json">pinned collection</a>.</p>
+<pre><code class="language-sh">python3 -B research/prayer-witness/check.py ../PI_browser/data/collection
+</code></pre>
+<p>The script checks manual readings against the first named marker in every matching PI paragraph and prints the preceding heading. It does no handwriting recognition. For visual review use the linked library PDF (SHA-256 <code>69fe57e6879d8921e9f97725e45763906b23e1cfd8fa8df9afff41f616b79ac2</code>) and render locally with <code>pdftoppm -f 70 -l 79 -scale-to 2200 -png inba_v001.pdf spread</code>. No scans are redistributed.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

@@ -1,5 +1,11 @@
 # Research results on the Báb’s and Bahá’u’lláh’s Writings
 
+[The Báb’s two Friday prayers](nineteen/friday.md) name all 28 letters in the same order. An attribute precedes the named letter by day and follows it on the eve. The day text predicted 26 of 28 initials and 17 complete words in the eve text. [Five earlier predictions](nineteen/lights.md) were checked against explicit Arabic letter names.
+
+[Nineteen pairs of assurances in the Báb’s writings](nineteen/README.md) led to a search for similar structures. The sole Bahá’u’lláh record matched at that size was the Long Healing Prayer. Two related counts, 744 and 775, equal the abjad values of مقتدر and المقتدر. The comparison depends on edition and word division. It was noticed after inspection.
+
+[Two primary tests using masked prayer openings](nineteen/other.md) fell short of their threshold. [Adding abjad to a word-choice model](choice/README.md) improved its probability estimates slightly and gave a net gain of three correct assignments in 14,226 trials. A [previously described dotless prayer](prayer-witness/dotless.md) was distinctive across the scanned texts.
+
 [Combining a name value with three letters from a second source](three-sources/README.md) selected one Arabic fragment that appears intact elsewhere. In 3,222 pairs, the clues matched 29 nearby windows and 34 farther away. A follow-up on 1,180 pairs found no reliable advantage, and the fragment did not recur in nine later pairs for the same name.
 
 [Testing 73 name labels from the Báb’s Book of Names](name-fragments/README.md) found seven places where later words in Bahá’u’lláh’s texts matched a predicted letter set. The rate did not exceed control assignments reliably. In altered copies, supplying three correct letters helped recover 106 of 120 planted fragments. The sets drawn from the Báb’s texts recovered 21.

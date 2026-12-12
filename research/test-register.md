@@ -883,3 +883,129 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **Six of 120 older triples recovered under the fixed source clues.** Of 83 cases with a sourced clue, seven targets contained the required letters.
 - **Statistical significance** · Retrospective calibration. The total and distinctness recovered 94 of 120 and three correct letters taken from each answer recovered 106.
 - **Previously known?** Previously scored artificial cases. These insertions had no intended link to the additional source. [Method](three-sources/recheck.md)
+
+## Letter prayers, distance and word choice
+
+### [Do the named letters in the nineteen prayer openings survive a manuscript check?](prayer-witness/README.md)
+
+- **All nineteen markers are legible in sequence.** The headings include an uncertain numeral, but the markers form the same nineteen-letter invocation.
+- **Statistical significance** · Direct reading. The transcription and its source copy are dependent.
+- **Previously known?** Earlier inventory reading. The check locates the letters in INBA 1, images 70–78. [Source and method](order/README.md)
+
+### [Can prayer bodies identify their letters after removing the opening?](nineteen/other.md)
+
+- **Neither primary measure met the .025 threshold.** Five of thirteen repeated-label prayers had a nearest neighbor with their own label.
+- **Statistical significance** · Local label permutation. Joint similarity p = .04730 and own-letter share p = .64518.
+- **Previously known?** Explicit labels known. The masked comparison concerns a single collection. [Source and method](nineteen/protocol.md)
+
+### [Does the apparent remainder signal identify the order of another collection?](nineteen/other.md)
+
+- **Neither prescribed invocation transferred to nineteen epistles.** The exploratory component in the first work gave p = .00312. Sixteen of eighteen matched pairs shared alif or lám.
+- **Statistical significance** · Threshold .025 on each comparison. Local p = .46184 and .24408. Alphabet p = .4349 and .1312.
+- **Previously known?** Exploratory follow-up. Neither assignment is explicit in the Kitáb al-Váḥid. [Source and method](nineteen/challenge.md)
+
+### [Do identical words or equal remainders recur more often at distance 19?](nineteen/other.md)
+
+- **The pooled results gave no consistent advantage.** BB00116 had a large local peak in repeated words.
+- **Statistical significance** · Descriptive comparison with 18 and 20. For unequal words, 206 Bahá’u’lláh records had positive differences and 205 negative.
+- **Previously known?** Previously studied distance methods. The three comparison texts provide a small reference sample. [Source and method](nineteen/protocol.md)
+
+### [Does abjad improve assignment of two words to two blanks?](choice/README.md)
+
+- **A small gain in probability estimates met the advance criterion.** The net gain in accuracy was three pairs in 14,226, with half credit for ties.
+- **Statistical significance** · 95% interval for the saving, .000913 to .003037 bits per pair. The mean saving was .001930 bits and Eastern abjad ranked third of 200 mappings.
+- **Previously known?** Project experiment. This tests a choice between supplied alternatives. [Source and method](choice/protocol.md)
+
+### [Does the paired word result isolate modular arithmetic?](choice/README.md)
+
+- **The interval for equality and remainder features alone includes zero.** With richer spelling controls the probability gain remained but the gain in accuracy disappeared.
+- **Statistical significance** · Post-result comparisons. The modular and equality features saved .000848 bits, interval −.000052 to .001800.
+- **Previously known?** Sensitivity analysis. Author transfer also gave an interval containing zero. [Source and method](choice/README.md)
+
+### [Is the 320-word dotless passage distinctive elsewhere?](prayer-witness/dotless.md)
+
+- **No other 320-token window met this restriction.** BB00432 has 141 distinct forms across the restricted portion under the stated spelling convention.
+- **Statistical significance** · Descriptive scan. The 3,805,591 overlapping comparison windows are dependent.
+- **Previously known?** Previously described. A Persian source describes the prayer and exceptions. The public scans differ in wording. [Source and method](prayer-witness/dotless.md)
+
+## Nineteen pairs and the Long Healing Prayer
+
+### [Where else do nineteen rows of nineteen words have two changing positions?](nineteen/README.md)
+
+- **Only BB00116 met the single-paragraph rule.** Across breaks, the rule also found the Red prayer and the Long Healing Prayer.
+- **Statistical significance** · Fixed search following discovery in BB00116. Three records in 12,309, with no matches above 19 through size 40.
+- **Previously known?** Priority open for this comparison. The manuscript shows running prose. The regular pairs are interrupted by a longer one. [Source and method](nineteen/square-plan.md)
+
+### [Can the past verb give the exact future verb in each pair?](nineteen/README.md)
+
+- **The mechanical spelling change recovered 13 of 19.** It gave six of seven and seven of twelve forms in the two runs.
+- **Statistical significance** · Retrospective check. All nineteen answers had been seen.
+- **Previously known?** Ordinary Arabic verbal morphology. Additional morphological choices remain. [Source and method](nineteen/witness.md)
+
+### [Do the two forms of Muqtadir match counts in the Long Healing Prayer?](nineteen/README.md)
+
+- **744 and 775 in the Reference Library Arabic under a specific convention.** The article adds 31, equal to the introduction and short coda combined.
+- **Statistical significance** · One post hoc nested comparison. No discovery p-value is justified. The Báb refers to recitation of two verses.
+- **Previously known?** Nineteen-word verses previously reported. Pschaida documented the regular verses. Priority for the numerical comparison is open. [Source and method](nineteen/healing-editions.md)
+
+### [Do both Long Healing Prayer counts hold across copies and word divisions?](nineteen/healing-editions.md)
+
+- **Both counts change.** One longer printed form gives 763 and 794. Two manuscripts have 36 and 40 full responses.
+- **Statistical significance** · Direct comparison. Joining the standalone conjunctions gives 666 and 697 in the Reference Library edition.
+- **Previously known?** Different versions already known. The comparison plan followed discovery of the counts. [Source and method](nineteen/healing-plan.md)
+
+## Two positions, the alphabet and the paired Friday prayers
+
+### [Can the Red prayer’s two letter positions detect another ordered sequence?](nineteen/lights.md)
+
+- **The primary rule located the Green prayer.** Each position supplies 27 correct initials in each prayer. The mismatches differ.
+- **Statistical significance** · Fixed comparison with overlapping windows. Ten qualifying windows in Green, none in 8,173 Bahá’u’lláh windows.
+- **Previously known?** Alphabet known. The wider search also found recurring word forms in the summary of the Book of Names. [Source and method](nineteen/double-plan.md)
+
+### [Can the opening formula locate the sequence in Yellow and White?](nineteen/lights.md)
+
+- **Both opening predictions missed.** The two prayers have a longer opening.
+- **Statistical significance** · Exact text check. Neither matched the required start.
+- **Previously known?** Derived from Red and Green. A subsequent ending rule works on all four prayers. [Source and method](nineteen/colors-plan.md)
+
+### [Does a word before a common marker reproduce the abjad alphabet elsewhere?](nineteen/lights.md)
+
+- **No external record reached 26 letters under the rule.** The four development prayers supplied 109 of 112. The best outside result was BB00681 at 23.
+- **Statistical significance** · Fixed score threshold. The two nineteen-letter formulas also fell short. No Bahá’u’lláh record gave enough merged endings.
+- **Previously known?** Exploratory search. The single-word scan gave 1,115,331 alphabet comparisons outside the four prayers across both authors. [Source and method](nineteen/anchor-plan.md)
+
+### [Can the five departures in BB00681 predict the later named letters?](nineteen/lights.md)
+
+- **All five named letters matched the recorded predictions.** The explicit series gives all 28 letters in Eastern abjad order.
+- **Statistical significance** · One sequence with dependent answers. The five checks were selected from the weaker attribute sequence.
+- **Previously known?** Known alphabet and catalogue opening. The answers confirm an order within one prayer. [Source and method](nineteen/affirmation-plan.md)
+
+### [Do affirmation titles imply forward order and negation titles reverse order?](nineteen/lights.md)
+
+- **None of fourteen met the specified order and threshold.** One negation prayer gives all 28 letters in forward abjad order.
+- **Statistical significance** · At least 26 letters required. Missing markers can shift later entries. BB00127 uses a different alphabet order.
+- **Previously known?** Project hypothesis. This result is specific to the stated name list and paragraph extraction. [Source and method](nineteen/affirmation-plan.md)
+
+### [Does the attribute before a relative pronoun predict the letter after dhát?](nineteen/friday.md)
+
+- **55 correct predictions and 39 abstentions in six further Báb records.** All attempts came from two related day texts. One Bahá’u’lláh paragraph qualified but gave no prediction.
+- **Statistical significance** · Related texts, no independent probability. Using the marker ḥarf instead gave 1 of 54 and 0 of 5 attempts across the two authors.
+- **Previously known?** Derived from named prayers. The first pass retained one marker per paragraph. [Source and method](nineteen/attributes-plan.md)
+
+### [Do letter and attribute exchange places in the companion Friday prayer?](nineteen/friday.md)
+
+- **26 of 28 initials agreed after reversing the positions.** The named alphabet proceeds forward in both prayers. The overlapping excerpt gave nine of nine.
+- **Statistical significance** · Reached both initial thresholds. Excluding visible examples gave 25 of 27 and 8 of 8.
+- **Previously known?** Prayers previously catalogued. The order comparison uses the Arabic headings. Its priority is open. [Source and method](nineteen/mirror-plan.md)
+
+### [Does the day prayer supply the complete Arabic attribute on the eve?](nineteen/friday.md)
+
+- **17 of 28 complete forms and 8 of 9 in a related excerpt.** The longer comparison missed its 24-word threshold. The shorter met its eight-word threshold.
+- **Statistical significance** · Related readings. The excerpt overlaps the full prayer. Excluding examples gave 16 of 27 and 7 of 8.
+- **Previously known?** Derived from the day wording. Initial agreement permits different words. [Source and method](nineteen/mirror-plan.md)
+
+### [Does the apparently missing ‘ayn petition occur between sīn and fāʾ?](nineteen/friday.md)
+
+- **Both the expected letter and attribute appear.** The manuscript and PI paragraph 17 agree. The original calculation took only one marker per paragraph.
+- **Statistical significance** · Direct image check. Segmenting again at the invocation gives all 28 rows.
+- **Previously known?** Extraction issue. The row was already present in the transcription. [Source and method](nineteen/mirror-plan.md)

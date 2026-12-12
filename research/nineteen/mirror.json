@@ -1,0 +1,894 @@
+{
+  "BB00168": {
+    "full": {
+      "n": 9,
+      "polarity": 9,
+      "same_letter": 9,
+      "same_word": 8
+    },
+    "rows": [
+      {
+        "attribute": "بالوهيتك",
+        "letter": "ا",
+        "p": 16,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بالوهيتك"
+      },
+      {
+        "attribute": "ببهائك",
+        "letter": "ب",
+        "p": 17,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "ببهائك"
+      },
+      {
+        "attribute": "بجبروتك",
+        "letter": "ج",
+        "p": 18,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": false,
+        "word_expected": "بجودك"
+      },
+      {
+        "attribute": "بديموميتك",
+        "letter": "د",
+        "p": 19,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بديموميتك"
+      },
+      {
+        "attribute": "بهدايتك",
+        "letter": "ه",
+        "p": 20,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بهدايتك"
+      },
+      {
+        "attribute": "بولايتك",
+        "letter": "و",
+        "p": 21,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بولايتك"
+      },
+      {
+        "attribute": "بزكائيتك",
+        "letter": "ز",
+        "p": 22,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بزكائيتك"
+      },
+      {
+        "attribute": "بحياتك",
+        "letter": "ح",
+        "p": 23,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بحياتك"
+      },
+      {
+        "attribute": "بطاهريتك",
+        "letter": "ط",
+        "p": 24,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بطاهريتك"
+      }
+    ],
+    "without_second": {
+      "n": 8,
+      "polarity": 8,
+      "same_letter": 8,
+      "same_word": 7
+    }
+  },
+  "BB00230": {
+    "full": {
+      "n": 27,
+      "polarity": 26,
+      "same_letter": 27,
+      "same_word": 25
+    },
+    "rows": [
+      {
+        "attribute": "بالوهيتك",
+        "letter": "ا",
+        "p": 3,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بالوهيتك"
+      },
+      {
+        "attribute": "ببهائك",
+        "letter": "ب",
+        "p": 4,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "ببهائك"
+      },
+      {
+        "attribute": "بجودك",
+        "letter": "ج",
+        "p": 5,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بجودك"
+      },
+      {
+        "attribute": "بديموميتك",
+        "letter": "د",
+        "p": 6,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بديموميتك"
+      },
+      {
+        "attribute": "بهدايتك",
+        "letter": "ه",
+        "p": 7,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بهدايتك"
+      },
+      {
+        "attribute": "بولايتك",
+        "letter": "و",
+        "p": 8,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بولايتك"
+      },
+      {
+        "attribute": "بزكائيتك",
+        "letter": "ز",
+        "p": 9,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بزكائيتك"
+      },
+      {
+        "attribute": "بحياتك",
+        "letter": "ح",
+        "p": 10,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بحياتك"
+      },
+      {
+        "attribute": "بطاهريتك",
+        "letter": "ط",
+        "p": 11,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بطاهريتك"
+      },
+      {
+        "attribute": "بيمينك",
+        "letter": "ي",
+        "p": 12,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بيمينك"
+      },
+      {
+        "attribute": "بكينونيتك",
+        "letter": "ك",
+        "p": 13,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بكينونيتك"
+      },
+      {
+        "attribute": "بلطافيتك",
+        "letter": "ل",
+        "p": 14,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بلطافيتك"
+      },
+      {
+        "attribute": "بمالكيتك",
+        "letter": "م",
+        "p": 15,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بمالكيتك"
+      },
+      {
+        "attribute": "بنواريتك",
+        "letter": "ن",
+        "p": 16,
+        "polarity": false,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بنواريتك"
+      },
+      {
+        "attribute": "بسبوحيتك",
+        "letter": "س",
+        "p": 17,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بسبوحيتك"
+      },
+      {
+        "attribute": "بفردانيتك",
+        "letter": "ف",
+        "p": 18,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بفردانيتك"
+      },
+      {
+        "attribute": "بصمدانيتك",
+        "letter": "ص",
+        "p": 19,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بصمدانيتك"
+      },
+      {
+        "attribute": "بقهاريتك",
+        "letter": "ق",
+        "p": 20,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بقهاريتك"
+      },
+      {
+        "attribute": "برحمتك",
+        "letter": "ر",
+        "p": 21,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "برحمتك"
+      },
+      {
+        "attribute": "بشاهديتك",
+        "letter": "ش",
+        "p": 22,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بشاهديتك"
+      },
+      {
+        "attribute": "بتوابيتك",
+        "letter": "ت",
+        "p": 23,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": false,
+        "word_expected": "بترابيتك"
+      },
+      {
+        "attribute": "بثابيتك",
+        "letter": "ث",
+        "p": 24,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": false,
+        "word_expected": "بثابتيتك"
+      },
+      {
+        "attribute": "بخالقيتك",
+        "letter": "خ",
+        "p": 25,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بخالقيتك"
+      },
+      {
+        "attribute": "بذاتيتك",
+        "letter": "ذ",
+        "p": 26,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بذاتيتك"
+      },
+      {
+        "attribute": "بضامنيتك",
+        "letter": "ض",
+        "p": 27,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بضامنيتك"
+      },
+      {
+        "attribute": "بظاهريتك",
+        "letter": "ظ",
+        "p": 28,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بظاهريتك"
+      },
+      {
+        "attribute": "بغنائك",
+        "letter": "غ",
+        "p": 29,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بغنائك"
+      }
+    ],
+    "without_second": {
+      "n": 26,
+      "polarity": 25,
+      "same_letter": 26,
+      "same_word": 24
+    }
+  },
+  "BB00236": {
+    "full": {
+      "n": 28,
+      "polarity": 28,
+      "same_letter": 28,
+      "same_word": 28
+    },
+    "rows": [
+      {
+        "attribute": "بالوهيتك",
+        "letter": "ا",
+        "p": 3,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بالوهيتك"
+      },
+      {
+        "attribute": "ببهائك",
+        "letter": "ب",
+        "p": 4,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "ببهائك"
+      },
+      {
+        "attribute": "بجودك",
+        "letter": "ج",
+        "p": 5,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بجودك"
+      },
+      {
+        "attribute": "بديموميتك",
+        "letter": "د",
+        "p": 6,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بديموميتك"
+      },
+      {
+        "attribute": "بهدايتك",
+        "letter": "ه",
+        "p": 7,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بهدايتك"
+      },
+      {
+        "attribute": "بولايتك",
+        "letter": "و",
+        "p": 8,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بولايتك"
+      },
+      {
+        "attribute": "بزكائيتك",
+        "letter": "ز",
+        "p": 9,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بزكائيتك"
+      },
+      {
+        "attribute": "بحياتك",
+        "letter": "ح",
+        "p": 10,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بحياتك"
+      },
+      {
+        "attribute": "بطاهريتك",
+        "letter": "ط",
+        "p": 11,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بطاهريتك"
+      },
+      {
+        "attribute": "بيمينك",
+        "letter": "ي",
+        "p": 12,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بيمينك"
+      },
+      {
+        "attribute": "بكينونيتك",
+        "letter": "ك",
+        "p": 13,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بكينونيتك"
+      },
+      {
+        "attribute": "بلطافيتك",
+        "letter": "ل",
+        "p": 14,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بلطافيتك"
+      },
+      {
+        "attribute": "بمالكيتك",
+        "letter": "م",
+        "p": 15,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بمالكيتك"
+      },
+      {
+        "attribute": "بنواريتك",
+        "letter": "ن",
+        "p": 16,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بنواريتك"
+      },
+      {
+        "attribute": "بسبوحيتك",
+        "letter": "س",
+        "p": 17,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بسبوحيتك"
+      },
+      {
+        "attribute": "بعلوك",
+        "letter": "ع",
+        "p": 18,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بعلوك"
+      },
+      {
+        "attribute": "بفردانيتك",
+        "letter": "ف",
+        "p": 19,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بفردانيتك"
+      },
+      {
+        "attribute": "بصمدانيتك",
+        "letter": "ص",
+        "p": 20,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بصمدانيتك"
+      },
+      {
+        "attribute": "بقهاريتك",
+        "letter": "ق",
+        "p": 21,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بقهاريتك"
+      },
+      {
+        "attribute": "برحمتك",
+        "letter": "ر",
+        "p": 22,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "برحمتك"
+      },
+      {
+        "attribute": "بشاهديتك",
+        "letter": "ش",
+        "p": 23,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بشاهديتك"
+      },
+      {
+        "attribute": "بترابيتك",
+        "letter": "ت",
+        "p": 24,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بترابيتك"
+      },
+      {
+        "attribute": "بثابتيتك",
+        "letter": "ث",
+        "p": 25,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بثابتيتك"
+      },
+      {
+        "attribute": "بخالقيتك",
+        "letter": "خ",
+        "p": 26,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بخالقيتك"
+      },
+      {
+        "attribute": "بذاتيتك",
+        "letter": "ذ",
+        "p": 27,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بذاتيتك"
+      },
+      {
+        "attribute": "بضامنيتك",
+        "letter": "ض",
+        "p": 28,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بضامنيتك"
+      },
+      {
+        "attribute": "بظاهريتك",
+        "letter": "ظ",
+        "p": 29,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بظاهريتك"
+      },
+      {
+        "attribute": "بغنائك",
+        "letter": "غ",
+        "p": 30,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بغنائك"
+      }
+    ],
+    "without_second": {
+      "n": 27,
+      "polarity": 27,
+      "same_letter": 27,
+      "same_word": 27
+    }
+  },
+  "BB00251": {
+    "full": {
+      "n": 28,
+      "polarity": 28,
+      "same_letter": 26,
+      "same_word": 17
+    },
+    "rows": [
+      {
+        "attribute": "بالوهيتك",
+        "letter": "ا",
+        "p": 3,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بالوهيتك"
+      },
+      {
+        "attribute": "ببهائك",
+        "letter": "ب",
+        "p": 4,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "ببهائك"
+      },
+      {
+        "attribute": "بجبروتك",
+        "letter": "ج",
+        "p": 5,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": false,
+        "word_expected": "بجودك"
+      },
+      {
+        "attribute": "بديموميتك",
+        "letter": "د",
+        "p": 6,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بديموميتك"
+      },
+      {
+        "attribute": "بهدايتك",
+        "letter": "ه",
+        "p": 7,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بهدايتك"
+      },
+      {
+        "attribute": "بولايتك",
+        "letter": "و",
+        "p": 8,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بولايتك"
+      },
+      {
+        "attribute": "بزكائيتك",
+        "letter": "ز",
+        "p": 9,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بزكائيتك"
+      },
+      {
+        "attribute": "بحيوتك",
+        "letter": "ح",
+        "p": 10,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": false,
+        "word_expected": "بحياتك"
+      },
+      {
+        "attribute": "بظاهريتك",
+        "letter": "ط",
+        "p": 11,
+        "polarity": true,
+        "same_letter": false,
+        "same_word": false,
+        "word_expected": "بطاهريتك"
+      },
+      {
+        "attribute": "بيمينك",
+        "letter": "ي",
+        "p": 12,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بيمينك"
+      },
+      {
+        "attribute": "بكينونيتك",
+        "letter": "ك",
+        "p": 13,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بكينونيتك"
+      },
+      {
+        "attribute": "بلطفك",
+        "letter": "ل",
+        "p": 14,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": false,
+        "word_expected": "بلطافيتك"
+      },
+      {
+        "attribute": "بملكك",
+        "letter": "م",
+        "p": 15,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": false,
+        "word_expected": "بمالكيتك"
+      },
+      {
+        "attribute": "بنورك",
+        "letter": "ن",
+        "p": 16,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": false,
+        "word_expected": "بنواريتك"
+      },
+      {
+        "attribute": "بسبوحيتك",
+        "letter": "س",
+        "p": 17,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بسبوحيتك"
+      },
+      {
+        "attribute": "بعلوك",
+        "letter": "ع",
+        "p": 18,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بعلوك"
+      },
+      {
+        "attribute": "بفردانيتك",
+        "letter": "ف",
+        "p": 19,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بفردانيتك"
+      },
+      {
+        "attribute": "بصمدانيتك",
+        "letter": "ص",
+        "p": 20,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بصمدانيتك"
+      },
+      {
+        "attribute": "بقهاريتك",
+        "letter": "ق",
+        "p": 21,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بقهاريتك"
+      },
+      {
+        "attribute": "برحمتك",
+        "letter": "ر",
+        "p": 22,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "برحمتك"
+      },
+      {
+        "attribute": "بشاهديتك",
+        "letter": "ش",
+        "p": 23,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بشاهديتك"
+      },
+      {
+        "attribute": "بتوابيتك",
+        "letter": "ت",
+        "p": 24,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": false,
+        "word_expected": "بترابيتك"
+      },
+      {
+        "attribute": "بثائيتك",
+        "letter": "ث",
+        "p": 25,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": false,
+        "word_expected": "بثابتيتك"
+      },
+      {
+        "attribute": "بخلاقيتك",
+        "letter": "خ",
+        "p": 26,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": false,
+        "word_expected": "بخالقيتك"
+      },
+      {
+        "attribute": "بذاتيتك",
+        "letter": "ذ",
+        "p": 27,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بذاتيتك"
+      },
+      {
+        "attribute": "بضيائك",
+        "letter": "ض",
+        "p": 28,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": false,
+        "word_expected": "بضامنيتك"
+      },
+      {
+        "attribute": "بظاهريتك",
+        "letter": "ظ",
+        "p": 29,
+        "polarity": true,
+        "same_letter": true,
+        "same_word": true,
+        "word_expected": "بظاهريتك"
+      },
+      {
+        "attribute": "بفنائك",
+        "letter": "غ",
+        "p": 30,
+        "polarity": true,
+        "same_letter": false,
+        "same_word": false,
+        "word_expected": "بغنائك"
+      }
+    ],
+    "without_second": {
+      "n": 27,
+      "polarity": 27,
+      "same_letter": 25,
+      "same_word": 16
+    }
+  }
+}

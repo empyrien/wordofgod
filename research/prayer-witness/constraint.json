@@ -1,0 +1,146 @@
+{
+  "BB": {
+    "long_runs": [
+      [
+        "BB00266",
+        282,
+        463,
+        5
+      ],
+      [
+        "BB00266",
+        465,
+        555,
+        3
+      ],
+      [
+        "BB00266",
+        557,
+        661,
+        3
+      ],
+      [
+        "BB00266",
+        663,
+        713,
+        3
+      ]
+    ],
+    "max_distinct": 5,
+    "max_length": 182,
+    "max_place": [
+      "BB00266",
+      282
+    ],
+    "min_breaks": 2,
+    "min_place": [
+      "BB00266",
+      282
+    ],
+    "passing": 0,
+    "texts": 650,
+    "windows": 1461738
+  },
+  "BH": {
+    "long_runs": [],
+    "max_distinct": 7,
+    "max_length": 14,
+    "max_place": [
+      "BH00234",
+      7093
+    ],
+    "min_breaks": 172,
+    "min_place": [
+      "BH00248",
+      6
+    ],
+    "passing": 0,
+    "texts": 11658,
+    "windows": 2343853
+  },
+  "ansari": {
+    "long_runs": [],
+    "max_distinct": 6,
+    "max_length": 6,
+    "max_place": [
+      "ansari",
+      10290
+    ],
+    "min_breaks": 222,
+    "min_place": [
+      "ansari",
+      4867
+    ],
+    "passing": 0,
+    "texts": 1,
+    "windows": 11253
+  },
+  "body": {
+    "counts": {
+      "ء": 10,
+      "ؤ": 2,
+      "ئ": 7,
+      "ا": 253,
+      "ح": 39,
+      "د": 73,
+      "ر": 23,
+      "س": 31,
+      "ص": 6,
+      "ط": 13,
+      "ع": 44,
+      "ك": 71,
+      "ل": 246,
+      "م": 147,
+      "ه": 60,
+      "و": 95,
+      "ي": 1
+    },
+    "distinct": 141,
+    "exceptions": [
+      1,
+      325,
+      327,
+      330,
+      331
+    ],
+    "final_ya": [
+      "ماحي"
+    ],
+    "letters": 1121,
+    "words": 320
+  },
+  "sahifa": {
+    "long_runs": [],
+    "max_distinct": 7,
+    "max_length": 9,
+    "max_place": [
+      "sahifa",
+      4558
+    ],
+    "min_breaks": 165,
+    "min_place": [
+      "sahifa",
+      18764
+    ],
+    "passing": 0,
+    "texts": 1,
+    "windows": 24373
+  },
+  "tawhid": {
+    "long_runs": [],
+    "max_distinct": 8,
+    "max_length": 8,
+    "max_place": [
+      "tawhid",
+      11419
+    ],
+    "min_breaks": 214,
+    "min_place": [
+      "tawhid",
+      267
+    ],
+    "passing": 0,
+    "texts": 1,
+    "windows": 11281
+  }
+}
