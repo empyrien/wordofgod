@@ -1,0 +1,582 @@
+{
+  "BB": {
+    "rubrics": {
+      "BB00041": 17
+    },
+    "tens": [
+      "BB00041.68",
+      "BB00247.29",
+      "BB00289.8"
+    ],
+    "tree": [
+      {
+        "at": "BB00008.270.28",
+        "cue": false,
+        "eligible": false,
+        "family": "BB00008",
+        "following": "والذات هو",
+        "four": false,
+        "mount": false,
+        "speaker": "مكلم"
+      },
+      {
+        "at": "BB00015.73.23",
+        "cue": true,
+        "eligible": true,
+        "family": "BB00015",
+        "following": "علي الطور",
+        "four": true,
+        "mount": true,
+        "speaker": "مكلم"
+      },
+      {
+        "at": "BB00247.59.28",
+        "cue": true,
+        "eligible": true,
+        "family": "BB00247",
+        "following": "علي الطور",
+        "four": true,
+        "mount": true,
+        "speaker": "مكلم"
+      },
+      {
+        "at": "BB00289.12.9",
+        "cue": false,
+        "eligible": true,
+        "family": "BB00289",
+        "following": "ظاهر مكشوف",
+        "four": false,
+        "mount": false,
+        "speaker": "مكلم"
+      },
+      {
+        "at": "BB00506.60.57",
+        "cue": true,
+        "eligible": true,
+        "family": "BB00506",
+        "following": "علي الطور",
+        "four": true,
+        "mount": true,
+        "speaker": "مكلم"
+      }
+    ],
+    "unmatched_openings": []
+  },
+  "BH": {
+    "rubrics": {},
+    "tens": [],
+    "tree": [
+      {
+        "at": "BH00005.71.97",
+        "cue": true,
+        "eligible": false,
+        "family": "BB00060",
+        "following": "علي الطور",
+        "four": false,
+        "mount": true,
+        "speaker": "مكلم"
+      },
+      {
+        "at": "BH00316.13.18",
+        "cue": true,
+        "eligible": false,
+        "family": "BH00316",
+        "following": "علي الطور",
+        "four": false,
+        "mount": true,
+        "speaker": "مكلم"
+      },
+      {
+        "at": "BH00388.15.59",
+        "cue": true,
+        "eligible": false,
+        "family": "BH00388",
+        "following": "علي الطور",
+        "four": false,
+        "mount": true,
+        "speaker": "مكلم"
+      },
+      {
+        "at": "BH00388.4.2",
+        "cue": false,
+        "eligible": false,
+        "family": "BH00388",
+        "following": "في السينا",
+        "four": false,
+        "mount": false,
+        "speaker": "لمكلم"
+      },
+      {
+        "at": "BH00460.14.133",
+        "cue": true,
+        "eligible": false,
+        "family": "BH00460",
+        "following": "علي الطور",
+        "four": false,
+        "mount": true,
+        "speaker": "مكلم"
+      },
+      {
+        "at": "BH01409.4.55",
+        "cue": true,
+        "eligible": false,
+        "family": "BH01409",
+        "following": "علي الطور",
+        "four": false,
+        "mount": true,
+        "speaker": "مكلم"
+      },
+      {
+        "at": "BH01506.7.16",
+        "cue": true,
+        "eligible": false,
+        "family": "BH01506",
+        "following": "علي الطور",
+        "four": false,
+        "mount": true,
+        "speaker": "مكلم"
+      },
+      {
+        "at": "BH08765.3.13",
+        "cue": true,
+        "eligible": false,
+        "family": "BH08765",
+        "following": "علي الطور",
+        "four": false,
+        "mount": true,
+        "speaker": "مكلم"
+      }
+    ],
+    "unmatched_openings": [
+      "BH00017.85"
+    ]
+  },
+  "litany": {
+    "identified": 37,
+    "p44": 19,
+    "rows": [
+      {
+        "anchors": [
+          {
+            "ending": "هو",
+            "offset": 8,
+            "verse": "2.163",
+            "verse_offset": 4
+          },
+          {
+            "ending": "هو",
+            "offset": 15,
+            "verse": "2.255",
+            "verse_offset": 2
+          }
+        ],
+        "paragraph": 25,
+        "refs": [
+          "2.163",
+          "2.255"
+        ],
+        "strict": 2,
+        "ten": true
+      },
+      {
+        "anchors": [
+          {
+            "ending": "هو",
+            "offset": 6,
+            "verse": "3.2",
+            "verse_offset": 2
+          },
+          {
+            "ending": "هو",
+            "offset": 19,
+            "verse": "3.6",
+            "verse_offset": 8
+          }
+        ],
+        "paragraph": 26,
+        "refs": [
+          "3.2",
+          "3.6"
+        ],
+        "strict": 2,
+        "ten": true
+      },
+      {
+        "anchors": [
+          {
+            "ending": "هو",
+            "offset": 8,
+            "verse": "3.18",
+            "verse_offset": 4
+          },
+          {
+            "ending": "هو",
+            "offset": 17,
+            "verse": "3.18",
+            "verse_offset": 13
+          },
+          {
+            "ending": "هو",
+            "offset": 24,
+            "verse": "4.87",
+            "verse_offset": 2
+          }
+        ],
+        "paragraph": 27,
+        "refs": [
+          "3.18",
+          "3.18",
+          "4.87"
+        ],
+        "strict": 3,
+        "ten": true
+      },
+      {
+        "anchors": [
+          {
+            "ending": "هو",
+            "offset": 8,
+            "verse": "6.102",
+            "verse_offset": 4
+          },
+          {
+            "ending": "هو",
+            "offset": 27,
+            "verse": "6.106",
+            "verse_offset": 7
+          }
+        ],
+        "paragraph": 28,
+        "refs": [
+          "6.102",
+          "6.106"
+        ],
+        "strict": 2,
+        "ten": true
+      },
+      {
+        "anchors": [
+          {
+            "ending": "هو",
+            "offset": 19,
+            "verse": "7.158",
+            "verse_offset": 14
+          },
+          {
+            "ending": "هو",
+            "offset": 43,
+            "verse": "9.31",
+            "verse_offset": 17
+          }
+        ],
+        "paragraph": 29,
+        "refs": [
+          "7.158",
+          "9.31"
+        ],
+        "strict": 2,
+        "ten": true
+      },
+      {
+        "anchors": [
+          {
+            "ending": "هو",
+            "offset": 10,
+            "verse": "9.129",
+            "verse_offset": 6
+          },
+          {
+            "ending": "الذي",
+            "offset": 33,
+            "verse": "10.90",
+            "verse_offset": 17
+          }
+        ],
+        "paragraph": 30,
+        "refs": [
+          "9.129",
+          "10.90"
+        ],
+        "strict": 2,
+        "ten": true
+      },
+      {
+        "anchors": [
+          {
+            "ending": "هو",
+            "offset": 15,
+            "verse": "11.14",
+            "verse_offset": 10
+          },
+          {
+            "ending": "هو",
+            "offset": 25,
+            "verse": "13.30",
+            "verse_offset": 21
+          }
+        ],
+        "paragraph": 31,
+        "refs": [
+          "11.14",
+          "13.30"
+        ],
+        "strict": 2,
+        "ten": true
+      },
+      {
+        "anchors": [
+          {
+            "ending": "انا",
+            "offset": 18,
+            "verse": "16.2",
+            "verse_offset": 14
+          },
+          {
+            "ending": "هو",
+            "offset": 31,
+            "verse": "20.8",
+            "verse_offset": 2
+          },
+          {
+            "ending": "انا",
+            "offset": 45,
+            "verse": "20.14",
+            "verse_offset": 4
+          },
+          {
+            "ending": "هو",
+            "offset": 56,
+            "verse": "20.98",
+            "verse_offset": 5
+          }
+        ],
+        "paragraph": 32,
+        "refs": [
+          "16.2",
+          "20.8",
+          "20.14",
+          "20.98"
+        ],
+        "strict": 4,
+        "ten": true
+      },
+      {
+        "anchors": [
+          {
+            "ending": "انا",
+            "offset": 15,
+            "verse": "21.25",
+            "verse_offset": 11
+          },
+          {
+            "ending": "انت",
+            "offset": 29,
+            "verse": "21.87",
+            "verse_offset": 15
+          }
+        ],
+        "paragraph": 33,
+        "refs": [
+          "21.25",
+          "21.87"
+        ],
+        "strict": 1,
+        "ten": true
+      },
+      {
+        "anchors": [
+          {
+            "ending": "هو",
+            "offset": 9,
+            "verse": "23.116",
+            "verse_offset": 5
+          },
+          {
+            "ending": "هو",
+            "offset": 17,
+            "verse": "27.26",
+            "verse_offset": 2
+          }
+        ],
+        "paragraph": 34,
+        "refs": [
+          "23.116",
+          "27.26"
+        ],
+        "strict": 2,
+        "ten": true
+      },
+      {
+        "anchors": [
+          {
+            "ending": "هو",
+            "offset": 7,
+            "verse": "28.70",
+            "verse_offset": 3
+          },
+          {
+            "ending": "هو",
+            "offset": 25,
+            "verse": "28.88",
+            "verse_offset": 7
+          }
+        ],
+        "paragraph": 35,
+        "refs": [
+          "28.70",
+          "28.88"
+        ],
+        "strict": 2,
+        "ten": true
+      },
+      {
+        "anchors": [
+          {
+            "ending": "هو",
+            "offset": 20,
+            "verse": "35.3",
+            "verse_offset": 16
+          },
+          {
+            "ending": "الله",
+            "offset": 31,
+            "verse": "37.35",
+            "verse_offset": 6
+          }
+        ],
+        "paragraph": 36,
+        "refs": [
+          "35.3",
+          "37.35"
+        ],
+        "strict": 2,
+        "ten": true
+      },
+      {
+        "anchors": [
+          {
+            "ending": "هو",
+            "offset": 10,
+            "verse": "39.6",
+            "verse_offset": 31
+          },
+          {
+            "ending": "هو",
+            "offset": 24,
+            "verse": "40.3",
+            "verse_offset": 9
+          }
+        ],
+        "paragraph": 37,
+        "refs": [
+          "39.6",
+          "40.3"
+        ],
+        "strict": 2,
+        "ten": true
+      },
+      {
+        "anchors": [
+          {
+            "ending": "هو",
+            "offset": 11,
+            "verse": "40.62",
+            "verse_offset": 7
+          },
+          {
+            "ending": "هو",
+            "offset": 23,
+            "verse": "40.65",
+            "verse_offset": 3
+          }
+        ],
+        "paragraph": 38,
+        "refs": [
+          "40.62",
+          "40.65"
+        ],
+        "strict": 2,
+        "ten": true
+      },
+      {
+        "anchors": [
+          {
+            "ending": "هو",
+            "offset": 5,
+            "verse": "44.8",
+            "verse_offset": 1
+          },
+          {
+            "ending": "الله",
+            "offset": 22,
+            "verse": "47.19",
+            "verse_offset": 3
+          }
+        ],
+        "paragraph": 39,
+        "refs": [
+          "44.8",
+          "47.19"
+        ],
+        "strict": 2,
+        "ten": true
+      },
+      {
+        "anchors": [
+          {
+            "ending": "هو",
+            "offset": 8,
+            "verse": "59.22",
+            "verse_offset": 4
+          },
+          {
+            "ending": "هو",
+            "offset": 21,
+            "verse": "59.23",
+            "verse_offset": 4
+          }
+        ],
+        "paragraph": 40,
+        "refs": [
+          "59.22",
+          "59.23"
+        ],
+        "strict": 2,
+        "ten": true
+      },
+      {
+        "anchors": [],
+        "paragraph": 41,
+        "refs": [],
+        "strict": 0,
+        "ten": false
+      },
+      {
+        "anchors": [
+          {
+            "ending": "هو",
+            "offset": 6,
+            "verse": "64.13",
+            "verse_offset": 2
+          },
+          {
+            "ending": "هو",
+            "offset": 17,
+            "verse": "73.9",
+            "verse_offset": 4
+          }
+        ],
+        "paragraph": 42,
+        "refs": [
+          "64.13",
+          "73.9"
+        ],
+        "strict": 2,
+        "ten": true
+      }
+    ],
+    "rubrics": 17,
+    "strict": 36,
+    "verses": 36
+  }
+}

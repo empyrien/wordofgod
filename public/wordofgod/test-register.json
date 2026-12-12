@@ -3341,5 +3341,134 @@
         "scope": "Princeton 30 images 221–228 with both pencil and ink sequences."
       }
     ]
+  },
+  {
+    "title": "The wall, the tenfold directions and the list for ʿArafa",
+    "rows": [
+      {
+        "method": "letter-sums",
+        "assessment": "observed",
+        "evidence": "research/friday-counts/arithmetic/",
+        "test": "Does the isolated word for striking in the Friday instruction identify one entire chapter?",
+        "outcome": "Q 112 alone totals 1,002",
+        "observation": "The unprefixed word gives the named chapter. Keeping the conjunction or adding the opening invocation removes the match.",
+        "significance": "Positive control",
+        "statistic": "One of 114 chapters and three of 333,667 contiguous verse intervals under each spelling rule.",
+        "prior": "Explicit in the Báb’s text",
+        "attribution": "The arithmetic checks the stated reading. It is not a blind discovery."
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "inconclusive",
+        "evidence": "research/friday-counts/arithmetic/",
+        "test": "Do the terminal verse beginnings independently select the wall?",
+        "outcome": "The last two first words sum to 268",
+        "observation": "This is the sole match to a tested word value in 35 adjacent pairs. Relaxing adjacency gives seven pairs for 268.",
+        "significance": "Retrospective",
+        "statistic": "The same final pair is already conventional in the other devotional lists.",
+        "prior": "The two names are explicit in the Friday letter",
+        "attribution": "Their occurrence as verse openings was noticed after reading the ending."
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "fixed-miss",
+        "evidence": "research/friday-counts/arithmetic/",
+        "test": "Do the recitations plus fourteen predict the written form of Q 55.78?",
+        "outcome": "The proposed sum fails the witness check",
+        "observation": "The 2,050 total requires expanded spelling with yāʾ and drops intervening clauses. INBA reads wāw.",
+        "significance": "Exact comparison",
+        "statistic": "The pinned verse gives 2,048 and two other verses give 2,050.",
+        "prior": "The citation and variant readings are known",
+        "attribution": "The proposed sum was exploratory.",
+        "scope": "832 plus 202 plus 1,002 plus 14 against Q 55.78 as printed in INBA 98 p. 176 and in the pinned Qurʾān."
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/friday-counts/arithmetic/",
+        "test": "Can the three final positions in the Prayer of the Tens be identified?",
+        "outcome": "The three named instructions follow fourteen",
+        "observation": "The dawn label also corresponds to section 17 of a separate prayer. The value of its label does not transfer to the same ending in the prayer.",
+        "significance": "Textual verification",
+        "statistic": "Seventeen recitation directions through Q 112. A further instruction occurs after a different petition.",
+        "prior": "The Báb supplies the three names",
+        "attribution": "The calendar and the Dawn Prayer are a known connection."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "inconclusive",
+        "evidence": "research/friday-counts/README/",
+        "test": "Do seventeen tenfold instructions account for thirty-four declarations in the second prayer?",
+        "outcome": "The margin restores a direction and the full list has 37 declarations",
+        "observation": "The readable directions cover fifteen pairs, a group of three and a group of four. An additional direction after Q 20.8 could pair the 36 verse locations.",
+        "significance": "Manuscript and text comparison",
+        "statistic": "Independent review supports seven, nine and one readable directions on pp. 27–29. The eighteenth is hypothetical.",
+        "prior": "The prayer is catalogued",
+        "attribution": "The exact relationship to the Friday instruction needs another copy."
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "fixed-miss",
+        "evidence": "research/friday-counts/README/",
+        "test": "Does the personal pronoun rule select the actual verses in the prayer for Niʿma?",
+        "outcome": "All three proposed omissions occur",
+        "observation": "The list includes Q 10.90, 37.35 and 47.19, and both formulas in Q 3.18.",
+        "significance": "Exact list comparison",
+        "statistic": "37 declarations in 36 verses after one spelling adjustment. Four predicted changes of person occur.",
+        "prior": "Several conventional lists exist",
+        "attribution": "The tested subset of 34 was proposed from the formula count.",
+        "scope": "BB00041 ¶¶25–42, read against the literal Qurʾānic sequence and the three alternative lists."
+      },
+      {
+        "method": "text-links",
+        "assessment": "fixed-miss",
+        "evidence": "research/friday-counts/README/",
+        "test": "Does the ʿArafa prayer in Iqbāl preserve Q 40.65 and yield 34?",
+        "outcome": "Both checked versions skip Q 40.65",
+        "observation": "The first and last frame of the longer contraction also agree with Biḥār. Q 40.62 has the predicted pronoun in Iqbāl.",
+        "significance": "Exact comparison",
+        "statistic": "33 identifiable formulas in the series. One digital edition has three damaged forms.",
+        "prior": "Attribution and recitations are published",
+        "attribution": "The proposed restoration is unattested in these sources.",
+        "scope": "Q 2.163 through Q 73.9 in Iqbāl pp. 380–381 and II pp. 132–134 compared with Biḥār 95 pp. 249–251."
+      },
+      {
+        "method": "text-links",
+        "assessment": "no-support",
+        "evidence": "research/friday-counts/sermons/",
+        "test": "Can the next Qurʾānic declaration supply the next two words in a different writing?",
+        "outcome": "All successes are in the same ordered litany",
+        "observation": "Four of five in BB00041 and zero of ten elsewhere. No BH pair met the unique source condition.",
+        "significance": "Dependent trials",
+        "statistic": "4/15 after deduplication. Copying gave zero, the modal pair and the previous pair one each. The ordinary list order explains all hits.",
+        "prior": "Qurʾānic order is known",
+        "attribution": "No gain shown beyond an explicit sequence."
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/friday-counts/sermons/",
+        "test": "Do two sermons account for the missing words in the Friday directions?",
+        "outcome": "Two longer Moses passages and two wall continuations confirmed",
+        "observation": "The seven short BH quotations stop at the Mount. The literal three-word Ghadīr forecast missed. Nearness is a rival reading of the clue.",
+        "significance": "Quotation reuse",
+        "statistic": "Two of two for the specified four connecting words in the Báb’s digital texts. Zero eligible BH tests for the longer form.",
+        "prior": "The sermon parallels are cited in the Seven Proofs edition",
+        "attribution": "The brief reading in Friday remains ambiguous."
+      },
+      {
+        "method": "matrices",
+        "assessment": "fixed-miss",
+        "evidence": "research/friday-counts/reproduce/",
+        "test": "Does deducting eleven in the last cell improve the eleven-line reconstruction?",
+        "outcome": "The final written expression already contains the eleven",
+        "observation": "All eleven base values agree with the existing study. The newly specified deduction loses the last cell.",
+        "significance": "Replication",
+        "statistic": "132/209 numbers matched, against 133/209 with plain products.",
+        "prior": "Already examined by the project",
+        "attribution": "An apparent new test was recognized as a replication and excluded from independent evidence.",
+        "scope": "Recorded 209 cells in fourteen/table.json with and without deduction in figure 19 at line 11."
+      }
+    ]
   }
 ]

@@ -20,6 +20,10 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "friday-counts/README.md": "Follow the ending of the Friday instructions to seventeen recitation groups, a marginal line and three competing verse lists.",
+    "friday-counts/arithmetic.md": "How an isolated word points to Q 112, and which other calculations fail in the source images.",
+    "friday-counts/sermons.md": "Compare the words after the speaker to Moses and the next three words at the wall in two sermons.",
+    "friday-counts/reproduce.md": "Verify the counts and compare the reconstructed eleven lines with the previously studied table.",
     "one-and-he/README.md": "Identify the prayer of eleven stages in the Book of Names and compare three copies of the second promise.",
     "one-and-he/stages.md": "Which chapters follow the sequence of al-ʿAdīla and where does the order change?",
     "one-and-he/names.md": "Two names and a difference of nine in the Báb’s summary and the problem of two written letters.",
@@ -96,6 +100,13 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+friday-counts/README.md friday-counts/align.json friday-counts/align.py
+friday-counts/arafa.md friday-counts/arithmetic.md friday-counts/before.md
+friday-counts/counts.py friday-counts/eleven.md friday-counts/fourteen.md
+friday-counts/list.md friday-counts/positions.md friday-counts/replicate.py
+friday-counts/reproduce.md friday-counts/sermons.md friday-counts/transfer.json
+friday-counts/transfer.md friday-counts/transfer.py friday-counts/values.json
+friday-counts/variants.md friday-counts/witnesses.csv
 one-and-he/README.md one-and-he/adila.md one-and-he/balance.md
 one-and-he/before.md one-and-he/between.json one-and-he/between.py
 one-and-he/blank.md one-and-he/candidates.md one-and-he/eleventh.md
@@ -304,6 +315,10 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "friday-counts/values.json": ("Chapter sums, all declarations and competing totals", "friday-counts/arithmetic.md"),
+    "friday-counts/transfer.json": ("Following words, controls and numeral searches in both authors", "friday-counts/sermons.md"),
+    "friday-counts/align.json": ("Verse order, tenfold directions and quotation endings", "friday-counts/README.md"),
+    "friday-counts/witnesses.csv": ("Source documents, editions and checksums", "friday-counts/reproduce.md"),
     "one-and-he/images.csv": ("Source images and document fingerprints", "one-and-he/README.md"),
     "one-and-he/between.json": ("Counts and addresses for ten pairs", "one-and-he/names.md"),
     "one-and-he/shapes.json": ("Letter forms, numeral vocabulary and endpoint spans", "one-and-he/names.md"),

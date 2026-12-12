@@ -1,6 +1,6 @@
 # Which methods have been tested?
 
-The register covers 249 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 259 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,14 +8,14 @@ The register covers 249 distinct questions or screening decisions in 14 method f
 | Recovering words and word order from abjad values | 4 | 13 | 3 | 0 | 0 | 12 |
 | Letter skips, paragraph endings and repeating keys | 4 | 15 | 0 | 0 | 0 | 11 |
 | Square grids imposed on prose | 0 | 2 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 6 | 1 | 5 | 3 | 0 | 12 |
-| Abjad totals, divisibility and periodicity | 1 | 7 | 1 | 2 | 0 | 8 |
+| Manuscript diagrams, marks and spacing | 6 | 1 | 6 | 3 | 0 | 12 |
+| Abjad totals, divisibility and periodicity | 1 | 7 | 1 | 2 | 0 | 9 |
 | Name forms, letter changes and order | 3 | 8 | 5 | 3 | 0 | 13 |
 | Calendar order and groups of nineteen | 1 | 3 | 2 | 0 | 0 | 1 |
-| Quotation, vocabulary and passage retrieval | 11 | 14 | 5 | 0 | 0 | 18 |
+| Quotation, vocabulary and passage retrieval | 12 | 15 | 5 | 0 | 0 | 20 |
 | Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 2 |
-| Author-stated numbers, names and units | 2 | 0 | 3 | 1 | 0 | 8 |
-| Abjad tables as model weights | 0 | 1 | 0 | 0 | 0 | 2 |
+| Author-stated numbers, names and units | 4 | 0 | 4 | 1 | 0 | 8 |
+| Abjad tables as model weights | 1 | 1 | 0 | 0 | 0 | 2 |
 | Transfer of original features into English | 1 | 3 | 0 | 0 | 1 | 1 |
 | Dots, roots, doubled letters and changes of alphabet | 0 | 3 | 1 | 0 | 4 | 1 |
 
@@ -232,6 +232,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Inconclusive.** [Which witnesses use the definite article in Arabic Bayán VI.15?](two-counts/readings.md) One of two article forecasts succeeds. Both INBA copies have the article. The later Bayanic check agrees with the shorter quoted form.
 
+- **Inconclusive.** [Do seventeen tenfold instructions account for thirty-four declarations in the second prayer?](friday-counts/README.md) The margin restores a direction and the full list has 37 declarations. The readable directions cover fifteen pairs, a group of three and a group of four. An additional direction after Q 20.8 could pair the 36 verse locations.
+
 - **Could not test.** [Does the haykal for the Báb’s uncle specify a calculation and its target?](manuscript-screening.md) The Council could not establish the input, operation and target together. The screen concerns INBA 58, manuscript p. 155, a copied witness. The proposed calculation was never run.
 
 - **Could not test.** [Can whitespace in the Bayanic opening independently establish the verse divisions in chapter I of the Qayyúmu’l-Asmáʾ?](manuscript-screening.md) The Council confirmed one of the three required comparison points. The Bayanic opening and INBA 3 did not yield enough legible matched controls to classify the spaces. The proposed independent count of 42 remains unresolved.
@@ -303,6 +305,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Can two ways of totaling nineteen recover the last letter of the Point?](two-counts/README.md) The forecast tāʾ appears in Princeton 2. The letters also agree with the published Cambridge transcription. The inventory ends in rāʾ.
 
 - **Observed.** [Do hāʾ outside and wāw inside occur together with eleven elsewhere?](one-and-he/names.md) Two matching paragraphs. Images confirm the prayer reference and the Persian statement about 28 letters and eleven degrees.
+
+- **Observed.** [Does the isolated word for striking in the Friday instruction identify one entire chapter?](friday-counts/arithmetic.md) Q 112 alone totals 1,002. The unprefixed word gives the named chapter. Keeping the conjunction or adding the opening invocation removes the match.
 
 ## Name forms, letter changes and order
 
@@ -416,6 +420,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Can six shared endings in BB00411 recover the remaining seven in the Súriy-i-ʿIbád?](one-and-he/recitations.md) Zero of seven. BB00411 paragraph 2 after token 36, four-token steps and ordered gaps up to fifteen.
 
+- **Exact prediction missed.** [Does the ʿArafa prayer in Iqbāl preserve Q 40.65 and yield 34?](friday-counts/README.md) Both checked versions skip Q 40.65. Q 2.163 through Q 73.9 in Iqbāl pp. 380–381 and II pp. 132–134 compared with Biḥār 95 pp. 249–251.
+
 - **No reliable support.** [Can Persian exposition identify the same-numbered neighboring Arabic Bayán gate?](bayan-gate-retrieval/README.md) 4 of 9 reserved gates retrieved from three candidates each. The exact-word rule retrieved 8 of 15 development gates. In the reserved ninth unity some matching chapter numbers concern different subjects. Exact local permutation p = .333. 72 of 216 relabelings retrieved at least four reserved gates. Masking exact four-word runs did not affect that outcome.
 
 - **No reliable support.** [Can a local object pick out the associated predicate in the praise sequence BB00445?](semantics/README.md) Neither the actual nor displaced subjects recovered a word. Two forecasters each saw 14 real subjects and 14 displaced ones with the same letter and suffix constraints. One sequence with a shared grammatical form. 0/28 versus 0/28. Omitting the uncertain label leaves 0/27 in both arms.
@@ -443,6 +449,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **No reliable support.** [Does a second rare anchor in a distant passage predict the next six words?](last-gate/extracts.md) Three of 34 against four for a shorter prompt. Two BB and one BH successes. A match in the Tablet of Joseph is equally predictable from the final three prompt words. No overall gain. Three rules for selecting the second anchor without seeing it scored zero. The design selects for jumps.
 
 - **No reliable support.** [Do the eleven topics repeat together in other passages?](one-and-he/stages.md) No full ordered transfer. The closest BH window contains eight of twelve distinct terms. At most six align in sequence. Short windows. Eleven BB and fourteen BH windows reached six subjects. The corresponding gates can exceed the length limit.
+
+- **No reliable support.** [Can the next Qurʾānic declaration supply the next two words in a different writing?](friday-counts/sermons.md) All successes are in the same ordered litany. Four of five in BB00041 and zero of ten elsewhere. No BH pair met the unique source condition. Dependent trials. 4/15 after deduplication. Copying gave zero, the modal pair and the previous pair one each. The ordinary list order explains all hits.
 
 - **Inconclusive.** [Changed words in Qur’ánic echoes](quotation-review.md) Four passages located. Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
 
@@ -490,6 +498,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [Which of the two six-part prayers appears in Bahá’u’lláh’s Prayer for the Dead?](one-and-he/recitations.md) All six from the Persian Bayán. The final three differ from those of the Arabic Bayán. The newborn formulas differ at positions three and four.
 
+- **Observed.** [Can the three final positions in the Prayer of the Tens be identified?](friday-counts/arithmetic.md) The three named instructions follow fourteen. The dawn label also corresponds to section 17 of a separate prayer. The value of its label does not transfer to the same ending in the prayer.
+
+- **Observed.** [Do two sermons account for the missing words in the Friday directions?](friday-counts/sermons.md) Two longer Moses passages and two wall continuations confirmed. The seven short BH quotations stop at the Mount. The literal three-word Ghadīr forecast missed. Nearness is a rival reading of the clue.
+
 ## Initials and personal identifications
 
 **When to revisit.** Fix which part of a name must be recovered, score overpredictions and abstentions, and use a fresh case with an independent identification.
@@ -512,11 +524,17 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Are the eleven days followed by ordered words for days five, six and nine?](one-and-he/recitations.md) No consecutive days two through eleven. BH01228 paragraphs 6–11 following the first day, with explicit ordinals required.
 
+- **Exact prediction missed.** [Do the recitations plus fourteen predict the written form of Q 55.78?](friday-counts/arithmetic.md) The proposed sum fails the witness check. 832 plus 202 plus 1,002 plus 14 against Q 55.78 as printed in INBA 98 p. 176 and in the pinned Qurʾān.
+
+- **Exact prediction missed.** [Does the personal pronoun rule select the actual verses in the prayer for Niʿma?](friday-counts/README.md) All three proposed omissions occur. BB00041 ¶¶25–42, read against the literal Qurʾānic sequence and the three alternative lists.
+
 - **Inconclusive.** [Four references to 202 in Persian passages](audit/audit.md) One of four fits. Only one cited passage says 202 years. The other three refer to 202 thousand years, a weight or a repetition count.
 
 - **Inconclusive.** [Does the direction to judge by seven fix a reading after multiplication?](fourteen/README.md) The operation and output remain ambiguous. A single subtraction, repeated removal of sevens and prior addition give different results. Historical examples assign remainders different functions.
 
 - **Inconclusive.** [Do two reduced counts predict the other written totals?](two-counts/README.md) 304 succeeds and 454 misses. The two commentary passages instead give 304 and 328. The explicit three differences in BH00060 require full values.
+
+- **Inconclusive.** [Do the terminal verse beginnings independently select the wall?](friday-counts/arithmetic.md) The last two first words sum to 268. This is the sole match to a tested word value in 35 adjacent pairs. Relaxing adjacency gives seven pairs for 268.
 
 - **Could not test.** [Does the continuation of the prayer on alif give a point total of 17?](fourteen/README.md) No explicit point total to score. The passage names fourteen stages and 31 alifs. Counting implied dots cannot verify a prediction of an explicit number.
 
@@ -539,6 +557,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 ## Abjad tables as model weights
 
 **When to revisit.** Specify how the source fixes the matrix, candidate answers and scoring rule. Predict unseen answers and compare with word matching and constant rankings.
+
+- **Exact prediction missed.** [Does deducting eleven in the last cell improve the eleven-line reconstruction?](friday-counts/reproduce.md) The final written expression already contains the eleven. Recorded 209 cells in fourteen/table.json with and without deduction in figure 19 at line 11.
 
 - **No reliable support.** [Do two source-derived matrices rank the right published answer to a natural-language question?](abjad-weights/README.md) Each ranked the correct answer first once in 103 questions. The Báb’s table returned answer 56 first for every question. A matrix made from the Long Healing Prayer also scored one. Ordinary word matching gave 46 unique correct first choices. Neither passed the registered randomization controls. Median correct-answer ranks were 52 and 48. Mean reciprocal ranks were .0504 and .0590 versus .5733 for word matching.
 

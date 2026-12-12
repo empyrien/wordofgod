@@ -1,0 +1,751 @@
+{
+  "BB": {
+    "chapter_digits": [
+      {
+        "chapter": 112,
+        "character": 588,
+        "cues": [
+          "ضرب",
+          "عدد"
+        ],
+        "number": 1002,
+        "paragraph": 7,
+        "pin": "BB00289",
+        "sura": true
+      }
+    ],
+    "formulas": 3667,
+    "locations": {
+      "Arafa": [
+        "BB00008.315.22",
+        "BB00042.48.39"
+      ],
+      "Arafa h": [
+        "BB00005.1074.65",
+        "BB00018.73.11",
+        "BB00022.63.74",
+        "BB00098.15.7",
+        "BB00165.23.36",
+        "BB00289.9.24"
+      ],
+      "Ghadir": [
+        "BB00289.12.19"
+      ],
+      "Moses": [
+        "BB00008.270.28",
+        "BB00015.73.23",
+        "BB00247.59.28",
+        "BB00289.12.9",
+        "BB00506.60.57"
+      ],
+      "Tens": [
+        "BB00247.29.17",
+        "BB00289.8.3"
+      ],
+      "chapter Persian": [
+        "BB00001.648.41",
+        "BB00662.13.20"
+      ],
+      "described": [
+        "BB00015.73.33",
+        "BB00247.59.38",
+        "BB00289.12.15"
+      ],
+      "first tail": [
+        "BB00002.1071.55",
+        "BB00002.2512.22",
+        "BB00017.108.153",
+        "BB00026.96.138",
+        "BB00041.42.10",
+        "BB00067.46.21",
+        "BB00088.19.22",
+        "BB00428.7.18"
+      ],
+      "full": [
+        "BB00041.42.5"
+      ],
+      "incipit": [
+        "BB00002.731.19",
+        "BB00012.254.12",
+        "BB00022.11.72",
+        "BB00022.77.46",
+        "BB00037.58.15",
+        "BB00041.68.44",
+        "BB00075.46.67",
+        "BB00441.4.5",
+        "BB00493.3.21",
+        "BB00514.4.28",
+        "BB00615.2.25"
+      ],
+      "junction": [
+        "BB00289.9.32"
+      ],
+      "prayer dawn": [
+        "BB00108.27.25",
+        "BB00289.11.27"
+      ],
+      "prayer end": [
+        "BB00289.8.28"
+      ],
+      "prayer light": [
+        "BB00289.11.21"
+      ],
+      "second tail": [
+        "BB00041.42.21",
+        "BB00289.9.37"
+      ],
+      "short chapter": [
+        "BB00007.842.6",
+        "BB00007.844.8",
+        "BB00019.124.41",
+        "BB00025.73.63",
+        "BB00025.91.40",
+        "BB00039.33.164",
+        "BB00053.27.21",
+        "BB00075.3.15",
+        "BB00075.49.18",
+        "BB00075.8.3",
+        "BB00085.17.49",
+        "BB00145.19.11",
+        "BB00247.74.18",
+        "BB00289.7.105",
+        "BB00289.7.120",
+        "BB00289.8.53",
+        "BB00579.2.56"
+      ],
+      "sultan": [
+        "BB00156.5.23",
+        "BB00289.11.31"
+      ],
+      "two gulfs": [
+        "BB00042.50.29",
+        "BB00237.2.7",
+        "BB00289.12.3"
+      ],
+      "uncovered": [
+        "BB00015.73.31",
+        "BB00247.59.36",
+        "BB00289.12.13",
+        "BB00506.60.65"
+      ],
+      "wall": [
+        "BB00026.54.42",
+        "BB00289.7.94"
+      ],
+      "wall noun": [
+        "BB00015.74.31",
+        "BB00026.54.43",
+        "BB00247.74.43",
+        "BB00289.7.112",
+        "BB00289.7.95"
+      ],
+      "wall verb": [
+        "BB00026.54.41",
+        "BB00289.7.93"
+      ]
+    },
+    "numeral_count": 921,
+    "order": {
+      "answer_mode": "الحي القيوم",
+      "eligible": 20,
+      "first": 15,
+      "mode_ties": [
+        "الحي القيوم",
+        "العزيز الحكيم",
+        "يحي ويميت",
+        "عليه توكلت",
+        "رب العرش",
+        "فاني تؤفكون"
+      ],
+      "raw": 1209,
+      "scores": {
+        "back": 1,
+        "copy": 0,
+        "mode": 1,
+        "right": 4
+      },
+      "shift": [
+        4,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "trials": [
+        {
+          "back": false,
+          "copy": false,
+          "family": "BB00003",
+          "guess": "20.98",
+          "index": 15,
+          "keep": true,
+          "mode": false,
+          "observed": "الواحد السلطان",
+          "origin": "20.8",
+          "right": false,
+          "second": 46,
+          "shifts": [],
+          "source": "BB00003.3873.29"
+        },
+        {
+          "back": false,
+          "copy": false,
+          "family": "BB00003",
+          "guess": "20.98",
+          "index": 15,
+          "keep": false,
+          "mode": false,
+          "observed": "الظهار وان",
+          "origin": "20.8",
+          "right": false,
+          "second": 55,
+          "shifts": [],
+          "source": "BB00003.4114.40"
+        },
+        {
+          "back": false,
+          "copy": false,
+          "family": "BB00003",
+          "guess": "20.98",
+          "index": 15,
+          "keep": false,
+          "mode": false,
+          "observed": "العزيز المحبوب",
+          "origin": "20.8",
+          "right": false,
+          "second": 56,
+          "shifts": [],
+          "source": "BB00003.4309.39"
+        },
+        {
+          "back": false,
+          "copy": false,
+          "family": "BB00004",
+          "guess": "64.13",
+          "index": 28,
+          "keep": true,
+          "mode": false,
+          "observed": "خالق كلشئ",
+          "origin": "59.23",
+          "right": false,
+          "second": 21,
+          "shifts": [],
+          "source": "BB00004.305.4"
+        },
+        {
+          "back": false,
+          "copy": false,
+          "family": "BB00004",
+          "guess": "64.13",
+          "index": 28,
+          "keep": false,
+          "mode": false,
+          "observed": "الخالق البارئ",
+          "origin": "59.23",
+          "right": false,
+          "second": 24,
+          "shifts": [],
+          "source": "BB00004.374.4"
+        },
+        {
+          "back": false,
+          "copy": false,
+          "family": "BB00004",
+          "guess": "64.13",
+          "index": 28,
+          "keep": false,
+          "mode": false,
+          "observed": "ذلك رب",
+          "origin": "59.23",
+          "right": false,
+          "second": 65,
+          "shifts": [],
+          "source": "BB00004.383.48"
+        },
+        {
+          "back": false,
+          "copy": false,
+          "family": "BB00004",
+          "guess": "2.255",
+          "index": 1,
+          "keep": true,
+          "mode": false,
+          "observed": "العزيز الحكيم",
+          "origin": "2.163",
+          "right": false,
+          "second": 41,
+          "shifts": [
+            3,
+            5
+          ],
+          "source": "BB00004.459.32"
+        },
+        {
+          "back": false,
+          "copy": false,
+          "family": "BB00009",
+          "guess": "40.3",
+          "index": 22,
+          "keep": true,
+          "mode": false,
+          "observed": "ثم من",
+          "origin": "39.6",
+          "right": false,
+          "second": 86,
+          "shifts": [],
+          "source": "BB00009.143.62"
+        },
+        {
+          "back": false,
+          "copy": false,
+          "family": "BB00041",
+          "guess": "2.255",
+          "index": 1,
+          "keep": true,
+          "mode": true,
+          "observed": "الحي القيوم",
+          "origin": "2.163",
+          "right": true,
+          "second": 15,
+          "shifts": [
+            1,
+            2
+          ],
+          "source": "BB00041.25.8"
+        },
+        {
+          "back": true,
+          "copy": false,
+          "family": "BB00041",
+          "guess": "13.30",
+          "index": 13,
+          "keep": true,
+          "mode": false,
+          "observed": "عليه توكلت",
+          "origin": "11.14",
+          "right": true,
+          "second": 25,
+          "shifts": [
+            1,
+            29
+          ],
+          "source": "BB00041.31.15"
+        },
+        {
+          "back": false,
+          "copy": false,
+          "family": "BB00041",
+          "guess": "28.88",
+          "index": 19,
+          "keep": true,
+          "mode": false,
+          "observed": "كل هالك",
+          "origin": "28.70",
+          "right": false,
+          "second": 25,
+          "shifts": [],
+          "source": "BB00041.35.7"
+        },
+        {
+          "back": false,
+          "copy": false,
+          "family": "BB00041",
+          "guess": "40.3",
+          "index": 22,
+          "keep": true,
+          "mode": false,
+          "observed": "اليه المصير",
+          "origin": "39.6",
+          "right": true,
+          "second": 24,
+          "shifts": [
+            1
+          ],
+          "source": "BB00041.37.10"
+        },
+        {
+          "back": false,
+          "copy": false,
+          "family": "BB00041",
+          "guess": "73.9",
+          "index": 29,
+          "keep": true,
+          "mode": false,
+          "observed": "فاتخذه وكيلا",
+          "origin": "64.13",
+          "right": true,
+          "second": 17,
+          "shifts": [
+            1
+          ],
+          "source": "BB00041.42.6"
+        },
+        {
+          "back": false,
+          "copy": false,
+          "family": "BB00080",
+          "guess": "20.98",
+          "index": 15,
+          "keep": true,
+          "mode": false,
+          "observed": "المهيمن القيوم",
+          "origin": "20.8",
+          "right": false,
+          "second": 21,
+          "shifts": [],
+          "source": "BB00080.3.4"
+        },
+        {
+          "back": false,
+          "copy": false,
+          "family": "BB00118",
+          "guess": "64.13",
+          "index": 28,
+          "keep": true,
+          "mode": false,
+          "observed": "العزيز المحبوب",
+          "origin": "59.23",
+          "right": false,
+          "second": 37,
+          "shifts": [],
+          "source": "BB00118.2.4"
+        },
+        {
+          "back": false,
+          "copy": false,
+          "family": "BB00207",
+          "guess": "20.98",
+          "index": 15,
+          "keep": true,
+          "mode": false,
+          "observed": "المهيمن القيوم",
+          "origin": "20.8",
+          "right": false,
+          "second": 36,
+          "shifts": [],
+          "source": "BB00207.8.24"
+        },
+        {
+          "back": false,
+          "copy": false,
+          "family": "BB00285",
+          "guess": "64.13",
+          "index": 28,
+          "keep": true,
+          "mode": false,
+          "observed": "عالم الغيب",
+          "origin": "59.23",
+          "right": false,
+          "second": 78,
+          "shifts": [],
+          "source": "BB00285.5.18"
+        },
+        {
+          "back": false,
+          "copy": false,
+          "family": "BB00389",
+          "guess": "20.98",
+          "index": 15,
+          "keep": true,
+          "mode": false,
+          "observed": "العزيز المحبوب",
+          "origin": "20.8",
+          "right": false,
+          "second": 30,
+          "shifts": [],
+          "source": "BB00389.2.4"
+        },
+        {
+          "back": false,
+          "copy": false,
+          "family": "BB00542",
+          "guess": "20.98",
+          "index": 15,
+          "keep": true,
+          "mode": false,
+          "observed": "يحيي ويميت",
+          "origin": "20.8",
+          "right": false,
+          "second": 38,
+          "shifts": [],
+          "source": "BB00542.2.4"
+        },
+        {
+          "back": false,
+          "copy": false,
+          "family": "BB00207",
+          "guess": "20.98",
+          "index": 15,
+          "keep": false,
+          "mode": false,
+          "observed": "المهيمن القيوم",
+          "origin": "20.8",
+          "right": false,
+          "second": 35,
+          "shifts": [],
+          "source": "BB00670.2.23"
+        }
+      ],
+      "unique_first": 20
+    },
+    "paragraphs": 28125,
+    "records": 651,
+    "repeated": 679,
+    "terms": {
+      "Arafa": 2,
+      "Arafa h": 6,
+      "Ghadir": 1,
+      "Moses": 5,
+      "Tens": 2,
+      "amin pair": 1,
+      "chapter Persian": 2,
+      "chapter title": 0,
+      "described": 3,
+      "first tail": 8,
+      "full": 1,
+      "incipit": 11,
+      "junction": 1,
+      "number of wall": 0,
+      "number of ضرب": 0,
+      "passive": 0,
+      "prayer dawn": 2,
+      "prayer end": 1,
+      "prayer light": 1,
+      "second tail": 2,
+      "short chapter": 17,
+      "sultan": 2,
+      "title Persian": 0,
+      "two gulfs": 3,
+      "uncovered": 4,
+      "wall": 2,
+      "wall noun": 5,
+      "wall reading": 245,
+      "wall verb": 2
+    },
+    "windows": [
+      {
+        "at": "BB00247.74.43",
+        "cues": [
+          "ضرب"
+        ],
+        "names": true,
+        "phrase": "wall noun"
+      },
+      {
+        "at": "BB00289.7.94",
+        "cues": [
+          "ضرب",
+          "عدد"
+        ],
+        "names": true,
+        "phrase": "wall"
+      },
+      {
+        "at": "BB00289.7.93",
+        "cues": [
+          "عدد"
+        ],
+        "names": true,
+        "phrase": "wall verb"
+      },
+      {
+        "at": "BB00289.7.95",
+        "cues": [
+          "ضرب",
+          "عدد"
+        ],
+        "names": true,
+        "phrase": "wall noun"
+      },
+      {
+        "at": "BB00289.7.112",
+        "cues": [
+          "ضرب",
+          "عدد"
+        ],
+        "names": true,
+        "phrase": "wall noun"
+      },
+      {
+        "at": "BB00289.7.105",
+        "cues": [
+          "ضرب",
+          "عدد"
+        ],
+        "names": true,
+        "phrase": "short chapter"
+      },
+      {
+        "at": "BB00289.7.120",
+        "cues": [
+          "عدد"
+        ],
+        "names": true,
+        "phrase": "short chapter"
+      },
+      {
+        "at": "BB00025.73.63",
+        "cues": [
+          "حرف"
+        ],
+        "names": false,
+        "phrase": "short chapter"
+      },
+      {
+        "at": "BB00026.54.42",
+        "cues": [
+          "ضرب"
+        ],
+        "names": false,
+        "phrase": "wall"
+      },
+      {
+        "at": "BB00026.54.43",
+        "cues": [
+          "ضرب"
+        ],
+        "names": false,
+        "phrase": "wall noun"
+      }
+    ]
+  },
+  "BH": {
+    "chapter_digits": [],
+    "formulas": 3264,
+    "locations": {
+      "Moses": [
+        "BH00005.71.97",
+        "BH00316.13.18",
+        "BH00388.15.59",
+        "BH00460.14.133",
+        "BH01409.4.55",
+        "BH01506.7.16",
+        "BH08765.3.13"
+      ],
+      "chapter Persian": [
+        "BH00005.69.6",
+        "BH02502.6.17",
+        "BH02502.6.2"
+      ],
+      "first tail": [
+        "BH01736.12.58"
+      ],
+      "wall noun": [
+        "BH00827.17.17"
+      ]
+    },
+    "numeral_count": 4306,
+    "order": {
+      "answer_mode": "الحي القيوم",
+      "eligible": 0,
+      "first": 0,
+      "mode_ties": [
+        "الحي القيوم",
+        "العزيز الحكيم",
+        "يحي ويميت",
+        "عليه توكلت",
+        "رب العرش",
+        "فاني تؤفكون"
+      ],
+      "raw": 221,
+      "scores": {
+        "back": 0,
+        "copy": 0,
+        "mode": 0,
+        "right": 0
+      },
+      "shift": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trials": [],
+      "unique_first": 0
+    },
+    "paragraphs": 78887,
+    "records": 11661,
+    "repeated": 178,
+    "terms": {
+      "Arafa": 0,
+      "Arafa h": 0,
+      "Ghadir": 0,
+      "Moses": 7,
+      "Tens": 0,
+      "amin pair": 3,
+      "chapter Persian": 3,
+      "chapter title": 0,
+      "described": 0,
+      "first tail": 1,
+      "full": 0,
+      "incipit": 0,
+      "junction": 0,
+      "number of wall": 0,
+      "number of ضرب": 0,
+      "passive": 0,
+      "prayer dawn": 0,
+      "prayer end": 0,
+      "prayer light": 0,
+      "second tail": 0,
+      "short chapter": 0,
+      "sultan": 0,
+      "title Persian": 0,
+      "two gulfs": 0,
+      "uncovered": 0,
+      "wall": 0,
+      "wall noun": 1,
+      "wall reading": 3935,
+      "wall verb": 0
+    },
+    "windows": []
+  }
+}

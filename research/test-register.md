@@ -1555,3 +1555,65 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **Five page faces without body text.** Consecutive numbering on eight images. A and F do not reach the required gate.
 - **Statistical significance** · Direct image check. No skipped numbers or intervening gate with the expected name.
 - **Previously known?** The digital inventory already notes the blank pages. The cause remains unknown.
+
+## The wall, the tenfold directions and the list for ʿArafa
+
+### [Does the isolated word for striking in the Friday instruction identify one entire chapter?](friday-counts/arithmetic.md)
+
+- **Q 112 alone totals 1,002.** The unprefixed word gives the named chapter. Keeping the conjunction or adding the opening invocation removes the match.
+- **Statistical significance** · Positive control. One of 114 chapters and three of 333,667 contiguous verse intervals under each spelling rule.
+- **Previously known?** Explicit in the Báb’s text. The arithmetic checks the stated reading. It is not a blind discovery.
+
+### [Do the terminal verse beginnings independently select the wall?](friday-counts/arithmetic.md)
+
+- **The last two first words sum to 268.** This is the sole match to a tested word value in 35 adjacent pairs. Relaxing adjacency gives seven pairs for 268.
+- **Statistical significance** · Retrospective. The same final pair is already conventional in the other devotional lists.
+- **Previously known?** The two names are explicit in the Friday letter. Their occurrence as verse openings was noticed after reading the ending.
+
+### [Do the recitations plus fourteen predict the written form of Q 55.78?](friday-counts/arithmetic.md)
+
+- **The proposed sum fails the witness check.** The 2,050 total requires expanded spelling with yāʾ and drops intervening clauses. INBA reads wāw.
+- **Statistical significance** · Exact comparison. The pinned verse gives 2,048 and two other verses give 2,050.
+- **Previously known?** The citation and variant readings are known. The proposed sum was exploratory.
+
+### [Can the three final positions in the Prayer of the Tens be identified?](friday-counts/arithmetic.md)
+
+- **The three named instructions follow fourteen.** The dawn label also corresponds to section 17 of a separate prayer. The value of its label does not transfer to the same ending in the prayer.
+- **Statistical significance** · Textual verification. Seventeen recitation directions through Q 112. A further instruction occurs after a different petition.
+- **Previously known?** The Báb supplies the three names. The calendar and the Dawn Prayer are a known connection.
+
+### [Do seventeen tenfold instructions account for thirty-four declarations in the second prayer?](friday-counts/README.md)
+
+- **The margin restores a direction and the full list has 37 declarations.** The readable directions cover fifteen pairs, a group of three and a group of four. An additional direction after Q 20.8 could pair the 36 verse locations.
+- **Statistical significance** · Manuscript and text comparison. Independent review supports seven, nine and one readable directions on pp. 27–29. The eighteenth is hypothetical.
+- **Previously known?** The prayer is catalogued. The exact relationship to the Friday instruction needs another copy.
+
+### [Does the personal pronoun rule select the actual verses in the prayer for Niʿma?](friday-counts/README.md)
+
+- **All three proposed omissions occur.** The list includes Q 10.90, 37.35 and 47.19, and both formulas in Q 3.18.
+- **Statistical significance** · Exact list comparison. 37 declarations in 36 verses after one spelling adjustment. Four predicted changes of person occur.
+- **Previously known?** Several conventional lists exist. The tested subset of 34 was proposed from the formula count.
+
+### [Does the ʿArafa prayer in Iqbāl preserve Q 40.65 and yield 34?](friday-counts/README.md)
+
+- **Both checked versions skip Q 40.65.** The first and last frame of the longer contraction also agree with Biḥār. Q 40.62 has the predicted pronoun in Iqbāl.
+- **Statistical significance** · Exact comparison. 33 identifiable formulas in the series. One digital edition has three damaged forms.
+- **Previously known?** Attribution and recitations are published. The proposed restoration is unattested in these sources.
+
+### [Can the next Qurʾānic declaration supply the next two words in a different writing?](friday-counts/sermons.md)
+
+- **All successes are in the same ordered litany.** Four of five in BB00041 and zero of ten elsewhere. No BH pair met the unique source condition.
+- **Statistical significance** · Dependent trials. 4/15 after deduplication. Copying gave zero, the modal pair and the previous pair one each. The ordinary list order explains all hits.
+- **Previously known?** Qurʾānic order is known. No gain shown beyond an explicit sequence.
+
+### [Do two sermons account for the missing words in the Friday directions?](friday-counts/sermons.md)
+
+- **Two longer Moses passages and two wall continuations confirmed.** The seven short BH quotations stop at the Mount. The literal three-word Ghadīr forecast missed. Nearness is a rival reading of the clue.
+- **Statistical significance** · Quotation reuse. Two of two for the specified four connecting words in the Báb’s digital texts. Zero eligible BH tests for the longer form.
+- **Previously known?** The sermon parallels are cited in the Seven Proofs edition. The brief reading in Friday remains ambiguous.
+
+### [Does deducting eleven in the last cell improve the eleven-line reconstruction?](friday-counts/reproduce.md)
+
+- **The final written expression already contains the eleven.** All eleven base values agree with the existing study. The newly specified deduction loses the last cell.
+- **Statistical significance** · Replication. 132/209 numbers matched, against 133/209 with plain products.
+- **Previously known?** Already examined by the project. An apparent new test was recognized as a replication and excluded from independent evidence.
