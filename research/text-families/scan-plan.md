@@ -1,0 +1,7 @@
+# What is duplicated or displaced across the two scans?
+
+Image 34 of the standard INBA 3 PDF continues normally from 33 into 35. The predicted exchange failed. It is image 14 that appears to repeat 34. The separately listed rescan supplies the expected passage on image 11, numbered 10. It also has pages numbered 29, 31 and 30 in that order on images 30–32. The standard PDF ends with a high page number (241). The second file has only 235 images. Check whether further apparent differences are due to numbering, repeated photography, disorder or materially different texts.
+
+Using the two [public files](https://afnanlibrary.org/qayyum-al-asma/), find corresponding pages using the shapes and spacing of the actual writing. Match local image features with a scale and rotation check. Require agreement over a large part of both pages. Treat a putative match as a lead until inspected. Use nearby wrong pages for false matches and compare the putative duplicate directly. Predict the standard scan images 14 and 34 match one another and rescan 32. Rescan 11 should lack a match in the standard file. Record all unmatched, ambiguous and out-of-sequence pages. This is a coverage audit. No p-value or authorship claim.
+
+The standard scan has already been sampled through image 37 and around its end. The rescan has been sampled at images 10, 11, 30, 31 and 32. The typed file has been searched for الخليجين and sampled at page 10. Preserve further leads outside this sample separately.
