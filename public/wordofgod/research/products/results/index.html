@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/products/results/">
+<meta name="description" content="Reproduce the word searches, source comparisons and count controls.">
+<title>Reproducing the comparisons · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Reproducing the comparisons</h1>
+<p><a href="../README/">The two ring contexts</a> · <a href="../readings/">The readings</a> · <a href="../five/">Five gates</a> · <a href="../route/">Thirteen shared passages</a> · <a href="../earlier/">Initial searches</a></p>
+<h2>What was fixed and when</h2>
+<p>The identifiers are local Git commits. The protocols stay as written, including incorrect expectations. Individual experiments withheld specific continuations. That is narrower than withholding entire books, which have already been used in other studies.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Commit and proposal</th>
+<th>Known then</th>
+<th>Outcome</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2e2ad97 <a href="../plan/">Word products</a></td>
+<td>Earlier pair study</td>
+<td>Largest product recovers a familiar list</td>
+</tr>
+<tr>
+<td>e196f90 <a href="../ant/">Nineteen endings</a></td>
+<td>Two series of sixteen and openings</td>
+<td>Both candidate words coexist. The exact list fails.</td>
+</tr>
+<tr>
+<td>16ee98d <a href="../sacrifice/">Realm</a>, 34ae196 <a href="../tree/">source</a></td>
+<td>Pairings after an identified quotation</td>
+<td>Neither gap contains the predicted missing member or its projected model</td>
+</tr>
+<tr>
+<td>308d7ee <a href="../mirrors/">Mirrors and tree</a></td>
+<td>Tree and complaint context</td>
+<td>One exact quotation and one spelling difference. Following profession fails. Two witnesses support the long pronoun.</td>
+</tr>
+<tr>
+<td>58e344d <a href="../jawad/">Letter</a>, 423f3a1 <a href="../chain/">triples</a></td>
+<td>Two mirror passages, variants and hinge locations</td>
+<td>Named letter fails. One compressed quartet. Print contradicts the PI short form at the covenant in the Kitáb-i-Badíʿ.</td>
+</tr>
+<tr>
+<td>75efcda <a href="../order/">Order</a>, e7da90d <a href="../between/">openings</a></td>
+<td>Thirteen shared stops and earlier quotation index</td>
+<td>114 reversals in the full pair. Four of eleven exact openings. Separate ending fails.</td>
+</tr>
+<tr>
+<td>5d3f656 <a href="../ring/">Ring</a></td>
+<td>Locations of the core ring phrase and turning</td>
+<td>Second source assigned correctly. Full literal forecast fails.</td>
+</tr>
+<tr>
+<td>e8506b5 <a href="../leaves/">Earlier paragraphs</a></td>
+<td>Third paragraph located, first opening known</td>
+<td>Both at the predicted location in order. Several manuscript readings uncertain.</td>
+</tr>
+<tr>
+<td>b17ca98 <a href="../other/">Earlier argument</a></td>
+<td>Earlier turning and the two catalogue neighbours</td>
+<td>Persian gap and same-order forecast fail. Both physical successors correct, different heading placement.</td>
+</tr>
+<tr>
+<td>ea1b56d <a href="../gates/">Gate pair</a></td>
+<td>First two ascending numbers and first descending number</td>
+<td>Five sums of twenty. No gate 19 or repetition in the other pair.</td>
+</tr>
+<tr>
+<td>0a0fd66 <a href="../all/">General visitation</a></td>
+<td>Third record with five gates</td>
+<td>All five labels and counts miss</td>
+</tr>
+<tr>
+<td>225e78d <a href="../realms/">Four, four, four, four, three</a></td>
+<td>General visitation in PI and photograph</td>
+<td>No independent repetition. Two different routines use five nineteens.</td>
+</tr>
+</tbody></table></div>
+<h2>Repeat the searches</h2>
+<p>Use Python 3.9 or later in the full repository. Obtain the <a href="https://github.com/portlandiator/PI_browser/tree/c6ce6b98de1e26023a5470980303ed132289d5c9/data/collection">PI Browser collection at c6ce6b9</a> alongside it. The <a href="../../attestations/quotations.py">reader</a> checks the <a href="../../partial-inventory/snapshot.json">archive hashes</a>, uses the regular catalogue IDs with listed sources and skips withheld records. Counts are 651 BB and 11,661 BH, including Arabic, Persian and mixed texts. Record boundaries are catalogue boundaries. The counts include related editions and quotations.</p>
+<pre><code class="language-sh">for study in products ant tree chain order rings other distance realms
+do
+  python3 &quot;research/products/$study.py&quot; ../PI_browser/data/collection || exit 1
+done
+</code></pre>
+<p>The default checks stored results byte for byte. The optional <code>--write</code> replaces the corresponding file. The order check also reads the fixed 36-letter result from chain.json and the forecast table in between.md.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Output and interpretation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../products.py">products.py</a></td>
+<td><a href="../products.json">products.json</a>, record, spelling mode, product type, number of edges, span, first and last word, connector and two vocabularies. A listed graph can occur more than once. The shortest cover per key is retained.</td>
+</tr>
+<tr>
+<td><a href="../ant.py">ant.py</a></td>
+<td><a href="../ant.json">ant.json</a>, ordered ending indices starting at one, every sequence and scores, 80-word windows</td>
+</tr>
+<tr>
+<td><a href="../tree.py">tree.py</a></td>
+<td><a href="../tree.json">tree.json</a>, four-pair and tree checks, literal and space-free probes</td>
+</tr>
+<tr>
+<td><a href="../chain.py">chain.py</a></td>
+<td><a href="../chain.json">chain.json</a>, 12 triple comparisons, probe variants and competing partial sources</td>
+</tr>
+<tr>
+<td><a href="../order.py">order.py</a></td>
+<td><a href="../order.json">order.json</a>, 24, 36 and 48 letter comparisons, withheld starts, brackets, forecast scores and ring markers</td>
+</tr>
+<tr>
+<td><a href="../rings.py">rings.py</a></td>
+<td><a href="../rings.json">rings.json</a>, distinct 12-letter windows, spelling differences, both orders of qualifications, broad ring controls</td>
+</tr>
+<tr>
+<td><a href="../other.py">other.py</a></td>
+<td><a href="../other.json">other.json</a>, separate boundaries, pre-ring counts, earlier tablet, source order and five markers</td>
+</tr>
+<tr>
+<td><a href="../distance.py">distance.py</a></td>
+<td><a href="../distance.json">distance.json</a>, independent searcher’s method for continuous and ordered substring distances</td>
+</tr>
+<tr>
+<td><a href="../realms.py">realms.py</a></td>
+<td><a href="../realms.json">realms.json</a>, dictionary of repeated counts defined in the script, matches and explicit controls</td>
+</tr>
+</tbody></table></div>
+<p>Most start triples give a <strong>zero-based letter offset, one-based word and one-based paragraph</strong>. Stops are exclusive for letter spans. Whole-word searches preserve word boundaries. The main exact string tests use project Arabic normalization and remove spaces. The looser passage comparison also equates several hamza and tāʾ marbūṭa forms. Its anchor count includes consecutive overlapping starts. The independent implementation drops standalone hamza and folds additional shapes. It uses a suffix automaton for exact runs and bit-parallel edit distance, checked against dynamic programming on 250 small generated cases. For the two citations in order it minimizes the sum across all nonoverlapping placements in one paragraph with a free gap. The independent reader initially included two extra BBU records. Repeating on the regular records gave the same leading matches. For the 1,000-word test the start is clamped to the start of the document. A negative slice in a preliminary run improperly wrapped within the short work and was corrected.</p>
+<p><a href="../witnesses.csv">The 23 physical inputs</a> list the catalogue URLs, pages and SHA-256 digests. Scans are not redistributed. INBA 6007C was read from a previously retrieved local copy. The catalogue host was unreliable on fresh access. The direct Bayanic links and the print of Máʾidiy-i-Ásmání allow most of the decisive comparison without that host. A scan, a PI reading of it and a second person reading the same scan do not represent three manuscripts.</p>
+<h2>Evidential status</h2>
+<p>The meeting of two different ring contexts in a single document is a source identification. The five-gate relationship is an observation about written directions. We have no evidence that either yields previously unavailable words by a general operation. The literature checks cannot certify priority. There is no valid discovery probability here. The many searches, grammatical patterns, shared quotations and common manuscript ancestry defeat simple independence models. The <a href="../../continuation/README/">research standard</a> remains unchanged.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

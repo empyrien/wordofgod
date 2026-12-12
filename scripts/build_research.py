@@ -20,6 +20,12 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "products/README.md": "Compare the two visitations with the ring passages in Selections and the Epistle.",
+    "products/five.md": "Check complementary five-gate recitations against the Báb’s written instructions and the two Bayáns.",
+    "products/readings.md": "Compare the physical readings and rival sources for two separately introduced ring sayings.",
+    "products/route.md": "Follow thirteen shared passages and test the order of all remaining quotations.",
+    "products/earlier.md": "Check the sequences in the Book of Names and the realm pairs following a quotation from the Báb.",
+    "products/results.md": "Reproduce the word searches, source comparisons and count controls.",
     "weekday/README.md": "Compare all sixteen paired headings of a calligraphic letter with their order in the print and manuscript copies.",
     "weekday/days.md": "Follow two orders of the week and the four letters of a name in the Book of Names.",
     "weekday/letters-results.md": "Check the letter and weekday tables against two copies of the Báb’s sermon.",
@@ -133,6 +139,20 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+products/README.md products/all.md products/ant.json
+products/ant.md products/ant.py products/between.md
+products/chain.json products/chain.md products/chain.py
+products/distance.json products/distance.py products/earlier.md
+products/five.md products/gates.md products/jawad.md
+products/leaves.md products/mirrors.md products/order.json
+products/order.md products/order.py products/other.json
+products/other.md products/other.py products/plan.md
+products/products.json products/products.py products/readings.md
+products/realms.json products/realms.md products/realms.py
+products/results.md products/ring.md products/rings.json
+products/rings.py products/route.md products/sacrifice.md
+products/tree.json products/tree.md products/tree.py
+products/witnesses.csv
 weekday/README.md weekday/bridge.md weekday/chiasm.json
 weekday/chiasm.md weekday/chiasm.py weekday/days.md
 weekday/domains.json weekday/domains.md weekday/domains.py
@@ -408,6 +428,16 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "products/products.json": ("Maximal local word products and spans", "products/earlier.md"),
+    "products/ant.json": ("Five sequences in VIII.17 and realm searches", "products/earlier.md"),
+    "products/tree.json": ("Tree, realm and source controls", "products/earlier.md"),
+    "products/chain.json": ("Passage sequences shared among three texts", "products/route.md"),
+    "products/order.json": ("Complete pair order, omissions and wording tests", "products/route.md"),
+    "products/rings.json": ("Two ring passages, endings and competing records", "products/README.md"),
+    "products/other.json": ("Earlier tablet, source order, gate counts and paragraph boundaries", "products/five.md"),
+    "products/distance.json": ("Independent distances and ordered citation pairs", "products/README.md"),
+    "products/realms.json": ("Spelled repetitions and the five invocations", "products/five.md"),
+    "products/witnesses.csv": ("Page locators and digests for the comparison", "products/readings.md"),
     "weekday/matching.json": ("Two seven-day assignments, openings and search contexts", "weekday/days.md"),
     "weekday/domains.json": ("Domains, all action mappings and weekly rotations", "weekday/letters-results.md"),
     "weekday/pairs.json": ("Ordered pairs, incipits, prayer lists and aligned passages", "weekday/README.md"),

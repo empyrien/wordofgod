@@ -2015,3 +2015,65 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **A different word completes the sentence.** Chapter 79 continues with the proof of God. The manuscript preserves the boundary over a line break.
 - **Statistical significance** · Exact check. Five of six checked positions match in the Báb’s wording. The last fails.
 - **Previously known?** Known saying. The conventional ending occurs in Bahá’u’lláh’s works.
+
+## The two ring passages, five gates and the order of quotations
+
+### [Which complete products of word forms recur locally without a prescribed vocabulary?](products/earlier.md)
+
+- **Strongest in a known list.** The largest product combines twenty forms with three neighbours. No complete off-diagonal set exceeded three members.
+- **Statistical significance** · Descriptive census. 549 overlapping results in 55 records, two spelling rules and 6,155,977 words.
+- **Previously known?** List known. The earlier Five Modes count already includes this series.
+
+### [Do two sets of sixteen praises imply a complete nineteen in the next recitations?](products/earlier.md)
+
+- **The proposed substitution fails.** Both competing terms occur together. The series with nineteen has a different order.
+- **Statistical significance** · Exact comparison. 16, 16, 18, 19 and 17 paired terms in PI. Manuscript counts differ.
+- **Previously known?** Passage known. Book of Names VIII.17 and two page witnesses.
+
+### [Is a missing realm supplied nearby or in the prayer quoted immediately before it?](products/earlier.md)
+
+- **Neither location supplies it.** The Kitáb-i-Badíʿ has four of five. The two scans also lack the predicted addition.
+- **Statistical significance** · Fixed wording and neighbourhood. No matching addition within 40 words. No matching four-pair model within 500 words on either side of the prayer.
+- **Previously known?** Related vocabulary known. A fresh comparison against the Báb’s prayer for the First.
+
+### [Can the mirrors before the tree be predicted from a second argument?](products/route.md)
+
+- **One quotation matches exactly.** The first is exact after normalization. The second differs in one spelling. The later profession fails.
+- **Statistical significance** · Quotation comparison. 21 words match. Both passages fall inside 450 words.
+- **Previously known?** Published quotations. The references in the Epistle and the surrounding text were partly exposed.
+
+### [Does the order of thirteen shared passages extend to the other passages in the same two records?](products/route.md)
+
+- **The extension fails.** The thirteen agree but the other material often moves. The earlier tablet also breaks order.
+- **Statistical significance** · All order reversals counted. 114 of 946 pairs reversed. After masking, 64 of 406 reversed. Four of eleven exact openings in their predicted intervals.
+- **Previously known?** Selection history uncertain. The same document family can explain recurrence.
+
+### [Can the three paragraphs ending in the ring be located in a longer visitation?](products/README.md)
+
+- **All three occur in order.** The First visitation gives a longer middle passage and looks back to an earlier revelation after the ring comparison.
+- **Statistical significance** · Predeclared location threshold after finding the third paragraph. 200 of 266 and 103 of 122 distinct twelve-letter strings. Best rivals 12 and 8.
+- **Previously known?** Source comparison unconfirmed in earlier literature. The excerpt and the longer visitation were already available.
+
+### [Can the two separately introduced ring sayings be located without their shared ring phrase?](products/readings.md)
+
+- **Two distinct longer contexts.** An independent comparison selects the First for one and the Last for the other. The literal forecast of the ending fails.
+- **Statistical significance** · Edit distance to the nearest longer sources. The two early pieces need 4 edits in 151 letters against 83 elsewhere. The other address needs 4 in 54 against 26.
+- **Previously known?** Parallel quotations known. No conclusion about editing, priority or the theological authority of a variant.
+
+### [Do two consecutive visits give complementary counts at each gate?](products/five.md)
+
+- **Five pairs of twenty.** One ascent and one descent end at five gates. The other pair of visits lacks the numbered instructions.
+- **Statistical significance** · Explicit counts checked on images. 15 plus 85 gives 100 for gate recitations. No instruction to add them. The nineteenth gate forecast fails.
+- **Previously known?** Five-door limit known. Both Bayáns VI.13. No earlier explicit discussion of the paired sums located.
+
+### [Does the general visitation prescribe nineteen repetitions at each of the five gates?](products/five.md)
+
+- **Nineteen across the five.** The assigned words are five invocation pairs. The third text gives four repetitions at each of four gates and three at the fifth.
+- **Statistical significance** · Direct count. Zero of five predicted counts and zero of five predicted acclamations.
+- **Previously known?** Related letter published. The letter to Báqir has five nineteens in another setting.
+
+### [Does the four-four-four-four-three division independently predict the five invocations elsewhere?](products/five.md)
+
+- **No second qualifying sequence.** The five pairs recur without these counts. The recognized repetition sequence returns the starting example only.
+- **Statistical significance** · Spelled-number screen. One matching run, no other rotations. Fourteen BB records contain the five exact pairs within 420 letters.
+- **Previously known?** Names known. Distinct from ordinary strings of nineteen and from weekday order.

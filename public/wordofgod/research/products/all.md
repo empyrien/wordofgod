@@ -1,0 +1,5 @@
+# A third visitation with five gates
+
+At 300 letters only BB00207 ¶7 joins the First and Last for all five numbered markers. It has one distinct count-form on the narrow list and no سبح الله within the tested opening window. Its praise-list has been studied before. In the gate comparison we have seen the title, index, page, token position and those aggregate results only.
+
+As a general visitation, test a constant nineteen at each of the five gates (95 in all). Require one explicit count تسعة عشر مرة at the first and four further specifications of the same number or an explicit direction to repeat this act at each. Predict five different acclamations, in the order الله ابهى، الله اعظم، الله اجمل، الله ابهج، الله انور from the first five month-names as a working model. Compare with repetition, a different order and the ordinary first five day-names by reporting all five words. An actual opening of another gate sequence in the title, headings or directions will not make a missing count correct. Consult MKI 4494. The 95 is suggested by 5 × 19 and VI.13 of the Persian Bayán, which is about a maximum number of doors, not a specification for the prayers.

@@ -1,6 +1,6 @@
 # Which methods have been tested?
 
-The register covers 323 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 333 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -10,12 +10,12 @@ The register covers 323 distinct questions or screening decisions in 14 method f
 | Square grids imposed on prose | 0 | 2 | 0 | 0 | 0 | 1 |
 | Manuscript diagrams, marks and spacing | 15 | 1 | 10 | 5 | 0 | 16 |
 | Abjad totals, divisibility and periodicity | 1 | 7 | 1 | 2 | 0 | 9 |
-| Name forms, letter changes and order | 5 | 9 | 5 | 3 | 0 | 14 |
+| Name forms, letter changes and order | 7 | 9 | 5 | 3 | 0 | 14 |
 | Calendar order and groups of nineteen | 2 | 5 | 2 | 0 | 0 | 2 |
-| Quotation, vocabulary and passage retrieval | 21 | 19 | 11 | 0 | 0 | 33 |
+| Quotation, vocabulary and passage retrieval | 21 | 20 | 11 | 0 | 0 | 36 |
 | Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 2 |
-| Author-stated numbers, names and units | 5 | 0 | 4 | 1 | 0 | 9 |
-| Abjad tables as model weights | 1 | 1 | 0 | 0 | 0 | 2 |
+| Author-stated numbers, names and units | 6 | 1 | 4 | 1 | 0 | 10 |
+| Abjad tables as model weights | 1 | 1 | 0 | 0 | 0 | 3 |
 | Transfer of original features into English | 1 | 3 | 0 | 0 | 1 | 1 |
 | Dots, roots, doubled letters and changes of alphabet | 0 | 3 | 1 | 0 | 4 | 1 |
 
@@ -366,6 +366,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Do two manuscripts bring the seven letter terms into the order of the seven weekdays?](weekday/letters-results.md) The last two terms are still reversed. Positional equivalence of BB00175 paragraphs 12 and 14 in INBA 67 and 91.
 
+- **Exact prediction missed.** [Do two sets of sixteen praises imply a complete nineteen in the next recitations?](products/earlier.md) The proposed substitution fails. BB00003 paragraphs 3362–72 and the frozen nineteen terms.
+
+- **Exact prediction missed.** [Is a missing realm supplied nearby or in the prayer quoted immediately before it?](products/earlier.md) Neither location supplies it. BH00004 paragraphs 721–22 and BB00060 paragraph 20.
+
 - **No reliable support.** [Do the Báb’s epithet initials and actual words transfer to the four Temple letters?](order/README.md) Two initials and one exact epithet matched. The four letters occur at positions 1, 3, 1 and 3 within the four Temple words. Only the first is an exact match to BB00504. Targeted comparison with a familiar work. Neither the four initial positions nor the full list of labels worked as predicted.
 
 - **No reliable support.** [Does the subject help predict exact Arabic glosses of letters?](semantics/README.md) 3 of 34 with a subject clue and 8 without. The Báb’s three household names were correct in order. One long prayer accounts for six comparison hits. Only one fresh Bahá’u’lláh reading qualified. Five selected readings with dependent words. Equal weight per reading gives 20.0% versus 18.0%. The top-three counts were 5/34 versus 14/34.
@@ -538,6 +542,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Do adjacent names predict the direction of adjacent Qurʾānic words?](copy-orders/roots.md) 15 forward pairs and 11 reversed outside unit X. The strongest comparison keeps neighbourhoods intact and finds no reliable directional advantage. Exact unit reversal p = .216. Independent and common shuffles give .00380 and .00346. Neither passes .01 divided by six. The sole triple is a familiar description of a messenger.
 
+- **No reliable support.** [Does the order of thirteen shared passages extend to the other passages in the same two records?](products/route.md) The extension fails. The thirteen agree but the other material often moves. The earlier tablet also breaks order. All order reversals counted. 114 of 946 pairs reversed. After masking, 64 of 406 reversed. Four of eleven exact openings in their predicted intervals.
+
 - **Inconclusive.** [Changed words in Qur’ánic echoes](quotation-review.md) Four passages located. Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
 
 - **Inconclusive.** [Can a quotation resolve readings in three selected source comparisons?](text-families/witnesses.md) Evidence for the separate word حيث and two contrasting prayer prepositions. The fish gloss failed. A printed version has من الحد حيث but the earlier pronoun differs. INBA 86 and 92 preserve near-identical prayers.
@@ -626,6 +632,12 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [Is the shorter entry an independent confirmation of the longer letter?](weekday/README.md) The publication continues the same letter. BB00245 stops at the end of printed page 5. The next page continues the same third group and gives both predicted headings.
 
+- **Observed.** [Can the mirrors before the tree be predicted from a second argument?](products/route.md) One quotation matches exactly. The first is exact after normalization. The second differs in one spelling. The later profession fails.
+
+- **Observed.** [Can the three paragraphs ending in the ring be located in a longer visitation?](products/README.md) All three occur in order. The First visitation gives a longer middle passage and looks back to an earlier revelation after the ring comparison.
+
+- **Observed.** [Can the two separately introduced ring sayings be located without their shared ring phrase?](products/readings.md) Two distinct longer contexts. An independent comparison selects the First for one and the Last for the other. The literal forecast of the ending fails.
+
 ## Initials and personal identifications
 
 **When to revisit.** Fix which part of a name must be recovered, score overpredictions and abstentions, and use a fresh case with an independent identification.
@@ -653,6 +665,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Exact prediction missed.** [Does the personal pronoun rule select the actual verses in the prayer for Niʿma?](friday-counts/README.md) All three proposed omissions occur. BB00041 ¶¶25–42, read against the literal Qurʾānic sequence and the three alternative lists.
 
 - **Exact prediction missed.** [Does a run from al-qidam to al-mustaqdim give the value of the opening name?](bell/counts.md) Neither count fits the written series. Nearest start within 300 words in all BB and BH originals under the singular word filter. No ruling on devotional practice.
+
+- **Exact prediction missed.** [Does the general visitation prescribe nineteen repetitions at each of the five gates?](products/five.md) Nineteen across the five. BB00207 paragraph 7, checked against MKI 4494 leaf 56.
+
+- **No reliable support.** [Does the four-four-four-four-three division independently predict the five invocations elsewhere?](products/five.md) No second qualifying sequence. The five pairs recur without these counts. The recognized repetition sequence returns the starting example only. Spelled-number screen. One matching run, no other rotations. Fourteen BB records contain the five exact pairs within 420 letters.
 
 - **Inconclusive.** [Four references to 202 in Persian passages](audit/audit.md) One of four fits. Only one cited passage says 202 years. The other three refer to 202 thousand years, a weight or a repetition count.
 
@@ -682,6 +698,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [Do the two and ten váḥids in the Báb’s verse section account for all five groups?](bell/counts.md) Five series of 38 in the printed text. Exact formula counts give 181 in PI. Five documented variants raise it to 186. The print and another online edition give 190, including one interlinear item in print.
 
+- **Observed.** [Do two consecutive visits give complementary counts at each gate?](products/five.md) Five pairs of twenty. One ascent and one descent end at five gates. The other pair of visits lacks the numbered instructions.
+
 ## Abjad tables as model weights
 
 **When to revisit.** Specify how the source fixes the matrix, candidate answers and scoring rule. Predict unseen answers and compare with word matching and constant rankings.
@@ -693,6 +711,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Can the Báb’s letter table answer a query about the number beside a written name?](abjad-weights/README.md) 165 of 209 numerical entries recovered. The name’s written-letter sum selected its unique correct column 164 times when the row was supplied. A second column tied in one case.
 
 - **Observed.** [Does blessing number n predict the opening of salutation n in BB00678?](bab-structure/README.md) Nine of fourteen later words matched. Each prediction used the first blessing list. Another prediction matched after one substitution from MKI 4515.
+
+- **Observed.** [Which complete products of word forms recur locally without a prescribed vocabulary?](products/earlier.md) Strongest in a known list. The largest product combines twenty forms with three neighbours. No complete off-diagonal set exceeded three members.
 
 ## Transfer of original features into English
 

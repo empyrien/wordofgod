@@ -4295,5 +4295,133 @@
         "scope": "Word after the final conjunction and first-person pronoun in BB00002 paragraph 1890."
       }
     ]
+  },
+  {
+    "title": "The two ring passages, five gates and the order of quotations",
+    "rows": [
+      {
+        "method": "matrices",
+        "assessment": "observed",
+        "evidence": "research/products/earlier/",
+        "test": "Which complete products of word forms recur locally without a prescribed vocabulary?",
+        "outcome": "Strongest in a known list",
+        "observation": "The largest product combines twenty forms with three neighbours. No complete off-diagonal set exceeded three members.",
+        "significance": "Descriptive census",
+        "statistic": "549 overlapping results in 55 records, two spelling rules and 6,155,977 words.",
+        "prior": "List known",
+        "attribution": "The earlier Five Modes count already includes this series."
+      },
+      {
+        "method": "name-forms",
+        "assessment": "fixed-miss",
+        "evidence": "research/products/earlier/",
+        "test": "Do two sets of sixteen praises imply a complete nineteen in the next recitations?",
+        "outcome": "The proposed substitution fails",
+        "observation": "Both competing terms occur together. The series with nineteen has a different order.",
+        "significance": "Exact comparison",
+        "statistic": "16, 16, 18, 19 and 17 paired terms in PI. Manuscript counts differ.",
+        "prior": "Passage known",
+        "attribution": "Book of Names VIII.17 and two page witnesses.",
+        "scope": "BB00003 paragraphs 3362–72 and the frozen nineteen terms."
+      },
+      {
+        "method": "name-forms",
+        "assessment": "fixed-miss",
+        "evidence": "research/products/earlier/",
+        "test": "Is a missing realm supplied nearby or in the prayer quoted immediately before it?",
+        "outcome": "Neither location supplies it",
+        "observation": "The Kitáb-i-Badíʿ has four of five. The two scans also lack the predicted addition.",
+        "significance": "Fixed wording and neighbourhood",
+        "statistic": "No matching addition within 40 words. No matching four-pair model within 500 words on either side of the prayer.",
+        "prior": "Related vocabulary known",
+        "attribution": "A fresh comparison against the Báb’s prayer for the First.",
+        "scope": "BH00004 paragraphs 721–22 and BB00060 paragraph 20."
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/products/route/",
+        "test": "Can the mirrors before the tree be predicted from a second argument?",
+        "outcome": "One quotation matches exactly",
+        "observation": "The first is exact after normalization. The second differs in one spelling. The later profession fails.",
+        "significance": "Quotation comparison",
+        "statistic": "21 words match. Both passages fall inside 450 words.",
+        "prior": "Published quotations",
+        "attribution": "The references in the Epistle and the surrounding text were partly exposed."
+      },
+      {
+        "method": "text-links",
+        "assessment": "no-support",
+        "evidence": "research/products/route/",
+        "test": "Does the order of thirteen shared passages extend to the other passages in the same two records?",
+        "outcome": "The extension fails",
+        "observation": "The thirteen agree but the other material often moves. The earlier tablet also breaks order.",
+        "significance": "All order reversals counted",
+        "statistic": "114 of 946 pairs reversed. After masking, 64 of 406 reversed. Four of eleven exact openings in their predicted intervals.",
+        "prior": "Selection history uncertain",
+        "attribution": "The same document family can explain recurrence."
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/products/README/",
+        "test": "Can the three paragraphs ending in the ring be located in a longer visitation?",
+        "outcome": "All three occur in order",
+        "observation": "The First visitation gives a longer middle passage and looks back to an earlier revelation after the ring comparison.",
+        "significance": "Predeclared location threshold after finding the third paragraph",
+        "statistic": "200 of 266 and 103 of 122 distinct twelve-letter strings. Best rivals 12 and 8.",
+        "prior": "Source comparison unconfirmed in earlier literature",
+        "attribution": "The excerpt and the longer visitation were already available."
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/products/readings/",
+        "test": "Can the two separately introduced ring sayings be located without their shared ring phrase?",
+        "outcome": "Two distinct longer contexts",
+        "observation": "An independent comparison selects the First for one and the Last for the other. The literal forecast of the ending fails.",
+        "significance": "Edit distance to the nearest longer sources",
+        "statistic": "The two early pieces need 4 edits in 151 letters against 83 elsewhere. The other address needs 4 in 54 against 26.",
+        "prior": "Parallel quotations known",
+        "attribution": "No conclusion about editing, priority or the theological authority of a variant."
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "observed",
+        "evidence": "research/products/five/",
+        "test": "Do two consecutive visits give complementary counts at each gate?",
+        "outcome": "Five pairs of twenty",
+        "observation": "One ascent and one descent end at five gates. The other pair of visits lacks the numbered instructions.",
+        "significance": "Explicit counts checked on images",
+        "statistic": "15 plus 85 gives 100 for gate recitations. No instruction to add them. The nineteenth gate forecast fails.",
+        "prior": "Five-door limit known",
+        "attribution": "Both Bayáns VI.13. No earlier explicit discussion of the paired sums located."
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "fixed-miss",
+        "evidence": "research/products/five/",
+        "test": "Does the general visitation prescribe nineteen repetitions at each of the five gates?",
+        "outcome": "Nineteen across the five",
+        "observation": "The assigned words are five invocation pairs. The third text gives four repetitions at each of four gates and three at the fifth.",
+        "significance": "Direct count",
+        "statistic": "Zero of five predicted counts and zero of five predicted acclamations.",
+        "prior": "Related letter published",
+        "attribution": "The letter to Báqir has five nineteens in another setting.",
+        "scope": "BB00207 paragraph 7, checked against MKI 4494 leaf 56."
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "no-support",
+        "evidence": "research/products/five/",
+        "test": "Does the four-four-four-four-three division independently predict the five invocations elsewhere?",
+        "outcome": "No second qualifying sequence",
+        "observation": "The five pairs recur without these counts. The recognized repetition sequence returns the starting example only.",
+        "significance": "Spelled-number screen",
+        "statistic": "One matching run, no other rotations. Fourteen BB records contain the five exact pairs within 420 letters.",
+        "prior": "Names known",
+        "attribution": "Distinct from ordinary strings of nineteen and from weekday order."
+      }
+    ]
   }
 ]
