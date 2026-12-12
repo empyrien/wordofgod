@@ -1,0 +1,5 @@
+# A final check on the position of the Nahrí note
+
+The simple page match failed. Now all six page numbers and five analogous gate assignments in F.16 are known. This is diagnostic only. Take F.18 p. 1 as VIII.1, whose name is independently printed, and p. 430 as XI.8 provisionally on the F.16 identification. Use straight proportional interpolation by the sum of normalized Arabic-script letters between headings in BB00003. Retain all visible headings with all gaps. Predict the beginnings and ends of IX.15 and X.5. My expectation from the INBA page numbers is that **X.5** will be closer to p. 273. Do not move the rubric to a different location inside a gate after calculating. Report every intervening heading and the one nearest to 273.
+
+Use the exact same scale to extrapolate the analogous Karím direction at XI.10, p. 466. Require agreement to within four pages, roughly half a gate, for the scale to be of interest. Even if this succeeds the result is only a page guide. Check the straight ratio by gates and by ordinary words as controls. Do not apply these estimates across the long break beyond XI.16.
