@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/weekday/results/">
+<meta name="description" content="Reproduce the weekday comparisons, pair census, speaker tests and source checks.">
+<title>Checks and reproduction · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Checks and reproduction</h1>
+<p>The questions began with a calendar and ended with the voices in several prayers and tablets. The principal observations are <a href="../README/">the Báb’s sixteen pairings</a>, <a href="../days/">two placements of a seven-day cycle</a>, <a href="../letters-results/">a manuscript problem in the letter sermon</a> and <a href="../voices/">Bahá’u’lláh’s changes of speaker</a>. No test recovered a new passage beyond ordinary formulas in independent texts. The source controls identified one reason an apparent confirmation can be illusory. A new inventory ID can start the same composition again and end at a printed page break.</p>
+<h2>What was fixed when</h2>
+<p>The identifiers refer to local Git history. The notes preserve the forecasts as originally made, including a counting error. An answer concealed in one comparison may have been visible in an earlier study.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Commit and protocol</th>
+<th>Known at that point</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4ad346e <a href="../protocol/">days</a>, <a href="../letters/">letters</a>, 3ecf9c6 scoring code</td>
+<td>Short cycle, sermon, long headings, catalogue opening</td>
+<td>Neither profile passes. The letter and day lists disagree.</td>
+</tr>
+<tr>
+<td>3cc0e13 <a href="../domains/">domains</a></td>
+<td>Partial co-occurrences in PI paragraphs</td>
+<td>No full domain week or effective stage mapping</td>
+</tr>
+<tr>
+<td>1c84a68 <a href="../twenty-four/">petitions</a></td>
+<td>First list in two texts and the longer record’s second list</td>
+<td>Eight of twelve predicted nouns in place. Two more in the target. Combined overlap threshold passes.</td>
+</tr>
+<tr>
+<td>7fe1f85 <a href="../pairs/">pairs</a></td>
+<td>Both PI versions read, including a damaged heading</td>
+<td>Complete inventory in the print. Differing order in Princeton 13. No count of 64.</td>
+</tr>
+<tr>
+<td>ea337f3 <a href="../rotations/">rotations</a></td>
+<td>Short Sabbath contexts</td>
+<td>5/6 new actions in V.2. One letter of affirmation unclear.</td>
+</tr>
+<tr>
+<td>f5f007e <a href="../name/">name</a></td>
+<td>Three initials, not the remaining four in this comparison</td>
+<td>Four matched, with the name already explained in the text</td>
+</tr>
+<tr>
+<td>55b4403 <a href="../bridge/">bridges</a></td>
+<td>Pair locations in both authors, including the complete fourth pair in one</td>
+<td>Familiar saying recovered in one. A different final word in the other.</td>
+</tr>
+<tr>
+<td>1cdbb63 <a href="../stations/">stations</a></td>
+<td>First two explanations and the start of the third</td>
+<td>Right label, wrong words</td>
+</tr>
+<tr>
+<td>894d8e8 <a href="../first/">profession</a></td>
+<td>The first three-form match, count of a second and known saying locations</td>
+<td>Right membership, wrong order and no profession after the second. Neither complete quotation has the profession nearby.</td>
+</tr>
+<tr>
+<td>15dca7b <a href="../useroles/">broader declarations</a></td>
+<td>Three illustrative BH pairs, including part of the Sūriy-i-Dhibḥ opening</td>
+<td>Only one four-way set. No exact order. Closest additional BB and BH pairs have different verbs.</td>
+</tr>
+<tr>
+<td>66bd3f7 <a href="../chiasm/">testimony</a></td>
+<td>First two pairs in BH00367</td>
+<td>Correct noun. Wrong verb, suffix pattern and ending.</td>
+</tr>
+<tr>
+<td>3490dc7 <a href="../echo/">response</a></td>
+<td>Complete second paragraph</td>
+<td>Call returned in first person, different prepositions and order</td>
+</tr>
+<tr>
+<td>edd5f17 <a href="../second/">transfer</a></td>
+<td>One other occurrence of the three-word construction plus its position and lack of exact response</td>
+<td>No opening run, two isolated matches, no exchange of speakers</td>
+</tr>
+</tbody></table></div>
+<h2>Reproduce the searches</h2>
+<p>Use Python 3.9 or later, the public <a href="https://github.com/portlandiator/PI_browser/tree/c6ce6b98de1e26023a5470980303ed132289d5c9/data/collection">PI Browser collection</a> and the full repository. The <a href="../../attestations/quotations.py">reader</a> checks the <a href="../../partial-inventory/snapshot.json">pinned archive hashes</a> and omits withheld IDs and records without a listed source. This covers 651 records with original text attributed to the Báb and 11,661 to Bahá’u’lláh, including Persian and mixed texts. The search vocabulary is Arabic. The code does not detect Persian paraphrases. Record counts do not measure the number of distinct works.</p>
+<pre><code class="language-sh">for study in matching domains pairs stations useroles chiasm reply
+do
+  python3 &quot;research/weekday/$study.py&quot; ../PI_browser/data/collection || exit 1
+done
+</code></pre>
+<p>By default each command compares the complete serialized result with its saved file. Pass --write to regenerate. The <a href="../witnesses.csv">source list</a> gives page or canvas, public URL and SHA-256 of the source file. The Berlin file retains its download alias in the first column. Its data are PNG. Image numbers are one-based. The survey combines machine searches with direct reading of photographs. A script cannot certify the handwriting.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Program and output</th>
+<th>Interpretation and limitations</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../matching.py">matching.py</a> and <a href="../matching.json">matching.json</a></td>
+<td>Saturday through Friday, probes in rows, target blocks in columns. All 5,040 permutations include the observed one. Tail counts include ties. The two Bonferroni-adjusted results are both 1. In the opening matrix −1 means absent. The initial basmala is removed for this check. The action fragments can occur in other words.</td>
+</tr>
+<tr>
+<td><a href="../domains.py">domains.py</a> and <a href="../domains.json">domains.json</a></td>
+<td>Zero-based domain and stage indices. A leading conjunction, preposition, article or suffix may be present. Paragraph units, first-occurrence order, distances and adjacency retained. For each of 5,040 mappings, count distinct qualifying records and best paragraph score for each direction. The readings for the seven weekday rotations are hand-entered from the cited passages. A missing day scores zero.</td>
+</tr>
+<tr>
+<td><a href="../pairs.py">pairs.py</a> and <a href="../pairs.json">pairs.json</a></td>
+<td>Zero-based pair starts, then pair name and one-based marker number, zero for no marker. Count distinct pair types. An attached pair is permitted as one complete token. Further attached words are excluded. Ordered second-noun searches ignore spaces and allow unrelated material between words. The five series are the long first group, the frozen prediction, the actual long second group, then the two short groups. Only the respective source IDs matched.</td>
+</tr>
+<tr>
+<td><a href="../stations.py">stations.py</a> and <a href="../stations.json">stations.json</a></td>
+<td>Spaceless matching uses literal letter sequences, so an attached preposition qualifies and a longer word can trigger a hit. Only records with mixed hits, multiple forms in a window, station or saying candidates, or the two prompts are listed individually. The distribution counts records by their best result.</td>
+</tr>
+<tr>
+<td><a href="../useroles.py">useroles.py</a> and <a href="../useroles.json">useroles.json</a></td>
+<td>Start at a word boundary, allow common prefixes and optional repetition of the person with or without الله, then require a whole terminal word. The single-person introduction is also allowed. “two” keeps only first and third persons. “all” also admits the second. Windows count successive qualifying starts, not independent texts. The profession field contains the exact incipit, loose verb starts and the continuation check at quotation ends.</td>
+</tr>
+<tr>
+<td><a href="../chiasm.py">chiasm.py</a> and <a href="../chiasm.json">chiasm.json</a></td>
+<td>The two successive witness verb forms give 657 BB and 499 BH candidate pairs. Matched stems repeated twice in both halves occur in 17 and 4 respectively. These are permissive string counts. For instance the final ه in الله can trigger a false possessive. Only BH00367 shows both suffixes exchanged.</td>
+</tr>
+<tr>
+<td><a href="../reply.py">reply.py</a> and <a href="../reply.json">reply.json</a></td>
+<td>Three distinct prepositions on one repeated stem and one suffix in each run. Require a common stem across the runs and different suffixes. Four BB and eleven BH runs. BH00367 has overlapping windows on one reply. BH00434 repeats the same order. The comparison of “above my head” with “above his head” finds one close pair.</td>
+</tr>
+</tbody></table></div>
+<p>For the overlap measure, remove the two central groups from each text, use the short item as the first argument of Python’s SequenceMatcher with autojunk disabled and sum only returned matching blocks at least 30 letters long. This gives one exact, reproducible alignment, not a claim to optimal alignment. Normalization folds alif and Persian kāf and yá, removes marks and punctuation, and in this overlap comparison also folds hamza-related letters and tāʾ marbūṭa as in <a href="../../attestations/quotations.py">clean</a>. The score of the forecast nouns retains differences in written letters after ordinary normalization.</p>
+<p>Independent AI readings were limited to the assigned images. Two covered the sermon, one each the calligraphic sheet and Princeton 3, and one the opening in Berlin. Agreement on a photograph does not make a second witness. Priority searches included the inventory and its references, H-Bahai’s description, Lambden’s studies, the published saying, Arabic and Persian fragments, and English searches on sixteen pairs, the addressee and both tablet titles. These are incomplete, especially for manuscript catalogues. No finding here meets the <a href="../../continuation/README/">project threshold</a>.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

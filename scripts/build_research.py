@@ -20,6 +20,11 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "weekday/README.md": "Compare all sixteen paired headings of a calligraphic letter with their order in the print and manuscript copies.",
+    "weekday/days.md": "Follow two orders of the week and the four letters of a name in the Book of Names.",
+    "weekday/letters-results.md": "Check the letter and weekday tables against two copies of the Báb’s sermon.",
+    "weekday/voices.md": "Trace how Bahá’u’lláh changes grammatical person in four stations and in paired declarations.",
+    "weekday/results.md": "Reproduce the weekday comparisons, pair census, speaker tests and source checks.",
     "bell/README.md": "Compare the four corners of two circular copies of the Tablet of the Bell with two orders in published Arabic texts.",
     "bell/prayers.md": "Follow the same prayer from a circular line to a horizontal one and check it in another collection.",
     "bell/counts.md": "Check two predicted endings and the five sets of 38 in the verse section for al-Aqdam.",
@@ -128,6 +133,18 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+weekday/README.md weekday/bridge.md weekday/chiasm.json
+weekday/chiasm.md weekday/chiasm.py weekday/days.md
+weekday/domains.json weekday/domains.md weekday/domains.py
+weekday/echo.md weekday/first.md weekday/letters-results.md
+weekday/letters.md weekday/matching.json weekday/matching.py
+weekday/name.md weekday/pairs.json weekday/pairs.md
+weekday/pairs.py weekday/protocol.md weekday/reply.json
+weekday/reply.py weekday/results.md weekday/rotations.md
+weekday/second.md weekday/stations.json weekday/stations.md
+weekday/stations.py weekday/twenty-four.md weekday/useroles.json
+weekday/useroles.md weekday/useroles.py weekday/voices.md
+weekday/witnesses.csv
 bell/README.md bell/audit.py bell/child.md
 bell/compare.json bell/compare.py bell/corners.md
 bell/counts.md bell/joins.md bell/missing.md
@@ -391,6 +408,14 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "weekday/matching.json": ("Two seven-day assignments, openings and search contexts", "weekday/days.md"),
+    "weekday/domains.json": ("Domains, all action mappings and weekly rotations", "weekday/letters-results.md"),
+    "weekday/pairs.json": ("Ordered pairs, incipits, prayer lists and aligned passages", "weekday/README.md"),
+    "weekday/stations.json": ("Two bridge tests and alternative station formulas", "weekday/voices.md"),
+    "weekday/useroles.json": ("Declarations in two or three grammatical persons", "weekday/voices.md"),
+    "weekday/chiasm.json": ("Possessive endings in paired testimony clauses", "weekday/voices.md"),
+    "weekday/reply.json": ("Preposition reversals, speech pairs and the second triplet", "weekday/voices.md"),
+    "weekday/witnesses.csv": ("Manuscripts, printed editions and source checksums", "weekday/results.md"),
     "bell/screen.json": ("Opening phrases, responses, proximity tests and endpoints", "bell/results.md"),
     "bell/orders.json": ("Five series, weekday pairs and ordering tests", "bell/counts.md"),
     "bell/compare.json": ("Comparison with the other edition after placing the four gaps", "bell/counts.md"),

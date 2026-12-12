@@ -1953,3 +1953,65 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **The manuscript also has the short reading.** A prediction about the next two couplets failed first. The later alternation test found two consecutive past statements in INBA 29.
 - **Statistical significance** · Direct collation. Sixteen past and fifteen future statements in PI. No additional clause at the predicted place in the scan.
 - **Previously known?** Manuscript reading. BB00003 ¶¶5315–5316. Another independent copy would be needed to resolve the transmission.
+
+## Seven days, sixteen headings and the change of speaker
+
+### [Can the short weekday prayers or the seven action stages identify the longer prayers without headings?](weekday/days.md)
+
+- **Both assignments fail.** The correct alignment gives two points with the short prayer and one with the sermon. The sole unique day in the second test depends on a different sense of the same spelling.
+- **Statistical significance** · Two exact permutation tests. 3,912 and 3,216 of 5,040 tie or beat the calendar. Both adjusted probabilities equal 1.
+- **Previously known?** Cycles known. Afnán describes the two sets. This checks the specific proposed alignment.
+
+### [Do the four weekday praises after Saturday follow the proposed four Qurʾānic openings?](weekday/days.md)
+
+- **None matches exactly.** One resemblance appears on the wrong day with a different alif spelling. Even the Saturday control differs in spelling.
+- **Statistical significance** · Fixed strings. 0 of 4 on the specified days. No points for related imagery.
+- **Previously known?** Source language known. The Qurʾānic parallels are literary controls.
+
+### [Do the days after the three letters of ʿAlí carry the four letters of Muḥammad?](weekday/days.md)
+
+- **All four letters in place.** Princeton 30 shows the four letters in sequence. A one-day shift recovers five of the six additional stage terms. One term differs.
+- **Statistical significance** · Conditional reading. 4 of 4 letters after a three-letter prompt. The name is given soon afterward.
+- **Previously known?** Explicit in the text. Book of Names V.2. This is a control for a recoverable name.
+
+### [Do two manuscripts bring the seven letter terms into the order of the seven weekdays?](weekday/letters-results.md)
+
+- **The last two terms are still reversed.** The book precedes the term in the letter list and follows it in the weekday list. The arithmetic instructions remain partly difficult.
+- **Statistical significance** · Direct comparison. Three of seven terms coincide by position in PI.
+- **Previously known?** Text known. Lambden identifies both manuscripts.
+
+### [Does láhút fill the exceptional position in a second complete series of seven domains?](weekday/letters-results.md)
+
+- **No complete instance.** The short prayer of Bahá’u’lláh has neither the three predicted intervening words nor an explicit day ordering.
+- **Statistical significance** · All mappings checked. At most two same-direction stage associations under any of 5,040 assignments. Five were required in each of two documents.
+- **Previously known?** Vocabulary known. The shared terms occur in ordinary sequences of praise.
+
+### [Do the headings in the Báb’s letter use all ordered pairs of four expressions?](weekday/README.md)
+
+- **Sixteen combinations in print.** The print and Princeton 13 supply the damaged heading. The final six change order across witnesses. The five middle lists do not total the predicted 64.
+- **Statistical significance** · Descriptive comparison. PI retains 15 exact types in the long record. No unrelated record reaches seven in 1,800 words.
+- **Previously known?** Priority unresolved. The calligraphic document was described by MacEoin. Its headings appear in earlier editions.
+
+### [Is the shorter entry an independent confirmation of the longer letter?](weekday/README.md)
+
+- **The publication continues the same letter.** BB00245 stops at the end of printed page 5. The next page continues the same third group and gives both predicted headings.
+- **Statistical significance** · Documentary check. 1,370 of 2,509 letters outside the two series in long exact runs. Only 8 of 12 proposed nouns match in place.
+- **Previously known?** Published source. The H-Bahai reprint provides the complete sequence. Treat the two inventory records as dependent.
+
+### [Does replacing both third-person references by the first person recover the fourth station?](weekday/voices.md)
+
+- **The fourth statement changes form.** The label is correct. The speaker describes turning toward Him. The same profession does not follow the second three-form passage.
+- **Statistical significance** · Fixed forecast. Three expected forms in two passages. No fourth simple form in either window.
+- **Previously known?** Traditional saying known. Gems of Divine Mysteries quotes the saying. The reading of BH01401 still needs a manuscript check.
+
+### [Does alternating grammatical person predict a further pair of testimony clauses?](weekday/voices.md)
+
+- **One more opening pair works but the continuation fails.** The Sūriy-i-Ḥusayn changes to calling. The reply reverses three prepositions after an additional one. A second text with the same three prepositions concerns recitation.
+- **Statistical significance** · Exploratory screen. One four-way set among 708 overlapping two-person windows, in a text already used to design the search. Two isolated word matches of eight in the transfer.
+- **Previously known?** Some examples published. Sūriy-i-Qalam is in Days of Remembrance. Priority for the comparison is unresolved.
+
+### [Does the familiar saying restore the Báb’s last word at the same three pronoun pairs?](weekday/voices.md)
+
+- **A different word completes the sentence.** Chapter 79 continues with the proof of God. The manuscript preserves the boundary over a line break.
+- **Statistical significance** · Exact check. Five of six checked positions match in the Báb’s wording. The last fails.
+- **Previously known?** Known saying. The conventional ending occurs in Bahá’u’lláh’s works.

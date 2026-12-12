@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+[Sixteen introductions in one letter](weekday/README.md) · [When “I” and “He” change places](weekday/voices.md) · [Seven days and a name](weekday/days.md) · [The letter sermon](weekday/letters-results.md) · [Reproduction](weekday/results.md)
+
 [Four corners and two orders](bell/README.md) · [Four circular prayers](bell/prayers.md) · [Five lists of thirty-eight](bell/counts.md) · [A name in the verb](bell/names.md) · [Reproduction](bell/results.md)
 
 [The word after a Qurʾānic phrase](index-table/README.md) · [What changes in a circle](index-table/circle.md) · [Three excerpts](index-table/leaves.md) · [The index tables](index-table/readings.md) · [Two copying orders](index-table/ends.md) · [Checks](index-table/results.md)

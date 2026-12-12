@@ -1,6 +1,6 @@
 # Which methods have been tested?
 
-The register covers 313 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 323 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,11 +8,11 @@ The register covers 313 distinct questions or screening decisions in 14 method f
 | Recovering words and word order from abjad values | 4 | 13 | 4 | 0 | 0 | 12 |
 | Letter skips, paragraph endings and repeating keys | 4 | 15 | 0 | 0 | 0 | 11 |
 | Square grids imposed on prose | 0 | 2 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 15 | 1 | 10 | 5 | 0 | 15 |
+| Manuscript diagrams, marks and spacing | 15 | 1 | 10 | 5 | 0 | 16 |
 | Abjad totals, divisibility and periodicity | 1 | 7 | 1 | 2 | 0 | 9 |
-| Name forms, letter changes and order | 4 | 9 | 5 | 3 | 0 | 14 |
-| Calendar order and groups of nineteen | 2 | 3 | 2 | 0 | 0 | 1 |
-| Quotation, vocabulary and passage retrieval | 18 | 19 | 10 | 0 | 0 | 32 |
+| Name forms, letter changes and order | 5 | 9 | 5 | 3 | 0 | 14 |
+| Calendar order and groups of nineteen | 2 | 5 | 2 | 0 | 0 | 2 |
+| Quotation, vocabulary and passage retrieval | 21 | 19 | 11 | 0 | 0 | 33 |
 | Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 2 |
 | Author-stated numbers, names and units | 5 | 0 | 4 | 1 | 0 | 9 |
 | Abjad tables as model weights | 1 | 1 | 0 | 0 | 0 | 2 |
@@ -306,6 +306,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [Do the two Arabic sources behind older Bell translations put the maidens before the nightingale?](bell/README.md) Both preserve the predicted order. Reading down columns of INBA 36 produces this order. Reading rows gives the modern order. Neither proves the origin of the edition.
 
+- **Observed.** [Do the headings in the Báb’s letter use all ordered pairs of four expressions?](weekday/README.md) Sixteen combinations in print. The print and Princeton 13 supply the damaged heading. The final six change order across witnesses. The five middle lists do not total the predicted 64.
+
 ## Abjad totals, divisibility and periodicity
 
 **When to revisit.** Specify the modulus or period and normalization from a source independent of the observed peak. Fix passage boundaries, repeated formulas and corrections for the full search.
@@ -361,6 +363,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Exact prediction missed.** [Does a verse named by purpose recover a fixed six-word lead-in and its triplet?](last-gate/extracts.md) Zero of four complete predictions. Five names from the XI.13 comparison, outside BB00003 and BB00016, with a fixed ending before word 56.
 
 - **Exact prediction missed.** [Does reversing a time expression predict the seven following words in the first Tablet of the Hair?](bell/names.md) The time phrase itself differs. The second noun, direct repetition, full reversal, fixed outer positions with reversed interior and last word were all specified before reading the continuation.
+
+- **Exact prediction missed.** [Do two manuscripts bring the seven letter terms into the order of the seven weekdays?](weekday/letters-results.md) The last two terms are still reversed. Positional equivalence of BB00175 paragraphs 12 and 14 in INBA 67 and 91.
 
 - **No reliable support.** [Do the Báb’s epithet initials and actual words transfer to the four Temple letters?](order/README.md) Two initials and one exact epithet matched. The four letters occur at positions 1, 3, 1 and 3 within the four Temple words. Only the first is an exact match to BB00504. Targeted comparison with a familiar work. Neither the four initial positions nor the full list of labels worked as predicted.
 
@@ -438,11 +442,17 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Do the first seven names identify the later words of the alternate blessing list?](paired-invocations/README.md) Eight of 35 attributes in three visitations. Seven were exact written forms with the article. Standard calendar order scored zero at those positions. Below the required 75 percent. A separate 44 calendar continuations gave 67 of 462 positions. Missing positions counted as failures.
 
+- **No reliable support.** [Can the short weekday prayers or the seven action stages identify the longer prayers without headings?](weekday/days.md) Both assignments fail. The correct alignment gives two points with the short prayer and one with the sermon. The sole unique day in the second test depends on a different sense of the same spelling. Two exact permutation tests. 3,912 and 3,216 of 5,040 tie or beat the calendar. Both adjusted probabilities equal 1.
+
+- **No reliable support.** [Does láhút fill the exceptional position in a second complete series of seven domains?](weekday/letters-results.md) No complete instance. The short prayer of Bahá’u’lláh has neither the three predicted intervening words nor an explicit day ordering. All mappings checked. At most two same-direction stage associations under any of 5,040 assignments. Five were required in each of two documents.
+
 - **Inconclusive.** [Does the Báb’s calendar organize the couplets of Bahá’u’lláh’s Rashḥ-i-‘Amá?](calendar-poem/README.md) No positional matches. The official Persian edition has 20 couplets, so a one-to-one alignment with 19 months fails its entry condition. A published 19-couplet transcription matched zero assigned months.
 
 - **Inconclusive.** [Can the balance followed by reckoning date the passage to the transition from year six to seven?](one-and-he/README.md) No independent local date. One of 35 broad pairs has year vocabulary. The annual wording in the answer to Azghandí is uncertain in the image.
 
 - **Observed.** [How far does each of four orders of attributes run without interruption?](paired-invocations/README.md) Nineteen positions in the Báb and four in Bahá’u’lláh. After removing four sources, BB00011 and BB00096 still have complete calendar runs. The seven-position cutoff missed shorter quotations.
+
+- **Observed.** [Do the days after the three letters of ʿAlí carry the four letters of Muḥammad?](weekday/days.md) All four letters in place. Princeton 30 shows the four letters in sequence. A one-day shift recovers five of the six additional stage terms. One term differs.
 
 ## Quotation, vocabulary and passage retrieval
 
@@ -483,6 +493,12 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Exact prediction missed.** [Do the source verses predict additional wording in the longer gates?](copy-orders/roots.md) No hits at the available targets. Ten specified phrases at the matching BB00003 headings. Missing gates VII.15–16, IX.17, XIII.10–11 and XVI.11–12 were excluded from scoring.
 
 - **Exact prediction missed.** [Is a fourth future declaration present in the manuscript of the verses for a child?](bell/names.md) The manuscript also has the short reading. INBA 29 p. 596, between the clause about glory and the clause about sanctity. The test required a specific full future parallel there.
+
+- **Exact prediction missed.** [Do the four weekday praises after Saturday follow the proposed four Qurʾānic openings?](weekday/days.md) None matches exactly. Five named probes within 180 normalized letters of BB00062 openings after removing the basmala.
+
+- **Exact prediction missed.** [Does replacing both third-person references by the first person recover the fourth station?](weekday/voices.md) The fourth statement changes form. Exact wording and position in BH01401 paragraph 6 and the secondary forecast in BH00434.
+
+- **Exact prediction missed.** [Does the familiar saying restore the Báb’s last word at the same three pronoun pairs?](weekday/voices.md) A different word completes the sentence. Word after the final conjunction and first-person pronoun in BB00002 paragraph 1890.
 
 - **No reliable support.** [Can Persian exposition identify the same-numbered neighboring Arabic Bayán gate?](bayan-gate-retrieval/README.md) 4 of 9 reserved gates retrieved from three candidates each. The exact-word rule retrieved 8 of 15 development gates. In the reserved ninth unity some matching chapter numbers concern different subjects. Exact local permutation p = .333. 72 of 216 relabelings retrieved at least four reserved gates. Masking exact four-word runs did not affect that outcome.
 
@@ -541,6 +557,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Inconclusive.** [Do both prayers and the warning against copying transfer together to the other sources?](attestations/controls.md) The warning does not travel with the prayer in the copies checked. AB00024 names the addressee of both texts. Only BH09144 names him in the recipient field. The Persian direction is missing from the matching passages in AB00005 and INBA 81.
 
 - **Inconclusive.** [Can the six anniversaries in the Book of Names be tied to specific nights and witnesses?](copy-orders/road.md) Two copies agree on the sequence of places. The pilgrimage, Isfahan and the two mountain prisons fit the proposed order. The sources do not supply a dated list of those present.
+
+- **Inconclusive.** [Does alternating grammatical person predict a further pair of testimony clauses?](weekday/voices.md) One more opening pair works but the continuation fails. The Sūriy-i-Ḥusayn changes to calling. The reply reverses three prepositions after an additional one. A second text with the same three prepositions concerns recitation.
 
 - **Observed.** [Can original questions locate the Arabic Aqdas paragraphs linked by the editors?](aqdas-question-links/README.md) 20 of 65 eligible holdout questions ranked a linked paragraph first. Among 190 Arabic paragraphs, 40 of 65 also placed a linked paragraph in the top five. English supplied editorial reference labels only.
 
@@ -605,6 +623,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [What is copied inside the Princeton 3 interval for the work between the shrines?](index-table/leaves.md) Three excerpts occur in descending order of their source positions. The final gate precedes the Friday and dawn prayers. Other works intervene. One predicted opening word appears absent.
 
 - **Observed.** [Does the earlier inscription mentioned in a Persian letter match a first field in the Báb’s instructions?](index-table/circle.md) The Throne Verse comes first and names second. BH11677 records a replacement. Persian Bayán VI.10 specifies the earlier verse and the position of the names. More than one construction fits.
+
+- **Observed.** [Is the shorter entry an independent confirmation of the longer letter?](weekday/README.md) The publication continues the same letter. BB00245 stops at the end of printed page 5. The next page continues the same third group and gives both predicted headings.
 
 ## Initials and personal identifications
 
