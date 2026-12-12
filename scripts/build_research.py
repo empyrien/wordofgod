@@ -20,6 +20,10 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "attestations/README.md": "Check the seal and the Persian ending of a short letter to ‘Alí against two copies of the Tablet of the Thousand Verses.",
+    "attestations/family.md": "Follow a family from Qazvín to ‘Akká using a poet’s name and a biographical notice.",
+    "attestations/bayan.md": "Compare a disputed negative in Arabic Bayán II.7 in two copies and a commentary quoted twice.",
+    "attestations/controls.md": "Reproduce the quotation search across three collections and examine competing attributions.",
     "parallel-tablets/README.md": "Compare a separately copied Arabic address with the call from prison in two recensions of the Tablet to the Czar.",
     "parallel-tablets/persian.md": "Test the words of a Persian answer against the Tablet to the Shah, the Tablet to Sarráj and three manuscript copies.",
     "parallel-tablets/controls.md": "Compare thirteen royal addresses with quotation, variant readings and the message appointing a meeting in Edirne.",
@@ -108,6 +112,13 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+attestations/README.md attestations/bayan.md attestations/controls.md
+attestations/excerpts.json attestations/excerpts.py attestations/family.md
+attestations/frames.md attestations/joint.md attestations/names.json
+attestations/names.py attestations/neighbor.md attestations/overlap.json
+attestations/overlap.py attestations/parallels.json attestations/plan.md
+attestations/probes.json attestations/quotations.py attestations/readings.md
+attestations/recipient.md attestations/witnesses.csv
 parallel-tablets/README.md parallel-tablets/addresses.json parallel-tablets/addresses.py
 parallel-tablets/checked.json parallel-tablets/clauses.json parallel-tablets/clauses.py
 parallel-tablets/controls.md parallel-tablets/edition-plan.md parallel-tablets/persian-plan.md
@@ -341,6 +352,12 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "attestations/excerpts.json": ("Further letters and the Persian greeting", "attestations/controls.md"),
+    "attestations/parallels.json": ("All 111 long parallels across collections", "attestations/controls.md"),
+    "attestations/probes.json": ("Variant phrases and questions about assistance", "attestations/controls.md"),
+    "attestations/names.json": ("Family references and the Qazvín dispute", "attestations/family.md"),
+    "attestations/overlap.json": ("The commentary boundary and variant readings", "attestations/bayan.md"),
+    "attestations/witnesses.csv": ("Sources for manuscript and historical checks", "attestations/README.md"),
     "parallel-tablets/addresses.json": ("Matches between the addresses and other passages", "parallel-tablets/controls.md"),
     "parallel-tablets/sealed.json": ("Boundaries and hashes of the Persian forecasts", "parallel-tablets/persian.md"),
     "parallel-tablets/checked.json": ("Results for all seventeen intervals", "parallel-tablets/persian.md"),

@@ -1,6 +1,6 @@
 # Which methods have been tested?
 
-The register covers 275 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 284 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,11 +8,11 @@ The register covers 275 distinct questions or screening decisions in 14 method f
 | Recovering words and word order from abjad values | 4 | 13 | 3 | 0 | 0 | 12 |
 | Letter skips, paragraph endings and repeating keys | 4 | 15 | 0 | 0 | 0 | 11 |
 | Square grids imposed on prose | 0 | 2 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 8 | 1 | 7 | 4 | 0 | 13 |
+| Manuscript diagrams, marks and spacing | 9 | 1 | 8 | 4 | 0 | 13 |
 | Abjad totals, divisibility and periodicity | 1 | 7 | 1 | 2 | 0 | 9 |
 | Name forms, letter changes and order | 3 | 8 | 5 | 3 | 0 | 13 |
 | Calendar order and groups of nineteen | 1 | 3 | 2 | 0 | 0 | 1 |
-| Quotation, vocabulary and passage retrieval | 15 | 16 | 8 | 0 | 0 | 24 |
+| Quotation, vocabulary and passage retrieval | 16 | 17 | 9 | 0 | 0 | 28 |
 | Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 2 |
 | Author-stated numbers, names and units | 4 | 0 | 4 | 1 | 0 | 8 |
 | Abjad tables as model weights | 1 | 1 | 0 | 0 | 0 | 2 |
@@ -224,6 +224,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Does any of three manuscript copies of BH01931 identify the text explicitly as an extract or refer to Sarráj?](parallel-tablets/persian.md) No such indication found. INBA 15 pp. 197–198, 26 pp. 197–199 and 38 pp. 100–102. A nearby invocation and similar wording alone did not qualify.
 
+- **Exact prediction missed.** [Does the commentary predict a second negative at Arabic Bayán II.7 and a yā at IX.6?](attestations/bayan.md) Neither forecast holds in the copies checked. II.7 in INBA 43 image 8 and 86 image 10, IX.6 at image 46 of each. Check for لا directly after ما and the initial dots of the verb preceding فيها النقطة.
+
 - **No reliable support.** [Can the address at the opening predict the sparrow at the end?](third-letter/README.md) Both short copies also contain the sparrow. All four have five instructions after a first farewell. Two of four predictions of presence or absence succeeded. Always keeping the bird gets all four. The exact second imperative in INBA 33 is less clear.
 
 - **Inconclusive.** [The fifth ring of the Báb’s circle](geometry/circle/README.md) Partial reading. Three alifs and four lāms fall in the expected places in the 19-letter invocation. Some dots are faint.
@@ -239,6 +241,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Inconclusive.** [Do seventeen tenfold instructions account for thirty-four declarations in the second prayer?](friday-counts/README.md) The margin restores a direction and the full list has 37 declarations. The readable directions cover fifteen pairs, a group of three and a group of four. An additional direction after Q 20.8 could pair the 36 verse locations.
 
 - **Inconclusive.** [Can repeated endings explain the ten runs in chapter 101 by simple copying skips?](parallel-tablets/skips.md) One qualified location, outside the five parallels with 17. Words 161 and 318 complete identical three-word phrases. The exact proposed join yields no twelve-word match to the opposite chapter.
+
+- **Inconclusive.** [Does the named seal independently establish the composer of BH09762?](attestations/README.md) Authorship remains open. The unreviewed published record gives no seal. A retrospective account attributes two Qazvín tablets in the son’s name to his father but gives no incipits for them.
 
 - **Could not test.** [Does the haykal for the Báb’s uncle specify a calculation and its target?](manuscript-screening.md) The Council could not establish the input, operation and target together. The screen concerns INBA 58, manuscript p. 155, a copied witness. The proposed calculation was never run.
 
@@ -438,6 +442,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Does Sarráj recover the whole long interval in BH01931 or its longest additional string?](parallel-tablets/persian.md) Neither is exact. After normalizing, require equality between anchors 13 and 14 or an exact occurrence of the fixed 74-letter insertion in the target interval.
 
+- **Exact prediction missed.** [Is BH03626 the other quoted letter to ‘Alí or the promised book?](attestations/controls.md) Neither forecast supported. Or 15710 f. 249b in the inventory against AB00005 ¶95. A fulfilment had to explicitly mention the earlier promise and present dispatch.
+
 - **No reliable support.** [Can Persian exposition identify the same-numbered neighboring Arabic Bayán gate?](bayan-gate-retrieval/README.md) 4 of 9 reserved gates retrieved from three candidates each. The exact-word rule retrieved 8 of 15 development gates. In the reserved ninth unity some matching chapter numbers concern different subjects. Exact local permutation p = .333. 72 of 216 relabelings retrieved at least four reserved gates. Masking exact four-word runs did not affect that outcome.
 
 - **No reliable support.** [Can a local object pick out the associated predicate in the praise sequence BB00445?](semantics/README.md) Neither the actual nor displaced subjects recovered a word. Two forecasters each saw 14 real subjects and 14 displaced ones with the same letter and suffix constraints. One sequence with a shared grammatical form. 0/28 versus 0/28. Omitting the uncertain label leaves 0/27 in both arms.
@@ -470,6 +476,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Can ordered Qurʾānic matches choose two missing words better than local, near or reversed readings?](verse-spans/results.md) No unique ordered success. QA 66–88 gave 8 of 32, QA 89–111 gave 7 of 57 and BH gave 29 of 49. Near matches equalled or exceeded the ordered rule. No reliable advantage. All nine adjusted sign-test probabilities equal 1.
 
+- **No reliable support.** [Can a third quotation identify the audience of the call from prison or of the answer about assistance?](attestations/controls.md) No additional named source. BH08663 supplies all eight distinguishing phrases. BH01931 and Sarráj share the other form. A Traveller’s Narrative gives the expected royal text. Descriptive search. The broader question screen returned 58 loci in 49 of 23,220 originals.
+
 - **Inconclusive.** [Changed words in Qur’ánic echoes](quotation-review.md) Four passages located. Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
 
 - **Inconclusive.** [Can a quotation resolve readings in three selected source comparisons?](text-families/witnesses.md) Evidence for the separate word حيث and two contrasting prayer prepositions. The fish gloss failed. A printed version has من الحد حيث but the earlier pronoun differs. INBA 86 and 92 preserve near-identical prayers.
@@ -485,6 +493,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Inconclusive.** [Does a screen of thirteen royal addresses find another audience change like the one in BH08663?](parallel-tablets/controls.md) One other extensive parallel. The second case involves two explicitly introduced answers on assistance and a related short text. The identity of its listener is unknown.
 
 - **Inconclusive.** [Do other inventory records supply the wording of the later parts of BH08663 as a composite?](parallel-tablets/controls.md) No further extended source found. Only the Czar tablet gave an ordered chain longer than 32 letters in the search from paragraph 3. Other short parallels include a formula of thanksgiving.
+
+- **Inconclusive.** [Do both prayers and the warning against copying transfer together to the other sources?](attestations/controls.md) The warning does not travel with the prayer in the copies checked. AB00024 names the addressee of both texts. Only BH09144 names him in the recipient field. The Persian direction is missing from the matching passages in AB00005 and INBA 81.
 
 - **Observed.** [Can original questions locate the Arabic Aqdas paragraphs linked by the editors?](aqdas-question-links/README.md) 20 of 65 eligible holdout questions ranked a linked paragraph first. Among 190 Arabic paragraphs, 40 of 65 also placed a linked paragraph in the top five. English supplied editorial reference labels only.
 
@@ -533,6 +543,14 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Does the earlier printed recension of the Czar tablet already give the generic reference to books?](parallel-tablets/README.md) Both royal recensions give books. In the 1996 reprint the Gospel leads directly to the decree. The printed text has the royal alternatives and the Shah passage has the short transition.
 
 - **Observed.** [Is the appointment at the mosque in the prologue part of the same quotation as the staff and the hand?](parallel-tablets/controls.md) A separate message with a new invocation. The appointment matches BH06776. The form in the prologue joins Sunday and Monday while the separately published text offers alternatives.
+
+- **Observed.** [What follows the Arabic promise to ‘Alí when quoted in the Tablet of the Thousand Verses?](attestations/README.md) A seal in the name of Muḥammad-‘Alí. The whole Arabic opening of BH09762 matches through 198 normalized letters. Two copies of the report give the seal and a new invocation at the point where the other text continues in Persian.
+
+- **Observed.** [Can the name of the poet’s father be recovered from the accounts of Qazvín?](attestations/family.md) The predicted relationship is explicit. The biography in volume VIII names ‘Abdu’lláh as son of Áqá ‘Alí Zargar of Qazvín and gives the pen name Bahháj. Volume VI has a different form of the pen name.
+
+- **Observed.** [Are the strongest parallels to the Báb in the third collection embedded in an older tradition?](attestations/controls.md) All three compared texts introduce a quotation. The words about destiny have an antecedent attributed to ‘Alí. Word order varies within the Báb’s own citations.
+
+- **Observed.** [Are AB00014 and AB00021 independent evidence for the two Bayán readings?](attestations/bayan.md) One commentary is embedded in the other record. The common material starts at paragraph 38 and reaches the end of both records. A printed edition already describes the join.
 
 ## Initials and personal identifications
 

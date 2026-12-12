@@ -1,0 +1,5 @@
+# A possible patronymic for the addressee
+
+The place, period and common name are insufficient for identifying the recipient of BH09762. In the retrospective account of the episode, Muḥammad-‘Alí (pp. 195–196) names Áqá ‘Alí’s son as Mírzá ‘Abdu’lláh Bahháj, in the Holy Land. The history of Qazvín names Áqá ‘Alí Zargar as a correspondent and brother of Ḥájí Ḥasan. The inventory has other Zargar and Bahháj entries, whose first words have been sampled.
+
+Test the identification **of the person in the account** by seeking an explicit genealogy in an independent biography or tablet giving ‘Abdu’lláh’s father as ‘Alí Zargar of Qazvín or naming his paternal uncle as Ḥájí Ḥasan Zargar. Check for alternate professions, towns, family names, other sons with the same name and attributions to a different ‘Alí. Look for the contested opening explicitly linked to either of those names or an identifying seal. Without that further step, a confirmed genealogy is still insufficient to transfer this identification to the catalogue record.

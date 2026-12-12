@@ -1717,3 +1717,59 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **One qualified location, outside the five parallels with 17.** Words 161 and 318 complete identical three-word phrases. The exact proposed join yields no twelve-word match to the opposite chapter.
 - **Statistical significance** · Descriptive comparison. At least one qualifying cut in 241 of 532 overlapping placements. No new independent early page confirmed.
 - **Previously known?** New mechanical forecast. The runs and three copies were already exposed. The next distinct complete witness is reserved.
+
+## The seal, the family in Qazvín and the wording of the Arabic Bayán
+
+### [Can a third quotation identify the audience of the call from prison or of the answer about assistance?](attestations/controls.md)
+
+- **No additional named source.** BH08663 supplies all eight distinguishing phrases. BH01931 and Sarráj share the other form. A Traveller’s Narrative gives the expected royal text.
+- **Statistical significance** · Descriptive search. The broader question screen returned 58 loci in 49 of 23,220 originals.
+- **Previously known?** New comparison of known forms. No additional date or recipient confirmed for the two texts.
+
+### [What follows the Arabic promise to ‘Alí when quoted in the Tablet of the Thousand Verses?](attestations/README.md)
+
+- **A seal in the name of Muḥammad-‘Alí.** The whole Arabic opening of BH09762 matches through 198 normalized letters. Two copies of the report give the seal and a new invocation at the point where the other text continues in Persian.
+- **Statistical significance** · Selected parallel and image check. Seven of 111 pairs passed the coverage test. The two copies transmit the same report.
+- **Previously known?** Earlier accounts of the dispute. Priority for this exact cross-reference is unknown. The signatory and composer can differ.
+
+### [Does the named seal independently establish the composer of BH09762?](attestations/README.md)
+
+- **Authorship remains open.** The unreviewed published record gives no seal. A retrospective account attributes two Qazvín tablets in the son’s name to his father but gives no incipits for them.
+- **Statistical significance** · Witness unavailable. The crucial British Library Or 15710 f. 250a image could not be verified.
+- **Previously known?** Conflicting historical accounts. The prediction of an attribution to the claimant on the BH side lacks independent support.
+
+### [Can the name of the poet’s father be recovered from the accounts of Qazvín?](attestations/family.md)
+
+- **The predicted relationship is explicit.** The biography in volume VIII names ‘Abdu’lláh as son of Áqá ‘Alí Zargar of Qazvín and gives the pen name Bahháj. Volume VI has a different form of the pen name.
+- **Statistical significance** · Documentary check. The three history volumes are by the same author. The specific promise remains unattested there.
+- **Previously known?** Previously recorded genealogy. Identifies a family in the accounts. Connecting an individual letter to it requires separate evidence.
+
+### [Is BH03626 the other quoted letter to ‘Alí or the promised book?](attestations/controls.md)
+
+- **Neither forecast supported.** The neighbouring letter from prison supplies neither opening phrase and no explicit fulfilment of this promise. No second complete letter emerged from the wider comparison.
+- **Statistical significance** · Exact test with one edit per phrase. Zero of two required phrases. One unrelated record shares the first 40 letters of the original address.
+- **Previously known?** New test of known neighbours. The recipient label alone is insufficient.
+
+### [Do both prayers and the warning against copying transfer together to the other sources?](attestations/controls.md)
+
+- **The warning does not travel with the prayer in the copies checked.** AB00024 names the addressee of both texts. Only BH09144 names him in the recipient field. The Persian direction is missing from the matching passages in AB00005 and INBA 81.
+- **Statistical significance** · Quotation and copy check. Three retained pairs involve the two prayers.
+- **Previously known?** Prior quotation. No determination of who supplied the warning.
+
+### [Are the strongest parallels to the Báb in the third collection embedded in an older tradition?](attestations/controls.md)
+
+- **All three compared texts introduce a quotation.** The words about destiny have an antecedent attributed to ‘Alí. Word order varies within the Báb’s own citations.
+- **Statistical significance** · Positive control. Three of three compared BB records, with two dependent AB texts.
+- **Previously known?** Known tradition. Direct borrowing between these authors is undetermined.
+
+### [Are AB00014 and AB00021 independent evidence for the two Bayán readings?](attestations/bayan.md)
+
+- **One commentary is embedded in the other record.** The common material starts at paragraph 38 and reaches the end of both records. A printed edition already describes the join.
+- **Statistical significance** · Ordered coverage. 11,511 of 12,611 letters, against 828 in reverse block order and 52 in the preceding section.
+- **Previously known?** Previously documented. BMT p. 157 discusses the join. INBA 56 runs through the boundary without a heading.
+
+### [Does the commentary predict a second negative at Arabic Bayán II.7 and a yā at IX.6?](attestations/bayan.md)
+
+- **Neither forecast holds in the copies checked.** Both copies lack the second negative and appear to have tā at the second point. They do support the nearby verb meaning “you know”.
+- **Statistical significance** · Direct image checks. One of three proposed changes is supported. The subsequent pronoun spacing was left unscored.
+- **Previously known?** Known quotation and a new collation. The two negatives give materially different possible readings. No emendation adopted.

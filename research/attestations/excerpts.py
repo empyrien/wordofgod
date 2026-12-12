@@ -1,7 +1,6 @@
 """Trace every further quotation from the dispute and its adjacent Persian text."""
 from quotations import *
 from itertools import combinations
-from difflib import SequenceMatcher
 
 PORTIONS={
     'letter':(87,88),'next':(89,93),'second_ali':(94,96),'youth':(97,98),
@@ -17,6 +16,9 @@ def search(texts,raw):
     parts['warning']=clean('اگر آنی از ظل امر منحرف شود معدوم صرف خواهد بود')
     parts['do_not_copy']=clean('این لوح مرقوم نگردد زیرا بعضی غلو خواهند نمود')
     assert parts['letter']==clean(''.join(raw['BH09762'][:3]))
+    basic=lambda s:normalize(s).replace(' ','')
+    excerpt=basic(''.join(raw['AB00005'][86:88])).split(basic('مهر محمد علي'))[0]
+    assert excerpt==basic(''.join(raw['BH09762'][:3]))
     targets=defaultdict(list)
     for k,s in parts.items():
         for j in range(len(s)-D+1):targets[s[j:j+D]].append((k,j))

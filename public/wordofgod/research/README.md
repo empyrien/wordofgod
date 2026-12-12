@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+[The seal on the letter to ‘Alí](attestations/README.md) · [The Qazvín family](attestations/family.md) · [A second negative in the Bayán](attestations/bayan.md) · [Quotation controls](attestations/controls.md)
+
 [Two forms of the call from prison](parallel-tablets/README.md) · [A Persian answer on assistance](parallel-tablets/persian.md) · [Royal addresses and quotations](parallel-tablets/controls.md) · [A copying test in chapter 101](parallel-tablets/skips.md)
 
 [Three tellings in the Qayyúmu’l-Asmá’](verse-spans/README.md) · [The manuscript readings](verse-spans/witnesses.md) · [Forecasting the next passage](verse-spans/results.md) · [Controls and reproduction](verse-spans/controls.md)

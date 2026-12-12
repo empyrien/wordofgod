@@ -153,6 +153,20 @@ def best(spans):
     return max(table,key=lambda z:z[0])[1]
 
 
+def any_wide_chain(spans,size):
+    """Check whether even a lower-scoring path can span half the target."""
+    for i,(x,_,n) in enumerate(spans):
+        dp={i:n}
+        for j in range(i+1,len(spans)):
+            p,q,d=spans[j]
+            preds=[score for k,score in dp.items() if 0<=p-spans[k][0]-spans[k][2]<=150
+                   and 0<=q-spans[k][1]-spans[k][2]<=150]
+            if preds:
+                dp[j]=max(preds)+d
+                if dp[j]>=200 and 2*(p+d-x)>=size:return True
+    return False
+
+
 def parallel(texts):
     seeds=defaultdict(list)
     for k,(s,_) in texts.items():
@@ -183,6 +197,7 @@ def parallel(texts):
             width=sum(spans[ids[-1]][::2])-spans[ids[0]][0]
             largest=max(d for i,j,d in spans)
             flag=largest*2>=size or (score>=200 and 2*width>=size)
+            if not flag and score>=200:flag=any_wide_chain(spans,size)
             out.append(dict(source=k,other=m,source_size=size,other_size=len(t),matched=score,
                             width=width,longest=largest,flag=flag,selected=[i+1 for i in ids],
                             spans=[[i+1,j+1,l,locate(texts[k],i),locate(texts[m],j)] for i,j,l in spans]))

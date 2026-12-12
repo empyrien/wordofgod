@@ -3677,5 +3677,120 @@
         "attribution": "The runs and three copies were already exposed. The next distinct complete witness is reserved."
       }
     ]
+  },
+  {
+    "title": "The seal, the family in Qazvín and the wording of the Arabic Bayán",
+    "rows": [
+      {
+        "method": "text-links",
+        "assessment": "no-support",
+        "evidence": "research/attestations/controls/",
+        "test": "Can a third quotation identify the audience of the call from prison or of the answer about assistance?",
+        "outcome": "No additional named source",
+        "observation": "BH08663 supplies all eight distinguishing phrases. BH01931 and Sarráj share the other form. A Traveller’s Narrative gives the expected royal text.",
+        "significance": "Descriptive search",
+        "statistic": "The broader question screen returned 58 loci in 49 of 23,220 originals.",
+        "prior": "New comparison of known forms",
+        "attribution": "No additional date or recipient confirmed for the two texts."
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/attestations/README/",
+        "test": "What follows the Arabic promise to ‘Alí when quoted in the Tablet of the Thousand Verses?",
+        "outcome": "A seal in the name of Muḥammad-‘Alí",
+        "observation": "The whole Arabic opening of BH09762 matches through 198 normalized letters. Two copies of the report give the seal and a new invocation at the point where the other text continues in Persian.",
+        "significance": "Selected parallel and image check",
+        "statistic": "Seven of 111 pairs passed the coverage test. The two copies transmit the same report.",
+        "prior": "Earlier accounts of the dispute",
+        "attribution": "Priority for this exact cross-reference is unknown. The signatory and composer can differ."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "inconclusive",
+        "evidence": "research/attestations/README/",
+        "test": "Does the named seal independently establish the composer of BH09762?",
+        "outcome": "Authorship remains open",
+        "observation": "The unreviewed published record gives no seal. A retrospective account attributes two Qazvín tablets in the son’s name to his father but gives no incipits for them.",
+        "significance": "Witness unavailable",
+        "statistic": "The crucial British Library Or 15710 f. 250a image could not be verified.",
+        "prior": "Conflicting historical accounts",
+        "attribution": "The prediction of an attribution to the claimant on the BH side lacks independent support."
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/attestations/family/",
+        "test": "Can the name of the poet’s father be recovered from the accounts of Qazvín?",
+        "outcome": "The predicted relationship is explicit",
+        "observation": "The biography in volume VIII names ‘Abdu’lláh as son of Áqá ‘Alí Zargar of Qazvín and gives the pen name Bahháj. Volume VI has a different form of the pen name.",
+        "significance": "Documentary check",
+        "statistic": "The three history volumes are by the same author. The specific promise remains unattested there.",
+        "prior": "Previously recorded genealogy",
+        "attribution": "Identifies a family in the accounts. Connecting an individual letter to it requires separate evidence."
+      },
+      {
+        "method": "text-links",
+        "assessment": "fixed-miss",
+        "evidence": "research/attestations/controls/",
+        "test": "Is BH03626 the other quoted letter to ‘Alí or the promised book?",
+        "outcome": "Neither forecast supported",
+        "observation": "The neighbouring letter from prison supplies neither opening phrase and no explicit fulfilment of this promise. No second complete letter emerged from the wider comparison.",
+        "significance": "Exact test with one edit per phrase",
+        "statistic": "Zero of two required phrases. One unrelated record shares the first 40 letters of the original address.",
+        "prior": "New test of known neighbours",
+        "attribution": "The recipient label alone is insufficient.",
+        "scope": "Or 15710 f. 249b in the inventory against AB00005 ¶95. A fulfilment had to explicitly mention the earlier promise and present dispatch."
+      },
+      {
+        "method": "text-links",
+        "assessment": "inconclusive",
+        "evidence": "research/attestations/controls/",
+        "test": "Do both prayers and the warning against copying transfer together to the other sources?",
+        "outcome": "The warning does not travel with the prayer in the copies checked",
+        "observation": "AB00024 names the addressee of both texts. Only BH09144 names him in the recipient field. The Persian direction is missing from the matching passages in AB00005 and INBA 81.",
+        "significance": "Quotation and copy check",
+        "statistic": "Three retained pairs involve the two prayers.",
+        "prior": "Prior quotation",
+        "attribution": "No determination of who supplied the warning."
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/attestations/controls/",
+        "test": "Are the strongest parallels to the Báb in the third collection embedded in an older tradition?",
+        "outcome": "All three compared texts introduce a quotation",
+        "observation": "The words about destiny have an antecedent attributed to ‘Alí. Word order varies within the Báb’s own citations.",
+        "significance": "Positive control",
+        "statistic": "Three of three compared BB records, with two dependent AB texts.",
+        "prior": "Known tradition",
+        "attribution": "Direct borrowing between these authors is undetermined."
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/attestations/bayan/",
+        "test": "Are AB00014 and AB00021 independent evidence for the two Bayán readings?",
+        "outcome": "One commentary is embedded in the other record",
+        "observation": "The common material starts at paragraph 38 and reaches the end of both records. A printed edition already describes the join.",
+        "significance": "Ordered coverage",
+        "statistic": "11,511 of 12,611 letters, against 828 in reverse block order and 52 in the preceding section.",
+        "prior": "Previously documented",
+        "attribution": "BMT p. 157 discusses the join. INBA 56 runs through the boundary without a heading."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "fixed-miss",
+        "evidence": "research/attestations/bayan/",
+        "test": "Does the commentary predict a second negative at Arabic Bayán II.7 and a yā at IX.6?",
+        "outcome": "Neither forecast holds in the copies checked",
+        "observation": "Both copies lack the second negative and appear to have tā at the second point. They do support the nearby verb meaning “you know”.",
+        "significance": "Direct image checks",
+        "statistic": "One of three proposed changes is supported. The subsequent pronoun spacing was left unscored.",
+        "prior": "Known quotation and a new collation",
+        "attribution": "The two negatives give materially different possible readings. No emendation adopted.",
+        "scope": "II.7 in INBA 43 image 8 and 86 image 10, IX.6 at image 46 of each. Check for لا directly after ما and the initial dots of the verb preceding فيها النقطة."
+      }
+    ]
   }
 ]
