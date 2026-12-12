@@ -1,0 +1,457 @@
+{
+  "benchmark": {
+    "10": {
+      "base": 34,
+      "base_and_start": 18,
+      "cases": 34,
+      "full_words": 18,
+      "last_13_positions": 20,
+      "last_13_words": 20
+    },
+    "19": {
+      "base": 38,
+      "base_and_start": 23,
+      "cases": 39,
+      "full_words": 23,
+      "last_13_positions": 24,
+      "last_13_words": 24
+    },
+    "4": {
+      "base": 37,
+      "base_and_start": 12,
+      "cases": 39,
+      "full_words": 12,
+      "last_13_positions": 12,
+      "last_13_words": 12
+    },
+    "7": {
+      "base": 36,
+      "base_and_start": 12,
+      "cases": 36,
+      "full_words": 12,
+      "last_13_positions": 12,
+      "last_13_words": 12
+    },
+    "BB": {
+      "base": 67,
+      "base_and_start": 27,
+      "cases": 68,
+      "full_words": 27,
+      "last_13_positions": 28,
+      "last_13_words": 28
+    },
+    "BH": {
+      "base": 78,
+      "base_and_start": 38,
+      "cases": 80,
+      "full_words": 38,
+      "last_13_positions": 40,
+      "last_13_words": 40
+    },
+    "all": {
+      "base": 145,
+      "base_and_start": 65,
+      "cases": 148,
+      "full_words": 65,
+      "last_13_positions": 68,
+      "last_13_words": 68
+    },
+    "ar": {
+      "base": 136,
+      "base_and_start": 64,
+      "cases": 139,
+      "full_words": 64,
+      "last_13_positions": 67,
+      "last_13_words": 67
+    },
+    "fa": {
+      "base": 9,
+      "base_and_start": 1,
+      "cases": 9,
+      "full_words": 1,
+      "last_13_positions": 1,
+      "last_13_words": 1
+    }
+  },
+  "control_check": [
+    {
+      "attempted": 68,
+      "author": "BB",
+      "best_record": "BB00076",
+      "best_score": 4.47885,
+      "complete": 68,
+      "condition": "control",
+      "languages": {
+        "ar": 64,
+        "fa": 4
+      },
+      "maximum_p": 0.0104,
+      "mean": 2.1220159411764707,
+      "mean_p": 0.0001,
+      "nonadjacent": 1422,
+      "rule": "key",
+      "scored": 68,
+      "shuffled_mean": -1.997577890225788,
+      "steps": 1632,
+      "with_neighbors": 2.182370761029411
+    },
+    {
+      "attempted": 80,
+      "author": "BH",
+      "best_record": "BH00154",
+      "best_score": 4.371912,
+      "complete": 80,
+      "condition": "control",
+      "languages": {
+        "ar": 75,
+        "fa": 5
+      },
+      "maximum_p": 0.0099,
+      "mean": 2.3314829125,
+      "mean_p": 0.0001,
+      "nonadjacent": 1646,
+      "rule": "key",
+      "scored": 80,
+      "shuffled_mean": -2.1430930503787877,
+      "steps": 1920,
+      "with_neighbors": 2.339528795833334
+    }
+  ],
+  "example": {
+    "pin": "BH00001",
+    "words": [
+      {
+        "jump": 7,
+        "position": 1,
+        "value": 107,
+        "word": "بسمه"
+      },
+      {
+        "jump": 6,
+        "position": 8,
+        "value": 86,
+        "word": "يكون"
+      },
+      {
+        "jump": 10,
+        "position": 14,
+        "value": 110,
+        "word": "علي"
+      },
+      {
+        "jump": 1,
+        "position": 24,
+        "value": 181,
+        "word": "مقام"
+      },
+      {
+        "jump": 5,
+        "position": 25,
+        "value": 195,
+        "word": "نفسه"
+      },
+      {
+        "jump": 1,
+        "position": 30,
+        "value": 761,
+        "word": "الخلق"
+      }
+    ]
+  },
+  "tests": [
+    {
+      "attempted": 68,
+      "author": "BB",
+      "best_record": "BB00050",
+      "best_score": 0.292926,
+      "complete": 68,
+      "condition": "interior",
+      "languages": {
+        "ar": 64,
+        "fa": 4
+      },
+      "maximum_p": 0.2535,
+      "mean": -1.9611287352941176,
+      "mean_p": 0.224,
+      "nonadjacent": 672,
+      "rule": "choice",
+      "scored": 68,
+      "shuffled_mean": -2.040902945335709,
+      "steps": 816,
+      "with_neighbors": -1.4892987034313723
+    },
+    {
+      "attempted": 205,
+      "author": "BB",
+      "best_record": "BB00272",
+      "best_score": 0.004671,
+      "complete": 16,
+      "condition": "opening",
+      "languages": {
+        "ar": 129,
+        "fa": 4
+      },
+      "maximum_p": 0.6751,
+      "mean": -2.4354386992481203,
+      "mean_p": 0.8929,
+      "nonadjacent": 1419,
+      "rule": 0,
+      "scored": 133,
+      "shuffled_mean": -2.34138423209539,
+      "steps": 1419,
+      "with_neighbors": -2.4354386994543598
+    },
+    {
+      "attempted": 205,
+      "author": "BB",
+      "best_record": "BB00318",
+      "best_score": -0.261162,
+      "complete": 205,
+      "condition": "opening",
+      "languages": {
+        "ar": 200,
+        "fa": 5
+      },
+      "maximum_p": 0.6212,
+      "mean": -2.2599184341463414,
+      "mean_p": 0.8031,
+      "nonadjacent": 3947,
+      "rule": 4,
+      "scored": 205,
+      "shuffled_mean": -2.224074987188963,
+      "steps": 4920,
+      "with_neighbors": -1.3779441802845536
+    },
+    {
+      "attempted": 205,
+      "author": "BB",
+      "best_record": "BB00188",
+      "best_score": 0.200795,
+      "complete": 205,
+      "condition": "opening",
+      "languages": {
+        "ar": 200,
+        "fa": 5
+      },
+      "maximum_p": 0.4723,
+      "mean": -2.2086000097560974,
+      "mean_p": 0.3342,
+      "nonadjacent": 4065,
+      "rule": 7,
+      "scored": 205,
+      "shuffled_mean": -2.2263919584626763,
+      "steps": 4920,
+      "with_neighbors": -1.3399947254065045
+    },
+    {
+      "attempted": 205,
+      "author": "BB",
+      "best_record": "BB00188",
+      "best_score": 0.415902,
+      "complete": 205,
+      "condition": "opening",
+      "languages": {
+        "ar": 200,
+        "fa": 5
+      },
+      "maximum_p": 0.0272,
+      "mean": -2.2222318390243903,
+      "mean_p": 0.0249,
+      "nonadjacent": 3975,
+      "rule": 10,
+      "scored": 205,
+      "shuffled_mean": -2.308203634688347,
+      "steps": 4920,
+      "with_neighbors": -1.3701266225609758
+    },
+    {
+      "attempted": 205,
+      "author": "BB",
+      "best_record": "BB00208",
+      "best_score": 0.458774,
+      "complete": 205,
+      "condition": "opening",
+      "languages": {
+        "ar": 200,
+        "fa": 5
+      },
+      "maximum_p": 0.0516,
+      "mean": -2.3949798975609755,
+      "mean_p": 0.9797,
+      "nonadjacent": 4754,
+      "rule": 19,
+      "scored": 205,
+      "shuffled_mean": -2.3153403927568377,
+      "steps": 4920,
+      "with_neighbors": -2.2896469577235754
+    },
+    {
+      "attempted": 205,
+      "author": "BB",
+      "best_record": "BB00326",
+      "best_score": 0.391169,
+      "complete": 93,
+      "condition": "opening",
+      "languages": {
+        "ar": 200,
+        "fa": 5
+      },
+      "maximum_p": 0.0395,
+      "mean": -2.3173766536585365,
+      "mean_p": 0.6374,
+      "nonadjacent": 3898,
+      "rule": 106,
+      "scored": 205,
+      "shuffled_mean": -2.3016124933234803,
+      "steps": 3914,
+      "with_neighbors": -2.303862093299242
+    },
+    {
+      "attempted": 80,
+      "author": "BH",
+      "best_record": "BH00286",
+      "best_score": -0.417076,
+      "complete": 80,
+      "condition": "interior",
+      "languages": {
+        "ar": 75,
+        "fa": 5
+      },
+      "maximum_p": 0.7912,
+      "mean": -2.216169025,
+      "mean_p": 0.0118,
+      "nonadjacent": 808,
+      "rule": "choice",
+      "scored": 80,
+      "shuffled_mean": -2.42193093989899,
+      "steps": 960,
+      "with_neighbors": -1.5768686135416665
+    },
+    {
+      "attempted": 700,
+      "author": "BH",
+      "best_record": "BH00734",
+      "best_score": 1.411008,
+      "complete": 17,
+      "condition": "opening",
+      "languages": {
+        "ar": 280,
+        "fa": 132
+      },
+      "maximum_p": 0.0686,
+      "mean": -2.372801276699029,
+      "mean_p": 0.4914,
+      "nonadjacent": 3372,
+      "rule": 0,
+      "scored": 412,
+      "shuffled_mean": -2.3745351449445913,
+      "steps": 3373,
+      "with_neighbors": -2.373330939796059
+    },
+    {
+      "attempted": 700,
+      "author": "BH",
+      "best_record": "BH00115",
+      "best_score": -0.112001,
+      "complete": 641,
+      "condition": "opening",
+      "languages": {
+        "ar": 484,
+        "fa": 204
+      },
+      "maximum_p": 0.8955,
+      "mean": -2.307836011627907,
+      "mean_p": 0.9996,
+      "nonadjacent": 12809,
+      "rule": 4,
+      "scored": 688,
+      "shuffled_mean": -2.231113064173715,
+      "steps": 16037,
+      "with_neighbors": -1.4725393309031694
+    },
+    {
+      "attempted": 700,
+      "author": "BH",
+      "best_record": "BH00704",
+      "best_score": -0.004717,
+      "complete": 644,
+      "condition": "opening",
+      "languages": {
+        "ar": 483,
+        "fa": 210
+      },
+      "maximum_p": 0.8453,
+      "mean": -2.260826906204906,
+      "mean_p": 0.0099,
+      "nonadjacent": 13766,
+      "rule": 7,
+      "scored": 693,
+      "shuffled_mean": -2.313963980308132,
+      "steps": 16149,
+      "with_neighbors": -1.634433295490933
+    },
+    {
+      "attempted": 700,
+      "author": "BH",
+      "best_record": "BH00843",
+      "best_score": -0.263288,
+      "complete": 654,
+      "condition": "opening",
+      "languages": {
+        "ar": 483,
+        "fa": 210
+      },
+      "maximum_p": 0.8903,
+      "mean": -2.2572946868686867,
+      "mean_p": 0.0001,
+      "nonadjacent": 13020,
+      "rule": 10,
+      "scored": 693,
+      "shuffled_mean": -2.3539962660661455,
+      "steps": 16196,
+      "with_neighbors": -1.3585018318887838
+    },
+    {
+      "attempted": 700,
+      "author": "BH",
+      "best_record": "BH01489",
+      "best_score": 0.55807,
+      "complete": 652,
+      "condition": "opening",
+      "languages": {
+        "ar": 484,
+        "fa": 205
+      },
+      "maximum_p": 0.1054,
+      "mean": -2.4079617924528303,
+      "mean_p": 0.9011,
+      "nonadjacent": 15531,
+      "rule": 19,
+      "scored": 689,
+      "shuffled_mean": -2.3816095662283234,
+      "steps": 16145,
+      "with_neighbors": -2.2537635243273257
+    },
+    {
+      "attempted": 700,
+      "author": "BH",
+      "best_record": "BH01569",
+      "best_score": 0.228924,
+      "complete": 225,
+      "condition": "opening",
+      "languages": {
+        "ar": 484,
+        "fa": 211
+      },
+      "maximum_p": 0.2141,
+      "mean": -2.4008321179856114,
+      "mean_p": 0.9378,
+      "nonadjacent": 12025,
+      "rule": 106,
+      "scored": 695,
+      "shuffled_mean": -2.3625053351209924,
+      "steps": 12108,
+      "with_neighbors": -2.3730229102774807
+    }
+  ]
+}
