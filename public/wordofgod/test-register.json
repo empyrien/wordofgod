@@ -3072,5 +3072,96 @@
         "attribution": "A difference in wording cannot identify a specific exemplar."
       }
     ]
+  },
+  {
+    "title": "The Book of Names across two lists and three collections",
+    "rows": [
+      {
+        "method": "manuscript-layout",
+        "assessment": "observed",
+        "evidence": "research/last-gate/nine/",
+        "test": "Where does the Báb compare two names with nine?",
+        "outcome": "A numbered witness places the passage at XV.12",
+        "observation": "The prayers and reference to eleven years accompany the pair. The Princeton XIX.18 extract instead ends with the rooms of paradise.",
+        "significance": "Documentary comparison",
+        "statistic": "E 1–10 and 106–117 separate the two openings. The first noun and closing phrase have variant readings.",
+        "prior": "Browne already listed the names by gate",
+        "attribution": "The comparison corrects the working location. The numbered text has no extraction rule."
+      },
+      {
+        "method": "name-forms",
+        "assessment": "observed",
+        "evidence": "research/last-gate/README/",
+        "test": "Does the 361-verse series locate openings in the long Book of Names?",
+        "outcome": "119 names and 85 triplets match their addresses",
+        "observation": "Among 176 headings, 77 match both features. Thirteen names match one gate later, all in unit VI.",
+        "significance": "Descriptive controls",
+        "statistic": "All 18 whole-unit shifts give zero matches. Transposition gives six name matches.",
+        "prior": "The short series is catalogued as a summary",
+        "attribution": "The works are related. Neither derivation from these particular copies nor priority is established."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "observed",
+        "evidence": "research/last-gate/README/",
+        "test": "Does the one-place displacement identify a lost section boundary?",
+        "outcome": "A gap within paragraph 2339",
+        "observation": "Both numbers skip one across Princeton images 284–285. Bayanic D 7 shows gate VI.2 with the predicted epithet and D 140–141 shows VI.19.",
+        "significance": "Two readers checked separate features",
+        "statistic": "The predicted complete section in PI failed. The Princeton heading has no final gate number.",
+        "prior": "The witnesses are catalogued. Priority for this join is open.",
+        "attribution": "The available images have a gap. The physical volume has not been examined."
+      },
+      {
+        "method": "calendar",
+        "assessment": "fixed-miss",
+        "evidence": "research/last-gate/extracts/",
+        "test": "Is the projected expansion of nineteen prayers written out in five-word clauses?",
+        "outcome": "No written square found",
+        "observation": "One other nineteen-clause run, with ten exact pairs in place. The best alternative rotation has two. A five-clause run changes the verb.",
+        "significance": "Fixed screen",
+        "statistic": "No additional exact list with unrestricted first three words.",
+        "prior": "A passage explicitly counts nineteen",
+        "attribution": "Versions differ in their written counts.",
+        "scope": "Exact five-token spacing within records of the pinned BB and BH inventory, using the pairs of BB00003 paragraph 5361."
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/last-gate/extracts/",
+        "test": "Which parts of the Book of Names appear together in the Princeton prayer extract?",
+        "outcome": "Six source locations in nine paragraphs",
+        "observation": "Two tied gate scores in paragraph six resolve into matches on opposite sides of a proposed join. Its exact boundary remains unclear.",
+        "significance": "Direct parallel passages",
+        "statistic": "The continuation forecast failed in the three targeted paragraphs and both neighbors.",
+        "prior": "The catalogue already lists excerpts",
+        "attribution": "The mapped sources need not have been assembled by the author."
+      },
+      {
+        "method": "name-forms",
+        "assessment": "fixed-miss",
+        "evidence": "research/last-gate/extracts/",
+        "test": "Does a verse named by purpose recover a fixed six-word lead-in and its triplet?",
+        "outcome": "Zero of four complete predictions",
+        "observation": "Two of four openings have the expected final three words. The verse on beauty appears at I.9 instead of I.4.",
+        "significance": "Related verses",
+        "statistic": "Only two of five target names appeared outside the two main works.",
+        "prior": "Names and repeated formulas are known",
+        "attribution": "The exclusive identification of the cited book is open.",
+        "scope": "Five names from the XI.13 comparison, outside BB00003 and BB00016, with a fixed ending before word 56."
+      },
+      {
+        "method": "text-links",
+        "assessment": "no-support",
+        "evidence": "research/last-gate/extracts/",
+        "test": "Does a second rare anchor in a distant passage predict the next six words?",
+        "outcome": "Three of 34 against four for a shorter prompt",
+        "observation": "Two BB and one BH successes. A match in the Tablet of Joseph is equally predictable from the final three prompt words.",
+        "significance": "No overall gain",
+        "statistic": "Three rules for selecting the second anchor without seeing it scored zero. The design selects for jumps.",
+        "prior": "Shared passages are known",
+        "attribution": "At most one test per record pair. The two anchors do not supply a way to choose the source."
+      }
+    ]
   }
 ]

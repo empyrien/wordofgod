@@ -1,5 +1,7 @@
 # Where the Báb actually points to nine
 
+**Subsequent collation.** [The numbered copy places these words at XV.12](../last-gate/nine.md), and the INBA witness is on p. 639. The first name has alternative readings. The arithmetic below assumes the electronic reading.
+
 In [the Book of Names, BB00003 ¶5376](https://portlandiator.github.io/PI_browser/?id=BB00003&paragraph=5376&lang=original), the inventory gives **انتم بين العالم و العليم تلك التسعه تشهدون**. A provisional rendering is “Between al-ʿālim and al-ʿalīm you behold that nine.” The unvocalized first form also admits other readings. The arithmetic is unambiguous.
 
 | Word without article | Calculation | With article |
@@ -13,7 +15,7 @@ This matters to the [three-word pattern](../names-order/README.md). Its second a
 
 ### Status of this reading
 
-The digital passage is near the end of the compilation under the last heading, XIX.18 at ¶5356. Its physical source needs confirmation. [Lambden’s manuscript survey](https://hurqalya.ucmerced.edu/node/3681/) identifies Cambridge Browne F.18 as reaching XIX.18. This makes it a target for collation. Neither that catalogue entry nor a matching gate number verifies the line. The endings inspected in [INBA 29](https://www.datocms-assets.com/74307/1659043717-inba_v029.pdf#page=336), [the printed version of the same collection](https://oceanoflights.org/file/Bab-BKW-08-02.pdf#page=568), [the Internet Archive manuscript](https://archive.org/details/Kitabul-Asma) and the [Bayanic groups of images](https://bayanic.com/lib/scan/sacred/Point/Asma/) do not establish this reading. Only the sampled endings were checked. No priority claim.
+The digital passage is near the end of the compilation under the last heading, XIX.18 at ¶5356. At the time of the first search this location still needed confirmation. [Lambden’s manuscript survey](https://hurqalya.ucmerced.edu/node/3681/) identifies Cambridge Browne F.18 as reaching XIX.18. This makes it a target for collation. Neither that catalogue entry nor a matching gate number verifies the line. The endings inspected in [INBA 29](https://www.datocms-assets.com/74307/1659043717-inba_v029.pdf#page=336), [the printed version of the same collection](https://oceanoflights.org/file/Bab-BKW-08-02.pdf#page=568), [the Internet Archive manuscript](https://archive.org/details/Kitabul-Asma) and the [Bayanic groups of images](https://bayanic.com/lib/scan/sacred/Point/Asma/) do not establish this reading. Only the sampled endings were checked. No priority claim.
 
 There is an explicit, already published parallel in [Bahá’u’lláh’s reply to ‘Abdu’r-Razzáq](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/583992646/1#177631353). The Persian explanation identifies the numerical difference between عظيم and اعظم and then describes the rending of nine veils. From 1,020 to 1,011 is a loss of nine. The passage interprets the interval between two Manifestations. See also [Farúq Ízadínia’s discussion in Persian](https://oceanoflights.org/articles-111-fa/). Searches for the two forms of علم with nine, the closing words and the gate title in Arabic and Persian, and for discussions of the last unit in English, yielded no independent adjudication of the inventory wording. The earlier [letter-name search](../ya-source/README.md) asked a different question.
 

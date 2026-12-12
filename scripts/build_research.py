@@ -20,6 +20,9 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "last-gate/README.md": "How an index of 361 names points to a missing heading between two Princeton images.",
+    "last-gate/nine.md": "Follow the reference to nine to a numbered manuscript of the Book of Names.",
+    "last-gate/extracts.md": "Compare the nineteen prayers, a verse on beauty and distant extracts in Arabic and Persian records.",
     "letter-points/README.md": "Can the number in a table select the right dots of a word? Check 209 names and the two suggested repairs.",
     "letter-points/witnesses.md": "Read the Princeton grid beside the printed Book of Five Modes and compare two numerical series.",
     "two-counts/README.md": "Two ways of adding digits constrain the last letter of the Point in the answer to Shaykh Náṣiru’d-Dín.",
@@ -88,6 +91,14 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+last-gate/README.md last-gate/extracts.md last-gate/fifteen.md
+last-gate/joins.json last-gate/joins.md last-gate/joins.py
+last-gate/key.json last-gate/key.md last-gate/key.py
+last-gate/locations.md last-gate/matrix.json last-gate/matrix.md
+last-gate/matrix.py last-gate/nine.md last-gate/numbered.md
+last-gate/selection.md last-gate/six.md last-gate/sources.json
+last-gate/sources.py last-gate/transfer.json last-gate/transfer.md
+last-gate/transfer.py last-gate/witness.md last-gate/witnesses.csv
 letter-points/README.md letter-points/inventory.json letter-points/inventory_check.py
 letter-points/plan.md letter-points/pointing.py letter-points/pointings.json
 letter-points/witness-plan.md letter-points/witnesses.md two-counts/README.md
@@ -278,6 +289,12 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "last-gate/witnesses.csv": ("Manuscript images and checksums", "last-gate/README.md"),
+    "last-gate/key.json": ("The 361 verses and all 176 heading comparisons", "last-gate/README.md"),
+    "last-gate/sources.json": ("Positions of nineteen pairs and the sources of nine paragraphs", "last-gate/extracts.md"),
+    "last-gate/joins.json": ("Distinctive matches on both sides of a join", "last-gate/extracts.md"),
+    "last-gate/transfer.json": ("All 34 distant continuation trials", "last-gate/extracts.md"),
+    "last-gate/matrix.json": ("The measured runs of invocations", "last-gate/extracts.md"),
     "letter-points/pointings.json": ("Possible letter readings and eleven offsets", "letter-points/README.md"),
     "letter-points/inventory.json": ("Agreement of the names in two transcriptions", "letter-points/README.md"),
     "two-counts/expressions.json": ("Four words, seven letters and numerals between forms", "two-counts/nine.md"),

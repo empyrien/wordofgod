@@ -1,0 +1,7 @@
+# A second correction to test independently
+
+Of the literal addresses, thirteen names match one gate later than the label. **Every single one** is in unit VI between gate 2 and gate 18, after a correct first gate. The short series has اوكل at VI.2 with three derivatives and a noun that have not yet been examined in this study. Unit VII has no labeled text. A register ending at VI.18 might in reality reach VI.19.
+
+Before checking the internal boundary of the first gate, the remaining repeated names and the manuscripts, predict an **unindexed section within the first gate of VI**, marked by بسم الله الاوكل الاوكل, with the full verse for this form followed by its three derivatives from ¶148. Expect it after الاكفل and before الاديل and expect at least one derivative in a non-formula sentence. Score four independent mode openings in that order, using a maximum of four occurrences of the same invocation per group. The alternative is that the source entirely omits a gate, or differs in its sequence. If it is missing, check a second source.
+
+The [Princeton 30 inventory record](https://catalog.princeton.edu/catalog/99131595486706421) gives us a witness described as reaching VI.18. Predict a final gate with the name ابرر and an explicit number **19**, and at VI.2 **اوكل**. Report omissions and illegible numbers separately. Compare an alternative numbering with اديل in the second position and ابرر in the eighteenth. Use the existing gate order for gaps and do not retrofit the manuscript's numbers.

@@ -1,6 +1,6 @@
 # Which methods have been tested?
 
-The register covers 228 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 235 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,11 +8,11 @@ The register covers 228 distinct questions or screening decisions in 14 method f
 | Recovering words and word order from abjad values | 4 | 13 | 3 | 0 | 0 | 12 |
 | Letter skips, paragraph endings and repeating keys | 4 | 15 | 0 | 0 | 0 | 11 |
 | Square grids imposed on prose | 0 | 2 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 5 | 1 | 5 | 3 | 0 | 10 |
+| Manuscript diagrams, marks and spacing | 5 | 1 | 5 | 3 | 0 | 12 |
 | Abjad totals, divisibility and periodicity | 1 | 7 | 1 | 2 | 0 | 7 |
-| Name forms, letter changes and order | 2 | 8 | 4 | 3 | 0 | 12 |
-| Calendar order and groups of nineteen | 0 | 3 | 1 | 0 | 0 | 1 |
-| Quotation, vocabulary and passage retrieval | 9 | 12 | 5 | 0 | 0 | 15 |
+| Name forms, letter changes and order | 3 | 8 | 4 | 3 | 0 | 13 |
+| Calendar order and groups of nineteen | 1 | 3 | 1 | 0 | 0 | 1 |
+| Quotation, vocabulary and passage retrieval | 9 | 13 | 5 | 0 | 0 | 16 |
 | Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 2 |
 | Author-stated numbers, names and units | 0 | 0 | 3 | 1 | 0 | 7 |
 | Abjad tables as model weights | 0 | 1 | 0 | 0 | 0 | 2 |
@@ -254,6 +254,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [Does the shift of twenty persist in the Princeton grid?](letter-points/witnesses.md) Nine clear matches and four tentative ones. At 15.7 the predicted 920 accompanies the name. The printed numeral is 930.
 
+- **Observed.** [Where does the Báb compare two names with nine?](last-gate/nine.md) A numbered witness places the passage at XV.12. The prayers and reference to eleven years accompany the pair. The Princeton XIX.18 extract instead ends with the rooms of paradise.
+
+- **Observed.** [Does the one-place displacement identify a lost section boundary?](last-gate/README.md) A gap within paragraph 2339. Both numbers skip one across Princeton images 284–285. Bayanic D 7 shows gate VI.2 with the predicted epithet and D 140–141 shows VI.19.
+
 ## Abjad totals, divisibility and periodicity
 
 **When to revisit.** Specify the modulus or period and normalization from a source independent of the observed peak. Fix passage boundaries, repeated formulas and corrections for the full search.
@@ -301,6 +305,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Exact prediction missed.** [Do the Báb’s middle name forms predict words in two fresh Bahá’u’lláh passages?](healing-key/README.md) Both predictions missed. The three predicted forms were absent from the two checked editions of the Surah of the Sacrifice. In the fresh prayer the predicted forms also missed the registered 19-word window.
 
 - **Exact prediction missed.** [Does the literal Book of Names triple appear in the expanded BH corpus?](partial-inventory/comparisons.md) Zero consecutive triples in all six orders. The same three written forms, including final alif, never occur consecutively within a paragraph in the 11,659 nonempty five-digit BH records at PI Browser revision c6ce6b9. Only BH00004 had all three forms anywhere in the record for any root.
+
+- **Exact prediction missed.** [Does a verse named by purpose recover a fixed six-word lead-in and its triplet?](last-gate/extracts.md) Zero of four complete predictions. Five names from the XI.13 comparison, outside BB00003 and BB00016, with a fixed ending before word 56.
 
 - **No reliable support.** [Do the Báb’s epithet initials and actual words transfer to the four Temple letters?](order/README.md) Two initials and one exact epithet matched. The four letters occur at positions 1, 3, 1 and 3 within the four Temple words. Only the first is an exact match to BB00504. Targeted comparison with a familiar work. Neither the four initial positions nor the full list of labels worked as predicted.
 
@@ -356,9 +362,13 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [Does the Báb ever name the nine between two cognate forms?](two-counts/nine.md) The inventory explicitly compares العالم and العليم. BB00003 paragraph 5376 names nine in the same context as 28 letters and the One.
 
+- **Observed.** [Does the 361-verse series locate openings in the long Book of Names?](last-gate/README.md) 119 names and 85 triplets match their addresses. Among 176 headings, 77 match both features. Thirteen names match one gate later, all in unit VI.
+
 ## Calendar order and groups of nineteen
 
 **When to revisit.** Establish the passage count in the witness and an independent reason to align the units. Freeze the starting position and boundaries before measuring.
+
+- **Exact prediction missed.** [Is the projected expansion of nineteen prayers written out in five-word clauses?](last-gate/extracts.md) No written square found. Exact five-token spacing within records of the pinned BB and BH inventory, using the pairs of BB00003 paragraph 5361.
 
 - **No reliable support.** [Does the Báb’s calendar predict the order of divine names in the Long Healing Prayer?](sequence-echo/README.md) No excess in calendar order. Twelve of nineteen selected lexical families occur. Their first appearances agree with the calendar on 23 of 66 pairwise orderings in the Tasbíḥ va Tahlíl text. No excess under stanza shuffling. The shuffle mean was 32.29 and the one-sided p was .928. The calendar also showed no reliable advantage over a previously documented Dawn Prayer ordering.
 
@@ -416,6 +426,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Can the next link in a chain of clauses predict a word in another group?](word-chains/README.md) Three of eleven, two of eight retained. Copying the word two positions back gives exactly the same successes. Adjusted paired sign probability 1. Eight successes and superiority to all controls required.
 
+- **No reliable support.** [Does a second rare anchor in a distant passage predict the next six words?](last-gate/extracts.md) Three of 34 against four for a shorter prompt. Two BB and one BH successes. A match in the Tablet of Joseph is equally predictable from the final three prompt words. No overall gain. Three rules for selecting the second anchor without seeing it scored zero. The design selects for jumps.
+
 - **Inconclusive.** [Changed words in Qur’ánic echoes](quotation-review.md) Four passages located. Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
 
 - **Inconclusive.** [Can a quotation resolve readings in three selected source comparisons?](text-families/witnesses.md) Evidence for the separate word حيث and two contrasting prayer prepositions. The fish gloss failed. A printed version has من الحد حيث but the earlier pronoun differs. INBA 86 and 92 preserve near-identical prayers.
@@ -455,6 +467,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Can two three-word boundaries restore a missing phrase of unknown width?](parallel-gaps/README.md) 2,585 exact hits across 87,652 artificial gaps. There were 5,350 proposals from other record groups. Every success has a literal parallel.
 
 - **Observed.** [Where is the passage quoted near the start of the Seven Valleys?](unfinished-verses/README.md) A close parallel in Letter III of the Fifteen Letters. Both online transcriptions have the prose and the same three Qur’ánic fragments.
+
+- **Observed.** [Which parts of the Book of Names appear together in the Princeton prayer extract?](last-gate/extracts.md) Six source locations in nine paragraphs. Two tied gate scores in paragraph six resolve into matches on opposite sides of a proposed join. Its exact boundary remains unclear.
 
 ## Initials and personal identifications
 

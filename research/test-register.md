@@ -1425,3 +1425,47 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **One of two article forecasts succeeds.** Both INBA copies have the article. The later Bayanic check agrees with the shorter quoted form.
 - **Statistical significance** · Independent reading of the key word. Some preceding letters remain uncertain. The history of the copies is unresolved.
 - **Previously known?** The passage is already published. A difference in wording cannot identify a specific exemplar.
+
+## The Book of Names across two lists and three collections
+
+### [Where does the Báb compare two names with nine?](last-gate/nine.md)
+
+- **A numbered witness places the passage at XV.12.** The prayers and reference to eleven years accompany the pair. The Princeton XIX.18 extract instead ends with the rooms of paradise.
+- **Statistical significance** · Documentary comparison. E 1–10 and 106–117 separate the two openings. The first noun and closing phrase have variant readings.
+- **Previously known?** Browne already listed the names by gate. The comparison corrects the working location. The numbered text has no extraction rule.
+
+### [Does the 361-verse series locate openings in the long Book of Names?](last-gate/README.md)
+
+- **119 names and 85 triplets match their addresses.** Among 176 headings, 77 match both features. Thirteen names match one gate later, all in unit VI.
+- **Statistical significance** · Descriptive controls. All 18 whole-unit shifts give zero matches. Transposition gives six name matches.
+- **Previously known?** The short series is catalogued as a summary. The works are related. Neither derivation from these particular copies nor priority is established.
+
+### [Does the one-place displacement identify a lost section boundary?](last-gate/README.md)
+
+- **A gap within paragraph 2339.** Both numbers skip one across Princeton images 284–285. Bayanic D 7 shows gate VI.2 with the predicted epithet and D 140–141 shows VI.19.
+- **Statistical significance** · Two readers checked separate features. The predicted complete section in PI failed. The Princeton heading has no final gate number.
+- **Previously known?** The witnesses are catalogued. Priority for this join is open.. The available images have a gap. The physical volume has not been examined.
+
+### [Is the projected expansion of nineteen prayers written out in five-word clauses?](last-gate/extracts.md)
+
+- **No written square found.** One other nineteen-clause run, with ten exact pairs in place. The best alternative rotation has two. A five-clause run changes the verb.
+- **Statistical significance** · Fixed screen. No additional exact list with unrestricted first three words.
+- **Previously known?** A passage explicitly counts nineteen. Versions differ in their written counts.
+
+### [Which parts of the Book of Names appear together in the Princeton prayer extract?](last-gate/extracts.md)
+
+- **Six source locations in nine paragraphs.** Two tied gate scores in paragraph six resolve into matches on opposite sides of a proposed join. Its exact boundary remains unclear.
+- **Statistical significance** · Direct parallel passages. The continuation forecast failed in the three targeted paragraphs and both neighbors.
+- **Previously known?** The catalogue already lists excerpts. The mapped sources need not have been assembled by the author.
+
+### [Does a verse named by purpose recover a fixed six-word lead-in and its triplet?](last-gate/extracts.md)
+
+- **Zero of four complete predictions.** Two of four openings have the expected final three words. The verse on beauty appears at I.9 instead of I.4.
+- **Statistical significance** · Related verses. Only two of five target names appeared outside the two main works.
+- **Previously known?** Names and repeated formulas are known. The exclusive identification of the cited book is open.
+
+### [Does a second rare anchor in a distant passage predict the next six words?](last-gate/extracts.md)
+
+- **Three of 34 against four for a shorter prompt.** Two BB and one BH successes. A match in the Tablet of Joseph is equally predictable from the final three prompt words.
+- **Statistical significance** · No overall gain. Three rules for selecting the second anchor without seeing it scored zero. The design selects for jumps.
+- **Previously known?** Shared passages are known. At most one test per record pair. The two anchors do not supply a way to choose the source.

@@ -1,0 +1,10 @@
+# Before opening the Princeton extract
+
+The [older inventory, BB0001, p. 2](https://wilmetteinstitute.org/wp-content/uploads/2018/12/Inventory-of-the-Writings-of-the-Bab.pdf#page=2) and [Princeton’s record for Third Series 24](https://bibdata.princeton.edu/bibliographic/99131595487306421) identify extracts from X.14 and XIX.18 of the Book of Names. The record supplies the opening of the first one. We have the [manifest](https://figgy.princeton.edu/iiif/lookup/ark:/88435/wh246x27n), but have not looked at these leaves. The inventory puts the combined extract on ff. 69r–72v. It is short for both texts.
+
+Check these readings separately, reporting the actual boundaries even on failure. [BB00003 ¶¶5356–5377](https://portlandiator.github.io/PI_browser/?id=BB00003&paragraph=5356&lang=original) has been seen. Treat the exercise as asking how much of the specific transcription can be confirmed physically. No original interpretation follows from successful collation.
+
+1. Require a repeated الابير and the three forms بيارا بايرا بييرا after انه كان for the opening. Compare the known repeated الازل to locate the other extract.
+2. If present, expect nineteen utterances beginning قل تعززت بالله, allowing the variant تغززت exactly at 16, the first pair الواحد البهاء and the last الباهي البهيان. Look for the following reference to nineteen prayers. Check any other count without filling gaps.
+3. Primary targets are بين العالم و العليم تلك التسعه تشهدون and في احدي عشر سنه كل خير تدركون on the same copied extract, in that order. Compare nine years as an alternative. If visible, check the preceding warning about invented rules and the final pair باسم العلم and باسم المقت. Score a phrase missing because an extract ends early as unavailable. Require the ink to support both cognates and the number independently.
+4. Ask a reader without the target phrases for an independent reading of the relevant text. If the handwriting or coverage fails, record what is uncertain. Examine the mark of division or title and the order of what follows. Do not count a different section bearing the same heading or an editorial identification alone as confirmation.

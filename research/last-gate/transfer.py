@@ -115,7 +115,7 @@ if __name__=='__main__':
     p=HERE/'transfer.json'
     if '--create' in sys.argv:
         with p.open('x') as stream:stream.write(json.dumps(d,ensure_ascii=False,separators=(',',':'))+'\n')
-    else:assert d==json.loads(p.read_text())
+    else:assert json.loads(json.dumps(d))==json.loads(p.read_text())
     print(d['screen'],dict(d['totals']))
     for k,v in d['neighbors'].items():
         for i,r in enumerate(v['5'],1):
