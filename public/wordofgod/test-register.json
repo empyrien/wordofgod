@@ -3163,5 +3163,183 @@
         "attribution": "At most one test per record pair. The two anchors do not supply a way to choose the source."
       }
     ]
+  },
+  {
+    "title": "The eleven stages, the prayer of al-ʿAdīla and the reading of two names",
+    "rows": [
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/one-and-he/README/",
+        "test": "Can we identify the unnamed prayer from death to resurrection?",
+        "outcome": "Al-ʿAdīla named with the same eleven ranks",
+        "observation": "Berlin 3655 f. 151v names the prayer with both boundaries and the roots and branches. Folio 117v gives the opening assertion.",
+        "significance": "Textual evidence",
+        "statistic": "Two texts in one volume and a parallel direction in INBA 29.",
+        "prior": "The prayer and texts are known",
+        "attribution": "The identification is strongly supported. Priority is open."
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "fixed-miss",
+        "evidence": "research/one-and-he/stages/",
+        "test": "Is the reference an eleven-word span from death through resurrection?",
+        "outcome": "No exact eleven",
+        "observation": "One passage in the Epistle of Justice has eleven transitions. The named prayer appears before a three-word span.",
+        "significance": "Exact count",
+        "statistic": "Four forward spans in BB, none in BH. Zero inclusive elevens.",
+        "prior": "The number occurs in the instruction",
+        "attribution": "The count changes with the unit.",
+        "scope": "Definite Arabic forms in the same inventory record up to 60 positions apart, excluding the prompt."
+      },
+      {
+        "method": "text-links",
+        "assessment": "fixed-miss",
+        "evidence": "research/one-and-he/stages/",
+        "test": "Does the order of al-ʿAdīla give the remaining eight gate headings?",
+        "outcome": "Zero of eight at the predicted numbers",
+        "observation": "An omitted topic shifts seven consecutive subjects one place earlier. The other two books also follow this order.",
+        "significance": "Related sources",
+        "statistic": "Twelve assertions in the prayer. Ten predicates of truth followed by two assertions in a single verse.",
+        "prior": "The eschatological topics are known",
+        "attribution": "No direct chronology follows from the order.",
+        "scope": "Fixed topics for II.12–19 after the gate on resurrection in the Persian Bayán, Arabic Bayán and Haykal-i-Dín."
+      },
+      {
+        "method": "text-links",
+        "assessment": "no-support",
+        "evidence": "research/one-and-he/stages/",
+        "test": "Do the eleven topics repeat together in other passages?",
+        "outcome": "No full ordered transfer",
+        "observation": "The closest BH window contains eight of twelve distinct terms. At most six align in sequence.",
+        "significance": "Short windows",
+        "statistic": "Eleven BB and fourteen BH windows reached six subjects. The corresponding gates can exceed the length limit.",
+        "prior": "Shared vocabulary is expected",
+        "attribution": "The lexicon permits ordinary nouns and verbs."
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "observed",
+        "evidence": "research/one-and-he/README/",
+        "test": "What accompanies the second occurrence of eleven years and all good?",
+        "outcome": "Death at the beginning and resurrection at the end",
+        "observation": "The second passage is in III.11 in three scans. Two copies place words in the running text that are marginal in Princeton. The exact first preposition missed.",
+        "significance": "Collation",
+        "statistic": "The same phrase screen retrieved both III.11 and XV.12 in the Book of Names.",
+        "prior": "Known work and public manuscript images",
+        "attribution": "Separate hands need not have independent exemplars."
+      },
+      {
+        "method": "calendar",
+        "assessment": "inconclusive",
+        "evidence": "research/one-and-he/README/",
+        "test": "Can the balance followed by reckoning date the passage to the transition from year six to seven?",
+        "outcome": "No independent local date",
+        "observation": "One of 35 broad pairs has year vocabulary. The annual wording in the answer to Azghandí is uncertain in the image.",
+        "significance": "Selected comparison",
+        "statistic": "An existing date for a different extract cannot date III.11.",
+        "prior": "Browne discussed year six",
+        "attribution": "The starting anniversary and counting unit are unsettled."
+      },
+      {
+        "method": "word-pointers",
+        "assessment": "inconclusive",
+        "evidence": "research/one-and-he/stages/",
+        "test": "Does the number eleven address a particular gate of the Book of Names?",
+        "outcome": "Ten available eleventh headings",
+        "observation": "The instruction about the prayer comes under IX.19. The parallel promise comes under III.11. XV.11 is absent from the available headings.",
+        "significance": "Partial coverage",
+        "statistic": "Six of 31 number flags lie outside editorial headings.",
+        "prior": "The number also has an immediate meaning in the text",
+        "attribution": "No demonstrated rule for resolving an address."
+      },
+      {
+        "method": "name-forms",
+        "assessment": "inconclusive",
+        "evidence": "research/one-and-he/names/",
+        "test": "Does another passage explain the nine between وحيد and واحد as an exchange of yāʾ and alif?",
+        "outcome": "Both names and nine, with two bāʾ readings",
+        "observation": "Four overlapping windows in BB00016 paragraph 11. The manuscript spelling is unresolved. Substitution alone fails to give the word.",
+        "significance": "Widened search",
+        "statistic": "Seventeen target pairs in BB and six in BH. No explicit independent yāʾ prescription identified.",
+        "prior": "The numerical pair is already published",
+        "attribution": "Do not emend the source on numerical grounds."
+      },
+      {
+        "method": "letter-sums",
+        "assessment": "observed",
+        "evidence": "research/one-and-he/names/",
+        "test": "Do hāʾ outside and wāw inside occur together with eleven elsewhere?",
+        "outcome": "Two matching paragraphs",
+        "observation": "Images confirm the prayer reference and the Persian statement about 28 letters and eleven degrees.",
+        "significance": "Overlapping windows",
+        "statistic": "Four BB hits among 107 pairs. None of 15 BH pairs or alternate letters passed.",
+        "prior": "The values of the letters are known",
+        "attribution": "Spelling can conceal further examples."
+      },
+      {
+        "method": "other-encodings",
+        "assessment": "inconclusive",
+        "evidence": "research/one-and-he/names/",
+        "test": "Do written numeral shapes identify the four signs counted as eight?",
+        "outcome": "Only the initial commentary met the doubling test",
+        "observation": "The image supports the sum. The extra pronoun and second word boundary lack confirmation.",
+        "significance": "No new explicit identification",
+        "statistic": "Eighteen BB and five BH paragraphs passed the broader writing query.",
+        "prior": "The author explains the calculation",
+        "attribution": "The candidate expression remains an interpretation."
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "fixed-miss",
+        "evidence": "research/one-and-he/recitations/",
+        "test": "Are the eleven days followed by ordered words for days five, six and nine?",
+        "outcome": "No consecutive days two through eleven",
+        "observation": "The printed page confirms the division between six and five, with hāʾ and bāʾ.",
+        "significance": "Direct reading",
+        "statistic": "No numbered series for the three target positions.",
+        "prior": "The published prayer contains the division",
+        "attribution": "Machine extraction introduced apparent variants.",
+        "scope": "BH01228 paragraphs 6–11 following the first day, with explicit ordinals required."
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/one-and-he/recitations/",
+        "test": "Which of the two six-part prayers appears in Bahá’u’lláh’s Prayer for the Dead?",
+        "outcome": "All six from the Persian Bayán",
+        "observation": "The final three differ from those of the Arabic Bayán. The newborn formulas differ at positions three and four.",
+        "significance": "Known comparison",
+        "statistic": "One complete BH match for the six and none for either five.",
+        "prior": "Note 11 to the Kitáb-i-Aqdas and MacEoin",
+        "attribution": "The two Bayáns failed the prediction of identical lists."
+      },
+      {
+        "method": "text-links",
+        "assessment": "fixed-miss",
+        "evidence": "research/one-and-he/recitations/",
+        "test": "Can six shared endings in BB00411 recover the remaining seven in the Súriy-i-ʿIbád?",
+        "outcome": "Zero of seven",
+        "observation": "The common opening departs from both forms in the Bayáns. The restored intervening three words also miss.",
+        "significance": "Derived test",
+        "statistic": "No correct continuation under either spacing rule.",
+        "prior": "Devotional formulas recur frequently",
+        "attribution": "No reliable extension from the shared sequence.",
+        "scope": "BB00411 paragraph 2 after token 36, four-token steps and ordered gaps up to fifteen."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "fixed-miss",
+        "evidence": "research/one-and-he/reproduce/",
+        "test": "Is the absence of gate V.3 a jump in both sets of folio numbers?",
+        "outcome": "Five page faces without body text",
+        "observation": "Consecutive numbering on eight images. A and F do not reach the required gate.",
+        "significance": "Direct image check",
+        "statistic": "No skipped numbers or intervening gate with the expected name.",
+        "prior": "The digital inventory already notes the blank pages",
+        "attribution": "The cause remains unknown.",
+        "scope": "Princeton 30 images 221–228 with both pencil and ink sequences."
+      }
+    ]
   }
 ]

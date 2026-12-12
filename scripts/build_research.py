@@ -20,6 +20,11 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "one-and-he/README.md": "Identify the prayer of eleven stages in the Book of Names and compare three copies of the second promise.",
+    "one-and-he/stages.md": "Which chapters follow the sequence of al-ʿAdīla and where does the order change?",
+    "one-and-he/names.md": "Two names and a difference of nine in the Báb’s summary and the problem of two written letters.",
+    "one-and-he/recitations.md": "Compare the two prayers of five and six, the readings in each Bayán and Bahá’u’lláh’s Arabic recitations.",
+    "one-and-he/reproduce.md": "Verify the searches and inspect the five page faces between two gates in Princeton 30.",
     "last-gate/README.md": "How an index of 361 names points to a missing heading between two Princeton images.",
     "last-gate/nine.md": "Follow the reference to nine to a numbered manuscript of the Book of Names.",
     "last-gate/extracts.md": "Compare the nineteen prayers, a verse on beauty and distant extracts in Arabic and Persian records.",
@@ -91,6 +96,16 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+one-and-he/README.md one-and-he/adila.md one-and-he/balance.md
+one-and-he/before.md one-and-he/between.json one-and-he/between.py
+one-and-he/blank.md one-and-he/candidates.md one-and-he/eleventh.md
+one-and-he/gates.json one-and-he/gates.py one-and-he/images.csv
+one-and-he/names.md one-and-he/orders.json one-and-he/orders.py
+one-and-he/other-orders.md one-and-he/prayers.json one-and-he/prayers.md
+one-and-he/prayers.py one-and-he/readings.md one-and-he/recitations.md
+one-and-he/reproduce.md one-and-he/second-promise.md one-and-he/second-unit.md
+one-and-he/shapes.json one-and-he/shapes.md one-and-he/shapes.py
+one-and-he/stages.md
 last-gate/README.md last-gate/extracts.md last-gate/fifteen.md
 last-gate/joins.json last-gate/joins.md last-gate/joins.py
 last-gate/key.json last-gate/key.md last-gate/key.py
@@ -289,6 +304,12 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "one-and-he/images.csv": ("Source images and document fingerprints", "one-and-he/README.md"),
+    "one-and-he/between.json": ("Counts and addresses for ten pairs", "one-and-he/names.md"),
+    "one-and-he/shapes.json": ("Letter forms, numeral vocabulary and endpoint spans", "one-and-he/names.md"),
+    "one-and-he/prayers.json": ("Ordered endings and broader mentions of death and resurrection", "one-and-he/recitations.md"),
+    "one-and-he/orders.json": ("Three orders and the positions of clusters and sources", "one-and-he/stages.md"),
+    "one-and-he/gates.json": ("The contexts of eleven and the balance with reckoning", "one-and-he/stages.md"),
     "last-gate/witnesses.csv": ("Manuscript images and checksums", "last-gate/README.md"),
     "last-gate/key.json": ("The 361 verses and all 176 heading comparisons", "last-gate/README.md"),
     "last-gate/sources.json": ("Positions of nineteen pairs and the sources of nine paragraphs", "last-gate/extracts.md"),

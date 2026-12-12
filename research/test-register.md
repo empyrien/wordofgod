@@ -1469,3 +1469,89 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **Three of 34 against four for a shorter prompt.** Two BB and one BH successes. A match in the Tablet of Joseph is equally predictable from the final three prompt words.
 - **Statistical significance** · No overall gain. Three rules for selecting the second anchor without seeing it scored zero. The design selects for jumps.
 - **Previously known?** Shared passages are known. At most one test per record pair. The two anchors do not supply a way to choose the source.
+
+## The eleven stages, the prayer of al-ʿAdīla and the reading of two names
+
+### [Can we identify the unnamed prayer from death to resurrection?](one-and-he/README.md)
+
+- **Al-ʿAdīla named with the same eleven ranks.** Berlin 3655 f. 151v names the prayer with both boundaries and the roots and branches. Folio 117v gives the opening assertion.
+- **Statistical significance** · Textual evidence. Two texts in one volume and a parallel direction in INBA 29.
+- **Previously known?** The prayer and texts are known. The identification is strongly supported. Priority is open.
+
+### [Is the reference an eleven-word span from death through resurrection?](one-and-he/stages.md)
+
+- **No exact eleven.** One passage in the Epistle of Justice has eleven transitions. The named prayer appears before a three-word span.
+- **Statistical significance** · Exact count. Four forward spans in BB, none in BH. Zero inclusive elevens.
+- **Previously known?** The number occurs in the instruction. The count changes with the unit.
+
+### [Does the order of al-ʿAdīla give the remaining eight gate headings?](one-and-he/stages.md)
+
+- **Zero of eight at the predicted numbers.** An omitted topic shifts seven consecutive subjects one place earlier. The other two books also follow this order.
+- **Statistical significance** · Related sources. Twelve assertions in the prayer. Ten predicates of truth followed by two assertions in a single verse.
+- **Previously known?** The eschatological topics are known. No direct chronology follows from the order.
+
+### [Do the eleven topics repeat together in other passages?](one-and-he/stages.md)
+
+- **No full ordered transfer.** The closest BH window contains eight of twelve distinct terms. At most six align in sequence.
+- **Statistical significance** · Short windows. Eleven BB and fourteen BH windows reached six subjects. The corresponding gates can exceed the length limit.
+- **Previously known?** Shared vocabulary is expected. The lexicon permits ordinary nouns and verbs.
+
+### [What accompanies the second occurrence of eleven years and all good?](one-and-he/README.md)
+
+- **Death at the beginning and resurrection at the end.** The second passage is in III.11 in three scans. Two copies place words in the running text that are marginal in Princeton. The exact first preposition missed.
+- **Statistical significance** · Collation. The same phrase screen retrieved both III.11 and XV.12 in the Book of Names.
+- **Previously known?** Known work and public manuscript images. Separate hands need not have independent exemplars.
+
+### [Can the balance followed by reckoning date the passage to the transition from year six to seven?](one-and-he/README.md)
+
+- **No independent local date.** One of 35 broad pairs has year vocabulary. The annual wording in the answer to Azghandí is uncertain in the image.
+- **Statistical significance** · Selected comparison. An existing date for a different extract cannot date III.11.
+- **Previously known?** Browne discussed year six. The starting anniversary and counting unit are unsettled.
+
+### [Does the number eleven address a particular gate of the Book of Names?](one-and-he/stages.md)
+
+- **Ten available eleventh headings.** The instruction about the prayer comes under IX.19. The parallel promise comes under III.11. XV.11 is absent from the available headings.
+- **Statistical significance** · Partial coverage. Six of 31 number flags lie outside editorial headings.
+- **Previously known?** The number also has an immediate meaning in the text. No demonstrated rule for resolving an address.
+
+### [Does another passage explain the nine between وحيد and واحد as an exchange of yāʾ and alif?](one-and-he/names.md)
+
+- **Both names and nine, with two bāʾ readings.** Four overlapping windows in BB00016 paragraph 11. The manuscript spelling is unresolved. Substitution alone fails to give the word.
+- **Statistical significance** · Widened search. Seventeen target pairs in BB and six in BH. No explicit independent yāʾ prescription identified.
+- **Previously known?** The numerical pair is already published. Do not emend the source on numerical grounds.
+
+### [Do hāʾ outside and wāw inside occur together with eleven elsewhere?](one-and-he/names.md)
+
+- **Two matching paragraphs.** Images confirm the prayer reference and the Persian statement about 28 letters and eleven degrees.
+- **Statistical significance** · Overlapping windows. Four BB hits among 107 pairs. None of 15 BH pairs or alternate letters passed.
+- **Previously known?** The values of the letters are known. Spelling can conceal further examples.
+
+### [Do written numeral shapes identify the four signs counted as eight?](one-and-he/names.md)
+
+- **Only the initial commentary met the doubling test.** The image supports the sum. The extra pronoun and second word boundary lack confirmation.
+- **Statistical significance** · No new explicit identification. Eighteen BB and five BH paragraphs passed the broader writing query.
+- **Previously known?** The author explains the calculation. The candidate expression remains an interpretation.
+
+### [Are the eleven days followed by ordered words for days five, six and nine?](one-and-he/recitations.md)
+
+- **No consecutive days two through eleven.** The printed page confirms the division between six and five, with hāʾ and bāʾ.
+- **Statistical significance** · Direct reading. No numbered series for the three target positions.
+- **Previously known?** The published prayer contains the division. Machine extraction introduced apparent variants.
+
+### [Which of the two six-part prayers appears in Bahá’u’lláh’s Prayer for the Dead?](one-and-he/recitations.md)
+
+- **All six from the Persian Bayán.** The final three differ from those of the Arabic Bayán. The newborn formulas differ at positions three and four.
+- **Statistical significance** · Known comparison. One complete BH match for the six and none for either five.
+- **Previously known?** Note 11 to the Kitáb-i-Aqdas and MacEoin. The two Bayáns failed the prediction of identical lists.
+
+### [Can six shared endings in BB00411 recover the remaining seven in the Súriy-i-ʿIbád?](one-and-he/recitations.md)
+
+- **Zero of seven.** The common opening departs from both forms in the Bayáns. The restored intervening three words also miss.
+- **Statistical significance** · Derived test. No correct continuation under either spacing rule.
+- **Previously known?** Devotional formulas recur frequently. No reliable extension from the shared sequence.
+
+### [Is the absence of gate V.3 a jump in both sets of folio numbers?](one-and-he/reproduce.md)
+
+- **Five page faces without body text.** Consecutive numbering on eight images. A and F do not reach the required gate.
+- **Statistical significance** · Direct image check. No skipped numbers or intervening gate with the expected name.
+- **Previously known?** The digital inventory already notes the blank pages. The cause remains unknown.

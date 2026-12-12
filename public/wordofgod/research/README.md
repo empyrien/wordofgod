@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+[The eleven stages](one-and-he/README.md) · [The order of the gates](one-and-he/stages.md) · [Two disputed letter names](one-and-he/names.md) · [Five and six invocations](one-and-he/recitations.md)
+
 [The break in unit VI](last-gate/README.md) · [Finding the nine at XV.12](last-gate/nine.md) · [Which verse should be read?](last-gate/extracts.md)
 
 [The nine between two names](two-counts/nine.md) · [Two counts of the Point](two-counts/README.md) · [The ninth-year promise](two-counts/readings.md) · [Restoring the points of a word](letter-points/README.md) · [The Princeton grid](letter-points/witnesses.md)
