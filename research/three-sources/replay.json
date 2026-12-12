@@ -1,0 +1,3679 @@
+{
+  "cases": {
+    "001": {
+      "cue": "ارس",
+      "fits": false,
+      "language": "ar",
+      "name": "السبحان",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          37,
+          62,
+          70
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          37,
+          62,
+          70
+        ],
+        "words": true
+      }
+    },
+    "002": {
+      "cue": "عغم",
+      "fits": false,
+      "language": "ar",
+      "name": "المقبل",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          27,
+          33,
+          85
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          27,
+          33,
+          84
+        ],
+        "words": false
+      }
+    },
+    "003": {
+      "cue": "ذجط",
+      "fits": false,
+      "language": "ar",
+      "name": "الذاكر",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          11,
+          26,
+          43
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          11,
+          26,
+          43
+        ],
+        "words": true
+      }
+    },
+    "004": {
+      "cue": null,
+      "fits": false,
+      "language": "ar",
+      "name": "الملقن",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          2,
+          22,
+          77
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          2,
+          22,
+          77
+        ],
+        "words": true
+      }
+    },
+    "005": {
+      "cue": "عحب",
+      "fits": false,
+      "language": "ar",
+      "name": "المزين",
+      "sourced": {
+        "clean_hit": false,
+        "path": [
+          7,
+          47,
+          82
+        ],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          50,
+          64,
+          82
+        ],
+        "words": false
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          50,
+          64,
+          82
+        ],
+        "words": false
+      }
+    },
+    "006": {
+      "cue": "اعم",
+      "fits": false,
+      "language": "ar",
+      "name": "المجرد",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          2,
+          31,
+          56
+        ],
+        "words": false
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          2,
+          31,
+          59
+        ],
+        "words": false
+      }
+    },
+    "007": {
+      "cue": "جعا",
+      "fits": false,
+      "language": "ar",
+      "name": "المثني",
+      "sourced": {
+        "clean_hit": true,
+        "path": [
+          22,
+          24,
+          46
+        ],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          40,
+          42,
+          94
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          40,
+          42,
+          94
+        ],
+        "words": true
+      }
+    },
+    "008": {
+      "cue": "اعم",
+      "fits": false,
+      "language": "ar",
+      "name": "المجرد",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          36,
+          64,
+          90
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          36,
+          64,
+          90
+        ],
+        "words": true
+      }
+    },
+    "009": {
+      "cue": "بهف",
+      "fits": false,
+      "language": "ar",
+      "name": "المنزل",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          1,
+          7,
+          51
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          1,
+          7,
+          51
+        ],
+        "words": true
+      }
+    },
+    "010": {
+      "cue": "مبع",
+      "fits": false,
+      "language": "ar",
+      "name": "الرابع",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          6,
+          13,
+          86
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          6,
+          13,
+          86
+        ],
+        "words": true
+      }
+    },
+    "011": {
+      "cue": "حعج",
+      "fits": false,
+      "language": "ar",
+      "name": "البصير",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": true,
+        "path": [
+          5,
+          57,
+          66
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          25,
+          57,
+          66
+        ],
+        "words": false
+      }
+    },
+    "012": {
+      "cue": "شرت",
+      "fits": false,
+      "language": "ar",
+      "name": "الشفيع",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          20,
+          46,
+          68
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          20,
+          46,
+          68
+        ],
+        "words": true
+      }
+    },
+    "013": {
+      "cue": null,
+      "fits": false,
+      "language": "ar",
+      "name": "المفرج",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          3,
+          49,
+          69
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          3,
+          49,
+          69
+        ],
+        "words": true
+      }
+    },
+    "014": {
+      "cue": null,
+      "fits": false,
+      "language": "ar",
+      "name": "الفارق",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          37,
+          41,
+          94
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          37,
+          41,
+          94
+        ],
+        "words": true
+      }
+    },
+    "015": {
+      "cue": "لحط",
+      "fits": false,
+      "language": "ar",
+      "name": "الكفيل",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          35,
+          39,
+          59
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          35,
+          39,
+          59
+        ],
+        "words": true
+      }
+    },
+    "016": {
+      "cue": "ذجط",
+      "fits": false,
+      "language": "ar",
+      "name": "الذاكر",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          37,
+          44,
+          49
+        ],
+        "words": false
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          37,
+          44,
+          49
+        ],
+        "words": false
+      }
+    },
+    "017": {
+      "cue": null,
+      "fits": false,
+      "language": "ar",
+      "name": "المعلن",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": true,
+        "path": [
+          11,
+          88,
+          90
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          11,
+          88,
+          90
+        ],
+        "words": true
+      }
+    },
+    "018": {
+      "cue": "فكش",
+      "fits": false,
+      "language": "ar",
+      "name": "الفاخر",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          2,
+          67,
+          78
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          2,
+          67,
+          78
+        ],
+        "words": true
+      }
+    },
+    "019": {
+      "cue": null,
+      "fits": false,
+      "language": "ar",
+      "name": "المعلن",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          22,
+          28,
+          59
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          16,
+          21,
+          52
+        ],
+        "words": false
+      }
+    },
+    "020": {
+      "cue": "ذبش",
+      "fits": false,
+      "language": "ar",
+      "name": "القهار",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          40,
+          42,
+          47
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          40,
+          42,
+          47
+        ],
+        "words": true
+      }
+    },
+    "021": {
+      "cue": null,
+      "fits": false,
+      "language": "ar",
+      "name": "الصريخ",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          20,
+          33,
+          55
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          20,
+          33,
+          55
+        ],
+        "words": true
+      }
+    },
+    "022": {
+      "cue": "بشك",
+      "fits": false,
+      "language": "ar",
+      "name": "المكون",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": true,
+        "path": [
+          21,
+          67,
+          93
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          21,
+          67,
+          93
+        ],
+        "words": true
+      }
+    },
+    "023": {
+      "cue": "ارن",
+      "fits": false,
+      "language": "ar",
+      "name": "النافع",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          44,
+          59,
+          78
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          44,
+          59,
+          78
+        ],
+        "words": true
+      }
+    },
+    "024": {
+      "cue": null,
+      "fits": false,
+      "language": "ar",
+      "name": "المرئف",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": true,
+        "path": [
+          13,
+          38,
+          55
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          13,
+          38,
+          55
+        ],
+        "words": true
+      }
+    },
+    "025": {
+      "cue": "ارن",
+      "fits": false,
+      "language": "ar",
+      "name": "النافع",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          15,
+          19,
+          59
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          15,
+          19,
+          59
+        ],
+        "words": true
+      }
+    },
+    "026": {
+      "cue": null,
+      "fits": false,
+      "language": "ar",
+      "name": "المعلن",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          25,
+          34,
+          38
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          25,
+          34,
+          38
+        ],
+        "words": true
+      }
+    },
+    "027": {
+      "cue": null,
+      "fits": false,
+      "language": "ar",
+      "name": "المعلن",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          25,
+          42,
+          65
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          25,
+          42,
+          65
+        ],
+        "words": true
+      }
+    },
+    "028": {
+      "cue": "بمف",
+      "fits": false,
+      "language": "ar",
+      "name": "المعين",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          5,
+          21,
+          78
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          5,
+          21,
+          78
+        ],
+        "words": true
+      }
+    },
+    "029": {
+      "cue": "ابد",
+      "fits": false,
+      "language": "ar",
+      "name": "الحليم",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          0,
+          60,
+          62
+        ],
+        "words": false
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          0,
+          60,
+          62
+        ],
+        "words": false
+      }
+    },
+    "030": {
+      "cue": "بهف",
+      "fits": true,
+      "language": "ar",
+      "name": "المنزل",
+      "sourced": {
+        "clean_hit": false,
+        "path": [
+          3,
+          50,
+          60
+        ],
+        "words": true
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          3,
+          50,
+          60
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          3,
+          50,
+          60
+        ],
+        "words": true
+      }
+    },
+    "031": {
+      "cue": "دحم",
+      "fits": false,
+      "language": "ar",
+      "name": "الناصر",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          0,
+          3,
+          18
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          0,
+          3,
+          18
+        ],
+        "words": true
+      }
+    },
+    "032": {
+      "cue": "الب",
+      "fits": false,
+      "language": "ar",
+      "name": "الشديد",
+      "sourced": {
+        "clean_hit": true,
+        "path": [
+          12,
+          44,
+          68
+        ],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          29,
+          58,
+          65
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          29,
+          58,
+          65
+        ],
+        "words": true
+      }
+    },
+    "033": {
+      "cue": "جكر",
+      "fits": true,
+      "language": "ar",
+      "name": "الرفيع",
+      "sourced": {
+        "clean_hit": false,
+        "path": [
+          26,
+          30,
+          73
+        ],
+        "words": true
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          26,
+          30,
+          73
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          38,
+          43,
+          73
+        ],
+        "words": false
+      }
+    },
+    "034": {
+      "cue": "اسع",
+      "fits": false,
+      "language": "ar",
+      "name": "المبين",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          21,
+          30,
+          51
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          21,
+          30,
+          51
+        ],
+        "words": true
+      }
+    },
+    "035": {
+      "cue": "حعج",
+      "fits": false,
+      "language": "ar",
+      "name": "البصير",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          6,
+          11,
+          37
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          6,
+          11,
+          37
+        ],
+        "words": true
+      }
+    },
+    "036": {
+      "cue": "فذم",
+      "fits": false,
+      "language": "ar",
+      "name": "المغفور",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          18,
+          47,
+          83
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          18,
+          47,
+          83
+        ],
+        "words": true
+      }
+    },
+    "037": {
+      "cue": "الب",
+      "fits": true,
+      "language": "ar",
+      "name": "الشديد",
+      "sourced": {
+        "clean_hit": false,
+        "path": [
+          27,
+          85,
+          91
+        ],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          27,
+          85,
+          91
+        ],
+        "words": false
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          26,
+          36,
+          67
+        ],
+        "words": false
+      }
+    },
+    "038": {
+      "cue": "ذجط",
+      "fits": false,
+      "language": "ar",
+      "name": "الذاكر",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": true,
+        "path": [
+          12,
+          79,
+          90
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          12,
+          79,
+          90
+        ],
+        "words": true
+      }
+    },
+    "039": {
+      "cue": "بمذ",
+      "fits": false,
+      "language": "ar",
+      "name": "الرضي",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          45,
+          51,
+          83
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          10,
+          45,
+          51
+        ],
+        "words": false
+      }
+    },
+    "040": {
+      "cue": "ذبش",
+      "fits": false,
+      "language": "ar",
+      "name": "القهار",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          12,
+          44,
+          90
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          12,
+          44,
+          90
+        ],
+        "words": true
+      }
+    },
+    "041": {
+      "cue": null,
+      "fits": false,
+      "language": "ar",
+      "name": "المرئف",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          0,
+          31,
+          43
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          19,
+          39,
+          86
+        ],
+        "words": false
+      }
+    },
+    "042": {
+      "cue": "فذم",
+      "fits": false,
+      "language": "ar",
+      "name": "المغفور",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          38,
+          53,
+          65
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          38,
+          53,
+          65
+        ],
+        "words": true
+      }
+    },
+    "043": {
+      "cue": "جكر",
+      "fits": false,
+      "language": "ar",
+      "name": "الرفيع",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          13,
+          30,
+          85
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          13,
+          30,
+          85
+        ],
+        "words": true
+      }
+    },
+    "044": {
+      "cue": "ذجط",
+      "fits": false,
+      "language": "ar",
+      "name": "الذاكر",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          37,
+          40,
+          89
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          37,
+          40,
+          89
+        ],
+        "words": true
+      }
+    },
+    "045": {
+      "cue": "ميع",
+      "fits": false,
+      "language": "ar",
+      "name": "الخير",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          29,
+          66,
+          72
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          29,
+          66,
+          72
+        ],
+        "words": true
+      }
+    },
+    "046": {
+      "cue": "ذقع",
+      "fits": false,
+      "language": "ar",
+      "name": "البطاش",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          36,
+          41,
+          77
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          36,
+          41,
+          77
+        ],
+        "words": true
+      }
+    },
+    "047": {
+      "cue": "عصي",
+      "fits": false,
+      "language": "ar",
+      "name": "الدليل",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          16,
+          35,
+          70
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          16,
+          35,
+          70
+        ],
+        "words": true
+      }
+    },
+    "048": {
+      "cue": null,
+      "fits": false,
+      "language": "ar",
+      "name": "المفرج",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          20,
+          33,
+          35
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          40,
+          80,
+          90
+        ],
+        "words": false
+      }
+    },
+    "049": {
+      "cue": "ارف",
+      "fits": false,
+      "language": "ar",
+      "name": "الظهر",
+      "sourced": {
+        "clean_hit": true,
+        "path": [
+          28,
+          38,
+          94
+        ],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          21,
+          64,
+          82
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          21,
+          64,
+          82
+        ],
+        "words": true
+      }
+    },
+    "050": {
+      "cue": null,
+      "fits": false,
+      "language": "ar",
+      "name": "الرقيب",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          3,
+          8,
+          73
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          3,
+          8,
+          73
+        ],
+        "words": true
+      }
+    },
+    "051": {
+      "cue": "بحع",
+      "fits": false,
+      "language": "ar",
+      "name": "السميع",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          18,
+          35,
+          41
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          18,
+          35,
+          41
+        ],
+        "words": true
+      }
+    },
+    "052": {
+      "cue": "لعم",
+      "fits": false,
+      "language": "ar",
+      "name": "الدافع",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          3,
+          72,
+          81
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          3,
+          72,
+          81
+        ],
+        "words": true
+      }
+    },
+    "053": {
+      "cue": "مبع",
+      "fits": false,
+      "language": "ar",
+      "name": "الثاني",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": true,
+        "path": [
+          6,
+          35,
+          59
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          6,
+          35,
+          59
+        ],
+        "words": true
+      }
+    },
+    "054": {
+      "cue": "فذم",
+      "fits": false,
+      "language": "ar",
+      "name": "المغفور",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          8,
+          21,
+          50
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          8,
+          21,
+          50
+        ],
+        "words": true
+      }
+    },
+    "055": {
+      "cue": "اتف",
+      "fits": false,
+      "language": "ar",
+      "name": "الكريم",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": true,
+        "path": [
+          10,
+          15,
+          25
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          33,
+          45,
+          91
+        ],
+        "words": false
+      }
+    },
+    "056": {
+      "cue": null,
+      "fits": false,
+      "language": "ar",
+      "name": "الرقيب",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          32,
+          39,
+          46
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          32,
+          39,
+          46
+        ],
+        "words": true
+      }
+    },
+    "057": {
+      "cue": null,
+      "fits": false,
+      "language": "ar",
+      "name": "الفارق",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          29,
+          64,
+          77
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          29,
+          64,
+          77
+        ],
+        "words": true
+      }
+    },
+    "058": {
+      "cue": "لعم",
+      "fits": false,
+      "language": "ar",
+      "name": "الدافع",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          0,
+          5,
+          59
+        ],
+        "words": false
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          0,
+          5,
+          59
+        ],
+        "words": false
+      }
+    },
+    "059": {
+      "cue": null,
+      "fits": false,
+      "language": "ar",
+      "name": "المنفس",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          1,
+          44,
+          69
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          1,
+          44,
+          69
+        ],
+        "words": true
+      }
+    },
+    "060": {
+      "cue": "ارن",
+      "fits": false,
+      "language": "ar",
+      "name": "النافع",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          1,
+          31,
+          88
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          1,
+          31,
+          88
+        ],
+        "words": true
+      }
+    },
+    "061": {
+      "cue": null,
+      "fits": false,
+      "language": "fa",
+      "name": "المفرج",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          9,
+          14,
+          64
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          9,
+          14,
+          64
+        ],
+        "words": true
+      }
+    },
+    "062": {
+      "cue": "بمف",
+      "fits": false,
+      "language": "fa",
+      "name": "المعين",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          3,
+          47,
+          65
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          3,
+          47,
+          65
+        ],
+        "words": true
+      }
+    },
+    "063": {
+      "cue": "ميع",
+      "fits": false,
+      "language": "fa",
+      "name": "الخير",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          30,
+          38,
+          45
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          30,
+          38,
+          45
+        ],
+        "words": true
+      }
+    },
+    "064": {
+      "cue": null,
+      "fits": false,
+      "language": "fa",
+      "name": "المسرر",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          1,
+          9,
+          15
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          1,
+          9,
+          15
+        ],
+        "words": true
+      }
+    },
+    "065": {
+      "cue": "دحم",
+      "fits": false,
+      "language": "fa",
+      "name": "الناصر",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": true,
+        "path": [
+          23,
+          58,
+          92
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          23,
+          58,
+          92
+        ],
+        "words": true
+      }
+    },
+    "066": {
+      "cue": null,
+      "fits": false,
+      "language": "fa",
+      "name": "المعلن",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          12,
+          19,
+          62
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          12,
+          19,
+          62
+        ],
+        "words": true
+      }
+    },
+    "067": {
+      "cue": null,
+      "fits": false,
+      "language": "fa",
+      "name": "المرئف",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          51,
+          66,
+          74
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          51,
+          66,
+          74
+        ],
+        "words": true
+      }
+    },
+    "068": {
+      "cue": null,
+      "fits": false,
+      "language": "fa",
+      "name": "المهون",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          64,
+          85,
+          88
+        ],
+        "words": false
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          64,
+          85,
+          88
+        ],
+        "words": false
+      }
+    },
+    "069": {
+      "cue": "تقخ",
+      "fits": false,
+      "language": "fa",
+      "name": "المطرز",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          22,
+          62,
+          64
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          22,
+          62,
+          64
+        ],
+        "words": true
+      }
+    },
+    "070": {
+      "cue": null,
+      "fits": false,
+      "language": "fa",
+      "name": "المعطف",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          5,
+          54,
+          93
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          5,
+          54,
+          93
+        ],
+        "words": true
+      }
+    },
+    "071": {
+      "cue": "بحع",
+      "fits": false,
+      "language": "fa",
+      "name": "السميع",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          9,
+          16,
+          89
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          9,
+          16,
+          89
+        ],
+        "words": true
+      }
+    },
+    "072": {
+      "cue": null,
+      "fits": false,
+      "language": "fa",
+      "name": "المنفس",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          1,
+          73,
+          86
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          1,
+          73,
+          86
+        ],
+        "words": true
+      }
+    },
+    "073": {
+      "cue": null,
+      "fits": false,
+      "language": "fa",
+      "name": "الصاحب",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          17,
+          21,
+          32
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          17,
+          21,
+          32
+        ],
+        "words": true
+      }
+    },
+    "074": {
+      "cue": null,
+      "fits": false,
+      "language": "fa",
+      "name": "المحسد",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          23,
+          44,
+          52
+        ],
+        "words": false
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          26,
+          44,
+          82
+        ],
+        "words": false
+      }
+    },
+    "075": {
+      "cue": "جكر",
+      "fits": false,
+      "language": "fa",
+      "name": "الرفيع",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          20,
+          31,
+          91
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          20,
+          31,
+          91
+        ],
+        "words": true
+      }
+    },
+    "076": {
+      "cue": "ارن",
+      "fits": false,
+      "language": "fa",
+      "name": "النافع",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          31,
+          37,
+          87
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          31,
+          37,
+          87
+        ],
+        "words": true
+      }
+    },
+    "077": {
+      "cue": "اسع",
+      "fits": false,
+      "language": "fa",
+      "name": "المبين",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          25,
+          49,
+          59
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          13,
+          43,
+          84
+        ],
+        "words": false
+      }
+    },
+    "078": {
+      "cue": "مبع",
+      "fits": true,
+      "language": "fa",
+      "name": "الثاني",
+      "sourced": {
+        "clean_hit": false,
+        "path": [
+          60,
+          71,
+          86
+        ],
+        "words": true
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          60,
+          71,
+          86
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          60,
+          71,
+          86
+        ],
+        "words": true
+      }
+    },
+    "079": {
+      "cue": "فاو",
+      "fits": false,
+      "language": "fa",
+      "name": "المغني",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          17,
+          89,
+          94
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          7,
+          38,
+          81
+        ],
+        "words": false
+      }
+    },
+    "080": {
+      "cue": null,
+      "fits": false,
+      "language": "fa",
+      "name": "السريع",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          7,
+          43,
+          65
+        ],
+        "words": false
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          7,
+          43,
+          65
+        ],
+        "words": false
+      }
+    },
+    "081": {
+      "cue": "فكش",
+      "fits": false,
+      "language": "fa",
+      "name": "الفاخر",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          9,
+          27,
+          72
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          9,
+          27,
+          72
+        ],
+        "words": true
+      }
+    },
+    "082": {
+      "cue": "جعا",
+      "fits": false,
+      "language": "fa",
+      "name": "المثني",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          3,
+          31,
+          41
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          3,
+          31,
+          41
+        ],
+        "words": true
+      }
+    },
+    "083": {
+      "cue": "جعا",
+      "fits": false,
+      "language": "fa",
+      "name": "المثني",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          0,
+          9,
+          68
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          0,
+          9,
+          68
+        ],
+        "words": true
+      }
+    },
+    "084": {
+      "cue": null,
+      "fits": false,
+      "language": "fa",
+      "name": "المقسم",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          3,
+          8,
+          89
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          3,
+          8,
+          89
+        ],
+        "words": true
+      }
+    },
+    "085": {
+      "cue": null,
+      "fits": false,
+      "language": "fa",
+      "name": "الملقن",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": true,
+        "path": [
+          1,
+          13,
+          19
+        ],
+        "words": false
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          1,
+          13,
+          19
+        ],
+        "words": false
+      }
+    },
+    "086": {
+      "cue": "حلذ",
+      "fits": false,
+      "language": "fa",
+      "name": "الرحيم",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          4,
+          25,
+          46
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          4,
+          25,
+          46
+        ],
+        "words": true
+      }
+    },
+    "087": {
+      "cue": "حلذ",
+      "fits": false,
+      "language": "fa",
+      "name": "الرحيم",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          15,
+          25,
+          67
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          15,
+          25,
+          67
+        ],
+        "words": true
+      }
+    },
+    "088": {
+      "cue": "حعج",
+      "fits": false,
+      "language": "fa",
+      "name": "البصير",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          44,
+          52,
+          71
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          44,
+          52,
+          71
+        ],
+        "words": true
+      }
+    },
+    "089": {
+      "cue": "جكر",
+      "fits": false,
+      "language": "fa",
+      "name": "الرفيع",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": true,
+        "path": [
+          30,
+          44,
+          60
+        ],
+        "words": false
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          30,
+          44,
+          60
+        ],
+        "words": false
+      }
+    },
+    "090": {
+      "cue": "فذم",
+      "fits": false,
+      "language": "fa",
+      "name": "المغفور",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          4,
+          53,
+          78
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          4,
+          53,
+          78
+        ],
+        "words": true
+      }
+    },
+    "091": {
+      "cue": null,
+      "fits": false,
+      "language": "fa",
+      "name": "المسرر",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": true,
+        "path": [
+          17,
+          63,
+          85
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          17,
+          63,
+          85
+        ],
+        "words": true
+      }
+    },
+    "092": {
+      "cue": "عحب",
+      "fits": true,
+      "language": "fa",
+      "name": "المزين",
+      "sourced": {
+        "clean_hit": false,
+        "path": [
+          35,
+          64,
+          69
+        ],
+        "words": true
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          35,
+          64,
+          69
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          35,
+          64,
+          69
+        ],
+        "words": true
+      }
+    },
+    "093": {
+      "cue": "ذبش",
+      "fits": false,
+      "language": "fa",
+      "name": "القهار",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          4,
+          70,
+          83
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          4,
+          70,
+          83
+        ],
+        "words": true
+      }
+    },
+    "094": {
+      "cue": null,
+      "fits": false,
+      "language": "fa",
+      "name": "السريع",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          35,
+          54,
+          73
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          35,
+          54,
+          73
+        ],
+        "words": true
+      }
+    },
+    "095": {
+      "cue": "الب",
+      "fits": false,
+      "language": "fa",
+      "name": "الشديد",
+      "sourced": {
+        "clean_hit": true,
+        "path": [
+          5,
+          19,
+          82
+        ],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          58,
+          72,
+          88
+        ],
+        "words": false
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          58,
+          72,
+          88
+        ],
+        "words": false
+      }
+    },
+    "096": {
+      "cue": "ذبش",
+      "fits": false,
+      "language": "fa",
+      "name": "القهار",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          3,
+          8,
+          35
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          3,
+          8,
+          35
+        ],
+        "words": true
+      }
+    },
+    "097": {
+      "cue": "ميع",
+      "fits": false,
+      "language": "fa",
+      "name": "الخير",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": true,
+        "path": [
+          0,
+          9,
+          12
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          0,
+          9,
+          12
+        ],
+        "words": true
+      }
+    },
+    "098": {
+      "cue": "ارس",
+      "fits": false,
+      "language": "fa",
+      "name": "السبحان",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          63,
+          68,
+          78
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          63,
+          68,
+          78
+        ],
+        "words": true
+      }
+    },
+    "099": {
+      "cue": null,
+      "fits": false,
+      "language": "fa",
+      "name": "المسرر",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          4,
+          43,
+          94
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          4,
+          43,
+          94
+        ],
+        "words": true
+      }
+    },
+    "100": {
+      "cue": "جعا",
+      "fits": false,
+      "language": "fa",
+      "name": "المثني",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": true,
+        "path": [
+          12,
+          32,
+          70
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          12,
+          32,
+          70
+        ],
+        "words": true
+      }
+    },
+    "101": {
+      "cue": "اذك",
+      "fits": false,
+      "language": "fa",
+      "name": "البرهان",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          20,
+          42,
+          82
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          20,
+          42,
+          82
+        ],
+        "words": true
+      }
+    },
+    "102": {
+      "cue": null,
+      "fits": false,
+      "language": "fa",
+      "name": "المقسم",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          57,
+          79,
+          88
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          57,
+          79,
+          88
+        ],
+        "words": true
+      }
+    },
+    "103": {
+      "cue": null,
+      "fits": false,
+      "language": "fa",
+      "name": "الميسر",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          3,
+          33,
+          83
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          3,
+          33,
+          83
+        ],
+        "words": true
+      }
+    },
+    "104": {
+      "cue": "الب",
+      "fits": true,
+      "language": "fa",
+      "name": "الشديد",
+      "sourced": {
+        "clean_hit": false,
+        "path": [
+          9,
+          40,
+          93
+        ],
+        "words": true
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          9,
+          40,
+          93
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          53,
+          79,
+          85
+        ],
+        "words": false
+      }
+    },
+    "105": {
+      "cue": null,
+      "fits": false,
+      "language": "fa",
+      "name": "الفارق",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          40,
+          45,
+          72
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          40,
+          45,
+          72
+        ],
+        "words": true
+      }
+    },
+    "106": {
+      "cue": "بمذ",
+      "fits": false,
+      "language": "fa",
+      "name": "الرضي",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": true,
+        "path": [
+          1,
+          17,
+          92
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          1,
+          17,
+          92
+        ],
+        "words": true
+      }
+    },
+    "107": {
+      "cue": "دحم",
+      "fits": false,
+      "language": "fa",
+      "name": "الناصر",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          15,
+          67,
+          69
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          15,
+          67,
+          69
+        ],
+        "words": true
+      }
+    },
+    "108": {
+      "cue": "افك",
+      "fits": false,
+      "language": "fa",
+      "name": "العدد",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          2,
+          18,
+          43
+        ],
+        "words": false
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          2,
+          18,
+          43
+        ],
+        "words": false
+      }
+    },
+    "109": {
+      "cue": "شرت",
+      "fits": false,
+      "language": "fa",
+      "name": "الشفيع",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": true,
+        "path": [
+          9,
+          29,
+          44
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          9,
+          29,
+          44
+        ],
+        "words": true
+      }
+    },
+    "110": {
+      "cue": "ميع",
+      "fits": true,
+      "language": "fa",
+      "name": "الخير",
+      "sourced": {
+        "clean_hit": true,
+        "path": [
+          19,
+          45,
+          83
+        ],
+        "words": true
+      },
+      "supplied": {
+        "clean_hit": true,
+        "path": [
+          19,
+          45,
+          83
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          19,
+          45,
+          83
+        ],
+        "words": true
+      }
+    },
+    "111": {
+      "cue": null,
+      "fits": false,
+      "language": "fa",
+      "name": "المريب",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          12,
+          17,
+          27
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          12,
+          17,
+          27
+        ],
+        "words": true
+      }
+    },
+    "112": {
+      "cue": null,
+      "fits": false,
+      "language": "fa",
+      "name": "المعلن",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          0,
+          26,
+          70
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          0,
+          26,
+          70
+        ],
+        "words": true
+      }
+    },
+    "113": {
+      "cue": null,
+      "fits": false,
+      "language": "fa",
+      "name": "الفارق",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          0,
+          64,
+          81
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          19,
+          61,
+          64
+        ],
+        "words": false
+      }
+    },
+    "114": {
+      "cue": "يتا",
+      "fits": false,
+      "language": "fa",
+      "name": "الناظر",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          51,
+          58,
+          81
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          51,
+          58,
+          81
+        ],
+        "words": true
+      }
+    },
+    "115": {
+      "cue": "كفت",
+      "fits": false,
+      "language": "fa",
+      "name": "القبيل",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          19,
+          31,
+          63
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          19,
+          31,
+          63
+        ],
+        "words": true
+      }
+    },
+    "116": {
+      "cue": "حلذ",
+      "fits": false,
+      "language": "fa",
+      "name": "الرحيم",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          1,
+          19,
+          39
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          1,
+          19,
+          39
+        ],
+        "words": true
+      }
+    },
+    "117": {
+      "cue": null,
+      "fits": false,
+      "language": "fa",
+      "name": "الصاحب",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          16,
+          51,
+          79
+        ],
+        "words": false
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          16,
+          51,
+          79
+        ],
+        "words": false
+      }
+    },
+    "118": {
+      "cue": "حعج",
+      "fits": false,
+      "language": "fa",
+      "name": "البصير",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          4,
+          38,
+          84
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          4,
+          38,
+          84
+        ],
+        "words": true
+      }
+    },
+    "119": {
+      "cue": "عحب",
+      "fits": false,
+      "language": "fa",
+      "name": "المزين",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          6,
+          10,
+          79
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": false,
+        "path": [
+          6,
+          10,
+          79
+        ],
+        "words": true
+      }
+    },
+    "120": {
+      "cue": "حتش",
+      "fits": false,
+      "language": "fa",
+      "name": "الحقيق",
+      "sourced": {
+        "clean_hit": false,
+        "path": [],
+        "words": false
+      },
+      "supplied": {
+        "clean_hit": false,
+        "path": [
+          66,
+          69,
+          78
+        ],
+        "words": true
+      },
+      "value": {
+        "clean_hit": true,
+        "path": [
+          66,
+          69,
+          78
+        ],
+        "words": true
+      }
+    }
+  },
+  "counts": {
+    "all": {
+      "sourced": {
+        "attempts": 12,
+        "cases": 120,
+        "clean_hit": 5,
+        "eligible": 7,
+        "first": 7,
+        "positions": 4,
+        "words": 6
+      },
+      "supplied": {
+        "attempts": 120,
+        "cases": 120,
+        "clean_hit": 16,
+        "eligible": 120,
+        "first": 110,
+        "positions": 54,
+        "words": 106
+      },
+      "value": {
+        "attempts": 120,
+        "cases": 120,
+        "clean_hit": 77,
+        "eligible": 120,
+        "first": 97,
+        "positions": 50,
+        "words": 94
+      }
+    },
+    "ar": {
+      "sourced": {
+        "attempts": 7,
+        "cases": 60,
+        "clean_hit": 3,
+        "eligible": 3,
+        "first": 3,
+        "positions": 1,
+        "words": 2
+      },
+      "supplied": {
+        "attempts": 60,
+        "cases": 60,
+        "clean_hit": 7,
+        "eligible": 60,
+        "first": 57,
+        "positions": 27,
+        "words": 54
+      },
+      "value": {
+        "attempts": 60,
+        "cases": 60,
+        "clean_hit": 35,
+        "eligible": 60,
+        "first": 49,
+        "positions": 25,
+        "words": 46
+      }
+    },
+    "available": {
+      "sourced": {
+        "attempts": 12,
+        "cases": 83,
+        "clean_hit": 5,
+        "eligible": 7,
+        "first": 7,
+        "positions": 4,
+        "words": 6
+      },
+      "supplied": {
+        "attempts": 83,
+        "cases": 83,
+        "clean_hit": 12,
+        "eligible": 83,
+        "first": 77,
+        "positions": 43,
+        "words": 74
+      },
+      "value": {
+        "attempts": 83,
+        "cases": 83,
+        "clean_hit": 51,
+        "eligible": 83,
+        "first": 69,
+        "positions": 39,
+        "words": 66
+      }
+    },
+    "fa": {
+      "sourced": {
+        "attempts": 5,
+        "cases": 60,
+        "clean_hit": 2,
+        "eligible": 4,
+        "first": 4,
+        "positions": 3,
+        "words": 4
+      },
+      "supplied": {
+        "attempts": 60,
+        "cases": 60,
+        "clean_hit": 9,
+        "eligible": 60,
+        "first": 53,
+        "positions": 27,
+        "words": 52
+      },
+      "value": {
+        "attempts": 60,
+        "cases": 60,
+        "clean_hit": 42,
+        "eligible": 60,
+        "first": 48,
+        "positions": 25,
+        "words": 48
+      }
+    },
+    "missing": {
+      "sourced": {
+        "attempts": 0,
+        "cases": 37,
+        "clean_hit": 0,
+        "eligible": 0,
+        "first": 0,
+        "positions": 0,
+        "words": 0
+      },
+      "supplied": {
+        "attempts": 37,
+        "cases": 37,
+        "clean_hit": 4,
+        "eligible": 37,
+        "first": 33,
+        "positions": 11,
+        "words": 32
+      },
+      "value": {
+        "attempts": 37,
+        "cases": 37,
+        "clean_hit": 26,
+        "eligible": 37,
+        "first": 28,
+        "positions": 11,
+        "words": 28
+      }
+    }
+  }
+}

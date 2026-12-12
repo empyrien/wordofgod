@@ -1,0 +1,270 @@
+{
+  "calibration": {
+    "counts": {
+      "all": {
+        "cue": {
+          "cases": 37,
+          "clean_hit": 6,
+          "clean_paths": 25,
+          "first": 35,
+          "planted_paths": 336,
+          "positions": 9,
+          "side": 37,
+          "side_and_words": 33,
+          "tie": 0,
+          "words": 33
+        },
+        "total": {
+          "cases": 37,
+          "clean_hit": 24,
+          "clean_paths": 188,
+          "first": 30,
+          "planted_paths": 532,
+          "positions": 7,
+          "side": 35,
+          "side_and_words": 28,
+          "tie": 4,
+          "words": 28
+        }
+      },
+      "ar": {
+        "cue": {
+          "cases": 18,
+          "clean_hit": 1,
+          "clean_paths": 1,
+          "first": 18,
+          "planted_paths": 146,
+          "positions": 2,
+          "side": 18,
+          "side_and_words": 16,
+          "tie": 0,
+          "words": 16
+        },
+        "total": {
+          "cases": 18,
+          "clean_hit": 12,
+          "clean_paths": 117,
+          "first": 15,
+          "planted_paths": 281,
+          "positions": 1,
+          "side": 16,
+          "side_and_words": 13,
+          "tie": 2,
+          "words": 13
+        }
+      },
+      "fa": {
+        "cue": {
+          "cases": 19,
+          "clean_hit": 5,
+          "clean_paths": 24,
+          "first": 17,
+          "planted_paths": 190,
+          "positions": 7,
+          "side": 19,
+          "side_and_words": 17,
+          "tie": 0,
+          "words": 17
+        },
+        "total": {
+          "cases": 19,
+          "clean_hit": 12,
+          "clean_paths": 71,
+          "first": 15,
+          "planted_paths": 251,
+          "positions": 6,
+          "side": 19,
+          "side_and_words": 15,
+          "tie": 2,
+          "words": 15
+        }
+      }
+    },
+    "labels": {
+      "circle": 1,
+      "الثاني": 2,
+      "الجامع": 1,
+      "الحنان": 3,
+      "الخير": 1,
+      "الدافع": 2,
+      "الرابع": 1,
+      "الرضي": 1,
+      "الرفيع": 2,
+      "السميع": 3,
+      "الشديد": 3,
+      "الظهر": 2,
+      "الفاتح": 2,
+      "الكفيل": 1,
+      "المجرد": 1,
+      "المزين": 3,
+      "المعين": 1,
+      "المغني": 2,
+      "المنزل": 1,
+      "الناصر": 2,
+      "الوارث": 2
+    }
+  },
+  "windows": {
+    "book": {
+      "both_positive": {
+        "assignments": 4,
+        "both": 0,
+        "difference": 0,
+        "far": 1,
+        "near": 1,
+        "nonzero_records": 2,
+        "p": 0.75,
+        "paths": {
+          "far": 2,
+          "near": 1
+        },
+        "tail": 3
+      },
+      "by_label": {
+        "الباطن": 33,
+        "البرهان": 103,
+        "البصير": 93,
+        "البطاش": 1,
+        "الثاني": 9,
+        "الحليم": 1,
+        "الخير": 35,
+        "الدليل": 28,
+        "الديان": 4,
+        "الذاكر": 49,
+        "الرابع": 2,
+        "الرحيم": 215,
+        "الرضي": 2,
+        "الرفيع": 94,
+        "السبحان": 54,
+        "السميع": 70,
+        "الشديد": 5,
+        "العدد": 1,
+        "القهار": 23,
+        "الكريم": 363,
+        "اللطيف": 14,
+        "الله": 1454,
+        "المؤمن": 15,
+        "المبين": 198,
+        "المثني": 1,
+        "المزين": 2,
+        "المطرز": 1,
+        "المعين": 10,
+        "المغني": 2,
+        "المقبل": 27,
+        "المنزل": 23,
+        "المنهج": 2,
+        "الناصر": 4,
+        "الناظر": 115,
+        "الهادي": 6,
+        "الولي": 2,
+        "الوهاب": 161
+      },
+      "by_language": {
+        "ar": 2682,
+        "fa": 540
+      },
+      "cue": {
+        "assignments": 9999,
+        "both": 1,
+        "difference": -5,
+        "far": 34,
+        "near": 29,
+        "nonzero_records": 57,
+        "p": 0.7844,
+        "paths": {
+          "far": 109,
+          "near": 88
+        },
+        "tail": 7843
+      },
+      "ordered": {
+        "far": 0,
+        "near": 0,
+        "paths": {
+          "far": 0,
+          "near": 0
+        }
+      },
+      "pairs": 3222,
+      "records": 1800,
+      "total": {
+        "far": 698,
+        "near": 706,
+        "paths": {
+          "far": 4085,
+          "near": 4020
+        }
+      }
+    },
+    "circle": {
+      "both_positive": {
+        "assignments": 1,
+        "both": 0,
+        "difference": 0,
+        "far": 0,
+        "near": 0,
+        "nonzero_records": 0,
+        "p": 1.0,
+        "paths": {
+          "far": 0,
+          "near": 0
+        },
+        "tail": 1
+      },
+      "by_label": {
+        "circle": 6
+      },
+      "by_language": {
+        "ar": 5,
+        "fa": 1
+      },
+      "cue": {
+        "assignments": 2,
+        "both": 0,
+        "difference": -1,
+        "far": 1,
+        "near": 0,
+        "nonzero_records": 1,
+        "p": 1.0,
+        "paths": {
+          "far": 4,
+          "near": 0
+        },
+        "tail": 2
+      },
+      "ordered": {
+        "far": 0,
+        "near": 0,
+        "paths": {
+          "far": 0,
+          "near": 0
+        }
+      },
+      "pairs": 6,
+      "records": 6,
+      "total": {
+        "far": 5,
+        "near": 4,
+        "paths": {
+          "far": 14,
+          "near": 11
+        }
+      }
+    },
+    "exclusions": {
+      "book": {
+        "duplicate": 9,
+        "first": 14378,
+        "kept": 3222,
+        "language": 2815,
+        "short": 8332
+      },
+      "circle": {
+        "first": 16,
+        "kept": 6,
+        "language": 5,
+        "short": 5
+      }
+    }
+  }
+}
