@@ -20,6 +20,8 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "imagery/README.md": "Test whether preceding images supply Arabic words and whether the theological subject improves their order across two held-out samples.",
+    "imagery/selected.md": "Compare twelve masked image and order forecasts with the original passages attributed to the Báb and Bahá’u’lláh.",
     "semantics/README.md": "Two rounds of Arabic forecasts test whether knowing the subject helps predict how the Báb and Bahá’u’lláh interpreted letters.",
     "semantics/forecasts.md": "Inspect 126 original-language forecasts beside the answers and their source locations.",
     "order/guidance.md": "Read the Báb’s commentary on the Hidden Treasure alongside Bahá’u’lláh’s use of the same saying, His reading of a Persian word and His advice to readers.",
@@ -46,6 +48,10 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+imagery/README.md imagery/selected.md imagery/protocol.md imagery/reproduce.md imagery/second.md
+imagery/fit.py imagery/sources.py imagery/score.py imagery/epithets.py imagery/audit.py imagery/export.py
+imagery/prior.txt imagery/cues.json imagery/coordinates.json imagery/frozen.json imagery/outcomes.json
+imagery/second.json imagery/second-results.json imagery/audit.json imagery/comparisons.csv
 semantics/README.md semantics/protocol.md semantics/cues.json semantics/letters.txt semantics/theme.txt
 semantics/paired.json semantics/forecasts.md semantics/reproduce.md semantics/results.json semantics/score.py
 semantics/retry.md semantics/retry-cues.json semantics/retry-letters.txt semantics/retry-theme.txt
@@ -131,6 +137,14 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "imagery/comparisons.csv": ("Arabic image and order predictions alongside 1,002 source readings", "imagery/README.md"),
+    "imagery/cues.json": ("Images, theological subjects and grammatical forms supplied before forecasting", "imagery/protocol.md"),
+    "imagery/coordinates.json": ("Positions of the selected glosses and parallel words in the inventory", "imagery/selected.md"),
+    "imagery/frozen.json": ("First frozen image and order forecasts", "imagery/protocol.md"),
+    "imagery/outcomes.json": ("First answer set and displacement tests", "imagery/README.md"),
+    "imagery/second.json": ("Frozen forecasts for the tighter three-word frame", "imagery/second.md"),
+    "imagery/second-results.json": ("Follow-up answers, frequency comparisons and displacement tests", "imagery/second.md"),
+    "imagery/audit.json": ("Word pair counts and follow-up checks at paragraph endings", "imagery/reproduce.md"),
     "semantics/results.json": ("Masked Arabic forecasts and scores with and without the subject", "semantics/README.md"),
     "semantics/cues.json": ("Letter sequences and subject prompts supplied to the forecaster", "semantics/protocol.md"),
     "semantics/paired.json": ("Mixed local subjects and predictions from two additional readers", "semantics/protocol.md"),

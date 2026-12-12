@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/imagery/README/">
+<meta name="description" content="Test whether preceding images supply Arabic words and whether the theological subject improves their order across two held-out samples.">
+<title>Can an image supply the words and theology put them in order? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Can an image supply the words and theology put them in order?</h1>
+<p><strong>We found a useful way to order some groups of three Arabic words. The two proposed clues did not improve it.</strong> Ordinary observations of which word preceded which in other texts recovered 212 of 299 orders. Giving more weight to passages on a related theological subject recovered 206. The preceding images did not reliably identify the words.</p>
+<p>We asked two different questions. Could a program supply the exact words, given only the imagery, word count and broad grammatical frame? If given the right words in scrambled order, could it put them back? Only the second task had access to the correct words. A third check required the program to do both.</p>
+<p><a href="../comparisons.csv">All predictions and answers, CSV</a> · <a href="../selected/">Twelve selected passages</a> · <a href="../protocol/">First protocol</a> · <a href="../second/">Tighter follow-up</a> · <a href="../reproduce/">Reproduction</a></p>
+<h2>What the order rule can do</h2>
+<p>Consider these three words in <a href="https://portlandiator.github.io/PI_browser/?id=BH00772&amp;paragraph=3&amp;lang=original">a tablet of Bahá’u’lláh, BH00772 ¶3</a>. No training triple contained the three together in any order. The individual pairs did occur. Here are the counts from other texts, before applying any theological weighting.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Earlier word</th>
+<th>Later word</th>
+<th align="right">In that order</th>
+<th align="right">In reverse</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>الفرد</td>
+<td>العليم</td>
+<td align="right">5</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>الفرد</td>
+<td>الخبير</td>
+<td align="right">14</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>العليم</td>
+<td>الخبير</td>
+<td align="right">45</td>
+<td align="right">0</td>
+</tr>
+</tbody></table></div>
+<p>All three pairs point to <strong>الفرد العليم الخبير</strong>. That was the program’s unique highest-scoring order and the actual sequence. We chose this illustration after scoring. Its prediction was already in the <a href="https://github.com/empyrien/wordofgod/blob/29724aa4fbbdf937e25c7c07f96415bb7cf8c44a/research/imagery/second.json">frozen file</a>.</p>
+<p>In <strong>131</strong> cases the complete set of three words had never occurred together in the training triples. Ordinary pair counts recovered <strong>66</strong> orders. Of those, 46 had a unique maximum and 20 required the fixed tie-break. The subject-weighted rule recovered <strong>63</strong>. No new word set in this subset was fully recovered from the imagery.</p>
+<p>This method could rank proposed arrangements of words independently identified in a similar expression. It learns recurring patterns of composition. It has yet to recover the words of an unknown passage.</p>
+<h2>Why we tested imagery</h2>
+<p>In the <a href="../../semantics/README/">earlier blind test</a>, the Báb’s direct glosses concerned a tree, the link between tree and fire, and fire. The preceding paragraph supplied the image. Our theological guesses appeared only later. We excluded that work and all the other earlier test records.</p>
+<p>Two readers selected new passages before any scoring. They saw the originals and supplied clues. The forecasting program received fixed categories derived from those clues and never used a concealed word’s value to predict it. The <a href="https://github.com/empyrien/wordofgod/commit/46695d80e49a4bb05e507f5f5fcac7a16d2f48e5">first predictions</a> and <a href="https://github.com/empyrien/wordofgod/commit/29724aa4fbbdf937e25c7c07f96415bb7cf8c44a">follow-up predictions</a> were published separately before each set was scored.</p>
+<h3>The closest direct interpretation</h3>
+<p>In <a href="https://portlandiator.github.io/PI_browser/?id=BB00076&amp;paragraph=25&amp;lang=original">the Báb’s <em>Tasbíḥ-i-Fáṭimih</em>, ¶25</a>, a green land and trees precede a saying about worship and the discussion of the Night of Decree. Five referents follow. The image model offered forms for earth and heavens, together with الله. The referents in the text are الله, محمد, فاطمة, الائمة and علي. The only exact match was already in the preceding text and was also the first choice of the frequency comparison. The intervening saying makes this a weaker example of immediately adjacent imagery.</p>
+<p>Eleven selected cases came from works absent from the earlier reports. They include prayers and analogies because direct letter-by-letter interpretations meeting both conditions were scarce. Only <strong>one of 41 words</strong> was recovered from the image clues. Given the words, both order rules got <strong>3 of 11</strong> complete sequences. One thematic success had six equally good orders. A twelfth case, B2, came from an earlier cited work and is listed separately. <a href="../selected/">See every selected case</a>.</p>
+<h3>One gain and one loss</h3>
+<p>In <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/138668713/1#480685868">Bahá’u’lláh’s prayer, official original</a>, the subject-weighted order correctly puts الكريم first. In <a href="https://portlandiator.github.io/PI_browser/?id=BH04155&amp;paragraph=3&amp;lang=original">the three comparisons in BH04155</a>, it moves the winds ahead of the sun and loses an answer the neutral rule had obtained by tie-break.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Passage</th>
+<th>Ordinary order</th>
+<th>With subject</th>
+<th>Actual</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Prayer</td>
+<td>العليم الكريم الرحيم</td>
+<td>الكريم الرحيم العليم</td>
+<td>الكريم الرحيم العليم</td>
+</tr>
+<tr>
+<td>Three comparisons</td>
+<td>البحر الشمس الارياح</td>
+<td>البحر الارياح الشمس</td>
+<td>البحر الشمس الارياح</td>
+</tr>
+</tbody></table></div>
+<h2>Two larger comparisons</h2>
+<p>The first automatic screen took three definite forms joined by و. It used one series per record and removed repeated sets. We then saw that و sometimes begins a new clause. For instance, <a href="https://portlandiator.github.io/PI_browser/?id=BH02581&amp;paragraph=2&amp;lang=original">BH02581 ¶2</a> moves from a divine epithet to a salutation. The general frequency model also offered Persian forms in some selected cases. The follow-up used different held-out records and trained only on three consecutive definite forms in a specified grammatical frame.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Test</th>
+<th align="right">Ordinary comparison</th>
+<th align="right">Proposed clue</th>
+<th align="right">Mean after shuffling clues</th>
+<th align="right">One-sided p</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>First, words from images</td>
+<td align="right">0/621</td>
+<td align="right">8/621</td>
+<td align="right">7.07</td>
+<td align="right">.4153</td>
+</tr>
+<tr>
+<td>First, order with subject</td>
+<td align="right">74/207</td>
+<td align="right">75/207</td>
+<td align="right">75.86</td>
+<td align="right">.6693</td>
+</tr>
+<tr>
+<td>Follow-up, words from images</td>
+<td align="right">246/897</td>
+<td align="right">245/897</td>
+<td align="right">244.29</td>
+<td align="right">.4662</td>
+</tr>
+<tr>
+<td>Follow-up, words of equal abjad value</td>
+<td align="right">246/897</td>
+<td align="right">7/897</td>
+<td align="right">6.08</td>
+<td align="right">.4046</td>
+</tr>
+<tr>
+<td>Follow-up, order with subject</td>
+<td align="right">212/299</td>
+<td align="right">206/299</td>
+<td align="right">208.82</td>
+<td align="right">.9183</td>
+</tr>
+</tbody></table></div>
+<p>Each p value compares the observed result with 9,999 reallocations of whole clues within author. A positive result also required beating the ordinary comparison. The cutoffs were .025 in the first screen and .05/3 in the second. These tests assess whether the <strong>correct clue for the passage</strong> helps. They do not compare learned Arabic word order to random arrangements.</p>
+<ul>
+<li><strong>Images.</strong> Seven of the first eight recovered words were already present in the preceding 60 tokens. In the follow-up the image rule returned the same three words as frequency alone in 269 of 299 cases. Across all cases it proposed only two distinct sets. This strongly limits what the trial can say about more sensitive readings of imagery.</li>
+<li><strong>Abjad.</strong> The numbers came from visible image terms with a leading article removed. Words identical to those terms after article removal were excluded. Three matches occurred in the first screen. In the second, the rule supplied only 407 guesses across 897 slots. The seven matches are close to the 6.08 expected from displaced clues. Unfilled slots count as misses.</li>
+<li><strong>Order.</strong> In the follow-up, the subject weighting gained two complete orders and lost eight. The ordinary rule had 189 uniquely determined correct orders and the subject rule 188. In a later check restricted to 142 paragraph endings, the corresponding counts including tie-breaks were 101 and 95.</li>
+<li><strong>Both steps together.</strong> One of 299 complete sequences was recovered, <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/138668350/1#234672056">المقتدر العزيز العليم in Bahá’u’lláh’s tablet</a>. The ordinary rules returned it too. It already occurred in exactly that order 15 times in training.</li>
+</ul>
+<h3>Scope by author</h3>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Follow-up</th>
+<th align="right">Distinct triples</th>
+<th align="right">Ordinary order</th>
+<th align="right">With subject</th>
+<th align="right">Image words</th>
+<th align="right">Equal-value words</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The Báb</td>
+<td align="right">18</td>
+<td align="right">8</td>
+<td align="right">8</td>
+<td align="right">6/54</td>
+<td align="right">0/54</td>
+</tr>
+<tr>
+<td>Bahá’u’lláh</td>
+<td align="right">281</td>
+<td align="right">204</td>
+<td align="right">198</td>
+<td align="right">239/843</td>
+<td align="right">7/843</td>
+</tr>
+</tbody></table></div>
+<p>The follow-up mostly measures forms used by Bahá’u’lláh. Normalizing punctuation can still join unrelated clauses. In <a href="https://portlandiator.github.io/PI_browser/?id=BB00055&amp;paragraph=10&amp;lang=original">BB00055 ¶10</a>, for example, a break precedes الحمد. We kept such cases in the scores. The <a href="../audit.json">later audit</a> records additional checks. A theological subject here means a fixed group of vocabulary markers. Failure of that particular measure leaves other ways of interpreting a passage open. No concealed text was recovered.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

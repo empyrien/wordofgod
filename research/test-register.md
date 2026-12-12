@@ -731,3 +731,27 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **Both forecasters recovered 2/9 words.** The same two words were correct in a prayer and the two words assigned to Rá’ were reversed. Three further guesses occurred later in BB00344, outside the required slots.
 - **Statistical significance** · Two additional Báb sequences after inspecting the first results. 4/9 within three choices on both sides. In BB00247 both frequency rules got 2/6.
 - **Previously known?** The three direct glosses in BB00344 are also in Stephen Lambden’s study. Later occurrences of predicted words earn no credit. The shared grammar alone gave the same scores. [Protocol](semantics/retry.md)
+
+### [Can preceding images identify the exact words in a new series?](imagery/README.md)
+
+- **8 of 621 words in the first screen and 245 of 897 in the tighter follow-up.** Seven of the first eight words were already visible. In 11 fresh selected passages only one of 41 words matched.
+- **Statistical significance** · Within-author clue displacement, 9,999 permutations. First p = .4153. Follow-up p = .4662, with 246 hits for plain frequency.
+- **Previously known?** Prompted by the Báb’s explanation of the tree, link and fire in BB00344. The first screen can cross clauses. A second grammar filter and an independent set of records reduce that problem. [Protocol](imagery/protocol.md)
+
+### [Does giving more weight to related theological subjects improve reconstruction of word order?](imagery/README.md)
+
+- **75 of 207 versus 74 without weighting, then 206 of 299 versus 212.** Given the correct words scrambled, the theological model gained two exact orders and lost eight in the follow-up.
+- **Statistical significance** · Within-author clue displacement, 9,999 permutations. First p = .6693. Follow-up p = .9183.
+- **Previously known?** Prompted by the Báb’s explanation of the tree, link and fire in BB00344. Vocabulary classes approximate the theological subject. The method cannot establish a uniquely intended reading. [Protocol](imagery/second.md)
+
+### [Do different words with the same abjad totals as the preceding images predict the sequence?](imagery/README.md)
+
+- **7 of 897 slots against 6.08 expected under displaced clues.** The constrained method supplied 407 guesses. Empty slots count as misses. Exact copies of the image term after article removal were excluded.
+- **Statistical significance** · Within-author clue displacement, 9,999 permutations. Follow-up p = .4046. No full set recovered.
+- **Previously known?** Prompted by the Báb’s explanation of the tree, link and fire in BB00344. Only visible image values entered this forecast. The first screen gave three exploratory matches. [Protocol](imagery/second.md)
+
+### [Can ordinary pair frequencies restore a three-word order absent as a complete set in the training lists?](imagery/README.md)
+
+- **66 of 131 orders recovered, including 46 with a unique maximum.** A check restricted to paragraph endings recovered 36 of 64 with 27 unique correct maxima.
+- **Statistical significance** · Descriptive held-out subgroup, with deterministic tie-breaking. The subject-weighted comparison recovered 63 of the same 131. No complete new set was recovered by the imagery rule.
+- **Previously known?** Prompted by the Báb’s explanation of the tree, link and fire in BB00344. A conditional benchmark for conventional Arabic composition. All three words were supplied out of order. [Protocol](imagery/second.md)

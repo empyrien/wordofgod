@@ -1,0 +1,125 @@
+{
+  "complete": [
+    "BH00026"
+  ],
+  "end_only": {
+    "abjad": 3,
+    "abjad_new": 3,
+    "abjad_slots": 186,
+    "abjad_whole": 0,
+    "gained": 1,
+    "image": 137,
+    "image_new": 115,
+    "image_slots": 426,
+    "image_whole": 1,
+    "joint": 1,
+    "lost": 7,
+    "neutral": 136,
+    "neutral_new": 115,
+    "neutral_slots": 426,
+    "neutral_whole": 1,
+    "ordinary": 101,
+    "ordinary_unique": 107,
+    "ordinary_unique_hits": 91,
+    "seen_sets": 78,
+    "sequences": 142,
+    "themed": 95,
+    "themed_unique": 109,
+    "themed_unique_hits": 87,
+    "vocabulary": 412,
+    "words": 426
+  },
+  "image_answers": [
+    [
+      [
+        "العزيز",
+        "العليم",
+        "المقتدر"
+      ],
+      269
+    ],
+    [
+      [
+        "الحكيم",
+        "العزيز",
+        "المقتدر"
+      ],
+      30
+    ]
+  ],
+  "most_frequent": [
+    [
+      "العزيز",
+      830
+    ],
+    [
+      "المقتدر",
+      736
+    ],
+    [
+      "العليم",
+      268
+    ],
+    [
+      "الحكيم",
+      238
+    ],
+    [
+      "المهيمن",
+      184
+    ],
+    [
+      "القدير",
+      160
+    ]
+  ],
+  "pair_example": [
+    {
+      "forward": 5,
+      "left": "الفرد",
+      "reverse": 0,
+      "right": "العليم"
+    },
+    {
+      "forward": 14,
+      "left": "الفرد",
+      "reverse": 0,
+      "right": "الخبير"
+    },
+    {
+      "forward": 45,
+      "left": "العليم",
+      "reverse": 0,
+      "right": "الخبير"
+    }
+  ],
+  "training_occurrences": 15,
+  "unchanged_set": 269,
+  "unseen_end": {
+    "abjad": 3,
+    "abjad_new": 3,
+    "abjad_slots": 66,
+    "abjad_whole": 0,
+    "gained": 0,
+    "image": 51,
+    "image_new": 45,
+    "image_slots": 192,
+    "image_whole": 0,
+    "joint": 0,
+    "lost": 2,
+    "neutral": 51,
+    "neutral_new": 45,
+    "neutral_slots": 192,
+    "neutral_whole": 0,
+    "ordinary": 36,
+    "ordinary_unique": 32,
+    "ordinary_unique_hits": 27,
+    "seen_sets": 0,
+    "sequences": 64,
+    "themed": 34,
+    "themed_unique": 32,
+    "themed_unique_hits": 26,
+    "vocabulary": 178,
+    "words": 192
+  }
+}

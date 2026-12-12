@@ -1562,6 +1562,62 @@
         "attribution": "Later occurrences of predicted words earn no credit. The shared grammar alone gave the same scores.",
         "prior_source": "research/semantics/retry/",
         "prior_link_text": "Protocol"
+      },
+      {
+        "test": "Can preceding images identify the exact words in a new series?",
+        "method": "text-links",
+        "assessment": "no-support",
+        "evidence": "research/imagery/README/",
+        "outcome": "8 of 621 words in the first screen and 245 of 897 in the tighter follow-up",
+        "observation": "Seven of the first eight words were already visible. In 11 fresh selected passages only one of 41 words matched.",
+        "significance": "Within-author clue displacement, 9,999 permutations",
+        "statistic": "First p = .4153. Follow-up p = .4662, with 246 hits for plain frequency.",
+        "prior": "Prompted by the Báb’s explanation of the tree, link and fire in BB00344",
+        "attribution": "The first screen can cross clauses. A second grammar filter and an independent set of records reduce that problem.",
+        "prior_source": "research/imagery/protocol/",
+        "prior_link_text": "Protocol"
+      },
+      {
+        "test": "Does giving more weight to related theological subjects improve reconstruction of word order?",
+        "method": "name-forms",
+        "assessment": "no-support",
+        "evidence": "research/imagery/README/",
+        "outcome": "75 of 207 versus 74 without weighting, then 206 of 299 versus 212",
+        "observation": "Given the correct words scrambled, the theological model gained two exact orders and lost eight in the follow-up.",
+        "significance": "Within-author clue displacement, 9,999 permutations",
+        "statistic": "First p = .6693. Follow-up p = .9183.",
+        "prior": "Prompted by the Báb’s explanation of the tree, link and fire in BB00344",
+        "attribution": "Vocabulary classes approximate the theological subject. The method cannot establish a uniquely intended reading.",
+        "prior_source": "research/imagery/second/",
+        "prior_link_text": "Protocol"
+      },
+      {
+        "test": "Do different words with the same abjad totals as the preceding images predict the sequence?",
+        "method": "letter-sums",
+        "assessment": "no-support",
+        "evidence": "research/imagery/README/",
+        "outcome": "7 of 897 slots against 6.08 expected under displaced clues",
+        "observation": "The constrained method supplied 407 guesses. Empty slots count as misses. Exact copies of the image term after article removal were excluded.",
+        "significance": "Within-author clue displacement, 9,999 permutations",
+        "statistic": "Follow-up p = .4046. No full set recovered.",
+        "prior": "Prompted by the Báb’s explanation of the tree, link and fire in BB00344",
+        "attribution": "Only visible image values entered this forecast. The first screen gave three exploratory matches.",
+        "prior_source": "research/imagery/second/",
+        "prior_link_text": "Protocol"
+      },
+      {
+        "test": "Can ordinary pair frequencies restore a three-word order absent as a complete set in the training lists?",
+        "method": "name-forms",
+        "assessment": "observed",
+        "evidence": "research/imagery/README/",
+        "outcome": "66 of 131 orders recovered, including 46 with a unique maximum",
+        "observation": "A check restricted to paragraph endings recovered 36 of 64 with 27 unique correct maxima.",
+        "significance": "Descriptive held-out subgroup, with deterministic tie-breaking",
+        "statistic": "The subject-weighted comparison recovered 63 of the same 131. No complete new set was recovered by the imagery rule.",
+        "prior": "Prompted by the Báb’s explanation of the tree, link and fire in BB00344",
+        "attribution": "A conditional benchmark for conventional Arabic composition. All three words were supplied out of order.",
+        "prior_source": "research/imagery/second/",
+        "prior_link_text": "Protocol"
       }
     ]
   }

@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+[Can an image supply the words and theology put them in order?](imagery/README.md) · [Selected readings](imagery/selected.md) · [All predictions and answers](imagery/comparisons.csv)
+
 [Can the subject predict the Arabic words?](semantics/README.md) · [126 forecasts and source readings](semantics/forecasts.md)
 
 [How the Báb and Bahá’u’lláh read letters and words](order/guidance.md) compares their readings of the Hidden Treasure and documents advice to readers who submitted numerical interpretations.

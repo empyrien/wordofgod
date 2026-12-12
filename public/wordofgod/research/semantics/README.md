@@ -1,5 +1,7 @@
 # Can the subject predict the Arabic words?
 
+[Follow-up on the tree and fire example](../imagery/README.md) · We tested vocabulary and order separately with fixed numerical rules on different records.
+
 **Once, all three names came out in order. Across the five main readings, the forecaster given the subject recovered 3 of 34 words. The comparison forecaster recovered 8.** A second round with more grammatical information ended in a tie. The subject helped identify a familiar group of people in one passage. These trials give us no reliable way to recover an unknown sequence of words.
 
 [Every forecast beside its answer](forecasts.md) · [First protocol](protocol.md) · [Second protocol](retry.md) · [Reproduction](reproduce.md)

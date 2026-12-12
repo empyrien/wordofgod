@@ -1,6 +1,6 @@
 # Which methods have been tested?
 
-The register covers 117 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 121 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -9,10 +9,10 @@ The register covers 117 distinct questions or screening decisions in 14 method f
 | Letter skips, paragraph endings and repeating keys | 2 | 9 | 0 | 0 | 0 | 5 |
 | Square grids imposed on prose | 0 | 1 | 0 | 0 | 0 | 0 |
 | Manuscript diagrams, marks and spacing | 0 | 0 | 3 | 2 | 0 | 2 |
-| Abjad totals, divisibility and periodicity | 0 | 5 | 1 | 2 | 0 | 4 |
-| Name forms, letter changes and order | 2 | 3 | 2 | 3 | 0 | 7 |
+| Abjad totals, divisibility and periodicity | 0 | 6 | 1 | 2 | 0 | 4 |
+| Name forms, letter changes and order | 2 | 4 | 2 | 3 | 0 | 8 |
 | Calendar order and groups of nineteen | 0 | 2 | 1 | 0 | 0 | 0 |
-| Quotation, vocabulary and passage retrieval | 2 | 2 | 1 | 0 | 0 | 10 |
+| Quotation, vocabulary and passage retrieval | 2 | 3 | 1 | 0 | 0 | 10 |
 | Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 2 |
 | Author-stated numbers, names and units | 0 | 0 | 2 | 1 | 0 | 7 |
 | Abjad tables as model weights | 0 | 1 | 0 | 0 | 0 | 1 |
@@ -150,6 +150,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Do the saved passage series show lag-9, lag-19 or spectral periodicity?](handoff-review.md) No tested period cleared the nominal .05 threshold. The comparison covered three saved passage series in notebook cell 13. No nominally significant permutation result. The smallest unadjusted p across the reported lag and spectral comparisons was .0619.
 
+- **No reliable support.** [Do different words with the same abjad totals as the preceding images predict the sequence?](imagery/README.md) 7 of 897 slots against 6.08 expected under displaced clues. The constrained method supplied 407 guesses. Empty slots count as misses. Exact copies of the image term after article removal were excluded. Within-author clue displacement, 9,999 permutations. Follow-up p = .4046. No full set recovered.
+
 - **Inconclusive.** [The Báb’s chapter openings divisible by 171](headers-review.md) Arithmetic confirmed in one witness. Six manuscript occurrences reduce to three distinct letter strings. All begin with alif–lām–mīm.
 
 - **Could not test.** [Can the detached-opening abjad rule transfer to the Kitāb al-Rūḥ?](abjad-transfer/eligibility.md) Unscored at eligibility. The source review verified zero fresh chapters with a comparable detached opening. The scorer received neither an edition file nor an opening transcription packet.
@@ -178,6 +180,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [With more word-form information, does the subject improve two new letter sequences?](semantics/README.md) Both forecasters recovered 2/9 words. The same two words were correct in a prayer and the two words assigned to Rá’ were reversed. Three further guesses occurred later in BB00344, outside the required slots. Two additional Báb sequences after inspecting the first results. 4/9 within three choices on both sides. In BB00247 both frequency rules got 2/6.
 
+- **No reliable support.** [Does giving more weight to related theological subjects improve reconstruction of word order?](imagery/README.md) 75 of 207 versus 74 without weighting, then 206 of 299 versus 212. Given the correct words scrambled, the theological model gained two exact orders and lost eight in the follow-up. Within-author clue displacement, 9,999 permutations. First p = .6693. Follow-up p = .9183.
+
 - **Inconclusive.** [Does the Báb explicitly say to replace yāʾ with alif?](ya-source/README.md) No verified instruction in the sources searched. A digital transcription of Qayyúmu’l-Asmáʾ chapter 48 reads yāʾ at a critical point. Two different manuscript images have bāʾ. The passage describes earlier knowledge of the Book.
 
 - **Inconclusive.** [Do the same title and number predict a name in the Báb’s correspondence?](constraints/README.md) Three predictions, one qualified editorial corroboration and two unresolved. The family letter has 92. A note identifies Muḥammad but prints 91. We found no independent copy spelling out the predicted word in place.
@@ -202,6 +206,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [Which external list predicts the order of theological terms?](order/stages.md) The BB00064 order exactly matched two of five distinct partial lists. The alternate seven-stage order matched one. The six-name order matched none. Both winning passages matter to the result.
 
+- **Observed.** [Can ordinary pair frequencies restore a three-word order absent as a complete set in the training lists?](imagery/README.md) 66 of 131 orders recovered, including 46 with a unique maximum. A check restricted to paragraph endings recovered 36 of 64 with 27 unique correct maxima.
+
 ## Calendar order and groups of nineteen
 
 **When to revisit.** Establish the passage count in the witness and an independent reason to align the units. Freeze the starting position and boundaries before measuring.
@@ -223,6 +229,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **No reliable support.** [Can Persian exposition identify the same-numbered neighboring Arabic Bayán gate?](bayan-gate-retrieval/README.md) 4 of 9 reserved gates retrieved from three candidates each. The exact-word rule retrieved 8 of 15 development gates. In the reserved ninth unity some matching chapter numbers concern different subjects. Exact local permutation p = .333. 72 of 216 relabelings retrieved at least four reserved gates. Masking exact four-word runs did not affect that outcome.
 
 - **No reliable support.** [Can a local object pick out the associated predicate in the praise sequence BB00445?](semantics/README.md) Neither the actual nor displaced subjects recovered a word. Two forecasters each saw 14 real subjects and 14 displaced ones with the same letter and suffix constraints. One sequence with a shared grammatical form. 0/28 versus 0/28. Omitting the uncertain label leaves 0/27 in both arms.
+
+- **No reliable support.** [Can preceding images identify the exact words in a new series?](imagery/README.md) 8 of 621 words in the first screen and 245 of 897 in the tighter follow-up. Seven of the first eight words were already visible. In 11 fresh selected passages only one of 41 words matched. Within-author clue displacement, 9,999 permutations. First p = .4153. Follow-up p = .4662, with 246 hits for plain frequency.
 
 - **Inconclusive.** [Changed words in Qur’ánic echoes](quotation-review.md) Four passages located. Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
 
