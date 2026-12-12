@@ -1773,3 +1773,47 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **Neither forecast holds in the copies checked.** Both copies lack the second negative and appear to have tā at the second point. They do support the nearby verb meaning “you know”.
 - **Statistical significance** · Direct image checks. One of three proposed changes is supported. The subsequent pronoun spacing was left unscored.
 - **Previously known?** Known quotation and a new collation. The two negatives give materially different possible readings. No emendation adopted.
+
+## The two copying directions, the travellers and the order of names
+
+### [Can the six anniversaries in the Book of Names be tied to specific nights and witnesses?](copy-orders/road.md)
+
+- **Two copies agree on the sequence of places.** The pilgrimage, Isfahan and the two mountain prisons fit the proposed order. The sources do not supply a dated list of those present.
+- **Statistical significance** · Historical comparison. The count at the mountain includes its slope. The two people permitted to stay overnight are a different group.
+- **Previously known?** Existing chronology. Saiedi proposed the date. The two mountain names have published numerical explanations.
+
+### [Do the endings of X.4 and X.5 connect two addresses with instructions for copying?](copy-orders/README.md)
+
+- **The second refers back to the first.** INBA 29 shows the succession and conditional copying. Some numerical readings are uncertain. BB00314 gives a practical parallel.
+- **Statistical significance** · Descriptive screen. Five counted vocatives across 12,312 originals, all in BB00003. Two paragraphs matched all three transmission word groups.
+- **Previously known?** Published text. The direction to copy is in the text. No census of copies or second witness to these endings.
+
+### [Can two numerical addresses be matched to a known pair of people?](copy-orders/travellers.md)
+
+- **A shared journey gives a possible pair.** Muḥammad-Taqí Bídábádí and Muḥammad-‘Alí Nahrí travelled in the same party. The second name reverses the first prediction.
+- **Statistical significance** · Exploratory link. Among 1,980 ordered strings there are four fits for 602 and seven for 202.
+- **Previously known?** Known travellers. The Persian history names both. Neither commission is attributed to them there.
+
+### [Can page numbers alone place the six F.18 delivery notes in INBA 29?](copy-orders/rubrics.md)
+
+- **No full match.** Five later directions have F.16 counterparts in the same order under different headings. The IX.15 prediction fails in the Persian direction too.
+- **Statistical significance** · Fixed locations. 0 of 6 in the page windows. The proportional locator missed its check by 19.54 pages.
+- **Previously known?** Published catalogues. Browne and Nicholson give the two lists.
+
+### [Is Bídábádí the friend in the short answer to Nahrí?](copy-orders/travellers.md)
+
+- **No positive identification.** The short prayer has no such name. A separate prayer associates Maḥmúd with Nahrí. A third witness remains unchecked.
+- **Statistical significance** · Manuscript comparison. BB00564 and BB00145 checked against INBA 91, the Báb’s index and Princeton 4 where available.
+- **Previously known?** Names in published descriptions. The longer prayer cannot identify the friend in the shorter answer.
+
+### [Do adjacent names predict the direction of adjacent Qurʾānic words?](copy-orders/roots.md)
+
+- **15 forward pairs and 11 reversed outside unit X.** The strongest comparison keeps neighbourhoods intact and finds no reliable directional advantage.
+- **Statistical significance** · Exact unit reversal p = .216. Independent and common shuffles give .00380 and .00346. Neither passes .01 divided by six. The sole triple is a familiar description of a messenger.
+- **Previously known?** New ordering test. The motivating example has a Qurʾānic and exegetical precedent.
+
+### [Do the source verses predict additional wording in the longer gates?](copy-orders/roots.md)
+
+- **No hits at the available targets.** Five complete comparisons, one partial and one discovery case were searchable. Three positions were unavailable.
+- **Statistical significance** · Fixed text comparison. Removing spaces and later checking four alternative spellings did not recover any target.
+- **Previously known?** New test of source language. Other occurrences across both authors are tabulated.

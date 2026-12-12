@@ -20,6 +20,11 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "copy-orders/README.md": "Read the conditional directions about writing and sending a book at the ends of two neighbouring gates.",
+    "copy-orders/rubrics.md": "Check six locations against two Cambridge catalogues and a numbered manuscript.",
+    "copy-orders/travellers.md": "Test the names of two travellers against the Báb’s index and two early prayers.",
+    "copy-orders/roots.md": "Compare consecutive names with Qurʾānic roots and test additional words from the source verses.",
+    "copy-orders/road.md": "Compare the six anniversaries with two copies and the available historical accounts.",
     "attestations/README.md": "Check the seal and the Persian ending of a short letter to ‘Alí against two copies of the Tablet of the Thousand Verses.",
     "attestations/family.md": "Follow a family from Qazvín to ‘Akká using a poet’s name and a biographical notice.",
     "attestations/bayan.md": "Compare a disputed negative in Arabic Bayán II.7 in two copies and a commentary quoted twice.",
@@ -112,6 +117,14 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+copy-orders/README.md copy-orders/alignment.md copy-orders/catalogue.md
+copy-orders/context_check.py copy-orders/contexts.json copy-orders/contexts.md
+copy-orders/delivery.md copy-orders/friends.md copy-orders/index-plan.md
+copy-orders/length-plan.md copy-orders/lengths.json copy-orders/lengths.py
+copy-orders/orders.json copy-orders/orders.py copy-orders/plan.md
+copy-orders/road.md copy-orders/roots-plan.md copy-orders/roots.json
+copy-orders/roots.md copy-orders/roots.py copy-orders/rubrics.md
+copy-orders/travellers.md copy-orders/witnesses.csv
 attestations/README.md attestations/bayan.md attestations/controls.md
 attestations/excerpts.json attestations/excerpts.py attestations/family.md
 attestations/frames.md attestations/joint.md attestations/names.json
@@ -352,6 +365,11 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "copy-orders/orders.json": ("Five addresses and the copying vocabulary", "copy-orders/README.md"),
+    "copy-orders/lengths.json": ("Estimated locations in F.18", "copy-orders/rubrics.md"),
+    "copy-orders/roots.json": ("The names, root matches and controls", "copy-orders/roots.md"),
+    "copy-orders/contexts.json": ("Locations of all ten verse probes", "copy-orders/roots.md"),
+    "copy-orders/witnesses.csv": ("Images and editions for the numerical addresses", "copy-orders/road.md"),
     "attestations/excerpts.json": ("Further letters and the Persian greeting", "attestations/controls.md"),
     "attestations/parallels.json": ("All 111 long parallels across collections", "attestations/controls.md"),
     "attestations/probes.json": ("Variant phrases and questions about assistance", "attestations/controls.md"),

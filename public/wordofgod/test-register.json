@@ -3792,5 +3792,96 @@
         "scope": "II.7 in INBA 43 image 8 and 86 image 10, IX.6 at image 46 of each. Check for لا directly after ما and the initial dots of the verb preceding فيها النقطة."
       }
     ]
+  },
+  {
+    "title": "The two copying directions, the travellers and the order of names",
+    "rows": [
+      {
+        "method": "text-links",
+        "assessment": "inconclusive",
+        "evidence": "research/copy-orders/road/",
+        "test": "Can the six anniversaries in the Book of Names be tied to specific nights and witnesses?",
+        "outcome": "Two copies agree on the sequence of places",
+        "observation": "The pilgrimage, Isfahan and the two mountain prisons fit the proposed order. The sources do not supply a dated list of those present.",
+        "significance": "Historical comparison",
+        "statistic": "The count at the mountain includes its slope. The two people permitted to stay overnight are a different group.",
+        "prior": "Existing chronology",
+        "attribution": "Saiedi proposed the date. The two mountain names have published numerical explanations."
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/copy-orders/README/",
+        "test": "Do the endings of X.4 and X.5 connect two addresses with instructions for copying?",
+        "outcome": "The second refers back to the first",
+        "observation": "INBA 29 shows the succession and conditional copying. Some numerical readings are uncertain. BB00314 gives a practical parallel.",
+        "significance": "Descriptive screen",
+        "statistic": "Five counted vocatives across 12,312 originals, all in BB00003. Two paragraphs matched all three transmission word groups.",
+        "prior": "Published text",
+        "attribution": "The direction to copy is in the text. No census of copies or second witness to these endings."
+      },
+      {
+        "method": "word-values",
+        "assessment": "inconclusive",
+        "evidence": "research/copy-orders/travellers/",
+        "test": "Can two numerical addresses be matched to a known pair of people?",
+        "outcome": "A shared journey gives a possible pair",
+        "observation": "Muḥammad-Taqí Bídábádí and Muḥammad-‘Alí Nahrí travelled in the same party. The second name reverses the first prediction.",
+        "significance": "Exploratory link",
+        "statistic": "Among 1,980 ordered strings there are four fits for 602 and seven for 202.",
+        "prior": "Known travellers",
+        "attribution": "The Persian history names both. Neither commission is attributed to them there."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "fixed-miss",
+        "evidence": "research/copy-orders/rubrics/",
+        "test": "Can page numbers alone place the six F.18 delivery notes in INBA 29?",
+        "outcome": "No full match",
+        "observation": "Five later directions have F.16 counterparts in the same order under different headings. The IX.15 prediction fails in the Persian direction too.",
+        "significance": "Fixed locations",
+        "statistic": "0 of 6 in the page windows. The proportional locator missed its check by 19.54 pages.",
+        "prior": "Published catalogues",
+        "attribution": "Browne and Nicholson give the two lists.",
+        "scope": "INBA 29 within one written page of 273, 430, 466, 510, 526 and 536. The proportional check used VIII.1 and XI.8 to forecast XI.10."
+      },
+      {
+        "method": "text-links",
+        "assessment": "no-support",
+        "evidence": "research/copy-orders/travellers/",
+        "test": "Is Bídábádí the friend in the short answer to Nahrí?",
+        "outcome": "No positive identification",
+        "observation": "The short prayer has no such name. A separate prayer associates Maḥmúd with Nahrí. A third witness remains unchecked.",
+        "significance": "Manuscript comparison",
+        "statistic": "BB00564 and BB00145 checked against INBA 91, the Báb’s index and Princeton 4 where available.",
+        "prior": "Names in published descriptions",
+        "attribution": "The longer prayer cannot identify the friend in the shorter answer."
+      },
+      {
+        "method": "text-links",
+        "assessment": "no-support",
+        "evidence": "research/copy-orders/roots/",
+        "test": "Do adjacent names predict the direction of adjacent Qurʾānic words?",
+        "outcome": "15 forward pairs and 11 reversed outside unit X",
+        "observation": "The strongest comparison keeps neighbourhoods intact and finds no reliable directional advantage.",
+        "significance": "Exact unit reversal p = .216",
+        "statistic": "Independent and common shuffles give .00380 and .00346. Neither passes .01 divided by six. The sole triple is a familiar description of a messenger.",
+        "prior": "New ordering test",
+        "attribution": "The motivating example has a Qurʾānic and exegetical precedent."
+      },
+      {
+        "method": "text-links",
+        "assessment": "fixed-miss",
+        "evidence": "research/copy-orders/roots/",
+        "test": "Do the source verses predict additional wording in the longer gates?",
+        "outcome": "No hits at the available targets",
+        "observation": "Five complete comparisons, one partial and one discovery case were searchable. Three positions were unavailable.",
+        "significance": "Fixed text comparison",
+        "statistic": "Removing spaces and later checking four alternative spellings did not recover any target.",
+        "prior": "New test of source language",
+        "attribution": "Other occurrences across both authors are tabulated.",
+        "scope": "Ten specified phrases at the matching BB00003 headings. Missing gates VII.15–16, IX.17, XIII.10–11 and XVI.11–12 were excluded from scoring."
+      }
+    ]
   }
 ]

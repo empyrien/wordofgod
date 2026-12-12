@@ -1,18 +1,18 @@
 # Which methods have been tested?
 
-The register covers 284 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 291 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Numerical word positions and shared openings | 1 | 9 | 2 | 0 | 0 | 2 |
-| Recovering words and word order from abjad values | 4 | 13 | 3 | 0 | 0 | 12 |
+| Recovering words and word order from abjad values | 4 | 13 | 4 | 0 | 0 | 12 |
 | Letter skips, paragraph endings and repeating keys | 4 | 15 | 0 | 0 | 0 | 11 |
 | Square grids imposed on prose | 0 | 2 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 9 | 1 | 8 | 4 | 0 | 13 |
+| Manuscript diagrams, marks and spacing | 10 | 1 | 8 | 4 | 0 | 13 |
 | Abjad totals, divisibility and periodicity | 1 | 7 | 1 | 2 | 0 | 9 |
 | Name forms, letter changes and order | 3 | 8 | 5 | 3 | 0 | 13 |
 | Calendar order and groups of nineteen | 1 | 3 | 2 | 0 | 0 | 1 |
-| Quotation, vocabulary and passage retrieval | 16 | 17 | 9 | 0 | 0 | 28 |
+| Quotation, vocabulary and passage retrieval | 17 | 19 | 10 | 0 | 0 | 29 |
 | Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 2 |
 | Author-stated numbers, names and units | 4 | 0 | 4 | 1 | 0 | 8 |
 | Abjad tables as model weights | 1 | 1 | 0 | 0 | 0 | 2 |
@@ -105,6 +105,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Inconclusive.** [Do six names totaling 800 and the initials of the circle predict words after the opening formula?](three-sources/README.md) Zero near and one far window matched in only six pairs. The formula itself was excluded. The additional pair check yielded no matches.
 
 - **Inconclusive.** [Does the paired word result isolate modular arithmetic?](choice/README.md) The interval for equality and remainder features alone includes zero. With richer spelling controls the probability gain remained but the gain in accuracy disappeared.
+
+- **Inconclusive.** [Can two numerical addresses be matched to a known pair of people?](copy-orders/travellers.md) A shared journey gives a possible pair. Muḥammad-Taqí Bídábádí and Muḥammad-‘Alí Nahrí travelled in the same party. The second name reverses the first prediction.
 
 - **Observed.** [Can four unknown words and their order be recovered from scrambled abjad values?](word-bags/README.md) 15 of 19 passages recovered blind from the complete volume. With the source pages withheld the decoder recovered two. An independently scored scenario supplied the true first word and resolved all 19 in the complete volume.
 
@@ -225,6 +227,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Exact prediction missed.** [Does any of three manuscript copies of BH01931 identify the text explicitly as an extract or refer to Sarráj?](parallel-tablets/persian.md) No such indication found. INBA 15 pp. 197–198, 26 pp. 197–199 and 38 pp. 100–102. A nearby invocation and similar wording alone did not qualify.
 
 - **Exact prediction missed.** [Does the commentary predict a second negative at Arabic Bayán II.7 and a yā at IX.6?](attestations/bayan.md) Neither forecast holds in the copies checked. II.7 in INBA 43 image 8 and 86 image 10, IX.6 at image 46 of each. Check for لا directly after ما and the initial dots of the verb preceding فيها النقطة.
+
+- **Exact prediction missed.** [Can page numbers alone place the six F.18 delivery notes in INBA 29?](copy-orders/rubrics.md) No full match. INBA 29 within one written page of 273, 430, 466, 510, 526 and 536. The proportional check used VIII.1 and XI.8 to forecast XI.10.
 
 - **No reliable support.** [Can the address at the opening predict the sparrow at the end?](third-letter/README.md) Both short copies also contain the sparrow. All four have five instructions after a first farewell. Two of four predictions of presence or absence succeeded. Always keeping the bird gets all four. The exact second imperative in INBA 33 is less clear.
 
@@ -444,6 +448,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Is BH03626 the other quoted letter to ‘Alí or the promised book?](attestations/controls.md) Neither forecast supported. Or 15710 f. 249b in the inventory against AB00005 ¶95. A fulfilment had to explicitly mention the earlier promise and present dispatch.
 
+- **Exact prediction missed.** [Do the source verses predict additional wording in the longer gates?](copy-orders/roots.md) No hits at the available targets. Ten specified phrases at the matching BB00003 headings. Missing gates VII.15–16, IX.17, XIII.10–11 and XVI.11–12 were excluded from scoring.
+
 - **No reliable support.** [Can Persian exposition identify the same-numbered neighboring Arabic Bayán gate?](bayan-gate-retrieval/README.md) 4 of 9 reserved gates retrieved from three candidates each. The exact-word rule retrieved 8 of 15 development gates. In the reserved ninth unity some matching chapter numbers concern different subjects. Exact local permutation p = .333. 72 of 216 relabelings retrieved at least four reserved gates. Masking exact four-word runs did not affect that outcome.
 
 - **No reliable support.** [Can a local object pick out the associated predicate in the praise sequence BB00445?](semantics/README.md) Neither the actual nor displaced subjects recovered a word. Two forecasters each saw 14 real subjects and 14 displaced ones with the same letter and suffix constraints. One sequence with a shared grammatical form. 0/28 versus 0/28. Omitting the uncertain label leaves 0/27 in both arms.
@@ -478,6 +484,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Can a third quotation identify the audience of the call from prison or of the answer about assistance?](attestations/controls.md) No additional named source. BH08663 supplies all eight distinguishing phrases. BH01931 and Sarráj share the other form. A Traveller’s Narrative gives the expected royal text. Descriptive search. The broader question screen returned 58 loci in 49 of 23,220 originals.
 
+- **No reliable support.** [Is Bídábádí the friend in the short answer to Nahrí?](copy-orders/travellers.md) No positive identification. The short prayer has no such name. A separate prayer associates Maḥmúd with Nahrí. A third witness remains unchecked. Manuscript comparison. BB00564 and BB00145 checked against INBA 91, the Báb’s index and Princeton 4 where available.
+
+- **No reliable support.** [Do adjacent names predict the direction of adjacent Qurʾānic words?](copy-orders/roots.md) 15 forward pairs and 11 reversed outside unit X. The strongest comparison keeps neighbourhoods intact and finds no reliable directional advantage. Exact unit reversal p = .216. Independent and common shuffles give .00380 and .00346. Neither passes .01 divided by six. The sole triple is a familiar description of a messenger.
+
 - **Inconclusive.** [Changed words in Qur’ánic echoes](quotation-review.md) Four passages located. Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
 
 - **Inconclusive.** [Can a quotation resolve readings in three selected source comparisons?](text-families/witnesses.md) Evidence for the separate word حيث and two contrasting prayer prepositions. The fish gloss failed. A printed version has من الحد حيث but the earlier pronoun differs. INBA 86 and 92 preserve near-identical prayers.
@@ -495,6 +505,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Inconclusive.** [Do other inventory records supply the wording of the later parts of BH08663 as a composite?](parallel-tablets/controls.md) No further extended source found. Only the Czar tablet gave an ordered chain longer than 32 letters in the search from paragraph 3. Other short parallels include a formula of thanksgiving.
 
 - **Inconclusive.** [Do both prayers and the warning against copying transfer together to the other sources?](attestations/controls.md) The warning does not travel with the prayer in the copies checked. AB00024 names the addressee of both texts. Only BH09144 names him in the recipient field. The Persian direction is missing from the matching passages in AB00005 and INBA 81.
+
+- **Inconclusive.** [Can the six anniversaries in the Book of Names be tied to specific nights and witnesses?](copy-orders/road.md) Two copies agree on the sequence of places. The pilgrimage, Isfahan and the two mountain prisons fit the proposed order. The sources do not supply a dated list of those present.
 
 - **Observed.** [Can original questions locate the Arabic Aqdas paragraphs linked by the editors?](aqdas-question-links/README.md) 20 of 65 eligible holdout questions ranked a linked paragraph first. Among 190 Arabic paragraphs, 40 of 65 also placed a linked paragraph in the top five. English supplied editorial reference labels only.
 
@@ -551,6 +563,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Are the strongest parallels to the Báb in the third collection embedded in an older tradition?](attestations/controls.md) All three compared texts introduce a quotation. The words about destiny have an antecedent attributed to ‘Alí. Word order varies within the Báb’s own citations.
 
 - **Observed.** [Are AB00014 and AB00021 independent evidence for the two Bayán readings?](attestations/bayan.md) One commentary is embedded in the other record. The common material starts at paragraph 38 and reaches the end of both records. A printed edition already describes the join.
+
+- **Observed.** [Do the endings of X.4 and X.5 connect two addresses with instructions for copying?](copy-orders/README.md) The second refers back to the first. INBA 29 shows the succession and conditional copying. Some numerical readings are uncertain. BB00314 gives a practical parallel.
 
 ## Initials and personal identifications
 

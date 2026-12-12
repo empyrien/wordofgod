@@ -1,0 +1,5 @@
+# Where does the friend appear?
+
+We have seen INBA 91, the inventory, the title search and the Báb’s index BB00128 ¶¶26–28. The first address has النهرس as its last word in the electronic text. The companion is absent there. The second names Mullá Maḥmúd and others. MacEoin’s catalogue and the other history have also been consulted. Princeton 4 contains both the index and a putative second copy of the short answer. This book is preferable for assessing the possible scope of a superscription.
+
+Predict a singular Nahrí at the position of ¶26 with **final yāʾ** rather than sīn, and the sequence Maḥmúd, Nahrí, others at ¶28. At f. 194v predict the words ورفيقه in the heading or adjacent rubric after Nahrí. If a full second personal name is given expect Maḥmúd over Bídábádí on the strength of the other prayer. Retain the earlier prediction separately. Locate the end of the answer via the concluding conditional in ¶4 and check its immediate successor against INBA 91. Do not infer that the other named recipient of a different prayer is the friend.

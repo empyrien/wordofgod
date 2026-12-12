@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+[Two directions to copy](copy-orders/README.md) · [Six marginal notes](copy-orders/rubrics.md) · [Two travellers](copy-orders/travellers.md) · [The names and Qurʾānic order](copy-orders/roots.md) · [Six anniversaries](copy-orders/road.md)
+
 [The seal on the letter to ‘Alí](attestations/README.md) · [The Qazvín family](attestations/family.md) · [A second negative in the Bayán](attestations/bayan.md) · [Quotation controls](attestations/controls.md)
 
 [Two forms of the call from prison](parallel-tablets/README.md) · [A Persian answer on assistance](parallel-tablets/persian.md) · [Royal addresses and quotations](parallel-tablets/controls.md) · [A copying test in chapter 101](parallel-tablets/skips.md)
