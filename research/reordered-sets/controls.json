@@ -1,0 +1,114 @@
+{
+ "test": {
+  "trails": 768,
+  "probability": "16/25025",
+  "validated": 802
+ },
+ "streams": {
+  "discovery-BB-bare": {
+   "windows": 5001827,
+   "expected": 0.09827067720570803,
+   "block_windows": 2844479,
+   "block_expected": 0.18437375946338627
+  },
+  "discovery-BB-first": {
+   "windows": 5001827,
+   "expected": 0.48023401104268004,
+   "block_windows": 2844479,
+   "block_expected": 0.6318452456410868
+  },
+  "discovery-BB-last": {
+   "windows": 5001827,
+   "expected": 0.5868572247395561,
+   "block_windows": 2844479,
+   "block_expected": 0.9164347731391872
+  },
+  "discovery-BB-word": {
+   "windows": 5001827,
+   "expected": 0.09593620009106901,
+   "block_windows": 2844479,
+   "block_expected": 0.1834599969961023
+  },
+  "discovery-BH-bare": {
+   "windows": 7338879,
+   "expected": 0.008755914620386801,
+   "block_windows": 4155896,
+   "block_expected": 0.00955715361540202
+  },
+  "discovery-BH-first": {
+   "windows": 7338879,
+   "expected": 0.18189886414107645,
+   "block_windows": 4155896,
+   "block_expected": 0.15951201263854975
+  },
+  "discovery-BH-last": {
+   "windows": 7338879,
+   "expected": 0.2050269573926426,
+   "block_windows": 4155896,
+   "block_expected": 0.2397770232307465
+  },
+  "discovery-BH-word": {
+   "windows": 7338879,
+   "expected": 0.008802899715633418,
+   "block_windows": 4155896,
+   "block_expected": 0.009404733828573729
+  },
+  "reserve-BB-bare": {
+   "windows": 443797,
+   "expected": 0.00545920504628916,
+   "block_windows": 258453,
+   "block_expected": 0.0035213589226927573
+  },
+  "reserve-BB-first": {
+   "windows": 443797,
+   "expected": 0.036050211399864814,
+   "block_windows": 258453,
+   "block_expected": 0.0330649641113676
+  },
+  "reserve-BB-last": {
+   "windows": 443797,
+   "expected": 0.049044097297209585,
+   "block_windows": 258453,
+   "block_expected": 0.05128934323332634
+  },
+  "reserve-BB-word": {
+   "windows": 443797,
+   "expected": 0.005304691565382424,
+   "block_windows": 258453,
+   "block_expected": 0.0032390453552533327
+  },
+  "reserve-BH-bare": {
+   "windows": 1591609,
+   "expected": 0.0008911009255231882,
+   "block_windows": 900023,
+   "block_expected": 0.0008043279521785136
+  },
+  "reserve-BH-first": {
+   "windows": 1591609,
+   "expected": 0.03315667359091822,
+   "block_windows": 900023,
+   "block_expected": 0.027696724198372078
+  },
+  "reserve-BH-last": {
+   "windows": 1591609,
+   "expected": 0.035749778983433476,
+   "block_windows": 900023,
+   "block_expected": 0.042884921696456885
+  },
+  "reserve-BH-word": {
+   "windows": 1591609,
+   "expected": 0.0008385318735970864,
+   "block_windows": 900023,
+   "block_expected": 0.000792025518923443
+  }
+ },
+ "named": [
+  {
+   "pin": "BB00003",
+   "part": "discovery",
+   "n": 87,
+   "windows": 75,
+   "expected": 1.4675190748830044e-05
+  }
+ ]
+}
