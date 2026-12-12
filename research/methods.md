@@ -1,16 +1,16 @@
 # Which methods have been tested?
 
-The register covers 130 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 134 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Numerical word positions and shared openings | 1 | 9 | 1 | 0 | 0 | 2 |
-| Recovering words and word order from abjad values | 1 | 6 | 1 | 0 | 0 | 6 |
+| Recovering words and word order from abjad values | 1 | 8 | 1 | 0 | 0 | 7 |
 | Letter skips, paragraph endings and repeating keys | 2 | 9 | 0 | 0 | 0 | 5 |
 | Square grids imposed on prose | 0 | 1 | 0 | 0 | 0 | 0 |
 | Manuscript diagrams, marks and spacing | 0 | 0 | 3 | 2 | 0 | 2 |
 | Abjad totals, divisibility and periodicity | 0 | 6 | 1 | 2 | 0 | 5 |
-| Name forms, letter changes and order | 2 | 4 | 2 | 3 | 0 | 8 |
+| Name forms, letter changes and order | 2 | 4 | 2 | 3 | 0 | 9 |
 | Calendar order and groups of nineteen | 0 | 2 | 1 | 0 | 0 | 0 |
 | Quotation, vocabulary and passage retrieval | 2 | 3 | 1 | 0 | 0 | 10 |
 | Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 2 |
@@ -78,6 +78,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Can the full set of constraints propose a name for an unexpanded number?](constraints/README.md) No proposals passed the full rule in 1,909 locations. The BH records had 73 unique local fits and BB had eight. Only twelve locations had an address marker. Eligibility and candidate counts. The test required a single stable spelling, a title and supporting use in a separate record. Numerals include dates and annotations.
 
+- **No reliable support.** [Do the sampled names predict the sum of a nonadjacent fragment with no repeated letters?](name-fragments/README.md) No four-word matches and 25 three-word matches in 7,549 windows. For each eligible name, select words in order with gaps from the next 19 in the same paragraph. 9,999 alternative assignments, equal weight by name. Four words p = 1 and three words p = .782. The four-word alternatives also yielded no hits.
+
+- **No reliable support.** [Do the Báb’s candidate letter sets identify a new group of words following a name?](name-fragments/README.md) Seven matches to a set and none passing both the novelty and pair checks. Three reused or reordered the original group. The other four lacked two positive pair scores. 9,999 alternative assignments. Matching set p = .2576. The final screen was empty on both sides.
+
 - **Inconclusive.** [If words can be drawn from anywhere in the text, how much does knowing the first one help?](word-bags/README.md) Thousands of possible sequences remain. Across 19 four-value bags, the median count in INBA 49 fell from 200,640 ordered sequences to 4,704 with the correct first word.
 
 - **Observed.** [Can four unknown words and their order be recovered from scrambled abjad values?](word-bags/README.md) 15 of 19 passages recovered blind from the complete volume. With the source pages withheld the decoder recovered two. An independently scored scenario supplied the true first word and resolved all 19 in the complete volume.
@@ -91,6 +95,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [What can the answer’s count tell us about its first word?](order/anagram.md) Two BB candidates and one BH candidate after all clues. Using the available letters, length four, value 456 and initial yāʾ leaves يموت and يومت in other BB records and only يموت in BH.
 
 - **Observed.** [Can the Temple title sort four words or recover them from numbers?](order/README.md) One order for four supplied words, 1,083 candidates from their values with exact letter positions. With 79,698 BB spellings the four unordered totals alone permit 873,610,272 ordered tuples. Requiring each title letter somewhere leaves 2,716,777.
+
+- **Observed.** [How much does a three-letter clue improve recovery of a fragment in a wider passage?](name-fragments/README.md) 55 of 120 planted triples recovered by sum and 106 with distinctness and three correct letters. Requiring no repeats alone recovered 94. Three correct letters left 16 background matches, the full set two.
 
 ## Letter skips, paragraph endings and repeating keys
 
@@ -225,6 +231,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Which external list predicts the order of theological terms?](order/stages.md) The BB00064 order exactly matched two of five distinct partial lists. The alternate seven-stage order matched one. The six-name order matched none. Both winning passages matter to the result.
 
 - **Observed.** [Can ordinary pair frequencies restore a three-word order absent as a complete set in the training lists?](imagery/README.md) 66 of 131 orders recovered, including 46 with a unique maximum. A check restricted to paragraph endings recovered 36 of 64 with 27 unique correct maxima.
+
+- **Observed.** [Do the nineteen letters of the six names in the Báb’s commentary recur as a complete group?](name-fragments/README.md) Two exact windows in BB and none in BH. Allowing articles separately gave four BB occurrences, all in the same order.
 
 ## Calendar order and groups of nineteen
 

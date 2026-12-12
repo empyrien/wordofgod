@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+[Do names identify scattered words?](name-fragments/README.md) · [Candidate letter sets](name-fragments/source.json) · [Reproduce both blind tests](name-fragments/reproduce.md)
+
 [Does each word point to the next?](word-steps/README.md) · [The Báb’s instructions and the fourteen-letter mnemonic](word-steps/sources.md) · [All reading positions](word-steps/paths.csv)
 
 [Can scattered words be read as part of a longer sentence?](fragments/README.md) · [Positions fixed in advance](fragments/local-forecast.json) · [Reproduce both tests](fragments/reproduce.md)

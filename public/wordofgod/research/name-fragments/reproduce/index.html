@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reproducing the name and fragment study</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Reproducing the name and fragment study</h1>
+<p><a href="../README/">Report</a> · <a href="../protocol/">Original protocol</a> · <a href="../wide/">Wider trial</a></p>
+<p>Use Python 3.9 or newer, without optimization, and the <a href="https://github.com/portlandiator/PI_browser/tree/c6ce6b98de1e26023a5470980303ed132289d5c9/data/collection">PI Browser collection at c6ce6b9</a>. From the root of this repository or the extracted archive, run</p>
+<pre><code class="language-sh">python3 -B research/name-fragments/model.py ../PI_browser/data/collection
+python3 -B research/name-fragments/transfer.py ../PI_browser/data/collection
+python3 -B research/name-fragments/calibrate.py ../PI_browser/data/collection
+python3 -B research/name-fragments/wide_score.py ../PI_browser/data/collection
+python3 -B research/name-fragments/subsets.py ../PI_browser/data/collection
+python3 -B research/name-fragments/six.py ../PI_browser/data/collection
+</code></pre>
+<p>The commands compare reconstructed files to saved bytes. Both calibration scripts regenerate their own challenge and answer files locally and check both digests and prediction files. The <a href="../../partial-inventory/inventory.py">inventory reader</a> verifies the <a href="../../partial-inventory/snapshot.json">snapshot</a> and uses public records with publication or manuscript references. The data omit long source passages.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Code</th>
+<th>Data</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Báb names and candidate sets</td>
+<td><a href="../model.py">Extraction</a></td>
+<td><a href="../source.json">Name labels, values and short source readings</a></td>
+</tr>
+<tr>
+<td>Unaltered tests</td>
+<td><a href="../transfer.py">Transfer</a></td>
+<td><a href="../transfer.json">Census, name bands and outcomes</a> · <a href="../paths.csv">Matching paths</a></td>
+</tr>
+<tr>
+<td>First 120 cases</td>
+<td><a href="../generator.py">Generator</a> · <a href="../forecast_names.py">Forecast</a> · <a href="../calibrate.py">Score</a></td>
+<td><a href="../predictions.json">Predictions</a> · <a href="../calibration.json">Answers and results</a></td>
+</tr>
+<tr>
+<td>Next 120 cases</td>
+<td><a href="../wide_generator.py">Generator</a> · <a href="../wide.py">Forecast</a> · <a href="../wide_score.py">Score</a></td>
+<td><a href="../wide-predictions.json">Predictions</a> · <a href="../wide-results.json">Answers and results</a></td>
+</tr>
+<tr>
+<td>Additional checks</td>
+<td><a href="../subsets.py">All letter subsets</a> · <a href="../six.py">Allow articles</a></td>
+<td><a href="../subsets.json">Subset data</a> · <a href="../six.json">Six names</a></td>
+</tr>
+</tbody></table></div>
+<h2>What was fixed</h2>
+<p>The <a href="https://github.com/empyrien/wordofgod/commit/606d5186f4906b0db8a02705aa1585b71bee906b">first commit</a> contains the source values and inventories, the two length rules and the first predictions. The forecast script was subsequently renamed from predict.py to forecast_names.py to avoid an import collision with the normalization module. The <a href="https://github.com/empyrien/wordofgod/commit/68f3c6b31306d4cc249b4731c09a25070718a660">second commit</a> records the first results and locks the wider predictions. A separate agent generated the calibration inputs. The program could access the public corpus, but the forecasts did not receive donor locations or answer paths. These are tests of computational recovery under controlled conditions.</p>
+<p>The name screen uses the next normalized word after the literal two-token marker in BB00003. It can miss alternative styles of heading or include ordinary words. It does not require that each label be an independently attested divine epithet. The first occurrence in archive order supplies the example coordinates for each distinct reading. Inventory characters follow the <a href="../../blind/predict.py">normalizer</a>. The <a href="../../fourteen/counts.py">numerical folds</a> apply to values only. For example, distinct written variants can contribute the same number. A reading with an unvalued letter is ineligible.</p>
+<h2>Text comparisons</h2>
+<p>The consecutive census includes both corpora and is descriptive. One of the Báb’s four-word groups, <a href="https://portlandiator.github.io/PI_browser/?id=BB00254&amp;paragraph=30&amp;lang=original">BB00254 ¶30</a>, has the same sum as <a href="https://portlandiator.github.io/PI_browser/?id=BB00003&amp;paragraph=764&amp;lang=original">الخير, BB00003 ¶764</a>, 841. Its grammatical boundaries were not specified by the author. The inventory attached to that sum in this experiment was obtained by searching the Báb’s corpus for the sum, not by an explicit instruction linking the passages.</p>
+<p>For the forward search we exclude hash class zero, which trains the <a href="../../fragments/learn.py">pair model</a>. The <a href="../../fragments/sample.py">language screen</a> applies to the whole paragraph. Of 7,570 eligible name and record combinations, 21 duplicate name and continuation pairs were removed. The remainder includes 6,183 Arabic-classified and 1,366 Persian-classified opportunities. The same work can contribute multiple different labels. The most frequent, الله, contributes 4,649 windows, so the comparison weights label rates equally. Each shuffle reassigns whole value and inventory packages among active labels in bands sorted by value. Overlaps, ordinary expressions, transcription differences and uneven name frequencies limit the exchangeability of the assignments.</p>
+<p>The CSV uses one-based positions within a normalized paragraph. A path appears once for each screen passed and several paths can make the same words. A ten-row inventory result covers seven opportunities. An independent implementation checked the seven resulting readings and compared the optimized search to complete enumeration on 60 test cases. Four readings used a different group of words from every BB source example for that set. None of those four gave positive weights to both word transitions. A zero hit count does not rule out the family of explanations.</p>
+<h2>Calibration and limitations</h2>
+<p>The first 120 donors were selected from hash class 1. Each triple was cut from inside a paragraph, outside training, and excluded as a complete reading from the Báb’s candidate list. The separate carrier paragraphs came from class 2. This procedure was repeated for the wider test after excluding all first-round donor and carrier IDs. Repeated wording is still possible. Answer and prediction offsets are zero-based inside the carrier. Donor paragraph and first-word numbers are one-based. The second generator’s original passage is reconstructed locally for comparison and is not included in the published key.</p>
+<p>In the wider test, 69 of the target triples were absent from all eligible training paragraphs. The number alone recovered 21 of these. Adding the no-repeat restriction recovered 51. Three correct letters or the complete set recovered 60. The BB inventory list recovered 11. In the full sample, the three-letter and full-set conditions recovered the same 106 word triples. A candidate existed in 16 and two untouched carriers respectively. In one of those background cases the same words were already available in the carrier. A background match indicates that the method can yield a reading without deliberate insertion.</p>
+<p>The optional subset check evaluates every choice of one, two or three distinct letters from each planted answer. Each case has equal weight irrespective of the number of subsets. The resulting mean recovery rates are 82.4%, 84.9% and 86.5%. The corresponding percentages giving an answer in the original carrier are 40.7%, 24.7% and 14.0%. Repeated subsets of one target are dependent. The check with articles on the six names was also added after the original results.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

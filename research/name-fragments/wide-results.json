@@ -1,0 +1,6558 @@
+{
+  "answers": {
+    "001": {
+      "carrier": "BH01113",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            12,
+            84,
+            93
+          ],
+          "paths": 12,
+          "readings": 3,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": [
+            12,
+            84,
+            93
+          ],
+          "paths": 12,
+          "readings": 3,
+          "top_ties": 1
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            44,
+            54,
+            89
+          ],
+          "paths": 47,
+          "readings": 11,
+          "top_ties": 10
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH01503",
+      "in_training": false,
+      "paragraph": 6,
+      "positions": [
+        37,
+        62,
+        70
+      ],
+      "word": 15
+    },
+    "002": {
+      "carrier": "BH01660",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            52,
+            90,
+            93
+          ],
+          "paths": 165,
+          "readings": 91,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00531",
+      "in_training": false,
+      "paragraph": 8,
+      "positions": [
+        27,
+        83,
+        85
+      ],
+      "word": 8
+    },
+    "003": {
+      "carrier": "BH11707",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            58,
+            80,
+            82
+          ],
+          "paths": 8,
+          "readings": 8,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH01601",
+      "in_training": false,
+      "paragraph": 4,
+      "positions": [
+        11,
+        26,
+        43
+      ],
+      "word": 34
+    },
+    "004": {
+      "carrier": "BH01741",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            1,
+            11,
+            76
+          ],
+          "paths": 4,
+          "readings": 1,
+          "top_ties": 4
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            48,
+            63,
+            91
+          ],
+          "paths": 102,
+          "readings": 55,
+          "top_ties": 3
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH02305",
+      "in_training": true,
+      "paragraph": 2,
+      "positions": [
+        5,
+        22,
+        77
+      ],
+      "word": 41
+    },
+    "005": {
+      "carrier": "BH05256",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            7,
+            13,
+            62
+          ],
+          "paths": 1,
+          "readings": 1,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            7,
+            49,
+            72
+          ],
+          "paths": 66,
+          "readings": 39,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH09756",
+      "in_training": false,
+      "paragraph": 3,
+      "positions": [
+        44,
+        50,
+        82
+      ],
+      "word": 10
+    },
+    "006": {
+      "carrier": "BH11693",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            15,
+            24,
+            43
+          ],
+          "paths": 12,
+          "readings": 4,
+          "top_ties": 3
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            22,
+            61,
+            80
+          ],
+          "paths": 135,
+          "readings": 51,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH05084",
+      "in_training": true,
+      "paragraph": 3,
+      "positions": [
+        31,
+        56,
+        77
+      ],
+      "word": 44
+    },
+    "007": {
+      "carrier": "BH04373",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            22,
+            24,
+            46
+          ],
+          "paths": 5,
+          "readings": 3,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": [
+            11,
+            45,
+            57
+          ],
+          "paths": 4,
+          "readings": 2,
+          "top_ties": 3
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            22,
+            24,
+            46
+          ],
+          "paths": 42,
+          "readings": 27,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00859",
+      "in_training": false,
+      "paragraph": 4,
+      "positions": [
+        40,
+        42,
+        94
+      ],
+      "word": 18
+    },
+    "008": {
+      "carrier": "BH06775",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            64,
+            87,
+            89
+          ],
+          "paths": 61,
+          "readings": 40,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00462",
+      "in_training": true,
+      "paragraph": 2,
+      "positions": [
+        36,
+        64,
+        90
+      ],
+      "word": 101
+    },
+    "009": {
+      "carrier": "BH00404",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            5,
+            54,
+            64
+          ],
+          "paths": 2,
+          "readings": 1,
+          "top_ties": 2
+        },
+        "from_BB": {
+          "path": [
+            5,
+            54,
+            64
+          ],
+          "paths": 2,
+          "readings": 1,
+          "top_ties": 2
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            16,
+            72,
+            88
+          ],
+          "paths": 192,
+          "readings": 64,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH04879",
+      "in_training": false,
+      "paragraph": 3,
+      "positions": [
+        1,
+        30,
+        51
+      ],
+      "word": 95
+    },
+    "010": {
+      "carrier": "BH10646",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            54,
+            56,
+            94
+          ],
+          "paths": 34,
+          "readings": 21,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH08253",
+      "in_training": false,
+      "paragraph": 2,
+      "positions": [
+        6,
+        13,
+        86
+      ],
+      "word": 42
+    },
+    "011": {
+      "carrier": "BH06577",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            79,
+            81,
+            85
+          ],
+          "paths": 13,
+          "readings": 5,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            45,
+            47,
+            63
+          ],
+          "paths": 124,
+          "readings": 62,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": [
+            79,
+            81,
+            85
+          ],
+          "paths": 11,
+          "readings": 3,
+          "top_ties": 1
+        }
+      },
+      "donor": "BH02822",
+      "in_training": true,
+      "paragraph": 5,
+      "positions": [
+        5,
+        57,
+        66
+      ],
+      "word": 100
+    },
+    "012": {
+      "carrier": "BH00119",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            28,
+            54,
+            69
+          ],
+          "paths": 109,
+          "readings": 42,
+          "top_ties": 3
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH03841",
+      "in_training": true,
+      "paragraph": 5,
+      "positions": [
+        20,
+        46,
+        68
+      ],
+      "word": 21
+    },
+    "013": {
+      "carrier": "BH02392",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            27,
+            34,
+            40
+          ],
+          "paths": 9,
+          "readings": 6,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            1,
+            3,
+            41
+          ],
+          "paths": 133,
+          "readings": 58,
+          "top_ties": 6
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00367",
+      "in_training": true,
+      "paragraph": 4,
+      "positions": [
+        40,
+        49,
+        69
+      ],
+      "word": 36
+    },
+    "014": {
+      "carrier": "BH00227",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            39,
+            43,
+            67
+          ],
+          "paths": 85,
+          "readings": 40,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH03354",
+      "in_training": true,
+      "paragraph": 4,
+      "positions": [
+        37,
+        45,
+        94
+      ],
+      "word": 7
+    },
+    "015": {
+      "carrier": "BH03712",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            32,
+            53,
+            56
+          ],
+          "paths": 45,
+          "readings": 22,
+          "top_ties": 4
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH05858",
+      "in_training": false,
+      "paragraph": 4,
+      "positions": [
+        35,
+        43,
+        59
+      ],
+      "word": 16
+    },
+    "016": {
+      "carrier": "BH07206",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            9,
+            17,
+            32
+          ],
+          "paths": 25,
+          "readings": 16,
+          "top_ties": 3
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH03118",
+      "in_training": false,
+      "paragraph": 4,
+      "positions": [
+        37,
+        49,
+        66
+      ],
+      "word": 34
+    },
+    "017": {
+      "carrier": "BH00523",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            29,
+            43,
+            90
+          ],
+          "paths": 3,
+          "readings": 2,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            9,
+            40,
+            43
+          ],
+          "paths": 107,
+          "readings": 56,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": [
+            38,
+            71,
+            81
+          ],
+          "paths": 2,
+          "readings": 1,
+          "top_ties": 2
+        }
+      },
+      "donor": "BH11273",
+      "in_training": false,
+      "paragraph": 2,
+      "positions": [
+        11,
+        88,
+        90
+      ],
+      "word": 12
+    },
+    "018": {
+      "carrier": "BH01684",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            47,
+            50,
+            80
+          ],
+          "paths": 18,
+          "readings": 15,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH03792",
+      "in_training": false,
+      "paragraph": 2,
+      "positions": [
+        2,
+        67,
+        78
+      ],
+      "word": 35
+    },
+    "019": {
+      "carrier": "BH07628",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            16,
+            21,
+            52
+          ],
+          "paths": 11,
+          "readings": 5,
+          "top_ties": 3
+        },
+        "from_BB": {
+          "path": [
+            16,
+            21,
+            52
+          ],
+          "paths": 8,
+          "readings": 3,
+          "top_ties": 3
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            48,
+            74,
+            80
+          ],
+          "paths": 106,
+          "readings": 50,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH01632",
+      "in_training": false,
+      "paragraph": 6,
+      "positions": [
+        22,
+        43,
+        59
+      ],
+      "word": 21
+    },
+    "020": {
+      "carrier": "BH04863",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            55,
+            83,
+            94
+          ],
+          "paths": 2,
+          "readings": 1,
+          "top_ties": 2
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            22,
+            47,
+            60
+          ],
+          "paths": 49,
+          "readings": 35,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00623",
+      "in_training": false,
+      "paragraph": 10,
+      "positions": [
+        40,
+        42,
+        47
+      ],
+      "word": 131
+    },
+    "021": {
+      "carrier": "BH00055",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            49,
+            71,
+            81
+          ],
+          "paths": 57,
+          "readings": 20,
+          "top_ties": 6
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH02635",
+      "in_training": true,
+      "paragraph": 5,
+      "positions": [
+        20,
+        33,
+        55
+      ],
+      "word": 32
+    },
+    "022": {
+      "carrier": "BH00422",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            0,
+            15,
+            23
+          ],
+          "paths": 1,
+          "readings": 1,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            25,
+            29,
+            53
+          ],
+          "paths": 53,
+          "readings": 36,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": [
+            0,
+            15,
+            23
+          ],
+          "paths": 1,
+          "readings": 1,
+          "top_ties": 1
+        }
+      },
+      "donor": "BH08055",
+      "in_training": false,
+      "paragraph": 2,
+      "positions": [
+        61,
+        67,
+        93
+      ],
+      "word": 53
+    },
+    "023": {
+      "carrier": "BH11724",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            48,
+            55,
+            77
+          ],
+          "paths": 15,
+          "readings": 6,
+          "top_ties": 3
+        },
+        "from_BB": {
+          "path": [
+            48,
+            55,
+            77
+          ],
+          "paths": 9,
+          "readings": 3,
+          "top_ties": 3
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            20,
+            62,
+            70
+          ],
+          "paths": 76,
+          "readings": 40,
+          "top_ties": 3
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00057",
+      "in_training": false,
+      "paragraph": 35,
+      "positions": [
+        44,
+        59,
+        78
+      ],
+      "word": 26
+    },
+    "024": {
+      "carrier": "BH00686",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            11,
+            30,
+            55
+          ],
+          "paths": 2,
+          "readings": 1,
+          "top_ties": 2
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            31,
+            33,
+            66
+          ],
+          "paths": 79,
+          "readings": 26,
+          "top_ties": 3
+        },
+        "three_letters": {
+          "path": [
+            11,
+            30,
+            55
+          ],
+          "paths": 2,
+          "readings": 1,
+          "top_ties": 2
+        }
+      },
+      "donor": "BH00708",
+      "in_training": false,
+      "paragraph": 8,
+      "positions": [
+        13,
+        38,
+        55
+      ],
+      "word": 9
+    },
+    "025": {
+      "carrier": "BH00297",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            41,
+            43,
+            77
+          ],
+          "paths": 170,
+          "readings": 76,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH08071",
+      "in_training": true,
+      "paragraph": 2,
+      "positions": [
+        15,
+        31,
+        59
+      ],
+      "word": 96
+    },
+    "026": {
+      "carrier": "BH07564",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            20,
+            29,
+            32
+          ],
+          "paths": 4,
+          "readings": 3,
+          "top_ties": 2
+        },
+        "from_BB": {
+          "path": [
+            20,
+            29,
+            32
+          ],
+          "paths": 3,
+          "readings": 2,
+          "top_ties": 2
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            18,
+            69,
+            83
+          ],
+          "paths": 113,
+          "readings": 51,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00901",
+      "in_training": true,
+      "paragraph": 11,
+      "positions": [
+        25,
+        34,
+        48
+      ],
+      "word": 30
+    },
+    "027": {
+      "carrier": "BH03497",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            5,
+            9,
+            81
+          ],
+          "paths": 167,
+          "readings": 62,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00018",
+      "in_training": false,
+      "paragraph": 91,
+      "positions": [
+        25,
+        42,
+        92
+      ],
+      "word": 9
+    },
+    "028": {
+      "carrier": "BH05564",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            20,
+            60,
+            87
+          ],
+          "paths": 53,
+          "readings": 29,
+          "top_ties": 2
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH08633",
+      "in_training": true,
+      "paragraph": 2,
+      "positions": [
+        5,
+        64,
+        78
+      ],
+      "word": 54
+    },
+    "029": {
+      "carrier": "BH01562",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            33,
+            70,
+            91
+          ],
+          "paths": 9,
+          "readings": 6,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH01876",
+      "in_training": false,
+      "paragraph": 7,
+      "positions": [
+        4,
+        45,
+        60
+      ],
+      "word": 21
+    },
+    "030": {
+      "carrier": "BH00874",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            6,
+            78,
+            91
+          ],
+          "paths": 2,
+          "readings": 1,
+          "top_ties": 2
+        },
+        "from_BB": {
+          "path": [
+            6,
+            78,
+            91
+          ],
+          "paths": 2,
+          "readings": 1,
+          "top_ties": 2
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            30,
+            53,
+            68
+          ],
+          "paths": 84,
+          "readings": 20,
+          "top_ties": 6
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH02671",
+      "in_training": true,
+      "paragraph": 4,
+      "positions": [
+        3,
+        50,
+        60
+      ],
+      "word": 14
+    },
+    "031": {
+      "carrier": "BH05041",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            6,
+            10,
+            17
+          ],
+          "paths": 10,
+          "readings": 4,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": [
+            6,
+            10,
+            17
+          ],
+          "paths": 8,
+          "readings": 2,
+          "top_ties": 1
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            14,
+            43,
+            56
+          ],
+          "paths": 57,
+          "readings": 40,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH03838",
+      "in_training": true,
+      "paragraph": 2,
+      "positions": [
+        0,
+        3,
+        18
+      ],
+      "word": 28
+    },
+    "032": {
+      "carrier": "BH02661",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            12,
+            44,
+            68
+          ],
+          "paths": 2,
+          "readings": 2,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            56,
+            64,
+            74
+          ],
+          "paths": 78,
+          "readings": 45,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH04817",
+      "in_training": true,
+      "paragraph": 2,
+      "positions": [
+        29,
+        58,
+        65
+      ],
+      "word": 31
+    },
+    "033": {
+      "carrier": "BH00019",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            54,
+            60,
+            62
+          ],
+          "paths": 44,
+          "readings": 31,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH01821",
+      "in_training": false,
+      "paragraph": 10,
+      "positions": [
+        26,
+        67,
+        73
+      ],
+      "word": 47
+    },
+    "034": {
+      "carrier": "BH02176",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            34,
+            36,
+            90
+          ],
+          "paths": 1,
+          "readings": 1,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            18,
+            43,
+            51
+          ],
+          "paths": 28,
+          "readings": 18,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00226",
+      "in_training": true,
+      "paragraph": 12,
+      "positions": [
+        21,
+        30,
+        51
+      ],
+      "word": 11
+    },
+    "035": {
+      "carrier": "BH07827",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            60,
+            62,
+            94
+          ],
+          "paths": 1,
+          "readings": 1,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            16,
+            89,
+            94
+          ],
+          "paths": 173,
+          "readings": 78,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH01641",
+      "in_training": false,
+      "paragraph": 2,
+      "positions": [
+        6,
+        11,
+        37
+      ],
+      "word": 32
+    },
+    "036": {
+      "carrier": "BH07235",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            10,
+            51,
+            75
+          ],
+          "paths": 2,
+          "readings": 2,
+          "top_ties": 2
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH05165",
+      "in_training": true,
+      "paragraph": 6,
+      "positions": [
+        18,
+        47,
+        89
+      ],
+      "word": 9
+    },
+    "037": {
+      "carrier": "BH01208",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            26,
+            36,
+            67
+          ],
+          "paths": 3,
+          "readings": 3,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            26,
+            36,
+            67
+          ],
+          "paths": 105,
+          "readings": 28,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH04646",
+      "in_training": false,
+      "paragraph": 2,
+      "positions": [
+        27,
+        44,
+        85
+      ],
+      "word": 42
+    },
+    "038": {
+      "carrier": "BH01337",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            18,
+            32,
+            47
+          ],
+          "paths": 2,
+          "readings": 2,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            30,
+            39,
+            64
+          ],
+          "paths": 51,
+          "readings": 42,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": [
+            18,
+            32,
+            47
+          ],
+          "paths": 2,
+          "readings": 2,
+          "top_ties": 1
+        }
+      },
+      "donor": "BH00350",
+      "in_training": true,
+      "paragraph": 12,
+      "positions": [
+        12,
+        79,
+        90
+      ],
+      "word": 89
+    },
+    "039": {
+      "carrier": "BH00974",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            32,
+            37,
+            52
+          ],
+          "paths": 3,
+          "readings": 2,
+          "top_ties": 2
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            32,
+            37,
+            52
+          ],
+          "paths": 19,
+          "readings": 15,
+          "top_ties": 2
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00204",
+      "in_training": false,
+      "paragraph": 20,
+      "positions": [
+        45,
+        51,
+        83
+      ],
+      "word": 79
+    },
+    "040": {
+      "carrier": "BH02468",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            14,
+            34,
+            37
+          ],
+          "paths": 105,
+          "readings": 33,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH01910",
+      "in_training": true,
+      "paragraph": 3,
+      "positions": [
+        12,
+        44,
+        90
+      ],
+      "word": 45
+    },
+    "041": {
+      "carrier": "BH01653",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            19,
+            39,
+            43
+          ],
+          "paths": 3,
+          "readings": 2,
+          "top_ties": 2
+        },
+        "from_BB": {
+          "path": [
+            19,
+            39,
+            43
+          ],
+          "paths": 3,
+          "readings": 2,
+          "top_ties": 2
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            19,
+            39,
+            43
+          ],
+          "paths": 100,
+          "readings": 36,
+          "top_ties": 2
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH04259",
+      "in_training": false,
+      "paragraph": 3,
+      "positions": [
+        22,
+        31,
+        43
+      ],
+      "word": 11
+    },
+    "042": {
+      "carrier": "BH00430",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            34,
+            57,
+            73
+          ],
+          "paths": 1,
+          "readings": 1,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            35,
+            63,
+            82
+          ],
+          "paths": 21,
+          "readings": 13,
+          "top_ties": 2
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH03521",
+      "in_training": false,
+      "paragraph": 2,
+      "positions": [
+        38,
+        53,
+        65
+      ],
+      "word": 38
+    },
+    "043": {
+      "carrier": "BH02161",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            67,
+            73,
+            78
+          ],
+          "paths": 4,
+          "readings": 3,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            0,
+            52,
+            54
+          ],
+          "paths": 22,
+          "readings": 19,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00371",
+      "in_training": false,
+      "paragraph": 6,
+      "positions": [
+        27,
+        30,
+        85
+      ],
+      "word": 63
+    },
+    "044": {
+      "carrier": "BH00413",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            22,
+            31,
+            89
+          ],
+          "paths": 1,
+          "readings": 1,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            17,
+            25,
+            84
+          ],
+          "paths": 61,
+          "readings": 33,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH11424",
+      "in_training": true,
+      "paragraph": 2,
+      "positions": [
+        37,
+        64,
+        89
+      ],
+      "word": 66
+    },
+    "045": {
+      "carrier": "BH05290",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            33,
+            40,
+            73
+          ],
+          "paths": 8,
+          "readings": 5,
+          "top_ties": 2
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00458",
+      "in_training": false,
+      "paragraph": 17,
+      "positions": [
+        29,
+        66,
+        92
+      ],
+      "word": 12
+    },
+    "046": {
+      "carrier": "BH00060",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            5,
+            20,
+            26
+          ],
+          "paths": 53,
+          "readings": 30,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH01222",
+      "in_training": true,
+      "paragraph": 7,
+      "positions": [
+        36,
+        51,
+        77
+      ],
+      "word": 19
+    },
+    "047": {
+      "carrier": "BH00410",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            11,
+            53,
+            74
+          ],
+          "paths": 20,
+          "readings": 10,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00596",
+      "in_training": false,
+      "paragraph": 14,
+      "positions": [
+        16,
+        65,
+        70
+      ],
+      "word": 29
+    },
+    "048": {
+      "carrier": "BH01681",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            40,
+            80,
+            90
+          ],
+          "paths": 3,
+          "readings": 3,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            24,
+            29,
+            89
+          ],
+          "paths": 50,
+          "readings": 40,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00160",
+      "in_training": false,
+      "paragraph": 5,
+      "positions": [
+        20,
+        33,
+        74
+      ],
+      "word": 65
+    },
+    "049": {
+      "carrier": "BH02347",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            28,
+            33,
+            94
+          ],
+          "paths": 7,
+          "readings": 4,
+          "top_ties": 2
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            28,
+            65,
+            81
+          ],
+          "paths": 27,
+          "readings": 21,
+          "top_ties": 2
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00194",
+      "in_training": false,
+      "paragraph": 6,
+      "positions": [
+        21,
+        64,
+        82
+      ],
+      "word": 67
+    },
+    "050": {
+      "carrier": "BH00253",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            22,
+            31,
+            48
+          ],
+          "paths": 1,
+          "readings": 1,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            12,
+            63,
+            87
+          ],
+          "paths": 133,
+          "readings": 75,
+          "top_ties": 2
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH04080",
+      "in_training": true,
+      "paragraph": 5,
+      "positions": [
+        3,
+        12,
+        73
+      ],
+      "word": 30
+    },
+    "051": {
+      "carrier": "BH04260",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            34,
+            43,
+            89
+          ],
+          "paths": 72,
+          "readings": 36,
+          "top_ties": 2
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH03059",
+      "in_training": true,
+      "paragraph": 6,
+      "positions": [
+        18,
+        35,
+        93
+      ],
+      "word": 9
+    },
+    "052": {
+      "carrier": "BH04235",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            39,
+            43,
+            80
+          ],
+          "paths": 4,
+          "readings": 3,
+          "top_ties": 2
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            39,
+            60,
+            68
+          ],
+          "paths": 73,
+          "readings": 60,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH06531",
+      "in_training": true,
+      "paragraph": 2,
+      "positions": [
+        3,
+        72,
+        86
+      ],
+      "word": 47
+    },
+    "053": {
+      "carrier": "BH00376",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            49,
+            57,
+            68
+          ],
+          "paths": 44,
+          "readings": 6,
+          "top_ties": 7
+        },
+        "from_BB": {
+          "path": [
+            49,
+            57,
+            68
+          ],
+          "paths": 42,
+          "readings": 5,
+          "top_ties": 7
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            67,
+            89,
+            91
+          ],
+          "paths": 125,
+          "readings": 45,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": [
+            3,
+            16,
+            39
+          ],
+          "paths": 2,
+          "readings": 1,
+          "top_ties": 2
+        }
+      },
+      "donor": "BH07984",
+      "in_training": false,
+      "paragraph": 2,
+      "positions": [
+        6,
+        35,
+        59
+      ],
+      "word": 104
+    },
+    "054": {
+      "carrier": "BH07423",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            15,
+            31,
+            47
+          ],
+          "paths": 24,
+          "readings": 16,
+          "top_ties": 4
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH03810",
+      "in_training": true,
+      "paragraph": 2,
+      "positions": [
+        16,
+        21,
+        50
+      ],
+      "word": 28
+    },
+    "055": {
+      "carrier": "BH11888",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            33,
+            45,
+            91
+          ],
+          "paths": 40,
+          "readings": 12,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": [
+            47,
+            50,
+            73
+          ],
+          "paths": 30,
+          "readings": 6,
+          "top_ties": 5
+        },
+        "inventory": {
+          "path": [
+            47,
+            50,
+            73
+          ],
+          "paths": 30,
+          "readings": 6,
+          "top_ties": 5
+        },
+        "sum": {
+          "path": [
+            36,
+            40,
+            50
+          ],
+          "paths": 117,
+          "readings": 43,
+          "top_ties": 8
+        },
+        "three_letters": {
+          "path": [
+            47,
+            50,
+            73
+          ],
+          "paths": 30,
+          "readings": 6,
+          "top_ties": 5
+        }
+      },
+      "donor": "BH08338",
+      "in_training": true,
+      "paragraph": 2,
+      "positions": [
+        10,
+        46,
+        76
+      ],
+      "word": 30
+    },
+    "056": {
+      "carrier": "BH00289",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            68,
+            81,
+            85
+          ],
+          "paths": 43,
+          "readings": 30,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00277",
+      "in_training": false,
+      "paragraph": 23,
+      "positions": [
+        32,
+        39,
+        46
+      ],
+      "word": 43
+    },
+    "057": {
+      "carrier": "BH07959",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            57,
+            66,
+            91
+          ],
+          "paths": 22,
+          "readings": 19,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00264",
+      "in_training": false,
+      "paragraph": 8,
+      "positions": [
+        29,
+        64,
+        77
+      ],
+      "word": 19
+    },
+    "058": {
+      "carrier": "BH07979",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            1,
+            16,
+            20
+          ],
+          "paths": 2,
+          "readings": 2,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": [
+            1,
+            16,
+            20
+          ],
+          "paths": 2,
+          "readings": 2,
+          "top_ties": 1
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            7,
+            66,
+            89
+          ],
+          "paths": 70,
+          "readings": 33,
+          "top_ties": 2
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH01191",
+      "in_training": false,
+      "paragraph": 6,
+      "positions": [
+        0,
+        59,
+        72
+      ],
+      "word": 79
+    },
+    "059": {
+      "carrier": "BH00525",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            12,
+            51,
+            73
+          ],
+          "paths": 2,
+          "readings": 1,
+          "top_ties": 2
+        },
+        "from_BB": {
+          "path": [
+            12,
+            51,
+            73
+          ],
+          "paths": 2,
+          "readings": 1,
+          "top_ties": 2
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            29,
+            64,
+            66
+          ],
+          "paths": 75,
+          "readings": 29,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH04562",
+      "in_training": true,
+      "paragraph": 2,
+      "positions": [
+        19,
+        44,
+        69
+      ],
+      "word": 45
+    },
+    "060": {
+      "carrier": "BH11689",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            52,
+            68,
+            73
+          ],
+          "paths": 126,
+          "readings": 57,
+          "top_ties": 3
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH05908",
+      "in_training": true,
+      "paragraph": 1,
+      "positions": [
+        1,
+        31,
+        88
+      ],
+      "word": 34
+    },
+    "061": {
+      "carrier": "BH05941",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            61,
+            73,
+            84
+          ],
+          "paths": 1,
+          "readings": 1,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            75,
+            85,
+            87
+          ],
+          "paths": 80,
+          "readings": 65,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH02315",
+      "in_training": true,
+      "paragraph": 2,
+      "positions": [
+        9,
+        20,
+        64
+      ],
+      "word": 21
+    },
+    "062": {
+      "carrier": "BH00185",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            13,
+            18,
+            39
+          ],
+          "paths": 63,
+          "readings": 33,
+          "top_ties": 4
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH03386",
+      "in_training": false,
+      "paragraph": 2,
+      "positions": [
+        27,
+        47,
+        65
+      ],
+      "word": 57
+    },
+    "063": {
+      "carrier": "BH01758",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            13,
+            26,
+            62
+          ],
+          "paths": 12,
+          "readings": 10,
+          "top_ties": 2
+        },
+        "from_BB": {
+          "path": [
+            13,
+            26,
+            62
+          ],
+          "paths": 6,
+          "readings": 4,
+          "top_ties": 2
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            2,
+            37,
+            82
+          ],
+          "paths": 60,
+          "readings": 43,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH04671",
+      "in_training": false,
+      "paragraph": 2,
+      "positions": [
+        30,
+        38,
+        80
+      ],
+      "word": 20
+    },
+    "064": {
+      "carrier": "BH00795",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            0,
+            71,
+            80
+          ],
+          "paths": 38,
+          "readings": 13,
+          "top_ties": 4
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00107",
+      "in_training": true,
+      "paragraph": 24,
+      "positions": [
+        1,
+        9,
+        63
+      ],
+      "word": 83
+    },
+    "065": {
+      "carrier": "BH00128",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            37,
+            42,
+            50
+          ],
+          "paths": 4,
+          "readings": 4,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": [
+            37,
+            42,
+            50
+          ],
+          "paths": 4,
+          "readings": 4,
+          "top_ties": 1
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            5,
+            20,
+            42
+          ],
+          "paths": 112,
+          "readings": 57,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": [
+            37,
+            42,
+            50
+          ],
+          "paths": 4,
+          "readings": 4,
+          "top_ties": 1
+        }
+      },
+      "donor": "BH00438",
+      "in_training": false,
+      "paragraph": 19,
+      "positions": [
+        23,
+        58,
+        92
+      ],
+      "word": 37
+    },
+    "066": {
+      "carrier": "BH00051",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            11,
+            20,
+            28
+          ],
+          "paths": 4,
+          "readings": 2,
+          "top_ties": 3
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            70,
+            72,
+            75
+          ],
+          "paths": 39,
+          "readings": 25,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH01600",
+      "in_training": true,
+      "paragraph": 2,
+      "positions": [
+        12,
+        43,
+        62
+      ],
+      "word": 61
+    },
+    "067": {
+      "carrier": "BH03328",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            28,
+            30,
+            51
+          ],
+          "paths": 40,
+          "readings": 22,
+          "top_ties": 3
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00284",
+      "in_training": false,
+      "paragraph": 21,
+      "positions": [
+        51,
+        66,
+        74
+      ],
+      "word": 56
+    },
+    "068": {
+      "carrier": "BH00560",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            1,
+            59,
+            83
+          ],
+          "paths": 31,
+          "readings": 9,
+          "top_ties": 9
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00074",
+      "in_training": true,
+      "paragraph": 46,
+      "positions": [
+        13,
+        64,
+        85
+      ],
+      "word": 60
+    },
+    "069": {
+      "carrier": "BH00189",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            37,
+            62,
+            87
+          ],
+          "paths": 4,
+          "readings": 3,
+          "top_ties": 2
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            3,
+            18,
+            87
+          ],
+          "paths": 93,
+          "readings": 42,
+          "top_ties": 3
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00860",
+      "in_training": false,
+      "paragraph": 2,
+      "positions": [
+        22,
+        65,
+        71
+      ],
+      "word": 60
+    },
+    "070": {
+      "carrier": "BH01951",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            14,
+            22,
+            43
+          ],
+          "paths": 16,
+          "readings": 8,
+          "top_ties": 5
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            9,
+            34,
+            44
+          ],
+          "paths": 145,
+          "readings": 69,
+          "top_ties": 4
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH02721",
+      "in_training": true,
+      "paragraph": 3,
+      "positions": [
+        9,
+        54,
+        93
+      ],
+      "word": 78
+    },
+    "071": {
+      "carrier": "BH00176",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            32,
+            64,
+            72
+          ],
+          "paths": 25,
+          "readings": 12,
+          "top_ties": 2
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH02145",
+      "in_training": true,
+      "paragraph": 5,
+      "positions": [
+        9,
+        16,
+        89
+      ],
+      "word": 79
+    },
+    "072": {
+      "carrier": "BH01998",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            18,
+            33,
+            64
+          ],
+          "paths": 1,
+          "readings": 1,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            5,
+            20,
+            79
+          ],
+          "paths": 127,
+          "readings": 60,
+          "top_ties": 7
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH11780",
+      "in_training": true,
+      "paragraph": 2,
+      "positions": [
+        44,
+        73,
+        86
+      ],
+      "word": 14
+    },
+    "073": {
+      "carrier": "BH01361",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            7,
+            10,
+            31
+          ],
+          "paths": 22,
+          "readings": 15,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH04701",
+      "in_training": true,
+      "paragraph": 3,
+      "positions": [
+        17,
+        21,
+        46
+      ],
+      "word": 51
+    },
+    "074": {
+      "carrier": "BH00272",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            26,
+            44,
+            82
+          ],
+          "paths": 6,
+          "readings": 3,
+          "top_ties": 3
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            15,
+            18,
+            69
+          ],
+          "paths": 113,
+          "readings": 37,
+          "top_ties": 3
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH02726",
+      "in_training": false,
+      "paragraph": 2,
+      "positions": [
+        23,
+        52,
+        60
+      ],
+      "word": 91
+    },
+    "075": {
+      "carrier": "BH00027",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            9,
+            33,
+            55
+          ],
+          "paths": 9,
+          "readings": 9,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            6,
+            26,
+            59
+          ],
+          "paths": 58,
+          "readings": 44,
+          "top_ties": 2
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00833",
+      "in_training": true,
+      "paragraph": 6,
+      "positions": [
+        20,
+        48,
+        91
+      ],
+      "word": 27
+    },
+    "076": {
+      "carrier": "BH02124",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            53,
+            80,
+            94
+          ],
+          "paths": 1,
+          "readings": 1,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            1,
+            21,
+            80
+          ],
+          "paths": 12,
+          "readings": 8,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH03621",
+      "in_training": false,
+      "paragraph": 3,
+      "positions": [
+        31,
+        37,
+        87
+      ],
+      "word": 14
+    },
+    "077": {
+      "carrier": "BH00091",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            13,
+            43,
+            84
+          ],
+          "paths": 14,
+          "readings": 5,
+          "top_ties": 5
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            13,
+            43,
+            84
+          ],
+          "paths": 78,
+          "readings": 29,
+          "top_ties": 5
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00771",
+      "in_training": true,
+      "paragraph": 2,
+      "positions": [
+        25,
+        49,
+        64
+      ],
+      "word": 61
+    },
+    "078": {
+      "carrier": "BH00751",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            1,
+            12,
+            51
+          ],
+          "paths": 4,
+          "readings": 4,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            0,
+            3,
+            56
+          ],
+          "paths": 64,
+          "readings": 47,
+          "top_ties": 2
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH03595",
+      "in_training": false,
+      "paragraph": 5,
+      "positions": [
+        69,
+        71,
+        86
+      ],
+      "word": 15
+    },
+    "079": {
+      "carrier": "BH11778",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            7,
+            38,
+            81
+          ],
+          "paths": 1,
+          "readings": 1,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            55,
+            74,
+            85
+          ],
+          "paths": 16,
+          "readings": 12,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00720",
+      "in_training": false,
+      "paragraph": 15,
+      "positions": [
+        17,
+        89,
+        94
+      ],
+      "word": 61
+    },
+    "080": {
+      "carrier": "BH00010",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            19,
+            69,
+            80
+          ],
+          "paths": 4,
+          "readings": 2,
+          "top_ties": 3
+        },
+        "from_BB": {
+          "path": [
+            19,
+            69,
+            80
+          ],
+          "paths": 4,
+          "readings": 2,
+          "top_ties": 3
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            36,
+            44,
+            94
+          ],
+          "paths": 93,
+          "readings": 41,
+          "top_ties": 3
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00319",
+      "in_training": true,
+      "paragraph": 11,
+      "positions": [
+        43,
+        65,
+        76
+      ],
+      "word": 14
+    },
+    "081": {
+      "carrier": "BH01220",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            24,
+            77,
+            90
+          ],
+          "paths": 35,
+          "readings": 18,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH01286",
+      "in_training": false,
+      "paragraph": 6,
+      "positions": [
+        9,
+        27,
+        72
+      ],
+      "word": 70
+    },
+    "082": {
+      "carrier": "BH00542",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            56,
+            89,
+            92
+          ],
+          "paths": 1,
+          "readings": 1,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            18,
+            41,
+            89
+          ],
+          "paths": 66,
+          "readings": 32,
+          "top_ties": 4
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH04823",
+      "in_training": false,
+      "paragraph": 3,
+      "positions": [
+        3,
+        31,
+        41
+      ],
+      "word": 29
+    },
+    "083": {
+      "carrier": "BH02569",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            33,
+            39,
+            41
+          ],
+          "paths": 38,
+          "readings": 24,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00722",
+      "in_training": true,
+      "paragraph": 8,
+      "positions": [
+        0,
+        9,
+        68
+      ],
+      "word": 21
+    },
+    "084": {
+      "carrier": "BH01379",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            0,
+            64,
+            67
+          ],
+          "paths": 9,
+          "readings": 2,
+          "top_ties": 7
+        },
+        "from_BB": {
+          "path": [
+            0,
+            64,
+            67
+          ],
+          "paths": 9,
+          "readings": 2,
+          "top_ties": 7
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            0,
+            64,
+            67
+          ],
+          "paths": 52,
+          "readings": 26,
+          "top_ties": 7
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00453",
+      "in_training": true,
+      "paragraph": 21,
+      "positions": [
+        3,
+        8,
+        89
+      ],
+      "word": 92
+    },
+    "085": {
+      "carrier": "BH01510",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            5,
+            15,
+            58
+          ],
+          "paths": 1,
+          "readings": 1,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            53,
+            78,
+            84
+          ],
+          "paths": 66,
+          "readings": 30,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": [
+            5,
+            15,
+            58
+          ],
+          "paths": 1,
+          "readings": 1,
+          "top_ties": 1
+        }
+      },
+      "donor": "BH07908",
+      "in_training": true,
+      "paragraph": 2,
+      "positions": [
+        13,
+        19,
+        73
+      ],
+      "word": 107
+    },
+    "086": {
+      "carrier": "BH01075",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            0,
+            54,
+            58
+          ],
+          "paths": 2,
+          "readings": 1,
+          "top_ties": 2
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            55,
+            62,
+            70
+          ],
+          "paths": 64,
+          "readings": 30,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH08170",
+      "in_training": false,
+      "paragraph": 2,
+      "positions": [
+        4,
+        25,
+        46
+      ],
+      "word": 27
+    },
+    "087": {
+      "carrier": "BH00985",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            16,
+            70,
+            77
+          ],
+          "paths": 3,
+          "readings": 2,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            19,
+            32,
+            62
+          ],
+          "paths": 118,
+          "readings": 73,
+          "top_ties": 2
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00298",
+      "in_training": false,
+      "paragraph": 29,
+      "positions": [
+        15,
+        33,
+        67
+      ],
+      "word": 118
+    },
+    "088": {
+      "carrier": "BH02550",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            2,
+            84,
+            93
+          ],
+          "paths": 62,
+          "readings": 38,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00046",
+      "in_training": true,
+      "paragraph": 12,
+      "positions": [
+        44,
+        52,
+        71
+      ],
+      "word": 75
+    },
+    "089": {
+      "carrier": "BH06597",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            27,
+            54,
+            74
+          ],
+          "paths": 1,
+          "readings": 1,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            2,
+            46,
+            74
+          ],
+          "paths": 71,
+          "readings": 49,
+          "top_ties": 4
+        },
+        "three_letters": {
+          "path": [
+            27,
+            54,
+            74
+          ],
+          "paths": 1,
+          "readings": 1,
+          "top_ties": 1
+        }
+      },
+      "donor": "BH01083",
+      "in_training": false,
+      "paragraph": 6,
+      "positions": [
+        8,
+        30,
+        81
+      ],
+      "word": 53
+    },
+    "090": {
+      "carrier": "BH02278",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            7,
+            9,
+            90
+          ],
+          "paths": 2,
+          "readings": 2,
+          "top_ties": 2
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            7,
+            34,
+            43
+          ],
+          "paths": 50,
+          "readings": 21,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00715",
+      "in_training": true,
+      "paragraph": 5,
+      "positions": [
+        4,
+        70,
+        78
+      ],
+      "word": 47
+    },
+    "091": {
+      "carrier": "BH01259",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            8,
+            65,
+            92
+          ],
+          "paths": 11,
+          "readings": 8,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            8,
+            65,
+            92
+          ],
+          "paths": 84,
+          "readings": 68,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": [
+            7,
+            29,
+            44
+          ],
+          "paths": 2,
+          "readings": 1,
+          "top_ties": 2
+        }
+      },
+      "donor": "BH04866",
+      "in_training": true,
+      "paragraph": 3,
+      "positions": [
+        17,
+        63,
+        85
+      ],
+      "word": 33
+    },
+    "092": {
+      "carrier": "BH00229",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            1,
+            10,
+            49
+          ],
+          "paths": 76,
+          "readings": 35,
+          "top_ties": 2
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00562",
+      "in_training": false,
+      "paragraph": 10,
+      "positions": [
+        35,
+        64,
+        69
+      ],
+      "word": 27
+    },
+    "093": {
+      "carrier": "BH00555",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            28,
+            57,
+            67
+          ],
+          "paths": 91,
+          "readings": 47,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00078",
+      "in_training": false,
+      "paragraph": 58,
+      "positions": [
+        49,
+        77,
+        83
+      ],
+      "word": 75
+    },
+    "094": {
+      "carrier": "BH01799",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            39,
+            52,
+            78
+          ],
+          "paths": 66,
+          "readings": 44,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH01231",
+      "in_training": false,
+      "paragraph": 6,
+      "positions": [
+        45,
+        67,
+        73
+      ],
+      "word": 99
+    },
+    "095": {
+      "carrier": "BH01599",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            5,
+            19,
+            82
+          ],
+          "paths": 3,
+          "readings": 1,
+          "top_ties": 3
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            21,
+            26,
+            56
+          ],
+          "paths": 60,
+          "readings": 34,
+          "top_ties": 2
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00359",
+      "in_training": false,
+      "paragraph": 8,
+      "positions": [
+        55,
+        58,
+        72
+      ],
+      "word": 38
+    },
+    "096": {
+      "carrier": "BH00475",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            24,
+            36,
+            41
+          ],
+          "paths": 2,
+          "readings": 2,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            9,
+            14,
+            57
+          ],
+          "paths": 105,
+          "readings": 69,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH06472",
+      "in_training": false,
+      "paragraph": 11,
+      "positions": [
+        3,
+        8,
+        35
+      ],
+      "word": 50
+    },
+    "097": {
+      "carrier": "BH02577",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            9,
+            12,
+            16
+          ],
+          "paths": 13,
+          "readings": 5,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": [
+            9,
+            12,
+            16
+          ],
+          "paths": 10,
+          "readings": 3,
+          "top_ties": 1
+        },
+        "sum": {
+          "path": [
+            9,
+            12,
+            16
+          ],
+          "paths": 33,
+          "readings": 19,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": [
+            9,
+            12,
+            16
+          ],
+          "paths": 10,
+          "readings": 3,
+          "top_ties": 1
+        }
+      },
+      "donor": "BH01274",
+      "in_training": true,
+      "paragraph": 6,
+      "positions": [
+        0,
+        54,
+        69
+      ],
+      "word": 23
+    },
+    "098": {
+      "carrier": "BH07850",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            5,
+            55,
+            59
+          ],
+          "paths": 5,
+          "readings": 3,
+          "top_ties": 2
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            28,
+            34,
+            60
+          ],
+          "paths": 63,
+          "readings": 31,
+          "top_ties": 9
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00062",
+      "in_training": true,
+      "paragraph": 27,
+      "positions": [
+        63,
+        68,
+        78
+      ],
+      "word": 127
+    },
+    "099": {
+      "carrier": "BH00398",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            59,
+            77,
+            90
+          ],
+          "paths": 2,
+          "readings": 1,
+          "top_ties": 2
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            17,
+            28,
+            34
+          ],
+          "paths": 46,
+          "readings": 28,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00209",
+      "in_training": true,
+      "paragraph": 26,
+      "positions": [
+        4,
+        43,
+        94
+      ],
+      "word": 23
+    },
+    "100": {
+      "carrier": "BH07715",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            9,
+            26,
+            32
+          ],
+          "paths": 7,
+          "readings": 3,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            8,
+            64,
+            77
+          ],
+          "paths": 88,
+          "readings": 57,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": [
+            9,
+            26,
+            32
+          ],
+          "paths": 7,
+          "readings": 3,
+          "top_ties": 1
+        }
+      },
+      "donor": "BH08109",
+      "in_training": true,
+      "paragraph": 2,
+      "positions": [
+        12,
+        32,
+        70
+      ],
+      "word": 25
+    },
+    "101": {
+      "carrier": "BH00808",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            3,
+            42,
+            82
+          ],
+          "paths": 48,
+          "readings": 20,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00991",
+      "in_training": false,
+      "paragraph": 9,
+      "positions": [
+        29,
+        46,
+        82
+      ],
+      "word": 61
+    },
+    "102": {
+      "carrier": "BH01723",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            29,
+            47,
+            88
+          ],
+          "paths": 6,
+          "readings": 2,
+          "top_ties": 2
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            42,
+            74,
+            78
+          ],
+          "paths": 71,
+          "readings": 41,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH01050",
+      "in_training": false,
+      "paragraph": 5,
+      "positions": [
+        57,
+        79,
+        88
+      ],
+      "word": 118
+    },
+    "103": {
+      "carrier": "BH00960",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            28,
+            43,
+            83
+          ],
+          "paths": 12,
+          "readings": 7,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            1,
+            77,
+            80
+          ],
+          "paths": 97,
+          "readings": 54,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH05434",
+      "in_training": false,
+      "paragraph": 3,
+      "positions": [
+        3,
+        74,
+        83
+      ],
+      "word": 12
+    },
+    "104": {
+      "carrier": "BH00753",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            53,
+            79,
+            85
+          ],
+          "paths": 4,
+          "readings": 3,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            1,
+            58,
+            70
+          ],
+          "paths": 134,
+          "readings": 42,
+          "top_ties": 10
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00502",
+      "in_training": false,
+      "paragraph": 6,
+      "positions": [
+        9,
+        40,
+        93
+      ],
+      "word": 81
+    },
+    "105": {
+      "carrier": "BH00776",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            36,
+            46,
+            67
+          ],
+          "paths": 2,
+          "readings": 1,
+          "top_ties": 2
+        },
+        "from_BB": {
+          "path": [
+            36,
+            46,
+            67
+          ],
+          "paths": 2,
+          "readings": 1,
+          "top_ties": 2
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            4,
+            71,
+            93
+          ],
+          "paths": 86,
+          "readings": 43,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH02655",
+      "in_training": false,
+      "paragraph": 3,
+      "positions": [
+        40,
+        63,
+        72
+      ],
+      "word": 82
+    },
+    "106": {
+      "carrier": "BH02763",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            7,
+            85,
+            88
+          ],
+          "paths": 5,
+          "readings": 4,
+          "top_ties": 3
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            7,
+            85,
+            88
+          ],
+          "paths": 9,
+          "readings": 7,
+          "top_ties": 6
+        },
+        "three_letters": {
+          "path": [
+            26,
+            31,
+            61
+          ],
+          "paths": 1,
+          "readings": 1,
+          "top_ties": 1
+        }
+      },
+      "donor": "BH00809",
+      "in_training": false,
+      "paragraph": 5,
+      "positions": [
+        1,
+        17,
+        92
+      ],
+      "word": 124
+    },
+    "107": {
+      "carrier": "BH00451",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            70,
+            81,
+            92
+          ],
+          "paths": 4,
+          "readings": 2,
+          "top_ties": 2
+        },
+        "from_BB": {
+          "path": [
+            70,
+            81,
+            92
+          ],
+          "paths": 2,
+          "readings": 1,
+          "top_ties": 2
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            4,
+            9,
+            34
+          ],
+          "paths": 39,
+          "readings": 21,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH02585",
+      "in_training": false,
+      "paragraph": 3,
+      "positions": [
+        15,
+        67,
+        69
+      ],
+      "word": 61
+    },
+    "108": {
+      "carrier": "BH00535",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            2,
+            33,
+            35
+          ],
+          "paths": 40,
+          "readings": 12,
+          "top_ties": 5
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH02403",
+      "in_training": false,
+      "paragraph": 3,
+      "positions": [
+        18,
+        43,
+        61
+      ],
+      "word": 28
+    },
+    "109": {
+      "carrier": "BH04857",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            30,
+            52,
+            80
+          ],
+          "paths": 20,
+          "readings": 7,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": [
+            19,
+            21,
+            30
+          ],
+          "paths": 5,
+          "readings": 2,
+          "top_ties": 3
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            30,
+            52,
+            80
+          ],
+          "paths": 50,
+          "readings": 33,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": [
+            0,
+            41,
+            83
+          ],
+          "paths": 17,
+          "readings": 5,
+          "top_ties": 7
+        }
+      },
+      "donor": "BH05314",
+      "in_training": true,
+      "paragraph": 2,
+      "positions": [
+        9,
+        29,
+        44
+      ],
+      "word": 27
+    },
+    "110": {
+      "carrier": "BH00342",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            25,
+            82,
+            85
+          ],
+          "paths": 5,
+          "readings": 2,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            12,
+            28,
+            32
+          ],
+          "paths": 28,
+          "readings": 24,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": [
+            25,
+            38,
+            47
+          ],
+          "paths": 4,
+          "readings": 1,
+          "top_ties": 4
+        }
+      },
+      "donor": "BH01952",
+      "in_training": false,
+      "paragraph": 3,
+      "positions": [
+        19,
+        45,
+        83
+      ],
+      "word": 170
+    },
+    "111": {
+      "carrier": "BH00685",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            2,
+            13,
+            89
+          ],
+          "paths": 1,
+          "readings": 1,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            11,
+            19,
+            45
+          ],
+          "paths": 72,
+          "readings": 45,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH03509",
+      "in_training": true,
+      "paragraph": 2,
+      "positions": [
+        12,
+        17,
+        61
+      ],
+      "word": 15
+    },
+    "112": {
+      "carrier": "BH01936",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            6,
+            12,
+            56
+          ],
+          "paths": 58,
+          "readings": 31,
+          "top_ties": 4
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH01104",
+      "in_training": false,
+      "paragraph": 5,
+      "positions": [
+        0,
+        26,
+        70
+      ],
+      "word": 50
+    },
+    "113": {
+      "carrier": "BH07893",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            22,
+            77,
+            82
+          ],
+          "paths": 9,
+          "readings": 5,
+          "top_ties": 2
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            5,
+            8,
+            61
+          ],
+          "paths": 103,
+          "readings": 56,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH01371",
+      "in_training": false,
+      "paragraph": 5,
+      "positions": [
+        16,
+        64,
+        81
+      ],
+      "word": 37
+    },
+    "114": {
+      "carrier": "BH06329",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            0,
+            54,
+            82
+          ],
+          "paths": 32,
+          "readings": 17,
+          "top_ties": 6
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00196",
+      "in_training": false,
+      "paragraph": 6,
+      "positions": [
+        51,
+        58,
+        92
+      ],
+      "word": 126
+    },
+    "115": {
+      "carrier": "BH00037",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            51,
+            53,
+            86
+          ],
+          "paths": 1,
+          "readings": 1,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            0,
+            19,
+            77
+          ],
+          "paths": 51,
+          "readings": 32,
+          "top_ties": 4
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH10487",
+      "in_training": false,
+      "paragraph": 2,
+      "positions": [
+        19,
+        31,
+        63
+      ],
+      "word": 44
+    },
+    "116": {
+      "carrier": "BH00467",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            1,
+            15,
+            30
+          ],
+          "paths": 93,
+          "readings": 35,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH01356",
+      "in_training": false,
+      "paragraph": 6,
+      "positions": [
+        1,
+        19,
+        39
+      ],
+      "word": 66
+    },
+    "117": {
+      "carrier": "BH01578",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            45,
+            53,
+            69
+          ],
+          "paths": 11,
+          "readings": 3,
+          "top_ties": 4
+        },
+        "from_BB": {
+          "path": [
+            45,
+            53,
+            69
+          ],
+          "paths": 11,
+          "readings": 3,
+          "top_ties": 4
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            16,
+            56,
+            89
+          ],
+          "paths": 85,
+          "readings": 20,
+          "top_ties": 4
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH03406",
+      "in_training": true,
+      "paragraph": 2,
+      "positions": [
+        51,
+        70,
+        79
+      ],
+      "word": 21
+    },
+    "118": {
+      "carrier": "BH01431",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            43,
+            50,
+            91
+          ],
+          "paths": 14,
+          "readings": 5,
+          "top_ties": 3
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            43,
+            50,
+            91
+          ],
+          "paths": 120,
+          "readings": 51,
+          "top_ties": 3
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00190",
+      "in_training": false,
+      "paragraph": 22,
+      "positions": [
+        4,
+        38,
+        84
+      ],
+      "word": 61
+    },
+    "119": {
+      "carrier": "BH00927",
+      "clean_results": {
+        "distinct": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            9,
+            83,
+            85
+          ],
+          "paths": 59,
+          "readings": 26,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH01572",
+      "in_training": false,
+      "paragraph": 5,
+      "positions": [
+        6,
+        55,
+        81
+      ],
+      "word": 37
+    },
+    "120": {
+      "carrier": "BH03041",
+      "clean_results": {
+        "distinct": {
+          "path": [
+            6,
+            29,
+            65
+          ],
+          "paths": 1,
+          "readings": 1,
+          "top_ties": 1
+        },
+        "from_BB": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "inventory": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        },
+        "sum": {
+          "path": [
+            29,
+            51,
+            79
+          ],
+          "paths": 84,
+          "readings": 30,
+          "top_ties": 1
+        },
+        "three_letters": {
+          "path": null,
+          "paths": 0,
+          "readings": 0,
+          "top_ties": 0
+        }
+      },
+      "donor": "BH00258",
+      "in_training": false,
+      "paragraph": 14,
+      "positions": [
+        66,
+        76,
+        78
+      ],
+      "word": 107
+    }
+  },
+  "examples": {
+    "ar": {
+      "case": "001",
+      "counts": {
+        "distinct": 4,
+        "from_BB": 3,
+        "inventory": 1,
+        "sum": 16,
+        "three_letters": 1
+      },
+      "name": "السبحان",
+      "positions": [
+        38,
+        63,
+        71
+      ],
+      "target": "ما يفوح به",
+      "value": 152
+    },
+    "fa": {
+      "case": "062",
+      "counts": {
+        "distinct": 4,
+        "from_BB": 0,
+        "inventory": 4,
+        "sum": 39,
+        "three_letters": 4
+      },
+      "name": "المعين",
+      "positions": [
+        28,
+        48,
+        66
+      ],
+      "target": "كه جميع بان",
+      "value": 201
+    }
+  },
+  "stats": {
+    "all": {
+      "distinct": {
+        "attempted": 120,
+        "background_correct": 0,
+        "background_hit": 77,
+        "cases": 120,
+        "first_word": 97,
+        "median_readings": 4.0,
+        "only_one_reading": 12,
+        "positions": 50,
+        "readings": 539,
+        "words": 94
+      },
+      "from_BB": {
+        "attempted": 48,
+        "background_correct": 1,
+        "background_hit": 21,
+        "cases": 120,
+        "first_word": 23,
+        "median_readings": 0.0,
+        "only_one_reading": 17,
+        "positions": 10,
+        "readings": 116,
+        "words": 21
+      },
+      "inventory": {
+        "attempted": 120,
+        "background_correct": 1,
+        "background_hit": 2,
+        "cases": 120,
+        "first_word": 110,
+        "median_readings": 2.0,
+        "only_one_reading": 35,
+        "positions": 54,
+        "readings": 287,
+        "words": 106
+      },
+      "sum": {
+        "attempted": 120,
+        "background_correct": 0,
+        "background_hit": 120,
+        "cases": 120,
+        "first_word": 57,
+        "median_readings": 39.5,
+        "only_one_reading": 0,
+        "positions": 31,
+        "readings": 4825,
+        "words": 55
+      },
+      "three_letters": {
+        "attempted": 120,
+        "background_correct": 1,
+        "background_hit": 16,
+        "cases": 120,
+        "first_word": 110,
+        "median_readings": 2.0,
+        "only_one_reading": 29,
+        "positions": 54,
+        "readings": 322,
+        "words": 106
+      }
+    },
+    "ar": {
+      "distinct": {
+        "attempted": 60,
+        "background_correct": 0,
+        "background_hit": 35,
+        "cases": 60,
+        "first_word": 49,
+        "only_one_reading": 7,
+        "positions": 25,
+        "readings": 261,
+        "words": 46
+      },
+      "from_BB": {
+        "attempted": 26,
+        "background_correct": 1,
+        "background_hit": 13,
+        "cases": 60,
+        "first_word": 13,
+        "only_one_reading": 9,
+        "positions": 6,
+        "readings": 65,
+        "words": 12
+      },
+      "inventory": {
+        "attempted": 60,
+        "background_correct": 1,
+        "background_hit": 1,
+        "cases": 60,
+        "first_word": 57,
+        "only_one_reading": 12,
+        "positions": 27,
+        "readings": 153,
+        "words": 54
+      },
+      "sum": {
+        "attempted": 60,
+        "background_correct": 0,
+        "background_hit": 60,
+        "cases": 60,
+        "first_word": 30,
+        "only_one_reading": 0,
+        "positions": 17,
+        "readings": 2468,
+        "words": 29
+      },
+      "three_letters": {
+        "attempted": 60,
+        "background_correct": 1,
+        "background_hit": 7,
+        "cases": 60,
+        "first_word": 57,
+        "only_one_reading": 11,
+        "positions": 27,
+        "readings": 166,
+        "words": 54
+      }
+    },
+    "fa": {
+      "distinct": {
+        "attempted": 60,
+        "background_correct": 0,
+        "background_hit": 42,
+        "cases": 60,
+        "first_word": 48,
+        "only_one_reading": 5,
+        "positions": 25,
+        "readings": 278,
+        "words": 48
+      },
+      "from_BB": {
+        "attempted": 22,
+        "background_correct": 0,
+        "background_hit": 8,
+        "cases": 60,
+        "first_word": 10,
+        "only_one_reading": 8,
+        "positions": 4,
+        "readings": 51,
+        "words": 9
+      },
+      "inventory": {
+        "attempted": 60,
+        "background_correct": 0,
+        "background_hit": 1,
+        "cases": 60,
+        "first_word": 53,
+        "only_one_reading": 23,
+        "positions": 27,
+        "readings": 134,
+        "words": 52
+      },
+      "sum": {
+        "attempted": 60,
+        "background_correct": 0,
+        "background_hit": 60,
+        "cases": 60,
+        "first_word": 27,
+        "only_one_reading": 0,
+        "positions": 14,
+        "readings": 2357,
+        "words": 26
+      },
+      "three_letters": {
+        "attempted": 60,
+        "background_correct": 0,
+        "background_hit": 9,
+        "cases": 60,
+        "first_word": 53,
+        "only_one_reading": 18,
+        "positions": 27,
+        "readings": 156,
+        "words": 52
+      }
+    },
+    "seen": {
+      "distinct": {
+        "attempted": 51,
+        "background_correct": 0,
+        "background_hit": 33,
+        "cases": 51,
+        "first_word": 43,
+        "only_one_reading": 2,
+        "positions": 19,
+        "readings": 251,
+        "words": 43
+      },
+      "from_BB": {
+        "attempted": 21,
+        "background_correct": 1,
+        "background_hit": 9,
+        "cases": 51,
+        "first_word": 11,
+        "only_one_reading": 5,
+        "positions": 3,
+        "readings": 54,
+        "words": 10
+      },
+      "inventory": {
+        "attempted": 51,
+        "background_correct": 1,
+        "background_hit": 2,
+        "cases": 51,
+        "first_word": 46,
+        "only_one_reading": 9,
+        "positions": 20,
+        "readings": 128,
+        "words": 46
+      },
+      "sum": {
+        "attempted": 51,
+        "background_correct": 0,
+        "background_hit": 51,
+        "cases": 51,
+        "first_word": 34,
+        "only_one_reading": 0,
+        "positions": 16,
+        "readings": 2153,
+        "words": 34
+      },
+      "three_letters": {
+        "attempted": 51,
+        "background_correct": 1,
+        "background_hit": 8,
+        "cases": 51,
+        "first_word": 46,
+        "only_one_reading": 7,
+        "positions": 20,
+        "readings": 146,
+        "words": 46
+      }
+    },
+    "unseen": {
+      "distinct": {
+        "attempted": 69,
+        "background_correct": 0,
+        "background_hit": 44,
+        "cases": 69,
+        "first_word": 54,
+        "only_one_reading": 10,
+        "positions": 31,
+        "readings": 288,
+        "words": 51
+      },
+      "from_BB": {
+        "attempted": 27,
+        "background_correct": 0,
+        "background_hit": 12,
+        "cases": 69,
+        "first_word": 12,
+        "only_one_reading": 12,
+        "positions": 7,
+        "readings": 62,
+        "words": 11
+      },
+      "inventory": {
+        "attempted": 69,
+        "background_correct": 0,
+        "background_hit": 0,
+        "cases": 69,
+        "first_word": 64,
+        "only_one_reading": 26,
+        "positions": 34,
+        "readings": 159,
+        "words": 60
+      },
+      "sum": {
+        "attempted": 69,
+        "background_correct": 0,
+        "background_hit": 69,
+        "cases": 69,
+        "first_word": 23,
+        "only_one_reading": 0,
+        "positions": 15,
+        "readings": 2672,
+        "words": 21
+      },
+      "three_letters": {
+        "attempted": 69,
+        "background_correct": 0,
+        "background_hit": 8,
+        "cases": 69,
+        "first_word": 64,
+        "only_one_reading": 22,
+        "positions": 34,
+        "readings": 176,
+        "words": 60
+      }
+    }
+  }
+}

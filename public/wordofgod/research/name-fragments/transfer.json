@@ -1,0 +1,6683 @@
+{
+  "bands": [
+    [
+      "الوهاب",
+      "الهادي",
+      "الله",
+      "الولي",
+      "الباطن",
+      "الديان",
+      "الدليل",
+      "العدد"
+    ],
+    [
+      "الحليم",
+      "المنهج",
+      "المبين",
+      "المزين",
+      "الجامع",
+      "المكون",
+      "السبحان",
+      "المنزل"
+    ],
+    [
+      "اللطيف",
+      "المؤمن",
+      "الكفيل",
+      "المعين",
+      "المقبل",
+      "السميع",
+      "المريب",
+      "المطرز"
+    ],
+    [
+      "البرهان",
+      "الرحيم",
+      "الكريم",
+      "الرابع",
+      "البصير",
+      "القهار",
+      "الميسر",
+      "الرقيب"
+    ],
+    [
+      "الشديد",
+      "السريع",
+      "الناصر",
+      "الرفيع",
+      "الثاني",
+      "المثني",
+      "الخير",
+      "الذاكر",
+      "الرضي",
+      "المغني",
+      "الناظر"
+    ]
+  ],
+  "before_dedup": 7570,
+  "census": {
+    "3": {
+      "different": 713,
+      "distinct": 7739,
+      "reordered": 238,
+      "same": 1236,
+      "shared_sets": 357,
+      "size": 2686558,
+      "unique_sets": 2351,
+      "value": 141719
+    },
+    "4": {
+      "distinct": 8,
+      "shared_sets": 0,
+      "size": 538047,
+      "unique_sets": 8,
+      "value": 13247
+    }
+  },
+  "languages": {
+    "ar": 6183,
+    "fa": 1366
+  },
+  "per_name": {
+    "الباطن": {
+      "four": 0,
+      "inventory": 0,
+      "n": 54,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "البرهان": {
+      "four": 0,
+      "inventory": 1,
+      "n": 186,
+      "new_pairs": 0,
+      "three": 2
+    },
+    "البصير": {
+      "four": 0,
+      "inventory": 0,
+      "n": 100,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "الثاني": {
+      "four": 0,
+      "inventory": 0,
+      "n": 16,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "الجامع": {
+      "four": 0,
+      "inventory": 0,
+      "n": 2,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "الحليم": {
+      "four": 0,
+      "inventory": 0,
+      "n": 4,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "الخير": {
+      "four": 0,
+      "inventory": 0,
+      "n": 54,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "الدليل": {
+      "four": 0,
+      "inventory": 0,
+      "n": 41,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "الديان": {
+      "four": 0,
+      "inventory": 0,
+      "n": 4,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "الذاكر": {
+      "four": 0,
+      "inventory": 1,
+      "n": 47,
+      "new_pairs": 0,
+      "three": 1
+    },
+    "الرابع": {
+      "four": 0,
+      "inventory": 0,
+      "n": 4,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "الرحيم": {
+      "four": 0,
+      "inventory": 0,
+      "n": 251,
+      "new_pairs": 0,
+      "three": 1
+    },
+    "الرضي": {
+      "four": 0,
+      "inventory": 0,
+      "n": 2,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "الرفيع": {
+      "four": 0,
+      "inventory": 0,
+      "n": 136,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "الرقيب": {
+      "four": 0,
+      "inventory": 0,
+      "n": 4,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "السبحان": {
+      "four": 0,
+      "inventory": 0,
+      "n": 67,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "السريع": {
+      "four": 0,
+      "inventory": 0,
+      "n": 4,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "السميع": {
+      "four": 0,
+      "inventory": 0,
+      "n": 78,
+      "new_pairs": 0,
+      "three": 1
+    },
+    "الشديد": {
+      "four": 0,
+      "inventory": 0,
+      "n": 7,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "العدد": {
+      "four": 0,
+      "inventory": 0,
+      "n": 2,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "القهار": {
+      "four": 0,
+      "inventory": 0,
+      "n": 20,
+      "new_pairs": 0,
+      "three": 1
+    },
+    "الكريم": {
+      "four": 0,
+      "inventory": 3,
+      "n": 683,
+      "new_pairs": 0,
+      "three": 13
+    },
+    "الكفيل": {
+      "four": 0,
+      "inventory": 0,
+      "n": 1,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "اللطيف": {
+      "four": 0,
+      "inventory": 0,
+      "n": 11,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "الله": {
+      "four": 0,
+      "inventory": 0,
+      "n": 4649,
+      "new_pairs": 0,
+      "three": 1
+    },
+    "المؤمن": {
+      "four": 0,
+      "inventory": 0,
+      "n": 25,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "المبين": {
+      "four": 0,
+      "inventory": 0,
+      "n": 442,
+      "new_pairs": 0,
+      "three": 3
+    },
+    "المثني": {
+      "four": 0,
+      "inventory": 0,
+      "n": 1,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "المريب": {
+      "four": 0,
+      "inventory": 0,
+      "n": 2,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "المزين": {
+      "four": 0,
+      "inventory": 0,
+      "n": 2,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "المطرز": {
+      "four": 0,
+      "inventory": 0,
+      "n": 1,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "المعين": {
+      "four": 0,
+      "inventory": 0,
+      "n": 11,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "المغني": {
+      "four": 0,
+      "inventory": 0,
+      "n": 1,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "المقبل": {
+      "four": 0,
+      "inventory": 1,
+      "n": 77,
+      "new_pairs": 0,
+      "three": 1
+    },
+    "المكون": {
+      "four": 0,
+      "inventory": 0,
+      "n": 1,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "المنزل": {
+      "four": 0,
+      "inventory": 1,
+      "n": 31,
+      "new_pairs": 0,
+      "three": 1
+    },
+    "المنهج": {
+      "four": 0,
+      "inventory": 0,
+      "n": 2,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "الميسر": {
+      "four": 0,
+      "inventory": 0,
+      "n": 1,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "الناصر": {
+      "four": 0,
+      "inventory": 0,
+      "n": 5,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "الناظر": {
+      "four": 0,
+      "inventory": 0,
+      "n": 228,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "الهادي": {
+      "four": 0,
+      "inventory": 0,
+      "n": 7,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "الولي": {
+      "four": 0,
+      "inventory": 0,
+      "n": 4,
+      "new_pairs": 0,
+      "three": 0
+    },
+    "الوهاب": {
+      "four": 0,
+      "inventory": 0,
+      "n": 281,
+      "new_pairs": 0,
+      "three": 0
+    }
+  },
+  "readings": {
+    "3": {
+      "ابدعه و كل": {
+        "kind": "different",
+        "letters": "ابدعكلهو",
+        "location": [
+          "BH00915",
+          2,
+          81
+        ],
+        "value": 138
+      },
+      "ابنك مهدي و": {
+        "kind": "different",
+        "letters": "ابدكمنهوي",
+        "location": [
+          "BH02753",
+          93,
+          55
+        ],
+        "value": 138
+      },
+      "ابهي من كل": {
+        "kind": "same",
+        "letters": "ابكلمنهي",
+        "location": [
+          "BH03890",
+          2,
+          29
+        ],
+        "value": 158
+      },
+      "احد لو ينفق": {
+        "kind": "different",
+        "letters": "احدفقلنوي",
+        "location": [
+          "BH00094",
+          14,
+          23
+        ],
+        "value": 289
+      },
+      "ادعيت قم و": {
+        "kind": "different",
+        "letters": "اتدعقموي",
+        "location": [
+          "BH01989",
+          23,
+          25
+        ],
+        "value": 631
+      },
+      "ارض ك عليه": {
+        "kind": "different",
+        "letters": "ارضعكلهي",
+        "location": [
+          "BH00024",
+          51,
+          117
+        ],
+        "value": 1136
+      },
+      "از حرف كلمه": {
+        "kind": "same",
+        "letters": "احرزفكلمه",
+        "location": [
+          "BH01260",
+          2,
+          35
+        ],
+        "value": 391
+      },
+      "از عين حجر": {
+        "kind": "different",
+        "letters": "اجحرزعني",
+        "location": [
+          "BH00088",
+          14,
+          98
+        ],
+        "value": 349
+      },
+      "از وهن كلي": {
+        "kind": "different",
+        "letters": "ازكلنهوي",
+        "location": [
+          "BH10673",
+          2,
+          19
+        ],
+        "value": 129
+      },
+      "از يكطرف و": {
+        "kind": "different",
+        "letters": "ارزطفكوي",
+        "location": [
+          "BH00069",
+          75,
+          17
+        ],
+        "value": 333
+      },
+      "افقي و عمل": {
+        "kind": "different",
+        "letters": "اعفقلموي",
+        "location": [
+          "BH07393",
+          3,
+          18
+        ],
+        "value": 337
+      },
+      "اقدس كل يوم": {
+        "kind": "different",
+        "letters": "ادسقكلموي",
+        "location": [
+          "BH05989",
+          2,
+          66
+        ],
+        "value": 271
+      },
+      "البحر و من": {
+        "kind": "reordered",
+        "letters": "ابحرلمنو",
+        "location": [
+          "BH00016",
+          2,
+          8
+        ],
+        "value": 337
+      },
+      "البعد و كم": {
+        "kind": "different",
+        "letters": "ابدعكلمو",
+        "location": [
+          "BH04534",
+          3,
+          30
+        ],
+        "value": 173
+      },
+      "البعد و من": {
+        "kind": "different",
+        "letters": "ابدعلمنو",
+        "location": [
+          "BH00059",
+          39,
+          136
+        ],
+        "value": 203
+      },
+      "البعد و هم": {
+        "kind": "different",
+        "letters": "ابدعلمهو",
+        "location": [
+          "BH00372",
+          2,
+          163
+        ],
+        "value": 158
+      },
+      "الجنة حق و": {
+        "kind": "same",
+        "letters": "اةجحقلنو",
+        "location": [
+          "BH01262",
+          7,
+          45
+        ],
+        "value": 203
+      },
+      "الدين و رحمة": {
+        "kind": "same",
+        "letters": "اةحدرلمنوي",
+        "location": [
+          "BH00156",
+          6,
+          101
+        ],
+        "value": 354
+      },
+      "الدين و سمع": {
+        "kind": "different",
+        "letters": "ادسعلمنوي",
+        "location": [
+          "BH05151",
+          2,
+          22
+        ],
+        "value": 271
+      },
+      "الذكر من في": {
+        "kind": "reordered",
+        "letters": "اذرفكلمني",
+        "location": [
+          "BH05660",
+          4,
+          34
+        ],
+        "value": 1131
+      },
+      "الذي فك من": {
+        "kind": "different",
+        "letters": "اذفكلمني",
+        "location": [
+          "BH08467",
+          1,
+          16
+        ],
+        "value": 931
+      },
+      "الذي من ورد": {
+        "kind": "reordered",
+        "letters": "ادذرلمنوي",
+        "location": [
+          "BH03276",
+          3,
+          75
+        ],
+        "value": 1041
+      },
+      "الذي ورد من": {
+        "kind": "same",
+        "letters": "ادذرلمنوي",
+        "location": [
+          "BH00396",
+          5,
+          5
+        ],
+        "value": 1041
+      },
+      "الذين معه و": {
+        "kind": "different",
+        "letters": "اذعلمنهوي",
+        "location": [
+          "BH01650",
+          6,
+          105
+        ],
+        "value": 912
+      },
+      "السجن في حبه": {
+        "kind": "different",
+        "letters": "ابجحسفلنهي",
+        "location": [
+          "BH00262",
+          7,
+          129
+        ],
+        "value": 249
+      },
+      "السكر من في": {
+        "kind": "reordered",
+        "letters": "ارسفكلمني",
+        "location": [
+          "BH04089",
+          6,
+          15
+        ],
+        "value": 491
+      },
+      "القدس في جنة": {
+        "kind": "reordered",
+        "letters": "اةجدسفقلني",
+        "location": [
+          "BH03457",
+          2,
+          41
+        ],
+        "value": 343
+      },
+      "القدس و كن": {
+        "kind": "different",
+        "letters": "ادسقكلنو",
+        "location": [
+          "BH11733",
+          6,
+          70
+        ],
+        "value": 271
+      },
+      "القدم و عن": {
+        "kind": "reordered",
+        "letters": "ادعقلمنو",
+        "location": [
+          "BH08338",
+          2,
+          30
+        ],
+        "value": 301
+      },
+      "القدم و في": {
+        "kind": "same",
+        "letters": "ادفقلموي",
+        "location": [
+          "BH02555",
+          4,
+          21
+        ],
+        "value": 271
+      },
+      "القدم و كن": {
+        "kind": "different",
+        "letters": "ادقكلمنو",
+        "location": [
+          "BH02222",
+          1,
+          23
+        ],
+        "value": 251
+      },
+      "الهي من عبدك": {
+        "kind": "different",
+        "letters": "ابدعكلمنهي",
+        "location": [
+          "BH06188",
+          4,
+          4
+        ],
+        "value": 232
+      },
+      "الهي و زبر": {
+        "kind": "different",
+        "letters": "ابرزلهوي",
+        "location": [
+          "BH00024",
+          74,
+          11
+        ],
+        "value": 261
+      },
+      "الي عبدك و": {
+        "kind": "different",
+        "letters": "ابدعكلوي",
+        "location": [
+          "BH00055",
+          37,
+          25
+        ],
+        "value": 143
+      },
+      "الي قبره و": {
+        "kind": "different",
+        "letters": "ابرقلهوي",
+        "location": [
+          "BH02089",
+          4,
+          94
+        ],
+        "value": 354
+      },
+      "الي م ترقدون": {
+        "kind": "different",
+        "letters": "اتدرقلمنوي",
+        "location": [
+          "BH00271",
+          19,
+          23
+        ],
+        "value": 841
+      },
+      "الي نقطة و": {
+        "kind": "same",
+        "letters": "اةطقلنوي",
+        "location": [
+          "BH00004",
+          279,
+          9
+        ],
+        "value": 211
+      },
+      "الي وجه عز": {
+        "kind": "different",
+        "letters": "اجزعلهوي",
+        "location": [
+          "BH00516",
+          17,
+          68
+        ],
+        "value": 132
+      },
+      "الي وجه من": {
+        "kind": "same",
+        "letters": "اجلمنهوي",
+        "location": [
+          "BH06223",
+          5,
+          8
+        ],
+        "value": 145
+      },
+      "اليك و سمعن": {
+        "kind": "different",
+        "letters": "اسعكلمنوي",
+        "location": [
+          "BH06025",
+          2,
+          38
+        ],
+        "value": 287
+      },
+      "امر بديع و": {
+        "kind": "same",
+        "letters": "ابدرعموي",
+        "location": [
+          "BH00057",
+          20,
+          80
+        ],
+        "value": 333
+      },
+      "امري كه نزد": {
+        "kind": "different",
+        "letters": "ادرزكمنهي",
+        "location": [
+          "BH06256",
+          3,
+          2
+        ],
+        "value": 337
+      },
+      "ان تقديس و": {
+        "kind": "different",
+        "letters": "اتدسقنوي",
+        "location": [
+          "BH06094",
+          1,
+          48
+        ],
+        "value": 631
+      },
+      "ان ربك شهيد": {
+        "kind": "different",
+        "letters": "ابدرشكنهي",
+        "location": [
+          "BH00007",
+          25,
+          71
+        ],
+        "value": 592
+      },
+      "ان ربك يشهد": {
+        "kind": "different",
+        "letters": "ابدرشكنهي",
+        "location": [
+          "BH00671",
+          11,
+          8
+        ],
+        "value": 592
+      },
+      "ان ربي لهو": {
+        "kind": "different",
+        "letters": "ابرلنهوي",
+        "location": [
+          "BH00041",
+          25,
+          82
+        ],
+        "value": 304
+      },
+      "ان كلمه بديع": {
+        "kind": "different",
+        "letters": "ابدعكلمنهي",
+        "location": [
+          "BH00112",
+          13,
+          119
+        ],
+        "value": 232
+      },
+      "ان ورد علي": {
+        "kind": "different",
+        "letters": "ادرعلنوي",
+        "location": [
+          "BH01560",
+          2,
+          17
+        ],
+        "value": 371
+      },
+      "ان يقدسك و": {
+        "kind": "same",
+        "letters": "ادسقكنوي",
+        "location": [
+          "BH01131",
+          2,
+          69
+        ],
+        "value": 251
+      },
+      "انت في وهم": {
+        "kind": "different",
+        "letters": "اتفمنهوي",
+        "location": [
+          "BH03377",
+          3,
+          52
+        ],
+        "value": 592
+      },
+      "انتم في كل": {
+        "kind": "same",
+        "letters": "اتفكلمني",
+        "location": [
+          "BH00004",
+          456,
+          161
+        ],
+        "value": 631
+      },
+      "انجيل و در": {
+        "kind": "reordered",
+        "letters": "اجدرلنوي",
+        "location": [
+          "BH00004",
+          651,
+          22
+        ],
+        "value": 304
+      },
+      "انزل حكمه في": {
+        "kind": "different",
+        "letters": "احزفكلمنهي",
+        "location": [
+          "BH04268",
+          2,
+          158
+        ],
+        "value": 251
+      },
+      "انكه شبي در": {
+        "kind": "different",
+        "letters": "ابدرشكنهي",
+        "location": [
+          "BH11688",
+          11,
+          2
+        ],
+        "value": 592
+      },
+      "انه لو يجد": {
+        "kind": "different",
+        "letters": "اجدلنهوي",
+        "location": [
+          "BH11537",
+          21,
+          11
+        ],
+        "value": 109
+      },
+      "انه ولد في": {
+        "kind": "different",
+        "letters": "ادفلنهوي",
+        "location": [
+          "BH01408",
+          5,
+          119
+        ],
+        "value": 186
+      },
+      "انچه در حق": {
+        "kind": "same",
+        "letters": "احدرقنهچ",
+        "location": [
+          "BH00648",
+          12,
+          40
+        ],
+        "value": 371
+      },
+      "او لغيرك من": {
+        "kind": "reordered",
+        "letters": "ارغكلمنوي",
+        "location": [
+          "BH01887",
+          6,
+          25
+        ],
+        "value": 1357
+      },
+      "او هر نفسي": {
+        "kind": "different",
+        "letters": "ارسفنهوي",
+        "location": [
+          "BH00002",
+          221,
+          13
+        ],
+        "value": 412
+      },
+      "او يسجد له": {
+        "kind": "same",
+        "letters": "اجدسلهوي",
+        "location": [
+          "BH00217",
+          14,
+          33
+        ],
+        "value": 119
+      },
+      "اودع في كل": {
+        "kind": "different",
+        "letters": "ادعفكلوي",
+        "location": [
+          "BH00428",
+          2,
+          71
+        ],
+        "value": 221
+      },
+      "اول بغير حق": {
+        "kind": "different",
+        "letters": "ابحرغقلوي",
+        "location": [
+          "BH00174",
+          31,
+          111
+        ],
+        "value": 1357
+      },
+      "اي رب نشهدك": {
+        "kind": "different",
+        "letters": "ابدرشكنهي",
+        "location": [
+          "BH11752",
+          3,
+          1
+        ],
+        "value": 592
+      },
+      "اي عبد موقن": {
+        "kind": "different",
+        "letters": "ابدعقمنوي",
+        "location": [
+          "BH01068",
+          7,
+          3
+        ],
+        "value": 283
+      },
+      "اين بود هر": {
+        "kind": "different",
+        "letters": "ابدرنهوي",
+        "location": [
+          "BH00014",
+          14,
+          38
+        ],
+        "value": 278
+      },
+      "اين حكم در": {
+        "kind": "reordered",
+        "letters": "احدركمني",
+        "location": [
+          "BH00979",
+          13,
+          110
+        ],
+        "value": 333
+      },
+      "اين هم بكل": {
+        "kind": "different",
+        "letters": "ابكلمنهي",
+        "location": [
+          "BH00472",
+          7,
+          49
+        ],
+        "value": 158
+      },
+      "اين وقت كه": {
+        "kind": "different",
+        "letters": "اتقكنهوي",
+        "location": [
+          "BH02764",
+          2,
+          2
+        ],
+        "value": 592
+      },
+      "با نور هدي": {
+        "kind": "different",
+        "letters": "ابدرنهوي",
+        "location": [
+          "BH02000",
+          11,
+          1
+        ],
+        "value": 278
+      },
+      "باشد كه سر": {
+        "kind": "different",
+        "letters": "ابدرسشكه",
+        "location": [
+          "BH00306",
+          108,
+          3
+        ],
+        "value": 592
+      },
+      "باشند هر يك": {
+        "kind": "different",
+        "letters": "ابدرشكنهي",
+        "location": [
+          "BH00722",
+          14,
+          27
+        ],
+        "value": 592
+      },
+      "بالحق و ندع": {
+        "kind": "different",
+        "letters": "ابحدعقلنو",
+        "location": [
+          "BH07013",
+          3,
+          57
+        ],
+        "value": 271
+      },
+      "بامره و كل": {
+        "kind": "same",
+        "letters": "ابركلمهو",
+        "location": [
+          "BH11736",
+          2,
+          17
+        ],
+        "value": 304
+      },
+      "باهر و علم": {
+        "kind": "different",
+        "letters": "ابرعلمهو",
+        "location": [
+          "BH02923",
+          2,
+          43
+        ],
+        "value": 354
+      },
+      "بحر علي ما": {
+        "kind": "same",
+        "letters": "ابحرعلمي",
+        "location": [
+          "BH00066",
+          21,
+          3
+        ],
+        "value": 361
+      },
+      "بحزنه و لا": {
+        "kind": "different",
+        "letters": "ابحزلنهو",
+        "location": [
+          "BH03766",
+          5,
+          19
+        ],
+        "value": 109
+      },
+      "بدء منها و": {
+        "kind": "same",
+        "letters": "ءابدمنهو",
+        "location": [
+          "BH04496",
+          3,
+          43
+        ],
+        "value": 109
+      },
+      "بدئك منا و": {
+        "kind": "different",
+        "letters": "ئابدكمنو",
+        "location": [
+          "BH01412",
+          8,
+          56
+        ],
+        "value": 133
+      },
+      "بديعا و هم": {
+        "kind": "different",
+        "letters": "ابدعمهوي",
+        "location": [
+          "BH02869",
+          5,
+          35
+        ],
+        "value": 138
+      },
+      "بذلك انه قد": {
+        "kind": "different",
+        "letters": "ابدذقكلنه",
+        "location": [
+          "BH03792",
+          2,
+          35
+        ],
+        "value": 912
+      },
+      "بذلك ما نطق": {
+        "kind": "different",
+        "letters": "ابذطقكلمن",
+        "location": [
+          "BH01601",
+          4,
+          34
+        ],
+        "value": 952
+      },
+      "بر جميع اهل": {
+        "kind": "same",
+        "letters": "ابجرعلمهي",
+        "location": [
+          "BH02278",
+          4,
+          49
+        ],
+        "value": 361
+      },
+      "برد و انچه": {
+        "kind": "different",
+        "letters": "ابدرنهوچ",
+        "location": [
+          "BH01257",
+          3,
+          11
+        ],
+        "value": 271
+      },
+      "برسان له و": {
+        "kind": "different",
+        "letters": "ابرسلنهو",
+        "location": [
+          "BH01349",
+          7,
+          7
+        ],
+        "value": 354
+      },
+      "برسان و له": {
+        "kind": "different",
+        "letters": "ابرسلنهو",
+        "location": [
+          "BH02909",
+          3,
+          46
+        ],
+        "value": 354
+      },
+      "برمحك و يا": {
+        "kind": "different",
+        "letters": "ابحركموي",
+        "location": [
+          "BH00004",
+          579,
+          71
+        ],
+        "value": 287
+      },
+      "بشاني كه در": {
+        "kind": "same",
+        "letters": "ابدرشكنهي",
+        "location": [
+          "BH00004",
+          501,
+          20
+        ],
+        "value": 592
+      },
+      "بعد از حكم": {
+        "kind": "reordered",
+        "letters": "ابحدزعكم",
+        "location": [
+          "BH00093",
+          44,
+          15
+        ],
+        "value": 152
+      },
+      "بعد از سير": {
+        "kind": "different",
+        "letters": "ابدرزسعي",
+        "location": [
+          "BH02315",
+          2,
+          21
+        ],
+        "value": 354
+      },
+      "بعد از وهن": {
+        "kind": "different",
+        "letters": "ابدزعنهو",
+        "location": [
+          "BH10673",
+          2,
+          18
+        ],
+        "value": 145
+      },
+      "بعد از يسر": {
+        "kind": "different",
+        "letters": "ابدرزسعي",
+        "location": [
+          "BH00749",
+          6,
+          49
+        ],
+        "value": 354
+      },
+      "بعد امري و": {
+        "kind": "different",
+        "letters": "ابدرعموي",
+        "location": [
+          "BH02421",
+          2,
+          66
+        ],
+        "value": 333
+      },
+      "بعد ما يكون": {
+        "kind": "reordered",
+        "letters": "ابدعكمنوي",
+        "location": [
+          "BH00653",
+          11,
+          23
+        ],
+        "value": 203
+      },
+      "بعد مرة ان": {
+        "kind": "reordered",
+        "letters": "ابةدرعمن",
+        "location": [
+          "BH00044",
+          43,
+          24
+        ],
+        "value": 372
+      },
+      "بعد مره ان": {
+        "kind": "different",
+        "letters": "ابدرعمنه",
+        "location": [
+          "BH00332",
+          22,
+          86
+        ],
+        "value": 372
+      },
+      "بعده و كان": {
+        "kind": "reordered",
+        "letters": "ابدعكنهو",
+        "location": [
+          "BH04879",
+          3,
+          95
+        ],
+        "value": 158
+      },
+      "بعهدي و ما": {
+        "kind": "different",
+        "letters": "ابدعمهوي",
+        "location": [
+          "BH02983",
+          5,
+          39
+        ],
+        "value": 138
+      },
+      "بعيد لانه مر": {
+        "kind": "different",
+        "letters": "ابدرعلمنهي",
+        "location": [
+          "BH00741",
+          3,
+          38
+        ],
+        "value": 412
+      },
+      "بعيد و امر": {
+        "kind": "different",
+        "letters": "ابدرعموي",
+        "location": [
+          "BH03056",
+          3,
+          53
+        ],
+        "value": 333
+      },
+      "بعين القدس هم": {
+        "kind": "different",
+        "letters": "ابدسعقلمنهي",
+        "location": [
+          "BH00431",
+          8,
+          197
+        ],
+        "value": 372
+      },
+      "بعين فؤادك و": {
+        "kind": "same",
+        "letters": "ؤابدعفكنوي",
+        "location": [
+          "BH00004",
+          413,
+          5
+        ],
+        "value": 249
+      },
+      "بغير الحق و": {
+        "kind": "same",
+        "letters": "ابحرغقلوي",
+        "location": [
+          "BH00269",
+          20,
+          16
+        ],
+        "value": 1357
+      },
+      "بفعل ايد و": {
+        "kind": "different",
+        "letters": "ابدعفلوي",
+        "location": [
+          "BH00252",
+          21,
+          100
+        ],
+        "value": 203
+      },
+      "بلي حكم نار": {
+        "kind": "different",
+        "letters": "ابحركلمني",
+        "location": [
+          "BH00004",
+          659,
+          68
+        ],
+        "value": 361
+      },
+      "بما طلع نير": {
+        "kind": "different",
+        "letters": "ابرطعلمني",
+        "location": [
+          "BH00414",
+          12,
+          7
+        ],
+        "value": 412
+      },
+      "بما ورد في": {
+        "kind": "same",
+        "letters": "ابدرفموي",
+        "location": [
+          "BH00596",
+          13,
+          27
+        ],
+        "value": 343
+      },
+      "به العيون قد": {
+        "kind": "different",
+        "letters": "ابدعقلنهوي",
+        "location": [
+          "BH00683",
+          10,
+          28
+        ],
+        "value": 278
+      },
+      "به المدن و": {
+        "kind": "different",
+        "letters": "ابدلمنهو",
+        "location": [
+          "BH06301",
+          2,
+          38
+        ],
+        "value": 138
+      },
+      "به علم احد": {
+        "kind": "same",
+        "letters": "ابحدعلمه",
+        "location": [
+          "BH01540",
+          5,
+          43
+        ],
+        "value": 160
+      },
+      "به كل امين": {
+        "kind": "different",
+        "letters": "ابكلمنهي",
+        "location": [
+          "BH01204",
+          3,
+          54
+        ],
+        "value": 158
+      },
+      "بود حال هم": {
+        "kind": "different",
+        "letters": "ابحدلمهو",
+        "location": [
+          "BH01997",
+          6,
+          57
+        ],
+        "value": 96
+      },
+      "بيان هر دو": {
+        "kind": "different",
+        "letters": "ابدرنهوي",
+        "location": [
+          "BH00006",
+          59,
+          125
+        ],
+        "value": 278
+      },
+      "بيك حرف ان": {
+        "kind": "different",
+        "letters": "ابحرفكني",
+        "location": [
+          "BH00170",
+          14,
+          10
+        ],
+        "value": 371
+      },
+      "بيند و حال": {
+        "kind": "different",
+        "letters": "ابحدلنوي",
+        "location": [
+          "BH00743",
+          8,
+          23
+        ],
+        "value": 111
+      },
+      "بگو اي مرد": {
+        "kind": "different",
+        "letters": "ابدرمويگ",
+        "location": [
+          "BH00530",
+          12,
+          61
+        ],
+        "value": 283
+      },
+      "تجد فيه من": {
+        "kind": "same",
+        "letters": "تجدفمنهي",
+        "location": [
+          "BH01447",
+          14,
+          1
+        ],
+        "value": 592
+      },
+      "تم خلقها و": {
+        "kind": "different",
+        "letters": "اتخقلمهو",
+        "location": [
+          "BH00064",
+          6,
+          2
+        ],
+        "value": 1182
+      },
+      "ثم سبحيه و": {
+        "kind": "different",
+        "letters": "بثحسمهوي",
+        "location": [
+          "BH06430",
+          5,
+          24
+        ],
+        "value": 631
+      },
+      "ثم وفقه علي": {
+        "kind": "different",
+        "letters": "ثعفقلمهوي",
+        "location": [
+          "BH01744",
+          7,
+          71
+        ],
+        "value": 841
+      },
+      "جز اين علم": {
+        "kind": "different",
+        "letters": "اجزعلمني",
+        "location": [
+          "BH00120",
+          9,
+          53
+        ],
+        "value": 211
+      },
+      "جسدك و علي": {
+        "kind": "reordered",
+        "letters": "جدسعكلوي",
+        "location": [
+          "BH00155",
+          29,
+          224
+        ],
+        "value": 203
+      },
+      "جعفر و ابن": {
+        "kind": "reordered",
+        "letters": "ابجرعفنو",
+        "location": [
+          "BH00103",
+          14,
+          6
+        ],
+        "value": 412
+      },
+      "جمال ربه و": {
+        "kind": "same",
+        "letters": "ابجرلمهو",
+        "location": [
+          "BH00354",
+          24,
+          54
+        ],
+        "value": 287
+      },
+      "جمال و زين": {
+        "kind": "different",
+        "letters": "اجزلمنوي",
+        "location": [
+          "BH03435",
+          4,
+          5
+        ],
+        "value": 147
+      },
+      "جنة القدس في": {
+        "kind": "same",
+        "letters": "اةجدسفقلني",
+        "location": [
+          "BH02947",
+          2,
+          4
+        ],
+        "value": 343
+      },
+      "جهل اين دو": {
+        "kind": "different",
+        "letters": "اجدلنهوي",
+        "location": [
+          "BH00029",
+          16,
+          48
+        ],
+        "value": 109
+      },
+      "حاكي و مدل": {
+        "kind": "different",
+        "letters": "احدكلموي",
+        "location": [
+          "BH00611",
+          6,
+          60
+        ],
+        "value": 119
+      },
+      "حال بينكم و": {
+        "kind": "different",
+        "letters": "ابحكلمنوي",
+        "location": [
+          "BH04384",
+          4,
+          8
+        ],
+        "value": 167
+      },
+      "حال بينهم و": {
+        "kind": "different",
+        "letters": "ابحلمنهوي",
+        "location": [
+          "BH01141",
+          10,
+          72
+        ],
+        "value": 152
+      },
+      "حب موليك ان": {
+        "kind": "different",
+        "letters": "ابحكلمنوي",
+        "location": [
+          "BH00257",
+          15,
+          73
+        ],
+        "value": 167
+      },
+      "حبه ماء في": {
+        "kind": "reordered",
+        "letters": "ءابحفمهي",
+        "location": [
+          "BH03254",
+          4,
+          15
+        ],
+        "value": 147
+      },
+      "حجبات و لكن": {
+        "kind": "different",
+        "letters": "ابتجحكلنو",
+        "location": [
+          "BH00004",
+          724,
+          71
+        ],
+        "value": 520
+      },
+      "حجتك علي من": {
+        "kind": "same",
+        "letters": "تجحعكلمني",
+        "location": [
+          "BH01364",
+          8,
+          46
+        ],
+        "value": 631
+      },
+      "حفي عنها قل": {
+        "kind": "different",
+        "letters": "احعفقلنهي",
+        "location": [
+          "BH00168",
+          31,
+          30
+        ],
+        "value": 354
+      },
+      "حق انچه در": {
+        "kind": "reordered",
+        "letters": "احدرقنهچ",
+        "location": [
+          "BH08116",
+          2,
+          3
+        ],
+        "value": 371
+      },
+      "حق فاني بود": {
+        "kind": "different",
+        "letters": "ابحدفقنوي",
+        "location": [
+          "BH01681",
+          3,
+          63
+        ],
+        "value": 261
+      },
+      "حق كل جاري": {
+        "kind": "same",
+        "letters": "اجحرقكلي",
+        "location": [
+          "BH00097",
+          16,
+          66
+        ],
+        "value": 372
+      },
+      "حق و الجنة": {
+        "kind": "same",
+        "letters": "اةجحقلنو",
+        "location": [
+          "BH01262",
+          7,
+          43
+        ],
+        "value": 203
+      },
+      "حكم بدع از": {
+        "kind": "different",
+        "letters": "ابحدزعكم",
+        "location": [
+          "BH00112",
+          13,
+          158
+        ],
+        "value": 152
+      },
+      "حكم در اين": {
+        "kind": "reordered",
+        "letters": "احدركمني",
+        "location": [
+          "BH00082",
+          11,
+          30
+        ],
+        "value": 333
+      },
+      "حكم علينا قد": {
+        "kind": "different",
+        "letters": "احدعقكلمني",
+        "location": [
+          "BH01000",
+          12,
+          26
+        ],
+        "value": 333
+      },
+      "حكمه و اين": {
+        "kind": "different",
+        "letters": "احكمنهوي",
+        "location": [
+          "BH00114",
+          35,
+          61
+        ],
+        "value": 140
+      },
+      "حكيم و انه": {
+        "kind": "same",
+        "letters": "احكمنهوي",
+        "location": [
+          "BH01813",
+          7,
+          61
+        ],
+        "value": 140
+      },
+      "حين عبور از": {
+        "kind": "different",
+        "letters": "ابحرزعنوي",
+        "location": [
+          "BH00060",
+          46,
+          89
+        ],
+        "value": 354
+      },
+      "حين ما بكت": {
+        "kind": "different",
+        "letters": "ابتحكمني",
+        "location": [
+          "BH00545",
+          12,
+          15
+        ],
+        "value": 531
+      },
+      "حيوان كه در": {
+        "kind": "same",
+        "letters": "احدركنهوي",
+        "location": [
+          "BH00188",
+          9,
+          31
+        ],
+        "value": 304
+      },
+      "خلق نمايد و": {
+        "kind": "different",
+        "letters": "اخدقلمنوي",
+        "location": [
+          "BH00074",
+          26,
+          90
+        ],
+        "value": 841
+      },
+      "دخلت فيها و": {
+        "kind": "different",
+        "letters": "اتخدفلهوي",
+        "location": [
+          "BH03339",
+          3,
+          52
+        ],
+        "value": 1136
+      },
+      "در اين حكم": {
+        "kind": "same",
+        "letters": "احدركمني",
+        "location": [
+          "BH00145",
+          33,
+          158
+        ],
+        "value": 333
+      },
+      "در سلمان و": {
+        "kind": "different",
+        "letters": "ادرسلمنو",
+        "location": [
+          "BH01083",
+          6,
+          53
+        ],
+        "value": 391
+      },
+      "در عالم غيب": {
+        "kind": "same",
+        "letters": "ابدرعغلمي",
+        "location": [
+          "BH01014",
+          8,
+          60
+        ],
+        "value": 1357
+      },
+      "در علو اين": {
+        "kind": "different",
+        "letters": "ادرعلنوي",
+        "location": [
+          "BH00371",
+          10,
+          18
+        ],
+        "value": 371
+      },
+      "در كمال عز": {
+        "kind": "different",
+        "letters": "ادرزعكلم",
+        "location": [
+          "BH01444",
+          6,
+          58
+        ],
+        "value": 372
+      },
+      "در لوح ابن": {
+        "kind": "different",
+        "letters": "ابحدرلنو",
+        "location": [
+          "BH00015",
+          75,
+          131
+        ],
+        "value": 301
+      },
+      "در لوح اسم": {
+        "kind": "different",
+        "letters": "احدرسلمو",
+        "location": [
+          "BH00033",
+          86,
+          3
+        ],
+        "value": 349
+      },
+      "در لوح جناب": {
+        "kind": "different",
+        "letters": "ابجحدرلنو",
+        "location": [
+          "BH00485",
+          14,
+          31
+        ],
+        "value": 304
+      },
+      "در هيچ حال": {
+        "kind": "same",
+        "letters": "احدرلهيچ",
+        "location": [
+          "BH00124",
+          37,
+          5
+        ],
+        "value": 261
+      },
+      "دعوا كل من": {
+        "kind": "different",
+        "letters": "ادعكلمنو",
+        "location": [
+          "BH00948",
+          8,
+          7
+        ],
+        "value": 221
+      },
+      "دماء و نهب": {
+        "kind": "different",
+        "letters": "ءابدمنهو",
+        "location": [
+          "BH00231",
+          19,
+          37
+        ],
+        "value": 109
+      },
+      "دنيا و جهل": {
+        "kind": "different",
+        "letters": "اجدلنهوي",
+        "location": [
+          "BH00266",
+          12,
+          13
+        ],
+        "value": 109
+      },
+      "دونك قر يا": {
+        "kind": "different",
+        "letters": "ادرقكنوي",
+        "location": [
+          "BH09865",
+          2,
+          61
+        ],
+        "value": 391
+      },
+      "را حمد كني": {
+        "kind": "different",
+        "letters": "احدركمني",
+        "location": [
+          "BH11125",
+          2,
+          30
+        ],
+        "value": 333
+      },
+      "را خلق نمودي": {
+        "kind": "different",
+        "letters": "اخدرقلمنوي",
+        "location": [
+          "BH09331",
+          17,
+          11
+        ],
+        "value": 1041
+      },
+      "را نمودي كل": {
+        "kind": "different",
+        "letters": "ادركلمنوي",
+        "location": [
+          "BH05561",
+          2,
+          22
+        ],
+        "value": 361
+      },
+      "رباك و لمن": {
+        "kind": "different",
+        "letters": "ابركلمنو",
+        "location": [
+          "BH08501",
+          2,
+          7
+        ],
+        "value": 349
+      },
+      "ربك هو الحق": {
+        "kind": "same",
+        "letters": "ابحرقكلهو",
+        "location": [
+          "BH11689",
+          5,
+          139
+        ],
+        "value": 372
+      },
+      "ربك و همين": {
+        "kind": "different",
+        "letters": "بركمنهوي",
+        "location": [
+          "BH00004",
+          667,
+          39
+        ],
+        "value": 333
+      },
+      "ربه ان يجعل": {
+        "kind": "different",
+        "letters": "ابجرعلنهي",
+        "location": [
+          "BH00748",
+          7,
+          50
+        ],
+        "value": 371
+      },
+      "ربه و نادي": {
+        "kind": "different",
+        "letters": "ابدرنهوي",
+        "location": [
+          "BH00248",
+          9,
+          22
+        ],
+        "value": 278
+      },
+      "ربي حكما و": {
+        "kind": "different",
+        "letters": "ابحركموي",
+        "location": [
+          "BH00002",
+          58,
+          293
+        ],
+        "value": 287
+      },
+      "رحمة و هدي": {
+        "kind": "reordered",
+        "letters": "ةحدرمهوي",
+        "location": [
+          "BH00223",
+          32,
+          56
+        ],
+        "value": 278
+      },
+      "رسيد و كمال": {
+        "kind": "different",
+        "letters": "ادرسكلموي",
+        "location": [
+          "BH01504",
+          8,
+          77
+        ],
+        "value": 371
+      },
+      "رسيد و مالك": {
+        "kind": "different",
+        "letters": "ادرسكلموي",
+        "location": [
+          "BH08115",
+          2,
+          7
+        ],
+        "value": 371
+      },
+      "رقد نفسك و": {
+        "kind": "different",
+        "letters": "درسفقكنو",
+        "location": [
+          "BH00006",
+          273,
+          4
+        ],
+        "value": 520
+      },
+      "زاري نمود كه": {
+        "kind": "different",
+        "letters": "ادرزكمنهوي",
+        "location": [
+          "BH00794",
+          3,
+          17
+        ],
+        "value": 343
+      },
+      "سئل احد من": {
+        "kind": "same",
+        "letters": "ئاحدسلمن",
+        "location": [
+          "BH00330",
+          9,
+          14
+        ],
+        "value": 203
+      },
+      "سئل منه عبد": {
+        "kind": "different",
+        "letters": "ئبدسعلمنه",
+        "location": [
+          "BH00940",
+          8,
+          4
+        ],
+        "value": 271
+      },
+      "سئلت عنه و": {
+        "kind": "same",
+        "letters": "ئتسعلنهو",
+        "location": [
+          "BH00004",
+          411,
+          35
+        ],
+        "value": 631
+      },
+      "سامع و لدي": {
+        "kind": "different",
+        "letters": "ادسعلموي",
+        "location": [
+          "BH00124",
+          30,
+          46
+        ],
+        "value": 221
+      },
+      "سبيله و كم": {
+        "kind": "different",
+        "letters": "بسكلمهوي",
+        "location": [
+          "BH00010",
+          20,
+          38
+        ],
+        "value": 173
+      },
+      "سر بناله و": {
+        "kind": "different",
+        "letters": "ابرسلنهو",
+        "location": [
+          "BH00465",
+          7,
+          28
+        ],
+        "value": 354
+      },
+      "سلطانه و كفي": {
+        "kind": "different",
+        "letters": "اسطفكلنهوي",
+        "location": [
+          "BH00001",
+          173,
+          10
+        ],
+        "value": 271
+      },
+      "سيد عالم و": {
+        "kind": "reordered",
+        "letters": "ادسعلموي",
+        "location": [
+          "BH01114",
+          5,
+          119
+        ],
+        "value": 221
+      },
+      "شئ لا يمنعك": {
+        "kind": "reordered",
+        "letters": "ئاشعكلمني",
+        "location": [
+          "BH01971",
+          10,
+          93
+        ],
+        "value": 531
+      },
+      "شايد كل به": {
+        "kind": "different",
+        "letters": "ابدشكلهي",
+        "location": [
+          "BH00036",
+          65,
+          10
+        ],
+        "value": 372
+      },
+      "شد نهي اكبر": {
+        "kind": "different",
+        "letters": "ابدرشكنهي",
+        "location": [
+          "BH00850",
+          15,
+          18
+        ],
+        "value": 592
+      },
+      "شده و كتاب": {
+        "kind": "different",
+        "letters": "ابتدشكهو",
+        "location": [
+          "BH00004",
+          183,
+          98
+        ],
+        "value": 738
+      },
+      "شمس الذكر و": {
+        "kind": "different",
+        "letters": "اذرسشكلمو",
+        "location": [
+          "BH00802",
+          7,
+          100
+        ],
+        "value": 1357
+      },
+      "شهد من قبل": {
+        "kind": "same",
+        "letters": "بدشقلمنه",
+        "location": [
+          "BH07422",
+          2,
+          13
+        ],
+        "value": 531
+      },
+      "شهدت من قبل": {
+        "kind": "same",
+        "letters": "بتدشقلمنه",
+        "location": [
+          "BH00881",
+          2,
+          48
+        ],
+        "value": 931
+      },
+      "شيء عندك لو": {
+        "kind": "different",
+        "letters": "ءدشعكلنوي",
+        "location": [
+          "BH01887",
+          6,
+          57
+        ],
+        "value": 491
+      },
+      "صعدت اليك و": {
+        "kind": "same",
+        "letters": "اتدصعكلوي",
+        "location": [
+          "BH09310",
+          55,
+          32
+        ],
+        "value": 631
+      },
+      "طلب نمايد و": {
+        "kind": "same",
+        "letters": "ابدطلمنوي",
+        "location": [
+          "BH00002",
+          209,
+          37
+        ],
+        "value": 152
+      },
+      "طوبي لمن ادرك": {
+        "kind": "same",
+        "letters": "ابدرطكلمنوي",
+        "location": [
+          "BH00894",
+          10,
+          42
+        ],
+        "value": 372
+      },
+      "عالم ريخت و": {
+        "kind": "different",
+        "letters": "اتخرعلموي",
+        "location": [
+          "BH00185",
+          5,
+          72
+        ],
+        "value": 1357
+      },
+      "عالم نفس و": {
+        "kind": "different",
+        "letters": "اسعفلمنو",
+        "location": [
+          "BH01955",
+          3,
+          23
+        ],
+        "value": 337
+      },
+      "عالم و سيد": {
+        "kind": "reordered",
+        "letters": "ادسعلموي",
+        "location": [
+          "BH05587",
+          1,
+          76
+        ],
+        "value": 221
+      },
+      "عباد و حلق": {
+        "kind": "different",
+        "letters": "ابحدعقلو",
+        "location": [
+          "BH03105",
+          18,
+          38
+        ],
+        "value": 221
+      },
+      "عبادك و لم": {
+        "kind": "different",
+        "letters": "ابدعكلمو",
+        "location": [
+          "BH00011",
+          86,
+          63
+        ],
+        "value": 173
+      },
+      "عباده و كن": {
+        "kind": "different",
+        "letters": "ابدعكنهو",
+        "location": [
+          "BH05908",
+          3,
+          45
+        ],
+        "value": 158
+      },
+      "عباده و لم": {
+        "kind": "same",
+        "letters": "ابدعلمهو",
+        "location": [
+          "BH01378",
+          2,
+          26
+        ],
+        "value": 158
+      },
+      "عبادي و هم": {
+        "kind": "different",
+        "letters": "ابدعمهوي",
+        "location": [
+          "BH00270",
+          15,
+          15
+        ],
+        "value": 138
+      },
+      "عبق من سواد": {
+        "kind": "different",
+        "letters": "ابدسعقمنو",
+        "location": [
+          "BH00533",
+          8,
+          29
+        ],
+        "value": 333
+      },
+      "عجز انفسكم و": {
+        "kind": "same",
+        "letters": "اجزسعفكمنو",
+        "location": [
+          "BH11290",
+          1,
+          23
+        ],
+        "value": 337
+      },
+      "عدل و بيان": {
+        "kind": "different",
+        "letters": "ابدعلنوي",
+        "location": [
+          "BH01511",
+          7,
+          8
+        ],
+        "value": 173
+      },
+      "عدلك و غناء": {
+        "kind": "same",
+        "letters": "ءادعغكلنو",
+        "location": [
+          "BH00006",
+          117,
+          64
+        ],
+        "value": 1182
+      },
+      "عزك لم ادر": {
+        "kind": "different",
+        "letters": "ادرزعكلم",
+        "location": [
+          "BH00100",
+          90,
+          20
+        ],
+        "value": 372
+      },
+      "عطائه بركة من": {
+        "kind": "reordered",
+        "letters": "ئابةرطعكمنه",
+        "location": [
+          "BH00883",
+          5,
+          76
+        ],
+        "value": 412
+      },
+      "عظيما و قد": {
+        "kind": "same",
+        "letters": "ادظعقموي",
+        "location": [
+          "BH06531",
+          2,
+          54
+        ],
+        "value": 1131
+      },
+      "علت كبري و": {
+        "kind": "different",
+        "letters": "بترعكلوي",
+        "location": [
+          "BH04332",
+          3,
+          29
+        ],
+        "value": 738
+      },
+      "علي احبتك من": {
+        "kind": "different",
+        "letters": "ابتحعكلمني",
+        "location": [
+          "BH01151",
+          7,
+          66
+        ],
+        "value": 631
+      },
+      "علي جسدك و": {
+        "kind": "same",
+        "letters": "جدسعكلوي",
+        "location": [
+          "BH00155",
+          29,
+          223
+        ],
+        "value": 203
+      },
+      "علي حبهم و": {
+        "kind": "same",
+        "letters": "بحعلمهوي",
+        "location": [
+          "BH01898",
+          2,
+          93
+        ],
+        "value": 171
+      },
+      "علي ذكر اسم": {
+        "kind": "same",
+        "letters": "اذرسعكلمي",
+        "location": [
+          "BH01091",
+          8,
+          5
+        ],
+        "value": 1131
+      },
+      "علي ذكره و": {
+        "kind": "same",
+        "letters": "ذرعكلهوي",
+        "location": [
+          "BH00037",
+          48,
+          124
+        ],
+        "value": 1041
+      },
+      "علي ما نحب": {
+        "kind": "different",
+        "letters": "ابحعلمني",
+        "location": [
+          "BH00027",
+          92,
+          104
+        ],
+        "value": 211
+      },
+      "علي ما ورد": {
+        "kind": "same",
+        "letters": "ادرعلموي",
+        "location": [
+          "BH11130",
+          28,
+          8
+        ],
+        "value": 361
+      },
+      "علي متنك احب": {
+        "kind": "different",
+        "letters": "ابتحعكلمني",
+        "location": [
+          "BH00196",
+          3,
+          62
+        ],
+        "value": 631
+      },
+      "علي من احب": {
+        "kind": "different",
+        "letters": "ابحعلمني",
+        "location": [
+          "BH02812",
+          6,
+          14
+        ],
+        "value": 211
+      },
+      "علي من هداك": {
+        "kind": "different",
+        "letters": "ادعكلمنهي",
+        "location": [
+          "BH09210",
+          3,
+          48
+        ],
+        "value": 230
+      },
+      "علي وهم كان": {
+        "kind": "different",
+        "letters": "اعكلمنهوي",
+        "location": [
+          "BH02083",
+          3,
+          31
+        ],
+        "value": 232
+      },
+      "عليك و حجة": {
+        "kind": "reordered",
+        "letters": "ةجحعكلوي",
+        "location": [
+          "BH00852",
+          11,
+          14
+        ],
+        "value": 152
+      },
+      "عليك و قدرنا": {
+        "kind": "different",
+        "letters": "ادرعقكلنوي",
+        "location": [
+          "BH00846",
+          7,
+          29
+        ],
+        "value": 491
+      },
+      "عليكم و انه": {
+        "kind": "different",
+        "letters": "اعكلمنهوي",
+        "location": [
+          "BH08071",
+          2,
+          96
+        ],
+        "value": 232
+      },
+      "عليما و قد": {
+        "kind": "same",
+        "letters": "ادعقلموي",
+        "location": [
+          "BH01645",
+          3,
+          34
+        ],
+        "value": 261
+      },
+      "علينا و در": {
+        "kind": "different",
+        "letters": "ادرعلنوي",
+        "location": [
+          "BH01397",
+          5,
+          69
+        ],
+        "value": 371
+      },
+      "عليه من قضائك": {
+        "kind": "same",
+        "letters": "ئاضعقكلمنهي",
+        "location": [
+          "BH00474",
+          4,
+          14
+        ],
+        "value": 1136
+      },
+      "عليه و كبر": {
+        "kind": "different",
+        "letters": "برعكلهوي",
+        "location": [
+          "BH02252",
+          3,
+          59
+        ],
+        "value": 343
+      },
+      "عليه و كنتم": {
+        "kind": "different",
+        "letters": "تعكلمنهوي",
+        "location": [
+          "BH00344",
+          9,
+          61
+        ],
+        "value": 631
+      },
+      "عليهم و كنا": {
+        "kind": "reordered",
+        "letters": "اعكلمنهوي",
+        "location": [
+          "BH00730",
+          2,
+          136
+        ],
+        "value": 232
+      },
+      "عما كنز في": {
+        "kind": "different",
+        "letters": "ازعفكمني",
+        "location": [
+          "BH00366",
+          7,
+          70
+        ],
+        "value": 278
+      },
+      "عمل كنيد از": {
+        "kind": "different",
+        "letters": "ادزعكلمني",
+        "location": [
+          "BH00125",
+          41,
+          28
+        ],
+        "value": 232
+      },
+      "عمل كنيد و": {
+        "kind": "different",
+        "letters": "دعكلمنوي",
+        "location": [
+          "BH07427",
+          3,
+          20
+        ],
+        "value": 230
+      },
+      "عملي در او": {
+        "kind": "different",
+        "letters": "ادرعلموي",
+        "location": [
+          "BH00099",
+          24,
+          4
+        ],
+        "value": 361
+      },
+      "عن الصيف و": {
+        "kind": "different",
+        "letters": "اصعفلنوي",
+        "location": [
+          "BH00073",
+          47,
+          39
+        ],
+        "value": 337
+      },
+      "عن القدم و": {
+        "kind": "same",
+        "letters": "ادعقلمنو",
+        "location": [
+          "BH00911",
+          2,
+          38
+        ],
+        "value": 301
+      },
+      "عن فلك اسمي": {
+        "kind": "different",
+        "letters": "اسعفكلمني",
+        "location": [
+          "BH07487",
+          2,
+          5
+        ],
+        "value": 361
+      },
+      "عن لقائك في": {
+        "kind": "same",
+        "letters": "ئاعفقكلني",
+        "location": [
+          "BH08364",
+          2,
+          54
+        ],
+        "value": 371
+      },
+      "عن لقائك و": {
+        "kind": "same",
+        "letters": "ئاعقكلنو",
+        "location": [
+          "BH01141",
+          6,
+          67
+        ],
+        "value": 287
+      },
+      "عن وجه احد": {
+        "kind": "different",
+        "letters": "اجحدعنهو",
+        "location": [
+          "BH00020",
+          10,
+          77
+        ],
+        "value": 147
+      },
+      "عنايتك له و": {
+        "kind": "different",
+        "letters": "اتعكلنهوي",
+        "location": [
+          "BH02616",
+          4,
+          81
+        ],
+        "value": 592
+      },
+      "عنايته و كل": {
+        "kind": "same",
+        "letters": "اتعكلنهوي",
+        "location": [
+          "BH00854",
+          14,
+          15
+        ],
+        "value": 592
+      },
+      "عند القوم في": {
+        "kind": "different",
+        "letters": "ادعفقلمنوي",
+        "location": [
+          "BH04268",
+          2,
+          92
+        ],
+        "value": 391
+      },
+      "عندكم و باي": {
+        "kind": "different",
+        "letters": "ابدعكمنوي",
+        "location": [
+          "BH01223",
+          7,
+          11
+        ],
+        "value": 203
+      },
+      "عندكم و لا": {
+        "kind": "same",
+        "letters": "ادعكلمنو",
+        "location": [
+          "BH03636",
+          137,
+          62
+        ],
+        "value": 221
+      },
+      "عنده جاري و": {
+        "kind": "different",
+        "letters": "اجدرعنهوي",
+        "location": [
+          "BH00060",
+          33,
+          104
+        ],
+        "value": 349
+      },
+      "عنك ما ورد": {
+        "kind": "different",
+        "letters": "ادرعكمنو",
+        "location": [
+          "BH03636",
+          31,
+          68
+        ],
+        "value": 391
+      },
+      "عنكل ما في": {
+        "kind": "different",
+        "letters": "اعفكلمني",
+        "location": [
+          "BH02010",
+          6,
+          92
+        ],
+        "value": 301
+      },
+      "عهد ولاية من": {
+        "kind": "same",
+        "letters": "اةدعلمنهوي",
+        "location": [
+          "BH00008",
+          238,
+          32
+        ],
+        "value": 221
+      },
+      "فاهم و كسر": {
+        "kind": "different",
+        "letters": "ارسفكمهو",
+        "location": [
+          "BH00975",
+          4,
+          81
+        ],
+        "value": 412
+      },
+      "فرمايد و كل": {
+        "kind": "different",
+        "letters": "ادرفكلموي",
+        "location": [
+          "BH00833",
+          6,
+          27
+        ],
+        "value": 391
+      },
+      "فلكم و انه": {
+        "kind": "different",
+        "letters": "افكلمنهو",
+        "location": [
+          "BH00532",
+          9,
+          181
+        ],
+        "value": 232
+      },
+      "فناي كل مقر": {
+        "kind": "different",
+        "letters": "ارفقكلمني",
+        "location": [
+          "BH02461",
+          2,
+          26
+        ],
+        "value": 531
+      },
+      "في البحر و": {
+        "kind": "reordered",
+        "letters": "ابحرفلوي",
+        "location": [
+          "BH03033",
+          13,
+          22
+        ],
+        "value": 337
+      },
+      "في البرد و": {
+        "kind": "same",
+        "letters": "ابدرفلوي",
+        "location": [
+          "BH09853",
+          2,
+          21
+        ],
+        "value": 333
+      },
+      "في البعد و": {
+        "kind": "reordered",
+        "letters": "ابدعفلوي",
+        "location": [
+          "BH08257",
+          2,
+          10
+        ],
+        "value": 203
+      },
+      "في امره بعد": {
+        "kind": "same",
+        "letters": "ابدرعفمهي",
+        "location": [
+          "BH04852",
+          4,
+          31
+        ],
+        "value": 412
+      },
+      "في بلاده و": {
+        "kind": "same",
+        "letters": "ابدفلهوي",
+        "location": [
+          "BH00787",
+          8,
+          37
+        ],
+        "value": 138
+      },
+      "في جنة القدس": {
+        "kind": "same",
+        "letters": "اةجدسفقلني",
+        "location": [
+          "BH00020",
+          81,
+          73
+        ],
+        "value": 343
+      },
+      "في سحاب من": {
+        "kind": "different",
+        "letters": "ابحسفمني",
+        "location": [
+          "BH01058",
+          13,
+          17
+        ],
+        "value": 251
+      },
+      "في سلطانه و": {
+        "kind": "same",
+        "letters": "اسطفلنهوي",
+        "location": [
+          "BH00012",
+          88,
+          24
+        ],
+        "value": 251
+      },
+      "في علمك ان": {
+        "kind": "same",
+        "letters": "اعفكلمني",
+        "location": [
+          "BH04699",
+          5,
+          51
+        ],
+        "value": 301
+      },
+      "في قلبه ان": {
+        "kind": "reordered",
+        "letters": "ابفقلنهي",
+        "location": [
+          "BH00239",
+          9,
+          12
+        ],
+        "value": 278
+      },
+      "في كل نقطة": {
+        "kind": "reordered",
+        "letters": "ةطفقكلني",
+        "location": [
+          "BH00100",
+          15,
+          30
+        ],
+        "value": 304
+      },
+      "في كلما ورد": {
+        "kind": "reordered",
+        "letters": "ادرفكلموي",
+        "location": [
+          "BH02028",
+          4,
+          11
+        ],
+        "value": 391
+      },
+      "في كلماته و": {
+        "kind": "same",
+        "letters": "اتفكلمهوي",
+        "location": [
+          "BH02482",
+          3,
+          8
+        ],
+        "value": 592
+      },
+      "في نار حبك": {
+        "kind": "same",
+        "letters": "ابحرفكني",
+        "location": [
+          "BH04576",
+          3,
+          75
+        ],
+        "value": 371
+      },
+      "فيكل ما ورد": {
+        "kind": "different",
+        "letters": "ادرفكلموي",
+        "location": [
+          "BH02418",
+          6,
+          50
+        ],
+        "value": 391
+      },
+      "فيه عبد من": {
+        "kind": "different",
+        "letters": "بدعفمنهي",
+        "location": [
+          "BH01854",
+          2,
+          7
+        ],
+        "value": 261
+      },
+      "فيه قبل ان": {
+        "kind": "same",
+        "letters": "ابفقلنهي",
+        "location": [
+          "BH00001",
+          178,
+          39
+        ],
+        "value": 278
+      },
+      "فيه و قبلناك": {
+        "kind": "different",
+        "letters": "ابفقكلنهوي",
+        "location": [
+          "BH04485",
+          2,
+          10
+        ],
+        "value": 304
+      },
+      "قبل اين حكم": {
+        "kind": "same",
+        "letters": "ابحقكلمني",
+        "location": [
+          "BH11742",
+          3,
+          47
+        ],
+        "value": 261
+      },
+      "قبل حكم ان": {
+        "kind": "different",
+        "letters": "ابحقكلمن",
+        "location": [
+          "BH01139",
+          6,
+          24
+        ],
+        "value": 251
+      },
+      "قبل شده من": {
+        "kind": "reordered",
+        "letters": "بدشقلمنه",
+        "location": [
+          "BH00006",
+          193,
+          60
+        ],
+        "value": 531
+      },
+      "قبل و نداي": {
+        "kind": "different",
+        "letters": "ابدقلنوي",
+        "location": [
+          "BH01665",
+          7,
+          25
+        ],
+        "value": 203
+      },
+      "قد حكم علينا": {
+        "kind": "different",
+        "letters": "احدعقكلمني",
+        "location": [
+          "BH03659",
+          3,
+          18
+        ],
+        "value": 333
+      },
+      "قد رفعكم و": {
+        "kind": "different",
+        "letters": "درعفقكمو",
+        "location": [
+          "BH00338",
+          9,
+          44
+        ],
+        "value": 520
+      },
+      "قد عملوا في": {
+        "kind": "same",
+        "letters": "ادعفقلموي",
+        "location": [
+          "BH00079",
+          60,
+          3
+        ],
+        "value": 341
+      },
+      "قد كان مولي": {
+        "kind": "different",
+        "letters": "ادقكلمنوي",
+        "location": [
+          "BH00952",
+          5,
+          19
+        ],
+        "value": 261
+      },
+      "قد نزل فيها": {
+        "kind": "same",
+        "letters": "ادزفقلنهي",
+        "location": [
+          "BH00564",
+          13,
+          25
+        ],
+        "value": 287
+      },
+      "قدر انه بكل": {
+        "kind": "different",
+        "letters": "ابدرقكلنه",
+        "location": [
+          "BH03560",
+          4,
+          37
+        ],
+        "value": 412
+      },
+      "قدرتي و انمل": {
+        "kind": "different",
+        "letters": "اتدرقلمنوي",
+        "location": [
+          "BH00335",
+          10,
+          142
+        ],
+        "value": 841
+      },
+      "قدير و انك": {
+        "kind": "same",
+        "letters": "ادرقكنوي",
+        "location": [
+          "BH08070",
+          15,
+          61
+        ],
+        "value": 391
+      },
+      "قدير و كنا": {
+        "kind": "different",
+        "letters": "ادرقكنوي",
+        "location": [
+          "BH00348",
+          12,
+          62
+        ],
+        "value": 391
+      },
+      "قرب الهي و": {
+        "kind": "different",
+        "letters": "ابرقلهوي",
+        "location": [
+          "BH00004",
+          10,
+          101
+        ],
+        "value": 354
+      },
+      "قلبي كه در": {
+        "kind": "different",
+        "letters": "بدرقكلهي",
+        "location": [
+          "BH00113",
+          7,
+          6
+        ],
+        "value": 371
+      },
+      "قولك في نباه": {
+        "kind": "different",
+        "letters": "ابفقكلنهوي",
+        "location": [
+          "BH08496",
+          5,
+          70
+        ],
+        "value": 304
+      },
+      "قولك في هذا": {
+        "kind": "reordered",
+        "letters": "اذفقكلهوي",
+        "location": [
+          "BH00133",
+          44,
+          106
+        ],
+        "value": 952
+      },
+      "قوم اني عبد": {
+        "kind": "different",
+        "letters": "ابدعقمنوي",
+        "location": [
+          "BH05172",
+          3,
+          3
+        ],
+        "value": 283
+      },
+      "كاتب نقل شده": {
+        "kind": "different",
+        "letters": "ابتدشقكلنه",
+        "location": [
+          "BH00415",
+          19,
+          45
+        ],
+        "value": 912
+      },
+      "كان علي حق": {
+        "kind": "same",
+        "letters": "احعقكلني",
+        "location": [
+          "BH11738",
+          7,
+          8
+        ],
+        "value": 289
+      },
+      "كان علي وهم": {
+        "kind": "different",
+        "letters": "اعكلمنهوي",
+        "location": [
+          "BH08361",
+          3,
+          28
+        ],
+        "value": 232
+      },
+      "كان عليهم و": {
+        "kind": "reordered",
+        "letters": "اعكلمنهوي",
+        "location": [
+          "BH00160",
+          30,
+          50
+        ],
+        "value": 232
+      },
+      "كان في بحر": {
+        "kind": "same",
+        "letters": "ابحرفكني",
+        "location": [
+          "BH00295",
+          15,
+          66
+        ],
+        "value": 371
+      },
+      "كان في علم": {
+        "kind": "same",
+        "letters": "اعفكلمني",
+        "location": [
+          "BH01469",
+          11,
+          32
+        ],
+        "value": 301
+      },
+      "كبر عليه و": {
+        "kind": "different",
+        "letters": "برعكلهوي",
+        "location": [
+          "BH05561",
+          2,
+          98
+        ],
+        "value": 343
+      },
+      "كبري و علت": {
+        "kind": "different",
+        "letters": "بترعكلوي",
+        "location": [
+          "BH00690",
+          10,
+          82
+        ],
+        "value": 738
+      },
+      "كبريائه و مجد": {
+        "kind": "same",
+        "letters": "ئابجدركمهوي",
+        "location": [
+          "BH00217",
+          14,
+          70
+        ],
+        "value": 301
+      },
+      "كرم خود اين": {
+        "kind": "different",
+        "letters": "اخدركمنوي",
+        "location": [
+          "BH00011",
+          18,
+          45
+        ],
+        "value": 931
+      },
+      "كره لوحي از": {
+        "kind": "different",
+        "letters": "احرزكلهوي",
+        "location": [
+          "BH00542",
+          2,
+          145
+        ],
+        "value": 287
+      },
+      "كل اسم دون": {
+        "kind": "same",
+        "letters": "ادسكلمنو",
+        "location": [
+          "BH00246",
+          9,
+          4
+        ],
+        "value": 211
+      },
+      "كل افق منير": {
+        "kind": "different",
+        "letters": "ارفقكلمني",
+        "location": [
+          "BH00872",
+          3,
+          31
+        ],
+        "value": 531
+      },
+      "كل باريده و": {
+        "kind": "different",
+        "letters": "ابدركلهوي",
+        "location": [
+          "BH00676",
+          2,
+          55
+        ],
+        "value": 278
+      },
+      "كل بافق رحمن": {
+        "kind": "different",
+        "letters": "ابحرفقكلمن",
+        "location": [
+          "BH00030",
+          91,
+          69
+        ],
+        "value": 531
+      },
+      "كل به راجعين": {
+        "kind": "different",
+        "letters": "ابجرعكلنهي",
+        "location": [
+          "BH00181",
+          33,
+          95
+        ],
+        "value": 391
+      },
+      "كل حين باسم": {
+        "kind": "different",
+        "letters": "ابحسكلمني",
+        "location": [
+          "BH01075",
+          12,
+          72
+        ],
+        "value": 221
+      },
+      "كل حين بامر": {
+        "kind": "same",
+        "letters": "ابحركلمني",
+        "location": [
+          "BH00030",
+          4,
+          88
+        ],
+        "value": 361
+      },
+      "كل ما عرفت": {
+        "kind": "same",
+        "letters": "اترعفكلم",
+        "location": [
+          "BH00012",
+          31,
+          29
+        ],
+        "value": 841
+      },
+      "كل ما يتفوه": {
+        "kind": "different",
+        "letters": "اتفكلمهوي",
+        "location": [
+          "BH05948",
+          3,
+          7
+        ],
+        "value": 592
+      },
+      "كل ما يحزنه": {
+        "kind": "same",
+        "letters": "احزكلمنهي",
+        "location": [
+          "BH01458",
+          5,
+          23
+        ],
+        "value": 171
+      },
+      "كل مرة بعد": {
+        "kind": "reordered",
+        "letters": "بةدرعكلم",
+        "location": [
+          "BH00234",
+          121,
+          6
+        ],
+        "value": 371
+      },
+      "كل من جوده": {
+        "kind": "same",
+        "letters": "جدكلمنهو",
+        "location": [
+          "BH00021",
+          66,
+          54
+        ],
+        "value": 158
+      },
+      "كل نفس بما": {
+        "kind": "same",
+        "letters": "ابسفكلمن",
+        "location": [
+          "BH07188",
+          2,
+          33
+        ],
+        "value": 283
+      },
+      "كل هم باين": {
+        "kind": "different",
+        "letters": "ابكلمنهي",
+        "location": [
+          "BH00041",
+          19,
+          38
+        ],
+        "value": 158
+      },
+      "كل يوم احد": {
+        "kind": "different",
+        "letters": "احدكلموي",
+        "location": [
+          "BH00902",
+          5,
+          5
+        ],
+        "value": 119
+      },
+      "كل يوم عند": {
+        "kind": "different",
+        "letters": "دعكلمنوي",
+        "location": [
+          "BH11700",
+          7,
+          38
+        ],
+        "value": 230
+      },
+      "كلا و نقطه": {
+        "kind": "different",
+        "letters": "اطقكلنهو",
+        "location": [
+          "BH00135",
+          26,
+          88
+        ],
+        "value": 221
+      },
+      "كلمه توحيد از": {
+        "kind": "same",
+        "letters": "اتحدزكلمهوي",
+        "location": [
+          "BH01246",
+          4,
+          46
+        ],
+        "value": 531
+      },
+      "كلها و زين": {
+        "kind": "different",
+        "letters": "ازكلنهوي",
+        "location": [
+          "BH04839",
+          2,
+          14
+        ],
+        "value": 129
+      },
+      "كلها و عند": {
+        "kind": "different",
+        "letters": "ادعكلنهو",
+        "location": [
+          "BH10174",
+          2,
+          20
+        ],
+        "value": 186
+      },
+      "كلها و نطق": {
+        "kind": "different",
+        "letters": "اطقكلنهو",
+        "location": [
+          "BH00116",
+          19,
+          72
+        ],
+        "value": 221
+      },
+      "كما وعدت في": {
+        "kind": "different",
+        "letters": "اتدعفكموي",
+        "location": [
+          "BH00925",
+          10,
+          29
+        ],
+        "value": 631
+      },
+      "كمال رسيد و": {
+        "kind": "different",
+        "letters": "ادرسكلموي",
+        "location": [
+          "BH00896",
+          7,
+          59
+        ],
+        "value": 371
+      },
+      "كمثله شيء و": {
+        "kind": "same",
+        "letters": "ءثشكلمهوي",
+        "location": [
+          "BH00004",
+          660,
+          26
+        ],
+        "value": 912
+      },
+      "كمن احبه و": {
+        "kind": "different",
+        "letters": "ابحكمنهو",
+        "location": [
+          "BH01617",
+          2,
+          42
+        ],
+        "value": 132
+      },
+      "كن في الحب": {
+        "kind": "different",
+        "letters": "ابحفكلني",
+        "location": [
+          "BH07021",
+          3,
+          29
+        ],
+        "value": 201
+      },
+      "كن و رساله": {
+        "kind": "different",
+        "letters": "ارسكلنهو",
+        "location": [
+          "BH00004",
+          718,
+          138
+        ],
+        "value": 372
+      },
+      "كنت عليها و": {
+        "kind": "different",
+        "letters": "اتعكلنهوي",
+        "location": [
+          "BH00899",
+          4,
+          135
+        ],
+        "value": 592
+      },
+      "كنتم عليه و": {
+        "kind": "different",
+        "letters": "تعكلمنهوي",
+        "location": [
+          "BH00084",
+          50,
+          123
+        ],
+        "value": 631
+      },
+      "كند و عالم": {
+        "kind": "different",
+        "letters": "ادعكلمنو",
+        "location": [
+          "BH00043",
+          82,
+          22
+        ],
+        "value": 221
+      },
+      "كند و ميقات": {
+        "kind": "different",
+        "letters": "اتدقكمنوي",
+        "location": [
+          "BH00069",
+          7,
+          5
+        ],
+        "value": 631
+      },
+      "كنز الهي و": {
+        "kind": "different",
+        "letters": "ازكلنهوي",
+        "location": [
+          "BH00212",
+          19,
+          223
+        ],
+        "value": 129
+      },
+      "كنيم در اول": {
+        "kind": "different",
+        "letters": "ادركلمنوي",
+        "location": [
+          "BH00284",
+          21,
+          56
+        ],
+        "value": 361
+      },
+      "كه اين علوم": {
+        "kind": "different",
+        "letters": "اعكلمنهوي",
+        "location": [
+          "BH01733",
+          5,
+          43
+        ],
+        "value": 232
+      },
+      "كه اين وقت": {
+        "kind": "different",
+        "letters": "اتقكنهوي",
+        "location": [
+          "BH00113",
+          43,
+          24
+        ],
+        "value": 592
+      },
+      "كه بحرفي از": {
+        "kind": "same",
+        "letters": "ابحرزفكهي",
+        "location": [
+          "BH00004",
+          382,
+          18
+        ],
+        "value": 333
+      },
+      "كه بين ملا": {
+        "kind": "different",
+        "letters": "ابكلمنهي",
+        "location": [
+          "BH00504",
+          12,
+          77
+        ],
+        "value": 158
+      },
+      "كه در سبيلم": {
+        "kind": "different",
+        "letters": "بدرسكلمهي",
+        "location": [
+          "BH01231",
+          6,
+          99
+        ],
+        "value": 371
+      },
+      "كه رسم وفا": {
+        "kind": "different",
+        "letters": "ارسفكمهو",
+        "location": [
+          "BH02186",
+          13,
+          10
+        ],
+        "value": 412
+      },
+      "كه شايد بمثل": {
+        "kind": "different",
+        "letters": "ابثدشكلمهي",
+        "location": [
+          "BH01286",
+          6,
+          70
+        ],
+        "value": 912
+      },
+      "كه عيون ملا": {
+        "kind": "different",
+        "letters": "اعكلمنهوي",
+        "location": [
+          "BH02027",
+          4,
+          53
+        ],
+        "value": 232
+      },
+      "كه مابين خود": {
+        "kind": "same",
+        "letters": "ابخدكمنهوي",
+        "location": [
+          "BH00142",
+          45,
+          27
+        ],
+        "value": 738
+      },
+      "كه مطلع باشند": {
+        "kind": "different",
+        "letters": "ابدشطعكلمنه",
+        "location": [
+          "BH01170",
+          7,
+          98
+        ],
+        "value": 531
+      },
+      "كه معتقد بر": {
+        "kind": "reordered",
+        "letters": "بتدرعقكمه",
+        "location": [
+          "BH00066",
+          23,
+          3
+        ],
+        "value": 841
+      },
+      "كه من وقتي": {
+        "kind": "reordered",
+        "letters": "تقكمنهوي",
+        "location": [
+          "BH01361",
+          4,
+          61
+        ],
+        "value": 631
+      },
+      "كه نداي روح": {
+        "kind": "different",
+        "letters": "احدركنهوي",
+        "location": [
+          "BH00794",
+          2,
+          16
+        ],
+        "value": 304
+      },
+      "كه نشد باري": {
+        "kind": "different",
+        "letters": "ابدرشكنهي",
+        "location": [
+          "BH01483",
+          10,
+          129
+        ],
+        "value": 592
+      },
+      "كيف لا وقد": {
+        "kind": "different",
+        "letters": "ادفقكلوي",
+        "location": [
+          "BH00168",
+          12,
+          57
+        ],
+        "value": 251
+      },
+      "لا من وجهي": {
+        "kind": "different",
+        "letters": "اجلمنهوي",
+        "location": [
+          "BH00004",
+          790,
+          35
+        ],
+        "value": 145
+      },
+      "لا يجزع من": {
+        "kind": "different",
+        "letters": "اجزعلمني",
+        "location": [
+          "BH08014",
+          2,
+          31
+        ],
+        "value": 211
+      },
+      "لا يمنعك شئ": {
+        "kind": "same",
+        "letters": "ئاشعكلمني",
+        "location": [
+          "BH00489",
+          37,
+          93
+        ],
+        "value": 531
+      },
+      "لايق و كمند": {
+        "kind": "different",
+        "letters": "ادقكلمنوي",
+        "location": [
+          "BH03019",
+          3,
+          9
+        ],
+        "value": 261
+      },
+      "لبن مادري و": {
+        "kind": "different",
+        "letters": "ابدرلمنوي",
+        "location": [
+          "BH00408",
+          10,
+          92
+        ],
+        "value": 343
+      },
+      "لدنا و فيه": {
+        "kind": "different",
+        "letters": "ادفلنهوي",
+        "location": [
+          "BH03632",
+          2,
+          30
+        ],
+        "value": 186
+      },
+      "لدي قبرك و": {
+        "kind": "different",
+        "letters": "بدرقكلوي",
+        "location": [
+          "BH01250",
+          4,
+          8
+        ],
+        "value": 372
+      },
+      "لسان حبك في": {
+        "kind": "different",
+        "letters": "ابحسفكلني",
+        "location": [
+          "BH00206",
+          8,
+          47
+        ],
+        "value": 261
+      },
+      "لسان ربه و": {
+        "kind": "different",
+        "letters": "ابرسلنهو",
+        "location": [
+          "BH00016",
+          12,
+          80
+        ],
+        "value": 354
+      },
+      "لعبد امن و": {
+        "kind": "different",
+        "letters": "ابدعلمنو",
+        "location": [
+          "BH00562",
+          12,
+          152
+        ],
+        "value": 203
+      },
+      "لقا در يوم": {
+        "kind": "different",
+        "letters": "ادرقلموي",
+        "location": [
+          "BH00002",
+          183,
+          13
+        ],
+        "value": 391
+      },
+      "لك مرة بعد": {
+        "kind": "different",
+        "letters": "بةدرعكلم",
+        "location": [
+          "BH00191",
+          23,
+          101
+        ],
+        "value": 371
+      },
+      "لك وعدا من": {
+        "kind": "different",
+        "letters": "ادعكلمنو",
+        "location": [
+          "BH00018",
+          91,
+          9
+        ],
+        "value": 221
+      },
+      "لكم او نريد": {
+        "kind": "different",
+        "letters": "ادركلمنوي",
+        "location": [
+          "BH07503",
+          2,
+          14
+        ],
+        "value": 361
+      },
+      "لم ندر باي": {
+        "kind": "different",
+        "letters": "ابدرلمني",
+        "location": [
+          "BH01415",
+          6,
+          43
+        ],
+        "value": 337
+      },
+      "لم يكن بها": {
+        "kind": "different",
+        "letters": "ابكلمنهي",
+        "location": [
+          "BH01839",
+          7,
+          59
+        ],
+        "value": 158
+      },
+      "لما ذرع في": {
+        "kind": "different",
+        "letters": "اذرعفلمي",
+        "location": [
+          "BH00130",
+          30,
+          5
+        ],
+        "value": 1131
+      },
+      "لما ورد في": {
+        "kind": "same",
+        "letters": "ادرفلموي",
+        "location": [
+          "BH02283",
+          2,
+          50
+        ],
+        "value": 371
+      },
+      "لمن رباك و": {
+        "kind": "different",
+        "letters": "ابركلمنو",
+        "location": [
+          "BH08501",
+          2,
+          6
+        ],
+        "value": 349
+      },
+      "لمن يعبدك و": {
+        "kind": "different",
+        "letters": "بدعكلمنوي",
+        "location": [
+          "BH00623",
+          8,
+          51
+        ],
+        "value": 232
+      },
+      "لن يحرك بما": {
+        "kind": "different",
+        "letters": "ابحركلمني",
+        "location": [
+          "BH00354",
+          25,
+          5
+        ],
+        "value": 361
+      },
+      "لن يوفق احد": {
+        "kind": "different",
+        "letters": "احدفقلنوي",
+        "location": [
+          "BH00073",
+          57,
+          69
+        ],
+        "value": 289
+      },
+      "لنفسك و ما": {
+        "kind": "same",
+        "letters": "اسفكلمنو",
+        "location": [
+          "BH00038",
+          9,
+          51
+        ],
+        "value": 287
+      },
+      "لنفسك و هذا": {
+        "kind": "different",
+        "letters": "اذسفكلنهو",
+        "location": [
+          "BH01438",
+          3,
+          71
+        ],
+        "value": 952
+      },
+      "لنفسه صاحبة و": {
+        "kind": "same",
+        "letters": "ابةحسصفلنهو",
+        "location": [
+          "BH00133",
+          18,
+          58
+        ],
+        "value": 337
+      },
+      "لهم و بعدا": {
+        "kind": "different",
+        "letters": "ابدعلمهو",
+        "location": [
+          "BH00008",
+          2,
+          74
+        ],
+        "value": 158
+      },
+      "لو انطق به": {
+        "kind": "different",
+        "letters": "ابطقلنهو",
+        "location": [
+          "BH11537",
+          13,
+          2
+        ],
+        "value": 203
+      },
+      "لو نريد كما": {
+        "kind": "different",
+        "letters": "ادركلمنوي",
+        "location": [
+          "BH00004",
+          751,
+          4
+        ],
+        "value": 361
+      },
+      "لي اكون معه": {
+        "kind": "different",
+        "letters": "اعكلمنهوي",
+        "location": [
+          "BH00554",
+          5,
+          19
+        ],
+        "value": 232
+      },
+      "لي بقدرك و": {
+        "kind": "different",
+        "letters": "بدرقكلوي",
+        "location": [
+          "BH09737",
+          1,
+          61
+        ],
+        "value": 372
+      },
+      "لي من سحاب": {
+        "kind": "different",
+        "letters": "ابحسلمني",
+        "location": [
+          "BH04817",
+          2,
+          161
+        ],
+        "value": 201
+      },
+      "ليقدر و ما": {
+        "kind": "different",
+        "letters": "ادرقلموي",
+        "location": [
+          "BH00569",
+          11,
+          20
+        ],
+        "value": 391
+      },
+      "ما دونك في": {
+        "kind": "same",
+        "letters": "ادفكمنوي",
+        "location": [
+          "BH04327",
+          5,
+          90
+        ],
+        "value": 211
+      },
+      "ما دوني خلق": {
+        "kind": "same",
+        "letters": "اخدقلمنوي",
+        "location": [
+          "BH00061",
+          19,
+          13
+        ],
+        "value": 841
+      },
+      "ما سئلت في": {
+        "kind": "same",
+        "letters": "ئاتسفلمي",
+        "location": [
+          "BH01866",
+          5,
+          3
+        ],
+        "value": 631
+      },
+      "ما عند ربه": {
+        "kind": "reordered",
+        "letters": "ابدرعمنه",
+        "location": [
+          "BH05136",
+          3,
+          31
+        ],
+        "value": 372
+      },
+      "ما ورد علي": {
+        "kind": "same",
+        "letters": "ادرعلموي",
+        "location": [
+          "BH00037",
+          28,
+          34
+        ],
+        "value": 361
+      },
+      "ما يحزنه و": {
+        "kind": "same",
+        "letters": "احزمنهوي",
+        "location": [
+          "BH00132",
+          4,
+          115
+        ],
+        "value": 127
+      },
+      "ما يصلح به": {
+        "kind": "same",
+        "letters": "ابحصلمهي",
+        "location": [
+          "BH02164",
+          2,
+          40
+        ],
+        "value": 186
+      },
+      "ما يكون جل": {
+        "kind": "different",
+        "letters": "اجكلمنوي",
+        "location": [
+          "BH00350",
+          2,
+          57
+        ],
+        "value": 160
+      },
+      "مبند و اهل": {
+        "kind": "different",
+        "letters": "ابدلمنهو",
+        "location": [
+          "BH00047",
+          91,
+          29
+        ],
+        "value": 138
+      },
+      "مجالي نه و": {
+        "kind": "different",
+        "letters": "اجلمنهوي",
+        "location": [
+          "BH00056",
+          3,
+          60
+        ],
+        "value": 145
+      },
+      "مجدك و ساحة": {
+        "kind": "reordered",
+        "letters": "اةجحدسكمو",
+        "location": [
+          "BH00838",
+          4,
+          17
+        ],
+        "value": 147
+      },
+      "محيا ربك و": {
+        "kind": "different",
+        "letters": "ابحركموي",
+        "location": [
+          "BH11839",
+          2,
+          19
+        ],
+        "value": 287
+      },
+      "مدل بر اين": {
+        "kind": "same",
+        "letters": "ابدرلمني",
+        "location": [
+          "BH00862",
+          12,
+          56
+        ],
+        "value": 337
+      },
+      "مدل و حاكي": {
+        "kind": "different",
+        "letters": "احدكلموي",
+        "location": [
+          "BH00275",
+          24,
+          32
+        ],
+        "value": 119
+      },
+      "مرة انه يحبك": {
+        "kind": "different",
+        "letters": "ابةحركمنهي",
+        "location": [
+          "BH01946",
+          4,
+          16
+        ],
+        "value": 341
+      },
+      "مطلع باشند كه": {
+        "kind": "different",
+        "letters": "ابدشطعكلمنه",
+        "location": [
+          "BH00278",
+          21,
+          39
+        ],
+        "value": 531
+      },
+      "مطلع بر اين": {
+        "kind": "reordered",
+        "letters": "ابرطعلمني",
+        "location": [
+          "BH01053",
+          3,
+          58
+        ],
+        "value": 412
+      },
+      "مع سلطانه و": {
+        "kind": "different",
+        "letters": "اسطعلمنهو",
+        "location": [
+          "BH00988",
+          10,
+          63
+        ],
+        "value": 271
+      },
+      "مع نصح الهي": {
+        "kind": "different",
+        "letters": "احصعلمنهي",
+        "location": [
+          "BH01890",
+          6,
+          52
+        ],
+        "value": 304
+      },
+      "معك اذ ورد": {
+        "kind": "different",
+        "letters": "ادذرعكمو",
+        "location": [
+          "BH01703",
+          2,
+          22
+        ],
+        "value": 1041
+      },
+      "معك انه ولي": {
+        "kind": "different",
+        "letters": "اعكلمنهوي",
+        "location": [
+          "BH02865",
+          8,
+          7
+        ],
+        "value": 232
+      },
+      "معه في السجن": {
+        "kind": "different",
+        "letters": "اجسعفلمنهي",
+        "location": [
+          "BH01544",
+          7,
+          25
+        ],
+        "value": 349
+      },
+      "مفسدون حال كه": {
+        "kind": "different",
+        "letters": "احدسفكلمنهو",
+        "location": [
+          "BH00775",
+          2,
+          94
+        ],
+        "value": 304
+      },
+      "مقعدك و لا": {
+        "kind": "different",
+        "letters": "ادعقكلمو",
+        "location": [
+          "BH01392",
+          5,
+          12
+        ],
+        "value": 271
+      },
+      "مكنيد و از": {
+        "kind": "different",
+        "letters": "ادزكمنوي",
+        "location": [
+          "BH01572",
+          5,
+          37
+        ],
+        "value": 138
+      },
+      "من البحر و": {
+        "kind": "same",
+        "letters": "ابحرلمنو",
+        "location": [
+          "BH00305",
+          4,
+          10
+        ],
+        "value": 337
+      },
+      "من البعد و": {
+        "kind": "different",
+        "letters": "ابدعلمنو",
+        "location": [
+          "BH00979",
+          9,
+          53
+        ],
+        "value": 203
+      },
+      "من الحجة و": {
+        "kind": "reordered",
+        "letters": "اةجحلمنو",
+        "location": [
+          "BH00015",
+          11,
+          30
+        ],
+        "value": 143
+      },
+      "من الذي كفر": {
+        "kind": "different",
+        "letters": "اذرفكلمني",
+        "location": [
+          "BH08882",
+          2,
+          31
+        ],
+        "value": 1131
+      },
+      "من العبد و": {
+        "kind": "different",
+        "letters": "ابدعلمنو",
+        "location": [
+          "BH00490",
+          13,
+          47
+        ],
+        "value": 203
+      },
+      "من تجده في": {
+        "kind": "different",
+        "letters": "تجدفمنهي",
+        "location": [
+          "BH00544",
+          2,
+          50
+        ],
+        "value": 592
+      },
+      "من شيء خلق": {
+        "kind": "reordered",
+        "letters": "ءخشقلمني",
+        "location": [
+          "BH00066",
+          26,
+          107
+        ],
+        "value": 1131
+      },
+      "من طوبي لك": {
+        "kind": "reordered",
+        "letters": "بطكلمنوي",
+        "location": [
+          "BH08114",
+          4,
+          7
+        ],
+        "value": 167
+      },
+      "من فعلك يا": {
+        "kind": "same",
+        "letters": "اعفكلمني",
+        "location": [
+          "BH00029",
+          18,
+          171
+        ],
+        "value": 301
+      },
+      "من قبل تشهد": {
+        "kind": "different",
+        "letters": "بتدشقلمنه",
+        "location": [
+          "BH00456",
+          9,
+          87
+        ],
+        "value": 931
+      },
+      "من قبلك افرح": {
+        "kind": "different",
+        "letters": "ابحرفقكلمن",
+        "location": [
+          "BH00142",
+          18,
+          55
+        ],
+        "value": 531
+      },
+      "من كل ضياء": {
+        "kind": "reordered",
+        "letters": "ءاضكلمني",
+        "location": [
+          "BH00325",
+          16,
+          27
+        ],
+        "value": 952
+      },
+      "من كل عارف": {
+        "kind": "different",
+        "letters": "ارعفكلمن",
+        "location": [
+          "BH07399",
+          6,
+          16
+        ],
+        "value": 491
+      },
+      "من ليس احد": {
+        "kind": "reordered",
+        "letters": "احدسلمني",
+        "location": [
+          "BH00759",
+          3,
+          28
+        ],
+        "value": 203
+      },
+      "منه احد بل": {
+        "kind": "different",
+        "letters": "ابحدلمنه",
+        "location": [
+          "BH00246",
+          22,
+          88
+        ],
+        "value": 140
+      },
+      "منه بدع كل": {
+        "kind": "different",
+        "letters": "بدعكلمنه",
+        "location": [
+          "BH02766",
+          7,
+          38
+        ],
+        "value": 221
+      },
+      "منه بعد الذي": {
+        "kind": "different",
+        "letters": "ابدذعلمنهي",
+        "location": [
+          "BH05508",
+          3,
+          36
+        ],
+        "value": 912
+      },
+      "منه وجد كل": {
+        "kind": "different",
+        "letters": "جدكلمنهو",
+        "location": [
+          "BH00926",
+          6,
+          35
+        ],
+        "value": 158
+      },
+      "منها قطرة علي": {
+        "kind": "reordered",
+        "letters": "اةرطعقلمنهي",
+        "location": [
+          "BH00058",
+          42,
+          93
+        ],
+        "value": 520
+      },
+      "منور كل با": {
+        "kind": "different",
+        "letters": "ابركلمنو",
+        "location": [
+          "BH00485",
+          10,
+          34
+        ],
+        "value": 349
+      },
+      "موقنا في كل": {
+        "kind": "different",
+        "letters": "افقكلمنوي",
+        "location": [
+          "BH00012",
+          23,
+          31
+        ],
+        "value": 337
+      },
+      "ميكند از هر": {
+        "kind": "different",
+        "letters": "ادرزكمنهي",
+        "location": [
+          "BH00394",
+          14,
+          21
+        ],
+        "value": 337
+      },
+      "ميكند و از": {
+        "kind": "same",
+        "letters": "ادزكمنوي",
+        "location": [
+          "BH00461",
+          5,
+          153
+        ],
+        "value": 138
+      },
+      "ناح به مولي": {
+        "kind": "different",
+        "letters": "ابحلمنهوي",
+        "location": [
+          "BH00128",
+          26,
+          24
+        ],
+        "value": 152
+      },
+      "نار چه بود": {
+        "kind": "different",
+        "letters": "ابدرنهوچ",
+        "location": [
+          "BH00002",
+          129,
+          46
+        ],
+        "value": 271
+      },
+      "نازل و بمهر": {
+        "kind": "different",
+        "letters": "ابرزلمنهو",
+        "location": [
+          "BH00008",
+          203,
+          72
+        ],
+        "value": 341
+      },
+      "نباشد هر يك": {
+        "kind": "different",
+        "letters": "ابدرشكنهي",
+        "location": [
+          "BH01384",
+          7,
+          45
+        ],
+        "value": 592
+      },
+      "نزل حكمها في": {
+        "kind": "same",
+        "letters": "احزفكلمنهي",
+        "location": [
+          "BH00411",
+          12,
+          16
+        ],
+        "value": 251
+      },
+      "نعيمها و كل": {
+        "kind": "different",
+        "letters": "اعكلمنهوي",
+        "location": [
+          "BH00073",
+          19,
+          32
+        ],
+        "value": 232
+      },
+      "نفس علي ما": {
+        "kind": "reordered",
+        "letters": "اسعفلمني",
+        "location": [
+          "BH03110",
+          4,
+          17
+        ],
+        "value": 341
+      },
+      "نفس ما بقي": {
+        "kind": "different",
+        "letters": "ابسفقمني",
+        "location": [
+          "BH00115",
+          94,
+          8
+        ],
+        "value": 343
+      },
+      "نفسه بعدي و": {
+        "kind": "different",
+        "letters": "بدسعفنهوي",
+        "location": [
+          "BH00008",
+          157,
+          29
+        ],
+        "value": 287
+      },
+      "نفسه و جعل": {
+        "kind": "same",
+        "letters": "جسعفلنهو",
+        "location": [
+          "BH00073",
+          15,
+          113
+        ],
+        "value": 304
+      },
+      "نفسه و قبل": {
+        "kind": "different",
+        "letters": "بسفقلنهو",
+        "location": [
+          "BH03190",
+          6,
+          27
+        ],
+        "value": 333
+      },
+      "نفسه و مشرق": {
+        "kind": "same",
+        "letters": "رسشفقمنهو",
+        "location": [
+          "BH00458",
+          6,
+          87
+        ],
+        "value": 841
+      },
+      "نفسي حبا لك": {
+        "kind": "different",
+        "letters": "ابحسفكلني",
+        "location": [
+          "BH04569",
+          4,
+          54
+        ],
+        "value": 261
+      },
+      "نفسي كه او": {
+        "kind": "same",
+        "letters": "اسفكنهوي",
+        "location": [
+          "BH00004",
+          749,
+          111
+        ],
+        "value": 232
+      },
+      "نقطه است و": {
+        "kind": "same",
+        "letters": "اتسطقنهو",
+        "location": [
+          "BH00069",
+          64,
+          9
+        ],
+        "value": 631
+      },
+      "نما بعدل و": {
+        "kind": "different",
+        "letters": "ابدعلمنو",
+        "location": [
+          "BH00165",
+          12,
+          8
+        ],
+        "value": 203
+      },
+      "نما و بعدل": {
+        "kind": "different",
+        "letters": "ابدعلمنو",
+        "location": [
+          "BH00126",
+          12,
+          61
+        ],
+        "value": 203
+      },
+      "نمائي و كل": {
+        "kind": "different",
+        "letters": "ئاكلمنوي",
+        "location": [
+          "BH00087",
+          50,
+          105
+        ],
+        "value": 167
+      },
+      "نمايد و خلق": {
+        "kind": "different",
+        "letters": "اخدقلمنوي",
+        "location": [
+          "BH00004",
+          544,
+          56
+        ],
+        "value": 841
+      },
+      "نمود كل از": {
+        "kind": "same",
+        "letters": "ادزكلمنو",
+        "location": [
+          "BH00005",
+          142,
+          110
+        ],
+        "value": 158
+      },
+      "نمودي حق لا": {
+        "kind": "different",
+        "letters": "احدقلمنوي",
+        "location": [
+          "BH00824",
+          7,
+          23
+        ],
+        "value": 249
+      },
+      "نمودي كل را": {
+        "kind": "different",
+        "letters": "ادركلمنوي",
+        "location": [
+          "BH00541",
+          13,
+          8
+        ],
+        "value": 361
+      },
+      "هدي و رحمة": {
+        "kind": "same",
+        "letters": "ةحدرمهوي",
+        "location": [
+          "BH00031",
+          37,
+          72
+        ],
+        "value": 278
+      },
+      "هر قبيل او": {
+        "kind": "different",
+        "letters": "ابرقلهوي",
+        "location": [
+          "BH01009",
+          6,
+          32
+        ],
+        "value": 354
+      },
+      "هفتم شوال رسيد": {
+        "kind": "different",
+        "letters": "اتدرسشفلمهوي",
+        "location": [
+          "BH00844",
+          21,
+          11
+        ],
+        "value": 1136
+      },
+      "هم باين لوح": {
+        "kind": "different",
+        "letters": "ابحلمنهوي",
+        "location": [
+          "BH01518",
+          7,
+          61
+        ],
+        "value": 152
+      },
+      "هم عباد لو": {
+        "kind": "different",
+        "letters": "ابدعلمهو",
+        "location": [
+          "BH00739",
+          14,
+          13
+        ],
+        "value": 158
+      },
+      "هو ثقلت في": {
+        "kind": "same",
+        "letters": "تثفقلهوي",
+        "location": [
+          "BH00168",
+          31,
+          19
+        ],
+        "value": 1131
+      },
+      "هو ما يعرف": {
+        "kind": "reordered",
+        "letters": "ارعفمهوي",
+        "location": [
+          "BH00264",
+          8,
+          19
+        ],
+        "value": 412
+      },
+      "هوي ان خمر": {
+        "kind": "different",
+        "letters": "اخرمنهوي",
+        "location": [
+          "BH00871",
+          5,
+          106
+        ],
+        "value": 912
+      },
+      "هويت باشد جمع": {
+        "kind": "same",
+        "letters": "ابتجدشعمهوي",
+        "location": [
+          "BH00132",
+          8,
+          52
+        ],
+        "value": 841
+      },
+      "و ادخلته في": {
+        "kind": "same",
+        "letters": "اتخدفلهوي",
+        "location": [
+          "BH00735",
+          5,
+          15
+        ],
+        "value": 1136
+      },
+      "و از يكطرف": {
+        "kind": "different",
+        "letters": "ارزطفكوي",
+        "location": [
+          "BH00158",
+          53,
+          89
+        ],
+        "value": 333
+      },
+      "و اسكنه في": {
+        "kind": "different",
+        "letters": "اسفكنهوي",
+        "location": [
+          "BH00038",
+          50,
+          20
+        ],
+        "value": 232
+      },
+      "و اطلب منك": {
+        "kind": "reordered",
+        "letters": "ابطكلمنو",
+        "location": [
+          "BH07086",
+          3,
+          14
+        ],
+        "value": 158
+      },
+      "و اكمله بر": {
+        "kind": "different",
+        "letters": "ابركلمهو",
+        "location": [
+          "BH00331",
+          14,
+          73
+        ],
+        "value": 304
+      },
+      "و البحر في": {
+        "kind": "reordered",
+        "letters": "ابحرفلوي",
+        "location": [
+          "BH06361",
+          2,
+          55
+        ],
+        "value": 337
+      },
+      "و البحر من": {
+        "kind": "reordered",
+        "letters": "ابحرلمنو",
+        "location": [
+          "BH00005",
+          204,
+          26
+        ],
+        "value": 337
+      },
+      "و البرد في": {
+        "kind": "reordered",
+        "letters": "ابدرفلوي",
+        "location": [
+          "BH05720",
+          2,
+          46
+        ],
+        "value": 333
+      },
+      "و الجنة حق": {
+        "kind": "same",
+        "letters": "اةجحقلنو",
+        "location": [
+          "BH01262",
+          7,
+          44
+        ],
+        "value": 203
+      },
+      "و الحكمة بعد": {
+        "kind": "same",
+        "letters": "ابةحدعكلمو",
+        "location": [
+          "BH04772",
+          2,
+          61
+        ],
+        "value": 186
+      },
+      "و الذين معه": {
+        "kind": "different",
+        "letters": "اذعلمنهوي",
+        "location": [
+          "BH09765",
+          4,
+          6
+        ],
+        "value": 912
+      },
+      "و المقدس عن": {
+        "kind": "same",
+        "letters": "ادسعقلمنو",
+        "location": [
+          "BH05186",
+          5,
+          7
+        ],
+        "value": 361
+      },
+      "و المنة هر": {
+        "kind": "different",
+        "letters": "اةرلمنهو",
+        "location": [
+          "BH00261",
+          14,
+          67
+        ],
+        "value": 337
+      },
+      "و امر بديع": {
+        "kind": "reordered",
+        "letters": "ابدرعموي",
+        "location": [
+          "BH00002",
+          162,
+          17
+        ],
+        "value": 333
+      },
+      "و ان تقديس": {
+        "kind": "different",
+        "letters": "اتدسقنوي",
+        "location": [
+          "BH04900",
+          2,
+          15
+        ],
+        "value": 631
+      },
+      "و انتم فيه": {
+        "kind": "same",
+        "letters": "اتفمنهوي",
+        "location": [
+          "BH01915",
+          6,
+          74
+        ],
+        "value": 592
+      },
+      "و انعدم كل": {
+        "kind": "different",
+        "letters": "ادعكلمنو",
+        "location": [
+          "BH00235",
+          6,
+          114
+        ],
+        "value": 221
+      },
+      "و انه عليكم": {
+        "kind": "different",
+        "letters": "اعكلمنهوي",
+        "location": [
+          "BH03967",
+          6,
+          16
+        ],
+        "value": 232
+      },
+      "و انه يحكم": {
+        "kind": "different",
+        "letters": "احكمنهوي",
+        "location": [
+          "BH00784",
+          7,
+          54
+        ],
+        "value": 140
+      },
+      "و انچه حكم": {
+        "kind": "same",
+        "letters": "احكمنهوچ",
+        "location": [
+          "BH01050",
+          8,
+          15
+        ],
+        "value": 133
+      },
+      "و باطنه لم": {
+        "kind": "different",
+        "letters": "ابطلمنهو",
+        "location": [
+          "BH01040",
+          5,
+          21
+        ],
+        "value": 143
+      },
+      "و بانچه در": {
+        "kind": "same",
+        "letters": "ابدرنهوچ",
+        "location": [
+          "BH07547",
+          2,
+          44
+        ],
+        "value": 271
+      },
+      "و باهر عمل": {
+        "kind": "different",
+        "letters": "ابرعلمهو",
+        "location": [
+          "BH00350",
+          7,
+          16
+        ],
+        "value": 354
+      },
+      "و بعد امري": {
+        "kind": "different",
+        "letters": "ابدرعموي",
+        "location": [
+          "BH00199",
+          9,
+          12
+        ],
+        "value": 333
+      },
+      "و بعد انكه": {
+        "kind": "different",
+        "letters": "ابدعكنهو",
+        "location": [
+          "BH00217",
+          28,
+          1
+        ],
+        "value": 158
+      },
+      "و بعد كمال": {
+        "kind": "different",
+        "letters": "ابدعكلمو",
+        "location": [
+          "BH04832",
+          2,
+          48
+        ],
+        "value": 173
+      },
+      "و بعد مالك": {
+        "kind": "different",
+        "letters": "ابدعكلمو",
+        "location": [
+          "BH01374",
+          7,
+          30
+        ],
+        "value": 173
+      },
+      "و بعد هيكل": {
+        "kind": "different",
+        "letters": "بدعكلهوي",
+        "location": [
+          "BH00002",
+          11,
+          1
+        ],
+        "value": 147
+      },
+      "و بعدا لهم": {
+        "kind": "different",
+        "letters": "ابدعلمهو",
+        "location": [
+          "BH00008",
+          2,
+          75
+        ],
+        "value": 158
+      },
+      "و به الحمد": {
+        "kind": "different",
+        "letters": "ابحدلمهو",
+        "location": [
+          "BH00198",
+          9,
+          121
+        ],
+        "value": 96
+      },
+      "و بها ينزل": {
+        "kind": "reordered",
+        "letters": "ابزلنهوي",
+        "location": [
+          "BH02955",
+          2,
+          10
+        ],
+        "value": 111
+      },
+      "و تسعين مرة": {
+        "kind": "same",
+        "letters": "ةترسعمنوي",
+        "location": [
+          "BH00001",
+          14,
+          20
+        ],
+        "value": 841
+      },
+      "و تصعدك الي": {
+        "kind": "different",
+        "letters": "اتدصعكلوي",
+        "location": [
+          "BH00047",
+          7,
+          52
+        ],
+        "value": 631
+      },
+      "و تقديس ان": {
+        "kind": "different",
+        "letters": "اتدسقنوي",
+        "location": [
+          "BH00722",
+          8,
+          21
+        ],
+        "value": 631
+      },
+      "و تكبر علي": {
+        "kind": "different",
+        "letters": "بترعكلوي",
+        "location": [
+          "BH02270",
+          3,
+          81
+        ],
+        "value": 738
+      },
+      "و جاحدك في": {
+        "kind": "different",
+        "letters": "اجحدفكوي",
+        "location": [
+          "BH04568",
+          2,
+          67
+        ],
+        "value": 132
+      },
+      "و جاهل سيد": {
+        "kind": "different",
+        "letters": "اجدسلهوي",
+        "location": [
+          "BH05613",
+          2,
+          62
+        ],
+        "value": 119
+      },
+      "و جدال نهي": {
+        "kind": "different",
+        "letters": "اجدلنهوي",
+        "location": [
+          "BH00754",
+          6,
+          32
+        ],
+        "value": 109
+      },
+      "و جعل يداه": {
+        "kind": "different",
+        "letters": "اجدعلهوي",
+        "location": [
+          "BH00034",
+          19,
+          24
+        ],
+        "value": 129
+      },
+      "و جلدي بانه": {
+        "kind": "different",
+        "letters": "ابجدلنهوي",
+        "location": [
+          "BH00029",
+          17,
+          229
+        ],
+        "value": 111
+      },
+      "و حاكم بلد": {
+        "kind": "different",
+        "letters": "ابحدكلمو",
+        "location": [
+          "BH00165",
+          14,
+          58
+        ],
+        "value": 111
+      },
+      "و حال بينكم": {
+        "kind": "different",
+        "letters": "ابحكلمنوي",
+        "location": [
+          "BH04384",
+          4,
+          7
+        ],
+        "value": 167
+      },
+      "و حال بينهم": {
+        "kind": "different",
+        "letters": "ابحلمنهوي",
+        "location": [
+          "BH01888",
+          7,
+          55
+        ],
+        "value": 152
+      },
+      "و حركنا بعد": {
+        "kind": "different",
+        "letters": "ابحدرعكنو",
+        "location": [
+          "BH00395",
+          13,
+          7
+        ],
+        "value": 361
+      },
+      "و حسنه كبري": {
+        "kind": "different",
+        "letters": "بحرسكنهوي",
+        "location": [
+          "BH02892",
+          4,
+          123
+        ],
+        "value": 361
+      },
+      "و حق عبادك": {
+        "kind": "reordered",
+        "letters": "ابحدعقكو",
+        "location": [
+          "BH01762",
+          3,
+          28
+        ],
+        "value": 211
+      },
+      "و خرم تعالي": {
+        "kind": "different",
+        "letters": "اتخرعلموي",
+        "location": [
+          "BH00172",
+          5,
+          45
+        ],
+        "value": 1357
+      },
+      "و دخلت فيها": {
+        "kind": "different",
+        "letters": "اتخدفلهوي",
+        "location": [
+          "BH03339",
+          3,
+          51
+        ],
+        "value": 1136
+      },
+      "و در اقليم": {
+        "kind": "different",
+        "letters": "ادرقلموي",
+        "location": [
+          "BH00601",
+          20,
+          44
+        ],
+        "value": 391
+      },
+      "و در انجيل": {
+        "kind": "reordered",
+        "letters": "اجدرلنوي",
+        "location": [
+          "BH00038",
+          64,
+          11
+        ],
+        "value": 304
+      },
+      "و در مسالك": {
+        "kind": "different",
+        "letters": "ادرسكلمو",
+        "location": [
+          "BH00004",
+          616,
+          106
+        ],
+        "value": 361
+      },
+      "و در مفازه": {
+        "kind": "different",
+        "letters": "ادرزفمهو",
+        "location": [
+          "BH00199",
+          21,
+          40
+        ],
+        "value": 343
+      },
+      "و ديار بلكه": {
+        "kind": "different",
+        "letters": "ابدركلهوي",
+        "location": [
+          "BH00072",
+          23,
+          29
+        ],
+        "value": 278
+      },
+      "و ذكره علي": {
+        "kind": "same",
+        "letters": "ذرعكلهوي",
+        "location": [
+          "BH07078",
+          5,
+          5
+        ],
+        "value": 1041
+      },
+      "و ربه مالك": {
+        "kind": "different",
+        "letters": "ابركلمهو",
+        "location": [
+          "BH00153",
+          27,
+          41
+        ],
+        "value": 304
+      },
+      "و زبر الهي": {
+        "kind": "different",
+        "letters": "ابرزلهوي",
+        "location": [
+          "BH00025",
+          40,
+          23
+        ],
+        "value": 261
+      },
+      "و زين راسك": {
+        "kind": "different",
+        "letters": "ارزسكنوي",
+        "location": [
+          "BH00528",
+          12,
+          8
+        ],
+        "value": 354
+      },
+      "و سئلت عنه": {
+        "kind": "reordered",
+        "letters": "ئتسعلنهو",
+        "location": [
+          "BH00795",
+          3,
+          119
+        ],
+        "value": 631
+      },
+      "و ساكنة في": {
+        "kind": "different",
+        "letters": "اةسفكنوي",
+        "location": [
+          "BH01106",
+          3,
+          113
+        ],
+        "value": 232
+      },
+      "و سقط منها": {
+        "kind": "different",
+        "letters": "اسطقمنهو",
+        "location": [
+          "BH02973",
+          3,
+          45
+        ],
+        "value": 271
+      },
+      "و سكن فيها": {
+        "kind": "different",
+        "letters": "اسفكنهوي",
+        "location": [
+          "BH00006",
+          242,
+          28
+        ],
+        "value": 232
+      },
+      "و سكنا فيه": {
+        "kind": "different",
+        "letters": "اسفكنهوي",
+        "location": [
+          "BH00348",
+          7,
+          97
+        ],
+        "value": 232
+      },
+      "و سلامه في": {
+        "kind": "different",
+        "letters": "اسفلمهوي",
+        "location": [
+          "BH02620",
+          2,
+          7
+        ],
+        "value": 232
+      },
+      "و سلطانه في": {
+        "kind": "reordered",
+        "letters": "اسطفلنهوي",
+        "location": [
+          "BH00025",
+          2,
+          19
+        ],
+        "value": 251
+      },
+      "و سلطانه كيف": {
+        "kind": "different",
+        "letters": "اسطفكلنهوي",
+        "location": [
+          "BH01236",
+          5,
+          25
+        ],
+        "value": 271
+      },
+      "و سيد عالم": {
+        "kind": "reordered",
+        "letters": "ادسعلموي",
+        "location": [
+          "BH00222",
+          28,
+          102
+        ],
+        "value": 221
+      },
+      "و شمس الذكر": {
+        "kind": "different",
+        "letters": "اذرسشكلمو",
+        "location": [
+          "BH00436",
+          2,
+          35
+        ],
+        "value": 1357
+      },
+      "و طاهر كني": {
+        "kind": "different",
+        "letters": "ارطكنهوي",
+        "location": [
+          "BH00004",
+          525,
+          74
+        ],
+        "value": 301
+      },
+      "و عالم نفس": {
+        "kind": "different",
+        "letters": "اسعفلمنو",
+        "location": [
+          "BH01955",
+          3,
+          22
+        ],
+        "value": 337
+      },
+      "و عرفهم يا": {
+        "kind": "different",
+        "letters": "ارعفمهوي",
+        "location": [
+          "BH01151",
+          10,
+          18
+        ],
+        "value": 412
+      },
+      "و علت اينكه": {
+        "kind": "different",
+        "letters": "اتعكلنهوي",
+        "location": [
+          "BH00044",
+          54,
+          21
+        ],
+        "value": 592
+      },
+      "و علت كبري": {
+        "kind": "different",
+        "letters": "بترعكلوي",
+        "location": [
+          "BH02815",
+          2,
+          106
+        ],
+        "value": 738
+      },
+      "و علي جسدك": {
+        "kind": "same",
+        "letters": "جدسعكلوي",
+        "location": [
+          "BH03636",
+          28,
+          20
+        ],
+        "value": 203
+      },
+      "و عليكم انه": {
+        "kind": "different",
+        "letters": "اعكلمنهوي",
+        "location": [
+          "BH03854",
+          4,
+          88
+        ],
+        "value": 232
+      },
+      "و عليما قد": {
+        "kind": "reordered",
+        "letters": "ادعقلموي",
+        "location": [
+          "BH06524",
+          2,
+          29
+        ],
+        "value": 261
+      },
+      "و عليه ذكر": {
+        "kind": "different",
+        "letters": "ذرعكلهوي",
+        "location": [
+          "BH00004",
+          684,
+          23
+        ],
+        "value": 1041
+      },
+      "و عمل كنيد": {
+        "kind": "different",
+        "letters": "دعكلمنوي",
+        "location": [
+          "BH07427",
+          3,
+          19
+        ],
+        "value": 230
+      },
+      "و عنايتك له": {
+        "kind": "different",
+        "letters": "اتعكلنهوي",
+        "location": [
+          "BH02616",
+          4,
+          80
+        ],
+        "value": 592
+      },
+      "و عند كلشيء": {
+        "kind": "same",
+        "letters": "ءدشعكلنوي",
+        "location": [
+          "BH00292",
+          9,
+          104
+        ],
+        "value": 491
+      },
+      "و في البحر": {
+        "kind": "same",
+        "letters": "ابحرفلوي",
+        "location": [
+          "BH09837",
+          2,
+          6
+        ],
+        "value": 337
+      },
+      "و في البعد": {
+        "kind": "same",
+        "letters": "ابدعفلوي",
+        "location": [
+          "BH03261",
+          3,
+          27
+        ],
+        "value": 203
+      },
+      "و في نهاركم": {
+        "kind": "reordered",
+        "letters": "ارفكمنهوي",
+        "location": [
+          "BH00004",
+          296,
+          61
+        ],
+        "value": 412
+      },
+      "و قد انزله": {
+        "kind": "same",
+        "letters": "ادزقلنهو",
+        "location": [
+          "BH00008",
+          111,
+          24
+        ],
+        "value": 203
+      },
+      "و قد علمنا": {
+        "kind": "reordered",
+        "letters": "ادعقلمنو",
+        "location": [
+          "BH04468",
+          4,
+          24
+        ],
+        "value": 301
+      },
+      "و قد فصلنا": {
+        "kind": "same",
+        "letters": "ادصفقلنو",
+        "location": [
+          "BH06304",
+          2,
+          32
+        ],
+        "value": 361
+      },
+      "و قربه الي": {
+        "kind": "different",
+        "letters": "ابرقلهوي",
+        "location": [
+          "BH01049",
+          5,
+          31
+        ],
+        "value": 354
+      },
+      "و كبر عليه": {
+        "kind": "different",
+        "letters": "برعكلهوي",
+        "location": [
+          "BH00257",
+          15,
+          79
+        ],
+        "value": 343
+      },
+      "و كدام قلب": {
+        "kind": "different",
+        "letters": "ابدقكلمو",
+        "location": [
+          "BH03485",
+          2,
+          61
+        ],
+        "value": 203
+      },
+      "و كرمه بين": {
+        "kind": "different",
+        "letters": "بركمنهوي",
+        "location": [
+          "BH00895",
+          5,
+          21
+        ],
+        "value": 333
+      },
+      "و كل بامره": {
+        "kind": "same",
+        "letters": "ابركلمهو",
+        "location": [
+          "BH01663",
+          5,
+          27
+        ],
+        "value": 304
+      },
+      "و كل عبادي": {
+        "kind": "reordered",
+        "letters": "ابدعكلوي",
+        "location": [
+          "BH00031",
+          27,
+          108
+        ],
+        "value": 143
+      },
+      "و كلما نريد": {
+        "kind": "different",
+        "letters": "ادركلمنوي",
+        "location": [
+          "BH00004",
+          751,
+          28
+        ],
+        "value": 361
+      },
+      "و كمال رسيد": {
+        "kind": "different",
+        "letters": "ادرسكلموي",
+        "location": [
+          "BH00896",
+          7,
+          58
+        ],
+        "value": 371
+      },
+      "و كنت عليهم": {
+        "kind": "same",
+        "letters": "تعكلمنهوي",
+        "location": [
+          "BH00295",
+          19,
+          76
+        ],
+        "value": 631
+      },
+      "و لا تنخمد": {
+        "kind": "different",
+        "letters": "اتخدلمنو",
+        "location": [
+          "BH11130",
+          53,
+          25
+        ],
+        "value": 1131
+      },
+      "و لا نفسكم": {
+        "kind": "different",
+        "letters": "اسفكلمنو",
+        "location": [
+          "BH00004",
+          618,
+          144
+        ],
+        "value": 287
+      },
+      "و لا يبعدك": {
+        "kind": "different",
+        "letters": "ابدعكلوي",
+        "location": [
+          "BH08275",
+          3,
+          10
+        ],
+        "value": 143
+      },
+      "و لا يجزعه": {
+        "kind": "different",
+        "letters": "اجزعلهوي",
+        "location": [
+          "BH03459",
+          4,
+          11
+        ],
+        "value": 132
+      },
+      "و لا يحزنك": {
+        "kind": "same",
+        "letters": "احزكلنوي",
+        "location": [
+          "BH11791",
+          2,
+          43
+        ],
+        "value": 132
+      },
+      "و لا يصدهم": {
+        "kind": "same",
+        "letters": "ادصلمهوي",
+        "location": [
+          "BH00061",
+          8,
+          36
+        ],
+        "value": 186
+      },
+      "و لا يعجزك": {
+        "kind": "same",
+        "letters": "اجزعكلوي",
+        "location": [
+          "BH11130",
+          7,
+          151
+        ],
+        "value": 147
+      },
+      "و لا يعجزه": {
+        "kind": "same",
+        "letters": "اجزعلهوي",
+        "location": [
+          "BH00026",
+          13,
+          30
+        ],
+        "value": 132
+      },
+      "و لا يغرنكم": {
+        "kind": "same",
+        "letters": "ارغكلمنوي",
+        "location": [
+          "BH00569",
+          14,
+          8
+        ],
+        "value": 1357
+      },
+      "و لعبده ما": {
+        "kind": "different",
+        "letters": "ابدعلمهو",
+        "location": [
+          "BH02111",
+          5,
+          33
+        ],
+        "value": 158
+      },
+      "و لعمري انه": {
+        "kind": "different",
+        "letters": "ارعلمنهوي",
+        "location": [
+          "BH03032",
+          13,
+          55
+        ],
+        "value": 412
+      },
+      "و لمن رباك": {
+        "kind": "different",
+        "letters": "ابركلمنو",
+        "location": [
+          "BH08501",
+          2,
+          5
+        ],
+        "value": 349
+      },
+      "و لمن طافه": {
+        "kind": "different",
+        "letters": "اطفلمنهو",
+        "location": [
+          "BH03755",
+          3,
+          23
+        ],
+        "value": 221
+      },
+      "و لمن يعبدك": {
+        "kind": "different",
+        "letters": "بدعكلمنوي",
+        "location": [
+          "BH11085",
+          1,
+          22
+        ],
+        "value": 232
+      },
+      "و لن يجدها": {
+        "kind": "different",
+        "letters": "اجدلنهوي",
+        "location": [
+          "BH00428",
+          15,
+          90
+        ],
+        "value": 109
+      },
+      "و لن يسمعه": {
+        "kind": "different",
+        "letters": "سعلمنهوي",
+        "location": [
+          "BH00071",
+          3,
+          130
+        ],
+        "value": 271
+      },
+      "و لهيب نار": {
+        "kind": "different",
+        "letters": "ابرلنهوي",
+        "location": [
+          "BH00008",
+          187,
+          76
+        ],
+        "value": 304
+      },
+      "و محلك انه": {
+        "kind": "different",
+        "letters": "احكلمنهو",
+        "location": [
+          "BH00730",
+          8,
+          31
+        ],
+        "value": 160
+      },
+      "و مكره بين": {
+        "kind": "different",
+        "letters": "بركمنهوي",
+        "location": [
+          "BH01704",
+          7,
+          34
+        ],
+        "value": 333
+      },
+      "و ملا سعيد": {
+        "kind": "different",
+        "letters": "ادسعلموي",
+        "location": [
+          "BH00002",
+          249,
+          49
+        ],
+        "value": 221
+      },
+      "و ميطلبد ان": {
+        "kind": "different",
+        "letters": "ابدطلمنوي",
+        "location": [
+          "BH00019",
+          120,
+          24
+        ],
+        "value": 152
+      },
+      "و نادي ربه": {
+        "kind": "different",
+        "letters": "ابدرنهوي",
+        "location": [
+          "BH11927",
+          3,
+          9
+        ],
+        "value": 278
+      },
+      "و نداي قلب": {
+        "kind": "different",
+        "letters": "ابدقلنوي",
+        "location": [
+          "BH00954",
+          4,
+          25
+        ],
+        "value": 203
+      },
+      "و نزل بامره": {
+        "kind": "different",
+        "letters": "ابرزلمنهو",
+        "location": [
+          "BH02005",
+          2,
+          29
+        ],
+        "value": 341
+      },
+      "و نطق باعلي": {
+        "kind": "different",
+        "letters": "ابطعقلنوي",
+        "location": [
+          "BH01505",
+          2,
+          38
+        ],
+        "value": 278
+      },
+      "و يحكم انه": {
+        "kind": "different",
+        "letters": "احكمنهوي",
+        "location": [
+          "BH00584",
+          3,
+          38
+        ],
+        "value": 140
+      },
+      "و يسبح الرعد": {
+        "kind": "same",
+        "letters": "ابحدرسعلوي",
+        "location": [
+          "BH02992",
+          2,
+          30
+        ],
+        "value": 391
+      },
+      "و يسمع ندائك": {
+        "kind": "reordered",
+        "letters": "ئادسعكمنوي",
+        "location": [
+          "BH03280",
+          4,
+          42
+        ],
+        "value": 271
+      },
+      "و يصفك بما": {
+        "kind": "same",
+        "letters": "ابصفكموي",
+        "location": [
+          "BH01626",
+          5,
+          61
+        ],
+        "value": 249
+      },
+      "و يطمئن به": {
+        "kind": "same",
+        "letters": "ئبطمنهوي",
+        "location": [
+          "BH02056",
+          7,
+          70
+        ],
+        "value": 132
+      },
+      "و يعبده كل": {
+        "kind": "different",
+        "letters": "بدعكلهوي",
+        "location": [
+          "BH00134",
+          33,
+          90
+        ],
+        "value": 147
+      },
+      "و يعرفه ما": {
+        "kind": "different",
+        "letters": "ارعفمهوي",
+        "location": [
+          "BH00252",
+          16,
+          29
+        ],
+        "value": 412
+      },
+      "و يمزح انه": {
+        "kind": "different",
+        "letters": "احزمنهوي",
+        "location": [
+          "BH00041",
+          10,
+          14
+        ],
+        "value": 127
+      },
+      "و ينزل بها": {
+        "kind": "same",
+        "letters": "ابزلنهوي",
+        "location": [
+          "BH06778",
+          3,
+          28
+        ],
+        "value": 111
+      },
+      "و ينعدم كل": {
+        "kind": "different",
+        "letters": "دعكلمنوي",
+        "location": [
+          "BH00769",
+          7,
+          25
+        ],
+        "value": 230
+      },
+      "و چه بسيار": {
+        "kind": "same",
+        "letters": "ابرسهويچ",
+        "location": [
+          "BH11617",
+          3,
+          88
+        ],
+        "value": 287
+      },
+      "وجد منه كل": {
+        "kind": "different",
+        "letters": "جدكلمنهو",
+        "location": [
+          "BH01512",
+          4,
+          11
+        ],
+        "value": 158
+      },
+      "وحي ربك ما": {
+        "kind": "different",
+        "letters": "ابحركموي",
+        "location": [
+          "BH01937",
+          2,
+          15
+        ],
+        "value": 287
+      },
+      "ورد علي ما": {
+        "kind": "same",
+        "letters": "ادرعلموي",
+        "location": [
+          "BH00837",
+          10,
+          21
+        ],
+        "value": 361
+      },
+      "وفقكم علي حبه": {
+        "kind": "different",
+        "letters": "بحعفقكلمهوي",
+        "location": [
+          "BH01148",
+          10,
+          17
+        ],
+        "value": 371
+      },
+      "وقت كه اين": {
+        "kind": "different",
+        "letters": "اتقكنهوي",
+        "location": [
+          "BH03094",
+          2,
+          5
+        ],
+        "value": 592
+      },
+      "وقتي كه ان": {
+        "kind": "reordered",
+        "letters": "اتقكنهوي",
+        "location": [
+          "BH03785",
+          4,
+          34
+        ],
+        "value": 592
+      },
+      "وقدر لي ما": {
+        "kind": "different",
+        "letters": "ادرقلموي",
+        "location": [
+          "BH07066",
+          6,
+          27
+        ],
+        "value": 391
+      },
+      "ولكن بر ما": {
+        "kind": "different",
+        "letters": "ابركلمنو",
+        "location": [
+          "BH00502",
+          6,
+          81
+        ],
+        "value": 349
+      },
+      "ونفسي بل هم": {
+        "kind": "different",
+        "letters": "بسفلمنهوي",
+        "location": [
+          "BH01262",
+          7,
+          32
+        ],
+        "value": 283
+      },
+      "وهم كان علي": {
+        "kind": "different",
+        "letters": "اعكلمنهوي",
+        "location": [
+          "BH02083",
+          3,
+          32
+        ],
+        "value": 232
+      },
+      "يافت و دخل": {
+        "kind": "different",
+        "letters": "اتخدفلوي",
+        "location": [
+          "BH00115",
+          135,
+          146
+        ],
+        "value": 1131
+      },
+      "يافتم ولكن در": {
+        "kind": "different",
+        "letters": "اتدرفكلمنوي",
+        "location": [
+          "BH11688",
+          5,
+          76
+        ],
+        "value": 841
+      },
+      "يدرك زمانه و": {
+        "kind": "different",
+        "letters": "ادرزكمنهوي",
+        "location": [
+          "BH00071",
+          46,
+          136
+        ],
+        "value": 343
+      },
+      "يدعهم و ان": {
+        "kind": "different",
+        "letters": "ادعمنهوي",
+        "location": [
+          "BH08264",
+          2,
+          46
+        ],
+        "value": 186
+      },
+      "يدعو كل من": {
+        "kind": "reordered",
+        "letters": "دعكلمنوي",
+        "location": [
+          "BH00783",
+          2,
+          7
+        ],
+        "value": 230
+      },
+      "يسر بعد از": {
+        "kind": "different",
+        "letters": "ابدرزسعي",
+        "location": [
+          "BH00146",
+          4,
+          52
+        ],
+        "value": 354
+      },
+      "يسمع ندائك و": {
+        "kind": "same",
+        "letters": "ئادسعكمنوي",
+        "location": [
+          "BH03608",
+          3,
+          49
+        ],
+        "value": 271
+      },
+      "يعادله شئ من": {
+        "kind": "same",
+        "letters": "ئادشعلمنهي",
+        "location": [
+          "BH02305",
+          17,
+          23
+        ],
+        "value": 520
+      },
+      "يك زمان دو": {
+        "kind": "different",
+        "letters": "ادزكمنوي",
+        "location": [
+          "BH02965",
+          5,
+          5
+        ],
+        "value": 138
+      },
+      "يك نامه بود": {
+        "kind": "different",
+        "letters": "ابدكمنهوي",
+        "location": [
+          "BH01032",
+          4,
+          21
+        ],
+        "value": 138
+      },
+      "ينطق به كلمة": {
+        "kind": "reordered",
+        "letters": "بةطقكلمنهي",
+        "location": [
+          "BH00090",
+          60,
+          7
+        ],
+        "value": 271
+      },
+      "يهود بر ان": {
+        "kind": "different",
+        "letters": "ابدرنهوي",
+        "location": [
+          "BH03636",
+          139,
+          65
+        ],
+        "value": 278
+      },
+      "يوم در اقل": {
+        "kind": "different",
+        "letters": "ادرقلموي",
+        "location": [
+          "BH00004",
+          291,
+          83
+        ],
+        "value": 391
+      },
+      "چه در حيات": {
+        "kind": "same",
+        "letters": "اتحدرهيچ",
+        "location": [
+          "BH00010",
+          165,
+          41
+        ],
+        "value": 631
+      }
+    },
+    "4": {
+      "اقدس صلوة نه ركعت": {
+        "kind": "other",
+        "letters": "اةتدرسصعقكلنهو",
+        "location": [
+          "BH00069",
+          125,
+          4
+        ],
+        "value": 1041
+      },
+      "بحر عطائك و سفينة": {
+        "kind": "other",
+        "letters": "ئابةحرسطعفكنوي",
+        "location": [
+          "BH00117",
+          34,
+          54
+        ],
+        "value": 531
+      },
+      "تفصيل امور كه حسب": {
+        "kind": "other",
+        "letters": "ابتحرسصفكلمهوي",
+        "location": [
+          "BH00236",
+          17,
+          1
+        ],
+        "value": 952
+      },
+      "تفكر نمائيد و بحق": {
+        "kind": "other",
+        "letters": "ئابتحدرفقكمنوي",
+        "location": [
+          "BH00319",
+          22,
+          53
+        ],
+        "value": 931
+      },
+      "رو فائز شده بجميع": {
+        "kind": "other",
+        "letters": "ئابجدرزشعفمهوي",
+        "location": [
+          "BH05304",
+          8,
+          17
+        ],
+        "value": 738
+      },
+      "سبق كلشيء و رحمته": {
+        "kind": "other",
+        "letters": "ءبتحرسشقكلمهوي",
+        "location": [
+          "BH06953",
+          3,
+          37
+        ],
+        "value": 1182
+      },
+      "سمع صوت اجنحة طير": {
+        "kind": "other",
+        "letters": "اةتجحرسصطعمنوي",
+        "location": [
+          "BH00411",
+          4,
+          28
+        ],
+        "value": 952
+      },
+      "شيء بما نطقت سدرة": {
+        "kind": "other",
+        "letters": "ءابةتدرسشطقمني",
+        "location": [
+          "BH02532",
+          5,
+          15
+        ],
+        "value": 1182
+      }
+    }
+  },
+  "six_names": {
+    "matches": [
+      {
+        "paragraph": 25,
+        "pin": "BB00067",
+        "text": "فرد حي قيوم حكم عدل قدوس",
+        "word": 14
+      },
+      {
+        "paragraph": 71,
+        "pin": "BB00032",
+        "text": "فرد حي قيوم حكم عدل قدوس",
+        "word": 35
+      }
+    ],
+    "source": {
+      "named": "فردحيقيومحكمعدلقدوس",
+      "positions": [
+        5,
+        8,
+        11,
+        15,
+        19,
+        23,
+        26,
+        29,
+        32,
+        35,
+        38,
+        41,
+        44,
+        47,
+        50,
+        53,
+        56,
+        59,
+        62
+      ],
+      "value": 800
+    }
+  },
+  "tests": {
+    "four": {
+      "active_names": 43,
+      "expected": 0.0,
+      "matches": 0,
+      "mean": 0.0,
+      "opportunities": 7549,
+      "p": 1.0,
+      "paths": 0,
+      "readings": 0
+    },
+    "inventory": {
+      "active_names": 43,
+      "expected": 0.0013320608153158076,
+      "matches": 7,
+      "mean": 0.0017741954386943958,
+      "opportunities": 7549,
+      "p": 0.2576,
+      "paths": 10,
+      "readings": 7
+    },
+    "new_pairs": {
+      "active_names": 43,
+      "expected": 0.0,
+      "matches": 0,
+      "mean": 0.0,
+      "opportunities": 7549,
+      "p": 1.0,
+      "paths": 0,
+      "readings": 0
+    },
+    "three": {
+      "active_names": 43,
+      "expected": 0.006838597144823155,
+      "matches": 25,
+      "mean": 0.003956163797373197,
+      "opportunities": 7549,
+      "p": 0.782,
+      "paths": 32,
+      "readings": 26
+    }
+  }
+}

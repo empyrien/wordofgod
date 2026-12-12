@@ -1,5 +1,7 @@
 # What does the Báb actually ask the reader to count?
 
+A [follow-up using other names](../name-fragments/README.md) compares what the number alone can identify with what a separate clue about the letters supplies.
+
 [Results of the word-position tests](README.md) · [Source checks and coordinates](clues.json) · [Counting program](clues.py)
 
 The passages below give operations on letters, words and groups. In the original-language records examined, we found no explicit instruction to treat **the value of the current word as a forward distance to the next word**. The distinction matters because the operations often have another stated purpose. English renderings here are short working glosses.

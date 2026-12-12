@@ -813,3 +813,29 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **138 matching totals narrowed to nine BB occurrences without repeated letters.** Eight show the familiar phrase and one interchanges two letters. The corresponding BH screen has 338 totals and no repeat-free match.
 - **Statistical significance** · Descriptive search with known word and letter counts. 269 sets of fourteen distinct Eastern abjad letters total 693.
 - **Previously known?** Traditional mnemonic, explicit parallels in the Báb’s Writings. Corpus counts are retrospective. The name with the same value has a different letter set. [Source and method](word-steps/sources.md)
+
+## Names, total values and permitted letters
+
+### [Do the sampled names predict the sum of a nonadjacent fragment with no repeated letters?](name-fragments/README.md)
+
+- **No four-word matches and 25 three-word matches in 7,549 windows.** For each eligible name, select words in order with gaps from the next 19 in the same paragraph.
+- **Statistical significance** · 9,999 alternative assignments, equal weight by name. Four words p = 1 and three words p = .782. The four-word alternatives also yielded no hits.
+- **Previously known?** Inspired by the traditional fourteen-letter mnemonic. The 73 sample labels have 69 numerical values. The search window was an experimental choice. [Method](name-fragments/protocol.md)
+
+### [Do the Báb’s candidate letter sets identify a new group of words following a name?](name-fragments/README.md)
+
+- **Seven matches to a set and none passing both the novelty and pair checks.** Three reused or reordered the original group. The other four lacked two positive pair scores.
+- **Statistical significance** · 9,999 alternative assignments. Matching set p = .2576. The final screen was empty on both sides.
+- **Previously known?** Follow-up to the name and sum test. Inventories came from a corpus search. The Báb did not explicitly assign each set to the sampled name. [Method](name-fragments/protocol.md)
+
+### [How much does a three-letter clue improve recovery of a fragment in a wider passage?](name-fragments/README.md)
+
+- **55 of 120 planted triples recovered by sum and 106 with distinctness and three correct letters.** Requiring no repeats alone recovered 94. Three correct letters left 16 background matches, the full set two.
+- **Statistical significance** · Two blind calibrations on separate inventory identifiers. Sets drawn from the Báb’s texts recovered 21 of 120 in the wider trial.
+- **Previously known?** Artificial controls with 19 and 95 available words. Target-derived clues measure sensitivity. They are not historical evidence. [Method](name-fragments/wide.md)
+
+### [Do the nineteen letters of the six names in the Báb’s commentary recur as a complete group?](name-fragments/README.md)
+
+- **Two exact windows in BB and none in BH.** Allowing articles separately gave four BB occurrences, all in the same order.
+- **Statistical significance** · Descriptive census of normalized paragraphs. The nineteen written letters sum to 800 before adding articles.
+- **Previously known?** The six names and nineteen initials were previously documented. The comparison allowing definite articles was added after the exact test. [Method](name-fragments/reproduce.md)

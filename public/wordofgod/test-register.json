@@ -1756,5 +1756,66 @@
         "prior_link_text": "Source and method"
       }
     ]
+  },
+  {
+    "title": "Names, total values and permitted letters",
+    "rows": [
+      {
+        "test": "Do the sampled names predict the sum of a nonadjacent fragment with no repeated letters?",
+        "method": "word-values",
+        "assessment": "no-support",
+        "evidence": "research/name-fragments/README/",
+        "outcome": "No four-word matches and 25 three-word matches in 7,549 windows",
+        "observation": "For each eligible name, select words in order with gaps from the next 19 in the same paragraph.",
+        "significance": "9,999 alternative assignments, equal weight by name",
+        "statistic": "Four words p = 1 and three words p = .782. The four-word alternatives also yielded no hits.",
+        "prior": "Inspired by the traditional fourteen-letter mnemonic",
+        "attribution": "The 73 sample labels have 69 numerical values. The search window was an experimental choice.",
+        "prior_source": "research/name-fragments/protocol/",
+        "prior_link_text": "Method"
+      },
+      {
+        "test": "Do the Báb’s candidate letter sets identify a new group of words following a name?",
+        "method": "word-values",
+        "assessment": "no-support",
+        "evidence": "research/name-fragments/README/",
+        "outcome": "Seven matches to a set and none passing both the novelty and pair checks",
+        "observation": "Three reused or reordered the original group. The other four lacked two positive pair scores.",
+        "significance": "9,999 alternative assignments",
+        "statistic": "Matching set p = .2576. The final screen was empty on both sides.",
+        "prior": "Follow-up to the name and sum test",
+        "attribution": "Inventories came from a corpus search. The Báb did not explicitly assign each set to the sampled name.",
+        "prior_source": "research/name-fragments/protocol/",
+        "prior_link_text": "Method"
+      },
+      {
+        "test": "How much does a three-letter clue improve recovery of a fragment in a wider passage?",
+        "method": "word-values",
+        "assessment": "observed",
+        "evidence": "research/name-fragments/README/",
+        "outcome": "55 of 120 planted triples recovered by sum and 106 with distinctness and three correct letters",
+        "observation": "Requiring no repeats alone recovered 94. Three correct letters left 16 background matches, the full set two.",
+        "significance": "Two blind calibrations on separate inventory identifiers",
+        "statistic": "Sets drawn from the Báb’s texts recovered 21 of 120 in the wider trial.",
+        "prior": "Artificial controls with 19 and 95 available words",
+        "attribution": "Target-derived clues measure sensitivity. They are not historical evidence.",
+        "prior_source": "research/name-fragments/wide/",
+        "prior_link_text": "Method"
+      },
+      {
+        "test": "Do the nineteen letters of the six names in the Báb’s commentary recur as a complete group?",
+        "method": "name-forms",
+        "assessment": "observed",
+        "evidence": "research/name-fragments/README/",
+        "outcome": "Two exact windows in BB and none in BH",
+        "observation": "Allowing articles separately gave four BB occurrences, all in the same order.",
+        "significance": "Descriptive census of normalized paragraphs",
+        "statistic": "The nineteen written letters sum to 800 before adding articles.",
+        "prior": "The six names and nineteen initials were previously documented",
+        "attribution": "The comparison allowing definite articles was added after the exact test.",
+        "prior_source": "research/name-fragments/reproduce/",
+        "prior_link_text": "Method"
+      }
+    ]
   }
 ]

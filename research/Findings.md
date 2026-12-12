@@ -1,5 +1,7 @@
 # Research results on the Báb’s and Bahá’u’lláh’s Writings
 
+[Testing 73 name labels from the Báb’s Book of Names](name-fragments/README.md) found seven places where later words in Bahá’u’lláh’s texts matched a predicted letter set. The rate did not exceed control assignments reliably. In altered copies, supplying three correct letters helped recover 106 of 120 planted fragments. The sets drawn from the Báb’s texts recovered 21.
+
 [Making each selected word determine the next position](word-steps/README.md) produced a significant advantage for decimal units in two samples. The same advantage survived scrambling the words and failed a stricter comparison. The [Báb’s worked examples](word-steps/sources.md) show how different a number and a set of permitted letters can be as clues.
 
 [Reading scattered words in their printed order](fragments/README.md) recovered 94 of 115 deliberately concealed 25-word continuations in altered copies. Neither a shared pattern nor a separate pattern for each work showed a reliable advantage on the unaltered Arabic and Persian records.
