@@ -1667,3 +1667,53 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **245 words remain in order.** The stricter collection-wide check preserves the ten stretches. It removes the observed exception. No other eligible triple reaches the threshold.
 - **Statistical significance** · Selected after inspection. One flag among 8 QA, 60 other BB and 55 BH candidates. No independent probability assigned.
 - **Previously known?** New sensitivity check. Familiar paraphrase and differences among related copies remain competing explanations.
+
+## Two forms of the address from prison and parallel answers on assistance
+
+### [Is BH08663 a single copied address through the closing prayer, despite a sharp change of typing?](parallel-tablets/README.md)
+
+- **One invocation and a collation note.** INBA 27 pp. 80–81 give the sequence continuously, with the Qurʾān and the Bayán reading where the royal text speaks of books. The precise spelling after the word for sweetness remains open.
+- **Statistical significance** · Manuscript check. A second reader checked the boundaries and central words without the proposed readings.
+- **Previously known?** Available in transcription. The previously catalogued text supplied the prediction. The relationship of the two forms remains open.
+
+### [Does the earlier printed recension of the Czar tablet already give the generic reference to books?](parallel-tablets/README.md)
+
+- **Both royal recensions give books.** In the 1996 reprint the Gospel leads directly to the decree. The printed text has the royal alternatives and the Shah passage has the short transition.
+- **Statistical significance** · Selected textual contrast. The reprint of the earlier recension agrees at these places with the current texts. No manuscript genealogy inferred.
+- **Previously known?** Known edition history. The 2002 Research Department memorandum identifies the earlier recension in the reprint.
+
+### [Does a screen of thirteen royal addresses find another audience change like the one in BH08663?](parallel-tablets/controls.md)
+
+- **One other extensive parallel.** The second case involves two explicitly introduced answers on assistance and a related short text. The identity of its listener is unknown.
+- **Statistical significance** · Selected on a known case. Twenty chains in the thirteen addresses reached 120 letters. Two passed all criteria, including the original example.
+- **Previously known?** Research comparison. The Shah tablet itself mentions multiple answers.
+
+### [Do other inventory records supply the wording of the later parts of BH08663 as a composite?](parallel-tablets/controls.md)
+
+- **No further extended source found.** Only the Czar tablet gave an ordered chain longer than 32 letters in the search from paragraph 3. Other short parallels include a formula of thanksgiving.
+- **Statistical significance** · Exploratory coverage. Eighteen other units matched at least one window of 24 continuous normalized letters.
+- **Previously known?** Prior wording available. The catalogue, digital transcription and royal text preceded this comparison.
+
+### [Is the appointment at the mosque in the prologue part of the same quotation as the staff and the hand?](parallel-tablets/controls.md)
+
+- **A separate message with a new invocation.** The appointment matches BH06776. The form in the prologue joins Sunday and Monday while the separately published text offers alternatives.
+- **Statistical significance** · Documentary control. Two records contain the diagnostic phrase about the Youth coming to them. The earlier comparison passages do not.
+- **Previously known?** Previously documented. The Leiden List and Cole’s translation already distinguish the appointment and supply the alternative senses.
+
+### [Does Sarráj recover the whole long interval in BH01931 or its longest additional string?](parallel-tablets/persian.md)
+
+- **Neither is exact.** Sarráj gives 10 of 17 complete intervals against zero for the Shah. Two spelling differences break both exact forecasts at interval 13.
+- **Statistical significance** · Selected parallel. 260 of 261 target letters align in that interval. The lengths and anchors were already known.
+- **Previously known?** New comparison of available answers. The quotation is introduced explicitly in Sarráj.
+
+### [Does any of three manuscript copies of BH01931 identify the text explicitly as an extract or refer to Sarráj?](parallel-tablets/persian.md)
+
+- **No such indication found.** The end is near the predicted point. INBA 38 omits a clause present in both longer quotations and in the other copies.
+- **Statistical significance** · Direct inspection. A second reader located the shorter join in INBA 38. Genealogical independence remains unknown.
+- **Previously known?** Unresolved provenance. The three sources were previously catalogued.
+
+### [Can repeated endings explain the ten runs in chapter 101 by simple copying skips?](parallel-tablets/skips.md)
+
+- **One qualified location, outside the five parallels with 17.** Words 161 and 318 complete identical three-word phrases. The exact proposed join yields no twelve-word match to the opposite chapter.
+- **Statistical significance** · Descriptive comparison. At least one qualifying cut in 241 of 532 overlapping placements. No new independent early page confirmed.
+- **Previously known?** New mechanical forecast. The runs and three copies were already exposed. The next distinct complete witness is reserved.

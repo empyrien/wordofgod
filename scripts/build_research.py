@@ -20,6 +20,10 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "parallel-tablets/README.md": "Compare a separately copied Arabic address with the call from prison in two recensions of the Tablet to the Czar.",
+    "parallel-tablets/persian.md": "Test the words of a Persian answer against the Tablet to the Shah, the Tablet to Sarráj and three manuscript copies.",
+    "parallel-tablets/controls.md": "Compare thirteen royal addresses with quotation, variant readings and the message appointing a meeting in Edirne.",
+    "parallel-tablets/skips.md": "Test where a repeated phrase could allow a copyist to omit one of the ten passages in chapter 101.",
     "verse-spans/README.md": "Follow the changing parallels between chapters 17, 96 and 101 of the Báb’s commentary on Joseph.",
     "verse-spans/witnesses.md": "Check the opening verse, shared passages and variant words in the Princeton, INBA and Bayanic copies.",
     "verse-spans/results.md": "Two predictions of source intervals and a comparison of 138 masked word pairs in the writings of the Báb and Bahá’u’lláh.",
@@ -104,6 +108,13 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+parallel-tablets/README.md parallel-tablets/addresses.json parallel-tablets/addresses.py
+parallel-tablets/checked.json parallel-tablets/clauses.json parallel-tablets/clauses.py
+parallel-tablets/controls.md parallel-tablets/edition-plan.md parallel-tablets/persian-plan.md
+parallel-tablets/persian.md parallel-tablets/persian.py parallel-tablets/plan.md
+parallel-tablets/royal-plan.md parallel-tablets/sealed.json parallel-tablets/skip-plan.md
+parallel-tablets/skips.json parallel-tablets/skips.md parallel-tablets/skips.py
+parallel-tablets/witnesses.csv
 verse-spans/README.md verse-spans/alternation.md verse-spans/alternations.json
 verse-spans/audit.py verse-spans/check.py verse-spans/controls.md
 verse-spans/copies.md verse-spans/double.md verse-spans/double.py
@@ -330,6 +341,12 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "parallel-tablets/addresses.json": ("Matches between the addresses and other passages", "parallel-tablets/controls.md"),
+    "parallel-tablets/sealed.json": ("Boundaries and hashes of the Persian forecasts", "parallel-tablets/persian.md"),
+    "parallel-tablets/checked.json": ("Results for all seventeen intervals", "parallel-tablets/persian.md"),
+    "parallel-tablets/clauses.json": ("Occurrences of variant phrases and shared passages", "parallel-tablets/controls.md"),
+    "parallel-tablets/witnesses.csv": ("Manuscript and print sources with checksums", "parallel-tablets/README.md"),
+    "parallel-tablets/skips.json": ("Ten possible cuts and placement controls", "parallel-tablets/skips.md"),
     "verse-spans/forecasts.json": ("Predictions and three alternatives for each masked pair", "verse-spans/results.md"),
     "verse-spans/scores.json": ("Observed pairs, group scores and sign tests", "verse-spans/results.md"),
     "verse-spans/map.csv": ("Chapter map with verse numbers, words and paragraphs", "verse-spans/results.md"),

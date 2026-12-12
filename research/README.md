@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+[Two forms of the call from prison](parallel-tablets/README.md) · [A Persian answer on assistance](parallel-tablets/persian.md) · [Royal addresses and quotations](parallel-tablets/controls.md) · [A copying test in chapter 101](parallel-tablets/skips.md)
+
 [Three tellings in the Qayyúmu’l-Asmá’](verse-spans/README.md) · [The manuscript readings](verse-spans/witnesses.md) · [Forecasting the next passage](verse-spans/results.md) · [Controls and reproduction](verse-spans/controls.md)
 
 [The seventeen directions](friday-counts/README.md) · [The wall and the chapter of Unity](friday-counts/arithmetic.md) · [Two sermons](friday-counts/sermons.md) · [Evidence and reproduction](friday-counts/reproduce.md)

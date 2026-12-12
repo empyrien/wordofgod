@@ -1,0 +1,5 @@
+# Does the print history explain the difference?
+
+The [2002 memorandum, p. 2](https://adibmasumian.com/wp-content/uploads/2025/03/2002-09-29-text-of-suriy-i-haykal.pdf#page=2) identifies an unrevised ‘Akká text in the 1964 Iranian Áthár-i-Qalam-i-A‘lá, volume 1, also reprinted in 1996. The digital inventory links both royal addresses to volume 1. Before opening those pages for this check, use this discriminator.
+
+If the shorter Arabic record represents the royal text before the final revision, expect the explicit Qurʾān and Bayān pair in place of the reference to books. If it is a distinct address, expect the reference to books in the earlier royal text too. Prefer the second prediction. As secondary checks, expect the horizon and city terms of the **royal** text (العالم and البيوت), the king’s blessing and the short Persian transition between worldly possessions and the hearts of servants in the Shah tablet. Look also for the less conspicuous variations between the Epistle quotation and the current royal text. Do not treat an earlier *print date* as proof of the date of an individual wording. Record what can actually be attributed to that edition.

@@ -1,6 +1,6 @@
 # Which methods have been tested?
 
-The register covers 267 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 275 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,11 +8,11 @@ The register covers 267 distinct questions or screening decisions in 14 method f
 | Recovering words and word order from abjad values | 4 | 13 | 3 | 0 | 0 | 12 |
 | Letter skips, paragraph endings and repeating keys | 4 | 15 | 0 | 0 | 0 | 11 |
 | Square grids imposed on prose | 0 | 2 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 7 | 1 | 6 | 4 | 0 | 12 |
+| Manuscript diagrams, marks and spacing | 8 | 1 | 7 | 4 | 0 | 13 |
 | Abjad totals, divisibility and periodicity | 1 | 7 | 1 | 2 | 0 | 9 |
 | Name forms, letter changes and order | 3 | 8 | 5 | 3 | 0 | 13 |
 | Calendar order and groups of nineteen | 1 | 3 | 2 | 0 | 0 | 1 |
-| Quotation, vocabulary and passage retrieval | 14 | 16 | 6 | 0 | 0 | 22 |
+| Quotation, vocabulary and passage retrieval | 15 | 16 | 8 | 0 | 0 | 24 |
 | Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 2 |
 | Author-stated numbers, names and units | 4 | 0 | 4 | 1 | 0 | 8 |
 | Abjad tables as model weights | 1 | 1 | 0 | 0 | 0 | 2 |
@@ -222,6 +222,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Do QA 96 and 97 both include the second part of Q 12.96 in the photographed copies?](verse-spans/witnesses.md) All three split the verse. INBA 3 images 196 and 198, Princeton 41 images 168 and 170, Bayanic images 177 and 179.
 
+- **Exact prediction missed.** [Does any of three manuscript copies of BH01931 identify the text explicitly as an extract or refer to Sarráj?](parallel-tablets/persian.md) No such indication found. INBA 15 pp. 197–198, 26 pp. 197–199 and 38 pp. 100–102. A nearby invocation and similar wording alone did not qualify.
+
 - **No reliable support.** [Can the address at the opening predict the sparrow at the end?](third-letter/README.md) Both short copies also contain the sparrow. All four have five instructions after a first farewell. Two of four predictions of presence or absence succeeded. Always keeping the bird gets all four. The exact second imperative in INBA 33 is less clear.
 
 - **Inconclusive.** [The fifth ring of the Báb’s circle](geometry/circle/README.md) Partial reading. Three alifs and four lāms fall in the expected places in the 19-letter invocation. Some dots are faint.
@@ -235,6 +237,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Inconclusive.** [Which witnesses use the definite article in Arabic Bayán VI.15?](two-counts/readings.md) One of two article forecasts succeeds. Both INBA copies have the article. The later Bayanic check agrees with the shorter quoted form.
 
 - **Inconclusive.** [Do seventeen tenfold instructions account for thirty-four declarations in the second prayer?](friday-counts/README.md) The margin restores a direction and the full list has 37 declarations. The readable directions cover fifteen pairs, a group of three and a group of four. An additional direction after Q 20.8 could pair the 36 verse locations.
+
+- **Inconclusive.** [Can repeated endings explain the ten runs in chapter 101 by simple copying skips?](parallel-tablets/skips.md) One qualified location, outside the five parallels with 17. Words 161 and 318 complete identical three-word phrases. The exact proposed join yields no twelve-word match to the opposite chapter.
 
 - **Could not test.** [Does the haykal for the Báb’s uncle specify a calculation and its target?](manuscript-screening.md) The Council could not establish the input, operation and target together. The screen concerns INBA 58, manuscript p. 155, a copied witness. The proposed calculation was never run.
 
@@ -267,6 +271,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Where does the Báb compare two names with nine?](last-gate/nine.md) A numbered witness places the passage at XV.12. The prayers and reference to eleven years accompany the pair. The Princeton XIX.18 extract instead ends with the rooms of paradise.
 
 - **Observed.** [Does the one-place displacement identify a lost section boundary?](last-gate/README.md) A gap within paragraph 2339. Both numbers skip one across Princeton images 284–285. Bayanic D 7 shows gate VI.2 with the predicted epithet and D 140–141 shows VI.19.
+
+- **Observed.** [Is BH08663 a single copied address through the closing prayer, despite a sharp change of typing?](parallel-tablets/README.md) One invocation and a collation note. INBA 27 pp. 80–81 give the sequence continuously, with the Qurʾān and the Bayán reading where the royal text speaks of books. The precise spelling after the word for sweetness remains open.
 
 ## Abjad totals, divisibility and periodicity
 
@@ -430,6 +436,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Do two counterparts advance without exception over at least eight alternating stretches?](verse-spans/controls.md) No strict six-word example. Twice occurring six-word strings outside the Qurʾān, at least 40 words per counterpart, two spans each and no overlap or reversal. QA chapters and 900-word BB and BH blocks.
 
+- **Exact prediction missed.** [Does Sarráj recover the whole long interval in BH01931 or its longest additional string?](parallel-tablets/persian.md) Neither is exact. After normalizing, require equality between anchors 13 and 14 or an exact occurrence of the fixed 74-letter insertion in the target interval.
+
 - **No reliable support.** [Can Persian exposition identify the same-numbered neighboring Arabic Bayán gate?](bayan-gate-retrieval/README.md) 4 of 9 reserved gates retrieved from three candidates each. The exact-word rule retrieved 8 of 15 development gates. In the reserved ninth unity some matching chapter numbers concern different subjects. Exact local permutation p = .333. 72 of 216 relabelings retrieved at least four reserved gates. Masking exact four-word runs did not affect that outcome.
 
 - **No reliable support.** [Can a local object pick out the associated predicate in the praise sequence BB00445?](semantics/README.md) Neither the actual nor displaced subjects recovered a word. Two forecasters each saw 14 real subjects and 14 displaced ones with the same letter and suffix constraints. One sequence with a shared grammatical form. 0/28 versus 0/28. Omitting the uncertain label leaves 0/27 in both arms.
@@ -474,6 +482,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Inconclusive.** [Does removing phrases with common four-word parts preserve the ten stretches?](verse-spans/controls.md) 245 words remain in order. The stricter collection-wide check preserves the ten stretches. It removes the observed exception. No other eligible triple reaches the threshold.
 
+- **Inconclusive.** [Does a screen of thirteen royal addresses find another audience change like the one in BH08663?](parallel-tablets/controls.md) One other extensive parallel. The second case involves two explicitly introduced answers on assistance and a related short text. The identity of its listener is unknown.
+
+- **Inconclusive.** [Do other inventory records supply the wording of the later parts of BH08663 as a composite?](parallel-tablets/controls.md) No further extended source found. Only the Czar tablet gave an ordered chain longer than 32 letters in the search from paragraph 3. Other short parallels include a formula of thanksgiving.
+
 - **Observed.** [Can original questions locate the Arabic Aqdas paragraphs linked by the editors?](aqdas-question-links/README.md) 20 of 65 eligible holdout questions ranked a linked paragraph first. Among 190 Arabic paragraphs, 40 of 65 also placed a linked paragraph in the top five. English supplied editorial reference labels only.
 
 - **Observed.** [Can repeated words restore the local order of two Hidden Words?](hidden-words-order/README.md) 23 wins, 8 losses and 6 ties in 37 local choices. Among decided cases, Arabic gave 10 wins in 13 and Persian gave 13 in 18. Each choice kept the outside sayings fixed.
@@ -517,6 +529,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Do ordered references beyond Joseph continue into the following 40 verses?](verse-spans/results.md) 10 of 17 then 3 of 14. The QA 66 and later Q 18 forecasts both succeeded. The second block weakened. BH had only one consecutive qualifying pair and no successful continuation.
 
 - **Observed.** [Where else do the clauses of QA 101 that distinguish it from QA 96 appear?](verse-spans/README.md) Five returns to QA 17. The six-word comparison covers 318 words in 101, including 65 shared with 17. The corresponding passages survive in the copies with variants.
+
+- **Observed.** [Does the earlier printed recension of the Czar tablet already give the generic reference to books?](parallel-tablets/README.md) Both royal recensions give books. In the 1996 reprint the Gospel leads directly to the decree. The printed text has the royal alternatives and the Shah passage has the short transition.
+
+- **Observed.** [Is the appointment at the mosque in the prologue part of the same quotation as the staff and the hand?](parallel-tablets/controls.md) A separate message with a new invocation. The appointment matches BH06776. The form in the prologue joins Sunday and Monday while the separately published text offers alternatives.
 
 ## Initials and personal identifications
 

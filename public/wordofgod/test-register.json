@@ -3574,5 +3574,108 @@
         "attribution": "Familiar paraphrase and differences among related copies remain competing explanations."
       }
     ]
+  },
+  {
+    "title": "Two forms of the address from prison and parallel answers on assistance",
+    "rows": [
+      {
+        "method": "manuscript-layout",
+        "assessment": "observed",
+        "evidence": "research/parallel-tablets/README/",
+        "test": "Is BH08663 a single copied address through the closing prayer, despite a sharp change of typing?",
+        "outcome": "One invocation and a collation note",
+        "observation": "INBA 27 pp. 80–81 give the sequence continuously, with the Qurʾān and the Bayán reading where the royal text speaks of books. The precise spelling after the word for sweetness remains open.",
+        "significance": "Manuscript check",
+        "statistic": "A second reader checked the boundaries and central words without the proposed readings.",
+        "prior": "Available in transcription",
+        "attribution": "The previously catalogued text supplied the prediction. The relationship of the two forms remains open."
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/parallel-tablets/README/",
+        "test": "Does the earlier printed recension of the Czar tablet already give the generic reference to books?",
+        "outcome": "Both royal recensions give books",
+        "observation": "In the 1996 reprint the Gospel leads directly to the decree. The printed text has the royal alternatives and the Shah passage has the short transition.",
+        "significance": "Selected textual contrast",
+        "statistic": "The reprint of the earlier recension agrees at these places with the current texts. No manuscript genealogy inferred.",
+        "prior": "Known edition history",
+        "attribution": "The 2002 Research Department memorandum identifies the earlier recension in the reprint."
+      },
+      {
+        "method": "text-links",
+        "assessment": "inconclusive",
+        "evidence": "research/parallel-tablets/controls/",
+        "test": "Does a screen of thirteen royal addresses find another audience change like the one in BH08663?",
+        "outcome": "One other extensive parallel",
+        "observation": "The second case involves two explicitly introduced answers on assistance and a related short text. The identity of its listener is unknown.",
+        "significance": "Selected on a known case",
+        "statistic": "Twenty chains in the thirteen addresses reached 120 letters. Two passed all criteria, including the original example.",
+        "prior": "Research comparison",
+        "attribution": "The Shah tablet itself mentions multiple answers."
+      },
+      {
+        "method": "text-links",
+        "assessment": "inconclusive",
+        "evidence": "research/parallel-tablets/controls/",
+        "test": "Do other inventory records supply the wording of the later parts of BH08663 as a composite?",
+        "outcome": "No further extended source found",
+        "observation": "Only the Czar tablet gave an ordered chain longer than 32 letters in the search from paragraph 3. Other short parallels include a formula of thanksgiving.",
+        "significance": "Exploratory coverage",
+        "statistic": "Eighteen other units matched at least one window of 24 continuous normalized letters.",
+        "prior": "Prior wording available",
+        "attribution": "The catalogue, digital transcription and royal text preceded this comparison."
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "evidence": "research/parallel-tablets/controls/",
+        "test": "Is the appointment at the mosque in the prologue part of the same quotation as the staff and the hand?",
+        "outcome": "A separate message with a new invocation",
+        "observation": "The appointment matches BH06776. The form in the prologue joins Sunday and Monday while the separately published text offers alternatives.",
+        "significance": "Documentary control",
+        "statistic": "Two records contain the diagnostic phrase about the Youth coming to them. The earlier comparison passages do not.",
+        "prior": "Previously documented",
+        "attribution": "The Leiden List and Cole’s translation already distinguish the appointment and supply the alternative senses."
+      },
+      {
+        "method": "text-links",
+        "assessment": "fixed-miss",
+        "evidence": "research/parallel-tablets/persian/",
+        "test": "Does Sarráj recover the whole long interval in BH01931 or its longest additional string?",
+        "outcome": "Neither is exact",
+        "observation": "Sarráj gives 10 of 17 complete intervals against zero for the Shah. Two spelling differences break both exact forecasts at interval 13.",
+        "significance": "Selected parallel",
+        "statistic": "260 of 261 target letters align in that interval. The lengths and anchors were already known.",
+        "prior": "New comparison of available answers",
+        "attribution": "The quotation is introduced explicitly in Sarráj.",
+        "scope": "After normalizing, require equality between anchors 13 and 14 or an exact occurrence of the fixed 74-letter insertion in the target interval."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "fixed-miss",
+        "evidence": "research/parallel-tablets/persian/",
+        "test": "Does any of three manuscript copies of BH01931 identify the text explicitly as an extract or refer to Sarráj?",
+        "outcome": "No such indication found",
+        "observation": "The end is near the predicted point. INBA 38 omits a clause present in both longer quotations and in the other copies.",
+        "significance": "Direct inspection",
+        "statistic": "A second reader located the shorter join in INBA 38. Genealogical independence remains unknown.",
+        "prior": "Unresolved provenance",
+        "attribution": "The three sources were previously catalogued.",
+        "scope": "INBA 15 pp. 197–198, 26 pp. 197–199 and 38 pp. 100–102. A nearby invocation and similar wording alone did not qualify."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "inconclusive",
+        "evidence": "research/parallel-tablets/skips/",
+        "test": "Can repeated endings explain the ten runs in chapter 101 by simple copying skips?",
+        "outcome": "One qualified location, outside the five parallels with 17",
+        "observation": "Words 161 and 318 complete identical three-word phrases. The exact proposed join yields no twelve-word match to the opposite chapter.",
+        "significance": "Descriptive comparison",
+        "statistic": "At least one qualifying cut in 241 of 532 overlapping placements. No new independent early page confirmed.",
+        "prior": "New mechanical forecast",
+        "attribution": "The runs and three copies were already exposed. The next distinct complete witness is reserved."
+      }
+    ]
   }
 ]
