@@ -12,9 +12,9 @@ A substantial result must survive a test against something we could have got wro
 
 ## Record of work
 
-Work from the [test register](../test-register.md) and [earlier studies](../README.md). The main corpus is the pinned [Partial Inventory](../partial-inventory/snapshot.json). Older analyses used the whole release. New within-project holdouts can protect against tuning a particular test, never against all earlier exposure. Verify the status of other agents’ work before opening a reserved set.
+Work from the [test register](https://github.com/empyrien/wordofgod/blob/main/research/test-register.md) and [earlier studies](../README.md). The main corpus is the pinned [Partial Inventory](../partial-inventory/snapshot.json). Older analyses used the whole release. New within-project holdouts can protect against tuning a particular test, never against all earlier exposure. Verify the status of other agents’ work before opening a reserved set.
 
-- **Open** · In the present wave use BH IDs ending in 0 through 6 for development. Keep 7, 8 and 9 for tests with previously specified scoring. Never reuse a scored set as new for the same question. Record any use below.
+- **Used** · This wave used BH IDs ending in 0 through 6 for development and 7, 8 and 9 for tests with previously specified scoring. Never reuse a scored set as new for the same question. Record any use below.
 - [BB00057 reading recorded before the images](petition-plan.md).
 - See [the working log](log.md) for progress, interpretations and next leads.
 

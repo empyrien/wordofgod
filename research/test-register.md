@@ -1009,3 +1009,89 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **Both the expected letter and attribute appear.** The manuscript and PI paragraph 17 agree. The original calculation took only one marker per paragraph.
 - **Statistical significance** · Direct image check. Segmenting again at the invocation gives all 28 rows.
 - **Previously known?** Extraction issue. The row was already present in the transcription. [Source and method](nineteen/mirror-plan.md)
+
+## Six prayer headings, alphabetic visitations and word predictions
+
+### [Do the third prayer’s petitions reproduce all six headings in BB00038?](letter-streams/six.md)
+
+- **Nineteen paired initials spell the six names in order.** A second reading of Princeton 194v–195r agreed on all 38 initials. The six headings provide the word breaks.
+- **Statistical significance** · Documentary comparison after a search. This is one example with repeated subjects. The two halves are dependent.
+- **Previously known?** The names and their nineteen letters were known. The correspondence to the six headings was noticed after the search. Priority and the origin of the headings remain open.
+
+### [Do 38 written verbs yield two complete alternating readings?](letter-streams/six.md)
+
+- **One complete reading and one missing ʿayn.** There are 37 written verbs. One attribute follows اللهم directly. Both expected paired transitions appear, with uncertainty in one spelling. One predicted elative differs.
+- **Statistical significance** · Exact count missed. The 19 odd positions succeed and the 18 even positions miss the thirteenth letter.
+- **Previously known?** Image forecast. The PI paragraph supplied an initial sequence with four singletons. The prediction was recorded before reading the copy.
+
+### [Can a marker in one passage spell dispersed words elsewhere in the same work beyond the example used to design the search?](letter-streams/README.md)
+
+- **No additional record matched.** All 19 overlapping hits belong to BB00038. Of 11,661 BH records, 6,112 had a usable stream and none matched.
+- **Statistical significance** · Exhaustive within the stated conditions. At least three complete words, fourteen letters and seven distinct characters. Contributing word positions had to be disjoint.
+- **Previously known?** Method derived from the six prayers. The expected result in BB00038 serves as a positive control. Other grammatical relations remain open.
+
+### [Do stable markers yield long readings attested as consecutive words in a reference text?](letter-streams/README.md)
+
+- **No match in 3,504 reserved BH records.** The development search found alphabets, invocations and familiar phrases. The sole development BH record with hits was BH01570.
+- **Statistical significance** · Overlapping starts in three searches. The reserve had 1,404,600 direct starts and 1,044,149 starts under each run rule. Unattested sentences are outside this search.
+- **Previously known?** Known textual sequences. Repeating a letter or naming it outright can produce the same match many times.
+
+### [Can alphabetic rhymes distinguish the visitations without a repeated greeting?](letter-streams/visits.md)
+
+- **Three known records pass and no fourth reaches the cutoff.** BB00166, BB00185 and BH01570 score 12 or 13 of the first 13 positions tested, then 12 of 12. The next highest early score is seven.
+- **Statistical significance** · Discovery and recovery of controls. None of 12,309 other records qualified for the later-word predictions.
+- **Previously known?** Letters are explicit in titles and texts. The rule was developed from these three texts. The comparison establishes their exceptional coverage within the collection.
+
+### [Do corresponding alphabetic sections predict identical terminal words?](letter-streams/visits.md)
+
+- **One of 56 exact endings after editorial alignment.** The literal split in the Báb texts mostly returns the final response. The only precise match after realignment is المستغاث.
+- **Statistical significance** · No matching terminal pair. Seven and four terminal words respectively occurred somewhere inside the corresponding sections.
+- **Previously known?** Shared rhyme expected. Shared epithets occur with different partners. Vocabulary is constrained by the ending.
+
+### [Do the two copies of BH01570 have the same transition from qāf to wāw?](letter-streams/visits.md)
+
+- **Four whole rhyme sections and part of qāf differ.** INBA 73 p. 60 goes directly from صاحب يوم الطلاق to ثم عليك يا رافع العلو. Majlis 210461 pp. 177–178 includes kāf, lām, mīm and nūn.
+- **Statistical significance** · Direct image comparison. The corresponding interval has 103 tokens in the digital text.
+- **Previously known?** Two catalogued copies. The difference does not establish which form is earlier.
+
+### [Can an address predict the final two letters of a different word in the next phrase?](parallel-composition/README.md)
+
+- **11 of 93 against 2.25 expected.** The 11 matches use ten distinct pairs. Four other addresses repeat in full.
+- **Statistical significance** · Exact one-sided p = .00000106. The comparison permutes addresses within opening formulas. Its threshold was .01 with at least five distinct pairs.
+- **Previously known?** Rhyme is familiar. The result concerns spelling in specified openings. Related records and conventional phrases may contribute.
+
+### [Does knowing the address improve prediction of the complete later word?](parallel-composition/README.md)
+
+- **15 correct against 12 for the formula alone.** The two methods had shared coverage on 65 reserved examples.
+- **Statistical significance** · Paired p = .345. On disagreements the address won 14 and lost 11.
+- **Previously known?** A secondary comparison. The previously uniform six Javád examples did not predict the reserved Javád target.
+
+### [Does the same address echo reach backward into the preceding invocation?](parallel-composition/README.md)
+
+- **None of four comparisons passed.** In 792 reserved records there were 22 ending matches against 14.50 expected.
+- **Statistical significance** · Ending p = .02895 against .0025 required. Exact match, initial pair and abjad equality also missed their thresholds.
+- **Previously known?** Companion comparison. This sample definition differs from the test of the next phrase.
+
+### [Does blessing number n predict the opening of salutation n in BB00678?](bab-structure/README.md)
+
+- **Nine of fourteen later words matched.** Each prediction used the first blessing list. Another prediction matched after one substitution from MKI 4515.
+- **Statistical significance** · Stated descriptive minimum met. All other cyclic shifts of the fourteen guesses scored zero. The familiar month order scored one.
+- **Previously known?** Devotional lists and word formation are familiar. First five examples were visible. Linguistic judgment entered the construction of the Arabic forms.
+
+### [Does the BB00057 gap require both الملك with dāl and العلاء with sīn?](bab-structure/README.md)
+
+- **The dāl pairing is present but the second noun differs.** The two available readings have المن before the final sīn.
+- **Statistical significance** · Partial confirmation. The dāl missing in the digital text can be supplied from the written opening.
+- **Previously known?** Recorded forecast against images. This supports a missing petition, with a limit to the calendar analogy.
+
+### [Can the outer words of the two short lines in the Book of Five Modes predict what stands between them?](panj-forms/README.md)
+
+- **Both predicted middle forms appear in print.** المشتمخ and المبتهج are visible on pp. 370–371. The printed text could be the source of the digital one.
+- **Statistical significance** · Two selected cases. In the 80-line continuation, the simple pattern predicted both later forms in 55 of 73 eligible digital examples.
+- **Previously known?** Ordinary Arabic derivation. The line selection was made before opening the scans. The result addresses differences in wording.
+
+### [Do the next sections repeat sixteen endings under each of two suggested formulas?](panj-forms/README.md)
+
+- **Neither series appeared.** There were no matching introductory formulas at the beginning of the specified paragraphs. The conditional comparison has no aligned rows.
+- **Statistical significance** · Both location predictions failed. Each proposed run scored zero of sixteen predicted positions.
+- **Previously known?** Prompted by a passage on derivation. The two adjacent lists of 60 and 59 also do not support the proposed reading at position 52 of the latter.

@@ -1,5 +1,11 @@
 # Research results on the Báb’s and Bahá’u’lláh’s Writings
 
+[In the Báb’s six prayers](letter-streams/six.md), nineteen paired initials inside the third prayer spell the names in all six headings, in order. A second reader confirmed the initials in the Princeton copy. We predicted 38 written occurrences of the introductory verb and counted 37. A [search for dispersed words](letter-streams/README.md) found no further example under the same rules.
+
+[Three visitations](letter-streams/visits.md) sustain alphabetical rhyme. The Báb and Bahá’u’lláh use the same four epithets with different nouns in the خ section. Two copies of the visitation for the Báb differ by four entire rhyme sections and part of another. The shared form gave just one exact terminal word in 56 comparisons after alignment.
+
+[An address in Bahá’u’lláh’s writings](parallel-composition/README.md) predicted a later two-letter ending more often than expected within opening formulas. Prediction of complete words showed no clear advantage. Two other studies test [the Báb’s lists of blessings](bab-structure/README.md) and [Arabic word formation in the Book of Five Modes](panj-forms/README.md). See the [evidence log](continuation/log.md) for limits and further questions.
+
 [The Báb’s two Friday prayers](nineteen/friday.md) name all 28 letters in the same order. An attribute precedes the named letter by day and follows it on the eve. The day text predicted 26 of 28 initials and 17 complete words in the eve text. [Five earlier predictions](nineteen/lights.md) were checked against explicit Arabic letter names.
 
 [Nineteen pairs of assurances in the Báb’s writings](nineteen/README.md) led to a search for similar structures. The sole Bahá’u’lláh record matched at that size was the Long Healing Prayer. Two related counts, 744 and 775, equal the abjad values of مقتدر and المقتدر. The comparison depends on edition and word division. It was noticed after inspection.

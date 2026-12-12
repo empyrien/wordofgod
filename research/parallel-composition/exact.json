@@ -1,0 +1,52 @@
+{
+  "primary": {
+    "n": 93,
+    "groups": 5,
+    "hits": 11,
+    "mean": 2.2484632683658172,
+    "probability": "1472779125033911/1387647175133142000000",
+    "p": 1.0613498527769502e-06
+  },
+  "prefix": {
+    "n": 93,
+    "groups": 35,
+    "hits": 11,
+    "mean": 4.60955710955711,
+    "probability": "12127/4970805840",
+    "p": 2.4396446753993513e-06
+  },
+  "disjoint": {
+    "n": 93,
+    "groups": 5,
+    "hits": 8,
+    "mean": 1.512456271864068,
+    "probability": "210087799963/12330993333859200",
+    "p": 1.7037378439426124e-05
+  },
+  "one_per_label": {
+    "n": 46,
+    "groups": 5,
+    "hits": 8,
+    "mean": 1.3748006379585327,
+    "probability": "24869/3798867600",
+    "p": 6.546424518717104e-06
+  },
+  "name_formula": {
+    "wins": 14,
+    "losses": 11,
+    "ties": 40,
+    "paired_tail": 0.34501898288726807
+  },
+  "name_ending": {
+    "wins": 3,
+    "losses": 1,
+    "ties": 52,
+    "paired_tail": 0.3125
+  },
+  "within_name_within_ending": {
+    "wins": 2,
+    "losses": 1,
+    "ties": 23,
+    "paired_tail": 0.5
+  }
+}

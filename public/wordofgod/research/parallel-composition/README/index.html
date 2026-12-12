@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/parallel-composition/README/">
+<meta name="description" content="Do the endings of addresses predict later words in Bahá’u’lláh’s Arabic and Persian writings?">
+<title>Does the address predict the sound of the next phrase? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Does the address predict the sound of the next phrase?</h1>
+<p><strong>The echo is unusual under shuffling and appears in about one opening in eight.</strong> In 93 reserved openings from records attributed to Bahá’u’lláh, 11 paired the address with a different word sharing its last two letters. Permuting addresses within the same opening formulas gives an average of 2.25. Four additional cases repeated the entire word. Most of the 93 gave neither kind of match.</p>
+<p>For example, compare <a href="https://portlandiator.github.io/PI_browser/?id=BH09709&amp;lang=original">يا نذير يذكرك الخبير</a>. <em>Nadhír</em> and <em>Khabír</em> share the final <strong>ير</strong>. <a href="https://portlandiator.github.io/PI_browser/?id=BH09707&amp;lang=original">يا مير يذكرك الاسير</a> gives <em>Mír</em> and <em>Asír</em> instead. Both use the same verb. The writing supports a sound pattern and leaves the choice of words open. The inventory numbers are close because the records are arranged partly by length. Their proximity tells us nothing about when they were written.</p>
+<p><a href="../sources/">What was already known and six Javád examples</a> · <a href="https://github.com/empyrien/wordofgod/commit/3b89533">Predictions fixed before the split was scored</a> · <a href="../test.csv">Complete reserved set</a></p>
+<h2>The test</h2>
+<p>After inspecting originals with IDs ending in 0 through 6, we fixed <a href="../protocol/">seven formula classes</a>. In records with IDs ending in 7, 8 or 9, use the first يا in the first fourteen words. Extract the address with the stated rules for عبد, قبل and بعد. Look for the first word beginning ال with at least five letters in the first eight tokens of the phrase that follows. Remove that article and compare the final two letters. Record direct repeats separately. This is a spelling test. Some addresses are titles or letter names. An initial ال need not be the grammatical article.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Sample</th>
+<th align="right">Ending matches</th>
+<th align="right">Expected from shuffling</th>
+<th align="right">One-sided probability</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Development</td>
+<td align="right">34/190</td>
+<td align="right">5.18</td>
+<td align="right">Exploratory</td>
+</tr>
+<tr>
+<td>Reserved records</td>
+<td align="right">11/93</td>
+<td align="right">2.25</td>
+<td align="right">.00000106</td>
+</tr>
+<tr>
+<td>Same exact preceding phrase after the address</td>
+<td align="right">11/93</td>
+<td align="right">4.61</td>
+<td align="right">.00000244</td>
+</tr>
+<tr>
+<td>First record for each distinct address</td>
+<td align="right">8/46</td>
+<td align="right">1.37</td>
+<td align="right">.00000655</td>
+</tr>
+<tr>
+<td>Require the portions before the last two letters to share no letters</td>
+<td align="right">8/93</td>
+<td align="right">1.51</td>
+<td align="right">.0000170</td>
+</tr>
+</tbody></table></div>
+<p>Of 3,504 reserved records, 105 met the opening and length rules. Twelve of these had no target meeting the spelling filter. The 11 successes in the remaining 93 used 10 distinct address–target pairs. In 82 records with an additional comparison word later in the same text, 10 earlier and 4 later words matched. That smaller difference does not establish that the first position is unique. <a href="../test.txt">All counts</a></p>
+<p>The advance rule required a one-sided probability at most .01 and five distinct pairs. No shuffle in 19,999 reached the observed primary count, giving a simulation result of .00005 with the plus-one convention. We then computed the probabilities in the table exactly. <a href="../exact.py">An independent calculation</a> counts the ways of assigning the labels within each group, using inclusion-exclusion, and enumerates the permutations directly for groups of up to eight. <a href="../exact.json">Exact fractions</a> include the unrounded tails. The last row is an additional sensitivity check chosen afterward. Each row is another analysis of the same material.</p>
+<h2>Does this predict a whole word?</h2>
+<p>We took the most frequent target in the development sample for each address, without seeing the target in the reserved record. On the 65 examples where both predictions were available, the address gave <strong>15</strong> correct targets and the opening formula alone gave <strong>12</strong>. Among the disagreements, the address won 14 and lost 11 (one-sided paired p = .345). Comparing with other addresses that have the same ending gave 14 versus 12 on 56 common examples, with only four disagreements and p = .313. The exact-word test offers no convincing improvement.</p>
+<p>All six Javád examples in development use مالك الايجاد. The only reserved example, <a href="https://portlandiator.github.io/PI_browser/?id=BH09117&amp;lang=original">BH09117</a>, gives <strong>الجواد</strong> instead. This is why an apparently complete rule needs a check outside the examples that suggested it.</p>
+<h2>Could an invocation before the address do the same thing?</h2>
+<p>A <a href="../../continuation/before-plan/">separate plan</a> considered second-paragraph addresses after short invocations. We shuffled within catalogue language and the form of address. In 792 reserved records the ending test gave 22 matches against 14.50 expected, p = .02895. The threshold for each of the four comparisons was .0025. Exact match gave .1998, common beginnings .7928 and equal abjad values between different words .5635. None passed. This is a separate sample definition with different opportunities for a match. <a href="../../continuation/before.py">Code</a> · <a href="../../continuation/before.json">Results</a></p>
+<p>The tested spelling association is compatible with familiar rhymed prose and play on names. A permutation probability describes the particular comparison with shuffled labels. It does not measure the likelihood of a hidden message. Shared recipients, textual families, copying, chronology, grammar and nonrandom formula choices can all matter. The split separates studies of this rule by inventory ID, and earlier work has used the entire corpus. We have no evidence here of a new way to read an unknown sentence.</p>
+<h2>Replay</h2>
+<p>Run from the repository root with the <a href="../../partial-inventory/snapshot.json">pinned originals</a>. The two scripts that analyze the address and its target use only the Python standard library, tested with Python 3.9. The earlier-word comparison uses NumPy. After scoring we changed CSV line endings to LF for portability. Replaying the script reproduces all the stored values.</p>
+<pre><code class="language-sh">collection=../PI_browser/data/collection
+dir=research/parallel-composition
+out=$(mktemp -d)
+python3 -B &quot;$dir/test_address.py&quot; &quot;$collection&quot; train --csv &quot;$out/train.csv&quot;
+python3 -B &quot;$dir/test_address.py&quot; &quot;$collection&quot; test --csv &quot;$out/test.csv&quot; &gt; &quot;$out/test.txt&quot;
+python3 -B &quot;$dir/exact.py&quot; &gt; &quot;$out/exact.json&quot;
+for f in train.csv test.csv test.txt exact.json
+do
+  cmp &quot;$out/$f&quot; &quot;$dir/$f&quot;
+done
+python3 -B research/continuation/before.py &quot;$collection&quot;
+</code></pre>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

@@ -20,6 +20,14 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "letter-streams/six.md": "Compare the six headings of the Báb’s prayers with nineteen paired initials inside the third prayer and check the Princeton copy.",
+    "letter-streams/README.md": "Search the Arabic and Persian originals for letters that spell whole words elsewhere, including words dispersed through the same work.",
+    "letter-streams/visits.md": "Compare three alphabetic visitations, their shared Arabic epithets and the different transitions in two copies of Bahá’u’lláh’s visitation for the Báb.",
+    "letter-streams/bab-witnesses.md": "Locate the rhyming words of two of the Báb’s visitations and check their order in the handwritten texts.",
+    "bab-structure/README.md": "Compare the Báb’s nineteen blessings with successive openings and inspect three manuscript forecasts.",
+    "panj-forms/README.md": "Test predictions about missing words and repeating formulas against the printed Book of Five Modes.",
+    "parallel-composition/README.md": "Do the endings of addresses predict later words in Bahá’u’lláh’s Arabic and Persian writings?",
+    "continuation/README.md": "Read the project’s criteria for independent confirmation, original-language evidence and interpretation.",
     "nineteen/friday.md": "Compare the two Arabic Friday prayers of the Báb. An attribute and a named letter exchange positions in the day and eve petitions.",
     "nineteen/README.md": "Nineteen paired assurances of the Báb lead to two counts in the Long Healing Prayer. Compare the Arabic editions, manuscript readings and illustrated counts.",
     "nineteen/lights.md": "Recover the abjad alphabet in the Báb’s prayers of light and check five predictions against the Prayer of Affirmation.",
@@ -59,6 +67,21 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+letter-streams/README.md letter-streams/bab-witnesses.md letter-streams/development.json letter-streams/inside-plan.md
+letter-streams/inside.json letter-streams/inside.py letter-streams/plan.md letter-streams/read.py
+letter-streams/repetitions.json letter-streams/reserve-plan.md letter-streams/reserve.json letter-streams/reserve.py
+letter-streams/rhyme-plan.md letter-streams/rhyme.json letter-streams/rhyme.py letter-streams/six-plan.md
+letter-streams/six.json letter-streams/six.md letter-streams/six.py letter-streams/visits-plan.md
+letter-streams/visits.json letter-streams/visits.md letter-streams/visits.py
+parallel-composition/README.md parallel-composition/exact.json parallel-composition/exact.py parallel-composition/protocol.md
+parallel-composition/sources.md parallel-composition/test.csv parallel-composition/test.txt parallel-composition/test_address.py
+parallel-composition/train.csv
+bab-structure/README.md bab-structure/check.py bab-structure/forecast.md bab-structure/matrix-plan.md
+bab-structure/results.json bab-structure/witness-plan.md
+panj-forms/README.md panj-forms/check.py panj-forms/count-protocol.md panj-forms/gap-protocol.md
+panj-forms/protocol.md
+continuation/README.md continuation/before-plan.md continuation/before.json continuation/before.py
+continuation/log.md continuation/petition-plan.md
 nineteen/README.md nineteen/friday.md nineteen/friday.svg nineteen/lights.md nineteen/other.md
 nineteen/reproduce.md nineteen/protocol.md nineteen/comparisons.py nineteen/prayers.py nineteen/prayers.json
 nineteen/lag.py nineteen/lag.json nineteen/challenge.md nineteen/challenge.py nineteen/challenge.json
@@ -184,6 +207,18 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "letter-streams/six.json": ("Six headings and thirty-eight attribute initials in the Princeton manuscript", "letter-streams/six.md"),
+    "letter-streams/inside.json": ("All internal matches to dispersed words and the source positions used", "letter-streams/README.md"),
+    "letter-streams/development.json": ("Letter streams matching complete words in the development inventory", "letter-streams/README.md"),
+    "letter-streams/repetitions.json": ("Matches after collapsing repeated letters in the development records", "letter-streams/README.md"),
+    "letter-streams/reserve.json": ("Search coverage of the reserved records in three readings", "letter-streams/README.md"),
+    "letter-streams/rhyme.json": ("Ordered rhyme clusters found without a shared phrase", "letter-streams/visits.md"),
+    "letter-streams/visits.json": ("Three visitation alignments, shared pairs and rhyme vocabulary frequencies", "letter-streams/visits.md"),
+    "parallel-composition/train.csv": ("Development openings, address labels and the first article-bearing words", "parallel-composition/README.md"),
+    "parallel-composition/test.csv": ("All 93 reserved addresses, endings and complete-word forecasts", "parallel-composition/README.md"),
+    "parallel-composition/exact.json": ("Exact conditional probabilities and whole-word comparisons", "parallel-composition/README.md"),
+    "continuation/before.json": ("Four comparisons with words in preceding invocations", "parallel-composition/README.md"),
+    "bab-structure/results.json": ("Blessing lists, predicted openings and sequence of named letters", "bab-structure/README.md"),
     "nineteen/mirror.json": ("Day and eve predictions of initial letters and complete Arabic words", "nineteen/friday.md"),
     "nineteen/alignment.json": ("Alignment of all petitions and comparison with 27 cyclic shifts", "nineteen/friday.md"),
     "nineteen/attributes.json": ("Predictions of named letters from attributes before relative pronouns", "nineteen/attributes-plan.md"),

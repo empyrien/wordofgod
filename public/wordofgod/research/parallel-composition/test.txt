@@ -1,0 +1,16 @@
+test Counter({'records': 3504, 'frame': 105, 'no_target': 12}) Counter({'miss': 78, 'ending': 11, 'repeat': 4})
+primary {'N': 93, 'hits': 11, 'expected': 2.2485, 'p': 5e-05} distinct pairs 10
+exact prefix {'N': 93, 'hits': 11, 'expected': 4.6096, 'p': 5e-05}
+one per label {'N': 46, 'hits': 8, 'expected': 1.3748, 'p': 5e-05}
+paired target {'N': 82, 'hits': 10, 'expected': 1.9964, 'p': None}
+paired later {'N': 82, 'hits': 4, 'expected': 2.3476, 'p': None}
+اتي {'N': 8, 'hits': 1, 'expected': 0.375, 'p': None}
+بهاء {'N': 23, 'hits': 3, 'expected': 0.5217, 'p': None}
+سلام {'N': 3, 'hits': 0, 'expected': 0.0, 'p': None}
+نداء {'N': 29, 'hits': 2, 'expected': 0.5517, 'p': None}
+يذكرك {'N': 30, 'hits': 5, 'expected': 0.8, 'p': None}
+unseen labels {'N': 28, 'hits': 6, 'expected': 1.9484, 'p': 0.0004}
+new pairs [('ابانور', 'ظهور'), ('احمد', 'حمد'), ('اسمعيل', 'جليل'), ('جيم', 'رحيم'), ('محمد', 'حمد'), ('مير', 'اسير'), ('نبيل', 'جليل'), ('نذير', 'خبير')]
+shared 65 {'name': 15, 'formula': 12}
+shared 56 {'name': 14, 'ending': 12}
+shared 26 {'within_name': 5, 'within_ending': 4}

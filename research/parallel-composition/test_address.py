@@ -128,7 +128,7 @@ def main():
             print("shared",len(shared),{key:sum(r[key]==r["target"] for r in shared) for key in [left,right]})
     if args.csv and rows:
         with args.csv.open("w", encoding="utf-8", newline="") as f:
-            writer = csv.DictWriter(f,fieldnames=list(rows[0]))
+            writer = csv.DictWriter(f,fieldnames=list(rows[0]), lineterminator="\n")
             writer.writeheader()
             writer.writerows(rows)
 

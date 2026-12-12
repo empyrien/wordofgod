@@ -1,5 +1,9 @@
 # Reading and reproducing the research
 
+[The six headings in the third prayer](letter-streams/six.md) · [Three alphabetic visitations](letter-streams/visits.md) · [The letter searches](letter-streams/README.md)
+
+[Addresses and rhyme](parallel-composition/README.md) · [Nineteen blessings](bab-structure/README.md) · [The Book of Five Modes](panj-forms/README.md) · [Standards and evidence log](continuation/README.md)
+
 [The Báb’s Friday prayers](nineteen/friday.md) · [Four prayers of light](nineteen/lights.md) · [Two counts in the Long Healing Prayer](nineteen/README.md) · [Reproduce the studies](nineteen/reproduce.md)
 
 [The nineteen masked prayers](nineteen/other.md) · [A dotless prayer](prayer-witness/dotless.md) · [Restoring words with abjad](choice/README.md)

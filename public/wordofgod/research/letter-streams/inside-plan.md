@@ -1,0 +1,7 @@
+# Can one part of a work spell out another part?
+
+The third prayer in BB00038 gave the six names under which the six prayers are arranged. This connection suggests a search that needs neither a dictionary of complete sentences nor a supplied list of names.
+
+Generate the four readings in the earlier stream search, retaining the original and the version with runs collapsed. Within the same record make a second list of whole words. Take each word immediately before or after all occurrences of one fixed one-, two- or three-word marker, or the first, second, penultimate or last words of successive PI paragraphs. Use at least three consecutive entries of this list with no breaks. Require words of at least two letters each. Look for their exact concatenation in the first reading with at least fourteen letters and seven different letters. No extra article removal in the list. Require the contributing word positions on the two sides to be disjoint. In run mode count every word forming the run. Keep only the longest successful match for each combination of streams and starting positions.
+
+Run BB first. BB00038 is an expected positive control, with the target before الدعاء and at the second words of the heading paragraphs only if taken as a heading series. Then apply the same method to BH. Tabulate every source. Reject explicit alphabet lists, formula repetition or tautological reconstructions as new messages. This uses known records for a previously untried comparison. It is a search, without a statistical significance claim.

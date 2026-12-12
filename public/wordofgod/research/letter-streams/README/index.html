@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/letter-streams/README/">
+<meta name="description" content="Search the Arabic and Persian originals for letters that spell whole words elsewhere, including words dispersed through the same work.">
+<title>A search for language carried by recurring words · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>A search for language carried by recurring words</h1>
+<p><strong><a href="../six/">The six prayers</a>.</strong> A sequence of nineteen letters in the Báb’s third prayer spells the names heading all six. The Princeton copy lets us compare the two halves of every petition. The comparison explains why the digital text initially gave uneven repetitions.</p>
+<p><strong><a href="../visits/">Three visitations</a>.</strong> In a visitation by Bahá’u’lláh for the Báb, the end of each invocation advances the alphabet by a letter. Two prayers of the Báb sustain related rhymes. We checked how much wording they share and where different copies change the sequence.</p>
+<p>These results concern composition. Neither provides an independent new message. Here are the searches that produced them.</p>
+<h2>Words in different parts of one work</h2>
+<p>To find dispersed words without guessing a sentence, ask a work to provide its own comparison. Select a fixed marker, for instance <strong>الدعاء</strong>, and list the words immediately before it. Separately choose another marker and read one letter at a time. Can the letters spell the entire list, or a long section of it, in order?</p>
+<p>We <a href="../inside-plan/">fixed the conditions</a> after finding the example in the six prayers. The source and target words may not share any word position. The marker may consist of one, two or three words and the selected words may come immediately before or after it. The comparison can also use the first two or final two word positions of consecutive paragraphs, one position throughout. Require at least three consecutive complete words of at least two letters each, fourteen letters in all, with seven distinct characters. No dictionary, transposition or guessed word break is needed. This is a discovery procedure. A passage with no repeated marker or a new phrase whose words do not recur in a list could be missed entirely.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Inventory group</th>
+<th align="right">Records examined</th>
+<th align="right">With a usable letter stream</th>
+<th align="right">Letter starts</th>
+<th align="right">Whole-word list starts</th>
+<th align="right">Matches</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Báb</td>
+<td align="right">651</td>
+<td align="right">538</td>
+<td align="right">16,043,517</td>
+<td align="right">3,186,580</td>
+<td align="right">19</td>
+</tr>
+<tr>
+<td>Bahá’u’lláh</td>
+<td align="right">11,661</td>
+<td align="right">6,112</td>
+<td align="right">9,266,317</td>
+<td align="right">2,733,187</td>
+<td align="right">0</td>
+</tr>
+</tbody></table></div>
+<p>Every match is in BB00038. One gives all six names, nine give the final five and nine give the final four. They overlap. The six headings supply word positions <strong>138, 811, 1444, 2042, 3248, 5086</strong>. The thirty-four words carrying the letters all occur between positions <strong>1460 and 1739</strong>. One marker in this series is printed as اسالك after normalization. Repeated letters were collapsed. <a href="../inside.json">All positions</a></p>
+<p>The result for Bahá’u’lláh applies to this precise search. Almost half the BH records were too short or lacked a suitable stream. The millions of starting positions reuse much of the same text. They do not represent independent trials.</p>
+<h2>How we first found the two cases</h2>
+<p>The <a href="../plan/">first search</a> used all BB records and BH records whose IDs end in 0–6. At each recurring marker take the previous or following word. Also try paragraph starts and ends. Extract first letters, last letters, second letters, or first letters after removing initial ال. Require a match to three or more consecutive whole words somewhere in a single development paragraph, with at least fourteen letters and seven different characters. This reference can include the source itself. The algorithm saves a longest hit for each start, with a single pointer in case of ties.</p>
+<p>The <a href="../reserve-plan/">second search</a> applied the procedure to BH IDs ending in 7–9 using the same development dictionary. It also tried two ways of reading repeated letters, first reducing each run to a single letter and then breaking at every singleton. The reserve had already been used for a <a href="../../parallel-composition/README/">different question about addresses</a>. These are searches on an existing corpus.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Sample and reading</th>
+<th align="right">Candidate starts</th>
+<th align="right">Overlapping hits</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Development, original</td>
+<td align="right">14,372,856</td>
+<td align="right">1,767</td>
+</tr>
+<tr>
+<td>Development, collapse runs</td>
+<td align="right">8,590,641</td>
+<td align="right">1,821</td>
+</tr>
+<tr>
+<td>Development, require runs of at least two</td>
+<td align="right">8,590,641</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>Reserved BH, original</td>
+<td align="right">1,404,600</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>Reserved BH, collapse runs</td>
+<td align="right">1,044,149</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>Reserved BH, require runs of at least two</td>
+<td align="right">1,044,149</td>
+<td align="right">0</td>
+</tr>
+</tbody></table></div>
+<p>Each of the first two rows covers 32 distinct records with at least one match. Fifteen hits in each row come from BH01570, the only BH text with a match. Most readings reproduce alphabetic order. The remaining examples include <a href="https://portlandiator.github.io/PI_browser/?id=BB00010&amp;lang=original">a Qur’ánic phrase in BB00010</a>, the <a href="https://portlandiator.github.io/PI_browser/?id=BB00032&amp;paragraph=71&amp;lang=original">six names in BB00032</a>, and opening formulas in <a href="https://portlandiator.github.io/PI_browser/?id=BB00256&amp;lang=original">BB00256</a> and <a href="https://portlandiator.github.io/PI_browser/?id=BB00070&amp;lang=original">BB00070</a>. Collapsing runs also found the six names in BB00038. We did not supply them as a target. The program matched them to BB00032, paragraph 71, word 35.</p>
+<p><a href="../development.json">Development readings</a> · <a href="../repetitions.json">Repeated-letter readings</a> · <a href="../reserve.json">Reserved records</a> · <a href="../visits/">The comparison of visitations</a> · <a href="../six/">The manuscript of the six prayers</a></p>
+<h2>Reproduction</h2>
+<p>Use the <a href="../../partial-inventory/snapshot.json">pinned collection</a> and Python 3.9 or later. From the repository root run the commands below. They verify the stored output rather than replacing it. The direct search also checks a synthetic example. The comparison of dispersed words must recover BB00038. The manuscript checks require visual inspection. The code records the manual readings separately from machine-derived results.</p>
+<pre><code class="language-sh">collection=../PI_browser/data/collection
+for script in read reserve visits rhyme six inside
+do
+  python3 -B &quot;research/letter-streams/$script.py&quot; &quot;$collection&quot; || exit 1
+done
+</code></pre>
+<p><a href="../read.py">Original search</a> · <a href="../reserve.py">Repetition and reserve</a> · <a href="../visits.py">Section alignment</a> · <a href="../rhyme.py">Rhyme clusters</a> · <a href="../six.py">Six names</a> · <a href="../inside.py">Dispersed words</a></p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

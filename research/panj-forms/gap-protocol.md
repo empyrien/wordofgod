@@ -1,0 +1,3 @@
+# Two short lines
+
+After looking at the digital continuation of BB00005 but before reading the corresponding printed continuation, I singled out two lines where the initial noun is followed directly by a form of المتفاعل. The earlier rule predicts المشتمخ between الشمخ and المتشامخ at ¶1290 and المبتهج between البهج and المتباهج at ¶1293. Score the printed word strictly in that slot. No word is a miss. This tests the transcription against the scan of an edition that could be its source. The two passages were selected because of their shortness. The scan had been downloaded before these two predictions, and the relevant pages had not been opened.

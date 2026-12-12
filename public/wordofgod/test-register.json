@@ -2219,5 +2219,181 @@
         "prior_link_text": "Source and method"
       }
     ]
+  },
+  {
+    "title": "Six prayer headings, alphabetic visitations and word predictions",
+    "rows": [
+      {
+        "method": "letter-paths",
+        "assessment": "observed",
+        "evidence": "research/letter-streams/six/",
+        "test": "Do the third prayer’s petitions reproduce all six headings in BB00038?",
+        "outcome": "Nineteen paired initials spell the six names in order",
+        "observation": "A second reading of Princeton 194v–195r agreed on all 38 initials. The six headings provide the word breaks.",
+        "significance": "Documentary comparison after a search",
+        "statistic": "This is one example with repeated subjects. The two halves are dependent.",
+        "prior": "The names and their nineteen letters were known",
+        "attribution": "The correspondence to the six headings was noticed after the search. Priority and the origin of the headings remain open."
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "fixed-miss",
+        "evidence": "research/letter-streams/six/",
+        "test": "Do 38 written verbs yield two complete alternating readings?",
+        "outcome": "One complete reading and one missing ʿayn",
+        "observation": "There are 37 written verbs. One attribute follows اللهم directly. Both expected paired transitions appear, with uncertainty in one spelling. One predicted elative differs.",
+        "significance": "Exact count missed",
+        "statistic": "The 19 odd positions succeed and the 18 even positions miss the thirteenth letter.",
+        "prior": "Image forecast",
+        "attribution": "The PI paragraph supplied an initial sequence with four singletons. The prediction was recorded before reading the copy.",
+        "scope": "Princeton canvas 202, third prayer from بفردانيتك to the second بسبوحيتك"
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "no-support",
+        "evidence": "research/letter-streams/README/",
+        "test": "Can a marker in one passage spell dispersed words elsewhere in the same work beyond the example used to design the search?",
+        "outcome": "No additional record matched",
+        "observation": "All 19 overlapping hits belong to BB00038. Of 11,661 BH records, 6,112 had a usable stream and none matched.",
+        "significance": "Exhaustive within the stated conditions",
+        "statistic": "At least three complete words, fourteen letters and seven distinct characters. Contributing word positions had to be disjoint.",
+        "prior": "Method derived from the six prayers",
+        "attribution": "The expected result in BB00038 serves as a positive control. Other grammatical relations remain open."
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "no-support",
+        "evidence": "research/letter-streams/README/",
+        "test": "Do stable markers yield long readings attested as consecutive words in a reference text?",
+        "outcome": "No match in 3,504 reserved BH records",
+        "observation": "The development search found alphabets, invocations and familiar phrases. The sole development BH record with hits was BH01570.",
+        "significance": "Overlapping starts in three searches",
+        "statistic": "The reserve had 1,404,600 direct starts and 1,044,149 starts under each run rule. Unattested sentences are outside this search.",
+        "prior": "Known textual sequences",
+        "attribution": "Repeating a letter or naming it outright can produce the same match many times."
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "observed",
+        "evidence": "research/letter-streams/visits/",
+        "test": "Can alphabetic rhymes distinguish the visitations without a repeated greeting?",
+        "outcome": "Three known records pass and no fourth reaches the cutoff",
+        "observation": "BB00166, BB00185 and BH01570 score 12 or 13 of the first 13 positions tested, then 12 of 12. The next highest early score is seven.",
+        "significance": "Discovery and recovery of controls",
+        "statistic": "None of 12,309 other records qualified for the later-word predictions.",
+        "prior": "Letters are explicit in titles and texts",
+        "attribution": "The rule was developed from these three texts. The comparison establishes their exceptional coverage within the collection."
+      },
+      {
+        "method": "text-links",
+        "assessment": "no-support",
+        "evidence": "research/letter-streams/visits/",
+        "test": "Do corresponding alphabetic sections predict identical terminal words?",
+        "outcome": "One of 56 exact endings after editorial alignment",
+        "observation": "The literal split in the Báb texts mostly returns the final response. The only precise match after realignment is المستغاث.",
+        "significance": "No matching terminal pair",
+        "statistic": "Seven and four terminal words respectively occurred somewhere inside the corresponding sections.",
+        "prior": "Shared rhyme expected",
+        "attribution": "Shared epithets occur with different partners. Vocabulary is constrained by the ending."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "observed",
+        "evidence": "research/letter-streams/visits/",
+        "test": "Do the two copies of BH01570 have the same transition from qāf to wāw?",
+        "outcome": "Four whole rhyme sections and part of qāf differ",
+        "observation": "INBA 73 p. 60 goes directly from صاحب يوم الطلاق to ثم عليك يا رافع العلو. Majlis 210461 pp. 177–178 includes kāf, lām, mīm and nūn.",
+        "significance": "Direct image comparison",
+        "statistic": "The corresponding interval has 103 tokens in the digital text.",
+        "prior": "Two catalogued copies",
+        "attribution": "The difference does not establish which form is earlier."
+      },
+      {
+        "method": "name-forms",
+        "assessment": "observed",
+        "evidence": "research/parallel-composition/README/",
+        "test": "Can an address predict the final two letters of a different word in the next phrase?",
+        "outcome": "11 of 93 against 2.25 expected",
+        "observation": "The 11 matches use ten distinct pairs. Four other addresses repeat in full.",
+        "significance": "Exact one-sided p = .00000106",
+        "statistic": "The comparison permutes addresses within opening formulas. Its threshold was .01 with at least five distinct pairs.",
+        "prior": "Rhyme is familiar",
+        "attribution": "The result concerns spelling in specified openings. Related records and conventional phrases may contribute."
+      },
+      {
+        "method": "name-forms",
+        "assessment": "no-support",
+        "evidence": "research/parallel-composition/README/",
+        "test": "Does knowing the address improve prediction of the complete later word?",
+        "outcome": "15 correct against 12 for the formula alone",
+        "observation": "The two methods had shared coverage on 65 reserved examples.",
+        "significance": "Paired p = .345",
+        "statistic": "On disagreements the address won 14 and lost 11.",
+        "prior": "A secondary comparison",
+        "attribution": "The previously uniform six Javád examples did not predict the reserved Javád target."
+      },
+      {
+        "method": "name-forms",
+        "assessment": "no-support",
+        "evidence": "research/parallel-composition/README/",
+        "test": "Does the same address echo reach backward into the preceding invocation?",
+        "outcome": "None of four comparisons passed",
+        "observation": "In 792 reserved records there were 22 ending matches against 14.50 expected.",
+        "significance": "Ending p = .02895 against .0025 required",
+        "statistic": "Exact match, initial pair and abjad equality also missed their thresholds.",
+        "prior": "Companion comparison",
+        "attribution": "This sample definition differs from the test of the next phrase."
+      },
+      {
+        "method": "matrices",
+        "assessment": "observed",
+        "evidence": "research/bab-structure/README/",
+        "test": "Does blessing number n predict the opening of salutation n in BB00678?",
+        "outcome": "Nine of fourteen later words matched",
+        "observation": "Each prediction used the first blessing list. Another prediction matched after one substitution from MKI 4515.",
+        "significance": "Stated descriptive minimum met",
+        "statistic": "All other cyclic shifts of the fourteen guesses scored zero. The familiar month order scored one.",
+        "prior": "Devotional lists and word formation are familiar",
+        "attribution": "First five examples were visible. Linguistic judgment entered the construction of the Arabic forms."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "fixed-miss",
+        "evidence": "research/bab-structure/README/",
+        "test": "Does the BB00057 gap require both الملك with dāl and العلاء with sīn?",
+        "outcome": "The dāl pairing is present but the second noun differs",
+        "observation": "The two available readings have المن before the final sīn.",
+        "significance": "Partial confirmation",
+        "statistic": "The dāl missing in the digital text can be supplied from the written opening.",
+        "prior": "Recorded forecast against images",
+        "attribution": "This supports a missing petition, with a limit to the calendar analogy.",
+        "scope": "BB00057 paragraph 10 compared with BYC p. 150 and MKI 4494 image 37"
+      },
+      {
+        "method": "name-forms",
+        "assessment": "observed",
+        "evidence": "research/panj-forms/README/",
+        "test": "Can the outer words of the two short lines in the Book of Five Modes predict what stands between them?",
+        "outcome": "Both predicted middle forms appear in print",
+        "observation": "المشتمخ and المبتهج are visible on pp. 370–371. The printed text could be the source of the digital one.",
+        "significance": "Two selected cases",
+        "statistic": "In the 80-line continuation, the simple pattern predicted both later forms in 55 of 73 eligible digital examples.",
+        "prior": "Ordinary Arabic derivation",
+        "attribution": "The line selection was made before opening the scans. The result addresses differences in wording."
+      },
+      {
+        "method": "text-links",
+        "assessment": "fixed-miss",
+        "evidence": "research/panj-forms/README/",
+        "test": "Do the next sections repeat sixteen endings under each of two suggested formulas?",
+        "outcome": "Neither series appeared",
+        "observation": "There were no matching introductory formulas at the beginning of the specified paragraphs. The conditional comparison has no aligned rows.",
+        "significance": "Both location predictions failed",
+        "statistic": "Each proposed run scored zero of sixteen predicted positions.",
+        "prior": "Prompted by a passage on derivation",
+        "attribution": "The two adjacent lists of 60 and 59 also do not support the proposed reading at position 52 of the latter.",
+        "scope": "BB00005 paragraphs 1221–1304, openings سبحان الله and الحمد لله, with optional قل"
+      }
+    ]
   }
 ]
