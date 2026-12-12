@@ -20,6 +20,11 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "bell/README.md": "Compare the four corners of two circular copies of the Tablet of the Bell with two orders in published Arabic texts.",
+    "bell/prayers.md": "Follow the same prayer from a circular line to a horizontal one and check it in another collection.",
+    "bell/counts.md": "Check two predicted endings and the five sets of 38 in the verse section for al-Aqdam.",
+    "bell/names.md": "Test the name behind a verb in the Báb’s writings and a pair of first-person declarations in Bahá’u’lláh’s work.",
+    "bell/results.md": "Reproduce the census, predicted gaps and controls for the four corners and the five lists.",
     "index-table/README.md": "Check a direction to look beyond a phrase in the Qurʾān against two manuscripts and conflicting genealogies.",
     "index-table/readings.md": "Compare seven gaps in the index and the order of the prayer, essay and letter tables.",
     "index-table/circle.md": "Trace the former first inscription of a circle from a Persian letter to two prescriptions by the Báb.",
@@ -123,6 +128,13 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+bell/README.md bell/audit.py bell/child.md
+bell/compare.json bell/compare.py bell/corners.md
+bell/counts.md bell/joins.md bell/missing.md
+bell/names.md bell/orders.json bell/orders.py
+bell/phrases.json bell/phrases.py bell/prayers.md
+bell/results.md bell/screen.json bell/turn.md
+bell/variants.md bell/week.md bell/witnesses.csv
 index-table/bands.md
 index-table/README.md index-table/before.md index-table/circle.md
 index-table/compare.json index-table/compare.py index-table/directions.md
@@ -379,6 +391,11 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "bell/screen.json": ("Opening phrases, responses, proximity tests and endpoints", "bell/results.md"),
+    "bell/orders.json": ("Five series, weekday pairs and ordering tests", "bell/counts.md"),
+    "bell/compare.json": ("Comparison with the other edition after placing the four gaps", "bell/counts.md"),
+    "bell/phrases.json": ("Time expressions, the eleven tablets and the unpaired statement", "bell/names.md"),
+    "bell/witnesses.csv": ("Facsimiles, source locations and checksums for the circular copies and lists", "bell/results.md"),
     "index-table/screen.json": ("Direction markers, neighbours and parallels to the index", "index-table/results.md"),
     "index-table/compare.json": ("Title crosswalk, phrase locations and circle alignment", "index-table/results.md"),
     "index-table/witnesses.csv": ("Manuscript images and printed sources for the index study", "index-table/README.md"),

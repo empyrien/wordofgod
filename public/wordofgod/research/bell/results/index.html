@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/bell/results/">
+<meta name="description" content="Reproduce the census, predicted gaps and controls for the four corners and the five lists.">
+<title>Checks and reproducibility · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Checks and reproducibility</h1>
+<p>The candidate texts were selected for specific reasons. The corners were reported in the literature. A separate investigation had turned up the grammatical explanation of a name. Neither was a random test sample. This work includes no claim of statistical significance. None of the recovered wording meets the project’s criterion for a new message.</p>
+<h2>Order of work</h2>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Local record</th>
+<th>What had been seen</th>
+<th>What was then checked</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../corners/">2c7378d</a></td>
+<td>The linear Bell text, catalogue entries and MacEoin’s description</td>
+<td>Arrangements, words and opening formula in the photographs</td>
+</tr>
+<tr>
+<td><a href="../joins/">64fd188</a></td>
+<td>Rough joins in INBA 36, external clauses, differing geometry, catalogue descriptions of four prayers</td>
+<td>Exact point of continuation in the second picture, four prayer diagrams, corpus controls</td>
+</tr>
+<tr>
+<td><a href="../variants/">79edffa</a></td>
+<td>Old translations, typescript, four prayers and BB00005 ¶¶1159–65</td>
+<td>Printed order, a second copy, explicit number and grammar hypotheses</td>
+</tr>
+<tr>
+<td><a href="../week/">f54e745</a></td>
+<td>First pairs and word lengths in BB00328, parts of the five runs</td>
+<td>Further three names, day prayer lengths, five counts</td>
+</tr>
+<tr>
+<td><a href="../missing/">0f058f4</a></td>
+<td>All five PI lists and digital gaps</td>
+<td>Specific words on images of printed pp. 327–332</td>
+</tr>
+<tr>
+<td><a href="../turn/">ace0349</a></td>
+<td>Short concordance results, including part of BH07147 ¶3 and two pairs in BB00003 ¶5315</td>
+<td>Unseen continuations in the two works and other Tablets of the Hair</td>
+</tr>
+<tr>
+<td><a href="../child/">ee616f5</a></td>
+<td>The 31 statements and their instructions in PI</td>
+<td>Presence and position of a fourth future statement in INBA</td>
+</tr>
+</tbody></table></div>
+<p>These are local records of choices, without independent timestamps. A collaborator locating source images is different from a reader given the images without the proposed answers. Two AI readers received one Bell picture each. Only parts of their readings were secure. Two other AI readers checked only the indicated printed lists in the Báb’s book. No reading by a second person or model adds a second manuscript.</p>
+<h2>Reproduction</h2>
+<p>Use Python 3.9 or later and the <a href="../../partial-inventory/snapshot.json">pinned PI collection</a>. The loader verifies the archive digests and excludes withheld originals and entries without a source. The two authors give <strong>651 BB and 11,661 BH records</strong>. After normalization there are 651 and 11,650 different whole strings respectively. Equality of complete strings cannot detect excerpting, partial overlap or multiple copies from one exemplar. For the comparison with Ocean of Lights save the <a href="https://oceanoflights.org/bab-japa-11-11-fa/">Arabic page</a> as japa.html. The <a href="../witnesses.csv">source manifest</a> includes its hash and the printed images consulted. The HTML can change independently of the text.</p>
+<pre><code class="language-sh">collection=../PI_browser/data/collection
+python3 research/bell/audit.py &quot;$collection&quot;
+python3 research/bell/orders.py &quot;$collection&quot;
+python3 research/bell/phrases.py &quot;$collection&quot;
+python3 research/bell/compare.py japa.html
+</code></pre>
+<p>The commands compare fresh outputs to the recorded files. Only the explicit <code>--write</code> option replaces them. <a href="../audit.py">audit.py</a> imports the pinned <a href="../../attestations/quotations.py">loader</a>, and the other scripts use that same normalization. Keep the research folders together. The <a href="../orders.py">manual page counts</a> and identifications of places on a page must also be checked visually. Software checking those constants cannot independently read a page.</p>
+<h3>Four invocations and a response</h3>
+<p><a href="../screen.json">Screen results</a> include all fourfold starts, all endings occurring exactly 28 times and all literal responses. Of 29 records with four instances of the same initial two to four words within 80 tokens from paragraph 1 or 2, 12 were BB and 17 BH. For each possible start we required an initial phrase there, allowing up to one whole prefatory paragraph. Across both authors, nine strings of 24 terminal letters occurred at exactly 28 paragraph ends in eight records. A bare final ف could be separated. Two of the strings are scattered across the Book of Names. Six are in prayers already represented in the <a href="../../nineteen/lights/">alphabet study</a>. Only BH00759 meets both screens and only it has the literal Bell response. That text defined the search. Another response of different length or segmentation may not be detected. No duplicate whole strings among these candidates. See <a href="../README/">the layouts</a>.</p>
+<h3>Numbers and verbal forms</h3>
+<p>In the <a href="../variants/">name test</a>, substrings containing مستقدم give 34 occurrences, all BB. Only nine words match the singular with optional article and conjunction. Seven have a qualifying start within 300 words, including the instruction itself. None has 144 or 175 tokens or forms. The spans are 61, 62, 89, 233, 167, 4 and 3 words inclusive. These intervals can cut across two separate series. Only the instruction itself gives the prescribed start and end verbs nearby and in that order. The word-prefix scan is limited to its recorded spellings.</p>
+<p>Six overlapping windows in four paragraphs bring حجاب, فعل and اسم within 60 normalized letters of one another. The exact expression حجاب الفعل occurs only in the source. BB00027 ¶65 concerns names and activity. BH00785 ¶10 includes the expression for acting as He wills. BH09823 ¶2 contains a veil and the name, without a second instruction to derive it from a verb. The four-term combination with كيان in 60 letters was absent. No second explicit example emerged. See <a href="../counts/">the counted lists</a>.</p>
+<p><a href="../orders.py">orders.py</a> records the first three forms in a different exercise, with three alternatives for the first and no word boundaries. It uses the leftmost non-overlapping matches, ignores intervening words and requires the end of the last term within 160 normalized letters from the start. Each first position counts once per attainable prefix length. The <a href="../orders.json">data</a> give 434, 16, 2, 1 and 1 starting positions at lengths 2 through 6, across 216, 7, 2, 1 and 1 records. All 720 orders in the comparison outside the selected prayer score zero. There is no population of competing full windows. Substituting approximate roots or enlarging the radius would require another protocol. <a href="../compare.py">compare.py</a> retains <a href="../compare.json">the other edition’s differences</a> after applying the four recorded gap positions. This is a check of an explicit alignment, not an optimization over alternative insertions.</p>
+<h3>Follow-up language</h3>
+<p><a href="../phrases.py">phrases.py</a> retains the two time expressions, a separately marked observed variant and <a href="../phrases.json">the positions</a>. ازل القدم has only two unsegmented substring hits, both BH. قدم الازل has none under the fixed spelling. The table of exact pairs is empty for the specified contrast. The one comparison in the file is the <strong>observed</strong> alternative in BH07147. The pass with a nearby verb can therefore offer no additional independent pair. The rare phrases concerning glory and sanctity occur only in the reported paragraph. The child instructions also have a single locus. The search does not cover all manuscript spellings. <a href="../names/">Detailed results</a>.</p>
+<h2>Remaining tests</h2>
+<p>In the Leiden manuscript check rubric direction, signs distinguishing readings, placement relative to the nine texts and whether the first word of each weekday section belongs to its heading. Obtain a distinct manuscript for the unpaired declaration before attempting any correction. For the circular sheet, an early copy with numbers, a copying instruction or a dated proof of editorial dependence could discriminate between the two routes. The two existing pictures permit more than one order.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

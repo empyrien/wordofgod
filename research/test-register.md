@@ -1879,3 +1879,77 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **The second diagram has a different arrangement.** The second object appears to have five bands. The first name pair and the split around the word for throne cannot be securely read in that reproduction.
 - **Statistical significance** · No independent boundary score. Nineteen endpoints were fixed from the first illustration.
 - **Previously known?** Both published. MacEoin, figures 4 and 5, pp. 22–23.
+
+## The four corners, the five lists and the name in the verb
+
+### [Do four opening clauses occupy the corners in counterclockwise order?](bell/README.md)
+
+- **The two settings exchange the lower pair.** The Sifídvash picture appears to fit the order of subjects. INBA 36 reads in rows and disagrees in the last two positions. Some individual words are uncertain.
+- **Statistical significance** · Position test. Both have four blocks. No secure exact four-corner pass.
+- **Previously known?** Layout previously described. MacEoin p. 21 and the INBA 36 typescript p. 179 identify the layout.
+
+### [Do the two Arabic sources behind older Bell translations put the maidens before the nightingale?](bell/README.md)
+
+- **Both preserve the predicted order.** Reading down columns of INBA 36 produces this order. Reading rows gives the modern order. Neither proves the origin of the edition.
+- **Statistical significance** · Source check. Two cited publications, selected from known translations.
+- **Previously known?** Already in print. Adʿiyih p. 141, Ayyám-i-Tisʿih pp. 100–101 and Nasáʼim p. 99.
+
+### [Do seven rows of four responses or a common division govern both circular settings?](bell/README.md)
+
+- **The circular text ends in different places.** The INBA join falls within address 9. The other lower block begins at address 21. The invocation is not in the middle of INBA.
+- **Statistical significance** · Physical boundary check. Five circular lines versus two with a block of parallel writing.
+- **Previously known?** Known partial setting. The INBA 36 typescript marks the join. The manuscript images show the different settings.
+
+### [Can the four circular prayers in INBA 41 identify the prescribed two outer inscriptions?](bell/prayers.md)
+
+- **Each has just one line around the centre.** The prayer continues across the change of direction. The two names of lines in other letters cannot be assigned.
+- **Statistical significance** · Documentary control. Zero of four meets the necessary layout condition.
+- **Previously known?** Known circular pages. Afnan catalogue and typescript. The relationship of the letter to the actual enclosures is unproved.
+
+### [Does BH08851 keep its circle and exact inner wording in another volume?](bell/prayers.md)
+
+- **The other prayer runs in ordinary lines.** The first long line in the middle of one setting includes an extra address missing from the other.
+- **Statistical significance** · Separate manuscript reading. The circular stamp on INBA 23 is not the prayer.
+- **Previously known?** Both copies catalogued. Phelps lists both under BH08851.
+
+### [Do the two and ten váḥids in the Báb’s verse section account for all five groups?](bell/counts.md)
+
+- **Five series of 38 in the printed text.** Exact formula counts give 181 in PI. Five documented variants raise it to 186. The print and another online edition give 190, including one interlinear item in print.
+- **Statistical significance** · Explicit count. 38 in each of five lists. Independent readers checked lists three through five on the same pages.
+- **Previously known?** Stated by the Báb. Book of Five Modes, printed pp. 327–332. Ocean of Lights already includes the longer text.
+
+### [Can another series predict the two distinct intervening names in list three?](bell/counts.md)
+
+- **Both predicted endings are present at positions 32 and 33.** The repeated openings and the four differences in length are separate from their exact spelling. Two other positions among repeated words differ across editions.
+- **Statistical significance** · Selected collation. Two distinctive endings in sequence. The spelling at 7 remains disputed.
+- **Previously known?** Extant reading. Printed p. 329 line 7 and the Ocean of Lights text already give both words.
+
+### [Does a run from al-qidam to al-mustaqdim give the value of the opening name?](bell/counts.md)
+
+- **Neither count fits the written series.** None of seven eligible spans has either target. The doubled name appears at 15 in the second list.
+- **Statistical significance** · Fixed counts. No span of 144 or 175.
+- **Previously known?** Explicit textual instruction. BB00005 ¶1162 could concern repetition in recitation.
+
+### [Does the Báb’s identification of a name through a verb predict a further three names?](bell/names.md)
+
+- **The extension occurs only in the prayer that suggested it.** A first-person verb and two terms for eternity do not supply an independent six-name sequence.
+- **Statistical significance** · No test of a preferred order available. All 720 permutations have zero external contexts at 160 letters.
+- **Previously known?** The opening is published. BB00328 ¶2 and the explanation in BB00005 ¶1162.
+
+### [Do the weekday prayers share a 38-word formula and an opening of 19 pairs?](bell/names.md)
+
+- **All seven days begin at the same word but lengths vary.** The name of each day is fifth. The common opening has 28 apparent pairs, one with a missing second vocative.
+- **Statistical significance** · Boundary check. Four of seven give 38 raw words. The declared splits do not regularize all seven.
+- **Previously known?** Weekly cycle catalogued. Afnán, printed p. 461, and Phelps. The Leiden copy remains unverified.
+
+### [Does reversing a time expression predict the seven following words in the first Tablet of the Hair?](bell/names.md)
+
+- **The time phrase itself differs.** One of seven words matches in position. Both reversal rules miss every position. No comparable pair in the ten other tablets.
+- **Statistical significance** · Fixed continuation. One of seven in the only candidate.
+- **Previously known?** Published sequence. BH07147 ¶¶2–3, printed collection p. 68.
+
+### [Is a fourth future declaration present in the manuscript of the verses for a child?](bell/names.md)
+
+- **The manuscript also has the short reading.** A prediction about the next two couplets failed first. The later alternation test found two consecutive past statements in INBA 29.
+- **Statistical significance** · Direct collation. Sixteen past and fifteen future statements in PI. No additional clause at the predicted place in the scan.
+- **Previously known?** Manuscript reading. BB00003 ¶¶5315–5316. Another independent copy would be needed to resolve the transmission.

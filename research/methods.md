@@ -1,6 +1,6 @@
 # Which methods have been tested?
 
-The register covers 301 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 313 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,13 +8,13 @@ The register covers 301 distinct questions or screening decisions in 14 method f
 | Recovering words and word order from abjad values | 4 | 13 | 4 | 0 | 0 | 12 |
 | Letter skips, paragraph endings and repeating keys | 4 | 15 | 0 | 0 | 0 | 11 |
 | Square grids imposed on prose | 0 | 2 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 12 | 1 | 9 | 5 | 0 | 14 |
+| Manuscript diagrams, marks and spacing | 15 | 1 | 10 | 5 | 0 | 15 |
 | Abjad totals, divisibility and periodicity | 1 | 7 | 1 | 2 | 0 | 9 |
-| Name forms, letter changes and order | 3 | 8 | 5 | 3 | 0 | 13 |
-| Calendar order and groups of nineteen | 1 | 3 | 2 | 0 | 0 | 1 |
-| Quotation, vocabulary and passage retrieval | 17 | 19 | 10 | 0 | 0 | 32 |
+| Name forms, letter changes and order | 4 | 9 | 5 | 3 | 0 | 14 |
+| Calendar order and groups of nineteen | 2 | 3 | 2 | 0 | 0 | 1 |
+| Quotation, vocabulary and passage retrieval | 18 | 19 | 10 | 0 | 0 | 32 |
 | Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 2 |
-| Author-stated numbers, names and units | 4 | 0 | 4 | 1 | 0 | 8 |
+| Author-stated numbers, names and units | 5 | 0 | 4 | 1 | 0 | 9 |
 | Abjad tables as model weights | 1 | 1 | 0 | 0 | 0 | 2 |
 | Transfer of original features into English | 1 | 3 | 0 | 0 | 1 | 1 |
 | Dots, roots, doubled letters and changes of alphabet | 0 | 3 | 1 | 0 | 4 | 1 |
@@ -238,6 +238,12 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Do the nineteen joined words of BB00632 correspond to nineteen physical sectors?](index-table/circle.md) No circular grid in the cited Harvard collection. BB00632 with conjunctions joined, Harvard digital album 31786009, in particular image 4. No identification of the individual text on that leaf is claimed.
 
+- **Exact prediction missed.** [Do seven rows of four responses or a common division govern both circular settings?](bell/README.md) The circular text ends in different places. BH00759, INBA 36 pp. 466–467 and Sifídvash p. 23. The forecast required an exact join at جمال الوجه and seven rows.
+
+- **Exact prediction missed.** [Can the four circular prayers in INBA 41 identify the prescribed two outer inscriptions?](bell/prayers.md) Each has just one line around the centre. INBA 41 pp. 284–285 and 354–355, with the BH11677 layout as a required condition.
+
+- **Exact prediction missed.** [Does BH08851 keep its circle and exact inner wording in another volume?](bell/prayers.md) The other prayer runs in ordinary lines. INBA 41 p. 354 against INBA 23 p. 52. One ring with a specified physical join and يا الهي were predicted.
+
 - **No reliable support.** [Can the address at the opening predict the sparrow at the end?](third-letter/README.md) Both short copies also contain the sparrow. All four have five instructions after a first farewell. Two of four predictions of presence or absence succeeded. Always keeping the bird gets all four. The exact second imperative in INBA 33 is less clear.
 
 - **Inconclusive.** [The fifth ring of the Báb’s circle](geometry/circle/README.md) Partial reading. Three alifs and four lāms fall in the expected places in the 19-letter invocation. Some dots are faint.
@@ -257,6 +263,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Inconclusive.** [Does the named seal independently establish the composer of BH09762?](attestations/README.md) Authorship remains open. The unreviewed published record gives no seal. A retrospective account attributes two Qazvín tablets in the son’s name to his father but gives no incipits for them.
 
 - **Inconclusive.** [Can a second copy settle the number of copies and the addressees in X.4 and X.5?](index-table/ends.md) Clear copying instructions with unresolved addresses. A new reader recovered the backward reference and conditional command. The number and both addresses remain uncertain.
+
+- **Inconclusive.** [Do four opening clauses occupy the corners in counterclockwise order?](bell/README.md) The two settings exchange the lower pair. The Sifídvash picture appears to fit the order of subjects. INBA 36 reads in rows and disagrees in the last two positions. Some individual words are uncertain.
 
 - **Could not test.** [Does the haykal for the Báb’s uncle specify a calculation and its target?](manuscript-screening.md) The Council could not establish the input, operation and target together. The screen concerns INBA 58, manuscript p. 155, a copied witness. The proposed calculation was never run.
 
@@ -295,6 +303,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Is BH08663 a single copied address through the closing prayer, despite a sharp change of typing?](parallel-tablets/README.md) One invocation and a collation note. INBA 27 pp. 80–81 give the sequence continuously, with the Qurʾān and the Bayán reading where the royal text speaks of books. The precise spelling after the word for sweetness remains open.
 
 - **Observed.** [Can the seven gaps of the electronic index be restored in two other witnesses?](index-table/readings.md) Three of six lexical predictions and the structural check agreed. Two lexical successes were known quotations. Only one of the remaining four matched.
+
+- **Observed.** [Do the two Arabic sources behind older Bell translations put the maidens before the nightingale?](bell/README.md) Both preserve the predicted order. Reading down columns of INBA 36 produces this order. Reading rows gives the modern order. Neither proves the origin of the edition.
 
 ## Abjad totals, divisibility and periodicity
 
@@ -350,6 +360,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Does a verse named by purpose recover a fixed six-word lead-in and its triplet?](last-gate/extracts.md) Zero of four complete predictions. Five names from the XI.13 comparison, outside BB00003 and BB00016, with a fixed ending before word 56.
 
+- **Exact prediction missed.** [Does reversing a time expression predict the seven following words in the first Tablet of the Hair?](bell/names.md) The time phrase itself differs. The second noun, direct repetition, full reversal, fixed outer positions with reversed interior and last word were all specified before reading the continuation.
+
 - **No reliable support.** [Do the Báb’s epithet initials and actual words transfer to the four Temple letters?](order/README.md) Two initials and one exact epithet matched. The four letters occur at positions 1, 3, 1 and 3 within the four Temple words. Only the first is an exact match to BB00504. Targeted comparison with a familiar work. Neither the four initial positions nor the full list of labels worked as predicted.
 
 - **No reliable support.** [Does the subject help predict exact Arabic glosses of letters?](semantics/README.md) 3 of 34 with a subject clue and 8 without. The Báb’s three household names were correct in order. One long prayer accounts for six comparison hits. Only one fresh Bahá’u’lláh reading qualified. Five selected readings with dependent words. Equal weight per reading gives 20.0% versus 18.0%. The top-three counts were 5/34 versus 14/34.
@@ -365,6 +377,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **No reliable support.** [Does a short opening predict spelled names of the sparrow’s five letters?](third-letter/README.md) One of two predictions correct. NLI and Princeton both use single-letter labels. Single letters everywhere give two of two. The two INBA copies supplied the proposed contrast.
 
 - **No reliable support.** [Does the explanation transfer to a new document with one of four forms?](two-counts/nine.md) No additional explicit explanation. Of fourteen candidate pair analyses with changed stems, three were exposed, ten had false numeral matches and one concerned a period. Descriptive concordance. The equal-value controls include a genuine year near unrelated words.
+
+- **No reliable support.** [Does the Báb’s identification of a name through a verb predict a further three names?](bell/names.md) The extension occurs only in the prayer that suggested it. A first-person verb and two terms for eternity do not supply an independent six-name sequence. No test of a preferred order available. All 720 permutations have zero external contexts at 160 letters.
 
 - **Inconclusive.** [Does the Báb explicitly say to replace yāʾ with alif?](ya-source/README.md) No verified instruction in the sources searched. A digital transcription of Qayyúmu’l-Asmáʾ chapter 48 reads yāʾ at a critical point. Two different manuscript images have bāʾ. The passage describes earlier knowledge of the Book.
 
@@ -408,11 +422,15 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [Does the 361-verse series locate openings in the long Book of Names?](last-gate/README.md) 119 names and 85 triplets match their addresses. Among 176 headings, 77 match both features. Thirteen names match one gate later, all in unit VI.
 
+- **Observed.** [Can another series predict the two distinct intervening names in list three?](bell/counts.md) Both predicted endings are present at positions 32 and 33. The repeated openings and the four differences in length are separate from their exact spelling. Two other positions among repeated words differ across editions.
+
 ## Calendar order and groups of nineteen
 
 **When to revisit.** Establish the passage count in the witness and an independent reason to align the units. Freeze the starting position and boundaries before measuring.
 
 - **Exact prediction missed.** [Is the projected expansion of nineteen prayers written out in five-word clauses?](last-gate/extracts.md) No written square found. Exact five-token spacing within records of the pinned BB and BH inventory, using the pairs of BB00003 paragraph 5361.
+
+- **Exact prediction missed.** [Do the weekday prayers share a 38-word formula and an opening of 19 pairs?](bell/names.md) All seven days begin at the same word but lengths vary. BB00328 ¶2 and ¶¶5, 8, 11, 14, 17, 20 and 23. Same vocative split for every day.
 
 - **No reliable support.** [Does the Báb’s calendar predict the order of divine names in the Long Healing Prayer?](sequence-echo/README.md) No excess in calendar order. Twelve of nineteen selected lexical families occur. Their first appearances agree with the calendar on 23 of 66 pairwise orderings in the Tasbíḥ va Tahlíl text. No excess under stanza shuffling. The shuffle mean was 32.29 and the one-sided p was .928. The calendar also showed no reliable advantage over a previously documented Dawn Prayer ordering.
 
@@ -463,6 +481,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Exact prediction missed.** [Is BH03626 the other quoted letter to ‘Alí or the promised book?](attestations/controls.md) Neither forecast supported. Or 15710 f. 249b in the inventory against AB00005 ¶95. A fulfilment had to explicitly mention the earlier promise and present dispatch.
 
 - **Exact prediction missed.** [Do the source verses predict additional wording in the longer gates?](copy-orders/roots.md) No hits at the available targets. Ten specified phrases at the matching BB00003 headings. Missing gates VII.15–16, IX.17, XIII.10–11 and XVI.11–12 were excluded from scoring.
+
+- **Exact prediction missed.** [Is a fourth future declaration present in the manuscript of the verses for a child?](bell/names.md) The manuscript also has the short reading. INBA 29 p. 596, between the clause about glory and the clause about sanctity. The test required a specific full future parallel there.
 
 - **No reliable support.** [Can Persian exposition identify the same-numbered neighboring Arabic Bayán gate?](bayan-gate-retrieval/README.md) 4 of 9 reserved gates retrieved from three candidates each. The exact-word rule retrieved 8 of 15 development gates. In the reserved ninth unity some matching chapter numbers concern different subjects. Exact local permutation p = .333. 72 of 216 relabelings retrieved at least four reserved gates. Masking exact four-word runs did not affect that outcome.
 
@@ -612,6 +632,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Does the personal pronoun rule select the actual verses in the prayer for Niʿma?](friday-counts/README.md) All three proposed omissions occur. BB00041 ¶¶25–42, read against the literal Qurʾānic sequence and the three alternative lists.
 
+- **Exact prediction missed.** [Does a run from al-qidam to al-mustaqdim give the value of the opening name?](bell/counts.md) Neither count fits the written series. Nearest start within 300 words in all BB and BH originals under the singular word filter. No ruling on devotional practice.
+
 - **Inconclusive.** [Four references to 202 in Persian passages](audit/audit.md) One of four fits. Only one cited passage says 202 years. The other three refer to 202 thousand years, a weight or a repetition count.
 
 - **Inconclusive.** [Does the direction to judge by seven fix a reading after multiplication?](fourteen/README.md) The operation and output remain ambiguous. A single subtraction, repeated removal of sevens and prior addition give different results. Historical examples assign remainders different functions.
@@ -637,6 +659,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Does Bahá’u’lláh explain the arithmetic of the nineteen temples?](constraints/commentary.md) The last name falls eleven short of the multiple, corresponding to the eleven lines. BH00132 describes the original values and relates the nineteen stages to nineteen years. It mentions discrepancies in names without identifying the column-seven difference of twenty.
 
 - **Observed.** [What accompanies the second occurrence of eleven years and all good?](one-and-he/README.md) Death at the beginning and resurrection at the end. The second passage is in III.11 in three scans. Two copies place words in the running text that are marginal in Princeton. The exact first preposition missed.
+
+- **Observed.** [Do the two and ten váḥids in the Báb’s verse section account for all five groups?](bell/counts.md) Five series of 38 in the printed text. Exact formula counts give 181 in PI. Five documented variants raise it to 186. The print and another online edition give 190, including one interlinear item in print.
 
 ## Abjad tables as model weights
 
