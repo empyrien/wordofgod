@@ -20,6 +20,8 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "word-steps/README.md": "Does a word’s numerical value predict where to read next? Test six rules on the Writings of Bahá’u’lláh and the Báb, then check the apparent success in shorter works.",
+    "word-steps/sources.md": "Compare the Báb’s numerical instructions with the fourteen disconnected letters, a traditional Arabic phrase and their abjad sum of 693.",
     "fragments/README.md": "A blinded test of reading words in order, with gaps. Compare 115 concealed continuations with the unaltered Arabic and Persian texts.",
     "imagery/README.md": "Test whether preceding images supply Arabic words and whether the theological subject improves their order across two held-out samples.",
     "imagery/selected.md": "Compare twelve masked image and order forecasts with the original passages attributed to the Báb and Bahá’u’lláh.",
@@ -49,6 +51,9 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+word-steps/README.md word-steps/sources.md word-steps/reproduce.md word-steps/protocol.md word-steps/replication.md
+word-steps/inputs.py word-steps/forecast.py word-steps/run.py word-steps/generator.py word-steps/check.py word-steps/detail.py word-steps/clues.py
+word-steps/choices.json word-steps/results.json word-steps/paths.csv word-steps/follow-up.json word-steps/detail.json word-steps/clues.json
 fragments/README.md fragments/protocol.md fragments/continuation.md fragments/reproduce.md
 fragments/sample.py fragments/learn.py fragments/plant.py fragments/test.py fragments/ambiguity.py
 fragments/local.py fragments/plant_local.py fragments/continue_test.py fragments/audit.py
@@ -143,6 +148,12 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "word-steps/choices.json": ("Frozen starting positions and rules for 148 original and 148 altered passages", "word-steps/protocol.md"),
+    "word-steps/results.json": ("Abjad-directed steps and recovery with secret starting words", "word-steps/README.md"),
+    "word-steps/paths.csv": ("Positions visited by 5,726 original and control readings", "word-steps/reproduce.md"),
+    "word-steps/follow-up.json": ("Shorter works, remapped jumps and scrambled prose", "word-steps/replication.md"),
+    "word-steps/detail.json": ("Language, high hamza and removal of repeated letters", "word-steps/reproduce.md"),
+    "word-steps/clues.json": ("Letter instructions and the four-word mnemonic for fourteen letters", "word-steps/sources.md"),
     "fragments/forecast.json": ("Four frozen position sequences for Arabic and Persian fragments", "fragments/protocol.md"),
     "fragments/results.json": ("Shared rules, planted fragment recovery and block shuffles", "fragments/README.md"),
     "fragments/ambiguity.json": ("Tied readings of the opening of BB00272", "fragments/README.md"),

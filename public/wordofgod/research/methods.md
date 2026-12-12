@@ -1,15 +1,15 @@
 # Which methods have been tested?
 
-The register covers 124 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 130 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Numerical word positions and shared openings | 1 | 5 | 1 | 0 | 0 | 1 |
+| Numerical word positions and shared openings | 1 | 9 | 1 | 0 | 0 | 2 |
 | Recovering words and word order from abjad values | 1 | 6 | 1 | 0 | 0 | 6 |
 | Letter skips, paragraph endings and repeating keys | 2 | 9 | 0 | 0 | 0 | 5 |
 | Square grids imposed on prose | 0 | 1 | 0 | 0 | 0 | 0 |
 | Manuscript diagrams, marks and spacing | 0 | 0 | 3 | 2 | 0 | 2 |
-| Abjad totals, divisibility and periodicity | 0 | 6 | 1 | 2 | 0 | 4 |
+| Abjad totals, divisibility and periodicity | 0 | 6 | 1 | 2 | 0 | 5 |
 | Name forms, letter changes and order | 2 | 4 | 2 | 3 | 0 | 8 |
 | Calendar order and groups of nineteen | 0 | 2 | 1 | 0 | 0 | 0 |
 | Quotation, vocabulary and passage retrieval | 2 | 3 | 1 | 0 | 0 | 10 |
@@ -46,9 +46,19 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Can positions learned in one opening predict the next 25 words farther into the same work?](fragments/README.md) No reliable advantage on 115 unaltered continuations. Each work had its own rule fixed on words 1 through 475. Validation began at word 571. 9,999 independent sets of shifts at record level. Arabic p = .2006 across 91 works. Persian p = .9453 across 24.
 
+- **No reliable support.** [Does the full abjad value supply the next distance?](word-steps/README.md) 17 of 700 BH and 16 of 205 BB openings reached 25 words. 412 BH and 133 BB paths yielded at least five words. Each step remained within the same record. Mean nonadjacent pair score against shuffled gaps. BH p = .4914 and BB p = .8929. Limited coverage for long readings.
+
+- **No reliable support.** [Do positive remainders by 4, 7, 19 or 106 retrieve connected language?](word-steps/README.md) No comparison passed the family threshold. The first word supplies the first distance. Zero means the full divisor. 28 comparisons including the other initial rules and strongest individual works. The smallest p among these four rules was .0099 against a threshold of .00179. Gap shuffling has a known bias.
+
+- **No reliable support.** [Does using the last digit of the current word identify the next one?](word-steps/README.md) Both apparent gains occurred even in text with scrambled word order. The rule beat shuffled gaps twice, but it did not beat alternatives that preserve one-word steps. Stricter remapping, 999 alternatives. BH shorter p = .305 and longer p = .827. Positive differences in 99 of 99 scrambled runs per sample.
+
+- **No reliable support.** [Does selecting the start and divisor predict a later stretch of the same work?](word-steps/README.md) No corrected advantage in 80 BH and 68 BB interiors. After choosing among 76 paths the program advanced beyond every candidate prefix before scoring the next 13 selections. Gap reshuffling with family correction. BH p = .0118 and BB p = .2240 with threshold .00179.
+
 - **Inconclusive.** [Does a shared opening address predict the first word that follows?](opening-pointers/README.md) One of five predicted words matched. The Báb’s most frequent next words supplied predictions for two addresses in Bahá’u’lláh’s Additional Tablets. The only match was a common particle.
 
 - **Observed.** [Can the procedure recover concealed continuations without matching known sentences?](fragments/README.md) 94 of 115 planted 25-word continuations recovered exactly. Among 30 controls without any five-word overlap in the training paragraphs, 20 were recovered exactly.
+
+- **Observed.** [Can we recover a secret starting position and abjad rule in altered copies?](word-steps/README.md) 65 of 148 entire planted fragments and 145 of 148 divisors recovered. The final 13 positions matched in 68 copies. Paths can converge after a different start.
 
 ## Recovering words and word order from abjad values
 
@@ -171,6 +181,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Are the differences in the nineteen temples isolated to numerals?](fourteen/table.md) The seventh column has a sustained difference of twenty. From row 7 to 19 the number fits 60 times the row plus 20 in twelve cases. The word fits in twelve. Both fit in eleven.
 
 - **Observed.** [Can forms of address resolve a name written in shortened decimal values?](constraints/letters.md) Five spellings for 1454 reduce to Mahdí alone. The full spelling of the letter values, 104540, leaves one answer among 68,988 word types. A word following the exact preceding term was unavailable.
+
+- **Observed.** [How well does 693 identify the Báb’s four-word mnemonic?](word-steps/sources.md) 138 matching totals narrowed to nine BB occurrences without repeated letters. Eight show the familiar phrase and one interchanges two letters. The corresponding BH screen has 338 totals and no repeat-free match.
 
 ## Name forms, letter changes and order
 

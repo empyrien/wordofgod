@@ -775,3 +775,41 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **94 of 115 planted 25-word continuations recovered exactly.** Among 30 controls without any five-word overlap in the training paragraphs, 20 were recovered exactly.
 - **Statistical significance** · Blinded positive control with separate keys. Overlap subset checked later. 81 of 91 Arabic and 13 of 24 Persian copies. Both planted shift comparisons gave p = .0001.
 - **Previously known?** Artificial control constructed for this study. The allowed pattern family was supplied in advance. This measures recovery on deliberately altered copies. [Method](fragments/continuation.md)
+
+## Using the current word to choose the next word
+
+### [Does the full abjad value supply the next distance?](word-steps/README.md)
+
+- **17 of 700 BH and 16 of 205 BB openings reached 25 words.** 412 BH and 133 BB paths yielded at least five words. Each step remained within the same record.
+- **Statistical significance** · Mean nonadjacent pair score against shuffled gaps. BH p = .4914 and BB p = .8929. Limited coverage for long readings.
+- **Previously known?** Proposed in this project. The literal step uses the written sum without reduction or wrapping. [Source and method](word-steps/protocol.md)
+
+### [Do positive remainders by 4, 7, 19 or 106 retrieve connected language?](word-steps/README.md)
+
+- **No comparison passed the family threshold.** The first word supplies the first distance. Zero means the full divisor.
+- **Statistical significance** · 28 comparisons including the other initial rules and strongest individual works. The smallest p among these four rules was .0099 against a threshold of .00179. Gap shuffling has a known bias.
+- **Previously known?** Inspired by numerical operations in the Báb’s texts. Interpreting the resulting number as a distance in words is experimental. [Source and method](word-steps/protocol.md)
+
+### [Does using the last digit of the current word identify the next one?](word-steps/README.md)
+
+- **Both apparent gains occurred even in text with scrambled word order.** The rule beat shuffled gaps twice, but it did not beat alternatives that preserve one-word steps.
+- **Statistical significance** · Stricter remapping, 999 alternatives. BH shorter p = .305 and longer p = .827. Positive differences in 99 of 99 scrambled runs per sample.
+- **Previously known?** The Báb’s sermon mentions units and tens. The rule and zero convention are experimental. Check marginal word frequencies before reusing this comparison. [Source and method](word-steps/replication.md)
+
+### [Does selecting the start and divisor predict a later stretch of the same work?](word-steps/README.md)
+
+- **No corrected advantage in 80 BH and 68 BB interiors.** After choosing among 76 paths the program advanced beyond every candidate prefix before scoring the next 13 selections.
+- **Statistical significance** · Gap reshuffling with family correction. BH p = .0118 and BB p = .2240 with threshold .00179.
+- **Previously known?** Follow-up to the repeating-position study. The choice used values reduced by four, seven, ten or nineteen. [Source and method](word-steps/protocol.md)
+
+### [Can we recover a secret starting position and abjad rule in altered copies?](word-steps/README.md)
+
+- **65 of 148 entire planted fragments and 145 of 148 divisors recovered.** The final 13 positions matched in 68 copies. Paths can converge after a different start.
+- **Statistical significance** · Blinded calibration on altered copies. 139 Arabic and nine Persian controls. One complete Persian recovery.
+- **Previously known?** Positive control created for this test. A calibration within a known rule family. The program was not given any target sentence. [Source and method](word-steps/protocol.md)
+
+### [How well does 693 identify the Báb’s four-word mnemonic?](word-steps/sources.md)
+
+- **138 matching totals narrowed to nine BB occurrences without repeated letters.** Eight show the familiar phrase and one interchanges two letters. The corresponding BH screen has 338 totals and no repeat-free match.
+- **Statistical significance** · Descriptive search with known word and letter counts. 269 sets of fourteen distinct Eastern abjad letters total 693.
+- **Previously known?** Traditional mnemonic, explicit parallels in the Báb’s Writings. Corpus counts are retrospective. The name with the same value has a different letter set. [Source and method](word-steps/sources.md)

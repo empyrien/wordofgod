@@ -1,5 +1,7 @@
 # Can scattered words be read as part of a longer sentence?
 
+The [follow-up on variable distances](../word-steps/README.md) lets the numerical value of each selected word determine the next step.
+
 **The program recovered 94 of 115 deliberately hidden 25-word continuations. In the unaltered Writings, we found no reliable evidence for either of the two reading rules we tested.** The most useful distinction was between finding words that sound right once and predicting where the next words will be.
 
 [First protocol](protocol.md) · [Continuation protocol](continuation.md) · [Reproduce both tests](reproduce.md) · [Results for individual rules](continuations.json)

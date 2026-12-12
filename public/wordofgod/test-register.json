@@ -1667,5 +1667,94 @@
         "prior_link_text": "Method"
       }
     ]
+  },
+  {
+    "title": "Using the current word to choose the next word",
+    "rows": [
+      {
+        "test": "Does the full abjad value supply the next distance?",
+        "method": "word-pointers",
+        "assessment": "no-support",
+        "evidence": "research/word-steps/README/",
+        "outcome": "17 of 700 BH and 16 of 205 BB openings reached 25 words",
+        "observation": "412 BH and 133 BB paths yielded at least five words. Each step remained within the same record.",
+        "significance": "Mean nonadjacent pair score against shuffled gaps",
+        "statistic": "BH p = .4914 and BB p = .8929. Limited coverage for long readings.",
+        "prior": "Proposed in this project",
+        "attribution": "The literal step uses the written sum without reduction or wrapping.",
+        "prior_source": "research/word-steps/protocol/",
+        "prior_link_text": "Source and method"
+      },
+      {
+        "test": "Do positive remainders by 4, 7, 19 or 106 retrieve connected language?",
+        "method": "word-pointers",
+        "assessment": "no-support",
+        "evidence": "research/word-steps/README/",
+        "outcome": "No comparison passed the family threshold",
+        "observation": "The first word supplies the first distance. Zero means the full divisor.",
+        "significance": "28 comparisons including the other initial rules and strongest individual works",
+        "statistic": "The smallest p among these four rules was .0099 against a threshold of .00179. Gap shuffling has a known bias.",
+        "prior": "Inspired by numerical operations in the Báb’s texts",
+        "attribution": "Interpreting the resulting number as a distance in words is experimental.",
+        "prior_source": "research/word-steps/protocol/",
+        "prior_link_text": "Source and method"
+      },
+      {
+        "test": "Does using the last digit of the current word identify the next one?",
+        "method": "word-pointers",
+        "assessment": "no-support",
+        "evidence": "research/word-steps/README/",
+        "outcome": "Both apparent gains occurred even in text with scrambled word order",
+        "observation": "The rule beat shuffled gaps twice, but it did not beat alternatives that preserve one-word steps.",
+        "significance": "Stricter remapping, 999 alternatives",
+        "statistic": "BH shorter p = .305 and longer p = .827. Positive differences in 99 of 99 scrambled runs per sample.",
+        "prior": "The Báb’s sermon mentions units and tens",
+        "attribution": "The rule and zero convention are experimental. Check marginal word frequencies before reusing this comparison.",
+        "prior_source": "research/word-steps/replication/",
+        "prior_link_text": "Source and method"
+      },
+      {
+        "test": "Does selecting the start and divisor predict a later stretch of the same work?",
+        "method": "word-pointers",
+        "assessment": "no-support",
+        "evidence": "research/word-steps/README/",
+        "outcome": "No corrected advantage in 80 BH and 68 BB interiors",
+        "observation": "After choosing among 76 paths the program advanced beyond every candidate prefix before scoring the next 13 selections.",
+        "significance": "Gap reshuffling with family correction",
+        "statistic": "BH p = .0118 and BB p = .2240 with threshold .00179.",
+        "prior": "Follow-up to the repeating-position study",
+        "attribution": "The choice used values reduced by four, seven, ten or nineteen.",
+        "prior_source": "research/word-steps/protocol/",
+        "prior_link_text": "Source and method"
+      },
+      {
+        "test": "Can we recover a secret starting position and abjad rule in altered copies?",
+        "method": "word-pointers",
+        "assessment": "observed",
+        "evidence": "research/word-steps/README/",
+        "outcome": "65 of 148 entire planted fragments and 145 of 148 divisors recovered",
+        "observation": "The final 13 positions matched in 68 copies. Paths can converge after a different start.",
+        "significance": "Blinded calibration on altered copies",
+        "statistic": "139 Arabic and nine Persian controls. One complete Persian recovery.",
+        "prior": "Positive control created for this test",
+        "attribution": "A calibration within a known rule family. The program was not given any target sentence.",
+        "prior_source": "research/word-steps/protocol/",
+        "prior_link_text": "Source and method"
+      },
+      {
+        "test": "How well does 693 identify the Báb’s four-word mnemonic?",
+        "method": "letter-sums",
+        "assessment": "observed",
+        "evidence": "research/word-steps/sources/",
+        "outcome": "138 matching totals narrowed to nine BB occurrences without repeated letters",
+        "observation": "Eight show the familiar phrase and one interchanges two letters. The corresponding BH screen has 338 totals and no repeat-free match.",
+        "significance": "Descriptive search with known word and letter counts",
+        "statistic": "269 sets of fourteen distinct Eastern abjad letters total 693.",
+        "prior": "Traditional mnemonic, explicit parallels in the Báb’s Writings",
+        "attribution": "Corpus counts are retrospective. The name with the same value has a different letter set.",
+        "prior_source": "research/word-steps/sources/",
+        "prior_link_text": "Source and method"
+      }
+    ]
   }
 ]

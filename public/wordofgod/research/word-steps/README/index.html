@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/word-steps/README/">
+<meta name="description" content="Does a word’s numerical value predict where to read next? Test six rules on the Writings of Bahá’u’lláh and the Báb, then check the apparent success in shorter works.">
+<title>Can a word’s abjad value point to the next word? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Can a word’s abjad value point to the next word?</h1>
+<p><strong>Using the last digit of each word’s value produced a statistically significant result twice. The same advantage survived destroying the word order.</strong> The comparison rewarded a feature of the scoring procedure. We have no reliable evidence from these tests that the extracted words carry a second text.</p>
+<p><a href="../sources/">The Báb’s instructions and a worked example</a> · <a href="../paths.csv">All paths, CSV</a> · <a href="../protocol/">First protocol</a> · <a href="../replication/">Follow-up</a> · <a href="../reproduce/">Reproduction</a></p>
+<h2>Follow five steps in the Kitáb-i-Aqdas</h2>
+<p>Begin with the first word in the <a href="https://portlandiator.github.io/PI_browser/?id=BH00001&amp;paragraph=1&amp;lang=original">inventory transcription of the Kitáb-i-Aqdas</a>, including its invocation. Add the written letter values. For this illustration keep the last decimal digit, counting zero as ten. Move forward that many word positions and repeat. Each choice depends on the word just reached. The program cannot look ahead, insert words or rearrange them. The <a href="https://www.bahai.org/fa/library/authoritative-texts/bahaullah/kitab-i-aqdas/6">Bahá’í Reference Library</a> also gives this opening.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th align="right">Word number</th>
+<th>Normalized word</th>
+<th align="right">Abjad</th>
+<th align="right">Advance</th>
+<th align="right">Next word number</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">1</td>
+<td>بسمه</td>
+<td align="right">107</td>
+<td align="right">7</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td>يكون</td>
+<td align="right">86</td>
+<td align="right">6</td>
+<td align="right">14</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td>علي</td>
+<td align="right">110</td>
+<td align="right">10</td>
+<td align="right">24</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td>مقام</td>
+<td align="right">181</td>
+<td align="right">1</td>
+<td align="right">25</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td>نفسه</td>
+<td align="right">195</td>
+<td align="right">5</td>
+<td align="right">30</td>
+</tr>
+</tbody></table></div>
+<p>The first value comes from 2 + 60 + 40 + 5. With the <strong>full value</strong> the first jump would land at word 108. That was a separate test. This example follows the first eligible inventory identifier in the <a href="https://github.com/empyrien/wordofgod/commit/823bacdd5f31a00c740e91276e618a1fd552081f">registered selection</a>. The table shows how we selected words. It offers no proposed translation of the result.</p>
+<h2>Why the apparent success disappeared</h2>
+<p>For each reading, we compared its word pairs with those obtained by shuffling its jumps. The comparison preserves the first and last word, every jump length and the order of the underlying text. We left out immediate neighbors because their language was already visible in the original.</p>
+<p>The problem is <strong>which words we left out</strong>. For example, هو and يا each have value 11. Under the decimal rule they always point to the very next word. We therefore never score a pair starting with either of those words on a genuine path. A shuffled path can land on either word and make a longer jump from it. The language model puts a particularly large penalty on unfamiliar pairings after common words. Those penalties fall unevenly on the two sides.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Bahá’u’lláh sample</th>
+<th align="right">Scored readings</th>
+<th align="right">Original comparison</th>
+<th align="right">Stricter comparison</th>
+<th align="right">Trials with an advantage after scrambling the text</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Longer works</td>
+<td align="right">693</td>
+<td align="right">p = .0001</td>
+<td align="right">p = .827</td>
+<td align="right">99 of 99</td>
+</tr>
+<tr>
+<td>Shorter works</td>
+<td align="right">838</td>
+<td align="right">p = .0001</td>
+<td align="right">p = .305</td>
+<td align="right">99 of 99</td>
+</tr>
+</tbody></table></div>
+<p>The first result survived correction for 28 comparisons. We <a href="https://github.com/empyrien/wordofgod/commit/5fa275db734e1f6ac0120d755e640c6d013bdd78">registered the shorter sample and a revised comparison</a> before calculating the second set of outcomes. The revised test keeps every one-step assignment fixed and tries 999 alternative ways of assigning the remaining distances. Each alternative must recalculate its next position from the word it actually reaches. This requires all possible words to have values, leaving 512 longer and 715 shorter records.</p>
+<p>In the longer group, the average advantage of <strong>0.0967</strong> score units breaks down into <strong>+0.1122</strong> from the model’s treatment of word frequencies and <strong>−0.0155</strong> from the extra score for word pairs actually seen together. In the shorter group, the corresponding figures are <strong>+0.1439</strong>, <strong>+0.1519</strong> and <strong>−0.0081</strong>. The Persian subset had a positive contribution from previously seen pairs. It also failed to favor the proposed rule when we tried the stricter control separately by language. <a href="../follow-up.json">Numerical breakdown</a> · <a href="../detail.json">Language and spelling checks</a></p>
+<p>The final column asks what happens after independently scrambling the first 241 words of every fully valued text. We recomputed both the path and the comparison. The mean advantage was still +0.1197 in the longer sample and +0.1254 in the shorter. These are repeated runs on the same records. The advantage can arise in the absence of any coherent source order.</p>
+<h2>All the original tests</h2>
+<p>We tried six fixed rules on 700 records attributed to Bahá’u’lláh and 205 attributed to the Báb. The languages were estimated from the openings. At least five selections were required for scoring and we stopped at 25. The columns give one-sided reference fractions for the mean score and for the single strongest reading among the works searched.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th align="right">Bahá’u’lláh scored</th>
+<th align="right">Mean p</th>
+<th align="right">Best p</th>
+<th align="right">Báb scored</th>
+<th align="right">Mean p</th>
+<th align="right">Best p</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Full numerical value</td>
+<td align="right">412</td>
+<td align="right">.4914</td>
+<td align="right">.0686</td>
+<td align="right">133</td>
+<td align="right">.8929</td>
+<td align="right">.6751</td>
+</tr>
+<tr>
+<td>Remainder by 4</td>
+<td align="right">688</td>
+<td align="right">.9996</td>
+<td align="right">.8955</td>
+<td align="right">205</td>
+<td align="right">.8031</td>
+<td align="right">.6212</td>
+</tr>
+<tr>
+<td>Remainder by 7</td>
+<td align="right">693</td>
+<td align="right">.0099</td>
+<td align="right">.8453</td>
+<td align="right">205</td>
+<td align="right">.3342</td>
+<td align="right">.4723</td>
+</tr>
+<tr>
+<td>Remainder by 10</td>
+<td align="right">693</td>
+<td align="right">.0001</td>
+<td align="right">.8903</td>
+<td align="right">205</td>
+<td align="right">.0249</td>
+<td align="right">.0272</td>
+</tr>
+<tr>
+<td>Remainder by 19</td>
+<td align="right">689</td>
+<td align="right">.9011</td>
+<td align="right">.1054</td>
+<td align="right">205</td>
+<td align="right">.9797</td>
+<td align="right">.0516</td>
+</tr>
+<tr>
+<td>Remainder by 106</td>
+<td align="right">695</td>
+<td align="right">.9378</td>
+<td align="right">.2141</td>
+<td align="right">205</td>
+<td align="right">.6374</td>
+<td align="right">.0395</td>
+</tr>
+<tr>
+<td>Choose a rule and start, then continue farther in</td>
+<td align="right">80</td>
+<td align="right">.0118</td>
+<td align="right">.7912</td>
+<td align="right">68</td>
+<td align="right">.2240</td>
+<td align="right">.2535</td>
+</tr>
+</tbody></table></div>
+<p>The threshold was .05 divided by 28, about .00179. The initial comparison is sensitive to word frequencies, so these values have limited interpretive weight. In particular, the full-value reading often ran out of text. Only <strong>17 of 700</strong> Bahá’u’lláh records and <strong>16 of 205</strong> Báb records permitted all 25 selections. The absence of a positive result leaves considerable uncertainty about this literal rule on long works.</p>
+<p>For the last row we allowed a different rule and starting point in each work. The program ranked 76 choices on twelve words, then followed its choice beyond the farthest point any candidate could have used for selection. Only the following 13 selections were scored. This check also produced no reliable advantage. <a href="../results.json">All statistics</a></p>
+<h2>Could the program recover a real concealed passage?</h2>
+<p>A separate agent inserted a continuous 25-word fragment from another work into each of 148 copies. It secretly chose the starting word and one of four rules for every copy. We recorded our guesses before seeing the keys. The program was told the permitted family. It received no candidate sentences.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>What had to be recovered</th>
+<th align="right">Exact matches</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Divisor</td>
+<td align="right">145 of 148</td>
+</tr>
+<tr>
+<td>Divisor and starting position</td>
+<td align="right">65 of 148</td>
+</tr>
+<tr>
+<td>Entire 25-word sequence</td>
+<td align="right">65 of 148</td>
+</tr>
+<tr>
+<td>Final 13 words at their correct positions</td>
+<td align="right">68 of 148</td>
+</tr>
+</tbody></table></div>
+<p>Different paths can converge on the same word and then stay together. The strongest practical limitation was recovering where the fragment began. These are deliberately altered copies. Only nine were Persian-classified, and just one of those nine yielded the entire fragment. <a href="../choices.json">Frozen choices</a> · <a href="../generator.py">How the controls were made</a></p>
+<h2>What would change the conclusion?</h2>
+<p>An instruction fixing a starting word and a direction of counting would narrow the search considerably. The clearest <a href="../sources/">examples from the Báb</a> instead give specific sets of letters to count and sometimes an expected name or a meaningful phrase. A test based on such an example should predict <strong>which letters or words are permitted</strong> as well as their total. The present experiment found no procedure that produces additional guidance.</p>
+<p><a href="../../fragments/README/">Earlier reading-order test</a> · <a href="../../methods/">Method register</a></p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

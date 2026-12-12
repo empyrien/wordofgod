@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+[Does each word point to the next?](word-steps/README.md) · [The Báb’s instructions and the fourteen-letter mnemonic](word-steps/sources.md) · [All reading positions](word-steps/paths.csv)
+
 [Can scattered words be read as part of a longer sentence?](fragments/README.md) · [Positions fixed in advance](fragments/local-forecast.json) · [Reproduce both tests](fragments/reproduce.md)
 
 [Can an image supply the words and theology put them in order?](imagery/README.md) · [Selected readings](imagery/selected.md) · [All predictions and answers](imagery/comparisons.csv)

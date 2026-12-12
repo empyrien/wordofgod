@@ -1,5 +1,7 @@
 # Research results on the Báb’s and Bahá’u’lláh’s Writings
 
+[Making each selected word determine the next position](word-steps/README.md) produced a significant advantage for decimal units in two samples. The same advantage survived scrambling the words and failed a stricter comparison. The [Báb’s worked examples](word-steps/sources.md) show how different a number and a set of permitted letters can be as clues.
+
 [Reading scattered words in their printed order](fragments/README.md) recovered 94 of 115 deliberately concealed 25-word continuations in altered copies. Neither a shared pattern nor a separate pattern for each work showed a reliable advantage on the unaltered Arabic and Persian records.
 
 [Two masked tests of imagery and order](imagery/README.md) found no reliable improvement from the proposed clues. Given three words in a scrambled set, ordinary pair counts recovered 66 of 131 sequences absent as complete sets in the training triples. The thematic rule recovered 63.
