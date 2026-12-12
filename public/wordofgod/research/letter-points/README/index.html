@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/letter-points/README/">
+<meta name="description" content="Can the number in a table select the right dots of a word? Check 209 names and the two suggested repairs.">
+<title>Can the numbers put the points back on a word? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Can the numbers put the points back on a word?</h1>
+<p>On the <a href="../../fourteen/table/">table of nineteen figures</a>, the number by a name often selects a single spelling if the only freedom is how to point the letters. The method has a sharp limitation. <strong>Neither of the two single corrections it proposed survived a comparison with the other transcription.</strong> The <a href="../witnesses/">Princeton grid</a> also shows that in at least one case the difference reaches beyond the dots.</p>
+<h2>What was tested</h2>
+<p>The <a href="../plan/">plan</a> preceded the complete run. The anomalous سنفر had already failed a preliminary calculation. We used the same 19 rows of <a href="https://oceanoflights.org/bab-japa-11-16-fa/">Ocean of Lights</a> as the earlier <a href="../../abjad-weights/name-protocol/">name study</a>. At each position we kept the basic shape under fixed rules for allowable letter substitutions and tried every combination of points. We allowed neither dictionary lookups nor changes of word boundary. These idealized classes do not represent every hand.</p>
+<p><a href="../pointings.json">The 209 positions</a> admitted 6,022 strings counting each cell separately, with at most 300 per cell. A single solution could be the published word or a different word. Here “same” and “other” refer to the starting transcription. They say nothing about the author’s spelling.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Test</th>
+<th align="right">Same, unique</th>
+<th align="right">Other, unique</th>
+<th align="right">Tie</th>
+<th align="right">No solution</th>
+<th align="right">Ineligible</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Number already agrees with the word</td>
+<td align="right">135</td>
+<td align="right">0</td>
+<td align="right">30</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>Of those, at least two possible pointings</td>
+<td align="right">132</td>
+<td align="right">0</td>
+<td align="right">30</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>Number disagrees with the word</td>
+<td align="right">0</td>
+<td align="right">2</td>
+<td align="right">2</td>
+<td align="right">37</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td>All cells, original number</td>
+<td align="right">135</td>
+<td align="right">2</td>
+<td align="right">32</td>
+<td align="right">37</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td>All cells, reconstructed base times row</td>
+<td align="right">99</td>
+<td align="right">2</td>
+<td align="right">21</td>
+<td align="right">84</td>
+<td align="right">3</td>
+</tr>
+</tbody></table></div>
+<p>For <strong>132 of 162</strong> genuinely ambiguous but arithmetically consistent cells, the number alone picked the published spelling. In that sample a correct solution is guaranteed by selection. Uniqueness is the measurable result. In the 44 problem cells even the existence of a solution is in doubt.</p>
+<p>Moving the numbers around each row by one through ten positions gave <strong>4, 4, 0, 3, 3, 2, 2, 2, 1, 9</strong> unique alternatives and zero exact recoveries at every offset. On just the 44 problem cells the counts were <strong>0, 1, 0, 0, 1, 0, 0, 1, 0, 2</strong>. A couple of possible repairs in this group is entirely compatible with a misplaced number. The rotations share the same data. No significance estimate.</p>
+<h2>Comparison with the inventory</h2>
+<p>The <a href="../inventory.json">comparison</a> uses <a href="https://portlandiator.github.io/PI_browser/?id=BB00005&amp;paragraph=1509&amp;lang=original">BB00005 ¶¶1509–1527</a> after saving the proposals. Six missing positions at ¶1518 leave 203 aligned. Of these 202 have identical normalized names. At 16.11 the inventory adds a tāʾ to مغفر. The two proposed replacements <strong>عقد</strong> for عفد and <strong>فرثش</strong> for فرنس agree with neither inventory spelling. Four other proposed strings in two ties are recorded in the <a href="../witness-plan/">witness plan</a>. Shared sources can explain such close agreement.</p>
+<p>The more informative check is <a href="../witnesses/">the handwritten grid</a>. It confirms a predicted <strong>920</strong> where the printed table reads 930 and lets us test the long series with an offset. It does not establish a way to read a previously unknown sentence.</p>
+<h2>Reproduce</h2>
+<p>Save the linked Ocean of Lights page as japa.html. Use the <a href="../../partial-inventory/README/">pinned inventory</a> and Python 3.9 or later with NumPy. The <a href="../pointing.py">enumerator</a> reuses the earlier page checks, normalization and number assignment. The <a href="../inventory_check.py">alignment</a> compares stored proposals to the second transcription. Both check the saved results by default.</p>
+<pre><code class="language-sh">python3 research/letter-points/pointing.py japa.html
+python3 research/letter-points/inventory_check.py japa.html ../PI_browser/data/collection
+</code></pre>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

@@ -2933,5 +2933,144 @@
         "scope": "BB00005 paragraph 1467 compared with pp. 419–420 of the Bayanic scan."
       }
     ]
+  },
+  {
+    "title": "Numerical readings, letter points and an explicit comparison of two names",
+    "rows": [
+      {
+        "method": "word-values",
+        "assessment": "observed",
+        "evidence": "research/letter-points/README/",
+        "test": "Can a known sum restore the points of an intact name?",
+        "outcome": "132 of 162 ambiguous shapes had a unique reading",
+        "observation": "The agreeing names contain the right solution by selection. Three more names needed no choice.",
+        "significance": "A constrained benchmark",
+        "statistic": "Each of ten nonzero row rotations returned zero exact readings.",
+        "prior": "Eastern abjad and the printed table are known",
+        "attribution": "The enumerator tests uniqueness under fixed groups of letters."
+      },
+      {
+        "method": "word-values",
+        "assessment": "fixed-miss",
+        "evidence": "research/letter-points/README/",
+        "test": "Do unique repairs in the inconsistent cells match the other transcription?",
+        "outcome": "Neither of two proposals agrees",
+        "observation": "37 cells have no solution, two give ties and three are ineligible. One proposed reading is also inconsistent with Princeton 2.",
+        "significance": "No independent restoration",
+        "statistic": "An incorrect single answer also occurs in the rotations.",
+        "prior": "The two transcriptions may share an exemplar",
+        "attribution": "The physical copies leave the points at 3.2 ambiguous.",
+        "scope": "44 discrepancies in the eleven-column table, with proposals at 3.2 and 15.8 scored against BB00005."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "observed",
+        "evidence": "research/letter-points/witnesses/",
+        "test": "Does the shift of twenty persist in the Princeton grid?",
+        "outcome": "Nine clear matches and four tentative ones",
+        "observation": "At 15.7 the predicted 920 accompanies the name. The printed numeral is 930.",
+        "significance": "One additional grid",
+        "statistic": "The exact onset remains uncertain. The minus-four control has two possible misses.",
+        "prior": "The series was identified in the printed table",
+        "attribution": "Repeated addition could propagate an initial change."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "not-testable",
+        "evidence": "research/letter-points/witnesses/",
+        "test": "Do the names continue around a separate figure in the predicted order?",
+        "outcome": "No matching image identified",
+        "observation": "Two incomplete grids give no access to a full column. The nearby stars are catalogued separately.",
+        "significance": "No word sequence scored",
+        "statistic": "The two column forecasts remain open.",
+        "prior": "The appendix describes photographs",
+        "attribution": "The rectangle does not establish a reading order through a pentagram."
+      },
+      {
+        "method": "letter-sums",
+        "assessment": "observed",
+        "evidence": "research/two-counts/README/",
+        "test": "Can two ways of totaling nineteen recover the last letter of the Point?",
+        "outcome": "The forecast tāʾ appears in Princeton 2",
+        "observation": "The letters also agree with the published Cambridge transcription. The inventory ends in rāʾ.",
+        "significance": "Two of 28 endings satisfy both sums",
+        "statistic": "The final mīm also works. The spelling of the word favors tāʾ.",
+        "prior": "An existing reading",
+        "attribution": "The counts differ by multiples of nine because of decimal carries."
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "inconclusive",
+        "evidence": "research/two-counts/README/",
+        "test": "Do two reduced counts predict the other written totals?",
+        "outcome": "304 succeeds and 454 misses",
+        "observation": "The two commentary passages instead give 304 and 328. The explicit three differences in BH00060 require full values.",
+        "significance": "One of two masked full totals",
+        "statistic": "The digit sum 13 does not distinguish 454 from 328.",
+        "prior": "MacEoin discussed the seven",
+        "attribution": "Some excerpts were previously known. The expanded spelling in BB00247 also failed."
+      },
+      {
+        "method": "text-links",
+        "assessment": "inconclusive",
+        "evidence": "research/two-counts/nine/",
+        "test": "Are the four words paired with the seven letters explicitly the basmala?",
+        "outcome": "No exclusive identification",
+        "observation": "The formula has the right order. Four words of creation occur with seven letters in the same commentary.",
+        "significance": "27 word or ordinal flags and 239 letter flags",
+        "statistic": "The devotional formulas offer a further meaning of four words.",
+        "prior": "MacEoin left the four words open",
+        "attribution": "Different sets fit the stated number."
+      },
+      {
+        "method": "name-forms",
+        "assessment": "observed",
+        "evidence": "research/two-counts/nine/",
+        "test": "Does the Báb ever name the nine between two cognate forms?",
+        "outcome": "The inventory explicitly compares العالم and العليم",
+        "observation": "BB00003 paragraph 5376 names nine in the same context as 28 letters and the One.",
+        "significance": "A documentary lead",
+        "statistic": "The first screen reached the paragraph through a different pair. A page witness remains necessary.",
+        "prior": "The forms and the nine in another pair were known",
+        "attribution": "This identifies one explicit comparison in the transcription."
+      },
+      {
+        "method": "name-forms",
+        "assessment": "no-support",
+        "evidence": "research/two-counts/nine/",
+        "test": "Does the explanation transfer to a new document with one of four forms?",
+        "outcome": "No additional explicit explanation",
+        "observation": "Of fourteen candidate pair analyses with changed stems, three were exposed, ten had false numeral matches and one concerned a period.",
+        "significance": "Descriptive concordance",
+        "statistic": "The equal-value controls include a genuine year near unrelated words.",
+        "prior": "The prayer changes a letter in a different position",
+        "attribution": "No explicit instruction to substitute letters emerged."
+      },
+      {
+        "method": "text-links",
+        "assessment": "fixed-miss",
+        "evidence": "research/two-counts/readings/",
+        "test": "Can the exact six-word promise locate its source in the Báb’s texts?",
+        "outcome": "No exact BB match",
+        "observation": "The shorter ending has eighteen BB and twelve BH occurrences. All four new BH quotation flags refer to nine.",
+        "significance": "Repeated quotations",
+        "statistic": "The known Arabic Bayán parallel has an article in this transcription.",
+        "prior": "The promise and its source were documented",
+        "attribution": "The count is sensitive to articles and pronoun placement.",
+        "scope": "The wording quoted at BH00132 paragraph 20 searched in the pinned 651 BB records."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "inconclusive",
+        "evidence": "research/two-counts/readings/",
+        "test": "Which witnesses use the definite article in Arabic Bayán VI.15?",
+        "outcome": "One of two article forecasts succeeds",
+        "observation": "Both INBA copies have the article. The later Bayanic check agrees with the shorter quoted form.",
+        "significance": "Independent reading of the key word",
+        "statistic": "Some preceding letters remain uncertain. The history of the copies is unresolved.",
+        "prior": "The passage is already published",
+        "attribution": "A difference in wording cannot identify a specific exemplar."
+      }
+    ]
   }
 ]

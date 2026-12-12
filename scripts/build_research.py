@@ -20,6 +20,11 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "letter-points/README.md": "Can the number in a table select the right dots of a word? Check 209 names and the two suggested repairs.",
+    "letter-points/witnesses.md": "Read the Princeton grid beside the printed Book of Five Modes and compare two numerical series.",
+    "two-counts/README.md": "Two ways of adding digits constrain the last letter of the Point in the answer to Shaykh Náṣiru’d-Dín.",
+    "two-counts/nine.md": "An explicit comparison of two names in the Book of Names and a test of four written forms.",
+    "two-counts/readings.md": "The ninth year in the Arabic Bayán and in twelve later quotations, with three images of the disputed article.",
     "third-letter/README.md": "Follow the opening, marginal note and five closing instructions through four copies of the Seven Valleys.",
     "third-letter/sources.md": "Identify the parallel in two orders of the Fifteen Letters and test 170 additional verse forecasts.",
     "word-chains/README.md": "Check a succession of verbs in a lament, a count in the Book of Five Modes and two exact word tests.",
@@ -83,6 +88,15 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+letter-points/README.md letter-points/inventory.json letter-points/inventory_check.py
+letter-points/plan.md letter-points/pointing.py letter-points/pointings.json
+letter-points/witness-plan.md letter-points/witnesses.md two-counts/README.md
+two-counts/article.json two-counts/article.md two-counts/digits.py
+two-counts/expressions.json two-counts/expressions.py two-counts/forecast.md
+two-counts/four.md two-counts/nine.md two-counts/pairs.json
+two-counts/pairs.md two-counts/pairs.py two-counts/plan.md
+two-counts/promise.json two-counts/promise.md two-counts/promise.py
+two-counts/readings.md
 third-letter/README.md third-letter/anchor.py third-letter/between.json
 third-letter/check.py third-letter/comparisons.json third-letter/layers.md
 third-letter/letters.json third-letter/letters.md third-letter/migration.md
@@ -264,6 +278,12 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "letter-points/pointings.json": ("Possible letter readings and eleven offsets", "letter-points/README.md"),
+    "letter-points/inventory.json": ("Agreement of the names in two transcriptions", "letter-points/README.md"),
+    "two-counts/expressions.json": ("Four words, seven letters and numerals between forms", "two-counts/nine.md"),
+    "two-counts/pairs.json": ("Pairs of four forms near apparent numerals", "two-counts/nine.md"),
+    "two-counts/promise.json": ("Two orders of a promise", "two-counts/readings.md"),
+    "two-counts/article.json": ("Allowing the article in the same promise", "two-counts/readings.md"),
     "third-letter/letters.json": ("Positions and digests of fifteen letters", "third-letter/sources.md"),
     "third-letter/prefixes.json": ("Proposed third quotations and alternatives", "third-letter/sources.md"),
     "third-letter/comparisons.json": ("Every forecast and broader triple", "third-letter/sources.md"),

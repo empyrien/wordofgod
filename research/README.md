@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+[The nine between two names](two-counts/nine.md) · [Two counts of the Point](two-counts/README.md) · [The ninth-year promise](two-counts/readings.md) · [Restoring the points of a word](letter-points/README.md) · [The Princeton grid](letter-points/witnesses.md)
+
 [The sparrow in four copies](third-letter/README.md) · [Two orders of the Fifteen Letters](third-letter/sources.md) · [Chains of words in opposite directions](word-chains/README.md)
 
 [The quotation in the Seven Valleys](unfinished-verses/README.md) · [The unnamed epithet](shadow-words/README.md) · [A second alphabet](second-alphabet/README.md)

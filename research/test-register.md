@@ -1357,3 +1357,71 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **The page shows fifteen and fourteen.** An independent count and an online text agree with the page.
 - **Statistical significance** · Single passage with possible textual dependence. The proposed count of thirteen depends on the transcription.
 - **Previously known?** The inventory informed the forecast. No inference about a sum of nineteen survives this check.
+
+## Numerical readings, letter points and an explicit comparison of two names
+
+### [Can a known sum restore the points of an intact name?](letter-points/README.md)
+
+- **132 of 162 ambiguous shapes had a unique reading.** The agreeing names contain the right solution by selection. Three more names needed no choice.
+- **Statistical significance** · A constrained benchmark. Each of ten nonzero row rotations returned zero exact readings.
+- **Previously known?** Eastern abjad and the printed table are known. The enumerator tests uniqueness under fixed groups of letters.
+
+### [Do unique repairs in the inconsistent cells match the other transcription?](letter-points/README.md)
+
+- **Neither of two proposals agrees.** 37 cells have no solution, two give ties and three are ineligible. One proposed reading is also inconsistent with Princeton 2.
+- **Statistical significance** · No independent restoration. An incorrect single answer also occurs in the rotations.
+- **Previously known?** The two transcriptions may share an exemplar. The physical copies leave the points at 3.2 ambiguous.
+
+### [Does the shift of twenty persist in the Princeton grid?](letter-points/witnesses.md)
+
+- **Nine clear matches and four tentative ones.** At 15.7 the predicted 920 accompanies the name. The printed numeral is 930.
+- **Statistical significance** · One additional grid. The exact onset remains uncertain. The minus-four control has two possible misses.
+- **Previously known?** The series was identified in the printed table. Repeated addition could propagate an initial change.
+
+### [Do the names continue around a separate figure in the predicted order?](letter-points/witnesses.md)
+
+- **No matching image identified.** Two incomplete grids give no access to a full column. The nearby stars are catalogued separately.
+- **Statistical significance** · No word sequence scored. The two column forecasts remain open.
+- **Previously known?** The appendix describes photographs. The rectangle does not establish a reading order through a pentagram.
+
+### [Can two ways of totaling nineteen recover the last letter of the Point?](two-counts/README.md)
+
+- **The forecast tāʾ appears in Princeton 2.** The letters also agree with the published Cambridge transcription. The inventory ends in rāʾ.
+- **Statistical significance** · Two of 28 endings satisfy both sums. The final mīm also works. The spelling of the word favors tāʾ.
+- **Previously known?** An existing reading. The counts differ by multiples of nine because of decimal carries.
+
+### [Do two reduced counts predict the other written totals?](two-counts/README.md)
+
+- **304 succeeds and 454 misses.** The two commentary passages instead give 304 and 328. The explicit three differences in BH00060 require full values.
+- **Statistical significance** · One of two masked full totals. The digit sum 13 does not distinguish 454 from 328.
+- **Previously known?** MacEoin discussed the seven. Some excerpts were previously known. The expanded spelling in BB00247 also failed.
+
+### [Are the four words paired with the seven letters explicitly the basmala?](two-counts/nine.md)
+
+- **No exclusive identification.** The formula has the right order. Four words of creation occur with seven letters in the same commentary.
+- **Statistical significance** · 27 word or ordinal flags and 239 letter flags. The devotional formulas offer a further meaning of four words.
+- **Previously known?** MacEoin left the four words open. Different sets fit the stated number.
+
+### [Does the Báb ever name the nine between two cognate forms?](two-counts/nine.md)
+
+- **The inventory explicitly compares العالم and العليم.** BB00003 paragraph 5376 names nine in the same context as 28 letters and the One.
+- **Statistical significance** · A documentary lead. The first screen reached the paragraph through a different pair. A page witness remains necessary.
+- **Previously known?** The forms and the nine in another pair were known. This identifies one explicit comparison in the transcription.
+
+### [Does the explanation transfer to a new document with one of four forms?](two-counts/nine.md)
+
+- **No additional explicit explanation.** Of fourteen candidate pair analyses with changed stems, three were exposed, ten had false numeral matches and one concerned a period.
+- **Statistical significance** · Descriptive concordance. The equal-value controls include a genuine year near unrelated words.
+- **Previously known?** The prayer changes a letter in a different position. No explicit instruction to substitute letters emerged.
+
+### [Can the exact six-word promise locate its source in the Báb’s texts?](two-counts/readings.md)
+
+- **No exact BB match.** The shorter ending has eighteen BB and twelve BH occurrences. All four new BH quotation flags refer to nine.
+- **Statistical significance** · Repeated quotations. The known Arabic Bayán parallel has an article in this transcription.
+- **Previously known?** The promise and its source were documented. The count is sensitive to articles and pronoun placement.
+
+### [Which witnesses use the definite article in Arabic Bayán VI.15?](two-counts/readings.md)
+
+- **One of two article forecasts succeeds.** Both INBA copies have the article. The later Bayanic check agrees with the shorter quoted form.
+- **Statistical significance** · Independent reading of the key word. Some preceding letters remain uncertain. The history of the copies is unresolved.
+- **Previously known?** The passage is already published. A difference in wording cannot identify a specific exemplar.
