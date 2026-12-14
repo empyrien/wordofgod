@@ -2078,6 +2078,30 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **Statistical significance** · Spelled-number screen. One matching run, no other rotations. Fourteen BB records contain the five exact pairs within 420 letters.
 - **Previously known?** Names known. Distinct from ordinary strings of nineteen and from weekday order.
 
+### [Do the two highest names described in the Book of Five Modes lead the corresponding series in BB00016?](two-names/README.md)
+
+- **The first closing epithets in rows 279 and 140 rank first and second.** Their difference of ten matches the two nouns in rows 51 and 163 under one spelling convention. A zero-valued hamza adds row 338.
+- **Statistical significance** · Descriptive ranking across 361 entries. The rank cue is explicit in the Persian passage. The noun comparison followed exposure.
+- **Previously known?** The passage and list were known. The cross-comparison has not been established as original.
+
+### [Does a numerical gap between preceding names select the next two words in Bahá’u’lláh’s Writings?](two-names/README.md)
+
+- **Zero exact pairs in 473 windows with cues.** Unmarked windows scored zero of 2,418 and a separate sequence continuation scored zero of 299.
+- **Statistical significance** · Fixed transfer test. Even widening the gap search to the next 35 words gave no exact pair.
+- **Previously known?** New test in this project. Noun position and order taken from the Báb’s list.
+
+### [Can table order recover two words from their unordered abjad values?](two-names/README.md)
+
+- **331 of 1,300 when values differed and none of six equal pairs.** A frequency rule scored 336 in the unequal group. The numbers came from the hidden words.
+- **Statistical significance** · No demonstrated advantage. Three recurring expressions accounted for 271 matches.
+- **Previously known?** Familiar phrases. This is an assisted reconstruction.
+
+### [Does ordering a familiar noun pair by the Báb’s list predict the exact continuation on a separate reserve?](two-names/README.md)
+
+- **Two of 178 exact, two reversed.** The ordinary continuation baseline matched 16. The automatic rule missed all five of its overlapping cases.
+- **Statistical significance** · Descriptive comparison. The two successful phrases already occur in training texts.
+- **Previously known?** Phrases previously attested. The first forecast failed. Identical lead-ins produced opposing orders for nearness and holiness.
+
 ## Changed words, two texts and forty-two verses in the commentary on Joseph
 
 ### [How much of the commentary on Joseph repeats the Qur’án word for word?](changed-word-reading/README.md)

@@ -1,11 +1,11 @@
 # Which methods have been tested?
 
-The register covers 344 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 348 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Numerical word positions and shared openings | 1 | 11 | 3 | 0 | 0 | 2 |
-| Recovering words and word order from abjad values | 4 | 13 | 4 | 0 | 0 | 12 |
+| Recovering words and word order from abjad values | 4 | 16 | 4 | 0 | 0 | 13 |
 | Letter skips, paragraph endings and repeating keys | 4 | 15 | 0 | 0 | 0 | 11 |
 | Square grids imposed on prose | 0 | 2 | 0 | 0 | 0 | 1 |
 | Manuscript diagrams, marks and spacing | 15 | 1 | 10 | 5 | 0 | 17 |
@@ -106,6 +106,12 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Does Bahá’u’lláh explicitly link the two epithets by the same operation?](shadow-words/README.md) One nearby pair, no transformation. BH03895 closes a warning with divine epithets. All 12,312 records searched. Same paragraph within forty words under selected prefixes.
 
+- **No reliable support.** [Does a numerical gap between preceding names select the next two words in Bahá’u’lláh’s Writings?](two-names/README.md) Zero exact pairs in 473 windows with cues. Unmarked windows scored zero of 2,418 and a separate sequence continuation scored zero of 299. Fixed transfer test. Even widening the gap search to the next 35 words gave no exact pair.
+
+- **No reliable support.** [Can table order recover two words from their unordered abjad values?](two-names/README.md) 331 of 1,300 when values differed and none of six equal pairs. A frequency rule scored 336 in the unequal group. The numbers came from the hidden words. No demonstrated advantage. Three recurring expressions accounted for 271 matches.
+
+- **No reliable support.** [Does ordering a familiar noun pair by the Báb’s list predict the exact continuation on a separate reserve?](two-names/README.md) Two of 178 exact, two reversed. The ordinary continuation baseline matched 16. The automatic rule missed all five of its overlapping cases. Descriptive comparison. The two successful phrases already occur in training texts.
+
 - **Inconclusive.** [If words can be drawn from anywhere in the text, how much does knowing the first one help?](word-bags/README.md) Thousands of possible sequences remain. Across 19 four-value bags, the median count in INBA 49 fell from 200,640 ordered sequences to 4,704 with the correct first word.
 
 - **Inconclusive.** [Do six names totaling 800 and the initials of the circle predict words after the opening formula?](three-sources/README.md) Zero near and one far window matched in only six pairs. The formula itself was excluded. The additional pair check yielded no matches.
@@ -137,6 +143,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Can the difference of five identify the unnamed shadow of the Merciful?](shadow-words/README.md) الرجيم was predicted and is already explained in print. One of the two single substitutions is attested in the comparison vocabulary.
 
 - **Observed.** [Can a known sum restore the points of an intact name?](letter-points/README.md) 132 of 162 ambiguous shapes had a unique reading. The agreeing names contain the right solution by selection. Three more names needed no choice.
+
+- **Observed.** [Do the two highest names described in the Book of Five Modes lead the corresponding series in BB00016?](two-names/README.md) The first closing epithets in rows 279 and 140 rank first and second. Their difference of ten matches the two nouns in rows 51 and 163 under one spelling convention. A zero-valued hamza adds row 338.
 
 ## Letter skips, paragraph endings and repeating keys
 
