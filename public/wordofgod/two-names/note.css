@@ -1,6 +1,6 @@
 body{--arabic:"Geeza Pro","Noto Naskh Arabic","Amiri","Times New Roman",serif;--gutter:clamp(2rem,6vw,6.5rem)}
 .wrap{max-width:69rem}
-.eyebrow,.cosmos small,th,.score span{font:600 .72rem/1.5 var(--sans);letter-spacing:.135em;text-transform:uppercase;color:var(--rust)}
+.eyebrow,.cosmos small,th{font:600 .72rem/1.5 var(--sans);letter-spacing:.135em;text-transform:uppercase;color:var(--rust)}
 .lead,.section{display:grid;gap:var(--gutter);grid-template-columns:1fr 1fr;align-items:center}
 .lead,.section,.lab{padding-block:clamp(3.1rem,6.4vw,6.3rem)}
 .lead{padding-top:clamp(2.6rem,4.5vw,5rem)}
@@ -10,8 +10,8 @@ p{font-size:1.08rem;line-height:1.65}
 p+p,.wide{margin-top:1rem}
 .letter p{max-width:48ch}
 .letter .dear{font:400 1.72rem/1.1 var(--serif);letter-spacing:-.01em}
-bdi[lang],blockquote[lang],span[lang],td[lang],p[lang]{font-family:var(--arabic);font-weight:400}
-p bdi{font-size:1.28em;line-height:1}
+bdi[lang],blockquote[lang],span[lang],td[lang]{font-family:var(--arabic);font-weight:400}
+p bdi{font-size:1.28em;line-height:1;white-space:nowrap}
 .jump,.inline{display:inline-block;font-weight:550;font-size:.94rem;margin-top:1.25rem}
 .jump span{margin-left:.25rem}
 .plate{max-width:31.5rem;justify-self:end;width:100%;min-width:0}
@@ -37,7 +37,7 @@ h2{margin-top:1rem;font-size:clamp(2.7rem,4.7vw,4.2rem)}
 .side p{margin-top:1.1rem}
 .bodycopy blockquote{font-size:clamp(1.5rem,2.3vw,2rem);line-height:1.85;margin:0 0 .95rem}
 .bodycopy blockquote+ p +blockquote{margin-top:1.7rem}
-mark,.near,.holy{background:linear-gradient(transparent 74%,#dfbf836e 0);color:inherit}
+mark{background:linear-gradient(transparent 74%,#dfbf836e 0);color:inherit}
 .bodycopy .editorial{padding-top:1rem;border-top:1px solid var(--line);margin-top:1.5rem}
 .wide{max-width:71ch}
 .witness{display:grid;align-items:center;gap:var(--gutter);grid-template-columns:1.3fr 1fr;margin:2.25rem 0}
@@ -65,22 +65,10 @@ td[lang]{font-size:1.75rem}
 th{color:var(--muted);font-size:.68rem;position:sticky;top:0;letter-spacing:.09em;background:#eef0e8}
 td:last-child,th:last-child{text-align:right}
 td:last-child{font-size:1.15rem;font-weight:600}
-.lab-frame .editorial,#test .editorial{margin-top:1rem}
-.limits,.parallel,.record{display:grid;gap:var(--gutter);grid-template-columns:1fr 1fr;margin-top:2.6rem}
+.lab-frame .editorial{margin-top:1rem}
+.limits{display:grid;gap:var(--gutter);grid-template-columns:1fr 1fr;margin-top:2.6rem}
 h3{font-size:2.14rem;margin-bottom:.65rem}
 .limits p{font-size:1rem}
-.parallel{gap:1rem}
-.parallel article{padding:clamp(1.2rem,2.5vw,2rem);background:var(--paper);border:1px solid var(--line);border-radius:3px}
-.parallel p[lang]{font-size:clamp(1.6rem,2.5vw,2.1rem);line-height:1.8;margin:1rem 0}
-.parallel p:not([lang]){font-size:1rem;margin:0 0 1rem}
-.parallel a{font-size:.91rem}
-.near,.holy{color:#125649;background:linear-gradient(transparent 78%,#a7c8bdac 0)}
-.holy{color:#803f19;background:linear-gradient(transparent 78%,#e4bd90a6 0)}
-.record{border-top:1px solid var(--line);padding-top:2.6rem;grid-template-columns:1fr 1.9fr}
-.score{font:400 2.2rem/1.1 var(--serif)}
-.score strong{font-size:clamp(4.2rem,6.7vw,6rem);color:var(--teal);font-weight:400}
-.score span{display:block;margin-top:.7rem}
-.inline+.inline{margin-left:1.3rem}
 footer .wordmark,footer .book-mark{color:inherit}
 footer .foot-inner{align-items:center}
 @media(max-width:850px){
@@ -89,7 +77,7 @@ footer .foot-inner{align-items:center}
 .letter p{max-width:65ch}
 h1 br{display:none}h1 em:before{content:" "}
 .letter h1{font-size:clamp(3.65rem,9.5vw,5rem)}
-.section,.witness,.record{grid-template-columns:1fr;gap:1.6rem}
+.section,.witness{grid-template-columns:1fr;gap:1.6rem}
 .side p{margin-top:.7rem}
 .letter .eyebrow{font-size:.69rem}
 .controls{gap:.7rem}
@@ -99,7 +87,7 @@ nav{gap:.8rem}nav a{font-size:.8rem}nav a:first-child{display:none}
 .wordmark{font-size:1.5rem;gap:.4rem}
 .masthead-inner{gap:.5rem}
 .lead{padding-top:2rem}
-.limits,.parallel{grid-template-columns:1fr;gap:1.6rem}
+.limits{grid-template-columns:1fr;gap:1.6rem}
 .letter h1{font-size:clamp(3rem,12.5vw,4.6rem);line-height:1}
 .letter h1 br{display:block}h1 em:before{content:none}
 p{font-size:1rem}
@@ -110,7 +98,6 @@ th{font-size:.6rem}
 td[lang]{font-size:1.4rem}
 td:last-child{font-size:.96rem}
 #hint{font-size:.92rem}
-.inline+.inline{margin-left:0;display:block;width:fit-content}
 .foot-inner{gap:.8rem}
 .lines a{font-size:.87rem}
 }
