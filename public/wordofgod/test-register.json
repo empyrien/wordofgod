@@ -4421,6 +4421,54 @@
         "statistic": "One matching run, no other rotations. Fourteen BB records contain the five exact pairs within 420 letters.",
         "prior": "Names known",
         "attribution": "Distinct from ordinary strings of nineteen and from weekday order."
+      },
+      {
+        "method": "word-values",
+        "assessment": "observed",
+        "evidence": "research/two-names/README/",
+        "test": "Do the two highest names described in the Book of Five Modes lead the corresponding series in BB00016?",
+        "outcome": "The first closing epithets in rows 279 and 140 rank first and second",
+        "observation": "Their difference of ten matches the two nouns in rows 51 and 163 under one spelling convention. A zero-valued hamza adds row 338.",
+        "significance": "Descriptive ranking across 361 entries",
+        "statistic": "The rank cue is explicit in the Persian passage. The noun comparison followed exposure.",
+        "prior": "The passage and list were known",
+        "attribution": "The cross-comparison has not been established as original."
+      },
+      {
+        "method": "word-values",
+        "assessment": "no-support",
+        "evidence": "research/two-names/README/",
+        "test": "Does a numerical gap between preceding names select the next two words in Bahá’u’lláh’s Writings?",
+        "outcome": "Zero exact pairs in 473 windows with cues",
+        "observation": "Unmarked windows scored zero of 2,418 and a separate sequence continuation scored zero of 299.",
+        "significance": "Fixed transfer test",
+        "statistic": "Even widening the gap search to the next 35 words gave no exact pair.",
+        "prior": "New test in this project",
+        "attribution": "Noun position and order taken from the Báb’s list."
+      },
+      {
+        "method": "word-values",
+        "assessment": "no-support",
+        "evidence": "research/two-names/README/",
+        "test": "Can table order recover two words from their unordered abjad values?",
+        "outcome": "331 of 1,300 when values differed and none of six equal pairs",
+        "observation": "A frequency rule scored 336 in the unequal group. The numbers came from the hidden words.",
+        "significance": "No demonstrated advantage",
+        "statistic": "Three recurring expressions accounted for 271 matches.",
+        "prior": "Familiar phrases",
+        "attribution": "This is an assisted reconstruction."
+      },
+      {
+        "method": "word-values",
+        "assessment": "no-support",
+        "evidence": "research/two-names/README/",
+        "test": "Does ordering a familiar noun pair by the Báb’s list predict the exact continuation on a separate reserve?",
+        "outcome": "Two of 178 exact, two reversed",
+        "observation": "The ordinary continuation baseline matched 16. The automatic rule missed all five of its overlapping cases.",
+        "significance": "Descriptive comparison",
+        "statistic": "The two successful phrases already occur in training texts.",
+        "prior": "Phrases previously attested",
+        "attribution": "The first forecast failed. Identical lead-ins produced opposing orders for nearness and holiness."
       }
     ]
   }

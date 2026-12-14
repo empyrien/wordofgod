@@ -20,6 +20,9 @@ SCRIPTS = ROOT / "scripts"
 REPO = "https://github.com/empyrien/wordofgod"
 SITE_URL = "https://www.empyrien.com/wordofgod/"
 PAGE_DESCRIPTIONS = {
+    "two-names/README.md": "Compare the two highest values in the Báb’s summary of 361 names and test word order in Bahá’u’lláh’s Writings.",
+    "two-names/protocol.md": "Prediction rules, catalogue exclusions and controls for the initial ordered-pair test.",
+    "two-names/reserve.md": "Predictions for a reserved group of passages using the preceding words alone.",
     "products/README.md": "Compare the two visitations with the ring passages in Selections and the Epistle.",
     "products/five.md": "Check complementary five-gate recitations against the Báb’s written instructions and the two Bayáns.",
     "products/readings.md": "Compare the physical readings and rival sources for two separately introduced ring sayings.",
@@ -139,6 +142,10 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+two-names/README.md two-names/protocol.md two-names/reserve.md
+two-names/predict_pairs.py two-names/score.py two-names/reserve.py two-names/read_reserve.py
+two-names/names.csv two-names/exposed.txt two-names/predictions.json two-names/outcome.json
+two-names/reserve-forecasts.json two-names/reserve-results.json
 products/README.md products/all.md products/ant.json
 products/ant.md products/ant.py products/between.md
 products/chain.json products/chain.md products/chain.py
@@ -428,6 +435,11 @@ blind/reserve.py blind/holdout.json blind/adjudication.json
 """.split()
 
 DATASETS = {
+    "two-names/names.csv": ("The 361 entries of BB00016 in five grammatical positions", "two-names/README.md"),
+    "two-names/predictions.json": ("Word order forecasts from numerical differences, order and masked values", "two-names/protocol.md"),
+    "two-names/outcome.json": ("Word order scores and reverse-order controls", "two-names/README.md"),
+    "two-names/reserve-forecasts.json": ("Frozen predictions from preceding phrases", "two-names/reserve.md"),
+    "two-names/reserve-results.json": ("Observed continuations in the reserved passages", "two-names/README.md"),
     "products/products.json": ("Maximal local word products and spans", "products/earlier.md"),
     "products/ant.json": ("Five sequences in VIII.17 and realm searches", "products/earlier.md"),
     "products/tree.json": ("Tree, realm and source controls", "products/earlier.md"),

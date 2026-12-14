@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/two-names/README/">
+<meta name="description" content="Compare the two highest values in the Báb’s summary of 361 names and test word order in Bahá’u’lláh’s Writings.">
+<title>The two highest names and a test of word order · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>The two highest names and a test of word order</h1>
+<p>14 December 2026 · <a href="../names.csv">361 rows</a> · <a href="../protocol/">First protocol</a> · <a href="../reserve/">Reserve protocol</a></p>
+<p><strong>Two words in the Báb’s Persian passage have the two highest values in a specific position of a 361-entry list. The list did not reliably predict the next two words in Bahá’u’lláh’s Writings.</strong> Two exact continuations in a follow-up were also familiar phrases. Neither test recovered unknown text.</p>
+<h2>The comparison in the Báb&#39;s Writings</h2>
+<p>Read <a href="https://www.datocms-assets.com/74307/1659038320-inba_v001.pdf#page=39">the manuscript, INBA 1 p. 72, lower right page</a>, <a href="https://bayanic.com/lib/scan/sacred/Point/PanjModes/panj400.jpg">the printed Book of Five Modes p. 397</a>, <a href="https://bahai-library.com/inba/_typed_pdf/INBA_typed_01.pdf#page=51">the typed version</a> and <a href="https://portlandiator.github.io/PI_browser/?id=BB00005&amp;paragraph=1392&amp;lang=original">BB00005 ¶1392</a>. In a working paraphrase, the Báb names the heaven and earth of names, identifies the highest and next highest, relates their difference to yāʾ, and speaks of love and affection. The wording and spacing of the witnesses vary. No authorized English rendering is claimed here.</p>
+<p>A previous project study compared the passage with <a href="https://portlandiator.github.io/PI_browser/?id=BB00016&amp;paragraph=2&amp;lang=original">BB00016, Summary of the Book of Names</a>. For zero-based entry i, use PI paragraph 47 + 20 × floor(i/19) + (i mod 19). Take the opening name after قل الله and the noun after فوق كل and any standalone ذا or ذي. Take the last three words as closing epithets, removing a single final ا. The script verifies the entire CSV against the collection. The two figures rank first and second in both the opening and first closing positions. Related words in the same morphological family make those checks dependent. The figures below use the first closing position.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Rank</th>
+<th>Row</th>
+<th>First closing epithet</th>
+<th>Written-letter abjad</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BB00016&amp;paragraph=339&amp;lang=original">279</a></td>
+<td>غياث</td>
+<td>1000 + 10 + 1 + 500 = 1511</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BB00016&amp;paragraph=193&amp;lang=original">140</a></td>
+<td>ذخار</td>
+<td>700 + 600 + 1 + 200 = 1501</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BB00016&amp;paragraph=242&amp;lang=original">187</a></td>
+<td>بذاخ</td>
+<td>2 + 700 + 1 + 600 = 1303</td>
+</tr>
+</tbody></table></div>
+<p>Compare VIII.7 in <a href="https://bayanic.com/lib/scan/sacred/Point/Asma/three/ASMA-D-361.jpg">D 361</a> and XV.13 in <a href="https://bayanic.com/lib/scan/sacred/Point/Asma/four/ASMA-E-010.jpg">E 10</a> of the longer work. These witnesses corroborate forms. They do not constitute an independent experiment. The short list is catalogued at MKI4491.316–341. The complete ranking rests on the inventory transcription. The two high rows also lead the third closing column, but there the totals are 1520 and 1510. A blanket claim that no higher values occur in the Writings would be wrong.</p>
+<p>The difference 10 equals ي. In the separate noun position <a href="https://portlandiator.github.io/PI_browser/?id=BB00016&amp;paragraph=99&amp;lang=original">row 51</a> gives حب, 8 + 2, and <a href="https://portlandiator.github.io/PI_browser/?id=BB00016&amp;paragraph=217&amp;lang=original">row 163</a> gives ود, 6 + 4. They occur in that order in the Persian clause. Standalone hamza counts as one, ة as five, and each written consonant once. Switching hamza to zero adds <a href="https://portlandiator.github.io/PI_browser/?id=BB00016&amp;paragraph=401&amp;lang=original">row 338</a>. In the earlier investigation the ranking was forecast after locating the matching values. The two nouns were already visible before this list lookup. The list, grammatical positions and convention may all affect interpretation. We have not established authorial intent or priority. For context on the previously known structure see <a href="https://hurqalya.ucmerced.edu/node/3681">Stephen Lambden on the Book of Names</a>.</p>
+<h2>Forward prediction</h2>
+<p>The discovery sample contained 8,179 Bahá’u’lláh catalogue records and 36,744 eligible paragraphs in the <a href="../../partial-inventory/snapshot.json">pinned inventory</a>. The <a href="../exposed.txt">exclusion file</a> contains 1,048 IDs from prior project write-ups and the preceding investigation. Some records contain overlapping texts, secretarial material or quotations. Whole-corpus searches had touched this collection. The new test withheld continuations from the predictor. It cannot establish that no one had previously seen a passage.</p>
+<p>The first <a href="https://github.com/empyrien/wordofgod/blob/c046d71415abaec7b84fe69786109d496c434258/research/two-names/predictions.json">forecast file on GitHub</a> preceded scoring. The forward rule used consecutive different opening names or first epithets, their absolute gap, and exactly two noun rows at that value. The next pair joined by wāw had to match in order. A surface match to a name or cue may be a common word or part of one. These are screening windows, not confirmed instructions.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Test</th>
+<th align="right">Exact ordered pairs</th>
+<th align="right">Reversed</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A · naming or numerical cue</td>
+<td align="right">0 / 473</td>
+<td align="right">0</td>
+<td>No full pair even in the wider 35-token check</td>
+</tr>
+<tr>
+<td>A0 · no such cue</td>
+<td align="right">0 / 2,418</td>
+<td align="right">0</td>
+<td>Same result under the wider check</td>
+</tr>
+<tr>
+<td>B · next two entries in a column</td>
+<td align="right">0 / 299</td>
+<td align="right">0</td>
+<td>265 lacked the two required grammatical positions</td>
+</tr>
+<tr>
+<td>C= · equal numerical hints</td>
+<td align="right">0 / 6</td>
+<td align="right">0</td>
+<td>Target numbers supplied</td>
+</tr>
+<tr>
+<td>C · different numerical hints</td>
+<td align="right">331 / 1,300</td>
+<td align="right">211</td>
+<td>Frequency control 336, smaller value first 218</td>
+</tr>
+</tbody></table></div>
+<p>The first A prediction, at <a href="https://portlandiator.github.io/PI_browser/?id=BH00023&amp;paragraph=11&amp;lang=original">BH00023 ¶11</a>, was رقيب then اعمار from a gap of 312. The first pair read جاري then مؤيد. The naming cue was broad. For C the decoder received the two target totals in sorted order. It did not know which came first. Of 298 distinct predicted C pairs, only 22 had even one exact match and 32 occurred in reverse. Across pair types, 17 favored the predicted direction and 28 the other. The frequency comparator orders the same two candidates by counts in excluded BH texts, retaining table order on ties. Three expressions accounted for 271 of 331 exact results. These are reconstructions with numerical hints taken from the answers.</p>
+<h2>A separate reserve with no numerical hint</h2>
+<p>The <a href="https://github.com/empyrien/wordofgod/blob/d507ae41df673ce79e28777dca86be87a27d7ab8/research/two-names/reserve-forecasts.json">second forecasts</a> used new locations in 2,038 eligible records with 9,562 paragraphs. Here we chose four cues from the earlier results, gave each a noun pair, and fixed its order by row number. No information about the following words was supplied. The score requires the article on both nouns, a joining wāw and the exact normalized words immediately after the cue. It is an easier metric than exact written orthography, since script variants and combining marks normalize together and both attached and separate conjunctions count.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Lead-in</th>
+<th>Prediction</th>
+<th align="right">Ordered</th>
+<th align="right">Reverse</th>
+<th align="right">Most frequent training continuation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>الا هو له</td>
+<td>العظمة و الكبرياء</td>
+<td align="right">1 / 19</td>
+<td align="right">0</td>
+<td align="right">9</td>
+</tr>
+<tr>
+<td>الي مقام</td>
+<td>القرب و القدس</td>
+<td align="right">1 / 131</td>
+<td align="right">1</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td>علي وجهك ابواب</td>
+<td>الفضل و العطاء</td>
+<td align="right">0 / 2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>و الثناء و</td>
+<td>البهاء و الذكر</td>
+<td align="right">0 / 26</td>
+<td align="right">1</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td>All four</td>
+<td></td>
+<td align="right">2 / 178</td>
+<td align="right">2</td>
+<td align="right">16</td>
+</tr>
+</tbody></table></div>
+<p>The smaller-value-first rule scored one. Keeping the same noun pair and choosing the order previously more frequent after the cue scored three. The unrestricted baseline predicted the most common three normalized tokens after each cue and scored 16. It could predict other grammatical constructions. The additional automatic cue selector found just one qualifying prefix. Its five locations overlap the manual comparison. It got zero correct, reverse and unrestricted baseline one each. No statistical superiority claim is warranted.</p>
+<ul>
+<li>The primary <a href="https://portlandiator.github.io/PI_browser/?id=BH00029&amp;paragraph=36&amp;lang=original">BH00029 ¶36</a> failed. The continuation began وطنه. The surrounding words mark a quotation.</li>
+<li><a href="https://portlandiator.github.io/PI_browser/?id=BH00439&amp;paragraph=5&amp;lang=original">BH00439 ¶5</a> matches entries 14 and 24. Compare <a href="https://portlandiator.github.io/PI_browser/?id=BH01478&amp;paragraph=3&amp;lang=original">BH01478 ¶3</a>, which reverses them. Both continue with beauty, outside the forecast. In BH01478 the preceding language already repeats the root of holiness. This is a retrospective observation.</li>
+<li><a href="https://portlandiator.github.io/PI_browser/?id=BH01739&amp;paragraph=2&amp;lang=original">BH01739 ¶2</a> matches entries 10 and 186. The catalogue incipit itself includes the first predicted noun. Metadata supplied no inputs to the predictor.</li>
+<li>Both successful strings extend to longer matches in the training texts. See <a href="https://portlandiator.github.io/PI_browser/?id=BH08983&amp;paragraph=2&amp;lang=original">BH08983 ¶2</a> and <a href="https://portlandiator.github.io/PI_browser/?id=BH03186&amp;paragraph=2&amp;lang=original">BH03186 ¶2</a>. Familiar language accounts for these successes. The reported wording comes from transcriptions. We have not collated the British Library originals.</li>
+</ul>
+<h2>Reproduction</h2>
+<p>Use Python 3.9 or later and the <a href="https://github.com/portlandiator/PI_browser/tree/c6ce6b98de1e26023a5470980303ed132289d5c9">PI Browser collection at this revision</a>. From the repository root run</p>
+<pre><code class="language-sh">python3 research/two-names/predict_pairs.py ../PI_browser/data/collection
+python3 research/two-names/score.py ../PI_browser/data/collection
+python3 research/two-names/reserve.py ../PI_browser/data/collection
+python3 research/two-names/read_reserve.py ../PI_browser/data/collection
+</code></pre>
+<p>Each script compares its regenerated bytes with the archived result. <a href="../predictions.json">First forecasts</a> and <a href="../outcome.json">scores</a> link by zero-based array position. Forecast fields are PIN, paragraph, arm, token location, visible inputs, numeric or frame parameters, rows and forecast. Marks give index, observed words, exact, reversed, wider match, smaller first and frequency first. <a href="../reserve-forecasts.json">Reserve forecasts</a> give PIN, paragraph, final token of the cue and zero-based rule index. <a href="../reserve-results.json">Results</a> give the actual normalized continuation at each zero-based case index, aggregate scores, and the longest training overlap on each side of the two successes. Paragraphs and token positions are one-based.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>
