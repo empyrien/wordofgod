@@ -4471,5 +4471,107 @@
         "attribution": "The first forecast failed. Identical lead-ins produced opposing orders for nearness and holiness."
       }
     ]
+  },
+  {
+    "title": "Equal numbers, the square of eleven and the next word",
+    "rows": [
+      {
+        "method": "word-values",
+        "assessment": "fixed-miss",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/evidence.md",
+        "test": "Can 49 equal-valued noun pairs from the 361 rows supply a second word?",
+        "outcome": "Zero of 418 BB and zero of 568 BH reserve continuations",
+        "observation": "The most common training continuations scored 123 and 138 respectively.",
+        "significance": "Fixed comparison",
+        "statistic": "Reverse predictions also had no reserve hits.",
+        "prior": "New check on known entries",
+        "attribution": "The motivating pair at ten was excluded.",
+        "scope": "Earlier to later noun in BB00016 with the same article status after a possible joining wāw, on the fixed catalogue reserve."
+      },
+      {
+        "method": "word-values",
+        "assessment": "no-support",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/evidence.md",
+        "test": "Do newly encountered joined words share values more often under historical abjad?",
+        "outcome": "Neither inventory met the two-reserve criterion",
+        "observation": "Unordered pairs were counted once, excluding automatic equalities.",
+        "significance": "Both reserves had to reach .005",
+        "statistic": "BH 28 of 15,876, p = .0752. BB 13 of 8,604, p = .4448. Each used 9,999 shuffled alphabets.",
+        "prior": "New comparison",
+        "attribution": "Explicit number lists help explain the higher BB training score."
+      },
+      {
+        "method": "letter-sums",
+        "assessment": "observed",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/evidence.md",
+        "test": "Which distinct groups of three or four joined words share a value?",
+        "outcome": "All equal BB lists draw on the same four words worth 14",
+        "observation": "Three unordered triples and one quadruple occur in BB. None in 28,187 triples or 7,488 quadruples in BH.",
+        "significance": "Exploratory positive control",
+        "statistic": "BB p = .0004 and .0003 against shuffled keys. These lists overlap and the group was selected after viewing pairs.",
+        "prior": "Known numerical association",
+        "attribution": "BB00031, BB00090 and BB00657 discuss the group. Rádmihr explains the arithmetic."
+      },
+      {
+        "method": "text-links",
+        "assessment": "no-support",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/evidence.md",
+        "test": "Does the four-word group worth 14 recur within 25 tokens in Bahá’u’lláh’s Writings?",
+        "outcome": "No complete BH group",
+        "observation": "Four BB paragraphs contain all four. BH00291 paragraph 28 has three and lacks جواد.",
+        "significance": "Descriptive search",
+        "statistic": "A 25-token window within one paragraph, allowing an optional conjunction and article. No synonym substitutions.",
+        "prior": "New transfer check",
+        "attribution": "The four forms came from the Báb’s explicit comparisons."
+      },
+      {
+        "method": "word-values",
+        "assessment": "no-support",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/evidence.md",
+        "test": "Do the two successive rises of fourteen in BB00090 continue or transfer?",
+        "outcome": "The fourth word gives 154 against 184 predicted",
+        "observation": "No unbroken BH article triple among 14,192 has the two rises. BH11278 requires skipping two names.",
+        "significance": "Exploratory check",
+        "statistic": "The extra match in BB00040 is in the eighth testimony. Removing that record and the initial example leaves zero of 8,515 BB triples.",
+        "prior": "The first difference is explicit",
+        "attribution": "Bahá’u’lláh gives three readings of the first gap. Treating the seated hamza as one gives fourteen."
+      },
+      {
+        "method": "word-values",
+        "assessment": "no-support",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/evidence.md",
+        "test": "Do three consecutive calls have two increments of fourteen or two of zero?",
+        "outcome": "Neither rule matched",
+        "observation": "There were 261 distinct BB triples and ten BH triples of the form يا X يا Y يا Z.",
+        "significance": "Exploratory check",
+        "statistic": "The shuffled medians were also zero. The BH sample is small.",
+        "prior": "New placement test",
+        "attribution": "The steps came from the explicit name lists."
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "inconclusive",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/README.md",
+        "test": "Can the square of هو and the reference to a repeated yāʾ identify one expression?",
+        "outcome": "The published reading يا علي gives 121 and fits the letter counts",
+        "observation": "يا سمي also has one alif, two yāʾs and the same total. The antecedent of the letter clue is uncertain.",
+        "significance": "Enumeration after reading the commentary",
+        "statistic": "There are 21 five-letter strings in the 28-letter alphabet that meet both counts, start with يا and sum to 121.",
+        "prior": "Published explanation",
+        "attribution": "Farídu’d-Dín Rádmihr gives يا علي in his commentary, p. 43. The adjacent letter test is exploratory."
+      },
+      {
+        "method": "identity",
+        "assessment": "inconclusive",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/README.md",
+        "test": "Does يا سمي worth 121 identify the namesake as ‘Alí alone?",
+        "outcome": "No independent confirmation in six occurrences",
+        "observation": "Five records include a repeated address. One catalogue entry names Ḥusayn-‘Alí among the recipients.",
+        "significance": "Small targeted check",
+        "statistic": "The full name was required. Titles alone and neighboring recipients did not score.",
+        "prior": "New prediction on a selected spelling",
+        "attribution": "The phrase was known before the six contexts were opened."
+      }
+    ]
   }
 ]

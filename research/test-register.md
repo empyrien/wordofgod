@@ -2101,3 +2101,53 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **Two of 178 exact, two reversed.** The ordinary continuation baseline matched 16. The automatic rule missed all five of its overlapping cases.
 - **Statistical significance** · Descriptive comparison. The two successful phrases already occur in training texts.
 - **Previously known?** Phrases previously attested. The first forecast failed. Identical lead-ins produced opposing orders for nearness and holiness.
+
+## Equal numbers, the square of eleven and the next word
+
+### [Can 49 equal-valued noun pairs from the 361 rows supply a second word?](https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/evidence.md)
+
+- **Zero of 418 BB and zero of 568 BH reserve continuations.** The most common training continuations scored 123 and 138 respectively.
+- **Statistical significance** · Fixed comparison. Reverse predictions also had no reserve hits.
+- **Previously known?** New check on known entries. The motivating pair at ten was excluded.
+
+### [Do newly encountered joined words share values more often under historical abjad?](https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/evidence.md)
+
+- **Neither inventory met the two-reserve criterion.** Unordered pairs were counted once, excluding automatic equalities.
+- **Statistical significance** · Both reserves had to reach .005. BH 28 of 15,876, p = .0752. BB 13 of 8,604, p = .4448. Each used 9,999 shuffled alphabets.
+- **Previously known?** New comparison. Explicit number lists help explain the higher BB training score.
+
+### [Which distinct groups of three or four joined words share a value?](https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/evidence.md)
+
+- **All equal BB lists draw on the same four words worth 14.** Three unordered triples and one quadruple occur in BB. None in 28,187 triples or 7,488 quadruples in BH.
+- **Statistical significance** · Exploratory positive control. BB p = .0004 and .0003 against shuffled keys. These lists overlap and the group was selected after viewing pairs.
+- **Previously known?** Known numerical association. BB00031, BB00090 and BB00657 discuss the group. Rádmihr explains the arithmetic.
+
+### [Does the four-word group worth 14 recur within 25 tokens in Bahá’u’lláh’s Writings?](https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/evidence.md)
+
+- **No complete BH group.** Four BB paragraphs contain all four. BH00291 paragraph 28 has three and lacks جواد.
+- **Statistical significance** · Descriptive search. A 25-token window within one paragraph, allowing an optional conjunction and article. No synonym substitutions.
+- **Previously known?** New transfer check. The four forms came from the Báb’s explicit comparisons.
+
+### [Do the two successive rises of fourteen in BB00090 continue or transfer?](https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/evidence.md)
+
+- **The fourth word gives 154 against 184 predicted.** No unbroken BH article triple among 14,192 has the two rises. BH11278 requires skipping two names.
+- **Statistical significance** · Exploratory check. The extra match in BB00040 is in the eighth testimony. Removing that record and the initial example leaves zero of 8,515 BB triples.
+- **Previously known?** The first difference is explicit. Bahá’u’lláh gives three readings of the first gap. Treating the seated hamza as one gives fourteen.
+
+### [Do three consecutive calls have two increments of fourteen or two of zero?](https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/evidence.md)
+
+- **Neither rule matched.** There were 261 distinct BB triples and ten BH triples of the form يا X يا Y يا Z.
+- **Statistical significance** · Exploratory check. The shuffled medians were also zero. The BH sample is small.
+- **Previously known?** New placement test. The steps came from the explicit name lists.
+
+### [Can the square of هو and the reference to a repeated yāʾ identify one expression?](https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/README.md)
+
+- **The published reading يا علي gives 121 and fits the letter counts.** يا سمي also has one alif, two yāʾs and the same total. The antecedent of the letter clue is uncertain.
+- **Statistical significance** · Enumeration after reading the commentary. There are 21 five-letter strings in the 28-letter alphabet that meet both counts, start with يا and sum to 121.
+- **Previously known?** Published explanation. Farídu’d-Dín Rádmihr gives يا علي in his commentary, p. 43. The adjacent letter test is exploratory.
+
+### [Does يا سمي worth 121 identify the namesake as ‘Alí alone?](https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/README.md)
+
+- **No independent confirmation in six occurrences.** Five records include a repeated address. One catalogue entry names Ḥusayn-‘Alí among the recipients.
+- **Statistical significance** · Small targeted check. The full name was required. Titles alone and neighboring recipients did not score.
+- **Previously known?** New prediction on a selected spelling. The phrase was known before the six contexts were opened.

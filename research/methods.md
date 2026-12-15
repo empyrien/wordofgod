@@ -1,20 +1,20 @@
 # Which methods have been tested?
 
-The register covers 337 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 345 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Numerical word positions and shared openings | 1 | 10 | 3 | 0 | 0 | 2 |
-| Recovering words and word order from abjad values | 4 | 16 | 4 | 0 | 0 | 13 |
+| Recovering words and word order from abjad values | 5 | 19 | 4 | 0 | 0 | 13 |
 | Letter skips, paragraph endings and repeating keys | 4 | 15 | 0 | 0 | 0 | 11 |
 | Square grids imposed on prose | 0 | 2 | 0 | 0 | 0 | 1 |
 | Manuscript diagrams, marks and spacing | 15 | 1 | 10 | 5 | 0 | 16 |
-| Abjad totals, divisibility and periodicity | 1 | 7 | 1 | 2 | 0 | 9 |
+| Abjad totals, divisibility and periodicity | 1 | 7 | 1 | 2 | 0 | 10 |
 | Name forms, letter changes and order | 7 | 9 | 5 | 3 | 0 | 14 |
 | Calendar order and groups of nineteen | 2 | 5 | 2 | 0 | 0 | 2 |
-| Quotation, vocabulary and passage retrieval | 21 | 20 | 11 | 0 | 0 | 36 |
-| Initials and personal identifications | 0 | 0 | 3 | 0 | 0 | 2 |
-| Author-stated numbers, names and units | 6 | 1 | 4 | 1 | 0 | 10 |
+| Quotation, vocabulary and passage retrieval | 21 | 21 | 11 | 0 | 0 | 36 |
+| Initials and personal identifications | 0 | 0 | 4 | 0 | 0 | 2 |
+| Author-stated numbers, names and units | 6 | 1 | 5 | 1 | 0 | 10 |
 | Abjad tables as model weights | 1 | 1 | 0 | 0 | 0 | 3 |
 | Transfer of original features into English | 1 | 3 | 0 | 0 | 1 | 1 |
 | Dots, roots, doubled letters and changes of alphabet | 0 | 3 | 1 | 0 | 4 | 1 |
@@ -78,6 +78,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Do unique repairs in the inconsistent cells match the other transcription?](letter-points/README.md) Neither of two proposals agrees. 44 discrepancies in the eleven-column table, with proposals at 3.2 and 15.8 scored against BB00005.
 
+- **Exact prediction missed.** [Can 49 equal-valued noun pairs from the 361 rows supply a second word?](https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/evidence.md) Zero of 418 BB and zero of 568 BH reserve continuations. Earlier to later noun in BB00016 with the same article status after a possible joining wāw, on the fixed catalogue reserve.
+
 - **No reliable support.** [Do equal abjad values restore those same local positions?](hidden-words-order/README.md) 8 wins, 8 losses and 21 ties. The rule linked different words only when they had equal abjad sums and equal lengths, excluding rearrangements of the same letters. Exact one-sided p = .598. The rule selected an order for 16 of 37 quartets and picked the printed order in 8 of them.
 
 - **No reliable support.** [Equal abjad sums for distinct words in the Book of Names](audit/audit.md) Small exploratory excess. 2.4% above shuffled words. Anagram pairs were 1.660 times expected and other pairs were 0.987 times expected. Only at the 10% screen. Raw p = .0099. Adjusted q = .0594, above .05. Anagrams share a sum by construction.
@@ -109,6 +111,12 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **No reliable support.** [Can table order recover two words from their unordered abjad values?](two-names/README.md) 331 of 1,300 when values differed and none of six equal pairs. A frequency rule scored 336 in the unequal group. The numbers came from the hidden words. No demonstrated advantage. Three recurring expressions accounted for 271 matches.
 
 - **No reliable support.** [Does ordering a familiar noun pair by the Báb’s list predict the exact continuation on a separate reserve?](two-names/README.md) Two of 178 exact, two reversed. The ordinary continuation baseline matched 16. The automatic rule missed all five of its overlapping cases. Descriptive comparison. The two successful phrases already occur in training texts.
+
+- **No reliable support.** [Do newly encountered joined words share values more often under historical abjad?](https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/evidence.md) Neither inventory met the two-reserve criterion. Unordered pairs were counted once, excluding automatic equalities. Both reserves had to reach .005. BH 28 of 15,876, p = .0752. BB 13 of 8,604, p = .4448. Each used 9,999 shuffled alphabets.
+
+- **No reliable support.** [Do the two successive rises of fourteen in BB00090 continue or transfer?](https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/evidence.md) The fourth word gives 154 against 184 predicted. No unbroken BH article triple among 14,192 has the two rises. BH11278 requires skipping two names. Exploratory check. The extra match in BB00040 is in the eighth testimony. Removing that record and the initial example leaves zero of 8,515 BB triples.
+
+- **No reliable support.** [Do three consecutive calls have two increments of fourteen or two of zero?](https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/evidence.md) Neither rule matched. There were 261 distinct BB triples and ten BH triples of the form يا X يا Y يا Z. Exploratory check. The shuffled medians were also zero. The BH sample is small.
 
 - **Inconclusive.** [If words can be drawn from anywhere in the text, how much does knowing the first one help?](word-bags/README.md) Thousands of possible sequences remain. Across 19 four-value bags, the median count in INBA 49 fell from 200,640 ordered sequences to 4,704 with the correct first word.
 
@@ -360,6 +368,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [Does the isolated word for striking in the Friday instruction identify one entire chapter?](friday-counts/arithmetic.md) Q 112 alone totals 1,002. The unprefixed word gives the named chapter. Keeping the conjunction or adding the opening invocation removes the match.
 
+- **Observed.** [Which distinct groups of three or four joined words share a value?](https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/evidence.md) All equal BB lists draw on the same four words worth 14. Three unordered triples and one quadruple occur in BB. None in 28,187 triples or 7,488 quadruples in BH.
+
 ## Name forms, letter changes and order
 
 **When to revisit.** Give a source-based transformation and a fresh eligible passage. Specify which written forms must be present and which positions they must occupy.
@@ -552,6 +562,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Does the order of thirteen shared passages extend to the other passages in the same two records?](products/route.md) The extension fails. The thirteen agree but the other material often moves. The earlier tablet also breaks order. All order reversals counted. 114 of 946 pairs reversed. After masking, 64 of 406 reversed. Four of eleven exact openings in their predicted intervals.
 
+- **No reliable support.** [Does the four-word group worth 14 recur within 25 tokens in Bahá’u’lláh’s Writings?](https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/evidence.md) No complete BH group. Four BB paragraphs contain all four. BH00291 paragraph 28 has three and lacks جواد. Descriptive search. A 25-token window within one paragraph, allowing an optional conjunction and article. No synonym substitutions.
+
 - **Inconclusive.** [Changed words in Qur’ánic echoes](quotation-review.md) Four passages located. Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
 
 - **Inconclusive.** [Can a quotation resolve readings in three selected source comparisons?](text-families/witnesses.md) Evidence for the separate word حيث and two contrasting prayer prepositions. The fish gloss failed. A printed version has من الحد حيث but the earlier pronoun differs. INBA 86 and 92 preserve near-identical prayers.
@@ -656,6 +668,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Inconclusive.** [Can the Báb’s use of an initial identify the Temple?](bab-clue/README.md) Two of four initials match. In the Arabic Súriy-i-Haykal, Bahá’u’lláh addresses four letters and names their attributes. The letters of Haykal occur at positions 1, 3, 1 and 3 in the four words.
 
+- **Inconclusive.** [Does يا سمي worth 121 identify the namesake as ‘Alí alone?](https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/README.md) No independent confirmation in six occurrences. Five records include a repeated address. One catalogue entry names Ḥusayn-‘Alí among the recipients.
+
 - **Observed.** [Does “before” reveal a compound given name?](blind/README.md) Name order matched ten times. Three distinct names matched the authorized English. In two separate tablets, ‘Alí before Akbar referred to two different people.
 
 - **Observed.** [Which two letters are spoken in Persian Hidden Word 77?](hidden-word-clues.md) Known name identified. The account releases two letters of a name before a voice calls a halt. ‘Abdu’l‑Bahá identifies them as B and H of Bahá.
@@ -685,6 +699,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Inconclusive.** [Do two reduced counts predict the other written totals?](two-counts/README.md) 304 succeeds and 454 misses. The two commentary passages instead give 304 and 328. The explicit three differences in BH00060 require full values.
 
 - **Inconclusive.** [Do the terminal verse beginnings independently select the wall?](friday-counts/arithmetic.md) The last two first words sum to 268. This is the sole match to a tested word value in 35 adjacent pairs. Relaxing adjacency gives seven pairs for 268.
+
+- **Inconclusive.** [Can the square of هو and the reference to a repeated yāʾ identify one expression?](https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/README.md) The published reading يا علي gives 121 and fits the letter counts. يا سمي also has one alif, two yāʾs and the same total. The antecedent of the letter clue is uncertain.
 
 - **Could not test.** [Does the continuation of the prayer on alif give a point total of 17?](fourteen/README.md) No explicit point total to score. The passage names fourteen stages and 31 alifs. Counting implied dots cannot verify a prediction of an explicit number.
 
