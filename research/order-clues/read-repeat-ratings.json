@@ -1,0 +1,1912 @@
+{
+  "mode": "repeat",
+  "model": "gpt-6.2-sol",
+  "readers": 4,
+  "note": "Two separate AI sessions per page. The two readers saw the same order, with no key. The raw assessments are observational data and include errors. Joint ratings of at least 2 screen for connected language. Check the proposed meaning and unresolved words separately. Sequence duplicates do not establish replication. Related selections are reused in the second trial.",
+  "summary": {
+    "best_scrambled_search": {
+      "items": 5,
+      "both_ge2": 0,
+      "either_ge2": 0,
+      "same_score": 5,
+      "counts": {
+        "11": 5
+      }
+    },
+    "best_shifted_search": {
+      "items": 5,
+      "both_ge2": 0,
+      "either_ge2": 0,
+      "same_score": 5,
+      "counts": {
+        "11": 5
+      }
+    },
+    "continuation": {
+      "items": 5,
+      "both_ge2": 0,
+      "either_ge2": 0,
+      "same_score": 5,
+      "counts": {
+        "11": 5
+      }
+    },
+    "near": {
+      "items": 5,
+      "both_ge2": 0,
+      "either_ge2": 0,
+      "same_score": 2,
+      "counts": {
+        "10": 3,
+        "11": 2
+      }
+    },
+    "output": {
+      "items": 5,
+      "both_ge2": 0,
+      "either_ge2": 1,
+      "same_score": 4,
+      "counts": {
+        "11": 4,
+        "21": 1
+      }
+    },
+    "prose": {
+      "items": 6,
+      "both_ge2": 6,
+      "either_ge2": 6,
+      "same_score": 5,
+      "counts": {
+        "22": 1,
+        "32": 1,
+        "33": 4
+      }
+    },
+    "related": {
+      "items": 5,
+      "both_ge2": 1,
+      "either_ge2": 1,
+      "same_score": 5,
+      "counts": {
+        "11": 4,
+        "22": 1
+      }
+    },
+    "related_prose": {
+      "items": 6,
+      "both_ge2": 5,
+      "either_ge2": 5,
+      "same_score": 5,
+      "counts": {
+        "11": 1,
+        "22": 2,
+        "23": 1,
+        "33": 2
+      }
+    },
+    "same_words": {
+      "items": 5,
+      "both_ge2": 0,
+      "either_ge2": 0,
+      "same_score": 5,
+      "counts": {
+        "11": 5
+      }
+    },
+    "start": {
+      "items": 5,
+      "both_ge2": 0,
+      "either_ge2": 0,
+      "same_score": 5,
+      "counts": {
+        "11": 5
+      }
+    }
+  },
+  "unique_by_kind": {
+    "best_scrambled_search": {
+      "items": 4,
+      "both_ge2": 0,
+      "either_ge2": 0,
+      "same_score": 4,
+      "counts": {
+        "11": 4
+      }
+    },
+    "best_shifted_search": {
+      "items": 4,
+      "both_ge2": 0,
+      "either_ge2": 0,
+      "same_score": 4,
+      "counts": {
+        "11": 4
+      }
+    },
+    "continuation": {
+      "items": 4,
+      "both_ge2": 0,
+      "either_ge2": 0,
+      "same_score": 4,
+      "counts": {
+        "11": 4
+      }
+    },
+    "near": {
+      "items": 4,
+      "both_ge2": 0,
+      "either_ge2": 0,
+      "same_score": 2,
+      "counts": {
+        "10": 2,
+        "11": 2
+      }
+    },
+    "output": {
+      "items": 4,
+      "both_ge2": 0,
+      "either_ge2": 1,
+      "same_score": 3,
+      "counts": {
+        "11": 3,
+        "21": 1
+      }
+    },
+    "prose": {
+      "items": 6,
+      "both_ge2": 6,
+      "either_ge2": 6,
+      "same_score": 5,
+      "counts": {
+        "22": 1,
+        "32": 1,
+        "33": 4
+      }
+    },
+    "related": {
+      "items": 5,
+      "both_ge2": 1,
+      "either_ge2": 1,
+      "same_score": 5,
+      "counts": {
+        "11": 4,
+        "22": 1
+      }
+    },
+    "related_prose": {
+      "items": 6,
+      "both_ge2": 5,
+      "either_ge2": 5,
+      "same_score": 5,
+      "counts": {
+        "11": 1,
+        "22": 2,
+        "23": 1,
+        "33": 2
+      }
+    },
+    "same_words": {
+      "items": 5,
+      "both_ge2": 0,
+      "either_ge2": 0,
+      "same_score": 5,
+      "counts": {
+        "11": 5
+      }
+    },
+    "start": {
+      "items": 4,
+      "both_ge2": 0,
+      "either_ge2": 0,
+      "same_score": 4,
+      "counts": {
+        "11": 4
+      }
+    }
+  },
+  "rows": [
+    {
+      "screen": "between/ar",
+      "kind": "output",
+      "pin": "BB00011",
+      "positions": [
+        28545,
+        28552,
+        28559,
+        28566,
+        28573,
+        28580,
+        28587
+      ],
+      "sequence": "3f6cc5abb6eb2080dd4593d9eaec7f89aa9fdef136484fd552fe695bb0a330cf",
+      "batch": 0,
+      "uid": "8EC357",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "The king, the holy, peace, the giver of security, the overseer, the mighty, the compeller. List of definite divine epithets.",
+          "unresolved": "—",
+          "recognized": "Qur’an 59:23"
+        },
+        {
+          "rating": 1,
+          "gloss": "The King, the Holy, Peace, the Granter of Security, the Overseer, the Mighty, the Compeller. A contiguous series of divine epithets.",
+          "unresolved": "-",
+          "recognized": "Quran 59:23"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "between/ar",
+      "kind": "best_scrambled_search",
+      "pin": "BB00178",
+      "positions": [
+        187,
+        41,
+        129,
+        12,
+        99,
+        217,
+        69
+      ],
+      "sequence": "871b77606dd83e3f1ecc783d640a98fc6f20c9cf89a96726d8a8296220b069ff",
+      "batch": 0,
+      "uid": "B45308",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Manifesting herself, elevated, independent, elevated, radiant, arrayed in glory, exalted. Feminine singular descriptors in a list.",
+          "unresolved": "—",
+          "recognized": "—"
+        },
+        {
+          "rating": 1,
+          "gloss": "Manifesting itself, elevated, independent, elevated, radiant, invested, exalted. A series of feminine singular descriptors without an expressed head.",
+          "unresolved": "متظهرة has uncertain nuance",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "between/ar",
+      "kind": "related",
+      "pin": "AB00015",
+      "positions": [
+        1134,
+        1156,
+        1179,
+        1217,
+        1278,
+        1298,
+        1340
+      ],
+      "sequence": "cd12a5dd58a71ee4c09c8cd7cae1c6196640848707ffa70d879d2683e090af68",
+      "batch": 0,
+      "uid": "0C196C",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "The trustee, the inheritor, the faithful, the one, the self-sufficient, the maker, the all-hearing. Definite epithets in a list.",
+          "unresolved": "—",
+          "recognized": "—"
+        },
+        {
+          "rating": 1,
+          "gloss": "The Trustee, the Inheritor, the Faithful, the One, the Self-Sufficient, the Maker, the All-Hearing. A series of definite epithets.",
+          "unresolved": "-",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "between/ar",
+      "kind": "start",
+      "pin": "BB00011",
+      "positions": [
+        28531,
+        28538,
+        28545,
+        28552,
+        28559,
+        28566,
+        28573
+      ],
+      "sequence": "b301832c5fda78ff8509c322cd8cc4625c76d4a6c284cb2ad5f43d20e1cd6615",
+      "batch": 0,
+      "uid": "7B28E2",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "The All-Merciful, the Ever-Merciful, the king, the holy, peace, the giver of security, the overseer. List of definite divine epithets.",
+          "unresolved": "—",
+          "recognized": "Qur’an 59:22–23, consecutive epithets with intervening wording absent"
+        },
+        {
+          "rating": 1,
+          "gloss": "The All-Merciful, the Especially Merciful, the King, the Holy, Peace, the Granter of Security, the Overseer. A series of definite epithets.",
+          "unresolved": "-",
+          "recognized": "Quran 59:22–23 epithets; intervening wording absent"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "after/ar",
+      "kind": "output",
+      "pin": "BB00011",
+      "positions": [
+        28545,
+        28552,
+        28559,
+        28566,
+        28573,
+        28580,
+        28587
+      ],
+      "sequence": "3f6cc5abb6eb2080dd4593d9eaec7f89aa9fdef136484fd552fe695bb0a330cf",
+      "batch": 0,
+      "uid": "F92210",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "The king, the holy, peace, the giver of security, the overseer, the mighty, the compeller. List of definite divine epithets.",
+          "unresolved": "—",
+          "recognized": "Qur’an 59:23"
+        },
+        {
+          "rating": 1,
+          "gloss": "The King, the Holy, Peace, the Granter of Security, the Overseer, the Mighty, the Compeller. A contiguous series of divine epithets.",
+          "unresolved": "-",
+          "recognized": "Quran 59:23"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "after/ar",
+      "kind": "best_scrambled_search",
+      "pin": "BB00178",
+      "positions": [
+        187,
+        41,
+        129,
+        12,
+        99,
+        217,
+        69
+      ],
+      "sequence": "871b77606dd83e3f1ecc783d640a98fc6f20c9cf89a96726d8a8296220b069ff",
+      "batch": 0,
+      "uid": "801C72",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Manifesting herself, elevated, independent, elevated, radiant, arrayed in glory, exalted. Feminine singular descriptors in a list.",
+          "unresolved": "—",
+          "recognized": "—"
+        },
+        {
+          "rating": 1,
+          "gloss": "Manifesting itself, elevated, independent, elevated, radiant, invested, exalted. A series of feminine singular descriptors without an expressed head.",
+          "unresolved": "متظهرة has uncertain nuance",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "after/ar",
+      "kind": "related",
+      "pin": "AB00305",
+      "positions": [
+        164,
+        173,
+        181,
+        191,
+        202,
+        221,
+        235
+      ],
+      "sequence": "4054a1007740b7a26772c4ed039bff4c50a9934c3609e7cbf36aa691121fafef",
+      "batch": 0,
+      "uid": "EA2709",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Stood out, became distinct, stood out, she/it rose, that, stood out, shone or brilliance. Mostly isolated verbal forms; bi-an is possible for bān.",
+          "unresolved": "Attachment of bān and reading of final form uncertain",
+          "recognized": "—"
+        },
+        {
+          "rating": 1,
+          "gloss": "Was distinguished, became distinct, was distinguished, rose, in that he was distinguished, shone. Several Arabic perfect forms and a possible conjunction form local joins.",
+          "unresolved": "بان may be a verb meaning became manifest; تلئلا uncertain",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "after/ar",
+      "kind": "start",
+      "pin": "BB00011",
+      "positions": [
+        28531,
+        28538,
+        28545,
+        28552,
+        28559,
+        28566,
+        28573
+      ],
+      "sequence": "b301832c5fda78ff8509c322cd8cc4625c76d4a6c284cb2ad5f43d20e1cd6615",
+      "batch": 0,
+      "uid": "4AAA19",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "The All-Merciful, the Ever-Merciful, the king, the holy, peace, the giver of security, the overseer. List of definite divine epithets.",
+          "unresolved": "—",
+          "recognized": "Qur’an 59:22–23, consecutive epithets with intervening wording absent"
+        },
+        {
+          "rating": 1,
+          "gloss": "The All-Merciful, the Especially Merciful, the King, the Holy, Peace, the Granter of Security, the Overseer. A series of definite epithets.",
+          "unresolved": "-",
+          "recognized": "Quran 59:22–23 epithets; intervening wording absent"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "after/fa",
+      "kind": "output",
+      "pin": "BH00125",
+      "positions": [
+        2297,
+        2475,
+        2619,
+        2622,
+        2625,
+        2628,
+        2631
+      ],
+      "sequence": "17d668e2df45884d728a8970f75d0ab534b0e744af298d9122d520c7550cca07",
+      "batch": 0,
+      "uid": "E9304A",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "The ruler, the mighty, the forgiving, the compassionate, the loving, the generous, the bountiful. Definite epithets in a list.",
+          "unresolved": "—",
+          "recognized": "—"
+        },
+        {
+          "rating": 1,
+          "gloss": "The Ruler, the Mighty, the Forgiving, the Compassionate, the Loving, the Generous, the Bountiful. A series of definite epithets.",
+          "unresolved": "-",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "after/fa",
+      "kind": "best_scrambled_search",
+      "pin": "BH00125",
+      "positions": [
+        2628,
+        2475,
+        2625,
+        2297,
+        2622,
+        2631,
+        2619
+      ],
+      "sequence": "b77121f249f1b5f74fd95efaa1718b3b8e3600aff5ca676c80f936f47b22f511",
+      "batch": 0,
+      "uid": "2536DB",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "The generous, the mighty, the loving, the ruler, the compassionate, the bountiful, the forgiving. Definite epithets in a list.",
+          "unresolved": "—",
+          "recognized": "—"
+        },
+        {
+          "rating": 1,
+          "gloss": "The Generous, the Mighty, the Loving, the Ruler, the Compassionate, the Bountiful, the Forgiving. A series of definite epithets.",
+          "unresolved": "-",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "after/fa",
+      "kind": "related",
+      "pin": "AB06276",
+      "positions": [
+        36,
+        43,
+        51,
+        60,
+        68,
+        76,
+        83
+      ],
+      "sequence": "589c504d476b9a99c592808eed75edc9d7d9887e3ec98fa6d89de92d70218e4e",
+      "batch": 0,
+      "uid": "97ABFE",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "The promised one of all; its sun, its moon/month, its season, its trees, its air. The latter five are nouns with third-person singular possessive suffixes.",
+          "unresolved": "Referent of suffix unspecified; attachment of list to opening unclear",
+          "recognized": "—"
+        },
+        {
+          "rating": 1,
+          "gloss": "Promised one of all, its sun, its moon, its season, its trees, its air. The first pair permits ezafe and the remaining items form a list with Persian possessive clitics.",
+          "unresolved": "Referent of possessive clitics and link to first pair unclear",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "after/fa",
+      "kind": "start",
+      "pin": "BH00527",
+      "positions": [
+        422,
+        433,
+        454,
+        487,
+        671,
+        709,
+        791
+      ],
+      "sequence": "18563991abfaeab102b515f61a4036fbc15c1747dac34b09a431117384ecd6e6",
+      "batch": 0,
+      "uid": "2BDD0B",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "The All-Glorious, owner, from and His providence, written, and His providence they have given. Persian dāde-and is plural perfect.",
+          "unresolved": "az lacks a clear complement; conjunctions and attachment uncertain",
+          "recognized": "—"
+        },
+        {
+          "rating": 1,
+          "gloss": "The All-Glorious, owner, from, and His care, written, and His care, they have given. The final Persian verb is plural and has no secure link to the preceding material.",
+          "unresolved": "مالك از وعنايته مرقوم",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "three/ar",
+      "kind": "output",
+      "pin": "BB00009",
+      "positions": [
+        2090,
+        2170,
+        2130,
+        2173,
+        2217,
+        2195,
+        2220,
+        2284,
+        2252
+      ],
+      "sequence": "2f24034fafe4efcc3da589d53f2020bca0469bee34b7601b0bd41ff007da7f2d",
+      "batch": 0,
+      "uid": "6DC6A9",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "God’s revelation; He/it; say; God; that/read; God; no… The opening is a genitive construction; qul and iqraʾ can be imperatives.",
+          "unresolved": "Intervening huwa and in/an, and roles of the repeated “God,” unclear",
+          "recognized": "—"
+        },
+        {
+          "rating": 1,
+          "gloss": "God's revelation, He or it, say God, indeed or if, read, God, no or not. A genitive phrase and possible imperative formula appear without secure larger syntax.",
+          "unresolved": "هو; ان اقرا الله لا",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "three/ar",
+      "kind": "best_scrambled_search",
+      "pin": "BB00011",
+      "positions": [
+        3126,
+        3129,
+        3145,
+        2935,
+        2984,
+        3055,
+        2958,
+        3161,
+        2981
+      ],
+      "sequence": "01164518799101663bf2290a9416e3c5ab6f73c0f3b5cb6c563142f3b94a6f6b",
+      "batch": 0,
+      "uid": "1AD6B7",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "O God, surely You are above/upon; whenever; You; Your sovereignty is over; surely You are… Vocative and several locally parseable expressions.",
+          "unresolved": "kullamā has no clear clause; both ʿalā complements unclear",
+          "recognized": "—"
+        },
+        {
+          "rating": 1,
+          "gloss": "O God, indeed You, upon, whenever, You, Your sovereignty, upon, indeed You are. The invocation and emphatic pronouns are recognizable, but the prepositions and temporal conjunction have no secure complements.",
+          "unresolved": "علي كلما انت سلطنتك علي",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "three/ar",
+      "kind": "related",
+      "pin": "AB00778",
+      "positions": [
+        244,
+        248,
+        246,
+        251,
+        255,
+        253,
+        258,
+        262,
+        260
+      ],
+      "sequence": "37f3db13d8f1717f981eaa7109d78004f4474decaf705cb5fdce623638686faa",
+      "batch": 0,
+      "uid": "C55000",
+      "readings": [
+        {
+          "rating": 2,
+          "gloss": "The abodes grew green, its cloud with a downpour; the gardens became lovely, with the flood of the basins it gushed. Al-diyār and al-riyāḍ are subjects of their preceding verbs.",
+          "unresolved": "Syntax of “its cloud” and subject of “gushed” uncertain",
+          "recognized": "—"
+        },
+        {
+          "rating": 2,
+          "gloss": "The dwellings grew green; His cloud; with a downpour; the gardens became elegant; with a flood; the basins streamed. The finite verbs agree with the inanimate plurals, but the intervening nouns do not all attach securely.",
+          "unresolved": "سحابه; attachment of بوائل and بسيل ambiguous",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "screen": "three/ar",
+      "kind": "start",
+      "pin": "BB00009",
+      "positions": [
+        27430,
+        27584,
+        27507,
+        27587,
+        27679,
+        27633,
+        27682,
+        27802,
+        27742
+      ],
+      "sequence": "cd210e0040a052b13f1110bd3cfae3fd33ecf2e66bd9e8831969f33ea1dba79b",
+      "batch": 0,
+      "uid": "6BACBF",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Indeed God is for the strivers; except God; with Our signs; say; God; from/who… First grouping permits an inna clause with prepositional predicate.",
+          "unresolved": "Exception and “with Our signs” have unclear attachments; later verbs and nouns do not connect securely",
+          "recognized": "—"
+        },
+        {
+          "rating": 1,
+          "gloss": "Indeed God, for the strivers, except God, with Our signs, say God, from or who. The prepositional phrases and exception lack a secure clause to attach to.",
+          "unresolved": "للمجاهدين الا الله باياتنا; function of من",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "three/fa",
+      "kind": "output",
+      "pin": "BH01456",
+      "positions": [
+        279,
+        293,
+        286,
+        296,
+        310,
+        303,
+        313,
+        341,
+        327
+      ],
+      "sequence": "a212ed5fbc149c2109e9d46087e3867d390244bb3126dc3d46ae9fee04e32f28",
+      "batch": 0,
+      "uid": "B031D2",
+      "readings": [
+        {
+          "rating": 2,
+          "gloss": "God; ʿAlī Ḥaydar; written. God is watching; God’s trusts/deposits; ʿAlī Ḥaydar; come/may come. “God is watching” permits a nominal clause; “trusts of God” is genitive.",
+          "unresolved": "Attachments of written, the deposits, and repeated name uncertain; āyad may be indicative or subjunctive",
+          "recognized": "—"
+        },
+        {
+          "rating": 1,
+          "gloss": "God, Ali-Haydar, written, God, observing or overseer, trusts of God, Ali-Haydar, aid or may He aid. The names and genitive phrase are identifiable, but their wider relations are insecure.",
+          "unresolved": "Attachment of مرقوم and ناظر; reading of ايد",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "three/fa",
+      "kind": "best_scrambled_search",
+      "pin": "BH00488",
+      "positions": [
+        420,
+        423,
+        439,
+        375,
+        414,
+        417,
+        393,
+        455,
+        411
+      ],
+      "sequence": "9b635e7e67f83211349479aa591984d9e9983d90fc503bfe12136bfa16e490e6",
+      "batch": 0,
+      "uid": "C2AEE1",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Upon them; tablets of names; and His providence marked as object; particular to the land or the particular land; upon them, upon them.",
+          "unresolved": "No clear verb for ʿināyatuhu rā; attachment of prepositions unclear",
+          "recognized": "—"
+        },
+        {
+          "rating": 1,
+          "gloss": "Upon them, tablets of names, and His care as marked object, specially designated, land, upon them, upon them. The genitive phrase and repeated Arabic prepositional phrases are local groupings.",
+          "unresolved": "Attachment of را مخصوص ارض and repeated عليهم",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "three/fa",
+      "kind": "related",
+      "pin": "AB00360",
+      "positions": [
+        128,
+        132,
+        130,
+        135,
+        141,
+        138,
+        144,
+        154,
+        149
+      ],
+      "sequence": "1620659d9382153a813e26e529f5d6706083fc803403499a56c4a2c4bce9cdaf",
+      "batch": 0,
+      "uid": "56634F",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Afflictions; my prince or princely; this prison and praise; blame; chain; fortunate; bond. “This prison” is a Persian demonstrative noun phrase.",
+          "unresolved": "Relations among afflictions, prince, praise, blame, chain and bond uncertain",
+          "recognized": "—"
+        },
+        {
+          "rating": 1,
+          "gloss": "Afflictions, my prince or lordly, this prison, and praise, blame, chain, fortunate, bond. This prison is a noun phrase and chain may be followed by a modifier, but the sequence lacks secure joins.",
+          "unresolved": "Affiliation of رزايا اميري and attachment of ستايش ملامت زنجير سعادتمند بند",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "three/fa",
+      "kind": "start",
+      "pin": "BH00075",
+      "positions": [
+        860,
+        880,
+        870,
+        883,
+        1007,
+        945,
+        1010,
+        1040,
+        1025
+      ],
+      "sequence": "9b2127cdd289420cc9a600f5345dee487a8870288ffa6d49d514733ff8eb0839",
+      "batch": 0,
+      "uid": "01C97E",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Object marker; and upon those two; mention plus object marker; upon those two He says/orders; written; upon him/it; one… Persian farmāyad can take the marked object “mention.”",
+          "unresolved": "Initial rā lacks its noun; marqūm attachment unclear",
+          "recognized": "—"
+        },
+        {
+          "rating": 1,
+          "gloss": "Object marker, and upon them both, mention, object marker, upon them both, he says, written, upon it, one. Persian honorific verb and Arabic prepositional phrases occur among isolated local groupings.",
+          "unresolved": "First را; attachment of ذكر را and both nearby عليهما phrases",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "after/ar",
+      "kind": "prose",
+      "pin": "BH00578",
+      "positions": [
+        319,
+        320,
+        321,
+        322,
+        323,
+        324,
+        325
+      ],
+      "sequence": "0a2a45742a2c513bd275a9a438f4cdc9a3aa7e2e548e4ebc71f8dadbdd72ca5e",
+      "batch": 0,
+      "uid": "975FFF",
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "And his desire is directed toward this beauty, which testifies to its own or his sanctity. Ilā introduces the predicate, and alladhī modifies “beauty.”",
+          "unresolved": "—",
+          "recognized": "—"
+        },
+        {
+          "rating": 3,
+          "gloss": "And his desire is toward this Beauty, which testifies to its sanctity. The prepositional phrase supplies the predicate and the relative clause modifies Beauty.",
+          "unresolved": "The subject of يشهد could be external; possessive referent ambiguous",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "screen": "after/fa",
+      "kind": "prose",
+      "pin": "BH01304",
+      "positions": [
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275
+      ],
+      "sequence": "e67d9ece56ca1bb4cefa17e26883df1dc2b3b34998d9a8050b19b269be2491e5",
+      "batch": 0,
+      "uid": "C8911D",
+      "readings": [
+        {
+          "rating": 2,
+          "gloss": "A station worthy of this, that from the eye of justice blood… “Worthy” qualifies “station”; ank(e) leads into an incomplete clause.",
+          "unresolved": "—",
+          "recognized": "—"
+        },
+        {
+          "rating": 2,
+          "gloss": "A station worthy that, from the eye of justice, blood. Persian ezafe can link station and worthy, and that opens a complement with a prepositional phrase and noun before the right edge.",
+          "unresolved": "Function of خون awaits continuation",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "screen": "between/ar",
+      "kind": "prose",
+      "pin": "BH03975",
+      "positions": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "sequence": "e00b0c9df21336209997ec5195fe9e32ffe2e9b52d4ae53e61eb56945ebecb71",
+      "batch": 0,
+      "uid": "C1DA89",
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "By My own self. And do not take for yourself a protector apart from Me. This… The prohibition has wali as object and laka as beneficiary.",
+          "unresolved": "—",
+          "recognized": "—"
+        },
+        {
+          "rating": 3,
+          "gloss": "By Myself, and do not take a protector for yourself apart from Me. The prohibition governs a direct object and a qualifying phrase, with this at the open right edge.",
+          "unresolved": "هذا at right edge",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "screen": "between/fa",
+      "kind": "prose",
+      "pin": "BH00924",
+      "positions": [
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147
+      ],
+      "sequence": "12d7bde267702122b957fab8e1e6701f54b643bd424c608473e06d293c4a7763",
+      "batch": 0,
+      "uid": "E1F919",
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "He is or will be looking at her/it after that which the atoms attest, or after the atoms attest. Nāẓiran is the predicate of yakūnu; “atoms” is subject of tashhadu.",
+          "unresolved": "—",
+          "recognized": "—"
+        },
+        {
+          "rating": 2,
+          "gloss": "He is or may be looking at her or it, after that which the particles witness. The participle governs a prepositional complement and the time expression introduces a relative, with its resumptive role implicit or open.",
+          "unresolved": "Reference of الذي and إليها ambiguous",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "screen": "three/ar",
+      "kind": "prose",
+      "pin": "BH01031",
+      "positions": [
+        431,
+        432,
+        433,
+        434,
+        435,
+        436,
+        437,
+        438,
+        439
+      ],
+      "sequence": "02e2f9bb58a3be97b39575b4d98c06ebf74f7809dd7b365a991d672f7ffea281",
+      "batch": 0,
+      "uid": "295D69",
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "And we ask God for them for every good that He sent down in His Book. Indeed He… The relative clause qualifies “good,” and “it” resumes it.",
+          "unresolved": "—",
+          "recognized": "—"
+        },
+        {
+          "rating": 3,
+          "gloss": "And we ask God for them for every good thing He sent down in His book. The relative sense is supplied by the asyndetic clause modifying indefinite good, with indeed He at the open right edge.",
+          "unresolved": "-",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "screen": "three/fa",
+      "kind": "prose",
+      "pin": "BH00131",
+      "positions": [
+        725,
+        726,
+        727,
+        728,
+        729,
+        730,
+        731,
+        732,
+        733
+      ],
+      "sequence": "f198e840ad525cbf202b078c560923493df8119b950cd327432823c7f48cb200",
+      "batch": 0,
+      "uid": "0BAD27",
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "Let him/her say, or he/she should say, that he/she and the others cling to fabricated claims of having been wronged, falsehoods/of liars, so that perhaps… The coordinated subject takes the plural “cling to.”",
+          "unresolved": "kadhaba may be “liars” or “falsehoods”; attachment uncertain",
+          "recognized": "—"
+        },
+        {
+          "rating": 3,
+          "gloss": "That he should say. He and the others cling to the fabricated victimhood of liars so that perhaps. The second finite verb agrees with the compound subject and governs a prepositional complement, with the last subordinate clause open right.",
+          "unresolved": "او could also be the postposed subject of بگويد",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "screen": "between/ar",
+      "kind": "same_words",
+      "pin": "BB00011",
+      "positions": [
+        28566,
+        28559,
+        28580,
+        28587,
+        28552,
+        28573,
+        28545
+      ],
+      "sequence": "e278e1df5b42d07d560c4f9372a65c0b67b2b172c5a507eb37c9c2d941aab14a",
+      "batch": 1,
+      "uid": "EE94AF",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "The Granter of Security, the Peace, the Mighty, the Compeller, the Holy, the Overseer, the King. Definite epithets in a list.",
+          "unresolved": "-",
+          "recognized": "Epithets recognizable from Qur’an 59:23."
+        },
+        {
+          "rating": 1,
+          "gloss": "Definite divine epithets: giver of security, peace, mighty, compeller, holy, overseer, king.",
+          "unresolved": "-",
+          "recognized": "Qur’an 59:23 vocabulary in a different order"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "between/ar",
+      "kind": "near",
+      "pin": "BB00011",
+      "positions": [
+        28549,
+        28556,
+        28563,
+        28570,
+        28577,
+        28584,
+        28591
+      ],
+      "sequence": "17e17c8581c051ff8b3c709a1fdcd47f2cd1a708785d14f48700ebd952605986",
+      "batch": 1,
+      "uid": "A575B7",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "A particle repeated seven times, most naturally illā, ‘except,’ with neither side of an exception supplied.",
+          "unresolved": "الا could also represent alā, ‘behold’ or ‘is it not.’",
+          "recognized": "-"
+        },
+        {
+          "rating": 0,
+          "gloss": "Seven occurrences of an unvocalized particle, ordinarily “except” or “unless,” without anything for it to govern.",
+          "unresolved": "Ambiguous vocalization of الا",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "between/ar",
+      "kind": "continuation",
+      "pin": "BB00011",
+      "positions": [
+        28580,
+        28587,
+        28594,
+        28601,
+        28608,
+        28615,
+        28622
+      ],
+      "sequence": "f5c4a621d8a6145595c837cd8fe38d300bb72fd200c5c6e72a01dce59c747314",
+      "batch": 1,
+      "uid": "BA73B3",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "The Mighty, the Compeller, the Supremely Great, the Glorified, the All-Knowing, the Creator, the Originator. Definite epithets in a list.",
+          "unresolved": "-",
+          "recognized": "Several epithets recognizable from Qur’an 59:23–24."
+        },
+        {
+          "rating": 1,
+          "gloss": "Definite epithets and a glorification form in juxtaposition: mighty, compeller, supreme, glory, all-knowing, creator, originator.",
+          "unresolved": "السبحان is an unusual definite glorification form",
+          "recognized": "Qur’an 59:23–24 vocabulary mixed with other forms"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "between/ar",
+      "kind": "best_shifted_search",
+      "pin": "BB00011",
+      "positions": [
+        21639,
+        21648,
+        21657,
+        21666,
+        21675,
+        21684,
+        21693
+      ],
+      "sequence": "6985b6fb21f84e6ea9c995b6bd583ea24a3385415689bd55a1b1bd8562faa255",
+      "batch": 1,
+      "uid": "572BAD",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "My God repeated seven times. Vocative reading with first-person possessive.",
+          "unresolved": "-",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "“My God” repeated six times as an invocation.",
+          "unresolved": "-",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "after/ar",
+      "kind": "same_words",
+      "pin": "BB00011",
+      "positions": [
+        28566,
+        28559,
+        28573,
+        28545,
+        28580,
+        28587,
+        28552
+      ],
+      "sequence": "fb8bccca54b4b3d860a34da5096f2250fcfe68dcb3dc60c56431d48400a0492f",
+      "batch": 1,
+      "uid": "86AC88",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "The Granter of Security, the Peace, the Overseer, the King, the Mighty, the Compeller, the Holy. Definite epithets in a list.",
+          "unresolved": "-",
+          "recognized": "Epithets recognizable from Qur’an 59:23."
+        },
+        {
+          "rating": 1,
+          "gloss": "Definite divine epithets: giver of security, peace, overseer, king, mighty, compeller, holy.",
+          "unresolved": "-",
+          "recognized": "Qur’an 59:23 vocabulary in a different order"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "after/ar",
+      "kind": "near",
+      "pin": "BB00011",
+      "positions": [
+        28549,
+        28556,
+        28563,
+        28570,
+        28577,
+        28584,
+        28591
+      ],
+      "sequence": "17e17c8581c051ff8b3c709a1fdcd47f2cd1a708785d14f48700ebd952605986",
+      "batch": 1,
+      "uid": "6C2A56",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "A particle repeated seven times, most naturally illā, ‘except,’ with neither side of an exception supplied.",
+          "unresolved": "الا could also represent alā, ‘behold’ or ‘is it not.’",
+          "recognized": "-"
+        },
+        {
+          "rating": 0,
+          "gloss": "Seven occurrences of an unvocalized particle, ordinarily “except” or “unless,” without anything for it to govern.",
+          "unresolved": "Ambiguous vocalization of الا",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "after/ar",
+      "kind": "continuation",
+      "pin": "BB00011",
+      "positions": [
+        28580,
+        28587,
+        28594,
+        28601,
+        28608,
+        28615,
+        28622
+      ],
+      "sequence": "f5c4a621d8a6145595c837cd8fe38d300bb72fd200c5c6e72a01dce59c747314",
+      "batch": 1,
+      "uid": "EF06DC",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "The Mighty, the Compeller, the Supremely Great, the Glorified, the All-Knowing, the Creator, the Originator. Definite epithets in a list.",
+          "unresolved": "-",
+          "recognized": "Several epithets recognizable from Qur’an 59:23–24."
+        },
+        {
+          "rating": 1,
+          "gloss": "Definite epithets and a glorification form in juxtaposition: mighty, compeller, supreme, glory, all-knowing, creator, originator.",
+          "unresolved": "السبحان is an unusual definite glorification form",
+          "recognized": "Qur’an 59:23–24 vocabulary mixed with other forms"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "after/ar",
+      "kind": "best_shifted_search",
+      "pin": "BB00011",
+      "positions": [
+        21630,
+        21639,
+        21648,
+        21657,
+        21666,
+        21675,
+        21684
+      ],
+      "sequence": "6985b6fb21f84e6ea9c995b6bd583ea24a3385415689bd55a1b1bd8562faa255",
+      "batch": 1,
+      "uid": "54EF89",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "My God repeated seven times. Vocative reading with first-person possessive.",
+          "unresolved": "-",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "“My God” repeated seven times as an invocation.",
+          "unresolved": "-",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "after/fa",
+      "kind": "same_words",
+      "pin": "BH00125",
+      "positions": [
+        2297,
+        2631,
+        2628,
+        2622,
+        2619,
+        2475,
+        2625
+      ],
+      "sequence": "05d00dd9b91234d1771f1ae5e72aa6cfa0cce421c19b56fec5453c4426d42a19",
+      "batch": 1,
+      "uid": "F0C855",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "The Judge, the Bountiful, the Generous, the Compassionate, the Forgiving, the Mighty, the Loving. Definite divine epithets in a list.",
+          "unresolved": "الفضال is an uncommon intensive form.",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Seven coordinated-by-juxtaposition epithets: the ruler, munificent, generous, tender, forgiving, mighty, loving.",
+          "unresolved": "-",
+          "recognized": "Divine-name litany"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "after/fa",
+      "kind": "near",
+      "pin": "BH00125",
+      "positions": [
+        2301,
+        2479,
+        2623,
+        2626,
+        2629,
+        2632,
+        2635
+      ],
+      "sequence": "c641c76449c5e7f83f7a0bbe4b19cd8b338bc6e5422ec1b499bab13030c9820d",
+      "batch": 1,
+      "uid": "1EF066",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "And indeed he/it; writing or تحرير; indeed he/it repeated four times; the Merciful. The final إنه الرحيم reads ‘indeed He is the Merciful.’",
+          "unresolved": "تحرير and the earlier emphatic pronouns have unclear attachment.",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "“And indeed it is a writing/editing” is possible locally; repeated “indeed he/it” leads to “indeed He is the Merciful.”",
+          "unresolved": "Predicates of the internal انه repetitions",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "after/fa",
+      "kind": "continuation",
+      "pin": "BH00527",
+      "positions": [
+        814,
+        838,
+        853,
+        890,
+        1012,
+        1107,
+        1126
+      ],
+      "sequence": "d12f65c665d8d3d350132cd1ca8584a02d968d7fef76af4baf2939f14a0cd101",
+      "batch": 1,
+      "uid": "5F0F5B",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "The All-Glorious; a writ to the All-Glorious Presence; and His care; mention and mention, or he mentioned and mentioned. Persian address phrase and local Arabic pairings.",
+          "unresolved": "The initial الابهي and وعنايته have uncertain attachment.",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "“The All-Glorious”; a draft or warrant; “to the All-Glorious Presence and His care”; “mention, and mention” or “he mentioned, and he mentioned.” No clear governing clause.",
+          "unresolved": "Attachment of الابهي and برات",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "after/fa",
+      "kind": "best_shifted_search",
+      "pin": "BH00789",
+      "positions": [
+        162,
+        165,
+        168,
+        184,
+        187,
+        190,
+        193
+      ],
+      "sequence": "328d3a03eaa47a345f420fcd7e23efd339d462fdc6ad43228d00795a20d318ae",
+      "batch": 1,
+      "uid": "5CB200",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Exalted is He, or come (feminine singular), repeated on either side of ‘diseases.’ Stock verb or imperative without a connection to the noun.",
+          "unresolved": "امراض has no clear syntactic role.",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "“Exalted is He” or “come!” repeated around “diseases,” which does not have a clear role.",
+          "unresolved": "امراض and vocalization of تعالي",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "three/ar",
+      "kind": "same_words",
+      "pin": "BB00009",
+      "positions": [
+        2220,
+        2195,
+        2252,
+        2090,
+        2284,
+        2130,
+        2173,
+        2170,
+        2217
+      ],
+      "sequence": "11d82bd08d04b4ea4113d0465846016557d6c0e202ff7cd33a3c50d4963e9af8",
+      "batch": 1,
+      "uid": "B859D4",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Read/recite; that no…; the sending-down of God; he/it; say; God God. Local construct تنزيل الله and isolated imperatives.",
+          "unresolved": "The scope of ان لا and the attachment of هو and the final repeated الله are unclear.",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "“Read/recite”; “that no/not”; “sending down of God”; “he/it”; “say”; “God, God.” The two commands do not produce a connected reading in this order.",
+          "unresolved": "Construction after اقرا and attachment of هو",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "three/ar",
+      "kind": "near",
+      "pin": "BB00009",
+      "positions": [
+        2094,
+        2174,
+        2134,
+        2177,
+        2221,
+        2199,
+        2224,
+        2288,
+        2256
+      ],
+      "sequence": "35cafa9db92f4c4977c92a4a23649c5d7c871b99f9b7e4fe74b4288d545cd491",
+      "batch": 1,
+      "uid": "4843D3",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "And indeed he/it; then whoever decreed or fulfilled; and whoever, or and from; in the name of the people of…; descended, or sent down; who/which; surely rich, or for one who is rich. Local readings without a sustained construction.",
+          "unresolved": "Attachments around ومن, أهل, and الذي are unclear.",
+          "recognized": "-"
+        },
+        {
+          "rating": 0,
+          "gloss": "Possible units include “and indeed he,” “so whoever decreed,” “and whoever,” “in the name of the people,” “descended/was revealed,” and “who.” No stable reading links them.",
+          "unresolved": "Scope of انه, the two من forms and الذي, and reading of لغني",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "three/ar",
+      "kind": "continuation",
+      "pin": "BB00009",
+      "positions": [
+        27805,
+        27911,
+        27858,
+        27914,
+        28094,
+        28004,
+        28097,
+        28201,
+        28149
+      ],
+      "sequence": "3046d7ffaff8a87b6a81c7c4e6c9fe678ae808dc4f83aefa306659e3234d5d13",
+      "batch": 1,
+      "uid": "443712",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "God; and those; alif-lām-mīm-ṣād; God; before the remembrance or mention of God; a judgment or he ruled. تلقاء governs the construct ذكر الله.",
+          "unresolved": "المرا is unclear, possibly letter names. Attachments of المص and حكم are open.",
+          "recognized": "المص is recognizable as the opening letters of Qur’an 7."
+        },
+        {
+          "rating": 1,
+          "gloss": "Possible letter strings, “God,” “and those,” and “opposite the remembrance of God.” Final حكم could be “judgment” or “he judged.”",
+          "unresolved": "المرا, المص and attachment of حكم",
+          "recognized": "المص matches the opening letters of Qur’an 7"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "three/ar",
+      "kind": "best_shifted_search",
+      "pin": "BB00678",
+      "positions": [
+        1260,
+        1348,
+        1304,
+        1351,
+        1529,
+        1440,
+        1532,
+        1620,
+        1576
+      ],
+      "sequence": "bfc62921457d590d3a84d3693379465dc2153853e8f7d25cb5820214476662a1",
+      "batch": 1,
+      "uid": "55FDAF",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "The Beauty, the Majesty, then; the sequence repeats three times. Definite nouns juxtaposed and linked across repeats by ثم.",
+          "unresolved": "The relation between الجمال and الجلال is unspecified.",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "“Beauty, majesty, then” repeated three times. The paired definite nouns have no expressed relation beyond juxtaposition.",
+          "unresolved": "-",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "three/fa",
+      "kind": "same_words",
+      "pin": "BH01456",
+      "positions": [
+        279,
+        293,
+        310,
+        286,
+        341,
+        327,
+        303,
+        296,
+        313
+      ],
+      "sequence": "99bf2dc9f90b0b408feaa28fb84758a36d5ec6f6b39c1dc1e8109578a5bd3fea",
+      "batch": 1,
+      "uid": "5C38EB",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "God; ʿAlī Ḥaydar; observing or overseer; written; ʿAlī Ḥaydar; may He aid; the trusts of God; God. Local Persian/Arabic readings include the possessive امانات الله.",
+          "unresolved": "The relation of ناظر مرقوم and the reading or attachment of ايد are unclear.",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "God; Ali-Haydar; “supervising what is written” or a title beside “written”; Ali-Haydar; “may [He] strengthen”; “God’s trusts”; God.",
+          "unresolved": "Attachment of the two names, ناظر مرقوم and final الله",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "three/fa",
+      "kind": "near",
+      "pin": "BH01456",
+      "positions": [
+        283,
+        297,
+        290,
+        300,
+        314,
+        307,
+        317,
+        345,
+        331
+      ],
+      "sequence": "a0568628058dfb2942b999415cd587ad73ccd8d736edc1a5d6e53c78c15951a7",
+      "batch": 1,
+      "uid": "CA2049",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Was; sending; with/to; about; a letter; the Beloved or beloved; sending; and His care and joy. Local verbal-noun and noun readings, with Persian بارهٴ مكتوبي potentially ‘concerning a letter.’",
+          "unresolved": "The relation of نزد, محبوب, and the repeated ارسال is unclear.",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "“Was,” “sending,” “to/at,” “concerning a letter,” “beloved,” “sending,” “and his care,” “and joy/he rejoiced.” There are local pairings but no stable clause.",
+          "unresolved": "Attachment of نزد and the two ارسال occurrences; reference of عنايته",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "three/fa",
+      "kind": "continuation",
+      "pin": "BH00075",
+      "positions": [
+        1043,
+        1079,
+        1061,
+        1082,
+        1094,
+        1088,
+        1097,
+        1225,
+        1161
+      ],
+      "sequence": "d5d117f2062d245ef84f6f80963e99b64a3201596c75b9f7938f5c5e1f6cbda3",
+      "batch": 1,
+      "uid": "A4843A",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Tablet; upon him/it; may they become; written; upon him/it; Excellency; to the presence; upon him/it; meeting. Local groups include Persian مرقوم عليه, ‘written on it’ or ‘written to him.’",
+          "unresolved": "شوند and لقا have uncertain attachment.",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "“Tablet,” “upon him/it,” “may they become,” “written,” “upon him/it,” “honored person,” “to the presence,” “upon him/it,” “meeting.” Several local administrative forms.",
+          "unresolved": "Attachment of عليه, شوند and لقا",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "three/fa",
+      "kind": "best_shifted_search",
+      "pin": "BH00232",
+      "positions": [
+        953,
+        959,
+        956,
+        962,
+        968,
+        965,
+        971,
+        977,
+        974
+      ],
+      "sequence": "bd434fc424f6e2f40036ce9848e56c0c6bfe000439b660fad5301413306c68fa",
+      "batch": 1,
+      "uid": "AA753F",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "And what from this repeated three times. Persian چه may be interrogative or the start of a correlative construction.",
+          "unresolved": "The governing verb or larger construction is open.",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "“And what of this?” repeated three times. Each unit has an interrogative and a prepositional phrase.",
+          "unresolved": "-",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "after/ar",
+      "kind": "related_prose",
+      "pin": "AB02485",
+      "positions": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "sequence": "8916911e1ddd952c28f0d5987bdcdd1a7c49b3fc6c6dc80adfa22819fc3ea0e1",
+      "batch": 1,
+      "uid": "463BC4",
+      "readings": [
+        {
+          "rating": 2,
+          "gloss": "To God, whose light shone, whose manifestation became manifest, and who, or whose next subject, breathed in fragrance or took a breath. Relative الذي governs coordinated perfect verbs.",
+          "unresolved": "تنسم has an open subject or complement.",
+          "recognized": "-"
+        },
+        {
+          "rating": 2,
+          "gloss": "“To God, whose light shone and whose manifestation became apparent”; the coordinated “and [he/it] breathed or caught a breeze” is cut off.",
+          "unresolved": "-",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "screen": "after/fa",
+      "kind": "related_prose",
+      "pin": "AB10220",
+      "positions": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "sequence": "42317915bf5ffb31d95f0d27e94a0dc173e8f2840ab9fd09a3df7d200f3aeef3",
+      "batch": 1,
+      "uid": "A4D1A8",
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "May they increase day by day in steadfastness, attraction, and ardor. Persian بر governs the three coordinated nouns and بيفزايند is third-person plural subjunctive.",
+          "unresolved": "-",
+          "recognized": "-"
+        },
+        {
+          "rating": 3,
+          "gloss": "May they increase day by day in steadfastness, attraction and ardor. The verb is third-person plural subjunctive.",
+          "unresolved": "-",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "screen": "between/ar",
+      "kind": "related_prose",
+      "pin": "AB00527",
+      "positions": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "sequence": "505f5203c3700c795bc0ae58dfd7d6f597f1f95805e8d498a8f6e90baa4a4012",
+      "batch": 1,
+      "uid": "926C67",
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "And they became acquainted with Your secrets and grasped the symbols of Your Book and the indications in Your pages. Two coordinated verbs, the second with coordinated objects. Both verbs can also be plural imperatives.",
+          "unresolved": "-",
+          "recognized": "-"
+        },
+        {
+          "rating": 3,
+          "gloss": "“And they became acquainted with Your secrets and grasped the symbols of Your book and the allusions of Your pages.” Two plural verbs share a subject.",
+          "unresolved": "-",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "screen": "between/fa",
+      "kind": "related_prose",
+      "pin": "AB07420",
+      "positions": [
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "sequence": "470b6db4e37651263e17ea3438f41ddab7ff3f73d94312ec7aa8eac5def5135b",
+      "batch": 1,
+      "uid": "5106F0",
+      "readings": [
+        {
+          "rating": 2,
+          "gloss": "That the foundation of these faithless people is how weak and full of… Persian كه introduces the dependent clause, بنيان takes a possessive complement, and چقدر modifies the predicate.",
+          "unresolved": "پر leaves its complement open.",
+          "recognized": "-"
+        },
+        {
+          "rating": 2,
+          "gloss": "“That/how very shaky and full [of …] the foundation of these faithless ones [is].” Coordinated predicate is cut off after “full.”",
+          "unresolved": "-",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "screen": "three/ar",
+      "kind": "related_prose",
+      "pin": "AB03035",
+      "positions": [
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104
+      ],
+      "sequence": "967691595996c6a64fcc92b58b1cc7f899d035c8cfb52809a92db8df94d813d3",
+      "batch": 1,
+      "uid": "FD4F92",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "O Glory of the All-Glorious; to the Most Exalted Assembly; nevertheless you see the bahl from/of… Vocative and prepositional groups, with ترى possibly governing البهل.",
+          "unresolved": "البهل is uncertain, possibly cursing or imprecation. Final من is open.",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "“O Glory of the All-Glorious”; “to the Supreme Concourse”; “even so you see”; “from” introduces an unfinished complement.",
+          "unresolved": "البهل may mean the free or unrestrained, but its intended sense is unclear",
+          "recognized": "Bahá’í invocation Yá Bahá’u’l-Abhá"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "screen": "three/fa",
+      "kind": "related_prose",
+      "pin": "AB04199",
+      "positions": [
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144
+      ],
+      "sequence": "3bac58b7b739eea6b364a134c3ce81382d2e517514baefd13b545a30d003bbd1",
+      "batch": 1,
+      "uid": "6E91B8",
+      "readings": [
+        {
+          "rating": 2,
+          "gloss": "To Bombay it was sent on account of Your Excellency’s stay there. Persian destination before the causal phrase and passive verb. مقصود opens a following thought or is a postponed subject, ‘the intended thing.’",
+          "unresolved": "مقصود has uncertain attachment.",
+          "recognized": "-"
+        },
+        {
+          "rating": 3,
+          "gloss": "It was sent to Bombay because of your stay there. “Purpose” follows the completed passive clause and may open the next sentence.",
+          "unresolved": "-",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    }
+  ]
+}
