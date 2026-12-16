@@ -44,7 +44,7 @@ The same six words occur before both possible endings in the long reading.
 
 </div>
 
-Following the second occurrence after reading through the first skips 30 words. The sentence still ends normally. A separate عند in the final clause also differs, and a crowded من needs a better reading. [All possible cuts](araf-clauses.json) show that seven adjacent starting points give the very same shortened text. A similar alignment can account for two absent titles in [rank IV of Bayanic C](https://bayanic.com/lib/scan/sacred/Point/Asma/two/ASMAC-073.jpg).
+Following the second occurrence after reading through the first skips 30 words. The sentence still ends normally. A separate عند in the final clause also differs, and a crowded من needs a better reading. [All possible cuts](araf-clauses.json) show that seven adjacent starting points give the very same shortened text. A similar alignment can account for two absent titles in [rank IV of Bayanic C](https://bayanic.com/lib/scan/sacred/Point/Asma/two/ASMAC-073.jpg). Different readings of two small words in C each change one edit in the alignment with H. [Both alternatives are scored](araf-witnesses.md#uncertain-words-in-c).
 
 This is a possible explanation of the differences. It does not establish a scribal mistake, the direction of copying or which words the Báb originally wrote. In particular, a longer copy can contain an expansion. A critical edition would need to examine other manuscripts, their history, corrections and physical features.
 

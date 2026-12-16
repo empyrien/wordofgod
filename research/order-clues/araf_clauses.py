@@ -153,10 +153,12 @@ def main(path, details):
     assert small == expected
     assert groups[4217][4:29] == rank4("INBA")
     pool = {"INBA": small, "C": initial("ACBD")}
+    pool["C_alt"] = ["يصف" if u == "يوصف" else u for u in pool["C"]]
     for mn, raised in product((True, False), repeat=2):
         code = "H" + ("_min" if mn else "_no_min") + ("_raised" if raised else "_no_raised")
         pool[code] = initial("ACBED", mn, raised)
     fourth = {tag: rank4(tag) for tag in ("INBA", "H", "C")}
+    fourth["C_alt"] = ["ارتقاء" if u == "ارتفاعه" else u for u in fourth["C"]]
     scores = {}
     cuts = {}
 
@@ -166,15 +168,18 @@ def main(path, details):
     for src, long in pool.items():
         if not src.startswith("H"):
             continue
-        for label, n in (("INBA", 30), ("C", 15)):
+        for label, n in (("INBA", 30), ("C", 15), ("C_alt", 15)):
             b = pool[label]
             compare("I/" + src + "/" + label, long, b, n)
             if n != len(long) - len(b):
                 compare("I/" + src + "/" + label + "/length", long, b, len(long) - len(b))
     compare("I/C/INBA", pool["C"], small, 15)
     compare("I/C/INBA/length", pool["C"], small, len(pool["C"]) - len(small))
+    compare("I/C_alt/INBA", pool["C_alt"], small, 15)
+    compare("I/C_alt/INBA/length", pool["C_alt"], small, len(pool["C_alt"]) - len(small))
     for key in ["INBA", "H"]:
-        compare("IV/" + key + "/C", fourth[key], fourth["C"], 12)
+        for reading in ("C", "C_alt"):
+            compare("IV/" + key + "/" + reading, fourth[key], fourth[reading], 12)
     assert scores["I/H_min_raised/C"]["other_edits"] == 0
     assert scores["I/H_min_raised/INBA"]["other_edits"] == 1
     assert scores["IV/H/C"]["other_edits"] == 0
