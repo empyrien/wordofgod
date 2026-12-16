@@ -1,0 +1,5446 @@
+{
+  "counts": {
+    "BB": {
+      "works": 649,
+      "tokens": 1418393,
+      "single_or_more.بعد": 4053,
+      "single_or_more.قبل": 3577,
+      "back_end": 0,
+      "stair.3.بعد.n": 112,
+      "stair.3.بعد.same": 108,
+      "stair.1.بعد.n": 445,
+      "stair.1.بعد.same": 434,
+      "stair.1.قبل.n": 366,
+      "stair.1.قبل.same": 364,
+      "stair.3.قبل.n": 63,
+      "stair.3.قبل.same": 63,
+      "exact.قبل.subject.2": 8,
+      "flex.بعد.subject.2": 15,
+      "flex.قبل.subject.2": 11,
+      "end_forward": 42,
+      "open_forward": 24,
+      "both_forward.1": 15,
+      "exact.قبل.other.2": 8,
+      "exact.بعد.other.2": 6,
+      "exact.بعد.subject.2": 12,
+      "flex.قبل.other.2": 9,
+      "flex.بعد.other.2": 8,
+      "stair.1.قبل.up": 2,
+      "exact.بعد.subject.3": 4,
+      "exact.بعد.subject.4": 4,
+      "flex.بعد.subject.3": 4,
+      "flex.بعد.subject.4": 4,
+      "both_forward.2": 3,
+      "both_forward.3": 2,
+      "both_forward.4": 3,
+      "stair.1.بعد.up": 9,
+      "stair.3.بعد.up": 4,
+      "stair.1.بعد.other": 2,
+      "ordinals": 2,
+      "ordinal_opportunity": 0,
+      "ordinal_right": 0
+    },
+    "BB00005": {
+      "works": 1,
+      "tokens": 97246,
+      "exact.بعد.subject.2": 7,
+      "exact.بعد.subject.4": 1,
+      "exact.قبل.subject.2": 1,
+      "flex.بعد.subject.2": 8,
+      "flex.قبل.subject.2": 2,
+      "flex.بعد.subject.4": 1,
+      "single_or_more.بعد": 307,
+      "single_or_more.قبل": 195,
+      "open_forward": 5,
+      "end_forward": 32,
+      "both_forward.1": 4,
+      "both_forward.2": 1,
+      "back_end": 0,
+      "stair.1.بعد.n": 29,
+      "stair.1.بعد.same": 26,
+      "stair.3.بعد.n": 24,
+      "stair.3.بعد.same": 22,
+      "stair.3.بعد.up": 2,
+      "stair.1.بعد.up": 2,
+      "stair.1.بعد.down": 1,
+      "stair.1.قبل.n": 10,
+      "stair.1.قبل.same": 10,
+      "stair.3.قبل.n": 4,
+      "stair.3.قبل.same": 4
+    },
+    "BH": {
+      "works": 11658,
+      "tokens": 4103623,
+      "single_or_more.بعد": 6379,
+      "single_or_more.قبل": 10397,
+      "back_end": 0,
+      "stair.1.بعد.n": 75,
+      "stair.1.بعد.same": 75,
+      "stair.1.قبل.n": 212,
+      "stair.1.قبل.same": 212,
+      "exact.قبل.other.2": 19,
+      "flex.قبل.other.2": 29,
+      "flex.بعد.other.2": 6,
+      "exact.بعد.other.2": 4,
+      "exact.قبل.other.3": 1,
+      "flex.قبل.other.3": 2,
+      "exact.قبل.subject.2": 3,
+      "flex.قبل.subject.2": 6,
+      "exact.بعد.subject.2": 3,
+      "flex.بعد.subject.2": 3,
+      "stair.3.قبل.n": 2,
+      "stair.3.قبل.same": 2,
+      "stair.3.بعد.n": 1,
+      "stair.3.بعد.same": 1
+    },
+    "BB00654": {
+      "works": 1,
+      "tokens": 1842,
+      "exact.بعد.subject.2": 2,
+      "exact.بعد.subject.3": 1,
+      "flex.بعد.subject.2": 2,
+      "flex.قبل.subject.2": 2,
+      "flex.بعد.subject.3": 1,
+      "single_or_more.بعد": 15,
+      "single_or_more.قبل": 3,
+      "open_forward": 7,
+      "end_forward": 6,
+      "both_forward.1": 3,
+      "both_forward.2": 2,
+      "both_forward.3": 1,
+      "ordinals": 3,
+      "ordinal_opportunity": 3,
+      "ordinal_right": 1,
+      "back_start": 2,
+      "back_right": 2,
+      "back_end": 2,
+      "stair.3.بعد.n": 5,
+      "stair.3.بعد.same": 3,
+      "stair.1.بعد.n": 5,
+      "stair.1.بعد.same": 3,
+      "stair.3.بعد.up": 2,
+      "stair.1.بعد.up": 2,
+      "stair.3.قبل.n": 1,
+      "stair.3.قبل.same": 1,
+      "stair.1.قبل.n": 1,
+      "stair.1.قبل.same": 1
+    },
+    "AB": {
+      "works": 10902,
+      "tokens": 1867764,
+      "single_or_more.بعد": 1705,
+      "single_or_more.قبل": 1248,
+      "back_end": 0,
+      "stair.1.بعد.n": 17,
+      "stair.1.بعد.same": 17,
+      "stair.1.قبل.n": 124,
+      "stair.1.قبل.same": 124,
+      "ordinals": 1,
+      "ordinal_opportunity": 0,
+      "ordinal_right": 0,
+      "stair.3.بعد.n": 1,
+      "stair.3.بعد.same": 1
+    },
+    "IT": {
+      "works": 10,
+      "tokens": 1169679,
+      "single_or_more.بعد": 1713,
+      "single_or_more.قبل": 814,
+      "back_end": 0,
+      "stair.1.بعد.n": 64,
+      "stair.1.بعد.same": 64,
+      "stair.3.بعد.n": 16,
+      "stair.3.بعد.same": 16,
+      "stair.1.قبل.n": 18,
+      "stair.1.قبل.same": 18,
+      "exact.بعد.other.2": 1,
+      "flex.بعد.other.2": 1,
+      "stair.3.قبل.n": 6,
+      "stair.3.قبل.same": 6
+    }
+  },
+  "records": {
+    "BB00005.exact": [
+      {
+        "loc": [
+          "BB00005",
+          156,
+          42
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00005",
+          156,
+          43
+        ],
+        "crosses": false,
+        "text": "الي من يظهر من بعد بعد من يظهره الله وليسجدن"
+      },
+      {
+        "loc": [
+          "BB00005",
+          705,
+          81
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00005",
+          705,
+          82
+        ],
+        "crosses": false,
+        "text": "نتيجه كني وهمچنين ظهور بعد بعد من يظهريه الله را"
+      },
+      {
+        "loc": [
+          "BB00005",
+          705,
+          94
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00005",
+          705,
+          95
+        ],
+        "crosses": false,
+        "text": "نتيجه كني وهمچنين ظهور بعد بعد من يظهره الله را"
+      },
+      {
+        "loc": [
+          "BB00005",
+          705,
+          111
+        ],
+        "n": 4,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00005",
+          705,
+          114
+        ],
+        "crosses": false,
+        "text": "ذات مقدس الهي ذكر بعد بعد بعد بعد من يظهره الله را"
+      },
+      {
+        "loc": [
+          "BB00005",
+          855,
+          60
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BB00005",
+          855,
+          61
+        ],
+        "crosses": false,
+        "text": "احسن المبدعين واحبناك من قبل قبل الطاء ينبغي ان يظهر"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1160,
+          9
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00005",
+          1160,
+          10
+        ],
+        "crosses": false,
+        "text": "يوءمنون بمن يظهر من بعد بعد من يظهره الله ان"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1160,
+          19
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00005",
+          1160,
+          20
+        ],
+        "crosses": false,
+        "text": "هم بمن يظهر من بعد بعد من يظهره الله ليوءمنون"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1160,
+          32
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00005",
+          1160,
+          33
+        ],
+        "crosses": false,
+        "text": "امنوا بمن يظهر من بعد بعد من يظهره الله والا"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1185,
+          36
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00005",
+          1185,
+          37
+        ],
+        "crosses": false,
+        "text": "بعد وادلاء لما يعلومن بعد بعد مثلا ان يبقي احد"
+      }
+    ],
+    "BB00005.flex": [
+      {
+        "loc": [
+          "BB00005",
+          156,
+          42
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00005",
+          156,
+          43
+        ],
+        "crosses": false,
+        "text": "الي من يظهر من بعد بعد من يظهره الله وليسجدن"
+      },
+      {
+        "loc": [
+          "BB00005",
+          514,
+          8
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BB00005",
+          514,
+          9
+        ],
+        "crosses": false,
+        "text": "في اولها واخريها ومن قبل قبلها ومن بعد بعدها ولتنزلن"
+      },
+      {
+        "loc": [
+          "BB00005",
+          514,
+          11
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00005",
+          514,
+          12
+        ],
+        "crosses": false,
+        "text": "ومن قبل قبلها ومن بعد بعدها ولتنزلن اللهم عليها جزاء"
+      },
+      {
+        "loc": [
+          "BB00005",
+          705,
+          81
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00005",
+          705,
+          82
+        ],
+        "crosses": false,
+        "text": "نتيجه كني وهمچنين ظهور بعد بعد من يظهريه الله را"
+      },
+      {
+        "loc": [
+          "BB00005",
+          705,
+          94
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00005",
+          705,
+          95
+        ],
+        "crosses": false,
+        "text": "نتيجه كني وهمچنين ظهور بعد بعد من يظهره الله را"
+      },
+      {
+        "loc": [
+          "BB00005",
+          705,
+          111
+        ],
+        "n": 4,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00005",
+          705,
+          114
+        ],
+        "crosses": false,
+        "text": "ذات مقدس الهي ذكر بعد بعد بعد بعد من يظهره الله را"
+      },
+      {
+        "loc": [
+          "BB00005",
+          855,
+          60
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BB00005",
+          855,
+          61
+        ],
+        "crosses": false,
+        "text": "احسن المبدعين واحبناك من قبل قبل الطاء ينبغي ان يظهر"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1160,
+          9
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00005",
+          1160,
+          10
+        ],
+        "crosses": false,
+        "text": "يوءمنون بمن يظهر من بعد بعد من يظهره الله ان"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1160,
+          19
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00005",
+          1160,
+          20
+        ],
+        "crosses": false,
+        "text": "هم بمن يظهر من بعد بعد من يظهره الله ليوءمنون"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1160,
+          32
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00005",
+          1160,
+          33
+        ],
+        "crosses": false,
+        "text": "امنوا بمن يظهر من بعد بعد من يظهره الله والا"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1185,
+          36
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00005",
+          1185,
+          37
+        ],
+        "crosses": false,
+        "text": "بعد وادلاء لما يعلومن بعد بعد مثلا ان يبقي احد"
+      }
+    ],
+    "BB00005.forward": [
+      {
+        "loc": [
+          "BB00005",
+          156,
+          24
+        ],
+        "n": 1,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "الي من يظهر من بعد من يظهره الله ومن"
+      },
+      {
+        "loc": [
+          "BB00005",
+          156,
+          33
+        ],
+        "n": 1,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "اراد من يظهر من بعد من يظهره الله فليرجعن"
+      },
+      {
+        "loc": [
+          "BB00005",
+          156,
+          42
+        ],
+        "n": 2,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "الي من يظهر من بعد بعد من يظهره الله وليسجدن"
+      },
+      {
+        "loc": [
+          "BB00005",
+          157,
+          23
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "كل لمن يظهر من بعد من يظهره الله يعملون"
+      },
+      {
+        "loc": [
+          "BB00005",
+          220,
+          64
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "الا لمن يخلق من بعد من يظهره الله ارتفع"
+      },
+      {
+        "loc": [
+          "BB00005",
+          682,
+          22
+        ],
+        "n": 1,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "دين من يظهر من بعد من يظهره الله ذلك"
+      },
+      {
+        "loc": [
+          "BB00005",
+          705,
+          94
+        ],
+        "n": 2,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "نتيجه كني وهمچنين ظهور بعد بعد من يظهره الله را"
+      },
+      {
+        "loc": [
+          "BB00005",
+          705,
+          111
+        ],
+        "n": 4,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "ذات مقدس الهي ذكر بعد بعد بعد بعد من يظهره الله را"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1052,
+          40
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "من يظهره الله ومن بعد من يظهره الله من"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1052,
+          48
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "من يظهره الله وومن بعد من يظهره الله من"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1052,
+          56
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "من يظهره الله ومن بعد من يظهره الله من"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1052,
+          64
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "من يظهره الله ومن بعد من يظهره الله من"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1052,
+          72
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "من يظهره الله ومن بعد من يظهره الله من"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1052,
+          80
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "من يظهره الله ومن بعد من يظهره الله من"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1159,
+          56
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "يوءمنون بمن يظهر من بعد من يظهره الله فاولئك"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1160,
+          9
+        ],
+        "n": 2,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "يوءمنون بمن يظهر من بعد بعد من يظهره الله ان"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1160,
+          19
+        ],
+        "n": 2,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "هم بمن يظهر من بعد بعد من يظهره الله ليوءمنون"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1160,
+          32
+        ],
+        "n": 2,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "امنوا بمن يظهر من بعد بعد من يظهره الله والا"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1352,
+          65
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "من يظهره الله ومن بعد من يظهره الله قل"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1352,
+          74
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "من يظهره الله ومن بعد من يظهره الله قل"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1352,
+          83
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "من يظهره الله ومن بعد من يظهره الله قل"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1352,
+          92
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "من يظهره الله ومن بعد من يظهره الله قل"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1352,
+          101
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "من يظهره الله ومن بعد من يظهره الله قل"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1352,
+          110
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "من يظهره الله ومن بعد من يظهره الله قل"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1352,
+          119
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "من يظهره الله ومن بعد من يظهره الله قل"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1352,
+          128
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "من يظهره الله ومن بعد من يظهره الله قل"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1352,
+          137
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "من يظهره الله ومن بعد من يظهره الله قل"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1352,
+          146
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "من يظهره الله ومن بعد من يظهره الله قل"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1352,
+          155
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "من يظهره الله ومن بعد من يظهره الله قل"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1352,
+          164
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "من يظهره الله ومن بعد من يظهره الله قل"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1492,
+          25
+        ],
+        "n": 1,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "ظهور من يظهر من بعد من يظهره الله علي"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1560,
+          89
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "كل در نزد ظاهر بعد من يظهره الله عز"
+      }
+    ],
+    "BB00005.stair": [
+      {
+        "loc": [
+          "BB00005",
+          156,
+          33
+        ],
+        "dest": [
+          "BB00005",
+          156,
+          42
+        ],
+        "first": 1,
+        "second": 2,
+        "width": 3,
+        "side": "بعد",
+        "quote": "من يظهر من بعد من يظهره الله"
+      },
+      {
+        "loc": [
+          "BB00005",
+          156,
+          33
+        ],
+        "dest": [
+          "BB00005",
+          156,
+          42
+        ],
+        "first": 1,
+        "second": 2,
+        "width": 1,
+        "side": "بعد",
+        "quote": "من بعد من"
+      },
+      {
+        "loc": [
+          "BB00005",
+          156,
+          42
+        ],
+        "dest": [
+          "BB00005",
+          157,
+          23
+        ],
+        "first": 2,
+        "second": 1,
+        "width": 1,
+        "side": "بعد",
+        "quote": "من بعد بعد من"
+      },
+      {
+        "loc": [
+          "BB00005",
+          705,
+          81
+        ],
+        "dest": [
+          "BB00005",
+          705,
+          94
+        ],
+        "first": 2,
+        "second": 2,
+        "width": 1,
+        "side": "بعد",
+        "quote": "ظهور بعد بعد من"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1159,
+          56
+        ],
+        "dest": [
+          "BB00005",
+          1160,
+          9
+        ],
+        "first": 1,
+        "second": 2,
+        "width": 3,
+        "side": "بعد",
+        "quote": "بمن يظهر من بعد من يظهره الله"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1159,
+          56
+        ],
+        "dest": [
+          "BB00005",
+          1160,
+          9
+        ],
+        "first": 1,
+        "second": 2,
+        "width": 1,
+        "side": "بعد",
+        "quote": "من بعد من"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1160,
+          9
+        ],
+        "dest": [
+          "BB00005",
+          1160,
+          19
+        ],
+        "first": 2,
+        "second": 2,
+        "width": 3,
+        "side": "بعد",
+        "quote": "بمن يظهر من بعد بعد من يظهره الله"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1160,
+          9
+        ],
+        "dest": [
+          "BB00005",
+          1160,
+          19
+        ],
+        "first": 2,
+        "second": 2,
+        "width": 1,
+        "side": "بعد",
+        "quote": "من بعد بعد من"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1160,
+          19
+        ],
+        "dest": [
+          "BB00005",
+          1160,
+          32
+        ],
+        "first": 2,
+        "second": 2,
+        "width": 3,
+        "side": "بعد",
+        "quote": "بمن يظهر من بعد بعد من يظهره الله"
+      },
+      {
+        "loc": [
+          "BB00005",
+          1160,
+          19
+        ],
+        "dest": [
+          "BB00005",
+          1160,
+          32
+        ],
+        "first": 2,
+        "second": 2,
+        "width": 1,
+        "side": "بعد",
+        "quote": "من بعد بعد من"
+      }
+    ],
+    "BB.exact": [
+      {
+        "loc": [
+          "BB00551",
+          39,
+          58
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BB00551",
+          39,
+          59
+        ],
+        "crosses": false,
+        "text": "وبعد بعد را بعين قبل قبل تا انكه از ظهورات"
+      },
+      {
+        "loc": [
+          "BB00001",
+          149,
+          8
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BB00001",
+          149,
+          9
+        ],
+        "crosses": false,
+        "text": "استلا تبديل لامرالله چنانچه قبل قبل مثل بعد بعد است"
+      },
+      {
+        "loc": [
+          "BB00001",
+          149,
+          11
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "BB00001",
+          149,
+          12
+        ],
+        "crosses": false,
+        "text": "چنانچه قبل قبل مثل بعد بعد است كل قران صد"
+      },
+      {
+        "loc": [
+          "BB00001",
+          415,
+          38
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BB00001",
+          415,
+          39
+        ],
+        "crosses": false,
+        "text": "مفتخر اند وهم چنين قبل قبل اوالي ان ينتهي الي"
+      },
+      {
+        "loc": [
+          "BB00001",
+          438,
+          24
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00001",
+          438,
+          25
+        ],
+        "crosses": false,
+        "text": "ظهور بعد ودر ظهور بعد بعد وليس لامرالله من حد"
+      },
+      {
+        "loc": [
+          "BB00001",
+          439,
+          35
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BB00001",
+          439,
+          36
+        ],
+        "crosses": false,
+        "text": "ميگردد وهمين قسم است قبل قبل وهمين قسم است بعد"
+      },
+      {
+        "loc": [
+          "BB00001",
+          741,
+          116
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00001",
+          741,
+          117
+        ],
+        "crosses": false,
+        "text": "اين ظهورات از براي بعد بعد منيظهره الله خلق شده"
+      },
+      {
+        "loc": [
+          "BB00001",
+          789,
+          36
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BB00001",
+          789,
+          37
+        ],
+        "crosses": false,
+        "text": "ظهور حقيقتبوده وهم چنين قبل قبل را نظر كن وبعد"
+      },
+      {
+        "loc": [
+          "BB00001",
+          954,
+          70
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BB00001",
+          954,
+          71
+        ],
+        "crosses": false,
+        "text": "ظاهرگشت از منسوبين بظهور قبل قبل او نگشت اگر انها"
+      },
+      {
+        "loc": [
+          "BB00085",
+          17,
+          47
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BB00085",
+          17,
+          48
+        ],
+        "crosses": false,
+        "text": "نزل الله اسمه من قبل قبل سورة التوحيد من عنده"
+      },
+      {
+        "loc": [
+          "BB00045",
+          26,
+          145
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BB00045",
+          26,
+          146
+        ],
+        "crosses": false,
+        "text": "تقر في الناقوس من قبل قبل ذلك اليوم واضاء الديجورمن"
+      },
+      {
+        "loc": [
+          "BB00045",
+          26,
+          153
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00045",
+          26,
+          154
+        ],
+        "crosses": false,
+        "text": "واضاء الديجورمن افق الظهور بعد بعد ذلك اليوم وان في"
+      },
+      {
+        "loc": [
+          "BB00443",
+          4,
+          47
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BB00443",
+          4,
+          48
+        ],
+        "crosses": false,
+        "text": "اله الا انا من قبل قبل في ذروة القبل ومن"
+      },
+      {
+        "loc": [
+          "BB00443",
+          4,
+          53
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00443",
+          4,
+          54
+        ],
+        "crosses": false,
+        "text": "في ذروة القبل ومن بعد بعد في ذروة البعد وان"
+      },
+      {
+        "loc": [
+          "BB00658",
+          51,
+          50
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00658",
+          51,
+          51
+        ],
+        "crosses": false,
+        "text": "ثم من يظهر من بعد بعد من يظهره الله ثم"
+      },
+      {
+        "loc": [
+          "BB00658",
+          51,
+          59
+        ],
+        "n": 3,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00658",
+          51,
+          61
+        ],
+        "crosses": false,
+        "text": "ثم من يظهر من بعد بعد بعد من يظهره الله ثم"
+      },
+      {
+        "loc": [
+          "BB00658",
+          51,
+          69
+        ],
+        "n": 4,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00658",
+          51,
+          72
+        ],
+        "crosses": false,
+        "text": "ثم من يظهر من بعد بعد بعد بعد من يظهره الله ولا"
+      },
+      {
+        "loc": [
+          "BB00008",
+          490,
+          5
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "BB00008",
+          490,
+          6
+        ],
+        "crosses": false,
+        "text": "قال الحسين عليه السلام بعد بعد وفاة اخيه الحسن عليه"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          111
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00063",
+          12,
+          112
+        ],
+        "crosses": false,
+        "text": "يوم من يظهر من بعد بعد من يظهره الله من"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          119
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00063",
+          12,
+          120
+        ],
+        "crosses": false,
+        "text": "الله من يظهر من بعد بعد من يظهره الله وفي"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          127
+        ],
+        "n": 3,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00063",
+          12,
+          129
+        ],
+        "crosses": false,
+        "text": "الله وفي يوم من بعد بعد بعد من يظهره الله من"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          136
+        ],
+        "n": 3,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00063",
+          12,
+          138
+        ],
+        "crosses": false,
+        "text": "الله من يظهر من بعد بعد بعد من يظهره الله وفي"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          147
+        ],
+        "n": 4,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00063",
+          12,
+          150
+        ],
+        "crosses": false,
+        "text": "يوم من يظهر من بعد بعد بعد بعد من يظهره الله من"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          157
+        ],
+        "n": 4,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00063",
+          12,
+          160
+        ],
+        "crosses": false,
+        "text": "الله من يظهر من بعد بعد بعد بعد من يظهره الله الي"
+      },
+      {
+        "loc": [
+          "BB00087",
+          8,
+          14
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BB00087",
+          8,
+          15
+        ],
+        "crosses": false,
+        "text": "حد معدود فانك من قبل قبل قد خلقناك الي ان"
+      },
+      {
+        "loc": [
+          "BB00175",
+          15,
+          76
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "BB00175",
+          15,
+          77
+        ],
+        "crosses": false,
+        "text": "الثلث من السادس وزد بعد بعد كل عشرة سبعة من"
+      },
+      {
+        "loc": [
+          "BB00083",
+          24,
+          30
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00083",
+          24,
+          31
+        ],
+        "crosses": false,
+        "text": "بعد ظهور ذلك ظهور بعد بعد ظهور حيث لايري في"
+      },
+      {
+        "loc": [
+          "BB00003",
+          46,
+          65
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BB00003",
+          46,
+          66
+        ],
+        "crosses": false,
+        "text": "هذا بما نزل عليه قبل قبل هذا ولا يحصي او"
+      },
+      {
+        "loc": [
+          "BB00003",
+          184,
+          38
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BB00003",
+          184,
+          39
+        ],
+        "crosses": false,
+        "text": "ما شاء الله من قبل قبل وما شاء الله من"
+      },
+      {
+        "loc": [
+          "BB00003",
+          184,
+          44
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "BB00003",
+          184,
+          45
+        ],
+        "crosses": false,
+        "text": "وما شاء الله من بعد بعد وما شاء الله من"
+      },
+      {
+        "loc": [
+          "BB00003",
+          208,
+          8
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00003",
+          208,
+          9
+        ],
+        "crosses": false,
+        "text": "صفحه ثم في يوم بعد بعد من يظهر الله الثاني"
+      },
+      {
+        "loc": [
+          "BB00003",
+          274,
+          45
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00003",
+          274,
+          46
+        ],
+        "crosses": false,
+        "text": "جل اعزازه يوم يذكر بعد بعد من يظهره الله جل"
+      },
+      {
+        "loc": [
+          "BB00003",
+          274,
+          54
+        ],
+        "n": 3,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00003",
+          274,
+          56
+        ],
+        "crosses": false,
+        "text": "جل اقتداره يوم بذكر بعد بعد بعد من يظهره الله حل"
+      },
+      {
+        "loc": [
+          "BB00003",
+          274,
+          64
+        ],
+        "n": 4,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00003",
+          274,
+          67
+        ],
+        "crosses": false,
+        "text": "حل ارتفاعه يوم يذكر بعد بعد بعد بعد من يظهره الله جل"
+      },
+      {
+        "loc": [
+          "BB00003",
+          557,
+          8
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "BB00003",
+          557,
+          9
+        ],
+        "crosses": false,
+        "text": "اذكرنك بقبل قبل او بعد بعد او فوق فوق او"
+      },
+      {
+        "loc": [
+          "BB00003",
+          1417,
+          67
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00003",
+          1417,
+          68
+        ],
+        "crosses": false,
+        "text": "بعد من يظهره الله بعد بعد من الي ان ينتهي"
+      },
+      {
+        "loc": [
+          "BB00003",
+          2817,
+          53
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BB00003",
+          2817,
+          54
+        ],
+        "crosses": false,
+        "text": "انني انا كنت من قبل قبل ولا كونن من بعد"
+      },
+      {
+        "loc": [
+          "BB00003",
+          4235,
+          29
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "BB00003",
+          4235,
+          30
+        ],
+        "crosses": false,
+        "text": "علي نقطه الاولي من بعد بعد ما كل قد وصفوهما"
+      },
+      {
+        "loc": [
+          "BB00003",
+          4503,
+          12
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BB00003",
+          4503,
+          13
+        ],
+        "crosses": false,
+        "text": "الحرام تتعززون ثم من قبل قبل بما قدر من عند"
+      },
+      {
+        "loc": [
+          "BB00052",
+          37,
+          29
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BB00052",
+          37,
+          30
+        ],
+        "crosses": false,
+        "text": "لحبيبك من قبل او قبل قبل فسبحانك ان لا اله"
+      },
+      {
+        "loc": [
+          "BB00030",
+          27,
+          16
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BB00030",
+          27,
+          17
+        ],
+        "crosses": false,
+        "text": "غيبك قد جعلته من قبل قبل بعد بعد هل لغيره"
+      },
+      {
+        "loc": [
+          "BB00030",
+          27,
+          18
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00030",
+          27,
+          19
+        ],
+        "crosses": false,
+        "text": "جعلته من قبل قبل بعد بعد هل لغيره من ذكر"
+      }
+    ],
+    "BB.flex": [
+      {
+        "loc": [
+          "BB00551",
+          39,
+          54
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00551",
+          39,
+          55
+        ],
+        "crosses": false,
+        "text": "مشاهده كن بعين قبل وبعد بعد را بعين قبل قبل"
+      },
+      {
+        "loc": [
+          "BB00551",
+          39,
+          58
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BB00551",
+          39,
+          59
+        ],
+        "crosses": false,
+        "text": "وبعد بعد را بعين قبل قبل تا انكه از ظهورات"
+      },
+      {
+        "loc": [
+          "BB00001",
+          149,
+          8
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BB00001",
+          149,
+          9
+        ],
+        "crosses": false,
+        "text": "استلا تبديل لامرالله چنانچه قبل قبل مثل بعد بعد است"
+      },
+      {
+        "loc": [
+          "BB00001",
+          149,
+          11
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "BB00001",
+          149,
+          12
+        ],
+        "crosses": false,
+        "text": "چنانچه قبل قبل مثل بعد بعد است كل قران صد"
+      },
+      {
+        "loc": [
+          "BB00001",
+          415,
+          38
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BB00001",
+          415,
+          39
+        ],
+        "crosses": false,
+        "text": "مفتخر اند وهم چنين قبل قبل اوالي ان ينتهي الي"
+      },
+      {
+        "loc": [
+          "BB00001",
+          415,
+          50
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "BB00001",
+          415,
+          51
+        ],
+        "crosses": false,
+        "text": "الذي لا اول له وبعد بعد او الي ان ينتهيالي"
+      },
+      {
+        "loc": [
+          "BB00001",
+          438,
+          24
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00001",
+          438,
+          25
+        ],
+        "crosses": false,
+        "text": "ظهور بعد ودر ظهور بعد بعد وليس لامرالله من حد"
+      },
+      {
+        "loc": [
+          "BB00001",
+          439,
+          35
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BB00001",
+          439,
+          36
+        ],
+        "crosses": false,
+        "text": "ميگردد وهمين قسم است قبل قبل وهمين قسم است بعد"
+      },
+      {
+        "loc": [
+          "BB00001",
+          741,
+          116
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00001",
+          741,
+          117
+        ],
+        "crosses": false,
+        "text": "اين ظهورات از براي بعد بعد منيظهره الله خلق شده"
+      },
+      {
+        "loc": [
+          "BB00001",
+          789,
+          36
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BB00001",
+          789,
+          37
+        ],
+        "crosses": false,
+        "text": "ظهور حقيقتبوده وهم چنين قبل قبل را نظر كن وبعد"
+      },
+      {
+        "loc": [
+          "BB00001",
+          789,
+          41
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00001",
+          789,
+          42
+        ],
+        "crosses": false,
+        "text": "قبل را نظر كن وبعد بعد را مشاهده كن درهيچ"
+      },
+      {
+        "loc": [
+          "BB00001",
+          790,
+          72
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "BB00001",
+          790,
+          73
+        ],
+        "crosses": false,
+        "text": "او را فرض كن وبعد بعد او رانظر كن اين"
+      },
+      {
+        "loc": [
+          "BB00001",
+          954,
+          70
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BB00001",
+          954,
+          71
+        ],
+        "crosses": false,
+        "text": "ظاهرگشت از منسوبين بظهور قبل قبل او نگشت اگر انها"
+      },
+      {
+        "loc": [
+          "BB00001",
+          1100,
+          81
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BB00001",
+          1100,
+          82
+        ],
+        "crosses": false,
+        "text": "فرقان همين قسم بود وقبل قبل او در نقطه انجيل"
+      },
+      {
+        "loc": [
+          "BB00085",
+          17,
+          47
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BB00085",
+          17,
+          48
+        ],
+        "crosses": false,
+        "text": "نزل الله اسمه من قبل قبل سورة التوحيد من عنده"
+      },
+      {
+        "loc": [
+          "BB00045",
+          26,
+          145
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BB00045",
+          26,
+          146
+        ],
+        "crosses": false,
+        "text": "تقر في الناقوس من قبل قبل ذلك اليوم واضاء الديجورمن"
+      },
+      {
+        "loc": [
+          "BB00045",
+          26,
+          153
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00045",
+          26,
+          154
+        ],
+        "crosses": false,
+        "text": "واضاء الديجورمن افق الظهور بعد بعد ذلك اليوم وان في"
+      },
+      {
+        "loc": [
+          "BB00443",
+          4,
+          47
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BB00443",
+          4,
+          48
+        ],
+        "crosses": false,
+        "text": "اله الا انا من قبل قبل في ذروة القبل ومن"
+      },
+      {
+        "loc": [
+          "BB00443",
+          4,
+          53
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00443",
+          4,
+          54
+        ],
+        "crosses": false,
+        "text": "في ذروة القبل ومن بعد بعد في ذروة البعد وان"
+      },
+      {
+        "loc": [
+          "BB00658",
+          51,
+          50
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00658",
+          51,
+          51
+        ],
+        "crosses": false,
+        "text": "ثم من يظهر من بعد بعد من يظهره الله ثم"
+      },
+      {
+        "loc": [
+          "BB00658",
+          51,
+          59
+        ],
+        "n": 3,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00658",
+          51,
+          61
+        ],
+        "crosses": false,
+        "text": "ثم من يظهر من بعد بعد بعد من يظهره الله ثم"
+      },
+      {
+        "loc": [
+          "BB00658",
+          51,
+          69
+        ],
+        "n": 4,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00658",
+          51,
+          72
+        ],
+        "crosses": false,
+        "text": "ثم من يظهر من بعد بعد بعد بعد من يظهره الله ولا"
+      },
+      {
+        "loc": [
+          "BB00008",
+          490,
+          5
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "BB00008",
+          490,
+          6
+        ],
+        "crosses": false,
+        "text": "قال الحسين عليه السلام بعد بعد وفاة اخيه الحسن عليه"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          111
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00063",
+          12,
+          112
+        ],
+        "crosses": false,
+        "text": "يوم من يظهر من بعد بعد من يظهره الله من"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          119
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00063",
+          12,
+          120
+        ],
+        "crosses": false,
+        "text": "الله من يظهر من بعد بعد من يظهره الله وفي"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          127
+        ],
+        "n": 3,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00063",
+          12,
+          129
+        ],
+        "crosses": false,
+        "text": "الله وفي يوم من بعد بعد بعد من يظهره الله من"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          136
+        ],
+        "n": 3,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00063",
+          12,
+          138
+        ],
+        "crosses": false,
+        "text": "الله من يظهر من بعد بعد بعد من يظهره الله وفي"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          147
+        ],
+        "n": 4,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00063",
+          12,
+          150
+        ],
+        "crosses": false,
+        "text": "يوم من يظهر من بعد بعد بعد بعد من يظهره الله من"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          157
+        ],
+        "n": 4,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00063",
+          12,
+          160
+        ],
+        "crosses": false,
+        "text": "الله من يظهر من بعد بعد بعد بعد من يظهره الله الي"
+      },
+      {
+        "loc": [
+          "BB00087",
+          8,
+          14
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BB00087",
+          8,
+          15
+        ],
+        "crosses": false,
+        "text": "حد معدود فانك من قبل قبل قد خلقناك الي ان"
+      },
+      {
+        "loc": [
+          "BB00087",
+          32,
+          87
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BB00087",
+          32,
+          88
+        ],
+        "crosses": false,
+        "text": "مثل ذلك من قبل وقبل قبل ان انتم بما نزل"
+      },
+      {
+        "loc": [
+          "BB00175",
+          15,
+          76
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "BB00175",
+          15,
+          77
+        ],
+        "crosses": false,
+        "text": "الثلث من السادس وزد بعد بعد كل عشرة سبعة من"
+      },
+      {
+        "loc": [
+          "BB00083",
+          24,
+          30
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00083",
+          24,
+          31
+        ],
+        "crosses": false,
+        "text": "بعد ظهور ذلك ظهور بعد بعد ظهور حيث لايري في"
+      },
+      {
+        "loc": [
+          "BB00083",
+          24,
+          50
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BB00083",
+          24,
+          51
+        ],
+        "crosses": false,
+        "text": "لايري في ظهور قبلك وقبل قبلك الي ذكر لا اول"
+      },
+      {
+        "loc": [
+          "BB00003",
+          46,
+          65
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BB00003",
+          46,
+          66
+        ],
+        "crosses": false,
+        "text": "هذا بما نزل عليه قبل قبل هذا ولا يحصي او"
+      },
+      {
+        "loc": [
+          "BB00003",
+          184,
+          38
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BB00003",
+          184,
+          39
+        ],
+        "crosses": false,
+        "text": "ما شاء الله من قبل قبل وما شاء الله من"
+      },
+      {
+        "loc": [
+          "BB00003",
+          184,
+          44
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "BB00003",
+          184,
+          45
+        ],
+        "crosses": false,
+        "text": "وما شاء الله من بعد بعد وما شاء الله من"
+      },
+      {
+        "loc": [
+          "BB00003",
+          208,
+          8
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00003",
+          208,
+          9
+        ],
+        "crosses": false,
+        "text": "صفحه ثم في يوم بعد بعد من يظهر الله الثاني"
+      },
+      {
+        "loc": [
+          "BB00003",
+          274,
+          45
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00003",
+          274,
+          46
+        ],
+        "crosses": false,
+        "text": "جل اعزازه يوم يذكر بعد بعد من يظهره الله جل"
+      },
+      {
+        "loc": [
+          "BB00003",
+          274,
+          54
+        ],
+        "n": 3,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00003",
+          274,
+          56
+        ],
+        "crosses": false,
+        "text": "جل اقتداره يوم بذكر بعد بعد بعد من يظهره الله حل"
+      },
+      {
+        "loc": [
+          "BB00003",
+          274,
+          64
+        ],
+        "n": 4,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00003",
+          274,
+          67
+        ],
+        "crosses": false,
+        "text": "حل ارتفاعه يوم يذكر بعد بعد بعد بعد من يظهره الله جل"
+      },
+      {
+        "loc": [
+          "BB00003",
+          557,
+          8
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "BB00003",
+          557,
+          9
+        ],
+        "crosses": false,
+        "text": "اذكرنك بقبل قبل او بعد بعد او فوق فوق او"
+      },
+      {
+        "loc": [
+          "BB00003",
+          1417,
+          67
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00003",
+          1417,
+          68
+        ],
+        "crosses": false,
+        "text": "بعد من يظهره الله بعد بعد من الي ان ينتهي"
+      },
+      {
+        "loc": [
+          "BB00003",
+          2817,
+          53
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BB00003",
+          2817,
+          54
+        ],
+        "crosses": false,
+        "text": "انني انا كنت من قبل قبل ولا كونن من بعد"
+      },
+      {
+        "loc": [
+          "BB00003",
+          3729,
+          96
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00003",
+          3729,
+          97
+        ],
+        "crosses": false,
+        "text": "لعل يدخل في ظهور بعد بعده فلتذكرني اللهم بكل اعراش"
+      },
+      {
+        "loc": [
+          "BB00003",
+          4235,
+          29
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "BB00003",
+          4235,
+          30
+        ],
+        "crosses": false,
+        "text": "علي نقطه الاولي من بعد بعد ما كل قد وصفوهما"
+      },
+      {
+        "loc": [
+          "BB00003",
+          4503,
+          12
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BB00003",
+          4503,
+          13
+        ],
+        "crosses": false,
+        "text": "الحرام تتعززون ثم من قبل قبل بما قدر من عند"
+      },
+      {
+        "loc": [
+          "BB00052",
+          37,
+          29
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BB00052",
+          37,
+          30
+        ],
+        "crosses": false,
+        "text": "لحبيبك من قبل او قبل قبل فسبحانك ان لا اله"
+      },
+      {
+        "loc": [
+          "BB00040",
+          11,
+          77
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BB00040",
+          11,
+          78
+        ],
+        "crosses": false,
+        "text": "الدنيا ليقول ياليتي مدت قبل قبلك وكنت ثم يقول يا"
+      },
+      {
+        "loc": [
+          "BB00030",
+          27,
+          16
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BB00030",
+          27,
+          17
+        ],
+        "crosses": false,
+        "text": "غيبك قد جعلته من قبل قبل بعد بعد هل لغيره"
+      },
+      {
+        "loc": [
+          "BB00030",
+          27,
+          18
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00030",
+          27,
+          19
+        ],
+        "crosses": false,
+        "text": "جعلته من قبل قبل بعد بعد هل لغيره من ذكر"
+      }
+    ],
+    "BB.forward": [
+      {
+        "loc": [
+          "BB00551",
+          32,
+          58
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "چنين ما لا نهاية بعد من يظهره الله وبدانكه"
+      },
+      {
+        "loc": [
+          "BB00066",
+          21,
+          42
+        ],
+        "n": 1,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "الي من يظهر من بعد من يظهره الله الي"
+      },
+      {
+        "loc": [
+          "BB00015",
+          5,
+          176
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "وبمن يظهره الله من بعد من يظهره الله در"
+      },
+      {
+        "loc": [
+          "BB00658",
+          51,
+          42
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "من يظهر في من بعد من يظهره الله ثم"
+      },
+      {
+        "loc": [
+          "BB00658",
+          51,
+          50
+        ],
+        "n": 2,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "ثم من يظهر من بعد بعد من يظهره الله ثم"
+      },
+      {
+        "loc": [
+          "BB00658",
+          51,
+          59
+        ],
+        "n": 3,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "ثم من يظهر من بعد بعد بعد من يظهره الله ثم"
+      },
+      {
+        "loc": [
+          "BB00658",
+          51,
+          69
+        ],
+        "n": 4,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "ثم من يظهر من بعد بعد بعد بعد من يظهره الله ولا"
+      },
+      {
+        "loc": [
+          "BB00658",
+          51,
+          93
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "من يظهره الله من بعد من يظهره الله ان"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          95
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "يوم من يظهره من بعد من يظهره الله من"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          102
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "الله من يظهره من بعد من يظهره الله وفي"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          111
+        ],
+        "n": 2,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "يوم من يظهر من بعد بعد من يظهره الله من"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          119
+        ],
+        "n": 2,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "الله من يظهر من بعد بعد من يظهره الله وفي"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          127
+        ],
+        "n": 3,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "الله وفي يوم من بعد بعد بعد من يظهره الله من"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          136
+        ],
+        "n": 3,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "الله من يظهر من بعد بعد بعد من يظهره الله وفي"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          147
+        ],
+        "n": 4,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "يوم من يظهر من بعد بعد بعد بعد من يظهره الله من"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          157
+        ],
+        "n": 4,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "الله من يظهر من بعد بعد بعد بعد من يظهره الله الي"
+      },
+      {
+        "loc": [
+          "BB00506",
+          30,
+          57
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "هو المراد بالظاهر بالظهور بعد من يظهره الله جل"
+      },
+      {
+        "loc": [
+          "BB00107",
+          17,
+          7
+        ],
+        "n": 1,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "جودنا من يظهر من بعد من يظهره الله ثم"
+      },
+      {
+        "loc": [
+          "BB00107",
+          17,
+          15
+        ],
+        "n": 1,
+        "both": false,
+        "start": true,
+        "anchor": false,
+        "crosses": false,
+        "text": "ثم من يظهر من بعد من يظهره اله ثم"
+      },
+      {
+        "loc": [
+          "BB00107",
+          17,
+          23
+        ],
+        "n": 1,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "ثم من يظهر من بعد من يظهره الله ثم"
+      },
+      {
+        "loc": [
+          "BB00107",
+          17,
+          31
+        ],
+        "n": 1,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "ثم من يظهر من بعد من يظهره الله ثم"
+      },
+      {
+        "loc": [
+          "BB00107",
+          17,
+          39
+        ],
+        "n": 1,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "ثم من يظهر من بعد من يظهره الله ثم"
+      },
+      {
+        "loc": [
+          "BB00107",
+          17,
+          47
+        ],
+        "n": 1,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "ثم من يظهر من بعد من يظهره الله ثم"
+      },
+      {
+        "loc": [
+          "BB00107",
+          17,
+          55
+        ],
+        "n": 1,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "ثم من يظهر من بعد من يظهره الله ثم"
+      },
+      {
+        "loc": [
+          "BB00107",
+          17,
+          63
+        ],
+        "n": 1,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "ثم من يظهر من بعد من يظهره الله ثم"
+      },
+      {
+        "loc": [
+          "BB00107",
+          17,
+          71
+        ],
+        "n": 1,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "ثم من يظهر من بعد من يظهره الله ثم"
+      },
+      {
+        "loc": [
+          "BB00107",
+          17,
+          79
+        ],
+        "n": 1,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "ثم من يظهر من بعد من يظهره الله ثم"
+      },
+      {
+        "loc": [
+          "BB00107",
+          17,
+          87
+        ],
+        "n": 1,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "ثم من يظهر من بعد من يظهره الله ثم"
+      },
+      {
+        "loc": [
+          "BB00107",
+          17,
+          95
+        ],
+        "n": 1,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "ثم من يظهر من بعد من يظهره الله ثم"
+      },
+      {
+        "loc": [
+          "BB00107",
+          17,
+          103
+        ],
+        "n": 1,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "ثم من يظهر من بعد من يظهره الله وان"
+      },
+      {
+        "loc": [
+          "BB00107",
+          17,
+          124
+        ],
+        "n": 1,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "ذكر من يظهر من بعد من يظهره الله ولا"
+      },
+      {
+        "loc": [
+          "BB00003",
+          206,
+          35
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "الله ثم في يوم بعد من يظهره الله كذلك"
+      },
+      {
+        "loc": [
+          "BB00003",
+          274,
+          37
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "جل جلاله يوم يذكر بعد من يظهره الله جل"
+      },
+      {
+        "loc": [
+          "BB00003",
+          274,
+          45
+        ],
+        "n": 2,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "جل اعزازه يوم يذكر بعد بعد من يظهره الله جل"
+      },
+      {
+        "loc": [
+          "BB00003",
+          274,
+          54
+        ],
+        "n": 3,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "جل اقتداره يوم بذكر بعد بعد بعد من يظهره الله حل"
+      },
+      {
+        "loc": [
+          "BB00003",
+          274,
+          64
+        ],
+        "n": 4,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "حل ارتفاعه يوم يذكر بعد بعد بعد بعد من يظهره الله جل"
+      },
+      {
+        "loc": [
+          "BB00003",
+          1417,
+          63
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "يظهره الله ثم من بعد من يظهره الله بعد"
+      },
+      {
+        "loc": [
+          "BB00003",
+          2752,
+          77
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "تبصرون وهل يكن من بعد من يظهره الله من"
+      },
+      {
+        "loc": [
+          "BB00003",
+          3389,
+          62
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "كفيا قل ان من بعد من يظهره الله ليكفين"
+      },
+      {
+        "loc": [
+          "BB00003",
+          4417,
+          11
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "انفسكم ان لا تبقين بعد من يظهره الله فيما"
+      },
+      {
+        "loc": [
+          "BB00003",
+          4919,
+          9
+        ],
+        "n": 1,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "الي من يظهر من بعد من يظهره الله كلما"
+      },
+      {
+        "loc": [
+          "BB00003",
+          5167,
+          68
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "اولئك بمن يظهر من بعد من يظهره الله لمبتلون"
+      },
+      {
+        "loc": [
+          "BB00003",
+          5284,
+          15
+        ],
+        "n": 1,
+        "both": false,
+        "start": false,
+        "anchor": true,
+        "crosses": false,
+        "text": "ومن يظهره الله من بعد من يظهره الله انتم"
+      }
+    ],
+    "BH.exact": [
+      {
+        "loc": [
+          "BH01558",
+          7,
+          39
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH01558",
+          7,
+          40
+        ],
+        "crosses": false,
+        "text": "وارسال شد وهمچنين از قبل قبل بهمراهي حرف سين لوح"
+      },
+      {
+        "loc": [
+          "BH01934",
+          5,
+          18
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH01934",
+          5,
+          19
+        ],
+        "crosses": false,
+        "text": "سلاطين فارس كه از قبل قبل بودهاند بكمال بردباري وپرهيزكاري"
+      },
+      {
+        "loc": [
+          "BH00004",
+          61,
+          39
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "BH00004",
+          61,
+          40
+        ],
+        "crosses": false,
+        "text": "بذلك من بعد ومن بعد بعد الي ان تمر عنه"
+      },
+      {
+        "loc": [
+          "BH00004",
+          704,
+          62
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00004",
+          704,
+          63
+        ],
+        "crosses": false,
+        "text": "ظاهر شدهام وهمچنين از قبل قبل محمد رسول الله واز"
+      },
+      {
+        "loc": [
+          "BH00004",
+          704,
+          68
+        ],
+        "n": 3,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00004",
+          704,
+          70
+        ],
+        "crosses": false,
+        "text": "محمد رسول الله واز قبل قبل قبل روح اگر بگوئيد از"
+      },
+      {
+        "loc": [
+          "BH00025",
+          85,
+          3
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00025",
+          85,
+          4
+        ],
+        "crosses": false,
+        "text": "فائز شوند واينكه از قبل قبل از براي دوستان قمصر"
+      },
+      {
+        "loc": [
+          "BH00177",
+          25,
+          9
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00177",
+          25,
+          10
+        ],
+        "crosses": false,
+        "text": "ذكرناه من قبل ومن قبل قبل وايدناه علي الاقبال الي"
+      },
+      {
+        "loc": [
+          "BH00460",
+          14,
+          28
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00460",
+          14,
+          29
+        ],
+        "crosses": false,
+        "text": "جميع كتب الهيه از قبل قبل الي ان ينتهي الي"
+      },
+      {
+        "loc": [
+          "BH10472",
+          2,
+          35
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH10472",
+          2,
+          36
+        ],
+        "crosses": false,
+        "text": "ذكرناك من قبل ومن قبل قبل بايات فاحت بها نفحات"
+      },
+      {
+        "loc": [
+          "BH00101",
+          19,
+          83
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BH00101",
+          19,
+          84
+        ],
+        "crosses": false,
+        "text": "ظهور خليل الرحمن از قبل قبل وبعد در ظهور حضرت"
+      },
+      {
+        "loc": [
+          "BH00393",
+          4,
+          5
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00393",
+          4,
+          6
+        ],
+        "crosses": false,
+        "text": "وانچه در باره پاكت قبل قبل كه حامل سندات بوده"
+      },
+      {
+        "loc": [
+          "BH00979",
+          9,
+          53
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BH00979",
+          10,
+          1
+        ],
+        "crosses": true,
+        "text": "من البعد ويظهر من بعد بعد ان ياتكم احد بكتاب"
+      },
+      {
+        "loc": [
+          "BH01076",
+          7,
+          68
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BH01076",
+          7,
+          69
+        ],
+        "crosses": false,
+        "text": "هنيئا لها ولها ومرسلهٴ بعد بعد هم انشاءالله بعز ماقبل"
+      },
+      {
+        "loc": [
+          "BH00430",
+          16,
+          15
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00430",
+          16,
+          16
+        ],
+        "crosses": false,
+        "text": "ارسال داشت وهمچنين از قبل قبل وهر دو مكتوب اينفاني"
+      },
+      {
+        "loc": [
+          "BH00149",
+          14,
+          14
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00149",
+          14,
+          15
+        ],
+        "crosses": false,
+        "text": "اين عبد فاني از قبل قبل تفصيل امورات را عرض"
+      },
+      {
+        "loc": [
+          "BH00343",
+          12,
+          69
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "BH00343",
+          12,
+          70
+        ],
+        "crosses": false,
+        "text": "بذلك من بعد ومن بعد بعد الي ان تمر عنه"
+      },
+      {
+        "loc": [
+          "BH01413",
+          8,
+          22
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH01413",
+          8,
+          23
+        ],
+        "crosses": false,
+        "text": "وارسال شد وهمچنين از قبل قبل لذا اينمرتبه باين اختصار"
+      },
+      {
+        "loc": [
+          "BH00174",
+          17,
+          2
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00174",
+          17,
+          3
+        ],
+        "crosses": false,
+        "text": "به مجيد انتهي چندي قبل قبل از وصول نامهٴ انجناب"
+      },
+      {
+        "loc": [
+          "BH01174",
+          10,
+          20
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "BH01174",
+          10,
+          21
+        ],
+        "crosses": false,
+        "text": "عرض شود انشاءالله از بعد بعد از عرض وفوز باصغا"
+      },
+      {
+        "loc": [
+          "BH00052",
+          24,
+          24
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BH00052",
+          24,
+          25
+        ],
+        "crosses": false,
+        "text": "ولا الذينهم كانوا من قبل قبل الي رسل الله ويشهد"
+      },
+      {
+        "loc": [
+          "BH00054",
+          61,
+          63
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00054",
+          61,
+          64
+        ],
+        "crosses": false,
+        "text": "ذكرناه من قبل ومن قبل قبل ونذكره في هذا الحين"
+      },
+      {
+        "loc": [
+          "BH00193",
+          26,
+          3
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00193",
+          26,
+          4
+        ],
+        "crosses": false,
+        "text": "الخبير انتهي در دستخط قبل قبل مورخه رمضان ذكر جناب"
+      },
+      {
+        "loc": [
+          "BH00844",
+          18,
+          2
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BH00844",
+          18,
+          3
+        ],
+        "crosses": false,
+        "text": "بوده انشاءالله رسيده وچندي قبل قبل خدمت محبوب فؤاد جناب"
+      },
+      {
+        "loc": [
+          "BH08401",
+          4,
+          22
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BH08401",
+          5,
+          1
+        ],
+        "crosses": true,
+        "text": "من بعد ويحدث من بعد بعد ان ربك يفصل لك"
+      },
+      {
+        "loc": [
+          "BH00123",
+          28,
+          59
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00123",
+          28,
+          60
+        ],
+        "crosses": false,
+        "text": "في السموات والارض واز قبل قبل هم اينفاني ذكر ايشانرا"
+      },
+      {
+        "loc": [
+          "BH00123",
+          37,
+          57
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00123",
+          37,
+          58
+        ],
+        "crosses": false,
+        "text": "قبل وقبل قبل وقبل قبل قبل ملازم اصفياي الهي بودهئي"
+      },
+      {
+        "loc": [
+          "BH00128",
+          33,
+          96
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "BH00128",
+          33,
+          97
+        ],
+        "crosses": false,
+        "text": "وهمچنين هفتهٴ بعد يا بعد بعد بلي از قبل مدتها"
+      },
+      {
+        "loc": [
+          "BH00392",
+          5,
+          8
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00392",
+          5,
+          9
+        ],
+        "crosses": false,
+        "text": "جناب عالي كه از قبل قبل بنام اين خادم فاني"
+      },
+      {
+        "loc": [
+          "BH03223",
+          13,
+          32
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH03223",
+          13,
+          33
+        ],
+        "crosses": false,
+        "text": "وكلمهٴ مباركهٴ اذن واز قبل قبل در اياميكه انحضرت در"
+      },
+      {
+        "loc": [
+          "BH04867",
+          2,
+          14
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH04867",
+          2,
+          15
+        ],
+        "crosses": false,
+        "text": "اعلي جاري وهمچنين از قبل قبل امروز كوثر عرفان از"
+      }
+    ],
+    "BH.flex": [
+      {
+        "loc": [
+          "BH01558",
+          7,
+          39
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH01558",
+          7,
+          40
+        ],
+        "crosses": false,
+        "text": "وارسال شد وهمچنين از قبل قبل بهمراهي حرف سين لوح"
+      },
+      {
+        "loc": [
+          "BH01934",
+          5,
+          18
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH01934",
+          5,
+          19
+        ],
+        "crosses": false,
+        "text": "سلاطين فارس كه از قبل قبل بودهاند بكمال بردباري وپرهيزكاري"
+      },
+      {
+        "loc": [
+          "BH02414",
+          3,
+          106
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "BH02414",
+          4,
+          1
+        ],
+        "crosses": true,
+        "text": "بساط التوحيد بين الانام وبعد بعد از اطلاع بر نامه"
+      },
+      {
+        "loc": [
+          "BH00004",
+          61,
+          39
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "BH00004",
+          61,
+          40
+        ],
+        "crosses": false,
+        "text": "بذلك من بعد ومن بعد بعد الي ان تمر عنه"
+      },
+      {
+        "loc": [
+          "BH00004",
+          704,
+          62
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00004",
+          704,
+          63
+        ],
+        "crosses": false,
+        "text": "ظاهر شدهام وهمچنين از قبل قبل محمد رسول الله واز"
+      },
+      {
+        "loc": [
+          "BH00004",
+          704,
+          68
+        ],
+        "n": 3,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00004",
+          704,
+          70
+        ],
+        "crosses": false,
+        "text": "محمد رسول الله واز قبل قبل قبل روح اگر بگوئيد از"
+      },
+      {
+        "loc": [
+          "BH00025",
+          85,
+          3
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00025",
+          85,
+          4
+        ],
+        "crosses": false,
+        "text": "فائز شوند واينكه از قبل قبل از براي دوستان قمصر"
+      },
+      {
+        "loc": [
+          "BH00159",
+          20,
+          10
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00159",
+          20,
+          11
+        ],
+        "crosses": false,
+        "text": "انمحبوب فؤاد از قبل وقبل قبل كل باصغاء مولي الوري"
+      },
+      {
+        "loc": [
+          "BH00177",
+          25,
+          9
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00177",
+          25,
+          10
+        ],
+        "crosses": false,
+        "text": "ذكرناه من قبل ومن قبل قبل وايدناه علي الاقبال الي"
+      },
+      {
+        "loc": [
+          "BH00460",
+          14,
+          28
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00460",
+          14,
+          29
+        ],
+        "crosses": false,
+        "text": "جميع كتب الهيه از قبل قبل الي ان ينتهي الي"
+      },
+      {
+        "loc": [
+          "BH10472",
+          2,
+          35
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH10472",
+          2,
+          36
+        ],
+        "crosses": false,
+        "text": "ذكرناك من قبل ومن قبل قبل بايات فاحت بها نفحات"
+      },
+      {
+        "loc": [
+          "BH00079",
+          41,
+          43
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00079",
+          41,
+          44
+        ],
+        "crosses": false,
+        "text": "الورقاء وذكرناه من قبل وقبل قبل وبعد وفي هذا الحين"
+      },
+      {
+        "loc": [
+          "BH00101",
+          19,
+          83
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BH00101",
+          19,
+          84
+        ],
+        "crosses": false,
+        "text": "ظهور خليل الرحمن از قبل قبل وبعد در ظهور حضرت"
+      },
+      {
+        "loc": [
+          "BH00139",
+          7,
+          29
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00139",
+          7,
+          30
+        ],
+        "crosses": false,
+        "text": "فرما بشانيكه اوهامات قبل وقبل قبل وهمچنين شبهات ملحدين واشارات"
+      },
+      {
+        "loc": [
+          "BH09466",
+          1,
+          28
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BH09466",
+          1,
+          29
+        ],
+        "crosses": false,
+        "text": "شاهدنا كتابك من قبل وقبل قبل وفزت بذكري مرة بعد"
+      },
+      {
+        "loc": [
+          "BH00167",
+          24,
+          7
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00167",
+          24,
+          8
+        ],
+        "crosses": false,
+        "text": "قد ذكرناك من قبل وقبل قبل ونذكرك فيهذا الحين في"
+      },
+      {
+        "loc": [
+          "BH00393",
+          4,
+          5
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00393",
+          4,
+          6
+        ],
+        "crosses": false,
+        "text": "وانچه در باره پاكت قبل قبل كه حامل سندات بوده"
+      },
+      {
+        "loc": [
+          "BH00979",
+          9,
+          53
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BH00979",
+          10,
+          1
+        ],
+        "crosses": true,
+        "text": "من البعد ويظهر من بعد بعد ان ياتكم احد بكتاب"
+      },
+      {
+        "loc": [
+          "BH01076",
+          7,
+          68
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BH01076",
+          7,
+          69
+        ],
+        "crosses": false,
+        "text": "هنيئا لها ولها ومرسلهٴ بعد بعد هم انشاءالله بعز ماقبل"
+      },
+      {
+        "loc": [
+          "BH00175",
+          7,
+          13
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00175",
+          7,
+          14
+        ],
+        "crosses": false,
+        "text": "تكبير برسان از قبل وقبل قبل هر يك بايات الهي"
+      },
+      {
+        "loc": [
+          "BH00430",
+          16,
+          15
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00430",
+          16,
+          16
+        ],
+        "crosses": false,
+        "text": "ارسال داشت وهمچنين از قبل قبل وهر دو مكتوب اينفاني"
+      },
+      {
+        "loc": [
+          "BH00149",
+          14,
+          14
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00149",
+          14,
+          15
+        ],
+        "crosses": false,
+        "text": "اين عبد فاني از قبل قبل تفصيل امورات را عرض"
+      },
+      {
+        "loc": [
+          "BH05561",
+          2,
+          61
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH05561",
+          2,
+          62
+        ],
+        "crosses": false,
+        "text": "انا ذكرناها من قبل وقبل قبل ونسئل لها الاستقامة الكبري"
+      },
+      {
+        "loc": [
+          "BH00343",
+          12,
+          69
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "BH00343",
+          12,
+          70
+        ],
+        "crosses": false,
+        "text": "بذلك من بعد ومن بعد بعد الي ان تمر عنه"
+      },
+      {
+        "loc": [
+          "BH01413",
+          8,
+          22
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH01413",
+          8,
+          23
+        ],
+        "crosses": false,
+        "text": "وارسال شد وهمچنين از قبل قبل لذا اينمرتبه باين اختصار"
+      },
+      {
+        "loc": [
+          "BH00174",
+          17,
+          2
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00174",
+          17,
+          3
+        ],
+        "crosses": false,
+        "text": "به مجيد انتهي چندي قبل قبل از وصول نامهٴ انجناب"
+      },
+      {
+        "loc": [
+          "BH00256",
+          22,
+          65
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00256",
+          22,
+          66
+        ],
+        "crosses": false,
+        "text": "اين اعتراضات از قبل وقبل قبل بوده ليس هذا اول"
+      },
+      {
+        "loc": [
+          "BH01174",
+          10,
+          20
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "BH01174",
+          10,
+          21
+        ],
+        "crosses": false,
+        "text": "عرض شود انشاءالله از بعد بعد از عرض وفوز باصغا"
+      },
+      {
+        "loc": [
+          "BH00052",
+          24,
+          24
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BH00052",
+          24,
+          25
+        ],
+        "crosses": false,
+        "text": "ولا الذينهم كانوا من قبل قبل الي رسل الله ويشهد"
+      },
+      {
+        "loc": [
+          "BH00054",
+          36,
+          25
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00054",
+          36,
+          26
+        ],
+        "crosses": false,
+        "text": "وزبر الهي از قبل وقبل قبل وبعد وبعد بعد مذكور"
+      },
+      {
+        "loc": [
+          "BH00054",
+          36,
+          28
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "BH00054",
+          36,
+          29
+        ],
+        "crosses": false,
+        "text": "قبل وقبل قبل وبعد وبعد بعد مذكور ومسطور است امروز"
+      },
+      {
+        "loc": [
+          "BH00054",
+          61,
+          63
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00054",
+          61,
+          64
+        ],
+        "crosses": false,
+        "text": "ذكرناه من قبل ومن قبل قبل ونذكره في هذا الحين"
+      },
+      {
+        "loc": [
+          "BH00193",
+          26,
+          3
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00193",
+          26,
+          4
+        ],
+        "crosses": false,
+        "text": "الخبير انتهي در دستخط قبل قبل مورخه رمضان ذكر جناب"
+      },
+      {
+        "loc": [
+          "BH00844",
+          18,
+          2
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BH00844",
+          18,
+          3
+        ],
+        "crosses": false,
+        "text": "بوده انشاءالله رسيده وچندي قبل قبل خدمت محبوب فؤاد جناب"
+      },
+      {
+        "loc": [
+          "BH08401",
+          4,
+          22
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BH08401",
+          5,
+          1
+        ],
+        "crosses": true,
+        "text": "من بعد ويحدث من بعد بعد ان ربك يفصل لك"
+      },
+      {
+        "loc": [
+          "BH00123",
+          28,
+          59
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00123",
+          28,
+          60
+        ],
+        "crosses": false,
+        "text": "في السموات والارض واز قبل قبل هم اينفاني ذكر ايشانرا"
+      },
+      {
+        "loc": [
+          "BH00123",
+          37,
+          54
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00123",
+          37,
+          55
+        ],
+        "crosses": false,
+        "text": "مينمايند كه از قبل وقبل قبل وقبل قبل قبل ملازم"
+      },
+      {
+        "loc": [
+          "BH00123",
+          37,
+          56
+        ],
+        "n": 3,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00123",
+          37,
+          58
+        ],
+        "crosses": false,
+        "text": "از قبل وقبل قبل وقبل قبل قبل ملازم اصفياي الهي بودهئي"
+      },
+      {
+        "loc": [
+          "BH00128",
+          33,
+          96
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "BH00128",
+          33,
+          97
+        ],
+        "crosses": false,
+        "text": "وهمچنين هفتهٴ بعد يا بعد بعد بلي از قبل مدتها"
+      },
+      {
+        "loc": [
+          "BH00048",
+          43,
+          89
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BH00048",
+          43,
+          90
+        ],
+        "crosses": false,
+        "text": "اذان عالم از قبل وقبل قبل از ان محروم وهمچنين"
+      },
+      {
+        "loc": [
+          "BH00048",
+          89,
+          112
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00048",
+          89,
+          113
+        ],
+        "crosses": false,
+        "text": "جميع انبيا از قبل وقبل قبل اوامر ونواهي از هر"
+      },
+      {
+        "loc": [
+          "BH00119",
+          29,
+          43
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BH00119",
+          29,
+          44
+        ],
+        "crosses": false,
+        "text": "بچه برهان امور قبل وقبل قبل را ثابت مينمايند طفل"
+      },
+      {
+        "loc": [
+          "BH00392",
+          5,
+          8
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH00392",
+          5,
+          9
+        ],
+        "crosses": false,
+        "text": "جناب عالي كه از قبل قبل بنام اين خادم فاني"
+      },
+      {
+        "loc": [
+          "BH03223",
+          13,
+          32
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH03223",
+          13,
+          33
+        ],
+        "crosses": false,
+        "text": "وكلمهٴ مباركهٴ اذن واز قبل قبل در اياميكه انحضرت در"
+      },
+      {
+        "loc": [
+          "BH04867",
+          2,
+          14
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH04867",
+          2,
+          15
+        ],
+        "crosses": false,
+        "text": "اعلي جاري وهمچنين از قبل قبل امروز كوثر عرفان از"
+      },
+      {
+        "loc": [
+          "BH06471",
+          3,
+          12
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "other",
+        "end": [
+          "BH06471",
+          3,
+          13
+        ],
+        "crosses": false,
+        "text": "از دشمنان از قبل وقبل قبل وارد شده نمائيد لميزل"
+      }
+    ],
+    "BB00654.exact": [
+      {
+        "loc": [
+          "BB00654",
+          14,
+          16
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00654",
+          14,
+          17
+        ],
+        "crosses": false,
+        "text": "باسم من يظهر من بعد بعد من يظهره الله ذو"
+      },
+      {
+        "loc": [
+          "BB00654",
+          15,
+          16
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00654",
+          15,
+          17
+        ],
+        "crosses": false,
+        "text": "باسم من يظهر من بعد بعد من يظهره الله الذي"
+      },
+      {
+        "loc": [
+          "BB00654",
+          16,
+          18
+        ],
+        "n": 3,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00654",
+          16,
+          20
+        ],
+        "crosses": false,
+        "text": "باسم من يظهر من بعد بعد بعد من يظهره الله الذي"
+      }
+    ],
+    "BB00654.flex": [
+      {
+        "loc": [
+          "BB00654",
+          14,
+          16
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00654",
+          14,
+          17
+        ],
+        "crosses": false,
+        "text": "باسم من يظهر من بعد بعد من يظهره الله ذو"
+      },
+      {
+        "loc": [
+          "BB00654",
+          15,
+          16
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00654",
+          15,
+          17
+        ],
+        "crosses": false,
+        "text": "باسم من يظهر من بعد بعد من يظهره الله الذي"
+      },
+      {
+        "loc": [
+          "BB00654",
+          15,
+          179
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BB00654",
+          15,
+          180
+        ],
+        "crosses": false,
+        "text": "كتاب من ظهر من قبل قبلك فانهم ان يصبرون فغير"
+      },
+      {
+        "loc": [
+          "BB00654",
+          16,
+          18
+        ],
+        "n": 3,
+        "base": "بعد",
+        "category": "subject",
+        "end": [
+          "BB00654",
+          16,
+          20
+        ],
+        "crosses": false,
+        "text": "باسم من يظهر من بعد بعد بعد من يظهره الله الذي"
+      },
+      {
+        "loc": [
+          "BB00654",
+          18,
+          33
+        ],
+        "n": 2,
+        "base": "قبل",
+        "category": "subject",
+        "end": [
+          "BB00654",
+          18,
+          34
+        ],
+        "crosses": false,
+        "text": "او من ظهر من قبل قبلك فانهم ان يصبرون فغير"
+      }
+    ],
+    "BB00654.forward": [
+      {
+        "loc": [
+          "BB00654",
+          11,
+          49
+        ],
+        "n": 1,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "ظهور من يظهر من بعد من يظهره الله ظهور"
+      },
+      {
+        "loc": [
+          "BB00654",
+          13,
+          11
+        ],
+        "n": 1,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "يوم من يظهر من بعد من يظهره الله فان"
+      },
+      {
+        "loc": [
+          "BB00654",
+          13,
+          32
+        ],
+        "n": 1,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "باسم من يظهر من بعد من يظهره الله ذو"
+      },
+      {
+        "loc": [
+          "BB00654",
+          14,
+          16
+        ],
+        "n": 2,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "باسم من يظهر من بعد بعد من يظهره الله ذو"
+      },
+      {
+        "loc": [
+          "BB00654",
+          14,
+          124
+        ],
+        "n": 1,
+        "both": false,
+        "start": true,
+        "anchor": false,
+        "crosses": false,
+        "text": "كتاب من يظهر من بعد يظهره الله ولا الذين"
+      },
+      {
+        "loc": [
+          "BB00654",
+          15,
+          16
+        ],
+        "n": 2,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "باسم من يظهر من بعد بعد من يظهره الله الذي"
+      },
+      {
+        "loc": [
+          "BB00654",
+          16,
+          18
+        ],
+        "n": 3,
+        "both": true,
+        "start": true,
+        "anchor": true,
+        "crosses": false,
+        "text": "باسم من يظهر من بعد بعد بعد من يظهره الله الذي"
+      }
+    ],
+    "BB00654.ordinal": [
+      {
+        "loc": [
+          "BB00654",
+          14,
+          3
+        ],
+        "rank": 3,
+        "expected": 2,
+        "observed": 2,
+        "adjacent": "ثم في ظهور الثالث بعينه مثل ذلك",
+        "instances": [
+          [
+            [
+              "BB00654",
+              14,
+              16
+            ],
+            2
+          ]
+        ]
+      },
+      {
+        "loc": [
+          "BB00654",
+          15,
+          3
+        ],
+        "rank": 4,
+        "expected": 3,
+        "observed": 2,
+        "adjacent": "ثم في ظهور الرابع بمثل ذلك ان",
+        "instances": [
+          [
+            [
+              "BB00654",
+              15,
+              16
+            ],
+            2
+          ]
+        ]
+      },
+      {
+        "loc": [
+          "BB00654",
+          16,
+          3
+        ],
+        "rank": 5,
+        "expected": 4,
+        "observed": 3,
+        "adjacent": "وان في ظهور الخامس لو تدركن بمثل",
+        "instances": [
+          [
+            [
+              "BB00654",
+              16,
+              18
+            ],
+            3
+          ]
+        ]
+      }
+    ],
+    "BB00654.back": [
+      {
+        "loc": [
+          "BB00654",
+          15,
+          165
+        ],
+        "found": [
+          [
+            "BB00654",
+            15,
+            176
+          ]
+        ],
+        "context": "هم اوتوا كتاب من ظهر من قبلك ولا الذين هم اوتوا كتاب من ظهر من قبل قبلك فانهم ان يصبرون فغير مهديون وان في"
+      },
+      {
+        "loc": [
+          "BB00654",
+          18,
+          23
+        ],
+        "found": [
+          [
+            "BB00654",
+            18,
+            30
+          ]
+        ],
+        "context": "هم اوتوا كتاب من ظهر من قبلك او من ظهر من قبل قبلك فانهم ان يصبرون فغير مهديون فمن اول الذي لا اول له"
+      }
+    ],
+    "BB00654.other_back": [
+      {
+        "loc": [
+          "BB00654",
+          15,
+          176
+        ],
+        "context": "الذين هم اوتوا كتاب من ظهر من قبل قبلك فانهم ان يصبرون فغير"
+      },
+      {
+        "loc": [
+          "BB00654",
+          18,
+          30
+        ],
+        "context": "ظهر من قبلك او من ظهر من قبل قبلك فانهم ان يصبرون فغير"
+      }
+    ],
+    "BB00654.stair": [
+      {
+        "loc": [
+          "BB00654",
+          13,
+          32
+        ],
+        "dest": [
+          "BB00654",
+          14,
+          16
+        ],
+        "first": 1,
+        "second": 2,
+        "width": 3,
+        "side": "بعد",
+        "quote": "من يظهر من بعد من يظهره الله"
+      },
+      {
+        "loc": [
+          "BB00654",
+          13,
+          32
+        ],
+        "dest": [
+          "BB00654",
+          14,
+          16
+        ],
+        "first": 1,
+        "second": 2,
+        "width": 1,
+        "side": "بعد",
+        "quote": "من بعد من"
+      },
+      {
+        "loc": [
+          "BB00654",
+          14,
+          16
+        ],
+        "dest": [
+          "BB00654",
+          15,
+          16
+        ],
+        "first": 2,
+        "second": 2,
+        "width": 3,
+        "side": "بعد",
+        "quote": "من يظهر من بعد بعد من يظهره الله"
+      },
+      {
+        "loc": [
+          "BB00654",
+          14,
+          16
+        ],
+        "dest": [
+          "BB00654",
+          15,
+          16
+        ],
+        "first": 2,
+        "second": 2,
+        "width": 1,
+        "side": "بعد",
+        "quote": "من بعد بعد من"
+      },
+      {
+        "loc": [
+          "BB00654",
+          15,
+          16
+        ],
+        "dest": [
+          "BB00654",
+          16,
+          18
+        ],
+        "first": 2,
+        "second": 3,
+        "width": 3,
+        "side": "بعد",
+        "quote": "من يظهر من بعد بعد من يظهره الله"
+      },
+      {
+        "loc": [
+          "BB00654",
+          15,
+          16
+        ],
+        "dest": [
+          "BB00654",
+          16,
+          18
+        ],
+        "first": 2,
+        "second": 3,
+        "width": 1,
+        "side": "بعد",
+        "quote": "من بعد بعد من"
+      }
+    ],
+    "BB.stair": [
+      {
+        "loc": [
+          "BB00001",
+          954,
+          64
+        ],
+        "dest": [
+          "BB00001",
+          954,
+          70
+        ],
+        "first": 1,
+        "second": 2,
+        "width": 1,
+        "side": "قبل",
+        "quote": "بظهور قبل او"
+      },
+      {
+        "loc": [
+          "BB00658",
+          51,
+          42
+        ],
+        "dest": [
+          "BB00658",
+          51,
+          50
+        ],
+        "first": 1,
+        "second": 2,
+        "width": 1,
+        "side": "بعد",
+        "quote": "من بعد من"
+      },
+      {
+        "loc": [
+          "BB00658",
+          51,
+          50
+        ],
+        "dest": [
+          "BB00658",
+          51,
+          59
+        ],
+        "first": 2,
+        "second": 3,
+        "width": 3,
+        "side": "بعد",
+        "quote": "من يظهر من بعد بعد من يظهره الله"
+      },
+      {
+        "loc": [
+          "BB00658",
+          51,
+          50
+        ],
+        "dest": [
+          "BB00658",
+          51,
+          59
+        ],
+        "first": 2,
+        "second": 3,
+        "width": 1,
+        "side": "بعد",
+        "quote": "من بعد بعد من"
+      },
+      {
+        "loc": [
+          "BB00658",
+          51,
+          59
+        ],
+        "dest": [
+          "BB00658",
+          51,
+          69
+        ],
+        "first": 3,
+        "second": 4,
+        "width": 3,
+        "side": "بعد",
+        "quote": "من يظهر من بعد بعد بعد من يظهره الله"
+      },
+      {
+        "loc": [
+          "BB00658",
+          51,
+          59
+        ],
+        "dest": [
+          "BB00658",
+          51,
+          69
+        ],
+        "first": 3,
+        "second": 4,
+        "width": 1,
+        "side": "بعد",
+        "quote": "من بعد بعد بعد من"
+      },
+      {
+        "loc": [
+          "BB00658",
+          51,
+          69
+        ],
+        "dest": [
+          "BB00658",
+          51,
+          93
+        ],
+        "first": 4,
+        "second": 1,
+        "width": 1,
+        "side": "بعد",
+        "quote": "من بعد بعد بعد بعد من"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          102
+        ],
+        "dest": [
+          "BB00063",
+          12,
+          111
+        ],
+        "first": 1,
+        "second": 2,
+        "width": 1,
+        "side": "بعد",
+        "quote": "من بعد من"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          111
+        ],
+        "dest": [
+          "BB00063",
+          12,
+          119
+        ],
+        "first": 2,
+        "second": 2,
+        "width": 3,
+        "side": "بعد",
+        "quote": "من يظهر من بعد بعد من يظهره الله"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          111
+        ],
+        "dest": [
+          "BB00063",
+          12,
+          119
+        ],
+        "first": 2,
+        "second": 2,
+        "width": 1,
+        "side": "بعد",
+        "quote": "من بعد بعد من"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          119
+        ],
+        "dest": [
+          "BB00063",
+          12,
+          127
+        ],
+        "first": 2,
+        "second": 3,
+        "width": 1,
+        "side": "بعد",
+        "quote": "من بعد بعد من"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          119
+        ],
+        "dest": [
+          "BB00063",
+          12,
+          136
+        ],
+        "first": 2,
+        "second": 3,
+        "width": 3,
+        "side": "بعد",
+        "quote": "من يظهر من بعد بعد من يظهره الله"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          127
+        ],
+        "dest": [
+          "BB00063",
+          12,
+          136
+        ],
+        "first": 3,
+        "second": 3,
+        "width": 1,
+        "side": "بعد",
+        "quote": "من بعد بعد بعد من"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          136
+        ],
+        "dest": [
+          "BB00063",
+          12,
+          147
+        ],
+        "first": 3,
+        "second": 4,
+        "width": 3,
+        "side": "بعد",
+        "quote": "من يظهر من بعد بعد بعد من يظهره الله"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          136
+        ],
+        "dest": [
+          "BB00063",
+          12,
+          147
+        ],
+        "first": 3,
+        "second": 4,
+        "width": 1,
+        "side": "بعد",
+        "quote": "من بعد بعد بعد من"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          147
+        ],
+        "dest": [
+          "BB00063",
+          12,
+          157
+        ],
+        "first": 4,
+        "second": 4,
+        "width": 3,
+        "side": "بعد",
+        "quote": "من يظهر من بعد بعد بعد بعد من يظهره الله"
+      },
+      {
+        "loc": [
+          "BB00063",
+          12,
+          147
+        ],
+        "dest": [
+          "BB00063",
+          12,
+          157
+        ],
+        "first": 4,
+        "second": 4,
+        "width": 1,
+        "side": "بعد",
+        "quote": "من بعد بعد بعد بعد من"
+      },
+      {
+        "loc": [
+          "BB00083",
+          24,
+          26
+        ],
+        "dest": [
+          "BB00083",
+          24,
+          30
+        ],
+        "first": 1,
+        "second": 2,
+        "width": 1,
+        "side": "بعد",
+        "quote": "ظهور بعد ظهور"
+      },
+      {
+        "loc": [
+          "BB00003",
+          206,
+          35
+        ],
+        "dest": [
+          "BB00003",
+          208,
+          8
+        ],
+        "first": 1,
+        "second": 2,
+        "width": 1,
+        "side": "بعد",
+        "quote": "يوم بعد من"
+      },
+      {
+        "loc": [
+          "BB00003",
+          274,
+          37
+        ],
+        "dest": [
+          "BB00003",
+          274,
+          45
+        ],
+        "first": 1,
+        "second": 2,
+        "width": 1,
+        "side": "بعد",
+        "quote": "يذكر بعد من"
+      },
+      {
+        "loc": [
+          "BB00003",
+          274,
+          45
+        ],
+        "dest": [
+          "BB00003",
+          274,
+          64
+        ],
+        "first": 2,
+        "second": 4,
+        "width": 1,
+        "side": "بعد",
+        "quote": "يذكر بعد بعد من"
+      },
+      {
+        "loc": [
+          "BB00003",
+          46,
+          60
+        ],
+        "dest": [
+          "BB00003",
+          46,
+          65
+        ],
+        "first": 1,
+        "second": 2,
+        "width": 1,
+        "side": "قبل",
+        "quote": "عليه قبل هذا"
+      }
+    ],
+    "BB.ordinal": [
+      {
+        "loc": [
+          "BB00032",
+          38,
+          38
+        ],
+        "rank": 4,
+        "expected": 3,
+        "observed": null,
+        "adjacent": "ثم في ظهور الرابع وصف الانيته وان",
+        "instances": []
+      },
+      {
+        "loc": [
+          "BB00011",
+          73,
+          24
+        ],
+        "rank": 3,
+        "expected": 2,
+        "observed": null,
+        "adjacent": "سميت في ظهور الثالث حرف الباء وما",
+        "instances": []
+      }
+    ],
+    "AB.ordinal": [
+      {
+        "loc": [
+          "AB00906",
+          2,
+          126
+        ],
+        "rank": 2,
+        "expected": 1,
+        "observed": null,
+        "adjacent": "ظهور ثانيست والظهور الثاني عبارة عن تمام",
+        "instances": []
+      }
+    ],
+    "IT.exact": [
+      {
+        "loc": [
+          "IT06",
+          7870,
+          26
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "IT06",
+          7870,
+          27
+        ],
+        "crosses": false,
+        "text": "عنها وجمع شملها به بعد بعد العهود فاما حديث انها"
+      }
+    ],
+    "IT.flex": [
+      {
+        "loc": [
+          "IT06",
+          7870,
+          26
+        ],
+        "n": 2,
+        "base": "بعد",
+        "category": "other",
+        "end": [
+          "IT06",
+          7870,
+          27
+        ],
+        "crosses": false,
+        "text": "عنها وجمع شملها به بعد بعد العهود فاما حديث انها"
+      }
+    ]
+  }
+}

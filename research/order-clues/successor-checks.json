@@ -1,0 +1,3876 @@
+{
+  "fixed": {
+    "BB00063.12": {
+      "positions": [
+        111,
+        119,
+        136,
+        147,
+        157
+      ],
+      "order": [
+        2,
+        2,
+        3,
+        4,
+        4
+      ],
+      "arrangements": 30,
+      "day": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "strict_prefixes": [],
+      "unlimited": true,
+      "all": [
+        [
+          95,
+          1
+        ],
+        [
+          102,
+          1
+        ],
+        [
+          111,
+          2
+        ],
+        [
+          119,
+          2
+        ],
+        [
+          127,
+          3
+        ],
+        [
+          136,
+          3
+        ],
+        [
+          147,
+          4
+        ],
+        [
+          157,
+          4
+        ]
+      ],
+      "three": {
+        "expected": "وفي يوم من يظهر من بعد بعد بعد من يظهره الله",
+        "seen": "وفي يوم من بعد بعد بعد من يظهره الله من يظهر",
+        "positions_right": 4,
+        "exact": false
+      }
+    },
+    "BB00658.51": {
+      "positions": [
+        50,
+        59,
+        69
+      ],
+      "order": [
+        2,
+        3,
+        4
+      ],
+      "arrangements": 6,
+      "day": [
+        false,
+        false,
+        false
+      ],
+      "strict_prefixes": [],
+      "unlimited": true,
+      "all": [
+        [
+          42,
+          1
+        ],
+        [
+          50,
+          2
+        ],
+        [
+          59,
+          3
+        ],
+        [
+          69,
+          4
+        ]
+      ],
+      "first": {
+        "expected": "من يظهر من بعد من يظهره الله",
+        "seen": "من يظهر في من بعد من يظهره",
+        "positions_right": 2,
+        "exact": false
+      },
+      "thens": [
+        46,
+        55,
+        65
+      ]
+    },
+    "BB00003.274": {
+      "all": [
+        [
+          37,
+          1
+        ],
+        [
+          45,
+          2
+        ],
+        [
+          54,
+          3
+        ],
+        [
+          64,
+          4
+        ]
+      ],
+      "third": {
+        "expected": "يوم يذكر بعد بعد بعد من يظهره الله جل ارتفاعه",
+        "seen": "يوم بذكر بعد بعد بعد من يظهره الله حل ارتفاعه",
+        "positions_right": 8,
+        "exact": false
+      },
+      "fourth": {
+        "expected": "يوم يذكر بعد بعد بعد بعد من يظهره الله جل",
+        "seen": "يوم يذكر بعد بعد بعد بعد من يظهره الله جل",
+        "positions_right": 10,
+        "exact": true
+      },
+      "last": {
+        "expected": "ارتفاعه",
+        "seen": "امتناعه",
+        "positions_right": 0,
+        "exact": false
+      },
+      "epithets": [
+        "جلاله",
+        "اعزازه",
+        "اقتداره",
+        "ارتفاعه",
+        "امتناعه"
+      ],
+      "no_next": true
+    },
+    "BB00005.705": {
+      "all": [
+        [
+          68,
+          1
+        ],
+        [
+          81,
+          2
+        ],
+        [
+          94,
+          2
+        ],
+        [
+          111,
+          4
+        ]
+      ],
+      "second": {
+        "expected": "ظهور بعد بعد من يظهره الله",
+        "seen": "ظهور بعد بعد من يظهريه الله",
+        "positions_right": 5,
+        "exact": false
+      },
+      "third": {
+        "expected": "ظهور بعد بعد بعد من يظهره الله",
+        "seen": "ظهور بعد بعد من يظهره الله را",
+        "positions_right": 3,
+        "exact": false
+      },
+      "literal_copy": {
+        "expected": "بعد بعد من يظهريه الله را ملاحظه كن واخذ نتيجه كني وهمچنين ظهور",
+        "seen": "بعد بعد من يظهره الله را ملاحظه كن واخذ نتيجه كني واكر بدوام",
+        "positions_right": 10,
+        "exact": false
+      },
+      "aligned_copy": {
+        "expected": "بعد بعد بعد من يظهريه الله را ملاحظه كن واخذ نتيجه كني وهمچنين ظهور",
+        "seen": "بعد بعد من يظهره الله را ملاحظه كن واخذ نتيجه كني واكر بدوام ذات",
+        "positions_right": 2,
+        "exact": false
+      },
+      "end": false,
+      "n_remaining": 11
+    },
+    "BB00003.206": {
+      "preceding": "ثم في يوم بعد من يظهره الله",
+      "following": "كذلك يعلمكم الله",
+      "note": {
+        "expected": "ثم في يوم بعد بعد من يظهره الله",
+        "seen": "ثم في يوم بعد بعد من يظهر الله",
+        "positions_right": 7,
+        "exact": false
+      },
+      "main_has_insertion": false,
+      "third": false,
+      "heading": "الثاني في الثاني"
+    },
+    "BB00003.1417": {
+      "start": 67,
+      "missing": {
+        "expected": "بعد بعد من يظهره الله الي ان ينتهي",
+        "seen": "بعد بعد من الي ان ينتهي الي احد",
+        "positions_right": 3,
+        "exact": false
+      }
+    },
+    "BB00003.557": {
+      "repeated": {
+        "expected": "تحت تحت",
+        "seen": "دون دون",
+        "positions_right": 0,
+        "exact": false
+      },
+      "other_directions": {
+        "يمين": false,
+        "شمال": false,
+        "امام": false,
+        "خلف": false
+      },
+      "actual": "بقبل قبل او بعد بعد او فوق فوق او دون دون"
+    },
+    "BH00004.704": {
+      "all": [
+        [
+          56,
+          1
+        ],
+        [
+          62,
+          2
+        ],
+        [
+          68,
+          3
+        ]
+      ],
+      "full": "من از قبل بان ظاهر شدهام وهمچنين از قبل قبل محمد رسول الله واز قبل قبل قبل روح",
+      "first_name": false,
+      "later_moses": false,
+      "later_four": false
+    },
+    "BH00123.37": {
+      "flexible": [
+        [
+          53,
+          1
+        ],
+        [
+          54,
+          2
+        ],
+        [
+          56,
+          3
+        ]
+      ]
+    },
+    "BH.shared": {
+      "length": 25,
+      "left": 15,
+      "through_right": 10
+    },
+    "BB00175.15": [
+      [
+        20,
+        1
+      ],
+      [
+        76,
+        2
+      ]
+    ]
+  },
+  "extra": {
+    "50_after": false,
+    "name_offsets": [],
+    "single_az_offsets": [
+      -7
+    ],
+    "next_40": {
+      "محمد": [],
+      "فرقان": [],
+      "الفرقان": [
+        13
+      ],
+      "ابراهيم": []
+    },
+    "prior_40": {
+      "first": false,
+      "last": false
+    },
+    "BB00001.1100": {
+      "phrase": {
+        "expected": "قبل او در نقطه فرقان",
+        "seen": "ظهور ان در نقطه فرقان",
+        "positions_right": 3,
+        "exact": false
+      },
+      "actual": "قبل از ظهور ان در نقطه فرقان همين قسم بود وقبل قبل او در نقطه انجيل",
+      "single": [
+        [
+          4,
+          1
+        ]
+      ],
+      "point": true,
+      "torah": false
+    }
+  },
+  "first_last": {
+    "BB": {
+      "الاول.1.1": 46,
+      "اول.1.1": 10,
+      "q57.3.prefix": 7
+    },
+    "BH": {
+      "اول.1.1": 18,
+      "q57.3.prefix": 32,
+      "الاول.1.1": 47
+    }
+  },
+  "population": {
+    "BB.قبل.1": {
+      "initial_any": 4052,
+      "initial_bare": 3739,
+      "opportunities_with_a_name": 102,
+      "bare_opportunities_with_a_name": 98
+    },
+    "BB.بعد.1": {
+      "initial_any": 4948,
+      "initial_bare": 4282,
+      "opportunities_with_a_name": 104,
+      "bare_opportunities_with_a_name": 98
+    },
+    "BB.قبل.2": {
+      "initial_any": 19,
+      "initial_bare": 17
+    },
+    "BB.بعد.2": {
+      "initial_any": 31,
+      "initial_bare": 27
+    },
+    "BB.بعد.4": {
+      "initial_any": 5,
+      "initial_bare": 5
+    },
+    "BH.قبل.1": {
+      "initial_any": 10469,
+      "initial_bare": 10336,
+      "opportunities_with_a_name": 200,
+      "bare_opportunities_with_a_name": 197
+    },
+    "BH.بعد.1": {
+      "initial_any": 9260,
+      "initial_bare": 6363,
+      "opportunities_with_a_name": 117,
+      "bare_opportunities_with_a_name": 78
+    },
+    "BH.قبل.2": {
+      "initial_any": 35,
+      "initial_bare": 21,
+      "opportunities_with_a_name": 2,
+      "bare_opportunities_with_a_name": 2
+    },
+    "BH.بعد.2": {
+      "initial_any": 9,
+      "initial_bare": 7
+    },
+    "BH.قبل.3": {
+      "initial_any": 2,
+      "initial_bare": 1,
+      "opportunities_with_a_name": 1,
+      "bare_opportunities_with_a_name": 1
+    },
+    "BB.بعد.3": {
+      "initial_any": 5,
+      "initial_bare": 5
+    }
+  },
+  "mentions": {
+    "BB.بعد.1": {
+      "محمد": 78,
+      "عيسي": 15,
+      "محمد رسول الله": 14,
+      "روح": 11,
+      "موسي": 8,
+      "علي محمد": 6,
+      "علي ومحمد": 2
+    },
+    "BB.قبل.1": {
+      "محمد": 78,
+      "عيسي": 23,
+      "موسي": 16,
+      "علي محمد": 4,
+      "روح": 3,
+      "محمد رسول الله": 6
+    },
+    "BH.بعد.1": {
+      "روح": 48,
+      "محمد": 48,
+      "موسي": 17,
+      "عيسي": 6,
+      "محمد رسول الله": 2
+    },
+    "BH.قبل.1": {
+      "محمد": 154,
+      "علي محمد": 15,
+      "محمد رسول الله": 17,
+      "عيسي": 9,
+      "روح": 26,
+      "موسي": 12,
+      "علي ومحمد": 2
+    },
+    "BH.قبل.2": {
+      "محمد رسول الله": 1,
+      "محمد": 1,
+      "روح": 2
+    },
+    "BH.قبل.3": {
+      "روح": 1
+    }
+  },
+  "double_or_more": [
+    {
+      "loc": [
+        "BH00004",
+        704,
+        62
+      ],
+      "cue": "قبل",
+      "n": 2,
+      "names": [
+        [
+          [
+            "محمد",
+            "رسول",
+            "الله"
+          ],
+          1
+        ],
+        [
+          [
+            "محمد"
+          ],
+          1
+        ],
+        [
+          [
+            "روح"
+          ],
+          8
+        ]
+      ],
+      "text": "قبل قبل محمد رسول الله واز قبل قبل قبل روح"
+    },
+    {
+      "loc": [
+        "BH00004",
+        704,
+        68
+      ],
+      "cue": "قبل",
+      "n": 3,
+      "names": [
+        [
+          [
+            "روح"
+          ],
+          1
+        ]
+      ],
+      "text": "قبل قبل قبل روح اگر بگوئيد از كجا اين ايات من"
+    },
+    {
+      "loc": [
+        "BH00101",
+        19,
+        83
+      ],
+      "cue": "قبل",
+      "n": 2,
+      "names": [
+        [
+          [
+            "روح"
+          ],
+          5
+        ]
+      ],
+      "text": "قبل قبل وبعد در ظهور حضرت روح واز قبلش كليم"
+    }
+  ],
+  "directions": {
+    "BB.فوق": {
+      "single": 3933,
+      "repeated": 9
+    },
+    "BB.قبل": {
+      "single": 4053,
+      "repeated": 20,
+      "one.many": 1,
+      "one.one": 20,
+      "many.many": 2
+    },
+    "BB.بعد": {
+      "single": 4950,
+      "repeated": 41,
+      "one.one": 1
+    },
+    "BB.تحت": {
+      "single": 233
+    },
+    "BB.ظاهر": {
+      "single": 928,
+      "one.one": 18,
+      "repeated": 5
+    },
+    "BB.باطن": {
+      "single": 254,
+      "repeated": 14,
+      "one.one": 5
+    },
+    "BB.امام": {
+      "single": 118
+    },
+    "BB.يمين": {
+      "single": 150
+    },
+    "BB.داخل": {
+      "single": 173,
+      "one.one": 1
+    },
+    "BB.خارج": {
+      "single": 34,
+      "one.one": 1
+    },
+    "BB.خلف": {
+      "single": 22
+    },
+    "BH.باطن": {
+      "single": 355,
+      "repeated": 15,
+      "one.one": 8
+    },
+    "BH.ظاهر": {
+      "single": 7864,
+      "repeated": 60,
+      "one.one": 119,
+      "many.many": 1
+    },
+    "BH.بعد": {
+      "single": 9263,
+      "repeated": 9,
+      "one.one": 2
+    },
+    "BH.قبل": {
+      "single": 10481,
+      "one.one": 444,
+      "repeated": 37,
+      "many.one": 3
+    },
+    "BH.خارج": {
+      "single": 418,
+      "one.one": 8
+    },
+    "BH.امام": {
+      "single": 2750
+    },
+    "BH.خلف": {
+      "single": 582
+    },
+    "BH.تحت": {
+      "single": 889
+    },
+    "BH.فوق": {
+      "single": 666,
+      "repeated": 9
+    },
+    "BH.يمين": {
+      "single": 496,
+      "one.one": 1
+    },
+    "BH.داخل": {
+      "single": 126,
+      "one.one": 16
+    },
+    "BH.شمال": {
+      "single": 89
+    },
+    "BB.شمال": {
+      "single": 1
+    },
+    "AB.بعد": {
+      "single": 1932
+    },
+    "AB.ظاهر": {
+      "single": 1517,
+      "repeated": 12,
+      "one.one": 8
+    },
+    "AB.خارج": {
+      "single": 212,
+      "one.one": 7
+    },
+    "AB.داخل": {
+      "single": 317,
+      "one.one": 22
+    },
+    "AB.شمال": {
+      "single": 75
+    },
+    "AB.قبل": {
+      "single": 1262,
+      "one.one": 5
+    },
+    "AB.تحت": {
+      "single": 465,
+      "one.one": 1
+    },
+    "AB.باطن": {
+      "single": 111,
+      "one.one": 16,
+      "repeated": 1
+    },
+    "AB.فوق": {
+      "single": 99,
+      "one.one": 1
+    },
+    "AB.خلف": {
+      "single": 62
+    },
+    "AB.امام": {
+      "single": 77
+    },
+    "AB.يمين": {
+      "single": 45
+    },
+    "IT.بعد": {
+      "single": 1843,
+      "repeated": 1
+    },
+    "IT.امام": {
+      "single": 196
+    },
+    "IT.داخل": {
+      "single": 18,
+      "one.one": 1
+    },
+    "IT.خارج": {
+      "single": 14
+    },
+    "IT.تحت": {
+      "single": 247
+    },
+    "IT.فوق": {
+      "single": 193
+    },
+    "IT.قبل": {
+      "single": 862,
+      "one.one": 1
+    },
+    "IT.ظاهر": {
+      "single": 89,
+      "one.one": 12
+    },
+    "IT.خلف": {
+      "single": 116
+    },
+    "IT.يمين": {
+      "single": 16,
+      "one.one": 1
+    },
+    "IT.باطن": {
+      "single": 43
+    },
+    "IT.شمال": {
+      "single": 1
+    }
+  },
+  "repeated_directions": [
+    {
+      "loc": [
+        "BB00005",
+        156,
+        42
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "من يظهره الله وليسجدن",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00005",
+        349,
+        89
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "بمثل عبادي كه ذكر",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00005",
+        351,
+        30
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "قران است اكر كسي",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00005",
+        353,
+        36
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "اشاراتي استدراك نموده وببركت",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00005",
+        353,
+        71
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "را نموده امروز مشافهه",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00005",
+        354,
+        73
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "ذكر ظاهر ظاهر را",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00005",
+        354,
+        76
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "را مشاهده نمايند ولي",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00005",
+        705,
+        81
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "من يظهريه الله را",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00005",
+        705,
+        94
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "من يظهره الله را",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00005",
+        705,
+        111
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 4,
+      "opposite": "قبل",
+      "actual": "من يظهره الله را",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00005",
+        764,
+        23
+      ],
+      "pair": "فوق",
+      "form": "وفوق",
+      "n": 2,
+      "opposite": "تحت",
+      "actual": "ما تحب وترضي ولتلهمن",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00005",
+        855,
+        60
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "الطاء ينبغي ان يظهر",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00005",
+        983,
+        20
+      ],
+      "pair": "فوق",
+      "form": "وفوق",
+      "n": 2,
+      "opposite": "تحت",
+      "actual": "ما يرضي كل الراضيون",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00005",
+        1128,
+        18
+      ],
+      "pair": "فوق",
+      "form": "وفوق",
+      "n": 2,
+      "opposite": "تحت",
+      "actual": "ذلك حيث كل مبتلون",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00005",
+        1160,
+        9
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "من يظهره الله ان",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00005",
+        1160,
+        19
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "من يظهره الله ليوءمنون",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00005",
+        1160,
+        32
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "من يظهره الله والا",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00005",
+        1185,
+        36
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "مثلا ان يبقي احد",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00005",
+        1190,
+        34
+      ],
+      "pair": "فوق",
+      "form": "وفوق",
+      "n": 2,
+      "opposite": "تحت",
+      "actual": "ما يرضي انه هوالرضي",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00551",
+        39,
+        54
+      ],
+      "pair": "بعد",
+      "form": "وبعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "را بعين قبل قبل",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00551",
+        39,
+        58
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "تا انكه از ظهورات",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00657",
+        31,
+        20
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "قول الرضاء ع حق",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00121",
+        49,
+        58
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "مزين نمائيم طوبي لكن",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH01558",
+        7,
+        39
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "بهمراهي حرف سين لوح",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH01934",
+        5,
+        18
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "بودهاند بكمال بردباري وپرهيزكاري",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH02414",
+        3,
+        106
+      ],
+      "pair": "بعد",
+      "form": "وبعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "از اطلاع بر نامه",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH03545",
+        3,
+        70
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "حق مالك شود البته",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00004",
+        61,
+        39
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "الي ان تمر عنه",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00004",
+        704,
+        62
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "محمد رسول الله واز",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00004",
+        704,
+        68
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 3,
+      "opposite": "بعد",
+      "actual": "روح اگر بگوئيد از",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00025",
+        85,
+        3
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "از براي دوستان قمصر",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00159",
+        20,
+        10
+      ],
+      "pair": "قبل",
+      "form": "وقبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "كل باصغاء مولي الوري",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00177",
+        25,
+        9
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "وايدناه علي الاقبال الي",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00216",
+        14,
+        74
+      ],
+      "pair": "باطن",
+      "form": "بباطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "الذي لا يعرفه احد",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00356",
+        6,
+        70
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "مغاير ومخالف وبي ثمر",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00460",
+        14,
+        28
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "الي ان ينتهي الي",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH01629",
+        2,
+        86
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "اشتعال ظلم واعتساف را",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH03136",
+        4,
+        78
+      ],
+      "pair": "باطن",
+      "form": "وباطن",
+      "n": 3,
+      "opposite": "ظاهر",
+      "actual": "طائف حول اين ظاهر",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH05725",
+        3,
+        11
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "گشته يشهد بذلك كل",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH10472",
+        2,
+        35
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "بايات فاحت بها نفحات",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00079",
+        2,
+        95
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "معروض شده وميشود ولكن",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00079",
+        41,
+        43
+      ],
+      "pair": "قبل",
+      "form": "وقبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "وبعد وفي هذا الحين",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00095",
+        44,
+        40
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "شده ملاحظه كنند وانصاف",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00095",
+        46,
+        43
+      ],
+      "pair": "فوق",
+      "form": "وفوق",
+      "n": 2,
+      "opposite": "تحت",
+      "actual": "انرا مشاهده نمائيد وانصاف",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00101",
+        19,
+        83
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "وبعد در ظهور حضرت",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00124",
+        18,
+        103
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "نپذيرند واز مبدء سؤال",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00139",
+        7,
+        29
+      ],
+      "pair": "قبل",
+      "form": "وقبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "وهمچنين شبهات ملحدين واشارات",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00141",
+        40,
+        87
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "باعمال ماموره مطرز ومزين",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00475",
+        15,
+        135
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "انكار مينمايند حال در",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH02921",
+        4,
+        33
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "مشاهده مينمايند معذلك متنبه",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH09466",
+        1,
+        28
+      ],
+      "pair": "قبل",
+      "form": "وقبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "وفزت بذكري مرة بعد",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00018",
+        25,
+        136
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "هم امور ان ارض",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00167",
+        24,
+        7
+      ],
+      "pair": "قبل",
+      "form": "وقبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "ونذكرك فيهذا الحين في",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00393",
+        4,
+        5
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "كه حامل سندات بوده",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00979",
+        9,
+        53
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "ان ياتكم احد بكتاب",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH01033",
+        6,
+        47
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "وبلسان شفقت انچه بايد",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH01076",
+        7,
+        68
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "هم انشاءالله بعز ماقبل",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH01787",
+        13,
+        31
+      ],
+      "pair": "فوق",
+      "form": "وفوق",
+      "n": 2,
+      "opposite": "تحت",
+      "actual": "ان بان عارف نبوده",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH02381",
+        2,
+        15
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 3,
+      "opposite": "ظاهر",
+      "actual": "الي ما لا نهاية",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH02477",
+        5,
+        32
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "بان تكلم فرموده ان",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00654",
+        14,
+        16
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "من يظهره الله ذو",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00654",
+        15,
+        16
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "من يظهره الله الذي",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00654",
+        16,
+        18
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 3,
+      "opposite": "قبل",
+      "actual": "من يظهره الله الذي",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00089",
+        11,
+        56
+      ],
+      "pair": "باطن",
+      "form": "وباطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "مدد فرمايد انه يسمع",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00116",
+        11,
+        96
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "صاحب اموال وداراي عزت",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00158",
+        3,
+        89
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "مشاهد شد كه رب",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00175",
+        7,
+        13
+      ],
+      "pair": "قبل",
+      "form": "وقبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "هر يك بايات الهي",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00186",
+        17,
+        49
+      ],
+      "pair": "ظاهر",
+      "form": "بظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "مشاهده نمودهاند معذلك گوش",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00186",
+        26,
+        55
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "اولياي حق بتبليغ مشغول",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00234",
+        61,
+        151
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "وزماني در ظل اسم",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00234",
+        61,
+        157
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "علي عليه بهائي وهمچنين",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00430",
+        16,
+        15
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "وهر دو مكتوب اينفاني",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00001",
+        149,
+        8
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "مثل بعد بعد است",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00001",
+        149,
+        11
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "است كل قران صد",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00001",
+        415,
+        38
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "اوالي ان ينتهي الي",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00001",
+        415,
+        50
+      ],
+      "pair": "بعد",
+      "form": "وبعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "او الي ان ينتهيالي",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00001",
+        438,
+        24
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "وليس لامرالله من حد",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00001",
+        439,
+        35
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "وهمين قسم است بعد",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00001",
+        741,
+        116
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "منيظهره الله خلق شده",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00001",
+        788,
+        16
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "بوده كه از دو",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00001",
+        788,
+        24
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "استو دو ركن اول",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00001",
+        789,
+        36
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "را نظر كن وبعد",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00001",
+        789,
+        41
+      ],
+      "pair": "بعد",
+      "form": "وبعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "را مشاهده كن درهيچ",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00001",
+        790,
+        72
+      ],
+      "pair": "بعد",
+      "form": "وبعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "او رانظر كن اين",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00001",
+        954,
+        70
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "او نگشت اگر انها",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00001",
+        1100,
+        81
+      ],
+      "pair": "قبل",
+      "form": "وقبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "او در نقطه انجيل",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00001",
+        1609,
+        3
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "رادرك كني وبان عمل",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00057",
+        32,
+        126
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "انچه از قبل واقع",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00149",
+        14,
+        14
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "تفصيل امورات را عرض",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00411",
+        21,
+        35
+      ],
+      "pair": "فوق",
+      "form": "وفوق",
+      "n": 2,
+      "opposite": "تحت",
+      "actual": "ان جميع مخصوص احباي",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00535",
+        15,
+        36
+      ],
+      "pair": "ظاهر",
+      "form": "وظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "خدمت ايشان سلام وثنا",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00771",
+        9,
+        63
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "نگردد فيالحقيقه جناب مذكور",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH05797",
+        2,
+        47
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 3,
+      "opposite": "ظاهر",
+      "actual": "لانهايه قدح اين خمر",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00012",
+        193,
+        44
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "وكل مرتبه بالنسبة الي",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00015",
+        94,
+        34
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "درك كني مثل باطن",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00015",
+        94,
+        39
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "راضي شو بانچه من",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00015",
+        110,
+        16
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "مراد انست فباي حديث",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00085",
+        17,
+        47
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "سورة التوحيد من عنده",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00207",
+        6,
+        30
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "در طور عرفان ناطق",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00301",
+        17,
+        92
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "شود كل من غير",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00377",
+        5,
+        58
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "گفتار باطن باطن را",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00377",
+        5,
+        61
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "را استماع نموده كلمه",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00377",
+        12,
+        35
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "گفتار عدل ظاهر گشته",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00377",
+        12,
+        45
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "ايات الهي نازل گشته",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH01751",
+        33,
+        36
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "نه اينست كه انوار",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH01751",
+        50,
+        93
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "ولكن در سر سر",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH05561",
+        2,
+        61
+      ],
+      "pair": "قبل",
+      "form": "وقبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "ونسئل لها الاستقامة الكبري",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH11609",
+        6,
+        38
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "هم همين قسم است",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00007",
+        42,
+        68
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "الي ما شاء الله",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00007",
+        111,
+        40
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "الباطن ثم حل الثالث",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00045",
+        26,
+        145
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "ذلك اليوم واضاء الديجورمن",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00045",
+        26,
+        153
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "ذلك اليوم وان في",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00443",
+        4,
+        47
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "في ذروة القبل ومن",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00443",
+        4,
+        53
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "في ذروة البعد وان",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00658",
+        51,
+        50
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "من يظهره الله ثم",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00658",
+        51,
+        59
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 3,
+      "opposite": "قبل",
+      "actual": "من يظهره الله ثم",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00658",
+        51,
+        69
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 4,
+      "opposite": "قبل",
+      "actual": "من يظهره الله ولا",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00008",
+        52,
+        96
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "ديده شد وهيچ منصف",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00008",
+        67,
+        73
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "واقع ميشود ميبينيد وميشنويد",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00266",
+        25,
+        95
+      ],
+      "pair": "فوق",
+      "form": "فوق",
+      "n": 2,
+      "opposite": "تحت",
+      "actual": "انحضرت ذكر مينمودند بظاهر",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00343",
+        12,
+        69
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "الي ان تمر عنه",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00419",
+        4,
+        52
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "بعمل خواهد امد له",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00520",
+        9,
+        30
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "امام وجوه عالم قيام",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH01413",
+        8,
+        22
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "لذا اينمرتبه باين اختصار",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00008",
+        279,
+        32
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "الباطن سر الاحدية وهو",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00008",
+        490,
+        5
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "وفاة اخيه الحسن عليه",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00017",
+        44,
+        36
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "وفصاحت ظاهر وباطن باشد",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00063",
+        12,
+        111
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "من يظهره الله من",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00063",
+        12,
+        119
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "من يظهره الله وفي",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00063",
+        12,
+        127
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 3,
+      "opposite": "قبل",
+      "actual": "من يظهره الله من",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00063",
+        12,
+        136
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 3,
+      "opposite": "قبل",
+      "actual": "من يظهره الله وفي",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00063",
+        12,
+        147
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 4,
+      "opposite": "قبل",
+      "actual": "من يظهره الله من",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00063",
+        12,
+        157
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 4,
+      "opposite": "قبل",
+      "actual": "من يظهره الله الي",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00087",
+        8,
+        14
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "قد خلقناك الي ان",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00087",
+        8,
+        29
+      ],
+      "pair": "فوق",
+      "form": "وفوق",
+      "n": 2,
+      "opposite": "تحت",
+      "actual": "ذلك الي ان لايحصي",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00087",
+        32,
+        87
+      ],
+      "pair": "قبل",
+      "form": "وقبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "ان انتم بما نزل",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00028",
+        2,
+        125
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "جان درباخت ايا ان",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00174",
+        17,
+        2
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "از وصول نامهٴ انجناب",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00256",
+        22,
+        65
+      ],
+      "pair": "قبل",
+      "form": "وقبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "بوده ليس هذا اول",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00335",
+        17,
+        125
+      ],
+      "pair": "فوق",
+      "form": "وفوق",
+      "n": 2,
+      "opposite": "تحت",
+      "actual": "ان كه از احصا",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00965",
+        1,
+        35
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "بنصرت امر الله قيام",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00965",
+        3,
+        13
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "معادله ننموده ونمينمايد قسم",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH01174",
+        10,
+        20
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "از عرض وفوز باصغا",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH04414",
+        5,
+        10
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 3,
+      "opposite": "ظاهر",
+      "actual": "الي ما شاء الله",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00175",
+        15,
+        76
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "كل عشرة سبعة من",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00288",
+        8,
+        48
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "الباطن وان في الظاهر",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00052",
+        24,
+        24
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "الي رسل الله ويشهد",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00054",
+        36,
+        25
+      ],
+      "pair": "قبل",
+      "form": "وقبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "وبعد وبعد بعد مذكور",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00054",
+        36,
+        28
+      ],
+      "pair": "بعد",
+      "form": "وبعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "مذكور ومسطور است امروز",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00054",
+        61,
+        63
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "ونذكره في هذا الحين",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH01029",
+        3,
+        21
+      ],
+      "pair": "فوق",
+      "form": "وفوق",
+      "n": 2,
+      "opposite": "تحت",
+      "actual": "ومقاميكه مقدس از ذكر",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00083",
+        24,
+        30
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "ظهور حيث لايري في",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00010",
+        89,
+        121
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "مشاهده شد اينفقره هم",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00010",
+        89,
+        137
+      ],
+      "pair": "فوق",
+      "form": "وفوق",
+      "n": 2,
+      "opposite": "تحت",
+      "actual": "ان ظاهر وباهر معذلك",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00072",
+        21,
+        84
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "باري حزب قوي از",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00199",
+        8,
+        53
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "به ما حكم به",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00199",
+        9,
+        64
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "ميشود ولكن كليه بعد",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00263",
+        17,
+        17
+      ],
+      "pair": "فوق",
+      "form": "وفوق",
+      "n": 2,
+      "opposite": "تحت",
+      "actual": "ان ان اجركم علي",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH02321",
+        2,
+        65
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "مفتوح وگاهي در باطن",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH10817",
+        1,
+        34
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "يكي از احبا را",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH10817",
+        1,
+        48
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "ان ربك لهو العليم",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH11833",
+        1,
+        43
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "خود او طلب نمايد",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00002",
+        89,
+        66
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "شود ديگر كه را",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00002",
+        89,
+        97
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "شود وملائكه با عيسي",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00002",
+        111,
+        70
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "شود وخواه نشود نه",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00164",
+        16,
+        53
+      ],
+      "pair": "فوق",
+      "form": "وفوق",
+      "n": 2,
+      "opposite": "تحت",
+      "actual": "ان نبوده ونيست حضرت",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00193",
+        26,
+        3
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "مورخه رمضان ذكر جناب",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00323",
+        22,
+        60
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "قادر بر قصاص بود",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00486",
+        1,
+        117
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "تبليغ فرمود بلسان پارسي",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00844",
+        18,
+        2
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "خدمت محبوب فؤاد جناب",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH01298",
+        5,
+        28
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "از بمحبوب وساير بازمند",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH08401",
+        4,
+        22
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "ان ربك يفصل لك",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH11928",
+        23,
+        31
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "در صدد بعضي نشريات",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00003",
+        46,
+        65
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "هذا ولا يحصي او",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00003",
+        184,
+        38
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "وما شاء الله من",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00003",
+        184,
+        44
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "وما شاء الله من",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00003",
+        184,
+        50
+      ],
+      "pair": "فوق",
+      "form": "فوق",
+      "n": 2,
+      "opposite": "تحت",
+      "actual": "وما شاء الله من",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00003",
+        208,
+        8
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "من يظهر الله الثاني",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00003",
+        274,
+        45
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "من يظهره الله جل",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00003",
+        274,
+        54
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 3,
+      "opposite": "قبل",
+      "actual": "من يظهره الله حل",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00003",
+        274,
+        64
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 4,
+      "opposite": "قبل",
+      "actual": "من يظهره الله جل",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00003",
+        557,
+        5
+      ],
+      "pair": "قبل",
+      "form": "بقبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "او بعد بعد او",
+      "right": true
+    },
+    {
+      "loc": [
+        "BB00003",
+        557,
+        8
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "او فوق فوق او",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00003",
+        557,
+        11
+      ],
+      "pair": "فوق",
+      "form": "فوق",
+      "n": 2,
+      "opposite": "تحت",
+      "actual": "او دون دون اذ",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00003",
+        791,
+        44
+      ],
+      "pair": "فوق",
+      "form": "وفوق",
+      "n": 2,
+      "opposite": "تحت",
+      "actual": "كل حمد ويفضل عليه",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00003",
+        1417,
+        67
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "من الي ان ينتهي",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00003",
+        2817,
+        53
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "ولا كونن من بعد",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00003",
+        4235,
+        29
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "ما كل قد وصفوهما",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00003",
+        4503,
+        12
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "بما قدر من عند",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00052",
+        37,
+        29
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "فسبحانك ان لا اله",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00214",
+        13,
+        10
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "بعطا مشهود ودر باطن",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00214",
+        13,
+        15
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "بعنايت لايعرف مبسوط سماء",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00292",
+        4,
+        71
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "در الواح نازل معذلك",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00292",
+        14,
+        150
+      ],
+      "pair": "ظاهر",
+      "form": "بظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "مشاهده مينمايد اينكه از",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH06173",
+        3,
+        8
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "شود خلق عالم را",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH06739",
+        4,
+        26
+      ],
+      "pair": "ظاهر",
+      "form": "وظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "وباطن باطن الي ما",
+      "right": true
+    },
+    {
+      "loc": [
+        "BH06739",
+        4,
+        28
+      ],
+      "pair": "باطن",
+      "form": "وباطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "الي ما شاء الله",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH08627",
+        2,
+        64
+      ],
+      "pair": "باطن",
+      "form": "باطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "من عرف النقطة عرف",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00451",
+        4,
+        29
+      ],
+      "pair": "فوق",
+      "form": "وفوق",
+      "n": 2,
+      "opposite": "تحت",
+      "actual": "الرضا الي منتهي رفرف",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00085",
+        34,
+        73
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "اگر بعضي از نفوس",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00123",
+        28,
+        59
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "هم اينفاني ذكر ايشانرا",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00123",
+        37,
+        54
+      ],
+      "pair": "قبل",
+      "form": "وقبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "وقبل قبل قبل ملازم",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00123",
+        37,
+        56
+      ],
+      "pair": "قبل",
+      "form": "وقبل",
+      "n": 3,
+      "opposite": "بعد",
+      "actual": "ملازم اصفياي الهي بودهئي",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00128",
+        33,
+        96
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "بلي از قبل مدتها",
+      "right": false
+    },
+    {
+      "loc": [
+        "BB00030",
+        27,
+        16
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "بعد بعد هل لغيره",
+      "right": true
+    },
+    {
+      "loc": [
+        "BB00030",
+        27,
+        18
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "هل لغيره من ذكر",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00048",
+        43,
+        89
+      ],
+      "pair": "قبل",
+      "form": "وقبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "از ان محروم وهمچنين",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00048",
+        56,
+        69
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "گواهي داده واداي شهادت",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00048",
+        60,
+        8
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "مدل ومشعر بر اين",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00048",
+        65,
+        26
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "معروف بوده وهستند چند",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00048",
+        65,
+        70
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "واضح ومعلوم بوده وقتي",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00048",
+        89,
+        112
+      ],
+      "pair": "قبل",
+      "form": "وقبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "اوامر ونواهي از هر",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00119",
+        29,
+        43
+      ],
+      "pair": "قبل",
+      "form": "وقبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "را ثابت مينمايند طفل",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00313",
+        10,
+        61
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "شد انچه كه اينفاني",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH00392",
+        5,
+        8
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "بنام اين خادم فاني",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH03223",
+        13,
+        32
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "در اياميكه انحضرت در",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH04867",
+        2,
+        14
+      ],
+      "pair": "قبل",
+      "form": "قبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "امروز كوثر عرفان از",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH06471",
+        3,
+        12
+      ],
+      "pair": "قبل",
+      "form": "وقبل",
+      "n": 2,
+      "opposite": "بعد",
+      "actual": "وارد شده نمائيد لميزل",
+      "right": false
+    },
+    {
+      "loc": [
+        "BH10820",
+        4,
+        22
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "بامر حضرت مقصود باين",
+      "right": false
+    },
+    {
+      "loc": [
+        "AB05878",
+        1,
+        81
+      ],
+      "pair": "ظاهر",
+      "form": "بظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "نيز معمور گردد وعليكم",
+      "right": false
+    },
+    {
+      "loc": [
+        "AB00399",
+        1,
+        22
+      ],
+      "pair": "ظاهر",
+      "form": "بظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "نيز كمالات وجود غير",
+      "right": false
+    },
+    {
+      "loc": [
+        "AB02137",
+        3,
+        23
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "را گيرند وباوهام هادم",
+      "right": false
+    },
+    {
+      "loc": [
+        "AB12120",
+        1,
+        39
+      ],
+      "pair": "ظاهر",
+      "form": "بظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "مجسم گردد وجزئيات امور",
+      "right": false
+    },
+    {
+      "loc": [
+        "AB00019",
+        4,
+        25
+      ],
+      "pair": "ظاهر",
+      "form": "بظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "نيز محفوظ ماند يعني",
+      "right": false
+    },
+    {
+      "loc": [
+        "AB00019",
+        24,
+        21
+      ],
+      "pair": "ظاهر",
+      "form": "بظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "نيز محو ونابود گردد",
+      "right": false
+    },
+    {
+      "loc": [
+        "AB00079",
+        10,
+        13
+      ],
+      "pair": "ظاهر",
+      "form": "بظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "نيز در خسران مبين",
+      "right": false
+    },
+    {
+      "loc": [
+        "AB02582",
+        5,
+        31
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "حتي در نقطه تراب",
+      "right": false
+    },
+    {
+      "loc": [
+        "AB00052",
+        1,
+        52
+      ],
+      "pair": "ظاهر",
+      "form": "بظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "تفسير مينمودند وچون مطابق",
+      "right": false
+    },
+    {
+      "loc": [
+        "AB00100",
+        10,
+        12
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "باشد ظلم محض است",
+      "right": false
+    },
+    {
+      "loc": [
+        "AB00508",
+        3,
+        30
+      ],
+      "pair": "باطن",
+      "form": "وباطن",
+      "n": 2,
+      "opposite": "ظاهر",
+      "actual": "ابدا ميل بتاسيس شوراي",
+      "right": false
+    },
+    {
+      "loc": [
+        "AB04154",
+        1,
+        52
+      ],
+      "pair": "ظاهر",
+      "form": "ظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "علو وسمو افنانست پس",
+      "right": false
+    },
+    {
+      "loc": [
+        "AB11864",
+        1,
+        39
+      ],
+      "pair": "ظاهر",
+      "form": "بظاهر",
+      "n": 2,
+      "opposite": "باطن",
+      "actual": "نيز مانند قصور باشد",
+      "right": false
+    },
+    {
+      "loc": [
+        "IT06",
+        7870,
+        26
+      ],
+      "pair": "بعد",
+      "form": "بعد",
+      "n": 2,
+      "opposite": "قبل",
+      "actual": "العهود فاما حديث انها",
+      "right": false
+    }
+  ],
+  "persian_bayan": {
+    "قبل.1": {
+      "n": 304,
+      "قران": 61,
+      "انجيل": 17,
+      "تورات": 0,
+      "محمد": 20,
+      "عيسي": 26
+    },
+    "قبل.2": {
+      "n": 6,
+      "قران": 2,
+      "انجيل": 1,
+      "تورات": 0,
+      "محمد": 0,
+      "عيسي": 1
+    },
+    "بعد.1": {
+      "n": 292,
+      "قران": 66,
+      "انجيل": 17,
+      "تورات": 0,
+      "محمد": 13,
+      "عيسي": 18
+    },
+    "بعد.2": {
+      "n": 6,
+      "قران": 3,
+      "انجيل": 0,
+      "تورات": 0,
+      "محمد": 1,
+      "عيسي": 2
+    }
+  },
+  "forecasts": [
+    {
+      "loc": [
+        "BB00001",
+        149,
+        8
+      ],
+      "marks": {
+        "قران": [
+          6
+        ],
+        "انجيل": [],
+        "تورات": [],
+        "محمد": [],
+        "عيسي": []
+      },
+      "hundred": [
+        7
+      ]
+    },
+    {
+      "loc": [
+        "BB00001",
+        415,
+        38
+      ],
+      "marks": {
+        "قران": [
+          80
+        ],
+        "انجيل": [],
+        "تورات": [],
+        "محمد": [],
+        "عيسي": []
+      },
+      "hundred": []
+    },
+    {
+      "loc": [
+        "BB00001",
+        439,
+        35
+      ],
+      "marks": {
+        "قران": [
+          -89
+        ],
+        "انجيل": [],
+        "تورات": [],
+        "محمد": [],
+        "عيسي": []
+      },
+      "hundred": []
+    },
+    {
+      "loc": [
+        "BB00001",
+        789,
+        36
+      ],
+      "marks": {
+        "قران": [],
+        "انجيل": [],
+        "تورات": [],
+        "محمد": [],
+        "عيسي": [
+          -32,
+          -23,
+          -9
+        ]
+      },
+      "hundred": []
+    },
+    {
+      "loc": [
+        "BB00001",
+        954,
+        70
+      ],
+      "marks": {
+        "قران": [],
+        "انجيل": [],
+        "تورات": [],
+        "محمد": [],
+        "عيسي": []
+      },
+      "hundred": []
+    },
+    {
+      "loc": [
+        "BB00001",
+        1100,
+        81
+      ],
+      "marks": {
+        "قران": [],
+        "انجيل": [
+          4
+        ],
+        "تورات": [],
+        "محمد": [],
+        "عيسي": []
+      },
+      "hundred": []
+    }
+  ]
+}
