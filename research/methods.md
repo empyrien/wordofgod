@@ -1,21 +1,21 @@
 # Which methods have been tested?
 
-The register covers 379 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 396 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Numerical word positions and shared openings | 1 | 10 | 3 | 1 | 0 | 2 |
+| Numerical word positions and shared openings | 2 | 10 | 3 | 1 | 0 | 3 |
 | Recovering words and word order from abjad values | 6 | 20 | 4 | 0 | 0 | 14 |
 | Letter skips, paragraph endings and repeating keys | 4 | 15 | 1 | 0 | 0 | 11 |
-| Square grids imposed on prose | 0 | 2 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 15 | 1 | 10 | 5 | 0 | 16 |
-| Abjad totals, divisibility and periodicity | 2 | 8 | 2 | 2 | 0 | 10 |
-| Name forms, letter changes and order | 8 | 12 | 8 | 4 | 0 | 17 |
+| Square grids imposed on prose | 0 | 3 | 0 | 0 | 0 | 1 |
+| Manuscript diagrams, marks and spacing | 15 | 1 | 11 | 5 | 0 | 17 |
+| Abjad totals, divisibility and periodicity | 2 | 9 | 3 | 2 | 0 | 10 |
+| Name forms, letter changes and order | 9 | 13 | 10 | 4 | 0 | 18 |
 | Calendar order and groups of nineteen | 2 | 5 | 2 | 0 | 0 | 2 |
-| Quotation, vocabulary and passage retrieval | 22 | 23 | 12 | 0 | 0 | 38 |
+| Quotation, vocabulary and passage retrieval | 22 | 23 | 12 | 0 | 0 | 42 |
 | Initials and personal identifications | 1 | 0 | 5 | 1 | 0 | 5 |
 | Author-stated numbers, names and units | 6 | 2 | 6 | 1 | 0 | 11 |
-| Abjad tables as model weights | 1 | 1 | 0 | 0 | 0 | 3 |
+| Abjad tables as model weights | 1 | 2 | 0 | 0 | 0 | 3 |
 | Transfer of original features into English | 1 | 3 | 0 | 0 | 1 | 1 |
 | Dots, roots, doubled letters and changes of alphabet | 0 | 3 | 1 | 0 | 4 | 1 |
 
@@ -35,6 +35,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 **When to revisit.** Specify an independently justified source for the addresses, an edition, a starting word and a target. Collate word boundaries against a second witness before looking up the positions.
 
 - **Exact prediction missed.** [Do the four words of the Báb’s invocation point to the linked verse in Bahá’u’lláh’s commentary on letters?](book-pointers/README.md) Zero of four positional predictions. Counting from الحمد in the printed commentary, addresses 102, 66, 192 and 196 recovered none of the four predicted words. The checked INBA 36 readings also missed.
+
+- **Exact prediction missed.** [Does the missing interval in the first rank have four words?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/four-ranks.md) The observed interval is fifteen. Chapter X.9, first-rank succession, three manuscript readings and the joined word count.
 
 - **No reliable support.** [Can Arabic forms of address select a Persian instruction?](bilingual/README.md) 25 words, no connected instruction. “Son of spirit” and “son of man” occur in both parts. Using the Arabic passage numbers as Persian word positions succeeded for 25 of 40 pointers. No. Word order scored below the mean shuffle, p = .8415. The score detected the order in 16 of 20 held-out Persian prose samples.
 
@@ -67,6 +69,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Can the procedure recover concealed continuations without matching known sentences?](fragments/README.md) 94 of 115 planted 25-word continuations recovered exactly. Among 30 controls without any five-word overlap in the training paragraphs, 20 were recovered exactly.
 
 - **Observed.** [Can we recover a secret starting position and abjad rule in altered copies?](word-steps/README.md) 65 of 148 entire planted fragments and 145 of 148 divisors recovered. The final 13 positions matched in 68 copies. Paths can converge after a different start.
+
+- **Observed.** [Can a local repair wrongly delete a word when two pieces merely traded places?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/whole-order.md) 146 needless deletions in 1,200 neighbor-exchange trials. 138 removed one of the exchanged pieces. Letting a swap compete reduced needless deletions to 90.
 
 ## Recovering words and word order from abjad values
 
@@ -234,6 +238,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Do naturally ordered symbol streams contain complete permutation tables or Latin squares?](reordered-sets/README.md) No such tables in 572,432 streams. Tested all orders on three and four symbols and Latin squares from four to nineteen. Exact screening only. The compiled search passed synthetic controls.
 
+- **No reliable support.** [Do 18-word step-seven readings carry a sustained thought?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/diagonal.md) Zero of twenty diagonals passed the two-reader continuity test. The source comparisons also fell short. Each of the twelve historical and twelve composed examples passed. Masked descriptive result. The criterion is demanding for parallel images. It cannot rule out other kinds of sense.
+
 - **Observed.** [Where else do nineteen rows of nineteen words have two changing positions?](nineteen/README.md) Only BB00116 met the single-paragraph rule. Across breaks, the rule also found the Red prayer and the Long Healing Prayer.
 
 ## Manuscript diagrams, marks and spacing
@@ -292,6 +298,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Inconclusive.** [Do four opening clauses occupy the corners in counterclockwise order?](bell/README.md) The two settings exchange the lower pair. The Sifídvash picture appears to fit the order of subjects. INBA 36 reads in rows and disagrees in the last two positions. Some individual words are uncertain.
 
+- **Inconclusive.** [Does the lower strip of the published facsimile identify a particular succession of praises?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/praise-columns.md) Two readers counted 21 regular starts without a secure transcription. Another edge position is plausible. The alternative 11 and 10 grouping was suggested after the count.
+
 - **Could not test.** [Does the haykal for the Báb’s uncle specify a calculation and its target?](manuscript-screening.md) The Council could not establish the input, operation and target together. The screen concerns INBA 58, manuscript p. 155, a copied witness. The proposed calculation was never run.
 
 - **Could not test.** [Can whitespace in the Bayanic opening independently establish the verse divisions in chapter I of the Qayyúmu’l-Asmáʾ?](manuscript-screening.md) The Council confirmed one of the three required comparison points. The Bayanic opening and INBA 3 did not yield enough legible matched controls to classify the spaces. The proposed independent count of 42 remains unresolved.
@@ -334,6 +342,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [Do the headings in the Báb’s letter use all ordered pairs of four expressions?](weekday/README.md) Sixteen combinations in print. The print and Princeton 13 supply the damaged heading. The final six change order across witnesses. The five middle lists do not total the predicted 64.
 
+- **Observed.** [Do two Princeton copies preserve the same nineteen invocations?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/praise-columns.md) Nine plus ten and eleven plus eight use different members. Two further terms in the margin of Princeton 13 give twenty-one. Their placement is uncertain.
+
 ## Abjad totals, divisibility and periodicity
 
 **When to revisit.** Specify the modulus or period and normalization from a source independent of the observed peak. Fix passage boundaries, repeated formulas and corrections for the full search.
@@ -358,9 +368,13 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Do more context-matched alternatives preserve value than under shuffled letter weights?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/alternatives.md) 30 of 17,403 BB and 5 of 1,337 BH after removing the known change. Each remaining letter difference votes once. The Báb and Bahá’u’lláh share two of those changes. Adjusted upper tails .1809 and .0762. 9,999 draws per control. Use the larger full or decade-blocked tail and Holm over BB and BH. Neither passes .05.
 
+- **No reliable support.** [Does the adjusted value of the next two words agree with another named letter?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/added-words.md) One of 3,470 sites, the motivating example. The raw value supplied no exact site. More flexible placement finds other values. Within-stream upper tail .56073. Within-book label reassignment leaves the motivating example invariant.
+
 - **Inconclusive.** [The Báb’s chapter openings divisible by 171](headers-review.md) Arithmetic confirmed in one witness. Six manuscript occurrences reduce to three distinct letter strings. All begin with alif–lām–mīm.
 
 - **Inconclusive.** [Do different names in like contexts preserve all five values in another row of the Báb’s table?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/alternatives.md) No new match in 265 differences with two-token flanks, or 1,820 with one. The prior two pairs and four-token findings were excluded. This screen had low sensitivity.
+
+- **Inconclusive.** [Does the written name of Tháʾ match the length of the preceding refrain?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/tha.md) The digital reading gives 533 letters followed by 33. The same spelling gives 533 and the named letter 500. The letter and counts were visible before the hypothesis.
 
 - **Could not test.** [Can the detached-opening abjad rule transfer to the Kitāb al-Rūḥ?](abjad-transfer/eligibility.md) Unscored at eligibility. The source review verified zero fresh chapters with a comparable detached opening. The scorer received neither an edition file nor an opening transcription packet.
 
@@ -406,6 +420,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Does the difficult clause in BB00342 end with the proposed wording starting وزن?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/letters.md) The first word failed in both scanned readings. BB00342 ¶6 following the three named letters, with وزن fixed before collation.
 
+- **Exact prediction missed.** [Is the lone missing final alif supplied by another copy?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/two-streams-words.md) All three inspected BB00427 copies favor the short form. BB00427 ¶5 after ظهوراتك, Princeton 3, INBA 58 and Collection 3.
+
 - **No reliable support.** [Do the Báb’s epithet initials and actual words transfer to the four Temple letters?](order/README.md) Two initials and one exact epithet matched. The four letters occur at positions 1, 3, 1 and 3 within the four Temple words. Only the first is an exact match to BB00504. Targeted comparison with a familiar work. Neither the four initial positions nor the full list of labels worked as predicted.
 
 - **No reliable support.** [Does the subject help predict exact Arabic glosses of letters?](semantics/README.md) 3 of 34 with a subject clue and 8 without. The Báb’s three household names were correct in order. One long prayer accounts for six comparison hits. Only one fresh Bahá’u’lláh reading qualified. Five selected readings with dependent words. Equal weight per reading gives 20.0% versus 18.0%. The top-three counts were 5/34 versus 14/34.
@@ -430,6 +446,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Can اد and اب select the other paired closing words at value 45?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/cadence.md) 3/4 in the direct address and 0/4 in the third person. The best constant scored 3 in each. Only الوهاب succeeded, never الجواد. Holm-adjusted .50 and 1. These comparisons share the three-test correction with the third-person 172 rule.
 
+- **No reliable support.** [Will letter similarity detect the original word pairing across a split?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/matched-language.md) 73 wins and 51 losses for the Báb, 20 and 17 for Bahá’u’lláh. The fixed alert missed most engineered joins and also flagged intact pairs. Adjusted one-sided tails .0589 and .7428. Correction covers the two collections. The first result weakens further after excluding shared text.
+
 - **Inconclusive.** [Does the Báb explicitly say to replace yāʾ with alif?](ya-source/README.md) No verified instruction in the sources searched. A digital transcription of Qayyúmu’l-Asmáʾ chapter 48 reads yāʾ at a critical point. Two different manuscript images have bāʾ. The passage describes earlier knowledge of the Book.
 
 - **Inconclusive.** [Do the same title and number predict a name in the Báb’s correspondence?](constraints/README.md) Three predictions, one qualified editorial corroboration and two unresolved. The family letter has 92. A note identifies Muḥammad but prints 91. We found no independent copy spelling out the predicted word in place.
@@ -445,6 +463,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Inconclusive.** [Does reversing triangle and square in BB00032 specify Muḥammad-‘Alí?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/geometry.md) Both name orders appear later in the same answer. Of 182 four-plus-three forms, the total 202 leaves two. The exact reverse is an extra assumption.
 
 - **Inconclusive.** [Do the soft and extended alifs and two points in BB00006 give يا باب?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/checks.md) No explicit resolution in the next three paragraphs. The rival يا هو also lacks a local explanation. Both examples of يا باب in the BB search continue with الله.
+
+- **Inconclusive.** [Does the pair-reversal test extend to other chapters?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/araf-survey.md) Only the motivating chapter generated the forecast. There were 176 headings, 78 eligible with strict divisions and 84 with looser boundaries.
+
+- **Inconclusive.** [Will a displaced verb identify another absent word?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/araf-survey.md) No independent proposal in 1,872 bare and 2,228 suffixed candidate triples. The original missing عند was recovered. The suffixed control found BH02622.
 
 - **Could not test.** [Can the prayer’s specific threefold letter change be tried in other Additional Tablets?](sequence-echo/README.md) No eligible comparison outside the prayer. The prayer supplied 22 consecutive groups of three four-letter names under the repeated address rule. None of the other 874 entries supplied one such group.
 
@@ -487,6 +509,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Do the cue endings ام and ان choose the next word after انك انت المقتدر العزيز?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/cadence.md) 34/39 exact compared with 28 for the strongest fixed answer. Six العلّام and 28 المنّان were anticipated. Four المستعان and one الوهّاب missed. There were 338 possible positions before filtering.
 
 - **Observed.** [Does the choice at 172 transfer to انه هو المقتدر العزيز?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/cadence.md) 27/30 first calls against 26 for the best constant answer. All positions gave 28/31. The choice for 13 distinct inputs was right ten times. No prediction differed from the nonnumerical BH rhyme control.
+
+- **Observed.** [Can three ranks of al-Aʿraf supply a fourth title order?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/four-ranks.md) The proposed order is present in the longest of three readings. That page has five titles. The others have four and three. The shorter readings cannot by themselves establish the order.
 
 ## Calendar order and groups of nineteen
 
@@ -708,6 +732,14 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [Can a whole-document duplication screen account for the 172 result?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/cadence.md) The only pair above 60% in 82 records was the known name-choice pair. The two scored sets were disjoint. Neither score changed after checking full text or distinct masks and grouping above 60% or 80% of the shorter set of five-word strings.
 
+- **Observed.** [Do the other two instances under Bahá’u’lláh have a textual source for their title order?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/five-quotation.md) Both are identified as quotations of the Báb. The wording matches BB00080 ¶20. The second clause appears in a margin in one manuscript.
+
+- **Observed.** [Can readers notice a mixed clause when the vocabulary remains natural?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/matched-language.md) Both readers crossed all 24 engineered joins. Only 17 of 24 were accepted as connected fragments or clauses. Fully scrambled controls crossed zero of 16.
+
+- **Observed.** [Can indirect evidence recover pairings when all four direct links are masked?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/unseen-joins.md) 59 wins to 33 losses and 148 to 69. Eight and three ties respectively. Half credit gives 63 and 68 percent.
+
+- **Observed.** [Do plausible rearrangements pass the same fragment threshold as ordinary excerpts?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/two-streams.md) Seven of eight original passages passed, zero of eight fixed swaps and four of eight high-scoring alternatives. Each alternative was chosen from 22 remaining chunk orders. The numerical threshold did not require identical meanings.
+
 ## Initials and personal identifications
 
 **When to revisit.** Fix which part of a name must be recovered, score overpredictions and abstentions, and use a fresh case with an independent identification.
@@ -799,6 +831,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Exact prediction missed.** [Does deducting eleven in the last cell improve the eleven-line reconstruction?](friday-counts/reproduce.md) The final written expression already contains the eleven. Recorded 209 cells in fourteen/table.json with and without deduction in figure 19 at line 11.
 
 - **No reliable support.** [Do two source-derived matrices rank the right published answer to a natural-language question?](abjad-weights/README.md) Each ranked the correct answer first once in 103 questions. The Báb’s table returned answer 56 first for every question. A matrix made from the Long Healing Prayer also scored one. Ordinary word matching gave 46 unique correct first choices. Neither passed the registered randomization controls. Median correct-answer ranks were 52 and 48. Mean reciprocal ranks were .0504 and .0590 versus .5733 for word matching.
+
+- **No reliable support.** [Can alternating two changing columns of eight repeated lines produce connected new language?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/two-streams.md) Six leading readings all classified as lists. There were 244 readings in 73 Báb families and 18 in six Bahá’u’lláh families. Of 60 four-route controls with inserted prose, 50 placed it first. No adjusted primary result below .05. Bahá’u’lláh gave .0403 for words and .5186 for paired blocks before fourfold correction. Individual parity tests had too coarse a resolution.
 
 - **Observed.** [Can the Báb’s letter table answer a query about the number beside a written name?](abjad-weights/README.md) 165 of 209 numerical entries recovered. The name’s written-letter sum selected its unique correct column 164 times when the row was supplied. A second column tied in one case.
 

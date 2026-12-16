@@ -4992,5 +4992,217 @@
         "attribution": "The motivation was the overlap of BH03456 and BH04148."
       }
     ]
+  },
+  {
+    "title": "Unknown language, repeated clauses and manuscript evidence",
+    "note": "These tests distinguish readable proposals, ordinary literary patterns and recoveries in other copies. None has produced a verified new passage of guidance.",
+    "rows": [
+      {
+        "method": "name-forms",
+        "assessment": "observed",
+        "test": "Can three ranks of al-Aʿraf supply a fourth title order?",
+        "outcome": "The proposed order is present in the longest of three readings",
+        "observation": "That page has five titles. The others have four and three. The shorter readings cannot by themselves establish the order.",
+        "significance": "Single selected chapter",
+        "statistic": "The proposal preceded checking the first rank for this question. The collection had earlier exposures.",
+        "prior": "Known four-rank structure",
+        "attribution": "Priority for this particular arrangement remains open. The two pair reversals are one observation.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/four-ranks.md"
+      },
+      {
+        "method": "word-pointers",
+        "assessment": "fixed-miss",
+        "test": "Does the missing interval in the first rank have four words?",
+        "outcome": "The observed interval is fifteen",
+        "observation": "The intervals in ranks II, III and IV had suggested four. A raised word affects the final stretch.",
+        "significance": "Direct measurement",
+        "statistic": "All three copies contradict the proposed interval.",
+        "prior": "New comparison in this project",
+        "attribution": "The numerical and lexical calls were recorded together.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/four-ranks.md",
+        "scope": "Chapter X.9, first-rank succession, three manuscript readings and the joined word count."
+      },
+      {
+        "method": "name-forms",
+        "assessment": "inconclusive",
+        "test": "Does the pair-reversal test extend to other chapters?",
+        "outcome": "Only the motivating chapter generated the forecast",
+        "observation": "There were 176 headings, 78 eligible with strict divisions and 84 with looser boundaries.",
+        "significance": "Coverage only",
+        "statistic": "The nested four-word comparison is part of the five-word example. No fresh chapter qualifies.",
+        "prior": "Transfer check",
+        "attribution": "Earlier manuscript results were known.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/araf-survey.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "test": "Do the other two instances under Bahá’u’lláh have a textual source for their title order?",
+        "outcome": "Both are identified as quotations of the Báb",
+        "observation": "The wording matches BB00080 ¶20. The second clause appears in a margin in one manuscript.",
+        "significance": "Textual alignment",
+        "statistic": "Two quotations do not establish two new compositions following an independent rule.",
+        "prior": "The tablets credit the Báb",
+        "attribution": "The location and readings were checked against the named sources.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/five-quotation.md"
+      },
+      {
+        "method": "name-forms",
+        "assessment": "inconclusive",
+        "test": "Will a displaced verb identify another absent word?",
+        "outcome": "No independent proposal in 1,872 bare and 2,228 suffixed candidate triples",
+        "observation": "The original missing عند was recovered. The suffixed control found BH02622.",
+        "significance": "Insufficient coverage",
+        "statistic": "The two matching families were already known.",
+        "prior": "New offset comparison",
+        "attribution": "One-word and one-letter departures and the reverse orientation were included.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/araf-survey.md"
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "inconclusive",
+        "test": "Does the lower strip of the published facsimile identify a particular succession of praises?",
+        "outcome": "Two readers counted 21 regular starts without a secure transcription",
+        "observation": "Another edge position is plausible. The alternative 11 and 10 grouping was suggested after the count.",
+        "significance": "Image comparison",
+        "statistic": "The repeated formula and two distinctive pairs could not be established.",
+        "prior": "Longitudinal and transverse columns previously described",
+        "attribution": "The Persian introduction describes the page. Reproductions of it do not establish independent counts.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/praise-columns.md"
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "observed",
+        "test": "Do two Princeton copies preserve the same nineteen invocations?",
+        "outcome": "Nine plus ten and eleven plus eight use different members",
+        "observation": "Two further terms in the margin of Princeton 13 give twenty-one. Their placement is uncertain.",
+        "significance": "Direct collation",
+        "statistic": "The same total can occur with different words. It does not establish quantitative design.",
+        "prior": "Local source comparison",
+        "attribution": "Copy relationships and historical priority remain open.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/praise-columns.md"
+      },
+      {
+        "method": "letter-sums",
+        "assessment": "inconclusive",
+        "test": "Does the written name of Tháʾ match the length of the preceding refrain?",
+        "outcome": "The digital reading gives 533 letters followed by 33",
+        "observation": "The same spelling gives 533 and the named letter 500. The letter and counts were visible before the hypothesis.",
+        "significance": "Exploratory arithmetic",
+        "statistic": "The paler manuscript spellings and hamza convention matter. Changing the comparison pool changes the apparent rarity.",
+        "prior": "Abjad and letter symbolism established",
+        "attribution": "No priority or deliberate coding claim is made.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/tha.md"
+      },
+      {
+        "method": "letter-sums",
+        "assessment": "no-support",
+        "test": "Does the adjusted value of the next two words agree with another named letter?",
+        "outcome": "One of 3,470 sites, the motivating example",
+        "observation": "The raw value supplied no exact site. More flexible placement finds other values.",
+        "significance": "Within-stream upper tail .56073",
+        "statistic": "Within-book label reassignment leaves the motivating example invariant.",
+        "prior": "New comparison on exposed wording",
+        "attribution": "The motivating expression was already known.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/added-words.md"
+      },
+      {
+        "method": "imposed-grids",
+        "assessment": "no-support",
+        "test": "Do 18-word step-seven readings carry a sustained thought?",
+        "outcome": "Zero of twenty diagonals passed the two-reader continuity test",
+        "observation": "The source comparisons also fell short. Each of the twelve historical and twelve composed examples passed.",
+        "significance": "Masked descriptive result",
+        "statistic": "The criterion is demanding for parallel images. It cannot rule out other kinds of sense.",
+        "prior": "New reading control",
+        "attribution": "Both readers are sessions of the same model.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/diagonal.md"
+      },
+      {
+        "method": "word-pointers",
+        "assessment": "observed",
+        "test": "Can a local repair wrongly delete a word when two pieces merely traded places?",
+        "outcome": "146 needless deletions in 1,200 neighbor-exchange trials",
+        "observation": "138 removed one of the exchanged pieces. Letting a swap compete reduced needless deletions to 90.",
+        "significance": "Paired diagnostic",
+        "statistic": "The lengths reuse 600 records. They do not give 1,200 independent families.",
+        "prior": "New artificial stress test",
+        "attribution": "These edits are entirely experimental.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/whole-order.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "test": "Can readers notice a mixed clause when the vocabulary remains natural?",
+        "outcome": "Both readers crossed all 24 engineered joins",
+        "observation": "Only 17 of 24 were accepted as connected fragments or clauses. Fully scrambled controls crossed zero of 16.",
+        "significance": "Masked controls",
+        "statistic": "These are correlated AI judgments on selected examples.",
+        "prior": "New masked trial",
+        "attribution": "The documentary examples come from two known works.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/matched-language.md"
+      },
+      {
+        "method": "name-forms",
+        "assessment": "no-support",
+        "test": "Will letter similarity detect the original word pairing across a split?",
+        "outcome": "73 wins and 51 losses for the Báb, 20 and 17 for Bahá’u’lláh",
+        "observation": "The fixed alert missed most engineered joins and also flagged intact pairs.",
+        "significance": "Adjusted one-sided tails .0589 and .7428",
+        "statistic": "Correction covers the two collections. The first result weakens further after excluding shared text.",
+        "prior": "Transfer from 24 demonstrations",
+        "attribution": "191 other families were tested.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/matched-language.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "test": "Can indirect evidence recover pairings when all four direct links are masked?",
+        "outcome": "59 wins to 33 losses and 148 to 69",
+        "observation": "Eight and three ties respectively. Half credit gives 63 and 68 percent.",
+        "significance": "Adjusted one-sided tails .00878 and 0.0000000866",
+        "statistic": "The 106 cases without any of the four links even before masking gave 55 wins to 40 losses, unadjusted .0753.",
+        "prior": "New calibration",
+        "attribution": "Recognizing ordinary associations does not verify previously unknown statements.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/unseen-joins.md"
+      },
+      {
+        "method": "matrices",
+        "assessment": "no-support",
+        "test": "Can alternating two changing columns of eight repeated lines produce connected new language?",
+        "outcome": "Six leading readings all classified as lists",
+        "observation": "There were 244 readings in 73 Báb families and 18 in six Bahá’u’lláh families. Of 60 four-route controls with inserted prose, 50 placed it first.",
+        "significance": "No adjusted primary result below .05",
+        "statistic": "Bahá’u’lláh gave .0403 for words and .5186 for paired blocks before fourfold correction. Individual parity tests had too coarse a resolution.",
+        "prior": "New open selection",
+        "attribution": "Masked sessions saw ordinary excerpts, alternatives and earlier prayers. No unprompted new passage was verified.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/two-streams.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "test": "Do plausible rearrangements pass the same fragment threshold as ordinary excerpts?",
+        "outcome": "Seven of eight original passages passed, zero of eight fixed swaps and four of eight high-scoring alternatives",
+        "observation": "Each alternative was chosen from 22 remaining chunk orders. The numerical threshold did not require identical meanings.",
+        "significance": "Small masked calibration",
+        "statistic": "These comparisons measure the effect of selection and case mix. The judgments share one model.",
+        "prior": "New matched controls",
+        "attribution": "Interpretations of some subjects and objects differed.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/two-streams.md"
+      },
+      {
+        "method": "name-forms",
+        "assessment": "fixed-miss",
+        "test": "Is the lone missing final alif supplied by another copy?",
+        "outcome": "All three inspected BB00427 copies favor the short form",
+        "observation": "The long form occurs in the other prayer BB00250. This cell is outside the leading path.",
+        "significance": "Collation on a selected variant",
+        "statistic": "67 of 68 inventory examples have the expected ending. That frequency cannot correct a manuscript.",
+        "prior": "Related agreement tests predate this screen",
+        "attribution": "The Princeton ending remains somewhat uncertain.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/two-streams-words.md",
+        "scope": "BB00427 ¶5 after ظهوراتك, Princeton 3, INBA 58 and Collection 3."
+      }
+    ]
   }
 ]

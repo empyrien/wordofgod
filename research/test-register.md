@@ -2359,3 +2359,109 @@ These trials use the pinned original-language inventory. The specific scores con
 - **The only pair above 60% in 82 records was the known name-choice pair.** The two scored sets were disjoint. Neither score changed after checking full text or distinct masks and grouping above 60% or 80% of the shorter set of five-word strings.
 - **Statistical significance** · Post-score dependence check. This cannot exclude shared models or shorter embedded copies.
 - **Previously known?** New sensitivity check. The motivation was the overlap of BH03456 and BH04148.
+
+## Unknown language, repeated clauses and manuscript evidence
+
+These tests distinguish readable proposals, ordinary literary patterns and recoveries in other copies. None has produced a verified new passage of guidance.
+
+### [Can three ranks of al-Aʿraf supply a fourth title order?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/four-ranks.md)
+
+- **The proposed order is present in the longest of three readings.** That page has five titles. The others have four and three. The shorter readings cannot by themselves establish the order.
+- **Statistical significance** · Single selected chapter. The proposal preceded checking the first rank for this question. The collection had earlier exposures.
+- **Previously known?** Known four-rank structure. Priority for this particular arrangement remains open. The two pair reversals are one observation.
+
+### [Does the missing interval in the first rank have four words?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/four-ranks.md)
+
+- **The observed interval is fifteen.** The intervals in ranks II, III and IV had suggested four. A raised word affects the final stretch.
+- **Statistical significance** · Direct measurement. All three copies contradict the proposed interval.
+- **Previously known?** New comparison in this project. The numerical and lexical calls were recorded together.
+
+### [Does the pair-reversal test extend to other chapters?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/araf-survey.md)
+
+- **Only the motivating chapter generated the forecast.** There were 176 headings, 78 eligible with strict divisions and 84 with looser boundaries.
+- **Statistical significance** · Coverage only. The nested four-word comparison is part of the five-word example. No fresh chapter qualifies.
+- **Previously known?** Transfer check. Earlier manuscript results were known.
+
+### [Do the other two instances under Bahá’u’lláh have a textual source for their title order?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/five-quotation.md)
+
+- **Both are identified as quotations of the Báb.** The wording matches BB00080 ¶20. The second clause appears in a margin in one manuscript.
+- **Statistical significance** · Textual alignment. Two quotations do not establish two new compositions following an independent rule.
+- **Previously known?** The tablets credit the Báb. The location and readings were checked against the named sources.
+
+### [Will a displaced verb identify another absent word?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/araf-survey.md)
+
+- **No independent proposal in 1,872 bare and 2,228 suffixed candidate triples.** The original missing عند was recovered. The suffixed control found BH02622.
+- **Statistical significance** · Insufficient coverage. The two matching families were already known.
+- **Previously known?** New offset comparison. One-word and one-letter departures and the reverse orientation were included.
+
+### [Does the lower strip of the published facsimile identify a particular succession of praises?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/praise-columns.md)
+
+- **Two readers counted 21 regular starts without a secure transcription.** Another edge position is plausible. The alternative 11 and 10 grouping was suggested after the count.
+- **Statistical significance** · Image comparison. The repeated formula and two distinctive pairs could not be established.
+- **Previously known?** Longitudinal and transverse columns previously described. The Persian introduction describes the page. Reproductions of it do not establish independent counts.
+
+### [Do two Princeton copies preserve the same nineteen invocations?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/praise-columns.md)
+
+- **Nine plus ten and eleven plus eight use different members.** Two further terms in the margin of Princeton 13 give twenty-one. Their placement is uncertain.
+- **Statistical significance** · Direct collation. The same total can occur with different words. It does not establish quantitative design.
+- **Previously known?** Local source comparison. Copy relationships and historical priority remain open.
+
+### [Does the written name of Tháʾ match the length of the preceding refrain?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/tha.md)
+
+- **The digital reading gives 533 letters followed by 33.** The same spelling gives 533 and the named letter 500. The letter and counts were visible before the hypothesis.
+- **Statistical significance** · Exploratory arithmetic. The paler manuscript spellings and hamza convention matter. Changing the comparison pool changes the apparent rarity.
+- **Previously known?** Abjad and letter symbolism established. No priority or deliberate coding claim is made.
+
+### [Does the adjusted value of the next two words agree with another named letter?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/added-words.md)
+
+- **One of 3,470 sites, the motivating example.** The raw value supplied no exact site. More flexible placement finds other values.
+- **Statistical significance** · Within-stream upper tail .56073. Within-book label reassignment leaves the motivating example invariant.
+- **Previously known?** New comparison on exposed wording. The motivating expression was already known.
+
+### [Do 18-word step-seven readings carry a sustained thought?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/diagonal.md)
+
+- **Zero of twenty diagonals passed the two-reader continuity test.** The source comparisons also fell short. Each of the twelve historical and twelve composed examples passed.
+- **Statistical significance** · Masked descriptive result. The criterion is demanding for parallel images. It cannot rule out other kinds of sense.
+- **Previously known?** New reading control. Both readers are sessions of the same model.
+
+### [Can a local repair wrongly delete a word when two pieces merely traded places?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/whole-order.md)
+
+- **146 needless deletions in 1,200 neighbor-exchange trials.** 138 removed one of the exchanged pieces. Letting a swap compete reduced needless deletions to 90.
+- **Statistical significance** · Paired diagnostic. The lengths reuse 600 records. They do not give 1,200 independent families.
+- **Previously known?** New artificial stress test. These edits are entirely experimental.
+
+### [Can readers notice a mixed clause when the vocabulary remains natural?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/matched-language.md)
+
+- **Both readers crossed all 24 engineered joins.** Only 17 of 24 were accepted as connected fragments or clauses. Fully scrambled controls crossed zero of 16.
+- **Statistical significance** · Masked controls. These are correlated AI judgments on selected examples.
+- **Previously known?** New masked trial. The documentary examples come from two known works.
+
+### [Will letter similarity detect the original word pairing across a split?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/matched-language.md)
+
+- **73 wins and 51 losses for the Báb, 20 and 17 for Bahá’u’lláh.** The fixed alert missed most engineered joins and also flagged intact pairs.
+- **Statistical significance** · Adjusted one-sided tails .0589 and .7428. Correction covers the two collections. The first result weakens further after excluding shared text.
+- **Previously known?** Transfer from 24 demonstrations. 191 other families were tested.
+
+### [Can indirect evidence recover pairings when all four direct links are masked?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/unseen-joins.md)
+
+- **59 wins to 33 losses and 148 to 69.** Eight and three ties respectively. Half credit gives 63 and 68 percent.
+- **Statistical significance** · Adjusted one-sided tails .00878 and 0.0000000866. The 106 cases without any of the four links even before masking gave 55 wins to 40 losses, unadjusted .0753.
+- **Previously known?** New calibration. Recognizing ordinary associations does not verify previously unknown statements.
+
+### [Can alternating two changing columns of eight repeated lines produce connected new language?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/two-streams.md)
+
+- **Six leading readings all classified as lists.** There were 244 readings in 73 Báb families and 18 in six Bahá’u’lláh families. Of 60 four-route controls with inserted prose, 50 placed it first.
+- **Statistical significance** · No adjusted primary result below .05. Bahá’u’lláh gave .0403 for words and .5186 for paired blocks before fourfold correction. Individual parity tests had too coarse a resolution.
+- **Previously known?** New open selection. Masked sessions saw ordinary excerpts, alternatives and earlier prayers. No unprompted new passage was verified.
+
+### [Do plausible rearrangements pass the same fragment threshold as ordinary excerpts?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/two-streams.md)
+
+- **Seven of eight original passages passed, zero of eight fixed swaps and four of eight high-scoring alternatives.** Each alternative was chosen from 22 remaining chunk orders. The numerical threshold did not require identical meanings.
+- **Statistical significance** · Small masked calibration. These comparisons measure the effect of selection and case mix. The judgments share one model.
+- **Previously known?** New matched controls. Interpretations of some subjects and objects differed.
+
+### [Is the lone missing final alif supplied by another copy?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/two-streams-words.md)
+
+- **All three inspected BB00427 copies favor the short form.** The long form occurs in the other prayer BB00250. This cell is outside the leading path.
+- **Statistical significance** · Collation on a selected variant. 67 of 68 inventory examples have the expected ending. That frequency cannot correct a manuscript.
+- **Previously known?** Related agreement tests predate this screen. The Princeton ending remains somewhat uncertain.
