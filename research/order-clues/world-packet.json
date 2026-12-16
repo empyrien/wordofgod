@@ -1,0 +1,55 @@
+{
+  "note": "Each sheet repeats the focal reading and six neighboring phases. The 24 ordinary comparisons are alternated over panels. The other eight are swaps or a reversal on A, and a fixed sample of permutations on B. Several items share most words, a potential cue.",
+  "sheets": {
+    "a8": {
+      "n": 39,
+      "distinct": 39,
+      "kinds": {
+        "ordinary": 12,
+        "swap": 7,
+        "switched": 12,
+        "side": 6,
+        "reverse": 1,
+        "focal": 1
+      },
+      "sha256": "180330c7e92fc09ea6aac89dedeb49d181dffac909d331c67e6d90e657230059"
+    },
+    "a22": {
+      "n": 39,
+      "distinct": 39,
+      "kinds": {
+        "swap": 7,
+        "ordinary": 12,
+        "switched": 12,
+        "side": 6,
+        "reverse": 1,
+        "focal": 1
+      },
+      "sha256": "b0d725e34d4bd99b1db85a314e12e3e04216f7902596a1e35016b15e61b99db6"
+    },
+    "b8": {
+      "n": 39,
+      "distinct": 39,
+      "kinds": {
+        "switched": 12,
+        "side": 6,
+        "ordinary": 12,
+        "sample": 8,
+        "focal": 1
+      },
+      "sha256": "bb8fee59fd23533f1ee7df803f48ebd2f0904f8c48936203a3d23e614d1e7e82"
+    },
+    "b22": {
+      "n": 39,
+      "distinct": 39,
+      "kinds": {
+        "sample": 8,
+        "switched": 12,
+        "ordinary": 12,
+        "side": 6,
+        "focal": 1
+      },
+      "sha256": "e1d9b9c585a853d854929ace46b0eb747c7049649e922f89e29cf2117250e50c"
+    }
+  }
+}
