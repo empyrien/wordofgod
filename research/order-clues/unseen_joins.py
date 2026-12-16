@@ -140,7 +140,7 @@ def fit_text(path, banned, twelve_set):
 
 
 def edge(t):
-    return t[:2], t[-2:], min(2, max(0, (len(t) - 2) // 2))
+    return t[:2], t[-2:], min(3, max(0, (len(t) - 2) // 2))
 
 
 class Network:
@@ -203,7 +203,7 @@ def checks():
         a[np.ix_(l, r)] += 100
         v = Network(csr_matrix(a))
         assert np.allclose(f, v.masked(l, r), atol=1e-13, rtol=0)
-    assert [edge("t" * i)[-1] for i in range(1, 9)] == [0, 0, 0, 1, 1, 2, 2, 2]
+    assert [edge("t" * i)[-1] for i in range(1, 9)] == [0, 0, 0, 1, 1, 2, 2, 3]
 
 
 def numbers(arr):
