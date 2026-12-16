@@ -12,7 +12,7 @@ from number_words import all_original, H, TH, P, NINE, either, cat, both, raw_di
 from number_lookup import write
 from qadr import PATTERNS
 
-ONE = either("ا?حد" + P, "واحد" + P, "يك")
+ONE = either("ا?حد" + P, "ا?حدي", "واحد" + P, "يك")
 SIXTY = either("ست[يو]ن", "ش[صس]ت")
 THREE = either(TH + H, "سيصد", "سهصد")
 ELEVEN = either(cat(ONE, "عشر" + P), "يازده")
@@ -110,6 +110,7 @@ def run(folder):
         361: ["ثلاثمائة وواحد وستون", "سيصد و شصت و يك"],
         311: ["ثلث مائة واحد عشر", "سیصد و یازده"],
         19: ["تسعة عشر", "نوزده"],
+        111: ["مائة و احدى عشر", "صد و یازده"],
         470: ["اربعمائة وسبعون"],
         1002: ["الف و اثنين"],
     }
