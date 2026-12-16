@@ -2,7 +2,7 @@
 
 [Fixed blocks](intact.md) · [One expression at a time](shared.md) · [One omission](intrusion.md) · [Continuation](after-if.md) · [Temple](temple.md) · [The Báb’s addresses](paired-address.md)
 
-Begin with a checkout of this branch and [the pinned PI Browser collection](https://github.com/portlandiator/PI_browser/tree/c6ce6b98de1e26023a5470980303ed132289d5c9/data/collection). Use a fresh private directory for source texts and unmasked materials. The tested tools were Python 3.9.6, NumPy 1.26.4, curl and a C++17 compiler named c++. Run in this directory with normal Python assertions and no custom PYTHONPATH. [The main replay](reproduction.md) checks the PI archive and can also build the two TSV files.
+Begin with a checkout of this branch and [the pinned PI Browser collection](https://github.com/portlandiator/PI_browser/tree/c6ce6b98de1e26023a5470980303ed132289d5c9/data/collection). Use a fresh private directory for source texts and unmasked materials. The tested tools were Python 3.9.6, NumPy 1.26.4, SciPy 1.13.1, curl and a C++17 compiler named c++. Run in this directory with normal Python assertions and no custom PYTHONPATH. [The main replay](reproduction.md) checks the PI archive and can also build the two TSV files.
 
 ~~~sh
 collection=/path/to/PI_browser/data/collection
