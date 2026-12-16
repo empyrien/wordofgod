@@ -1,0 +1,875 @@
+{
+  "search": {
+    "counts": {
+      "BB.dual_string": {
+        "n": 46,
+        "near.Ali": 27,
+        "near.Muhammad": 8,
+        "near.both": 8,
+        "paragraph.Ali": 28,
+        "paragraph.Muhammad": 10,
+        "paragraph.both": 10,
+        "near.rabb": 2,
+        "paragraph.rabb": 3
+      },
+      "BH.dual_string": {
+        "n": 383,
+        "near.Ali": 87,
+        "paragraph.Ali": 123,
+        "near.rabb": 21,
+        "paragraph.rabb": 34,
+        "near.Muhammad": 15,
+        "paragraph.Muhammad": 15,
+        "near.both": 7,
+        "paragraph.both": 8
+      },
+      "BH.near_label": {
+        "n": 3,
+        "paragraph.Ali": 1
+      },
+      "BB.possessive": {
+        "n": 1,
+        "near.Ali": 1,
+        "near.Muhammad": 1,
+        "near.both": 1,
+        "paragraph.Ali": 1,
+        "paragraph.Muhammad": 1,
+        "paragraph.both": 1
+      },
+      "BB.near_label": {
+        "n": 4,
+        "near.Ali": 2,
+        "paragraph.Ali": 2
+      },
+      "BH.possessive": {
+        "n": 2
+      }
+    },
+    "examples": {
+      "dual_string": [
+        {
+          "k": "BB00657",
+          "p": 21,
+          "word": 11,
+          "term": "الاسمين",
+          "labels": [],
+          "near": [
+            "Ali",
+            "Muhammad"
+          ],
+          "paragraph": [
+            "Ali",
+            "Muhammad"
+          ]
+        },
+        {
+          "k": "BB00657",
+          "p": 21,
+          "word": 38,
+          "term": "اسمهما",
+          "labels": [],
+          "near": [
+            "Ali",
+            "Muhammad"
+          ],
+          "paragraph": [
+            "Ali",
+            "Muhammad"
+          ]
+        },
+        {
+          "k": "BH00025",
+          "p": 80,
+          "word": 17,
+          "term": "اسمان",
+          "labels": [],
+          "near": [
+            "Muhammad"
+          ],
+          "paragraph": [
+            "Muhammad",
+            "rabb"
+          ]
+        },
+        {
+          "k": "BH00573",
+          "p": 14,
+          "word": 57,
+          "term": "واسمان",
+          "labels": [],
+          "near": [
+            "Ali",
+            "Muhammad"
+          ],
+          "paragraph": [
+            "Ali",
+            "Muhammad"
+          ]
+        },
+        {
+          "k": "BH01098",
+          "p": 4,
+          "word": 32,
+          "term": "اسمين",
+          "labels": [],
+          "near": [
+            "Ali",
+            "Muhammad"
+          ],
+          "paragraph": [
+            "Ali",
+            "Muhammad"
+          ]
+        },
+        {
+          "k": "BH03581",
+          "p": 2,
+          "word": 46,
+          "term": "واسمان",
+          "labels": [],
+          "near": [
+            "Ali",
+            "Muhammad"
+          ],
+          "paragraph": [
+            "Ali",
+            "Muhammad"
+          ]
+        },
+        {
+          "k": "BH01541",
+          "p": 11,
+          "word": 35,
+          "term": "اسمين",
+          "labels": [],
+          "near": [
+            "Muhammad"
+          ],
+          "paragraph": [
+            "Muhammad"
+          ]
+        },
+        {
+          "k": "BH00090",
+          "p": 65,
+          "word": 54,
+          "term": "اسمان",
+          "labels": [],
+          "near": [
+            "Muhammad"
+          ],
+          "paragraph": [
+            "Muhammad"
+          ]
+        },
+        {
+          "k": "BB00002",
+          "p": 2839,
+          "word": 33,
+          "term": "الاسمين",
+          "labels": [],
+          "near": [
+            "Ali",
+            "Muhammad",
+            "rabb"
+          ],
+          "paragraph": [
+            "Ali",
+            "Muhammad",
+            "rabb"
+          ]
+        },
+        {
+          "k": "BB00007",
+          "p": 328,
+          "word": 64,
+          "term": "اسمان",
+          "labels": [],
+          "near": [
+            "Ali",
+            "Muhammad"
+          ],
+          "paragraph": [
+            "Ali",
+            "Muhammad"
+          ]
+        },
+        {
+          "k": "BH10066",
+          "p": 2,
+          "word": 17,
+          "term": "اسمان",
+          "labels": [],
+          "near": [
+            "Ali",
+            "Muhammad",
+            "rabb"
+          ],
+          "paragraph": [
+            "Ali",
+            "Muhammad",
+            "rabb"
+          ]
+        },
+        {
+          "k": "BB00008",
+          "p": 360,
+          "word": 194,
+          "term": "اسمهما",
+          "labels": [],
+          "near": [
+            "Ali"
+          ],
+          "paragraph": [
+            "Ali",
+            "Muhammad",
+            "rabb"
+          ]
+        },
+        {
+          "k": "BB00032",
+          "p": 18,
+          "word": 48,
+          "term": "اسمهما",
+          "labels": [],
+          "near": [
+            "Ali",
+            "Muhammad"
+          ],
+          "paragraph": [
+            "Ali",
+            "Muhammad"
+          ]
+        },
+        {
+          "k": "BB00032",
+          "p": 18,
+          "word": 57,
+          "term": "اسمهما",
+          "labels": [],
+          "near": [
+            "Ali",
+            "Muhammad"
+          ],
+          "paragraph": [
+            "Ali",
+            "Muhammad"
+          ]
+        },
+        {
+          "k": "BB00032",
+          "p": 19,
+          "word": 79,
+          "term": "الاسمين",
+          "labels": [],
+          "near": [],
+          "paragraph": [
+            "Ali",
+            "Muhammad"
+          ]
+        },
+        {
+          "k": "BH02889",
+          "p": 3,
+          "word": 37,
+          "term": "باسمان",
+          "labels": [],
+          "near": [
+            "Ali",
+            "Muhammad"
+          ],
+          "paragraph": [
+            "Ali",
+            "Muhammad"
+          ]
+        },
+        {
+          "k": "BB00090",
+          "p": 24,
+          "word": 27,
+          "term": "اسمهما",
+          "labels": [],
+          "near": [
+            "Ali",
+            "Muhammad"
+          ],
+          "paragraph": [
+            "Ali",
+            "Muhammad"
+          ]
+        },
+        {
+          "k": "BH00016",
+          "p": 47,
+          "word": 49,
+          "term": "اسمان",
+          "labels": [],
+          "near": [
+            "Ali",
+            "Muhammad",
+            "rabb"
+          ],
+          "paragraph": [
+            "Ali",
+            "Muhammad",
+            "rabb"
+          ]
+        },
+        {
+          "k": "BH00010",
+          "p": 36,
+          "word": 38,
+          "term": "اسمين",
+          "labels": [],
+          "near": [
+            "Ali",
+            "Muhammad"
+          ],
+          "paragraph": [
+            "Ali",
+            "Muhammad"
+          ]
+        },
+        {
+          "k": "BH00002",
+          "p": 197,
+          "word": 23,
+          "term": "واسماي",
+          "labels": [],
+          "near": [
+            "Muhammad"
+          ],
+          "paragraph": [
+            "Muhammad"
+          ]
+        },
+        {
+          "k": "BH00438",
+          "p": 20,
+          "word": 23,
+          "term": "اسمان",
+          "labels": [],
+          "near": [
+            "Muhammad"
+          ],
+          "paragraph": [
+            "Muhammad"
+          ]
+        },
+        {
+          "k": "BH00935",
+          "p": 11,
+          "word": 27,
+          "term": "اسمين",
+          "labels": [],
+          "near": [
+            "Muhammad"
+          ],
+          "paragraph": [
+            "Muhammad"
+          ]
+        },
+        {
+          "k": "BH00611",
+          "p": 4,
+          "word": 61,
+          "term": "اسمين",
+          "labels": [],
+          "near": [
+            "Muhammad"
+          ],
+          "paragraph": [
+            "Ali",
+            "Muhammad"
+          ]
+        },
+        {
+          "k": "BH11183",
+          "p": 2,
+          "word": 30,
+          "term": "بالاسمين",
+          "labels": [],
+          "near": [
+            "Muhammad"
+          ],
+          "paragraph": [
+            "Muhammad"
+          ]
+        },
+        {
+          "k": "BB00238",
+          "p": 3,
+          "word": 23,
+          "term": "الاسمين",
+          "labels": [],
+          "near": [
+            "Ali",
+            "Muhammad"
+          ],
+          "paragraph": [
+            "Ali",
+            "Muhammad"
+          ]
+        }
+      ],
+      "near_label": [
+        {
+          "k": "BH00183",
+          "p": 20,
+          "word": 10,
+          "term": "اسمان",
+          "labels": [
+            "جمع"
+          ],
+          "near": [],
+          "paragraph": []
+        },
+        {
+          "k": "BH01076",
+          "p": 10,
+          "word": 35,
+          "term": "اسمين",
+          "labels": [
+            "جمع"
+          ],
+          "near": [],
+          "paragraph": [
+            "Ali"
+          ]
+        },
+        {
+          "k": "BH00391",
+          "p": 13,
+          "word": 43,
+          "term": "اسمان",
+          "labels": [
+            "جمع"
+          ],
+          "near": [],
+          "paragraph": []
+        },
+        {
+          "k": "BB00002",
+          "p": 2813,
+          "word": 14,
+          "term": "الاسمين",
+          "labels": [
+            "الجامع"
+          ],
+          "near": [
+            "Ali"
+          ],
+          "paragraph": [
+            "Ali"
+          ]
+        },
+        {
+          "k": "BB00007",
+          "p": 387,
+          "word": 20,
+          "term": "الاسمين",
+          "labels": [
+            "جمعا"
+          ],
+          "near": [],
+          "paragraph": []
+        },
+        {
+          "k": "BB00003",
+          "p": 115,
+          "word": 5,
+          "term": "الاسمين",
+          "labels": [
+            "جامع"
+          ],
+          "near": [
+            "Ali"
+          ],
+          "paragraph": [
+            "Ali"
+          ]
+        },
+        {
+          "k": "BB00040",
+          "p": 50,
+          "word": 36,
+          "term": "الاسمين",
+          "labels": [
+            "جامع"
+          ],
+          "near": [],
+          "paragraph": []
+        }
+      ],
+      "possessive": [
+        {
+          "k": "BB00001",
+          "p": 826,
+          "word": 10,
+          "term": "اسما",
+          "labels": [
+            "وجمع"
+          ],
+          "near": [
+            "Ali",
+            "Muhammad"
+          ],
+          "paragraph": [
+            "Ali",
+            "Muhammad"
+          ]
+        }
+      ]
+    }
+  },
+  "calculation": {
+    "second": 621,
+    "first": 96,
+    "terms": {
+      "احد": 13,
+      "الابتر": 634,
+      "كفوا": 107,
+      "كفو": 106,
+      "هو": 11,
+      "محمد": 92,
+      "علي": 110,
+      "عليمحمد": 202,
+      "حي": 18,
+      "الحي": 49,
+      "الباء": 35,
+      "ب": 2,
+      "حسين": 128,
+      "جواد": 14,
+      "ت": 400,
+      "رب": 202
+    },
+    "earlier": [
+      [
+        "علي",
+        "حي",
+        139
+      ],
+      [
+        "علي",
+        "الحي",
+        170
+      ]
+    ],
+    "surplus": [
+      [
+        "كفوا",
+        1
+      ],
+      [
+        "كفو",
+        0
+      ],
+      [
+        "كفؤا",
+        1
+      ],
+      [
+        "كفءا",
+        -4
+      ]
+    ],
+    "residuals": [
+      {
+        "name": "حي",
+        "alif": 0,
+        "rest": 203,
+        "candidates": {
+          "imams": {
+            "words": [
+              "جعفر",
+              "حسن",
+              "حسين",
+              "علي",
+              "محمد",
+              "موسي"
+            ],
+            "n": 21,
+            "hits": []
+          },
+          "local": {
+            "words": [
+              "الله",
+              "جعفر",
+              "جواد",
+              "حسين",
+              "حي",
+              "علي",
+              "محمد"
+            ],
+            "n": 28,
+            "hits": []
+          },
+          "bayan_afterwards": {
+            "words": [
+              "حسن",
+              "حسين",
+              "علي",
+              "فاطمة",
+              "محمد"
+            ],
+            "n": 15,
+            "hits": []
+          },
+          "wider": {
+            "words": [
+              "احد",
+              "الله",
+              "باب",
+              "جعفر",
+              "جواد",
+              "حسين",
+              "حي",
+              "رب",
+              "رسول",
+              "علي",
+              "محمد",
+              "مميت",
+              "ميت"
+            ],
+            "n": 91,
+            "hits": []
+          }
+        },
+        "discrepancy": 1,
+        "epithets": {
+          "مميت": -305,
+          "المميت": -336,
+          "ميت": -265,
+          "الميت": -296
+        }
+      },
+      {
+        "name": "حي",
+        "alif": 1,
+        "rest": 202,
+        "candidates": {
+          "imams": {
+            "words": [
+              "جعفر",
+              "حسن",
+              "حسين",
+              "علي",
+              "محمد",
+              "موسي"
+            ],
+            "n": 21,
+            "hits": [
+              [
+                "علي",
+                "محمد"
+              ]
+            ]
+          },
+          "local": {
+            "words": [
+              "الله",
+              "جعفر",
+              "جواد",
+              "حسين",
+              "حي",
+              "علي",
+              "محمد"
+            ],
+            "n": 28,
+            "hits": [
+              [
+                "علي",
+                "محمد"
+              ]
+            ]
+          },
+          "bayan_afterwards": {
+            "words": [
+              "حسن",
+              "حسين",
+              "علي",
+              "فاطمة",
+              "محمد"
+            ],
+            "n": 15,
+            "hits": [
+              [
+                "علي",
+                "محمد"
+              ]
+            ]
+          },
+          "wider": {
+            "words": [
+              "احد",
+              "الله",
+              "باب",
+              "جعفر",
+              "جواد",
+              "حسين",
+              "حي",
+              "رب",
+              "رسول",
+              "علي",
+              "محمد",
+              "مميت",
+              "ميت"
+            ],
+            "n": 91,
+            "hits": [
+              [
+                "علي",
+                "محمد"
+              ]
+            ]
+          }
+        },
+        "discrepancy": 0,
+        "epithets": {
+          "مميت": -306,
+          "المميت": -337,
+          "ميت": -266,
+          "الميت": -297
+        }
+      },
+      {
+        "name": "الحي",
+        "alif": 0,
+        "rest": 172,
+        "candidates": {
+          "imams": {
+            "words": [
+              "جعفر",
+              "حسن",
+              "حسين",
+              "علي",
+              "محمد",
+              "موسي"
+            ],
+            "n": 21,
+            "hits": []
+          },
+          "local": {
+            "words": [
+              "الله",
+              "جعفر",
+              "جواد",
+              "حسين",
+              "حي",
+              "علي",
+              "محمد"
+            ],
+            "n": 28,
+            "hits": []
+          },
+          "bayan_afterwards": {
+            "words": [
+              "حسن",
+              "حسين",
+              "علي",
+              "فاطمة",
+              "محمد"
+            ],
+            "n": 15,
+            "hits": []
+          },
+          "wider": {
+            "words": [
+              "احد",
+              "الله",
+              "باب",
+              "جعفر",
+              "جواد",
+              "حسين",
+              "حي",
+              "رب",
+              "رسول",
+              "علي",
+              "محمد",
+              "مميت",
+              "ميت"
+            ],
+            "n": 91,
+            "hits": []
+          }
+        },
+        "discrepancy": -30,
+        "epithets": {
+          "مميت": -367,
+          "المميت": -398,
+          "ميت": -327,
+          "الميت": -358
+        }
+      },
+      {
+        "name": "الحي",
+        "alif": 1,
+        "rest": 171,
+        "candidates": {
+          "imams": {
+            "words": [
+              "جعفر",
+              "حسن",
+              "حسين",
+              "علي",
+              "محمد",
+              "موسي"
+            ],
+            "n": 21,
+            "hits": []
+          },
+          "local": {
+            "words": [
+              "الله",
+              "جعفر",
+              "جواد",
+              "حسين",
+              "حي",
+              "علي",
+              "محمد"
+            ],
+            "n": 28,
+            "hits": []
+          },
+          "bayan_afterwards": {
+            "words": [
+              "حسن",
+              "حسين",
+              "علي",
+              "فاطمة",
+              "محمد"
+            ],
+            "n": 15,
+            "hits": []
+          },
+          "wider": {
+            "words": [
+              "احد",
+              "الله",
+              "باب",
+              "جعفر",
+              "جواد",
+              "حسين",
+              "حي",
+              "رب",
+              "رسول",
+              "علي",
+              "محمد",
+              "مميت",
+              "ميت"
+            ],
+            "n": 91,
+            "hits": []
+          }
+        },
+        "discrepancy": -31,
+        "epithets": {
+          "مميت": -368,
+          "المميت": -399,
+          "ميت": -328,
+          "الميت": -359
+        }
+      }
+    ]
+  }
+}
