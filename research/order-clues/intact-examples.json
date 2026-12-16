@@ -1,0 +1,477 @@
+{
+  "BB": {
+    "source": "BB00353",
+    "available": 47,
+    "pieces": 13,
+    "position": [
+      [
+        125,
+        130
+      ],
+      [
+        132,
+        134
+      ],
+      [
+        136,
+        138
+      ],
+      [
+        140,
+        142
+      ],
+      [
+        144,
+        146
+      ],
+      [
+        148,
+        150
+      ]
+    ],
+    "flank_pairs": [
+      [
+        "انت",
+        "انت"
+      ],
+      [
+        "انت",
+        "انت"
+      ],
+      [
+        "انت",
+        "انت"
+      ],
+      [
+        "انت",
+        "انت"
+      ],
+      [
+        "انت",
+        "انت"
+      ],
+      [
+        "انت",
+        "انت"
+      ]
+    ],
+    "omitted": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "observed": {
+      "order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "digest": "7406c4b01286e41192943acc8cb756721d88fc640bb6a8558e40d1d514cf2972",
+      "inherited": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "adjacent_counts": [
+        2,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    "comparison": {
+      "order": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "digest": "a1526447d3cb37b1e737da5b88df1c5c3981c722ccbd7e47b6f0587487e78c53",
+      "inherited": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "adjacent_counts": [
+        5,
+        5,
+        5,
+        5,
+        0
+      ]
+    }
+  },
+  "BH": {
+    "source": "BH00690",
+    "available": 6,
+    "pieces": 6,
+    "position": [
+      [
+        443,
+        443
+      ],
+      [
+        482,
+        485
+      ],
+      [
+        553,
+        553
+      ],
+      [
+        555,
+        560
+      ],
+      [
+        747,
+        750
+      ],
+      [
+        835,
+        835
+      ]
+    ],
+    "flank_pairs": [
+      [
+        "كه",
+        "در"
+      ],
+      [
+        "است",
+        "كه"
+      ],
+      [
+        "كه",
+        "در"
+      ],
+      [
+        "در",
+        "عالم"
+      ],
+      [
+        "كه",
+        "در"
+      ],
+      [
+        "است",
+        "كه"
+      ]
+    ],
+    "omitted": [
+      38,
+      67,
+      1,
+      186,
+      84
+    ],
+    "observed": {
+      "order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "digest": "7001e0965f5aa12f365710852a7d972aebc8f86bd691d31136dcaf7a2054167d",
+      "inherited": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "adjacent_counts": [
+        0,
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    "comparison": {
+      "order": [
+        1,
+        3,
+        4,
+        5,
+        2,
+        6
+      ],
+      "digest": "d9bd051c338ff61ca73a12bcea799fe4ab456b753eca1816fb5e4287fff6dbea",
+      "inherited": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "adjacent_counts": [
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    }
+  },
+  "BRL": {
+    "source": "134803004 and 134803005",
+    "available": 6,
+    "pieces": 6,
+    "position": [
+      [
+        443,
+        443
+      ],
+      [
+        482,
+        485
+      ],
+      [
+        553,
+        553
+      ],
+      [
+        555,
+        560
+      ],
+      [
+        747,
+        750
+      ],
+      [
+        835,
+        835
+      ]
+    ],
+    "flank_pairs": [
+      [
+        "كه",
+        "در"
+      ],
+      [
+        "است",
+        "كه"
+      ],
+      [
+        "كه",
+        "در"
+      ],
+      [
+        "در",
+        "عالم"
+      ],
+      [
+        "كه",
+        "در"
+      ],
+      [
+        "است",
+        "كه"
+      ]
+    ],
+    "omitted": [
+      38,
+      67,
+      1,
+      186,
+      84
+    ],
+    "observed": {
+      "order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "digest": "7001e0965f5aa12f365710852a7d972aebc8f86bd691d31136dcaf7a2054167d",
+      "inherited": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "adjacent_counts": [
+        0,
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    "comparison": {
+      "order": [
+        1,
+        3,
+        4,
+        5,
+        2,
+        6
+      ],
+      "digest": "d9bd051c338ff61ca73a12bcea799fe4ab456b753eca1816fb5e4287fff6dbea",
+      "inherited": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "adjacent_counts": [
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    }
+  },
+  "BRL_with_heading": {
+    "source": "all three paragraphs",
+    "available": 6,
+    "pieces": 6,
+    "position": [
+      [
+        444,
+        444
+      ],
+      [
+        483,
+        486
+      ],
+      [
+        554,
+        554
+      ],
+      [
+        556,
+        561
+      ],
+      [
+        748,
+        751
+      ],
+      [
+        836,
+        836
+      ]
+    ],
+    "flank_pairs": [
+      [
+        "كه",
+        "در"
+      ],
+      [
+        "است",
+        "كه"
+      ],
+      [
+        "كه",
+        "در"
+      ],
+      [
+        "در",
+        "عالم"
+      ],
+      [
+        "كه",
+        "در"
+      ],
+      [
+        "است",
+        "كه"
+      ]
+    ],
+    "omitted": [
+      38,
+      67,
+      1,
+      186,
+      84
+    ],
+    "observed": {
+      "order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "digest": "7001e0965f5aa12f365710852a7d972aebc8f86bd691d31136dcaf7a2054167d",
+      "inherited": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "adjacent_counts": [
+        0,
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    "comparison": {
+      "order": [
+        1,
+        3,
+        4,
+        5,
+        2,
+        6
+      ],
+      "digest": "d9bd051c338ff61ca73a12bcea799fe4ab456b753eca1816fb5e4287fff6dbea",
+      "inherited": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "adjacent_counts": [
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    }
+  },
+  "differences": [
+    49,
+    275,
+    277,
+    396,
+    406,
+    417,
+    454,
+    546,
+    705,
+    709,
+    775,
+    793,
+    800,
+    838
+  ],
+  "url": "https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/additional-tablets-bahaullah.xhtml",
+  "sha256": "238d6921bfea1b8dcb44626b4908c01a976bc715fb76b197002f0410e08fb9d7",
+  "note": "Adjacent counts also include pairs across a paragraph boundary within this work. Inherited edges use the two physical neighbours only. Control orders are diagnostic, not text quoted from the author."
+}
