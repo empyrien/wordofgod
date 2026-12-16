@@ -33,7 +33,7 @@ def structure(w, width=1):
 def remainders(values):
     total = 0
     for x in values:
-        assert x > 0
+        assert x >= 0  # The coverage sensitivity allows a lone high hamza to count zero.
         total = (total + x) % 19
         yield total
 

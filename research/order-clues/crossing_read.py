@@ -14,27 +14,35 @@ def digest(s):
     return sha256(s.encode()).hexdigest()
 
 
-def sheets(original, other, out, dest):
+def sheets(original, other, out, dest, load_corpus=build, extend=False):
     assert tuple(sha256(Path(p).read_bytes()).hexdigest() for p in (original, other)) == HASHES
     out.mkdir(exist_ok=True)
     models = train((original, other))
-    corpus, _ = build(original)
+    corpus, _ = load_corpus(original)
     selections = json.loads((dest / 'crossing-selection.json').read_text())
+    extra = set()
+    if extend:
+        used = {c['pin'] for c in selections[0] if 'rank' in c}
+        for k, n in sorted((c['pin'], c['n']) for c in selections[0]):
+            if k not in used and len(extra) < 3:
+                extra.add((k,n))
+                used.add(k)
     treatments = []
     lines = defaultdict(list)
     labels = {}
     for r, cases in enumerate(selections):
         scores = []
         for item in cases:
-            if 'rank' not in item:
+            if 'rank' not in item and not (extend and r == 0):
                 continue
             k, n, language = item['pin'], item['n'], item['language']
             w, v = corpus[k, n], corpus[k, n+1]
             loc = [(n, j) for j in item['left']] + [(n+1, j) for j in item['right']]
             words = [corpus[k, i][j-1] for i, j in loc]
-            edges = [models[language].weight(x,y) for x,y in zip(words, words[1:])]
-            assert sum(edges[:3]) == item['opening']
-            scores.append(dict(pin=k, n=n, lang=language, rank=item['rank'], edges=edges))
+            if 'rank' in item:
+                edges = [models[language].weight(x,y) for x,y in zip(words, words[1:])]
+                assert sum(edges[:3]) == item['opening']
+                scores.append(dict(pin=k, n=n, lang=language, rank=item['rank'], edges=edges))
             if r > 1:
                 continue
             root = f'{r}.{k}.{n}'
@@ -49,7 +57,7 @@ def sheets(original, other, out, dest):
 
             add(bit, 'original', words, loc)
             add(1-bit, 'exchange', [words[i-1] for i in SHUFFLE], [loc[i-1] for i in SHUFFLE])
-            if r == 0:
+            if r == 0 and ('rank' in item or (k,n) in extra):
                 add(int(digest('prose/' + root),16) % 2, 'prose', w[:8], [(n,i) for i in range(1,9)])
         treatments.append(dict(remainder=r, selected=scores,
             mean_new_edge=sum(sum(s['edges'][3:]) for s in scores) / (4 * len(scores)) if scores else None))
