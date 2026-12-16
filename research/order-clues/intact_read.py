@@ -15,21 +15,32 @@ from number_lookup import write
 HERE = Path(__file__).resolve().parent
 
 
-def prepare(paths, folder):
+def prepare(paths, folder, middle=False):
     folder = Path(folder)
     folder.mkdir(parents=True, exist_ok=True)
-    scored = load(HERE / "intact.json")
+    scored = load(HERE / ("intact-middle.json" if middle else "intact.json"))
+    if middle:
+        from intact_middle import PERMS
+
+        group = scored["positive"]
+        wrong = {
+            r["id"]: r["alternative"]
+            for r in group["results"]["three"]["cases"]
+            if r["id"] in group["review"]
+        }
     spans = unpack("intact-spans.json.gz")["panels"]
     rows = []
     reps = {}
     texts = {}
 
-    def add(tag, origin, kind, bits):
+    def add(tag, origin, kind, bits, repeated=None):
         if not bits:
             return
         seq = [word for bit in bits for word in bit]
         h = digest(seq)
-        name = key("intact-label", tag, origin, kind)[:9].upper()
+        name = key("intact-label-middle" if middle else "intact-label", tag, origin, kind)[
+            :9
+        ].upper()
         identifier = reps.setdefault(h, name)
         texts[identifier] = " ".join(seq)
         rows.append(
@@ -45,12 +56,27 @@ def prepare(paths, folder):
             )
         )
 
+        if repeated is not None:
+            assert len(repeated) == len(bits) - 1
+            rows[-1]["inherited"] = repeated
+
+    search = {}
+    for label, summary in scored["panels"].items():
+        if label[1:] in ("BH", "BB"):
+            search[label] = dict(
+                chosen=[
+                    r
+                    for r in spans[label]["chosen"]
+                    if r["pin"] in {a["pin"] for a in summary["leading"]}
+                ]
+            )
+    word_map = fetch(paths, search)
     for label, summary in scored["panels"].items():
         if label[1:] not in ("BH", "BB"):
             continue
         ts = spans[label]["chosen"]
         chosen = {r["pin"]: r for r in ts if r["pin"] in {a["pin"] for a in summary["leading"]}}
-        word_map = fetch(paths, {label: dict(chosen=list(chosen.values()))})
+
         for b in summary["leading"]:
             k = b["pin"]
             i = b["first_piece"] - 1
@@ -58,21 +84,35 @@ def prepare(paths, folder):
             v = bits[i : i + 6]
             assert len(v) == 6 and sum(map(len, v)) == b["words"]
             name = f"{k}.{i + 1}"
-            add(label, name, "reading", v)
-            add(label, name, "reverse", v[::-1])
-            add(label, name, "swap", v[:2] + v[2:4][::-1] + v[4:])
+            if middle:
+                add(label, name, "reading", v, b["inherited"])
+                if b["alternative"] is not None:
+                    add(
+                        label,
+                        name,
+                        "alternative",
+                        [v[j] for j in PERMS[b["alternative"]]],
+                        b["alternative_inherited"],
+                    )
+            else:
+                add(label, name, "reading", v)
+                add(label, name, "reverse", v[::-1])
+                add(label, name, "swap", v[:2] + v[2:4][::-1] + v[4:])
             add(label, name, "next", bits[i + 6 : i + 12])
     seen = Counter()
     for m, _, t in cases(paths[0], HERE / "distance-prose.tsv"):
         if m["length"] != 45 or m["change"] != "intact":
             continue
         kind = m["language"] + "-" + ("source" if m["kind"] == "source" else "composed")
-        if seen[kind] >= 3:
+        if (middle and m["id"] not in wrong) or seen[kind] >= 3:
             continue
         seen[kind] += 1
         v = [t[j : j + 3] for j in range(13, 31, 3)]
         add(kind, m["id"], "positive", v)
-        add(kind, m["id"], "permuted", v[::-1])
+        if middle:
+            add(kind, m["id"], "permuted", [v[j] for j in PERMS[wrong[m["id"]]]])
+        else:
+            add(kind, m["id"], "permuted", v[::-1])
     assert (
         len(seen) == 4
         and set(seen.values()) == {3}
@@ -80,7 +120,9 @@ def prepare(paths, folder):
     )
     hashes = {}
     for a in "ab":
-        ordered = sorted(texts, key=lambda t: key("intact-rows", a, t))
+        ordered = sorted(
+            texts, key=lambda t: key("intact-rows-middle" if middle else "intact-rows", a, t)
+        )
         sheet = "".join(u + "\t" + texts[u] + "\n" for u in ordered).encode("utf8")
         (folder / (a + ".tsv")).write_bytes(sheet)
         hashes[a] = sha256(sheet).hexdigest()
@@ -147,6 +189,13 @@ def analyze(folder, manifest, prior=None):
             shared1=int(len(crossing) >= 1),
             shared3=int(len(crossing) >= 3),
         )
+        if "inherited" in r:
+            run = best = 0
+            for x, is_old in zip(r["joins"], r["inherited"]):
+                run = run + 1 if x in crossing and not is_old else 0
+                best = max(best, run)
+            details[-1]["longest_new"] = best
+            c.update(shared3_new=int(best >= 3))
     output = dict(
         readers="Two separate gpt-6.2-sol sessions with different row orders, without joins or score labels.",
         counts=combined,
@@ -160,7 +209,9 @@ def analyze(folder, manifest, prior=None):
 
 
 if __name__ == "__main__":
-    if sys.argv[1] == "--rate":
+    if sys.argv[1] == "--middle":
+        write(prepare(sys.argv[2:5], sys.argv[5], True), sys.argv[6])
+    elif sys.argv[1] == "--rate":
         write(analyze(*sys.argv[2:4]), sys.argv[4])
     elif sys.argv[1] == "--check":
         analyze(*sys.argv[2:4], load(sys.argv[4]))

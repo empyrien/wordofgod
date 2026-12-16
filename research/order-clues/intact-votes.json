@@ -1,0 +1,1507 @@
+{
+  "readers": "Two separate gpt-6.2-sol sessions with different row orders, without joins or score labels.",
+  "counts": {
+    "reading": {
+      "n": 12,
+      "complete_six": 12,
+      "ge2": 2,
+      "any3": 1,
+      "shared1": 1,
+      "shared3": 1
+    },
+    "reverse": {
+      "n": 12,
+      "complete_six": 12,
+      "ge2": 2,
+      "any3": 1,
+      "shared1": 1,
+      "shared3": 1
+    },
+    "swap": {
+      "n": 12,
+      "complete_six": 12,
+      "ge2": 2,
+      "any3": 1,
+      "shared1": 1,
+      "shared3": 1
+    },
+    "next": {
+      "n": 12,
+      "complete_six": 7,
+      "ge2": 4,
+      "any3": 1,
+      "shared1": 1,
+      "shared3": 0
+    },
+    "positive": {
+      "n": 12,
+      "complete_six": 12,
+      "ge2": 12,
+      "any3": 12,
+      "shared1": 12,
+      "shared3": 10
+    },
+    "permuted": {
+      "n": 12,
+      "complete_six": 12,
+      "ge2": 10,
+      "any3": 3,
+      "shared1": 8,
+      "shared3": 1
+    }
+  },
+  "details": [
+    {
+      "uid": "FA4199B40",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "C5691FC25",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "06E1F5626",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "144CC4E23",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "193740C29",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "48359BCD0",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "3D988A23A",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "AFBEB9893",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "A3DCB9D1A",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "25A0086D2",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "4A4D9C6B6",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "62B7CF6D8",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "679ABD1AE",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "790C3E238",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "76A27EF2C",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "610BD76A4",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "046AF59D2",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "4FC4ED569",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "A49215589",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "49424EE2A",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "8BA8673EF",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "F4EEEC253",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "254435E23",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "883681255",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "F039163E8",
+      "raw": [
+        5,
+        5
+      ],
+      "overlap": [
+        6,
+        9,
+        12,
+        15,
+        18
+      ]
+    },
+    {
+      "uid": "33A9E4D7F",
+      "raw": [
+        5,
+        5
+      ],
+      "overlap": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "FE606AA0E",
+      "raw": [
+        5,
+        5
+      ],
+      "overlap": [
+        6,
+        9,
+        12,
+        15,
+        18
+      ]
+    },
+    {
+      "uid": "F29F8BE74",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "4395BF4B8",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "84709810D",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "B3E8BE2D8",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "F0C356A5A",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "24E820E72",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "4C6E9B4B2",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "DDB680689",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "2531B251E",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "6FDC2EA38",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "DAF171DB7",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "6D68A4968",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "4F4D46FFC",
+      "raw": [
+        1,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "591581308",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "8E01A0CA8",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "B5962729C",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "1B45CC514",
+      "raw": [
+        3,
+        2
+      ],
+      "overlap": [
+        4,
+        6
+      ]
+    },
+    {
+      "uid": "C1F386742",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "D7A7135C8",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "F255CA839",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "6A03297C9",
+      "raw": [
+        2,
+        1
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "793330B55",
+      "raw": [
+        5,
+        5
+      ],
+      "overlap": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "4902A9209",
+      "raw": [
+        1,
+        1
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "A4AFA28CF",
+      "raw": [
+        5,
+        5
+      ],
+      "overlap": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "F2CFF5EA1",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "E02F4BF6D",
+      "raw": [
+        4,
+        5
+      ],
+      "overlap": [
+        6,
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "2819A29E0",
+      "raw": [
+        1,
+        1
+      ],
+      "overlap": [
+        3
+      ]
+    },
+    {
+      "uid": "377559A26",
+      "raw": [
+        5,
+        5
+      ],
+      "overlap": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "2AACBBC50",
+      "raw": [
+        1,
+        1
+      ],
+      "overlap": [
+        9
+      ]
+    },
+    {
+      "uid": "BC44B34A6",
+      "raw": [
+        5,
+        5
+      ],
+      "overlap": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "0C16CCA5C",
+      "raw": [
+        2,
+        2
+      ],
+      "overlap": [
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "2FBCCCC4A",
+      "raw": [
+        5,
+        5
+      ],
+      "overlap": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "3FF159BE9",
+      "raw": [
+        1,
+        1
+      ],
+      "overlap": [
+        9
+      ]
+    },
+    {
+      "uid": "6942DE210",
+      "raw": [
+        3,
+        3
+      ],
+      "overlap": [
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "B5E7ACA86",
+      "raw": [
+        1,
+        1
+      ],
+      "overlap": [
+        3
+      ]
+    },
+    {
+      "uid": "3C05F1AE7",
+      "raw": [
+        3,
+        5
+      ],
+      "overlap": [
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "2A56758B7",
+      "raw": [
+        0,
+        1
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "68660661D",
+      "raw": [
+        3,
+        5
+      ],
+      "overlap": [
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "uid": "B38093A5B",
+      "raw": [
+        0,
+        0
+      ],
+      "overlap": []
+    },
+    {
+      "uid": "9CDAECB1E",
+      "raw": [
+        1,
+        3
+      ],
+      "overlap": [
+        15
+      ]
+    },
+    {
+      "uid": "DD7C96443",
+      "raw": [
+        4,
+        4
+      ],
+      "overlap": [
+        3,
+        6,
+        9,
+        12
+      ]
+    },
+    {
+      "uid": "B2D6A8BA3",
+      "raw": [
+        5,
+        5
+      ],
+      "overlap": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "B322FE5C3",
+      "raw": [
+        2,
+        3
+      ],
+      "overlap": [
+        12,
+        15
+      ]
+    },
+    {
+      "uid": "D15961505",
+      "raw": [
+        1,
+        3
+      ],
+      "overlap": [
+        6
+      ]
+    },
+    {
+      "uid": "8FC0C656F",
+      "raw": [
+        3,
+        3
+      ],
+      "overlap": [
+        9
+      ]
+    }
+  ],
+  "votes": {
+    "a": {
+      "D15961505": {
+        "q": 2,
+        "first": 6,
+        "last": 9,
+        "gloss": "When a measure was taken",
+        "issue": "Temporal clause only. The adjoining verse count and hour do not form a connected assertion in this order."
+      },
+      "DD7C96443": {
+        "q": 2,
+        "first": 1,
+        "last": 13,
+        "gloss": "When it shone, the movement of knowledge became manifest, to give light from the first sun and this",
+        "issue": "Temporal opening and a dependent clause extending into the second half. The coordination around “and this” is uncertain and the final words are cut off."
+      },
+      "DAF171DB7": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Indeed the moon of encounter split. Indeed the dictionary of identity was interrogated.",
+        "issue": "Repeated framing with separate images throughout. Several verbal forms are unusual."
+      },
+      "1B45CC514": {
+        "q": 2,
+        "first": 1,
+        "last": 13,
+        "gloss": "Aqa Mirza Yusuf and honored Man Koll Allah and His favors had written. We ask God that they deliver",
+        "issue": "Writing and delivery request carry into the second half. The wording around the second name is uncertain and the nine toman phrase is detached."
+      },
+      "046AF59D2": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Come, come",
+        "issue": "Repeated interjection throughout."
+      },
+      "FA4199B40": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Lord, Lord",
+        "issue": "Repeated invocation throughout."
+      },
+      "6FDC2EA38": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Indeed the direction of light was discovered. Indeed the crimson countenance was embroidered.",
+        "issue": "Parallel images throughout. Some verbal forms and their sense are uncertain."
+      },
+      "0C16CCA5C": {
+        "q": 2,
+        "first": 11,
+        "last": 18,
+        "gloss": "And they became fierce among our people, and violated your sanctity, and killed our loved ones, and took captive",
+        "issue": "Coordinated hostile actions in second half. The opening has misplaced prepositions and nouns. Final verb lacks its object."
+      },
+      "B2D6A8BA3": {
+        "q": 3,
+        "first": 3,
+        "last": 18,
+        "gloss": "And if the Truth should appear at all times with a manifest, clear proof, surely the polytheists gain no benefit",
+        "issue": "Conditional and result carry through the second half. Initial “will be” belongs to the preceding thought."
+      },
+      "8FC0C656F": {
+        "q": 2,
+        "first": 7,
+        "last": 18,
+        "gloss": "A thousand and two hundred verses were measured, because at a time it was not written",
+        "issue": "Measurement and causal connective extend into the second half. “At a time” and final nominal negation are rough. Opening word order is unclear."
+      },
+      "BC44B34A6": {
+        "q": 3,
+        "first": 1,
+        "last": 18,
+        "gloss": "And they killed our loved ones and took our people captive and violated your sanctity among us, and grew fierce in their wretchedness and increased in their unbelief, until they stretched out their hands against all",
+        "issue": "Coordinated actions and escalation carry through the second half. الي before the final clause is unusual and “all” may be incomplete."
+      },
+      "793330B55": {
+        "q": 3,
+        "first": 3,
+        "last": 18,
+        "gloss": "She closed the valve and put the oven tray under the pipe, then took the worn rubber ring to the shop so that he could choose",
+        "issue": "Temporal sequence and purpose carry into the second half. Opening “the fitting itself” is detached. Subject could be “I” in the unvocalized text."
+      },
+      "FE606AA0E": {
+        "q": 3,
+        "first": 1,
+        "last": 20,
+        "gloss": "You gave me life, so you inspired me to say that you are my beauty, my splendor, my majesty, my speech, and my station",
+        "issue": "Causal link and reported content carry through both halves. Final “and that you” is cut off."
+      },
+      "4902A9209": {
+        "q": 2,
+        "first": 14,
+        "last": 17,
+        "gloss": "And she put the tray of the fitting itself",
+        "issue": "Verb and direct object with an awkward noun attachment. The following “closed” stands detached and the earlier pieces fail to join."
+      },
+      "A3DCB9D1A": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "There is no god but you",
+        "issue": "Recognizable monotheistic wording repeated across both halves, with “in divinity” near the start."
+      },
+      "F2CFF5EA1": {
+        "q": 2,
+        "first": 2,
+        "last": 3,
+        "gloss": "He called her",
+        "issue": "Short standalone verb and complement. Nouns and incomplete clause pieces elsewhere do not connect."
+      },
+      "A4AFA28CF": {
+        "q": 3,
+        "first": 2,
+        "last": 18,
+        "gloss": "Before he returned, his sister was waiting for him for the celebration in the park, and he did not have the price of a taxi. He called her",
+        "issue": "Temporal relation and subsequent circumstances/actions carry into the second half. Initial “bus” is detached."
+      },
+      "B5E7ACA86": {
+        "q": 2,
+        "first": 3,
+        "last": 6,
+        "gloss": "He took the leaves out",
+        "issue": "Object and verb. The plural form before the object marker is rough. Later vessel and visibility fragments fail to connect to this action."
+      },
+      "62B7CF6D8": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "There is no god but you",
+        "issue": "Recognizable monotheistic wording repeated across both halves, with a broken start."
+      },
+      "F039163E8": {
+        "q": 3,
+        "first": 1,
+        "last": 20,
+        "gloss": "You gave me life, so you inspired me to say that you are my beauty, my majesty, my splendor, my speech, and my station",
+        "issue": "Causal link and reported content carry through both halves. Final “and that you” is cut off."
+      },
+      "C1F386742": {
+        "q": 2,
+        "first": 1,
+        "last": 6,
+        "gloss": "With divine love you traversed and reached the goal",
+        "issue": "Coordinated action and outcome. The second half starts a different, disordered clause with duplicated “from one.”"
+      },
+      "33A9E4D7F": {
+        "q": 3,
+        "first": 1,
+        "last": 21,
+        "gloss": "You are my station, my speech, my splendor, my majesty, my beauty, and you gave me life, so you inspired me to say that you",
+        "issue": "Parallel predicates lead into an actual action and consequence in the second half. Last reported clause is cut off."
+      },
+      "3C05F1AE7": {
+        "q": 3,
+        "first": 8,
+        "last": 17,
+        "gloss": "With pliers he pulled the door out and pressed the button again",
+        "issue": "Instrumental phrase and coordinated successive actions. The preceding relative clause is unclear at its left edge and “shutter” closes the sample without a verb."
+      },
+      "377559A26": {
+        "q": 3,
+        "first": 3,
+        "last": 18,
+        "gloss": "And express what is in your heart of the subtleties of love and union. I ask God, Possessor of the Names, to decree for you what",
+        "issue": "Address continues into prayer for the addressee. Opening ink phrase is detached and final “what” is cut off."
+      },
+      "F0C356A5A": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "You are God. There is no god except",
+        "issue": "Recognizable devotional formula cut off."
+      },
+      "B322FE5C3": {
+        "q": 2,
+        "first": 10,
+        "last": 17,
+        "gloss": "The Truth will be at all times with a manifest proof",
+        "issue": "Verb and complements in the second half. The opening benefit and appearance wording does not join it. Final “and if” is cut off."
+      },
+      "2A56758B7": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Struck it. Was sunk. With pliers",
+        "issue": "Separated verb and object fragments. No connected action extends beyond the local pieces."
+      },
+      "8E01A0CA8": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "The Most Holy Book, revealed in. For them what befits the days and His grace. The crown from Him and support from Him",
+        "issue": "Recognizable title and blessing phrases, but “in” remains stranded and the later images are juxtaposed."
+      },
+      "68660661D": {
+        "q": 2,
+        "first": 2,
+        "last": 10,
+        "gloss": "His hand had struck the railing. He told the lifeguard",
+        "issue": "Injury and notification form a sequence. A new linked action begins in the second half with the little light but its verb is outside the passage."
+      },
+      "6D68A4968": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Indeed the direction of light was discovered. Indeed the crimson countenance was embroidered.",
+        "issue": "Parallel images throughout. Some verbal forms and their sense are uncertain."
+      },
+      "883681255": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Rajab-Ali Makhmalbaf and Mr. Hossein Zahir and Mr. Mohammad-Taqi Sabbagh and Mr.",
+        "issue": "List of names, cut off."
+      },
+      "2FBCCCC4A": {
+        "q": 3,
+        "first": 1,
+        "last": 18,
+        "gloss": "When I raised my brother’s renown among the people and his affairs became known, he secretly set about harming me, so that he did not sit with him",
+        "issue": "Temporal and consequential links carry through the second half. The last pronoun reference is unclear and the spelling of “raised” is unusual."
+      },
+      "610BD76A4": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Glory. Seek hey-hey from God, seek hey from",
+        "issue": "Chant-like words and incomplete invocation. The hey syllables are uncertain."
+      },
+      "E02F4BF6D": {
+        "q": 3,
+        "first": 5,
+        "last": 18,
+        "gloss": "He fastened the thread with a clothespin so that it would not tighten on the foot, then cut it with small scissors and undid",
+        "issue": "Purpose and subsequent action carry through the second half. Earlier hanging phrase lacks a clear anchor and final verb lacks an object."
+      },
+      "679ABD1AE": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "From God seek hey-hey",
+        "issue": "Repeating chant with uncertain hey-hey syllables."
+      },
+      "591581308": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "For him, bounty from Him, and support from Him, a crown. The Most Holy Book, revealed in",
+        "issue": "Blessing phrases and recognizable title survive. No continuing syntax."
+      },
+      "193740C29": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "There is no god but you",
+        "issue": "Recognizable monotheistic wording repeated across both halves."
+      },
+      "B38093A5B": {
+        "q": 2,
+        "first": 13,
+        "last": 15,
+        "gloss": "Had struck the railing",
+        "issue": "Colloquial verb and complement with the expected preposition absent. The other pieces do not join this clause."
+      },
+      "6942DE210": {
+        "q": 3,
+        "first": 7,
+        "last": 18,
+        "gloss": "He poured the doogh into the pitcher, and took out the drawer and washed it. Then the leaves",
+        "issue": "Successive actions in the second half. Opening visibility clause has no local antecedent and the final new action is cut off."
+      },
+      "B5962729C": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "For him, bounty from Him, a crown from Him, and support. The Most Holy Book, revealed in",
+        "issue": "Blessing phrases and recognizable title survive. No continuing syntax."
+      },
+      "3FF159BE9": {
+        "q": 2,
+        "first": 7,
+        "last": 11,
+        "gloss": "He rose in secret and his affairs became known",
+        "issue": "Two grammatical clauses with a conjunction. Available causal and temporal linkers lack their dependents in this order."
+      },
+      "8BA8673EF": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "At all times, Mr. Mohammad-Ali Makhmalbaf, son of Mr. Shokrollah, son-in-law of Mr. Mohammad-Ali, brother of Mr. Ali-Akbar Arsiduz, and Mr. Mahdi",
+        "issue": "List of names and kinship terms. Some attachments and a surname reading are uncertain."
+      },
+      "D7A7135C8": {
+        "q": 2,
+        "first": 14,
+        "last": 19,
+        "gloss": "With divine love you traversed and reached the goal",
+        "issue": "Two coordinated verbs in the second half. The preceding disordered action has no grammatical link to them."
+      },
+      "4F4D46FFC": {
+        "q": 2,
+        "first": 1,
+        "last": 8,
+        "gloss": "The eyes of the confident have shed tears, except whom he wills",
+        "issue": "Assertion with an exception, with unusual verb agreement. “The beginning of the Book appeared” and “those are the people of light” occur later without a clear developing link."
+      },
+      "2AACBBC50": {
+        "q": 2,
+        "first": 8,
+        "last": 12,
+        "gloss": "I ask God for some subtleties of love",
+        "issue": "Fully readable request with a possible object complement. The words before and after fail to continue it."
+      },
+      "F29F8BE74": {
+        "q": 2,
+        "first": 2,
+        "last": 5,
+        "gloss": "All creation calls me a liar on the grounds that you",
+        "issue": "Verb and subject followed by a clipped complement. Initial “you” is detached."
+      },
+      "F255CA839": {
+        "q": 2,
+        "first": 1,
+        "last": 6,
+        "gloss": "With divine love you traversed and reached the goal",
+        "issue": "Coordinated action and outcome. Later clause has displaced nouns and duplicated “from one,” with no link to the first."
+      },
+      "AFBEB9893": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "There is no god but you",
+        "issue": "Recognizable monotheistic wording repeated across both halves, with a doubled “god” in one repetition."
+      },
+      "4395BF4B8": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Blessed am I, then blessed am I",
+        "issue": "Repeating formula throughout."
+      },
+      "F4EEEC253": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Mahdi, Mr. Ali-Akbar Arsiduz, and honored Mr. Mohammad-Ali, brother, Mr. Shokrollah, son-in-law, Mr. Mohammad-Ali Makhmalbaf, son, at all times",
+        "issue": "Names and kinship terms in uncertain attachment order. No assertion."
+      },
+      "6A03297C9": {
+        "q": 2,
+        "first": 1,
+        "last": 13,
+        "gloss": "It was adorned with the mention of the Beloved of the worlds, and afterward in various places may He strengthen all",
+        "issue": "First assertion and temporal continuation. Change of subject is implicit. A reference to mentioning someone and a clipped thanksgiving clause follow with uncertain attachment in the second half."
+      },
+      "2819A29E0": {
+        "q": 2,
+        "first": 3,
+        "last": 6,
+        "gloss": "And he freed the foot, then cut it",
+        "issue": "Grammatical verb and object followed by a sequence marker, though the pronoun is unclear. The second half has separate fastening and hanging words with broken attachment."
+      },
+      "9CDAECB1E": {
+        "q": 2,
+        "first": 13,
+        "last": 17,
+        "gloss": "Knowledge became manifest when it shone",
+        "issue": "Subject and temporal clause in the second half. “Knowledge” may also be read as belonging with the preceding “sun,” and the final “movement” is detached."
+      },
+      "254435E23": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "At all times, Mr. Mohammad-Ali Makhmalbaf, son of Mr. Mohammad-Ali, brother of Mr. Shokrollah, son-in-law of Mr. Ali-Akbar Arsiduz, and Mr. Mahdi",
+        "issue": "List of names and kinship terms. Some attachments and a surname reading are uncertain."
+      },
+      "25A0086D2": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "There is no god but you",
+        "issue": "Recognizable monotheistic wording repeated across both halves, with “in divinity” near the end."
+      }
+    },
+    "b": {
+      "33A9E4D7F": {
+        "q": 3,
+        "first": 1,
+        "last": 20,
+        "gloss": "You are my station, my speech, my splendor, my majesty, and my beauty, and you gave me life, and therefore inspired me to say.",
+        "issue": "Repeated predicates turn into an explicit causal relation in the second half. Final “that you” opens an incomplete complement."
+      },
+      "2FBCCCC4A": {
+        "q": 3,
+        "first": 1,
+        "last": 18,
+        "gloss": "When you raised the mention of my brother among the people and his affair became known, he rose in secret to harm me, such that he did not sit with him.",
+        "issue": "Temporal setup leads into deliberate harm and a consequence, with the final pronouns weakly anchored. The form ارفعت is unusual."
+      },
+      "3FF159BE9": {
+        "q": 2,
+        "first": 7,
+        "last": 11,
+        "gloss": "He rose in secret and his affair became known.",
+        "issue": "Coordinated verbs and their subjects form a local relationship. The preceding negative and consequence marker do not yield a clear relation to it, and the closing “when you raised the mention” trails off."
+      },
+      "C1F386742": {
+        "q": 2,
+        "first": 1,
+        "last": 6,
+        "gloss": "With divine love you traversed, and you reached the goal.",
+        "issue": "Shared subject and the journey to a goal connect the verbs. The second half changes person and has doubled “from one.”"
+      },
+      "6942DE210": {
+        "q": 3,
+        "first": 7,
+        "last": 16,
+        "gloss": "They poured the doogh into the pitcher, brought the drawer out, and washed it.",
+        "issue": "Actions continue across the midpoint. Opening “which could not be seen from outside” lacks its referent and the final “then the leaves of” is incomplete."
+      },
+      "AFBEB9893": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Except you, O there is no god except you.",
+        "issue": "Repeated familiar devotional wording with one doubled اله. The second half repeats the same formula."
+      },
+      "B5962729C": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "For him, bounty from him, a crown from him, and aid, for them what is worthy of the days, and favor, the Most Holy Book, revealed in.",
+        "issue": "Nominal phrases and a suspended “revealed in.” No clear relationship extends from the list into the second half."
+      },
+      "62B7CF6D8": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "No, except you, O there is no god except you.",
+        "issue": "Familiar devotional wording repeats in the second half."
+      },
+      "F0C356A5A": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "You are God, there is no god except.",
+        "issue": "Formula with the second half cut before the exception."
+      },
+      "A4AFA28CF": {
+        "q": 3,
+        "first": 2,
+        "last": 18,
+        "gloss": "Before he returned, his sister was waiting for him to celebrate in the garden, and he had no taxi fare. He called her.",
+        "issue": "The waiting, lack of fare, and call extend the situation into the second half. The opening “bus” is unattached, and the call has no explicit connective."
+      },
+      "FA4199B40": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Lord, Lord, Lord.",
+        "issue": "A single word repeats through both halves."
+      },
+      "2819A29E0": {
+        "q": 2,
+        "first": 3,
+        "last": 6,
+        "gloss": "He loosened the foot, then cut it.",
+        "issue": "“Then” orders the verbs, though the object of cutting is unclear. The second half has a separate “he fastened the thread,” with tools and purpose markers out of place."
+      },
+      "B38093A5B": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "By the platform, his small one, gave, lamp, to the lifeguard, news, railing, had hit, water, his hand.",
+        "issue": "Case and preposition fragments are distributed across both halves without a reliable subject-object relation."
+      },
+      "8FC0C656F": {
+        "q": 2,
+        "first": 1,
+        "last": 12,
+        "gloss": "In this case all, in an hour, revealed, one thousand and two hundred verses, was measured.",
+        "issue": "“Was measured” anchors the quantity, with “revealed” and “all” awkwardly placed. A causal opening about its writing trails off in the second half."
+      },
+      "6FDC2EA38": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Behold, the direction of light has been explored, the red one's countenance embellished, and the moon of meeting split.",
+        "issue": "Parallel announcement formula continues through both halves. Several verbal forms or their voices are uncertain."
+      },
+      "610BD76A4": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Seek splendor, hey hey, seek from God, hey.",
+        "issue": "Chant-like wording, with the function of the opening بها and the interjections uncertain. The second half continues the formula."
+      },
+      "FE606AA0E": {
+        "q": 3,
+        "first": 1,
+        "last": 20,
+        "gloss": "You gave me life and therefore inspired me to say that you are my beauty, splendor, majesty, speech, and station.",
+        "issue": "Explicit causality embeds the assertions, which continue through the second half. Terminal “and that you” is incomplete."
+      },
+      "2A56758B7": {
+        "q": 2,
+        "first": 1,
+        "last": 4,
+        "gloss": "They pressed [it], pulled the shutter.",
+        "issue": "The object marker opens on a missing object and the shutter with “pulled” gives a second action. The next objects and verb forms do not continue the sequence in order."
+      },
+      "4902A9209": {
+        "q": 2,
+        "first": 7,
+        "last": 12,
+        "gloss": "Then she took the oven ring under the pipe.",
+        "issue": "The temporal marker and verb with a plausible noun phrase and location yield a local action, though attachment of “oven” is uncertain. The surrounding words do not sustain it."
+      },
+      "F29F8BE74": {
+        "q": 2,
+        "first": 2,
+        "last": 5,
+        "gloss": "All creation calls me a liar, in that you.",
+        "issue": "Verb, object, and subject are discernible through the midpoint. Opening “you” is unattached and the final complement is incomplete."
+      },
+      "591581308": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "For him, bounty from him, and aid from him, a crown, for them what is worthy of the days, and favor, the Most Holy Book, revealed in.",
+        "issue": "Nominal phrases and a suspended “revealed in.” No clear relationship extends from the list into the second half."
+      },
+      "A3DCB9D1A": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Except you, in divinity, there is no god except you.",
+        "issue": "Familiar devotional wording repeats in the second half."
+      },
+      "046AF59D2": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Lo, lo, lo.",
+        "issue": "The same interjection repeats through both halves."
+      },
+      "3C05F1AE7": {
+        "q": 3,
+        "first": 2,
+        "last": 17,
+        "gloss": "Which had gotten stuck in the groove, they pulled the door out with pliers and pressed the button again.",
+        "issue": "The relative fragment describes a state followed by connected actions in the second half. Initial “did” and final “shutter” are clipped from other clauses."
+      },
+      "1B45CC514": {
+        "q": 2,
+        "first": 1,
+        "last": 10,
+        "gloss": "Mr. Mirza Yusuf and the honorable, from all, God and His favors, had written.",
+        "issue": "The names at the opening and plural “had written” supply a relation, with the attribution or parenthetical blessing in between unclear. In the second half, “we ask God” and “may they convey” change construction, and the money phrase is incomplete."
+      },
+      "25A0086D2": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Except you, O there is no god except you, in divinity, there is no god.",
+        "issue": "Familiar devotional wording repeats through both halves."
+      },
+      "F039163E8": {
+        "q": 3,
+        "first": 1,
+        "last": 20,
+        "gloss": "You gave me life and therefore inspired me to say that you are my beauty, majesty, splendor, speech, and station.",
+        "issue": "Explicit causality embeds the assertions, which continue through the second half. Terminal “and that you” is incomplete."
+      },
+      "8E01A0CA8": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "The Most Holy Book, revealed in, for them what is worthy of the days and favor, him, a crown from him and aid from him and bounty.",
+        "issue": "The locative after “revealed” is interrupted, and the second half consists of nominal pieces."
+      },
+      "193740C29": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Except you, O there is no god except you.",
+        "issue": "Familiar devotional wording repeats through both halves."
+      },
+      "4395BF4B8": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Blessed am I, then blessed am I.",
+        "issue": "The same formula continues through both halves."
+      },
+      "D15961505": {
+        "q": 2,
+        "first": 4,
+        "last": 15,
+        "gloss": "Because when it was measured, one thousand and two hundred verses in an hour, revealed.",
+        "issue": "“When it was measured” leads into a count across the midpoint. “Revealed” lacks a finite ending, and the surrounding material hangs loose."
+      },
+      "377559A26": {
+        "q": 3,
+        "first": 3,
+        "last": 18,
+        "gloss": "And express what is in your heart of the subtleties of love and union. I ask God, master of the names, to ordain for you what.",
+        "issue": "A request concerning the addressee leads into prayer for them. “With the trace of ink” at the left has unclear attachment and the final “what” is incomplete."
+      },
+      "B5E7ACA86": {
+        "q": 2,
+        "first": 1,
+        "last": 6,
+        "gloss": "And they washed, then took the leaves of [something] out.",
+        "issue": "“Then” orders the actions despite the incomplete form “leaves of.” The second half has no clear continuity with this sequence."
+      },
+      "DD7C96443": {
+        "q": 2,
+        "first": 1,
+        "last": 13,
+        "gloss": "When it shone, the movement of knowledge appeared, which from the first sun and this light shows.",
+        "issue": "Temporal connection is clear through “appeared,” then the relative material is strained and the second half only partly carries the light imagery. “And when” starts an unfinished clause."
+      },
+      "B2D6A8BA3": {
+        "q": 3,
+        "first": 3,
+        "last": 18,
+        "gloss": "And if at all times the Truth should appear with a shining, clear proof, surely there is no benefit for the polytheists.",
+        "issue": "An explicit condition leads to its conclusion in the second half. Opening “will be” lacks its subject."
+      },
+      "2AACBBC50": {
+        "q": 2,
+        "first": 8,
+        "last": 12,
+        "gloss": "I ask God for some subtleties of love.",
+        "issue": "Direct object and a possible requested portion form a relationship across the midpoint. Neighboring complement material and final “and express” do not connect securely."
+      },
+      "793330B55": {
+        "q": 3,
+        "first": 3,
+        "last": 18,
+        "gloss": "She closed the valve, put the oven tray under the pipe, then took the worn rubber ring to the shop so he would choose.",
+        "issue": "Shared agent continues across the midpoint into a destination and purpose. Opening “the fitting itself” has unclear attachment, and the choice is clipped."
+      },
+      "4F4D46FFC": {
+        "q": 2,
+        "first": 18,
+        "last": 20,
+        "gloss": "Those are the companions of light.",
+        "issue": "Clear nominal assertion late in the second half, without a discernible referent connecting it to the earlier tears and book phrases. “And in” trails off."
+      },
+      "679ABD1AE": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Seek from God, hey hey.",
+        "issue": "Repeated exhortation and interjection across both halves."
+      },
+      "9CDAECB1E": {
+        "q": 2,
+        "first": 8,
+        "last": 17,
+        "gloss": "And this light which appeared from the sun of knowledge when it shone.",
+        "issue": "Relative clause connects the light to its source in the second half. The preceding door of knowledge and final “movement” do not attach clearly."
+      },
+      "8BA8673EF": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "At all times, Mr. Mohammad Ali Makhmalbaf, son of Mr. Shokrallah, son-in-law of Mr. Mohammad Ali, brother of Mr. Ali Akbar Arsiduz, and Mr. Mahdi.",
+        "issue": "Names with appositional kinship markers and an unattached time phrase. The list continues in the second half."
+      },
+      "F4EEEC253": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Mahdi, Mr. Ali Akbar Arsiduz, and Mr. Mr. Mohammad Ali, brother of Mr. Shokrallah, son-in-law of Mr. Mohammad Ali Makhmalbaf, son, at all times.",
+        "issue": "Names and kinship markers continue through the second half without a predicate. Title doubles and “son” lacks its complement."
+      },
+      "B322FE5C3": {
+        "q": 2,
+        "first": 7,
+        "last": 17,
+        "gloss": "Manifest, may the Truth appear with shining proof, at all times will be.",
+        "issue": "“Appear” has a plausible postposed subject and instrumental complement. Initial “no benefit” is separated from its beneficiary and the ending opens a new condition."
+      },
+      "F255CA839": {
+        "q": 2,
+        "first": 1,
+        "last": 6,
+        "gloss": "With divine love you traversed, and you reached the goal.",
+        "issue": "The verbs share a subject and describe a journey and arrival. Second-half servant and loss wording does not clearly attach to them."
+      },
+      "0C16CCA5C": {
+        "q": 2,
+        "first": 10,
+        "last": 18,
+        "gloss": "Against us, and they intensified among our people, violated your sanctity, killed our loved ones, and took captive.",
+        "issue": "Coordinated acts share the same subject in the second half. The opening preposition of the selected span has uncertain attachment and the final verb lacks its object."
+      },
+      "883681255": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Rajab Ali Makhmalbaf, and Mr. Hossein Zahir, and Mr. Mohammad Taqi Sabbagh, and Mr.",
+        "issue": "The list of names continues through the second half."
+      },
+      "E02F4BF6D": {
+        "q": 3,
+        "first": 1,
+        "last": 18,
+        "gloss": "And hanging by a nail in the frame, he secured the thread with a clothespin so it would not tighten against the foot, then cut it with small scissors and loosened.",
+        "issue": "Purpose and next action continue across the midpoint. The opening participle lacks a secure referent and the last verb is clipped."
+      },
+      "6D68A4968": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Behold, the direction of light has been explored, the red one's countenance embellished, and the moon of meeting split.",
+        "issue": "Parallel announcement formula continues through both halves. Several verbal forms or their voices are uncertain."
+      },
+      "68660661D": {
+        "q": 3,
+        "first": 2,
+        "last": 18,
+        "gloss": "His hand had struck the railing. They informed the lifeguard, and he, his little lamp, from beside the platform, to.",
+        "issue": "Contact and notification supply a continuing situation. The second-half pronoun opens a related action whose verb is beyond the boundary. Initial “water” is unattached."
+      },
+      "F2CFF5EA1": {
+        "q": 2,
+        "first": 2,
+        "last": 3,
+        "gloss": "He called her.",
+        "issue": "Clear transitive action with attached object pronoun. Adjacent fare material and the second-half sister and waiting fragments do not connect in order."
+      },
+      "254435E23": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "At all times, Mr. Mohammad Ali Makhmalbaf, son of Mr. Mohammad Ali, brother of Mr. Shokrallah, son-in-law of Mr. Ali Akbar Arsiduz, and Mr. Mahdi.",
+        "issue": "Names with appositional kinship markers and an unattached time phrase. The list continues in the second half."
+      },
+      "D7A7135C8": {
+        "q": 2,
+        "first": 14,
+        "last": 19,
+        "gloss": "With divine love you traversed, and you reached the goal.",
+        "issue": "The verbs share a subject and describe a journey and arrival. The fragment is confined to the second half, with earlier loss and servant material out of order."
+      },
+      "BC44B34A6": {
+        "q": 3,
+        "first": 1,
+        "last": 18,
+        "gloss": "And they killed our loved ones, took our people captive, violated your sanctity among us, intensified in their wretchedness, and increased in their unbelief until they stretched their hands against all.",
+        "issue": "Same agents and targets continue through escalating acts and a concluding limit. “Until” uses الي unusually, and “all” may be left awaiting a complement."
+      },
+      "6A03297C9": {
+        "q": 2,
+        "first": 21,
+        "last": 27,
+        "gloss": "Thank the earth, that you.",
+        "issue": "Imperative with object and incomplete reason in the second half. “The Truth, glorious is His majesty” immediately precedes it without a clear connection. Earlier mention and support clauses give separate assertions."
+      },
+      "DAF171DB7": {
+        "q": 1,
+        "first": 0,
+        "last": 0,
+        "gloss": "Behold, the moon of meeting has split, the lexicon of identity been made to speak, and the direction of light been explored.",
+        "issue": "Parallel announcement formula continues through both halves. Several verbal forms or their voices are uncertain."
+      }
+    }
+  },
+  "note": "Overlapping spans only. A shared interpretation also needs agreement on semantic relations. Repeated pieces count in every comparison in which they occur."
+}
