@@ -1,0 +1,2634 @@
+{
+  "draws_per_family": 99999,
+  "seed": 1274187,
+  "groups": {
+    "original": 1,
+    "n19": 6,
+    "all": 114
+  },
+  "standard": {
+    "original_opening": 1,
+    "original_any_cut_plus2": 1,
+    "original_any_cut_factor": 1,
+    "n19_opening": 1,
+    "n19_any_cut_plus2": 1,
+    "n19_any_cut_factor": 1,
+    "all_opening": 1,
+    "all_any_cut_plus2": 1,
+    "all_any_cut_factor": 1,
+    "with_both_sums_opening": 1,
+    "with_both_sums_any_cut_factor": 1
+  },
+  "runs": {
+    "all": {
+      "original_opening": 8,
+      "original_any_cut_plus2": 15,
+      "original_any_cut_factor": 121,
+      "n19_opening": 48,
+      "n19_any_cut_plus2": 149,
+      "n19_any_cut_factor": 1051,
+      "all_opening": 1017,
+      "all_any_cut_plus2": 3502,
+      "all_any_cut_factor": 18825,
+      "with_both_sums_opening": 0,
+      "with_both_sums_any_cut_factor": 2
+    },
+    "within_magnitude": {
+      "original_opening": 106,
+      "original_any_cut_plus2": 282,
+      "original_any_cut_factor": 740,
+      "n19_opening": 258,
+      "n19_any_cut_plus2": 604,
+      "n19_any_cut_factor": 3445,
+      "all_opening": 3356,
+      "all_any_cut_plus2": 10394,
+      "all_any_cut_factor": 43562,
+      "with_both_sums_opening": 1,
+      "with_both_sums_any_cut_factor": 16
+    },
+    "common_held": {
+      "original_opening": 24,
+      "original_any_cut_plus2": 43,
+      "original_any_cut_factor": 174,
+      "n19_opening": 128,
+      "n19_any_cut_plus2": 368,
+      "n19_any_cut_factor": 1982,
+      "all_opening": 1736,
+      "all_any_cut_plus2": 5954,
+      "all_any_cut_factor": 30556,
+      "with_both_sums_opening": 0,
+      "with_both_sums_any_cut_factor": 11
+    }
+  },
+  "records": [
+    {
+      "where": [
+        "BH08675",
+        5,
+        20
+      ],
+      "occurrences": 1,
+      "lengths": [
+        16,
+        19
+      ],
+      "left": 1297,
+      "right": 588,
+      "difference": -709,
+      "opening": [
+        911,
+        1103
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BH00330",
+        19,
+        9
+      ],
+      "occurrences": 1,
+      "lengths": [
+        18,
+        21
+      ],
+      "left": 582,
+      "right": 891,
+      "difference": 309,
+      "opening": [
+        83,
+        148,
+        350
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00495",
+        4,
+        15
+      ],
+      "occurrences": 1,
+      "lengths": [
+        17,
+        16
+      ],
+      "left": 1736,
+      "right": 722,
+      "difference": -1014,
+      "opening": [
+        791,
+        889,
+        1429
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00002",
+        298,
+        76
+      ],
+      "occurrences": 1,
+      "lengths": [
+        16,
+        16
+      ],
+      "left": 1476,
+      "right": 531,
+      "difference": -945,
+      "opening": [
+        791,
+        1321,
+        1411
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00029",
+        33,
+        38
+      ],
+      "occurrences": 1,
+      "lengths": [
+        20,
+        16
+      ],
+      "left": 1637,
+      "right": 1066,
+      "difference": -571,
+      "opening": [
+        791,
+        1157,
+        1571
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00184",
+        22,
+        81
+      ],
+      "occurrences": 1,
+      "lengths": [
+        19,
+        18
+      ],
+      "left": 1517,
+      "right": 1795,
+      "difference": 278,
+      "opening": [
+        329,
+        439,
+        1040
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00399",
+        8,
+        15
+      ],
+      "occurrences": 1,
+      "lengths": [
+        20,
+        20
+      ],
+      "left": 662,
+      "right": 1071,
+      "difference": 409,
+      "opening": [
+        454,
+        564
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00399",
+        3,
+        5
+      ],
+      "occurrences": 1,
+      "lengths": [
+        22,
+        16
+      ],
+      "left": 3044,
+      "right": 1698,
+      "difference": -1346,
+      "opening": [
+        66,
+        807,
+        1597,
+        2137,
+        2504
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00009",
+        612,
+        87
+      ],
+      "occurrences": 1,
+      "lengths": [
+        18,
+        16
+      ],
+      "left": 917,
+      "right": 303,
+      "difference": -614,
+      "opening": [
+        66,
+        807,
+        838,
+        874,
+        906
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00002",
+        294,
+        80
+      ],
+      "occurrences": 1,
+      "lengths": [
+        18,
+        21
+      ],
+      "left": 917,
+      "right": 929,
+      "difference": 12,
+      "opening": [
+        66,
+        807,
+        838,
+        874,
+        906
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00241",
+        12,
+        87
+      ],
+      "occurrences": 2,
+      "lengths": [
+        19,
+        19
+      ],
+      "left": 1216,
+      "right": 588,
+      "difference": -628,
+      "opening": [
+        66,
+        268,
+        869,
+        980
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00019",
+        158,
+        15
+      ],
+      "occurrences": 38,
+      "lengths": [
+        19,
+        16
+      ],
+      "left": 1216,
+      "right": 668,
+      "difference": -548,
+      "opening": [
+        66,
+        268,
+        869,
+        980
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "AB00005",
+        35,
+        32
+      ],
+      "occurrences": 1,
+      "lengths": [
+        17,
+        16
+      ],
+      "left": 1478,
+      "right": 721,
+      "difference": -757,
+      "opening": [
+        66,
+        1126,
+        1246
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00009",
+        167,
+        67
+      ],
+      "occurrences": 1,
+      "lengths": [
+        20,
+        17
+      ],
+      "left": 1316,
+      "right": 1704,
+      "difference": 388,
+      "opening": [
+        66,
+        213,
+        258
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00002",
+        307,
+        22
+      ],
+      "occurrences": 1,
+      "lengths": [
+        20,
+        20
+      ],
+      "left": 928,
+      "right": 2017,
+      "difference": 1089,
+      "opening": [
+        66,
+        137,
+        247,
+        297,
+        608
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00019",
+        5,
+        44
+      ],
+      "occurrences": 1,
+      "lengths": [
+        17,
+        16
+      ],
+      "left": 191,
+      "right": 1110,
+      "difference": 919,
+      "opening": [
+        66,
+        77,
+        124
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00008",
+        684,
+        66
+      ],
+      "occurrences": 1,
+      "lengths": [
+        19,
+        16
+      ],
+      "left": 1103,
+      "right": 345,
+      "difference": -758,
+      "opening": [
+        93,
+        890,
+        988
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BH01130",
+        5,
+        36
+      ],
+      "occurrences": 1,
+      "lengths": [
+        17,
+        16
+      ],
+      "left": 295,
+      "right": 825,
+      "difference": 530,
+      "opening": [
+        78,
+        220
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "AB05680",
+        3,
+        1
+      ],
+      "occurrences": 1,
+      "lengths": [
+        19,
+        20
+      ],
+      "left": 1872,
+      "right": 1979,
+      "difference": 107,
+      "opening": [
+        51,
+        757,
+        798,
+        1739
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00009",
+        544,
+        39
+      ],
+      "occurrences": 1,
+      "lengths": [
+        20,
+        16
+      ],
+      "left": 2025,
+      "right": 1250,
+      "difference": -775,
+      "opening": [
+        51,
+        537,
+        578
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00007",
+        628,
+        63
+      ],
+      "occurrences": 1,
+      "lengths": [
+        18,
+        17
+      ],
+      "left": 269,
+      "right": 484,
+      "difference": 215,
+      "opening": [
+        52,
+        118,
+        149,
+        185,
+        217
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00003",
+        4820,
+        66
+      ],
+      "occurrences": 1,
+      "lengths": [
+        19,
+        17
+      ],
+      "left": 706,
+      "right": 1502,
+      "difference": 796,
+      "opening": [
+        52,
+        191,
+        252
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00007",
+        628,
+        50
+      ],
+      "occurrences": 1,
+      "lengths": [
+        22,
+        17
+      ],
+      "left": 380,
+      "right": 1536,
+      "difference": 1156,
+      "opening": [
+        111,
+        163,
+        229,
+        260,
+        296,
+        328
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00004",
+        720,
+        50
+      ],
+      "occurrences": 1,
+      "lengths": [
+        16,
+        20
+      ],
+      "left": 593,
+      "right": 737,
+      "difference": 144,
+      "opening": [
+        56,
+        127,
+        278
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00152",
+        18,
+        54
+      ],
+      "occurrences": 1,
+      "lengths": [
+        20,
+        19
+      ],
+      "left": 1981,
+      "right": 588,
+      "difference": -1393,
+      "opening": [
+        36,
+        583,
+        625
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00003",
+        2864,
+        71
+      ],
+      "occurrences": 1,
+      "lengths": [
+        21,
+        16
+      ],
+      "left": 1354,
+      "right": 235,
+      "difference": -1119,
+      "opening": [
+        248,
+        280,
+        315,
+        1076
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00018",
+        55,
+        48
+      ],
+      "occurrences": 1,
+      "lengths": [
+        21,
+        17
+      ],
+      "left": 1077,
+      "right": 1938,
+      "difference": 861,
+      "opening": [
+        670,
+        760,
+        857
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00441",
+        3,
+        1
+      ],
+      "occurrences": 1,
+      "lengths": [
+        19,
+        16
+      ],
+      "left": 786,
+      "right": 546,
+      "difference": -240,
+      "opening": [
+        102,
+        168,
+        497
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00032",
+        76,
+        8
+      ],
+      "occurrences": 2,
+      "lengths": [
+        19,
+        19
+      ],
+      "left": 450,
+      "right": 824,
+      "difference": 374,
+      "opening": [
+        121,
+        187,
+        353
+      ],
+      "exact": true,
+      "other": [
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "where": [
+        "AB11971",
+        2,
+        25
+      ],
+      "occurrences": 1,
+      "lengths": [
+        16,
+        19
+      ],
+      "left": 1799,
+      "right": 1842,
+      "difference": 43,
+      "opening": [
+        860,
+        956
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BH00178",
+        50,
+        82
+      ],
+      "occurrences": 2,
+      "lengths": [
+        17,
+        20
+      ],
+      "left": 2654,
+      "right": 551,
+      "difference": -2103,
+      "opening": [
+        945,
+        1035,
+        2486
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "AB01066",
+        5,
+        29
+      ],
+      "occurrences": 1,
+      "lengths": [
+        16,
+        17
+      ],
+      "left": 2128,
+      "right": 2654,
+      "difference": 526,
+      "opening": [
+        750,
+        1867,
+        1957
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BH01878",
+        6,
+        21
+      ],
+      "occurrences": 1,
+      "lengths": [
+        20,
+        17
+      ],
+      "left": 1562,
+      "right": 2021,
+      "difference": 459,
+      "opening": [
+        296,
+        362,
+        1409
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00009",
+        322,
+        78
+      ],
+      "occurrences": 1,
+      "lengths": [
+        18,
+        21
+      ],
+      "left": 884,
+      "right": 1833,
+      "difference": 949,
+      "opening": [
+        121,
+        187,
+        298
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00421",
+        5,
+        9
+      ],
+      "occurrences": 1,
+      "lengths": [
+        17,
+        19
+      ],
+      "left": 534,
+      "right": 588,
+      "difference": 54,
+      "opening": [
+        121,
+        187,
+        298
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BH11396",
+        11,
+        171
+      ],
+      "occurrences": 1,
+      "lengths": [
+        21,
+        19
+      ],
+      "left": 1336,
+      "right": 1312,
+      "difference": -24,
+      "opening": [
+        302,
+        518,
+        614,
+        916
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00004",
+        374,
+        21
+      ],
+      "occurrences": 1,
+      "lengths": [
+        20,
+        18
+      ],
+      "left": 541,
+      "right": 1373,
+      "difference": 832,
+      "opening": [
+        309,
+        375,
+        431,
+        462,
+        498,
+        530
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00080",
+        3,
+        1
+      ],
+      "occurrences": 1,
+      "lengths": [
+        20,
+        21
+      ],
+      "left": 541,
+      "right": 443,
+      "difference": -98,
+      "opening": [
+        309,
+        375,
+        431,
+        462,
+        498,
+        530
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BH03105",
+        11,
+        56
+      ],
+      "occurrences": 1,
+      "lengths": [
+        20,
+        17
+      ],
+      "left": 541,
+      "right": 2501,
+      "difference": 1960,
+      "opening": [
+        309,
+        375,
+        431,
+        462,
+        498,
+        530
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "AB03675",
+        3,
+        27
+      ],
+      "occurrences": 1,
+      "lengths": [
+        17,
+        18
+      ],
+      "left": 1147,
+      "right": 405,
+      "difference": -742,
+      "opening": [
+        950,
+        1023
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00354",
+        8,
+        9
+      ],
+      "occurrences": 1,
+      "lengths": [
+        17,
+        18
+      ],
+      "left": 1536,
+      "right": 540,
+      "difference": -996,
+      "opening": [
+        141,
+        1184
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BH02909",
+        6,
+        48
+      ],
+      "occurrences": 3,
+      "lengths": [
+        16,
+        18
+      ],
+      "left": 994,
+      "right": 582,
+      "difference": -412,
+      "opening": [
+        77,
+        143
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BH00776",
+        9,
+        76
+      ],
+      "occurrences": 28,
+      "lengths": [
+        16,
+        19
+      ],
+      "left": 994,
+      "right": 588,
+      "difference": -406,
+      "opening": [
+        77,
+        143
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00009",
+        22,
+        5
+      ],
+      "occurrences": 1,
+      "lengths": [
+        16,
+        16
+      ],
+      "left": 684,
+      "right": 236,
+      "difference": -448,
+      "opening": [
+        110,
+        200,
+        512,
+        602
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00002",
+        1127,
+        24
+      ],
+      "occurrences": 1,
+      "lengths": [
+        16,
+        17
+      ],
+      "left": 2127,
+      "right": 1451,
+      "difference": -676,
+      "opening": [
+        1530,
+        1620,
+        1931,
+        2062
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00580",
+        5,
+        10
+      ],
+      "occurrences": 1,
+      "lengths": [
+        21,
+        19
+      ],
+      "left": 655,
+      "right": 588,
+      "difference": -67,
+      "opening": [
+        131,
+        197,
+        268,
+        352
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00009",
+        104,
+        14
+      ],
+      "occurrences": 1,
+      "lengths": [
+        16,
+        19
+      ],
+      "left": 1250,
+      "right": 1420,
+      "difference": 170,
+      "opening": [
+        147,
+        192
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00009",
+        578,
+        28
+      ],
+      "occurrences": 1,
+      "lengths": [
+        16,
+        22
+      ],
+      "left": 1250,
+      "right": 2064,
+      "difference": 814,
+      "opening": [
+        147,
+        192
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00494",
+        2,
+        30
+      ],
+      "occurrences": 1,
+      "lengths": [
+        16,
+        20
+      ],
+      "left": 377,
+      "right": 1168,
+      "difference": 791,
+      "opening": [
+        147,
+        192
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "AB05664",
+        3,
+        33
+      ],
+      "occurrences": 2,
+      "lengths": [
+        18,
+        17
+      ],
+      "left": 1809,
+      "right": 2163,
+      "difference": 354,
+      "opening": [
+        910,
+        976,
+        1407,
+        1497
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00003",
+        3716,
+        40
+      ],
+      "occurrences": 1,
+      "lengths": [
+        16,
+        20
+      ],
+      "left": 1277,
+      "right": 346,
+      "difference": -931,
+      "opening": [
+        90,
+        1122,
+        1169
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00118",
+        2,
+        33
+      ],
+      "occurrences": 9,
+      "lengths": [
+        16,
+        16
+      ],
+      "left": 1277,
+      "right": 235,
+      "difference": -1042,
+      "opening": [
+        90,
+        1122,
+        1169
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00002",
+        1378,
+        9
+      ],
+      "occurrences": 1,
+      "lengths": [
+        20,
+        17
+      ],
+      "left": 919,
+      "right": 1599,
+      "difference": 680,
+      "opening": [
+        90,
+        345,
+        547,
+        637
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BH02383",
+        4,
+        42
+      ],
+      "occurrences": 1,
+      "lengths": [
+        21,
+        19
+      ],
+      "left": 809,
+      "right": 818,
+      "difference": 9,
+      "opening": [
+        90,
+        290,
+        327,
+        468,
+        509,
+        599
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00317",
+        10,
+        12
+      ],
+      "occurrences": 1,
+      "lengths": [
+        19,
+        19
+      ],
+      "left": 1480,
+      "right": 588,
+      "difference": -892,
+      "opening": [
+        131,
+        209,
+        304
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "AB10271",
+        3,
+        3
+      ],
+      "occurrences": 1,
+      "lengths": [
+        16,
+        17
+      ],
+      "left": 586,
+      "right": 2654,
+      "difference": 2068,
+      "opening": [
+        138,
+        359
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00011",
+        194,
+        132
+      ],
+      "occurrences": 1,
+      "lengths": [
+        16,
+        21
+      ],
+      "left": 231,
+      "right": 1087,
+      "difference": 856,
+      "opening": [
+        71,
+        128
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BH00231",
+        10,
+        100
+      ],
+      "occurrences": 2,
+      "lengths": [
+        18,
+        20
+      ],
+      "left": 543,
+      "right": 551,
+      "difference": 8,
+      "opening": [
+        50,
+        67,
+        110,
+        199
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00007",
+        812,
+        7
+      ],
+      "occurrences": 1,
+      "lengths": [
+        19,
+        19
+      ],
+      "left": 1117,
+      "right": 630,
+      "difference": -487,
+      "opening": [
+        61,
+        178,
+        310,
+        411
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00041",
+        30,
+        33
+      ],
+      "occurrences": 1,
+      "lengths": [
+        18,
+        21
+      ],
+      "left": 1338,
+      "right": 721,
+      "difference": -617,
+      "opening": [
+        31,
+        67,
+        99,
+        840,
+        1331
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00004",
+        365,
+        4
+      ],
+      "occurrences": 2,
+      "lengths": [
+        20,
+        20
+      ],
+      "left": 346,
+      "right": 541,
+      "difference": 195,
+      "opening": [
+        31,
+        67,
+        99,
+        110,
+        159
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00004",
+        459,
+        32
+      ],
+      "occurrences": 1,
+      "lengths": [
+        22,
+        20
+      ],
+      "left": 728,
+      "right": 541,
+      "difference": -187,
+      "opening": [
+        31,
+        67,
+        99,
+        110,
+        439
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00004",
+        372,
+        34
+      ],
+      "occurrences": 3,
+      "lengths": [
+        22,
+        20
+      ],
+      "left": 344,
+      "right": 541,
+      "difference": 197,
+      "opening": [
+        31,
+        67,
+        99,
+        110,
+        235
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BH00143",
+        20,
+        40
+      ],
+      "occurrences": 2,
+      "lengths": [
+        21,
+        20
+      ],
+      "left": 1085,
+      "right": 551,
+      "difference": -534,
+      "opening": [
+        31,
+        717,
+        872,
+        909,
+        954
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BH11928",
+        43,
+        88
+      ],
+      "occurrences": 2,
+      "lengths": [
+        17,
+        18
+      ],
+      "left": 1374,
+      "right": 582,
+      "difference": -792,
+      "opening": [
+        31,
+        921,
+        1125
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "AB00352",
+        2,
+        69
+      ],
+      "occurrences": 1,
+      "lengths": [
+        16,
+        18
+      ],
+      "left": 1317,
+      "right": 948,
+      "difference": -369,
+      "opening": [
+        141,
+        335,
+        425
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "AB03572",
+        2,
+        63
+      ],
+      "occurrences": 1,
+      "lengths": [
+        16,
+        19
+      ],
+      "left": 1317,
+      "right": 588,
+      "difference": -729,
+      "opening": [
+        141,
+        335,
+        425
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00004",
+        41,
+        35
+      ],
+      "occurrences": 1,
+      "lengths": [
+        19,
+        22
+      ],
+      "left": 731,
+      "right": 861,
+      "difference": 130,
+      "opening": [
+        65,
+        337,
+        427,
+        559,
+        655
+      ],
+      "exact": false,
+      "other": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "where": [
+        "BB00098",
+        31,
+        20
+      ],
+      "occurrences": 1,
+      "lengths": [
+        17,
+        19
+      ],
+      "left": 499,
+      "right": 588,
+      "difference": 89,
+      "opening": [
+        65,
+        123,
+        169
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BH01233",
+        5,
+        97
+      ],
+      "occurrences": 2,
+      "lengths": [
+        18,
+        19
+      ],
+      "left": 1102,
+      "right": 509,
+      "difference": -593,
+      "opening": [
+        75,
+        827,
+        858,
+        1094
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00008",
+        397,
+        30
+      ],
+      "occurrences": 1,
+      "lengths": [
+        17,
+        18
+      ],
+      "left": 973,
+      "right": 1563,
+      "difference": 590,
+      "opening": [
+        36,
+        632,
+        772
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "AB05200",
+        2,
+        51
+      ],
+      "occurrences": 1,
+      "lengths": [
+        16,
+        20
+      ],
+      "left": 427,
+      "right": 475,
+      "difference": 48,
+      "opening": [
+        95,
+        185,
+        240,
+        360
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "AB00967",
+        3,
+        74
+      ],
+      "occurrences": 1,
+      "lengths": [
+        20,
+        18
+      ],
+      "left": 443,
+      "right": 1593,
+      "difference": 1150,
+      "opening": [
+        41,
+        129,
+        195,
+        203,
+        293
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "AB03835",
+        2,
+        40
+      ],
+      "occurrences": 1,
+      "lengths": [
+        18,
+        17
+      ],
+      "left": 2928,
+      "right": 1287,
+      "difference": -1641,
+      "opening": [
+        641,
+        1673
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BH00857",
+        16,
+        20
+      ],
+      "occurrences": 2,
+      "lengths": [
+        19,
+        19
+      ],
+      "left": 1393,
+      "right": 588,
+      "difference": -805,
+      "opening": [
+        90,
+        402,
+        443,
+        743
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00136",
+        14,
+        46
+      ],
+      "occurrences": 1,
+      "lengths": [
+        19,
+        18
+      ],
+      "left": 824,
+      "right": 1086,
+      "difference": 262,
+      "opening": [
+        160,
+        277,
+        443
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "AB00170",
+        7,
+        31
+      ],
+      "occurrences": 1,
+      "lengths": [
+        18,
+        16
+      ],
+      "left": 2880,
+      "right": 2488,
+      "difference": -392,
+      "opening": [
+        1210,
+        2242
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00009",
+        62,
+        33
+      ],
+      "occurrences": 1,
+      "lengths": [
+        16,
+        20
+      ],
+      "left": 1148,
+      "right": 990,
+      "difference": -158,
+      "opening": [
+        1038,
+        1069,
+        1105,
+        1137
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00509",
+        5,
+        59
+      ],
+      "occurrences": 2,
+      "lengths": [
+        17,
+        16
+      ],
+      "left": 672,
+      "right": 235,
+      "difference": -437,
+      "opening": [
+        278,
+        368,
+        500,
+        596
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00216",
+        13,
+        37
+      ],
+      "occurrences": 1,
+      "lengths": [
+        19,
+        19
+      ],
+      "left": 588,
+      "right": 786,
+      "difference": 198,
+      "opening": [
+        89,
+        154,
+        356
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00413",
+        4,
+        23
+      ],
+      "occurrences": 1,
+      "lengths": [
+        19,
+        21
+      ],
+      "left": 588,
+      "right": 469,
+      "difference": -119,
+      "opening": [
+        89,
+        154,
+        356
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "AB00170",
+        4,
+        135
+      ],
+      "occurrences": 1,
+      "lengths": [
+        17,
+        16
+      ],
+      "left": 1040,
+      "right": 1666,
+      "difference": 626,
+      "opening": [
+        47,
+        180,
+        290
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00007",
+        418,
+        25
+      ],
+      "occurrences": 1,
+      "lengths": [
+        17,
+        20
+      ],
+      "left": 662,
+      "right": 990,
+      "difference": 328,
+      "opening": [
+        52,
+        335,
+        607
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00036",
+        6,
+        31
+      ],
+      "occurrences": 1,
+      "lengths": [
+        22,
+        21
+      ],
+      "left": 591,
+      "right": 3719,
+      "difference": 3128,
+      "opening": [
+        57,
+        92,
+        267,
+        424,
+        548
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00172",
+        15,
+        70
+      ],
+      "occurrences": 1,
+      "lengths": [
+        16,
+        18
+      ],
+      "left": 862,
+      "right": 540,
+      "difference": -322,
+      "opening": [
+        77,
+        187,
+        237,
+        548
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BH00060",
+        50,
+        79
+      ],
+      "occurrences": 2,
+      "lengths": [
+        16,
+        19
+      ],
+      "left": 847,
+      "right": 588,
+      "difference": -259,
+      "opening": [
+        62,
+        172,
+        222,
+        533
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "AB03923",
+        4,
+        18
+      ],
+      "occurrences": 1,
+      "lengths": [
+        17,
+        22
+      ],
+      "left": 902,
+      "right": 1082,
+      "difference": 180,
+      "opening": [
+        616,
+        753
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BH00273",
+        2,
+        106
+      ],
+      "occurrences": 1,
+      "lengths": [
+        19,
+        16
+      ],
+      "left": 702,
+      "right": 977,
+      "difference": 275,
+      "opening": [
+        11,
+        233,
+        360,
+        531
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "AB07812",
+        1,
+        21
+      ],
+      "occurrences": 1,
+      "lengths": [
+        20,
+        17
+      ],
+      "left": 308,
+      "right": 839,
+      "difference": 531,
+      "opening": [
+        26,
+        116,
+        182,
+        290
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00041",
+        30,
+        20
+      ],
+      "occurrences": 1,
+      "lengths": [
+        18,
+        20
+      ],
+      "left": 450,
+      "right": 1580,
+      "difference": 1130,
+      "opening": [
+        74,
+        138
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00007",
+        334,
+        76
+      ],
+      "occurrences": 1,
+      "lengths": [
+        21,
+        20
+      ],
+      "left": 595,
+      "right": 1263,
+      "difference": 668,
+      "opening": [
+        115,
+        210,
+        328,
+        418
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BH00004",
+        698,
+        89
+      ],
+      "occurrences": 1,
+      "lengths": [
+        16,
+        19
+      ],
+      "left": 410,
+      "right": 588,
+      "difference": 178,
+      "opening": [
+        208,
+        282
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00004",
+        699,
+        28
+      ],
+      "occurrences": 2,
+      "lengths": [
+        18,
+        20
+      ],
+      "left": 1674,
+      "right": 737,
+      "difference": -937,
+      "opening": [
+        208,
+        1240,
+        1442
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00333",
+        10,
+        43
+      ],
+      "occurrences": 1,
+      "lengths": [
+        16,
+        16
+      ],
+      "left": 1156,
+      "right": 668,
+      "difference": -488,
+      "opening": [
+        208,
+        809,
+        920
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00019",
+        109,
+        63
+      ],
+      "occurrences": 3,
+      "lengths": [
+        18,
+        19
+      ],
+      "left": 540,
+      "right": 588,
+      "difference": 48,
+      "opening": [
+        127,
+        193,
+        304
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00640",
+        16,
+        8
+      ],
+      "occurrences": 3,
+      "lengths": [
+        18,
+        16
+      ],
+      "left": 540,
+      "right": 668,
+      "difference": 128,
+      "opening": [
+        127,
+        193,
+        304
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00032",
+        76,
+        4
+      ],
+      "occurrences": 1,
+      "lengths": [
+        22,
+        19
+      ],
+      "left": 2048,
+      "right": 450,
+      "difference": -1598,
+      "opening": [
+        1357,
+        1610,
+        1677
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00032",
+        76,
+        1
+      ],
+      "occurrences": 1,
+      "lengths": [
+        17,
+        22
+      ],
+      "left": 502,
+      "right": 2048,
+      "difference": 1546,
+      "opening": [
+        144,
+        365
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00004",
+        746,
+        46
+      ],
+      "occurrences": 1,
+      "lengths": [
+        18,
+        20
+      ],
+      "left": 627,
+      "right": 541,
+      "difference": -86,
+      "opening": [
+        77,
+        143,
+        324
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00004",
+        708,
+        23
+      ],
+      "occurrences": 1,
+      "lengths": [
+        18,
+        20
+      ],
+      "left": 317,
+      "right": 737,
+      "difference": 420,
+      "opening": [
+        77,
+        143,
+        238
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00002",
+        2456,
+        41
+      ],
+      "occurrences": 1,
+      "lengths": [
+        21,
+        16
+      ],
+      "left": 929,
+      "right": 351,
+      "difference": -578,
+      "opening": [
+        77,
+        143,
+        253,
+        303,
+        614
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00004",
+        580,
+        41
+      ],
+      "occurrences": 3,
+      "lengths": [
+        17,
+        20
+      ],
+      "left": 1267,
+      "right": 737,
+      "difference": -530,
+      "opening": [
+        77,
+        143,
+        1204
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "AB01934",
+        2,
+        42
+      ],
+      "occurrences": 1,
+      "lengths": [
+        19,
+        17
+      ],
+      "left": 549,
+      "right": 2654,
+      "difference": 2105,
+      "opening": [
+        56,
+        73,
+        116,
+        205
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "AB04687",
+        1,
+        42
+      ],
+      "occurrences": 1,
+      "lengths": [
+        16,
+        18
+      ],
+      "left": 1072,
+      "right": 243,
+      "difference": -829,
+      "opening": [
+        56,
+        206,
+        316
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BH00144",
+        8,
+        61
+      ],
+      "occurrences": 1,
+      "lengths": [
+        16,
+        18
+      ],
+      "left": 687,
+      "right": 1304,
+      "difference": 617,
+      "opening": [
+        37,
+        485
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "AB06401",
+        1,
+        50
+      ],
+      "occurrences": 1,
+      "lengths": [
+        22,
+        19
+      ],
+      "left": 1619,
+      "right": 1916,
+      "difference": 297,
+      "opening": [
+        140,
+        921,
+        1167,
+        1299
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BH00507",
+        8,
+        68
+      ],
+      "occurrences": 1,
+      "lengths": [
+        19,
+        16
+      ],
+      "left": 509,
+      "right": 534,
+      "difference": 25,
+      "opening": [
+        81,
+        219,
+        250,
+        501
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00003",
+        2553,
+        86
+      ],
+      "occurrences": 7,
+      "lengths": [
+        19,
+        16
+      ],
+      "left": 1324,
+      "right": 235,
+      "difference": -1089,
+      "opening": [
+        47,
+        137,
+        1169,
+        1216
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00003",
+        619,
+        54
+      ],
+      "occurrences": 1,
+      "lengths": [
+        19,
+        17
+      ],
+      "left": 1324,
+      "right": 1789,
+      "difference": 465,
+      "opening": [
+        47,
+        137,
+        1169,
+        1216
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "AB00003",
+        126,
+        340
+      ],
+      "occurrences": 2,
+      "lengths": [
+        16,
+        16
+      ],
+      "left": 819,
+      "right": 235,
+      "difference": -584,
+      "opening": [
+        96,
+        225,
+        365
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "AB02894",
+        4,
+        15
+      ],
+      "occurrences": 1,
+      "lengths": [
+        22,
+        21
+      ],
+      "left": 904,
+      "right": 1664,
+      "difference": 760,
+      "opening": [
+        96,
+        562,
+        672,
+        738,
+        829
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "AB05424",
+        2,
+        70
+      ],
+      "occurrences": 1,
+      "lengths": [
+        17,
+        21
+      ],
+      "left": 2163,
+      "right": 929,
+      "difference": -1234,
+      "opening": [
+        1106,
+        1761,
+        1851
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "BB00007",
+        30,
+        87
+      ],
+      "occurrences": 1,
+      "lengths": [
+        16,
+        19
+      ],
+      "left": 737,
+      "right": 1420,
+      "difference": 683,
+      "opening": [
+        136,
+        232
+      ],
+      "exact": false,
+      "other": []
+    },
+    {
+      "where": [
+        "AB04631",
+        1,
+        45
+      ],
+      "occurrences": 1,
+      "lengths": [
+        16,
+        22
+      ],
+      "left": 2157,
+      "right": 2565,
+      "difference": 408,
+      "opening": [
+        1100,
+        1755,
+        1845
+      ],
+      "exact": false,
+      "other": []
+    }
+  ]
+}

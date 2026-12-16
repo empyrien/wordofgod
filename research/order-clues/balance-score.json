@@ -1,0 +1,1086 @@
+{
+  "lock": "39af2326ee8986165c09662ff50f9bfcc4c2949a62cc9821a6a528d034cb3f29",
+  "previous_lock": "e942777a11b138fb5eff5f78a1ef3e6f0d488f8d7015ebf79cf27c3e08bfff31",
+  "previous": {
+    "inputs": 12,
+    "pairs": 11,
+    "tags": {
+      "-": 12
+    },
+    "refs": [
+      [
+        "BH00159",
+        "13",
+        "25",
+        "-",
+        "438",
+        "2322",
+        "17.86.8",
+        "72.24.7"
+      ],
+      [
+        "BH05757",
+        "2",
+        "41",
+        "-",
+        "209",
+        "1862",
+        "64.11.12",
+        "5.68.28"
+      ],
+      [
+        "BH00036",
+        "9",
+        "49",
+        "-",
+        "475",
+        "2240",
+        "38.9.4",
+        "26.54.1"
+      ],
+      [
+        "BH00393",
+        "13",
+        "17",
+        "-",
+        "153",
+        "1792",
+        "17.46.16",
+        "52.22.2"
+      ],
+      [
+        "BH07013",
+        "3",
+        "67",
+        "-",
+        "107",
+        "896",
+        "3.62.12",
+        "42.13.34"
+      ],
+      [
+        "BH00028",
+        "51",
+        "34",
+        "-",
+        "352",
+        "2028",
+        "63.10.18",
+        "18.108.2"
+      ],
+      [
+        "BH00093",
+        "31",
+        "41",
+        "-",
+        "381",
+        "2486",
+        "36.27.4",
+        "53.35.1"
+      ],
+      [
+        "BH00612",
+        "11",
+        "2",
+        "-",
+        "182",
+        "1250",
+        "29.15.4",
+        "2.18.1"
+      ],
+      [
+        "BH00232",
+        "2",
+        "92",
+        "-",
+        "340",
+        "2116",
+        "25.31.8",
+        "72.14.7"
+      ],
+      [
+        "BH02238",
+        "2",
+        "53",
+        "-",
+        "442",
+        "2770",
+        "6.83.9",
+        "4.40.11"
+      ],
+      [
+        "BH03685",
+        "4",
+        "27",
+        "-",
+        "475",
+        "2240",
+        "38.9.4",
+        "26.54.1"
+      ],
+      [
+        "BH05760",
+        "2",
+        "37",
+        "-",
+        "280",
+        "2700",
+        "41.53.14",
+        "40.19.3"
+      ]
+    ]
+  },
+  "contacts": {
+    "AB": {
+      "words": 1867764,
+      "distinct": 70,
+      "occurrences": 267,
+      "excluding_focal": 70,
+      "unique_predictions": 14,
+      "occurrences_unique": 103,
+      "same_paragraph": {
+        "counts": {
+          "all_contact": 1,
+          "all_call": 0,
+          "all_right": 0,
+          "all_ambiguous_right": 0,
+          "all_reversal": 0,
+          "all_repeat": 0,
+          "all_minus_call": 1,
+          "all_plus_call": 0,
+          "all_minus": 0,
+          "all_plus": 0,
+          "unmarked_contact": 1,
+          "unmarked_call": 0,
+          "unmarked_right": 0,
+          "unmarked_ambiguous_right": 0,
+          "unmarked_reversal": 0,
+          "unmarked_repeat": 0,
+          "unmarked_minus_call": 1,
+          "unmarked_plus_call": 0,
+          "unmarked_minus": 0,
+          "unmarked_plus": 0
+        },
+        "details": [
+          {
+            "refs": [
+              "28.5.10",
+              "6.45.6"
+            ],
+            "values": [
+              1058,
+              588
+            ],
+            "predicted": 1578,
+            "n": 0,
+            "flags": [],
+            "counts": 1,
+            "first": [
+              "AB05306",
+              3,
+              49,
+              3,
+              3
+            ]
+          }
+        ]
+      },
+      "with_breaks": {
+        "counts": {
+          "all_contact": 1,
+          "all_call": 0,
+          "all_right": 0,
+          "all_ambiguous_right": 0,
+          "all_reversal": 0,
+          "all_repeat": 0,
+          "all_minus_call": 1,
+          "all_plus_call": 0,
+          "all_minus": 0,
+          "all_plus": 0,
+          "unmarked_contact": 1,
+          "unmarked_call": 0,
+          "unmarked_right": 0,
+          "unmarked_ambiguous_right": 0,
+          "unmarked_reversal": 0,
+          "unmarked_repeat": 0,
+          "unmarked_minus_call": 1,
+          "unmarked_plus_call": 0,
+          "unmarked_minus": 0,
+          "unmarked_plus": 0
+        },
+        "details": [
+          {
+            "refs": [
+              "28.5.10",
+              "6.45.6"
+            ],
+            "values": [
+              1058,
+              588
+            ],
+            "predicted": 1578,
+            "n": 0,
+            "flags": [],
+            "counts": 1,
+            "first": [
+              "AB05306",
+              3,
+              49,
+              3,
+              3
+            ]
+          }
+        ]
+      }
+    },
+    "BB": {
+      "words": 1512247,
+      "distinct": 183,
+      "occurrences": 1397,
+      "excluding_focal": 181,
+      "unique_predictions": 34,
+      "occurrences_unique": 1074,
+      "same_paragraph": {
+        "counts": {
+          "all_contact": 4,
+          "all_call": 2,
+          "all_right": 0,
+          "all_ambiguous_right": 0,
+          "all_reversal": 0,
+          "all_repeat": 0,
+          "all_minus_call": 3,
+          "all_plus_call": 0,
+          "all_minus": 0,
+          "all_plus": 0
+        },
+        "details": [
+          {
+            "refs": [
+              "21.22.9",
+              "6.45.6"
+            ],
+            "values": [
+              1216,
+              588
+            ],
+            "predicted": 1752,
+            "n": 1,
+            "flags": [
+              "old"
+            ],
+            "counts": 2,
+            "first": [
+              "BB00241",
+              12,
+              87,
+              12,
+              12
+            ]
+          },
+          {
+            "refs": [
+              "1.5.1",
+              "1.6.1"
+            ],
+            "values": [
+              836,
+              1073
+            ],
+            "predicted": 1152,
+            "n": 2,
+            "flags": [
+              "direct"
+            ],
+            "counts": 3,
+            "first": [
+              "BB00677",
+              15,
+              14,
+              15,
+              15
+            ]
+          },
+          {
+            "refs": [
+              "2.113.28",
+              "6.45.6"
+            ],
+            "values": [
+              1480,
+              588
+            ],
+            "predicted": 1898,
+            "n": 2,
+            "flags": [
+              "old"
+            ],
+            "counts": 1,
+            "first": [
+              "BB00317",
+              10,
+              12,
+              10,
+              10
+            ]
+          },
+          {
+            "refs": [
+              "6.45.6",
+              "1.1.1"
+            ],
+            "values": [
+              588,
+              786
+            ],
+            "predicted": 896,
+            "n": 1,
+            "flags": [
+              "old"
+            ],
+            "counts": 1,
+            "first": [
+              "BB00216",
+              13,
+              37,
+              13,
+              13
+            ]
+          }
+        ]
+      },
+      "with_breaks": {
+        "counts": {
+          "all_contact": 6,
+          "all_call": 3,
+          "all_right": 0,
+          "all_ambiguous_right": 0,
+          "all_reversal": 0,
+          "all_repeat": 0,
+          "all_minus_call": 4,
+          "all_plus_call": 0,
+          "all_minus": 0,
+          "all_plus": 0,
+          "unmarked_contact": 2,
+          "unmarked_call": 1,
+          "unmarked_right": 0,
+          "unmarked_ambiguous_right": 0,
+          "unmarked_reversal": 0,
+          "unmarked_repeat": 0,
+          "unmarked_minus_call": 1,
+          "unmarked_plus_call": 0,
+          "unmarked_minus": 0,
+          "unmarked_plus": 0
+        },
+        "details": [
+          {
+            "refs": [
+              "43.4.4",
+              "1.1.1"
+            ],
+            "values": [
+              767,
+              786
+            ],
+            "predicted": 1865,
+            "n": 0,
+            "flags": [],
+            "counts": 1,
+            "first": [
+              "BB00009",
+              538,
+              86,
+              538,
+              539
+            ]
+          },
+          {
+            "refs": [
+              "21.22.9",
+              "6.45.6"
+            ],
+            "values": [
+              1216,
+              588
+            ],
+            "predicted": 1752,
+            "n": 1,
+            "flags": [
+              "old"
+            ],
+            "counts": 2,
+            "first": [
+              "BB00241",
+              12,
+              87,
+              12,
+              12
+            ]
+          },
+          {
+            "refs": [
+              "1.5.1",
+              "1.6.1"
+            ],
+            "values": [
+              836,
+              1073
+            ],
+            "predicted": 1152,
+            "n": 2,
+            "flags": [
+              "direct"
+            ],
+            "counts": 3,
+            "first": [
+              "BB00677",
+              15,
+              14,
+              15,
+              15
+            ]
+          },
+          {
+            "refs": [
+              "2.113.28",
+              "6.45.6"
+            ],
+            "values": [
+              1480,
+              588
+            ],
+            "predicted": 1898,
+            "n": 2,
+            "flags": [
+              "old"
+            ],
+            "counts": 1,
+            "first": [
+              "BB00317",
+              10,
+              12,
+              10,
+              10
+            ]
+          },
+          {
+            "refs": [
+              "6.45.6",
+              "1.1.1"
+            ],
+            "values": [
+              588,
+              786
+            ],
+            "predicted": 896,
+            "n": 1,
+            "flags": [
+              "old"
+            ],
+            "counts": 4,
+            "first": [
+              "BB00012",
+              203,
+              51,
+              203,
+              204
+            ]
+          },
+          {
+            "refs": [
+              "43.14.1",
+              "1.1.1"
+            ],
+            "values": [
+              660,
+              786
+            ],
+            "predicted": 858,
+            "n": 1,
+            "flags": [],
+            "counts": 1,
+            "first": [
+              "BB00009",
+              310,
+              152,
+              310,
+              311
+            ]
+          }
+        ]
+      }
+    },
+    "BH": {
+      "words": 4098885,
+      "distinct": 90,
+      "occurrences": 738,
+      "excluding_focal": 90,
+      "unique_predictions": 19,
+      "occurrences_unique": 498,
+      "same_paragraph": {
+        "counts": {
+          "all_contact": 1,
+          "all_call": 0,
+          "all_right": 0,
+          "all_ambiguous_right": 0,
+          "all_reversal": 0,
+          "all_repeat": 0,
+          "all_minus_call": 0,
+          "all_plus_call": 0,
+          "all_minus": 0,
+          "all_plus": 0
+        },
+        "details": [
+          {
+            "refs": [
+              "2.142.17",
+              "6.45.6"
+            ],
+            "values": [
+              1393,
+              588
+            ],
+            "predicted": 2197,
+            "n": 0,
+            "flags": [
+              "old"
+            ],
+            "counts": 2,
+            "first": [
+              "BH00857",
+              16,
+              20,
+              16,
+              16
+            ]
+          }
+        ]
+      },
+      "with_breaks": {
+        "counts": {
+          "all_contact": 1,
+          "all_call": 0,
+          "all_right": 0,
+          "all_ambiguous_right": 0,
+          "all_reversal": 0,
+          "all_repeat": 0,
+          "all_minus_call": 0,
+          "all_plus_call": 0,
+          "all_minus": 0,
+          "all_plus": 0
+        },
+        "details": [
+          {
+            "refs": [
+              "2.142.17",
+              "6.45.6"
+            ],
+            "values": [
+              1393,
+              588
+            ],
+            "predicted": 2197,
+            "n": 0,
+            "flags": [
+              "old"
+            ],
+            "counts": 2,
+            "first": [
+              "BH00857",
+              16,
+              20,
+              16,
+              16
+            ]
+          }
+        ]
+      }
+    },
+    "IT": {
+      "words": 1169679,
+      "distinct": 178,
+      "occurrences": 971,
+      "excluding_focal": 176,
+      "unique_predictions": 30,
+      "occurrences_unique": 465,
+      "same_paragraph": {
+        "counts": {
+          "all_contact": 8,
+          "all_call": 4,
+          "all_right": 0,
+          "all_ambiguous_right": 0,
+          "all_reversal": 0,
+          "all_repeat": 0,
+          "all_minus_call": 1,
+          "all_plus_call": 0,
+          "all_minus": 0,
+          "all_plus": 0,
+          "unmarked_contact": 5,
+          "unmarked_call": 3,
+          "unmarked_right": 0,
+          "unmarked_ambiguous_right": 0,
+          "unmarked_reversal": 0,
+          "unmarked_repeat": 0,
+          "unmarked_minus_call": 1,
+          "unmarked_plus_call": 0,
+          "unmarked_minus": 0,
+          "unmarked_plus": 0
+        },
+        "details": [
+          {
+            "refs": [
+              "20.4.4",
+              "20.5.1"
+            ],
+            "values": [
+              1718,
+              1517
+            ],
+            "predicted": 4872,
+            "n": 0,
+            "flags": [
+              "direct"
+            ],
+            "counts": 5,
+            "first": [
+              "IT02",
+              2461,
+              89,
+              2461,
+              2461
+            ]
+          },
+          {
+            "refs": [
+              "23.86.5",
+              "6.45.6"
+            ],
+            "values": [
+              2023,
+              588
+            ],
+            "predicted": 2765,
+            "n": 0,
+            "flags": [],
+            "counts": 4,
+            "first": [
+              "IT06",
+              2046,
+              20,
+              2046,
+              2046
+            ]
+          },
+          {
+            "refs": [
+              "37.80.1",
+              "37.81.1"
+            ],
+            "values": [
+              1141,
+              501
+            ],
+            "predicted": 2785,
+            "n": 1,
+            "flags": [
+              "direct"
+            ],
+            "counts": 1,
+            "first": [
+              "IT07",
+              224,
+              11,
+              224,
+              224
+            ]
+          },
+          {
+            "refs": [
+              "1.5.1",
+              "1.6.1"
+            ],
+            "values": [
+              836,
+              1073
+            ],
+            "predicted": 1152,
+            "n": 2,
+            "flags": [
+              "direct"
+            ],
+            "counts": 1,
+            "first": [
+              "IT05",
+              290,
+              14,
+              290,
+              290
+            ]
+          },
+          {
+            "refs": [
+              "1.1.1",
+              "65.7.21"
+            ],
+            "values": [
+              786,
+              916
+            ],
+            "predicted": 1122,
+            "n": 1,
+            "flags": [],
+            "counts": 1,
+            "first": [
+              "IT05",
+              82,
+              1,
+              82,
+              82
+            ]
+          },
+          {
+            "refs": [
+              "1.1.1",
+              "56.75.1"
+            ],
+            "values": [
+              786,
+              661
+            ],
+            "predicted": 1122,
+            "n": 1,
+            "flags": [],
+            "counts": 1,
+            "first": [
+              "IT07",
+              163,
+              147,
+              163,
+              163
+            ]
+          },
+          {
+            "refs": [
+              "2.38.13",
+              "6.45.6"
+            ],
+            "values": [
+              1054,
+              588
+            ],
+            "predicted": 2736,
+            "n": 0,
+            "flags": [],
+            "counts": 1,
+            "first": [
+              "IT07",
+              270,
+              149,
+              270,
+              270
+            ]
+          },
+          {
+            "refs": [
+              "43.14.1",
+              "6.45.6"
+            ],
+            "values": [
+              660,
+              588
+            ],
+            "predicted": 858,
+            "n": 1,
+            "flags": [],
+            "counts": 1,
+            "first": [
+              "IT02",
+              3608,
+              24,
+              3608,
+              3608
+            ]
+          }
+        ]
+      },
+      "with_breaks": {
+        "counts": {
+          "all_contact": 11,
+          "all_call": 6,
+          "all_right": 0,
+          "all_ambiguous_right": 0,
+          "all_reversal": 0,
+          "all_repeat": 1,
+          "all_minus_call": 1,
+          "all_plus_call": 0,
+          "all_minus": 0,
+          "all_plus": 0,
+          "unmarked_contact": 8,
+          "unmarked_call": 5,
+          "unmarked_right": 0,
+          "unmarked_ambiguous_right": 0,
+          "unmarked_reversal": 0,
+          "unmarked_repeat": 1,
+          "unmarked_minus_call": 1,
+          "unmarked_plus_call": 0,
+          "unmarked_minus": 0,
+          "unmarked_plus": 0
+        },
+        "details": [
+          {
+            "refs": [
+              "20.4.4",
+              "20.5.1"
+            ],
+            "values": [
+              1718,
+              1517
+            ],
+            "predicted": 4872,
+            "n": 0,
+            "flags": [
+              "direct"
+            ],
+            "counts": 5,
+            "first": [
+              "IT02",
+              2461,
+              89,
+              2461,
+              2461
+            ]
+          },
+          {
+            "refs": [
+              "23.86.5",
+              "6.45.6"
+            ],
+            "values": [
+              2023,
+              588
+            ],
+            "predicted": 2765,
+            "n": 0,
+            "flags": [],
+            "counts": 4,
+            "first": [
+              "IT06",
+              2046,
+              20,
+              2046,
+              2046
+            ]
+          },
+          {
+            "refs": [
+              "37.80.1",
+              "37.81.1"
+            ],
+            "values": [
+              1141,
+              501
+            ],
+            "predicted": 2785,
+            "n": 1,
+            "flags": [
+              "direct"
+            ],
+            "counts": 1,
+            "first": [
+              "IT07",
+              224,
+              11,
+              224,
+              224
+            ]
+          },
+          {
+            "refs": [
+              "1.5.1",
+              "1.6.1"
+            ],
+            "values": [
+              836,
+              1073
+            ],
+            "predicted": 1152,
+            "n": 2,
+            "flags": [
+              "direct"
+            ],
+            "counts": 1,
+            "first": [
+              "IT05",
+              290,
+              14,
+              290,
+              290
+            ]
+          },
+          {
+            "refs": [
+              "1.1.1",
+              "48.1.5"
+            ],
+            "values": [
+              786,
+              1233
+            ],
+            "predicted": 1122,
+            "n": 1,
+            "flags": [],
+            "counts": 1,
+            "first": [
+              "IT07",
+              157,
+              284,
+              157,
+              158
+            ]
+          },
+          {
+            "refs": [
+              "1.1.1",
+              "1.1.1"
+            ],
+            "values": [
+              786,
+              786
+            ],
+            "predicted": 1122,
+            "n": 1,
+            "flags": [],
+            "counts": 2,
+            "first": [
+              "IT06",
+              3529,
+              1,
+              3529,
+              3530
+            ]
+          },
+          {
+            "refs": [
+              "1.1.1",
+              "65.7.21"
+            ],
+            "values": [
+              786,
+              916
+            ],
+            "predicted": 1122,
+            "n": 1,
+            "flags": [],
+            "counts": 1,
+            "first": [
+              "IT05",
+              82,
+              1,
+              82,
+              82
+            ]
+          },
+          {
+            "refs": [
+              "1.1.1",
+              "56.75.1"
+            ],
+            "values": [
+              786,
+              661
+            ],
+            "predicted": 1122,
+            "n": 1,
+            "flags": [],
+            "counts": 1,
+            "first": [
+              "IT07",
+              163,
+              147,
+              163,
+              163
+            ]
+          },
+          {
+            "refs": [
+              "30.19.11",
+              "1.1.1"
+            ],
+            "values": [
+              2563,
+              786
+            ],
+            "predicted": 3619,
+            "n": 0,
+            "flags": [],
+            "counts": 1,
+            "first": [
+              "IT06",
+              6500,
+              25,
+              6500,
+              6501
+            ]
+          },
+          {
+            "refs": [
+              "2.38.13",
+              "6.45.6"
+            ],
+            "values": [
+              1054,
+              588
+            ],
+            "predicted": 2736,
+            "n": 0,
+            "flags": [],
+            "counts": 1,
+            "first": [
+              "IT07",
+              270,
+              149,
+              270,
+              270
+            ]
+          },
+          {
+            "refs": [
+              "43.14.1",
+              "6.45.6"
+            ],
+            "values": [
+              660,
+              588
+            ],
+            "predicted": 858,
+            "n": 1,
+            "flags": [],
+            "counts": 1,
+            "first": [
+              "IT02",
+              3608,
+              24,
+              3608,
+              3608
+            ]
+          }
+        ]
+      }
+    },
+    "JA": {
+      "words": 339948,
+      "distinct": 40,
+      "occurrences": 65,
+      "excluding_focal": 40,
+      "unique_predictions": 6,
+      "occurrences_unique": 20,
+      "same_paragraph": {
+        "counts": {},
+        "details": []
+      },
+      "with_breaks": {
+        "counts": {},
+        "details": []
+      }
+    }
+  }
+}
