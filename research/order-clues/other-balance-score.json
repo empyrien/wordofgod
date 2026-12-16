@@ -1,0 +1,1537 @@
+{
+  "lock": "4b95cfa8a9a9a96e38f4c89397a777fc780499e200cc3ca8dce7790a274d8446",
+  "scores": {
+    "BH": {
+      "inputs": 290161,
+      "predictions": {
+        "arithmetic_and_word": {
+          "forecasts": 12097,
+          "support_other_than_first": 12033,
+          "no_shared_record": 12030,
+          "same_shape": 1078,
+          "word_opportunity": 19,
+          "unique": 9228,
+          "distinct_right": 0,
+          "witnesses": []
+        },
+        "lower": {
+          "forecasts": 12099,
+          "support_other_than_first": 12096,
+          "no_shared_record": 12093,
+          "same_shape": 1042,
+          "word_opportunity": 18,
+          "unique": 9206,
+          "distinct_right": 0,
+          "witnesses": []
+        },
+        "upper": {
+          "forecasts": 12782,
+          "support_other_than_first": 12773,
+          "no_shared_record": 12771,
+          "same_shape": 1147,
+          "word_opportunity": 16,
+          "unique": 9249,
+          "distinct_right": 0,
+          "witnesses": []
+        },
+        "word_only": {
+          "forecasts": 8778,
+          "support_other_than_first": 8766,
+          "no_shared_record": 8753,
+          "same_shape": 803,
+          "word_opportunity": 1,
+          "unique": 8248,
+          "distinct_right": 0,
+          "witnesses": []
+        },
+        "number_only": {
+          "forecasts": 13948,
+          "support_other_than_first": 13948,
+          "no_shared_record": 13943,
+          "same_shape": 1243,
+          "word_opportunity": 10,
+          "unique": 11905,
+          "distinct_right": 0,
+          "witnesses": []
+        },
+        "reprise": {
+          "forecasts": 1304,
+          "support_other_than_first": 1304,
+          "no_shared_record": 1304,
+          "same_shape": 104,
+          "word_opportunity": 4,
+          "unique": 1106,
+          "distinct_right": 0,
+          "witnesses": []
+        },
+        "both_rules": {
+          "forecasts": 6,
+          "support_other_than_first": 6,
+          "no_shared_record": 6,
+          "same_shape": 1,
+          "word_opportunity": 0,
+          "unique": 6,
+          "distinct_right": 0,
+          "witnesses": []
+        }
+      },
+      "both_calls": [
+        [
+          "BH01796",
+          3,
+          70,
+          34053,
+          172581,
+          false
+        ],
+        [
+          "BH04165",
+          5,
+          26,
+          52987,
+          217099,
+          false
+        ],
+        [
+          "BH01656",
+          6,
+          58,
+          117367,
+          153619,
+          false
+        ],
+        [
+          "BH02174",
+          6,
+          78,
+          132272,
+          187721,
+          false
+        ],
+        [
+          "BH06166",
+          2,
+          55,
+          177135,
+          250594,
+          false
+        ],
+        [
+          "BH09075",
+          2,
+          48,
+          238628,
+          40938,
+          false
+        ]
+      ],
+      "descriptive": {
+        "free": {
+          "occurrences": {
+            "windows": 3459171,
+            "word": 21800,
+            "arithmetic": 870,
+            "reprise_with_word": 14,
+            "both": 3
+          },
+          "distinct": {
+            "word": 20710,
+            "arithmetic": 854,
+            "reprise_with_word": 13,
+            "both": 3
+          }
+        },
+        "range": {
+          "occurrences": {
+            "windows": 1094586,
+            "word": 5966,
+            "arithmetic": 253,
+            "reprise_with_word": 7,
+            "both": 1
+          },
+          "distinct": {
+            "word": 5738,
+            "arithmetic": 250,
+            "reprise_with_word": 7,
+            "both": 1
+          }
+        },
+        "same_length": {
+          "occurrences": {
+            "windows": 184058,
+            "word": 1310,
+            "arithmetic": 49,
+            "reprise_with_word": 5
+          },
+          "distinct": {
+            "word": 1246,
+            "arithmetic": 49,
+            "reprise_with_word": 5
+          }
+        },
+        "19": {
+          "occurrences": {
+            "windows": 25020,
+            "arithmetic": 8,
+            "word": 157
+          },
+          "distinct": {
+            "arithmetic": 8,
+            "word": 155
+          }
+        },
+        "17": {
+          "occurrences": {
+            "windows": 46508,
+            "word": 348,
+            "arithmetic": 8,
+            "reprise_with_word": 2
+          },
+          "distinct": {
+            "word": 328,
+            "arithmetic": 8,
+            "reprise_with_word": 2
+          }
+        }
+      },
+      "locations": {
+        "reprise_with_word": [
+          [
+            "BH00004",
+            686,
+            11,
+            14,
+            12
+          ],
+          [
+            "BH00031",
+            19,
+            10,
+            20,
+            14
+          ],
+          [
+            "BH00006",
+            256,
+            29,
+            10,
+            13
+          ],
+          [
+            "BH00176",
+            8,
+            152,
+            17,
+            18
+          ],
+          [
+            "BH02820",
+            3,
+            95,
+            15,
+            15
+          ],
+          [
+            "BH01988",
+            1,
+            1,
+            17,
+            17
+          ],
+          [
+            "BH00562",
+            3,
+            41,
+            15,
+            17
+          ],
+          [
+            "BH00943",
+            2,
+            51,
+            15,
+            16
+          ],
+          [
+            "BH00943",
+            2,
+            55,
+            16,
+            16
+          ],
+          [
+            "BH06470",
+            3,
+            44,
+            18,
+            18
+          ],
+          [
+            "BH00164",
+            22,
+            69,
+            20,
+            18
+          ],
+          [
+            "BH00164",
+            22,
+            73,
+            18,
+            18
+          ],
+          [
+            "BH06390",
+            3,
+            51,
+            17,
+            17
+          ]
+        ],
+        "both": [
+          [
+            "BH11071",
+            2,
+            35,
+            19,
+            16
+          ],
+          [
+            "BH01751",
+            44,
+            52,
+            12,
+            16
+          ],
+          [
+            "BH04977",
+            3,
+            28,
+            13,
+            20
+          ]
+        ]
+      }
+    },
+    "BB": {
+      "inputs": 83337,
+      "predictions": {
+        "arithmetic_and_word": {
+          "forecasts": 1763,
+          "support_other_than_first": 1754,
+          "no_shared_record": 1753,
+          "same_shape": 136,
+          "word_opportunity": 15,
+          "unique": 1497,
+          "distinct_right": 0,
+          "witnesses": []
+        },
+        "lower": {
+          "forecasts": 1838,
+          "support_other_than_first": 1792,
+          "no_shared_record": 1787,
+          "same_shape": 157,
+          "word_opportunity": 18,
+          "unique": 1506,
+          "distinct_right": 0,
+          "witnesses": []
+        },
+        "upper": {
+          "forecasts": 1711,
+          "support_other_than_first": 1710,
+          "no_shared_record": 1703,
+          "same_shape": 134,
+          "word_opportunity": 7,
+          "unique": 1489,
+          "distinct_right": 0,
+          "witnesses": []
+        },
+        "word_only": {
+          "forecasts": 5660,
+          "support_other_than_first": 5632,
+          "no_shared_record": 5564,
+          "same_shape": 437,
+          "word_opportunity": 0,
+          "unique": 5357,
+          "distinct_right": 0,
+          "witnesses": []
+        },
+        "number_only": {
+          "forecasts": 5617,
+          "support_other_than_first": 4861,
+          "no_shared_record": 4861,
+          "same_shape": 408,
+          "word_opportunity": 19,
+          "unique": 4437,
+          "distinct_right": 0,
+          "witnesses": []
+        },
+        "reprise": {
+          "forecasts": 1001,
+          "support_other_than_first": 968,
+          "no_shared_record": 953,
+          "same_shape": 77,
+          "word_opportunity": 14,
+          "unique": 796,
+          "distinct_right": 0,
+          "witnesses": []
+        },
+        "both_rules": {
+          "forecasts": 2,
+          "support_other_than_first": 2,
+          "no_shared_record": 2,
+          "same_shape": 0,
+          "word_opportunity": 0,
+          "unique": 2,
+          "distinct_right": 0,
+          "witnesses": []
+        }
+      },
+      "both_calls": [
+        [
+          "BB00149",
+          6,
+          10,
+          19004,
+          10387,
+          false
+        ],
+        [
+          "BB00012",
+          170,
+          101,
+          26727,
+          60087,
+          false
+        ]
+      ],
+      "descriptive": {
+        "free": {
+          "occurrences": {
+            "windows": 1323749,
+            "word": 23106,
+            "arithmetic": 347,
+            "reprise_with_word": 43,
+            "both": 7
+          },
+          "distinct": {
+            "word": 21099,
+            "arithmetic": 340,
+            "reprise_with_word": 43,
+            "both": 7
+          }
+        },
+        "range": {
+          "occurrences": {
+            "windows": 298735,
+            "word": 6257,
+            "arithmetic": 61,
+            "both": 1,
+            "reprise_with_word": 2
+          },
+          "distinct": {
+            "word": 5875,
+            "arithmetic": 59,
+            "both": 1,
+            "reprise_with_word": 2
+          }
+        },
+        "same_length": {
+          "occurrences": {
+            "windows": 55224,
+            "word": 2115,
+            "arithmetic": 14,
+            "both": 1
+          },
+          "distinct": {
+            "word": 2011,
+            "arithmetic": 14,
+            "both": 1
+          }
+        },
+        "17": {
+          "occurrences": {
+            "windows": 14023,
+            "word": 441,
+            "arithmetic": 3,
+            "both": 1
+          },
+          "distinct": {
+            "word": 432,
+            "arithmetic": 3,
+            "both": 1
+          }
+        },
+        "19": {
+          "occurrences": {
+            "windows": 6479,
+            "word": 260,
+            "arithmetic": 3
+          },
+          "distinct": {
+            "word": 239,
+            "arithmetic": 3
+          }
+        }
+      },
+      "locations": {
+        "reprise_with_word": [
+          [
+            "BB00005",
+            400,
+            104,
+            13,
+            11
+          ],
+          [
+            "BB00133",
+            9,
+            119,
+            17,
+            12
+          ],
+          [
+            "BB00001",
+            3,
+            20,
+            14,
+            14
+          ],
+          [
+            "BB00001",
+            1444,
+            71,
+            12,
+            12
+          ],
+          [
+            "BB00008",
+            134,
+            12,
+            12,
+            13
+          ],
+          [
+            "BB00008",
+            261,
+            20,
+            16,
+            19
+          ],
+          [
+            "BB00008",
+            302,
+            108,
+            15,
+            16
+          ],
+          [
+            "BB00328",
+            2,
+            7,
+            14,
+            15
+          ],
+          [
+            "BB00328",
+            2,
+            11,
+            15,
+            14
+          ],
+          [
+            "BB00328",
+            2,
+            15,
+            14,
+            14
+          ],
+          [
+            "BB00328",
+            2,
+            19,
+            14,
+            14
+          ],
+          [
+            "BB00328",
+            2,
+            23,
+            14,
+            14
+          ],
+          [
+            "BB00328",
+            2,
+            27,
+            14,
+            14
+          ],
+          [
+            "BB00328",
+            2,
+            31,
+            14,
+            14
+          ],
+          [
+            "BB00328",
+            2,
+            35,
+            14,
+            14
+          ],
+          [
+            "BB00328",
+            2,
+            39,
+            14,
+            14
+          ],
+          [
+            "BB00328",
+            2,
+            43,
+            14,
+            14
+          ],
+          [
+            "BB00328",
+            2,
+            47,
+            14,
+            14
+          ],
+          [
+            "BB00328",
+            2,
+            51,
+            14,
+            14
+          ],
+          [
+            "BB00328",
+            2,
+            55,
+            14,
+            14
+          ],
+          [
+            "BB00328",
+            2,
+            59,
+            14,
+            14
+          ],
+          [
+            "BB00328",
+            2,
+            63,
+            14,
+            14
+          ],
+          [
+            "BB00328",
+            2,
+            67,
+            14,
+            14
+          ],
+          [
+            "BB00328",
+            2,
+            74,
+            15,
+            14
+          ],
+          [
+            "BB00328",
+            2,
+            78,
+            14,
+            14
+          ],
+          [
+            "BB00328",
+            2,
+            82,
+            14,
+            14
+          ],
+          [
+            "BB00328",
+            2,
+            86,
+            14,
+            14
+          ],
+          [
+            "BB00328",
+            2,
+            90,
+            14,
+            14
+          ],
+          [
+            "BB00328",
+            2,
+            94,
+            14,
+            14
+          ],
+          [
+            "BB00328",
+            2,
+            98,
+            14,
+            14
+          ],
+          [
+            "BB00328",
+            2,
+            102,
+            14,
+            14
+          ],
+          [
+            "BB00328",
+            2,
+            106,
+            14,
+            14
+          ],
+          [
+            "BB00198",
+            4,
+            103,
+            13,
+            12
+          ],
+          [
+            "BB00038",
+            36,
+            3,
+            23,
+            25
+          ],
+          [
+            "BB00168",
+            4,
+            78,
+            14,
+            12
+          ],
+          [
+            "BB00307",
+            8,
+            55,
+            16,
+            13
+          ],
+          [
+            "BB00003",
+            3095,
+            49,
+            31,
+            29
+          ],
+          [
+            "BB00003",
+            3095,
+            53,
+            29,
+            25
+          ],
+          [
+            "BB00003",
+            5186,
+            86,
+            13,
+            13
+          ],
+          [
+            "BB00011",
+            243,
+            11,
+            20,
+            15
+          ],
+          [
+            "BB00036",
+            44,
+            31,
+            21,
+            19
+          ],
+          [
+            "BB00290",
+            5,
+            15,
+            14,
+            9
+          ],
+          [
+            "BB00290",
+            5,
+            41,
+            15,
+            9
+          ]
+        ],
+        "both": [
+          [
+            "BB00005",
+            534,
+            80,
+            17,
+            17
+          ],
+          [
+            "BB00005",
+            1547,
+            23,
+            13,
+            16
+          ],
+          [
+            "BB00007",
+            570,
+            17,
+            12,
+            13
+          ],
+          [
+            "BB00008",
+            440,
+            53,
+            12,
+            18
+          ],
+          [
+            "BB00038",
+            24,
+            7,
+            12,
+            11
+          ],
+          [
+            "BB00055",
+            38,
+            45,
+            12,
+            11
+          ],
+          [
+            "BB00003",
+            3650,
+            94,
+            13,
+            14
+          ]
+        ]
+      }
+    },
+    "AB": {
+      "inputs": 138786,
+      "predictions": {
+        "arithmetic_and_word": {
+          "forecasts": 2937,
+          "support_other_than_first": 2937,
+          "no_shared_record": 2937,
+          "same_shape": 279,
+          "word_opportunity": 4,
+          "unique": 2764,
+          "distinct_right": 0,
+          "witnesses": []
+        },
+        "lower": {
+          "forecasts": 2928,
+          "support_other_than_first": 2928,
+          "no_shared_record": 2928,
+          "same_shape": 280,
+          "word_opportunity": 8,
+          "unique": 2705,
+          "distinct_right": 0,
+          "witnesses": []
+        },
+        "upper": {
+          "forecasts": 3045,
+          "support_other_than_first": 3045,
+          "no_shared_record": 3044,
+          "same_shape": 305,
+          "word_opportunity": 7,
+          "unique": 2813,
+          "distinct_right": 0,
+          "witnesses": []
+        },
+        "word_only": {
+          "forecasts": 7797,
+          "support_other_than_first": 7796,
+          "no_shared_record": 7792,
+          "same_shape": 823,
+          "word_opportunity": 5,
+          "unique": 7667,
+          "distinct_right": 0,
+          "witnesses": []
+        },
+        "number_only": {
+          "forecasts": 6669,
+          "support_other_than_first": 6669,
+          "no_shared_record": 6669,
+          "same_shape": 679,
+          "word_opportunity": 8,
+          "unique": 6396,
+          "distinct_right": 0,
+          "witnesses": []
+        },
+        "reprise": {
+          "forecasts": 620,
+          "support_other_than_first": 619,
+          "no_shared_record": 615,
+          "same_shape": 65,
+          "word_opportunity": 0,
+          "unique": 605,
+          "distinct_right": 0,
+          "witnesses": []
+        },
+        "both_rules": {
+          "forecasts": 2,
+          "support_other_than_first": 2,
+          "no_shared_record": 2,
+          "same_shape": 0,
+          "word_opportunity": 0,
+          "unique": 2,
+          "distinct_right": 0,
+          "witnesses": []
+        }
+      },
+      "both_calls": [
+        [
+          "AB03909",
+          1,
+          67,
+          36497,
+          7395,
+          false
+        ],
+        [
+          "AB07193",
+          1,
+          16,
+          119580,
+          10447,
+          false
+        ]
+      ],
+      "descriptive": {
+        "free": {
+          "occurrences": {
+            "windows": 1459941,
+            "arithmetic": 332,
+            "word": 12032,
+            "reprise_with_word": 34,
+            "both": 1
+          },
+          "distinct": {
+            "arithmetic": 332,
+            "word": 11886,
+            "reprise_with_word": 34,
+            "both": 1
+          }
+        },
+        "range": {
+          "occurrences": {
+            "windows": 540728,
+            "word": 4478,
+            "arithmetic": 117,
+            "reprise_with_word": 9
+          },
+          "distinct": {
+            "word": 4420,
+            "arithmetic": 117,
+            "reprise_with_word": 9
+          }
+        },
+        "same_length": {
+          "occurrences": {
+            "windows": 89306,
+            "word": 961,
+            "arithmetic": 29,
+            "reprise_with_word": 1
+          },
+          "distinct": {
+            "word": 955,
+            "arithmetic": 29,
+            "reprise_with_word": 1
+          }
+        },
+        "17": {
+          "occurrences": {
+            "windows": 20581,
+            "word": 206,
+            "arithmetic": 7
+          },
+          "distinct": {
+            "word": 205,
+            "arithmetic": 7
+          }
+        },
+        "19": {
+          "occurrences": {
+            "windows": 12998,
+            "word": 141,
+            "arithmetic": 4,
+            "reprise_with_word": 1
+          },
+          "distinct": {
+            "word": 139,
+            "arithmetic": 4,
+            "reprise_with_word": 1
+          }
+        }
+      },
+      "locations": {
+        "reprise_with_word": [
+          [
+            "AB01278",
+            1,
+            30,
+            15,
+            15
+          ],
+          [
+            "AB11653",
+            1,
+            35,
+            15,
+            17
+          ],
+          [
+            "AB00762",
+            3,
+            48,
+            16,
+            18
+          ],
+          [
+            "AB00762",
+            3,
+            56,
+            16,
+            17
+          ],
+          [
+            "AB00002",
+            20,
+            67,
+            13,
+            13
+          ],
+          [
+            "AB00002",
+            581,
+            58,
+            15,
+            15
+          ],
+          [
+            "AB00002",
+            581,
+            62,
+            15,
+            13
+          ],
+          [
+            "AB04785",
+            2,
+            30,
+            14,
+            13
+          ],
+          [
+            "AB00128",
+            6,
+            13,
+            13,
+            14
+          ],
+          [
+            "AB00128",
+            6,
+            17,
+            14,
+            14
+          ],
+          [
+            "AB04687",
+            1,
+            4,
+            13,
+            13
+          ],
+          [
+            "AB06217",
+            1,
+            23,
+            16,
+            15
+          ],
+          [
+            "AB01064",
+            6,
+            64,
+            14,
+            14
+          ],
+          [
+            "AB03792",
+            3,
+            8,
+            16,
+            17
+          ],
+          [
+            "AB03792",
+            3,
+            12,
+            17,
+            15
+          ],
+          [
+            "AB00065",
+            12,
+            15,
+            19,
+            19
+          ],
+          [
+            "AB00164",
+            2,
+            55,
+            15,
+            15
+          ],
+          [
+            "AB06670",
+            2,
+            14,
+            15,
+            15
+          ],
+          [
+            "AB00046",
+            6,
+            96,
+            14,
+            17
+          ],
+          [
+            "AB00046",
+            6,
+            100,
+            17,
+            18
+          ],
+          [
+            "AB00044",
+            10,
+            13,
+            13,
+            13
+          ],
+          [
+            "AB00191",
+            3,
+            75,
+            21,
+            20
+          ],
+          [
+            "AB01289",
+            4,
+            35,
+            14,
+            13
+          ],
+          [
+            "AB00010",
+            47,
+            65,
+            19,
+            17
+          ],
+          [
+            "AB01762",
+            2,
+            30,
+            14,
+            15
+          ],
+          [
+            "AB01762",
+            2,
+            34,
+            15,
+            15
+          ],
+          [
+            "AB02349",
+            2,
+            47,
+            15,
+            19
+          ],
+          [
+            "AB02349",
+            2,
+            51,
+            19,
+            15
+          ],
+          [
+            "AB03547",
+            1,
+            106,
+            19,
+            17
+          ],
+          [
+            "AB05549",
+            2,
+            33,
+            19,
+            18
+          ],
+          [
+            "AB03608",
+            2,
+            48,
+            13,
+            13
+          ],
+          [
+            "AB00699",
+            2,
+            24,
+            15,
+            15
+          ],
+          [
+            "AB00699",
+            2,
+            28,
+            15,
+            17
+          ],
+          [
+            "AB01081",
+            2,
+            63,
+            18,
+            14
+          ]
+        ],
+        "both": [
+          [
+            "AB08139",
+            1,
+            12,
+            14,
+            15
+          ]
+        ]
+      }
+    },
+    "IT": {
+      "inputs": 70618,
+      "predictions": {
+        "arithmetic_and_word": {
+          "forecasts": 1019,
+          "support_other_than_first": 906,
+          "no_shared_record": 830,
+          "same_shape": 78,
+          "word_opportunity": 7,
+          "unique": 735,
+          "distinct_right": 0,
+          "witnesses": []
+        },
+        "lower": {
+          "forecasts": 1126,
+          "support_other_than_first": 973,
+          "no_shared_record": 903,
+          "same_shape": 98,
+          "word_opportunity": 5,
+          "unique": 796,
+          "distinct_right": 0,
+          "witnesses": []
+        },
+        "upper": {
+          "forecasts": 1271,
+          "support_other_than_first": 1043,
+          "no_shared_record": 948,
+          "same_shape": 121,
+          "word_opportunity": 9,
+          "unique": 815,
+          "distinct_right": 0,
+          "witnesses": []
+        },
+        "word_only": {
+          "forecasts": 6734,
+          "support_other_than_first": 5879,
+          "no_shared_record": 5168,
+          "same_shape": 737,
+          "word_opportunity": 1,
+          "unique": 5236,
+          "distinct_right": 0,
+          "witnesses": []
+        },
+        "number_only": {
+          "forecasts": 4657,
+          "support_other_than_first": 4228,
+          "no_shared_record": 3927,
+          "same_shape": 411,
+          "word_opportunity": 7,
+          "unique": 3508,
+          "distinct_right": 0,
+          "witnesses": []
+        },
+        "reprise": {
+          "forecasts": 902,
+          "support_other_than_first": 736,
+          "no_shared_record": 724,
+          "same_shape": 88,
+          "word_opportunity": 8,
+          "unique": 593,
+          "distinct_right": 0,
+          "witnesses": []
+        },
+        "both_rules": {
+          "forecasts": 3,
+          "support_other_than_first": 3,
+          "no_shared_record": 3,
+          "same_shape": 0,
+          "word_opportunity": 0,
+          "unique": 1,
+          "distinct_right": 0,
+          "witnesses": []
+        }
+      },
+      "both_calls": [
+        [
+          "IT02",
+          3227,
+          154,
+          12565,
+          4966,
+          false
+        ],
+        [
+          "IT06",
+          975,
+          26,
+          12565,
+          4966,
+          false
+        ],
+        [
+          "IT07",
+          594,
+          73,
+          12565,
+          4966,
+          false
+        ]
+      ],
+      "descriptive": {
+        "free": {
+          "occurrences": {
+            "windows": 1007577,
+            "word": 29285,
+            "arithmetic": 287,
+            "both": 19,
+            "reprise_with_word": 4
+          },
+          "distinct": {
+            "word": 22033,
+            "arithmetic": 238,
+            "both": 13,
+            "reprise_with_word": 4
+          }
+        },
+        "range": {
+          "occurrences": {
+            "windows": 268692,
+            "word": 5919,
+            "arithmetic": 71,
+            "both": 2
+          },
+          "distinct": {
+            "word": 4562,
+            "arithmetic": 63,
+            "both": 2
+          }
+        },
+        "same_length": {
+          "occurrences": {
+            "windows": 48764,
+            "word": 1518,
+            "arithmetic": 7,
+            "both": 1
+          },
+          "distinct": {
+            "word": 1158,
+            "arithmetic": 7,
+            "both": 1
+          }
+        },
+        "17": {
+          "occurrences": {
+            "windows": 11446,
+            "arithmetic": 1,
+            "word": 293
+          },
+          "distinct": {
+            "arithmetic": 1,
+            "word": 213
+          }
+        },
+        "19": {
+          "occurrences": {
+            "windows": 6214,
+            "word": 151,
+            "arithmetic": 1
+          },
+          "distinct": {
+            "word": 112,
+            "arithmetic": 1
+          }
+        }
+      },
+      "locations": {
+        "both": [
+          [
+            "IT01",
+            3266,
+            18,
+            16,
+            21
+          ],
+          [
+            "IT02",
+            1212,
+            3,
+            15,
+            14
+          ],
+          [
+            "IT02",
+            1908,
+            7,
+            17,
+            15
+          ],
+          [
+            "IT06",
+            3022,
+            43,
+            14,
+            15
+          ],
+          [
+            "IT06",
+            7452,
+            1,
+            10,
+            12
+          ],
+          [
+            "IT07",
+            203,
+            118,
+            21,
+            21
+          ],
+          [
+            "IT07",
+            364,
+            40,
+            12,
+            11
+          ],
+          [
+            "IT08",
+            848,
+            12,
+            14,
+            12
+          ],
+          [
+            "IT08",
+            5989,
+            8,
+            12,
+            13
+          ],
+          [
+            "IT08",
+            6658,
+            78,
+            13,
+            14
+          ],
+          [
+            "IT08",
+            7523,
+            25,
+            13,
+            13
+          ],
+          [
+            "IT09",
+            1192,
+            2,
+            15,
+            15
+          ],
+          [
+            "IT09",
+            4352,
+            28,
+            16,
+            11
+          ]
+        ],
+        "reprise_with_word": [
+          [
+            "IT02",
+            3513,
+            49,
+            16,
+            15
+          ],
+          [
+            "IT06",
+            3206,
+            11,
+            16,
+            15
+          ],
+          [
+            "IT06",
+            8506,
+            14,
+            13,
+            10
+          ],
+          [
+            "IT07",
+            656,
+            26,
+            17,
+            15
+          ]
+        ]
+      }
+    }
+  }
+}
