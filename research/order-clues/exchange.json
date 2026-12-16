@@ -1,0 +1,1790 @@
+{
+  "draws": 9999,
+  "excluded": [
+    "بيلن",
+    "دحمم"
+  ],
+  "table": {
+    "ا": 1,
+    "ب": 2,
+    "ج": 3,
+    "د": 4,
+    "ه": 5,
+    "و": 6,
+    "ز": 7,
+    "ح": 8,
+    "ط": 9,
+    "ي": 10,
+    "ك": 20,
+    "ل": 30,
+    "م": 40,
+    "ن": 50,
+    "س": 60,
+    "ع": 70,
+    "ف": 80,
+    "ص": 90,
+    "ق": 100,
+    "ر": 200,
+    "ش": 300,
+    "ت": 400,
+    "ث": 500,
+    "خ": 600,
+    "ذ": 700,
+    "ض": 800,
+    "ظ": 900,
+    "غ": 1000
+  },
+  "BB": {
+    "4": {
+      "distinct_contexts": 695,
+      "counts": {
+        "eligible_context_pairs": 21125,
+        "permutation_or_variants": 117
+      },
+      "word_pairs": 20718,
+      "word_pairs_equal": 32,
+      "differences_all": 17403,
+      "differences_without_known": 17403,
+      "equal_all": 30,
+      "equal_without_known": 30,
+      "has_excluded": false,
+      "matches": [
+        {
+          "delta": [
+            "ازلف",
+            "حينن"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "ازلافه",
+                "حنانية"
+              ],
+              "value": 124,
+              "example": [
+                [
+                  "BB00016",
+                  385,
+                  19
+                ],
+                [
+                  "BB00003",
+                  1374,
+                  21
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "بدع",
+            "ويس"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "ابداعه",
+                "اسوائه"
+              ],
+              "value": 83,
+              "example": [
+                [
+                  "BB00016",
+                  89,
+                  16
+                ],
+                [
+                  "BB00003",
+                  4032,
+                  21
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "بدع",
+            "وكن"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "بدعه",
+                "كونه"
+              ],
+              "value": 81,
+              "example": [
+                [
+                  "BB00003",
+                  542,
+                  22
+                ],
+                [
+                  "BB00016",
+                  156,
+                  16
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "به",
+            "جد"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "ابراهه",
+                "اجراده"
+              ],
+              "value": 214,
+              "example": [
+                [
+                  "BB00016",
+                  120,
+                  19
+                ],
+                [
+                  "BB00003",
+                  2511,
+                  50
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "بحص",
+            "ييف"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "اصحابه",
+                "افيائه"
+              ],
+              "value": 107,
+              "example": [
+                [
+                  "BB00003",
+                  2072,
+                  22
+                ],
+                [
+                  "BB00016",
+                  423,
+                  19
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "بحص",
+            "يمن"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "اصحابه",
+                "انمائه"
+              ],
+              "value": 107,
+              "example": [
+                [
+                  "BB00003",
+                  2072,
+                  22
+                ],
+                [
+                  "BB00016",
+                  419,
+                  19
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "بحر",
+            "لفق"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "احباره",
+                "افلاقه"
+              ],
+              "value": 217,
+              "example": [
+                [
+                  "BB00016",
+                  405,
+                  19
+                ],
+                [
+                  "BB00003",
+                  3885,
+                  23
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "بطي",
+            "وزح"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "احوازه",
+                "اطيابه"
+              ],
+              "value": 28,
+              "example": [
+                [
+                  "BB00003",
+                  5291,
+                  21
+                ],
+                [
+                  "BB00016",
+                  312,
+                  16
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "بي",
+            "دح"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "ابوائه",
+                "اوحاده"
+              ],
+              "value": 25,
+              "example": [
+                [
+                  "BB00016",
+                  401,
+                  19
+                ],
+                [
+                  "BB00005",
+                  132,
+                  14
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "جي",
+            "وز"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "ارجائه",
+                "اوزاره"
+              ],
+              "value": 220,
+              "example": [
+                [
+                  "BB00003",
+                  2034,
+                  22
+                ],
+                [
+                  "BB00016",
+                  400,
+                  19
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "ددر",
+            "حقق"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "احقاقه",
+                "ارداده"
+              ],
+              "value": 215,
+              "example": [
+                [
+                  "BB00003",
+                  863,
+                  22
+                ],
+                [
+                  "BB00016",
+                  322,
+                  19
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "دور",
+            "لفق"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "ادواره",
+                "افلاقه"
+              ],
+              "value": 217,
+              "example": [
+                [
+                  "BB00016",
+                  383,
+                  19
+                ],
+                [
+                  "BB00003",
+                  3885,
+                  23
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "دي",
+            "زز"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "ادعائه",
+                "اعزازه"
+              ],
+              "value": 91,
+              "example": [
+                [
+                  "BB00003",
+                  3419,
+                  21
+                ],
+                [
+                  "BB00016",
+                  54,
+                  16
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "ين",
+            "لل"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "اجلاله",
+                "انجائه"
+              ],
+              "value": 70,
+              "example": [
+                [
+                  "BB00005",
+                  714,
+                  15
+                ],
+                [
+                  "BB00003",
+                  4673,
+                  21
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "ينق",
+            "مسس"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "اقنائه",
+                "امساسه"
+              ],
+              "value": 167,
+              "example": [
+                [
+                  "BB00003",
+                  4643,
+                  20
+                ],
+                [
+                  "BB00016",
+                  412,
+                  16
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "يف",
+            "لس"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "اسلاكه",
+                "اكفائه"
+              ],
+              "value": 117,
+              "example": [
+                [
+                  "BB00016",
+                  376,
+                  16
+                ],
+                [
+                  "BB00003",
+                  3387,
+                  21
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "يف",
+            "من"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "افيائه",
+                "انمائه"
+              ],
+              "value": 107,
+              "example": [
+                [
+                  "BB00003",
+                  5329,
+                  21
+                ],
+                [
+                  "BB00016",
+                  419,
+                  19
+                ]
+              ],
+              "contexts": 1
+            },
+            {
+              "words": [
+                "في",
+                "من"
+              ],
+              "value": 90,
+              "example": [
+                [
+                  "BB00003",
+                  1504,
+                  17
+                ],
+                [
+                  "BB00294",
+                  2,
+                  106
+                ]
+              ],
+              "contexts": 5
+            },
+            {
+              "words": [
+                "فيه",
+                "منه"
+              ],
+              "value": 95,
+              "example": [
+                [
+                  "BB00654",
+                  2,
+                  17
+                ],
+                [
+                  "BB00003",
+                  2980,
+                  26
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "يفص",
+            "لنق"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "اصفائه",
+                "القانه"
+              ],
+              "value": 187,
+              "example": [
+                [
+                  "BB00016",
+                  404,
+                  19
+                ],
+                [
+                  "BB00003",
+                  2602,
+                  28
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "يص",
+            "مس"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "تسلم",
+                "تصلي"
+              ],
+              "value": 530,
+              "example": [
+                [
+                  "BB00018",
+                  52,
+                  7
+                ],
+                [
+                  "BB00077",
+                  7,
+                  61
+                ]
+              ],
+              "contexts": 2
+            }
+          ]
+        },
+        {
+          "delta": [
+            "يق",
+            "لف"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "فضاله",
+                "قضائه"
+              ],
+              "value": 916,
+              "example": [
+                [
+                  "BB00016",
+                  129,
+                  16
+                ],
+                [
+                  "BB00003",
+                  1812,
+                  22
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "يق",
+            "مع"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "اقنائه",
+                "انعامه"
+              ],
+              "value": 167,
+              "example": [
+                [
+                  "BB00016",
+                  250,
+                  16
+                ],
+                [
+                  "BB00003",
+                  4609,
+                  22
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "كن",
+            "لم"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "اكنازه",
+                "الزامه"
+              ],
+              "value": 84,
+              "example": [
+                [
+                  "BB00003",
+                  3067,
+                  21
+                ],
+                [
+                  "BB00016",
+                  379,
+                  19
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "كف",
+            "مس"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "اسمائه",
+                "اكفائه"
+              ],
+              "value": 117,
+              "example": [
+                [
+                  "BB00016",
+                  409,
+                  16
+                ],
+                [
+                  "BB00003",
+                  3387,
+                  21
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "لع",
+            "نن"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "علمه",
+                "مننه"
+              ],
+              "value": 145,
+              "example": [
+                [
+                  "BB00003",
+                  3195,
+                  15
+                ],
+                [
+                  "BB00016",
+                  119,
+                  19
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "ممت",
+            "فقش"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "اتمامه",
+                "اشفاقه"
+              ],
+              "value": 487,
+              "example": [
+                [
+                  "BB00016",
+                  359,
+                  19
+                ],
+                [
+                  "BB00003",
+                  3770,
+                  21
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "مق",
+            "سف"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "انسافه",
+                "انقامه"
+              ],
+              "value": 197,
+              "example": [
+                [
+                  "BB00016",
+                  391,
+                  16
+                ],
+                [
+                  "BB00003",
+                  4097,
+                  21
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "نع",
+            "سس"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "امساسه",
+                "انعامه"
+              ],
+              "value": 167,
+              "example": [
+                [
+                  "BB00016",
+                  412,
+                  16
+                ],
+                [
+                  "BB00003",
+                  4609,
+                  22
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "نق",
+            "عف"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "افعاله",
+                "القانه"
+              ],
+              "value": 187,
+              "example": [
+                [
+                  "BB00016",
+                  374,
+                  16
+                ],
+                [
+                  "BB00003",
+                  2602,
+                  28
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "قش",
+            "رر"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "اشفاقه",
+                "افراره"
+              ],
+              "value": 487,
+              "example": [
+                [
+                  "BB00003",
+                  3770,
+                  21
+                ],
+                [
+                  "BB00016",
+                  394,
+                  16
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "قت",
+            "رش"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "افتاقه",
+                "افراشه"
+              ],
+              "value": 587,
+              "example": [
+                [
+                  "BB00003",
+                  3916,
+                  21
+                ],
+                [
+                  "BB00016",
+                  421,
+                  19
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        }
+      ],
+      "controls": {
+        "all": {
+          "mean": 21.28852885288529,
+          "at_least": 708,
+          "tail": 0.0709,
+          "range": [
+            4,
+            50
+          ],
+          "histogram": [
+            [
+              4,
+              1
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              15
+            ],
+            [
+              9,
+              27
+            ],
+            [
+              10,
+              61
+            ],
+            [
+              11,
+              74
+            ],
+            [
+              12,
+              142
+            ],
+            [
+              13,
+              222
+            ],
+            [
+              14,
+              316
+            ],
+            [
+              15,
+              423
+            ],
+            [
+              16,
+              516
+            ],
+            [
+              17,
+              623
+            ],
+            [
+              18,
+              772
+            ],
+            [
+              19,
+              775
+            ],
+            [
+              20,
+              733
+            ],
+            [
+              21,
+              729
+            ],
+            [
+              22,
+              732
+            ],
+            [
+              23,
+              692
+            ],
+            [
+              24,
+              598
+            ],
+            [
+              25,
+              511
+            ],
+            [
+              26,
+              450
+            ],
+            [
+              27,
+              353
+            ],
+            [
+              28,
+              301
+            ],
+            [
+              29,
+              219
+            ],
+            [
+              30,
+              187
+            ],
+            [
+              31,
+              143
+            ],
+            [
+              32,
+              103
+            ],
+            [
+              33,
+              76
+            ],
+            [
+              34,
+              61
+            ],
+            [
+              35,
+              38
+            ],
+            [
+              36,
+              35
+            ],
+            [
+              37,
+              20
+            ],
+            [
+              38,
+              9
+            ],
+            [
+              39,
+              9
+            ],
+            [
+              40,
+              10
+            ],
+            [
+              41,
+              5
+            ],
+            [
+              42,
+              6
+            ],
+            [
+              44,
+              3
+            ],
+            [
+              47,
+              1
+            ],
+            [
+              48,
+              1
+            ],
+            [
+              50,
+              1
+            ]
+          ]
+        },
+        "decades": {
+          "mean": 24.513851385138516,
+          "at_least": 1808,
+          "tail": 0.1809,
+          "range": [
+            8,
+            53
+          ],
+          "histogram": [
+            [
+              8,
+              2
+            ],
+            [
+              10,
+              6
+            ],
+            [
+              11,
+              12
+            ],
+            [
+              12,
+              28
+            ],
+            [
+              13,
+              48
+            ],
+            [
+              14,
+              90
+            ],
+            [
+              15,
+              154
+            ],
+            [
+              16,
+              245
+            ],
+            [
+              17,
+              333
+            ],
+            [
+              18,
+              396
+            ],
+            [
+              19,
+              506
+            ],
+            [
+              20,
+              586
+            ],
+            [
+              21,
+              669
+            ],
+            [
+              22,
+              720
+            ],
+            [
+              23,
+              751
+            ],
+            [
+              24,
+              765
+            ],
+            [
+              25,
+              689
+            ],
+            [
+              26,
+              674
+            ],
+            [
+              27,
+              574
+            ],
+            [
+              28,
+              540
+            ],
+            [
+              29,
+              403
+            ],
+            [
+              30,
+              420
+            ],
+            [
+              31,
+              315
+            ],
+            [
+              32,
+              235
+            ],
+            [
+              33,
+              195
+            ],
+            [
+              34,
+              174
+            ],
+            [
+              35,
+              124
+            ],
+            [
+              36,
+              99
+            ],
+            [
+              37,
+              73
+            ],
+            [
+              38,
+              46
+            ],
+            [
+              39,
+              40
+            ],
+            [
+              40,
+              41
+            ],
+            [
+              41,
+              10
+            ],
+            [
+              42,
+              21
+            ],
+            [
+              43,
+              9
+            ],
+            [
+              45,
+              1
+            ],
+            [
+              46,
+              1
+            ],
+            [
+              47,
+              1
+            ],
+            [
+              48,
+              1
+            ],
+            [
+              50,
+              1
+            ],
+            [
+              53,
+              1
+            ]
+          ]
+        }
+      },
+      "conservative": 0.1809,
+      "holm": 0.1809
+    },
+    "6": {
+      "distinct_contexts": 234,
+      "counts": {
+        "eligible_context_pairs": 1997,
+        "permutation_or_variants": 49
+      },
+      "word_pairs": 1938,
+      "word_pairs_equal": 3,
+      "differences_all": 1773,
+      "differences_without_known": 1773,
+      "equal_all": 3,
+      "equal_without_known": 3,
+      "has_excluded": false
+    },
+    "2": {
+      "distinct_contexts": 6013,
+      "counts": {
+        "eligible_context_pairs": 101658,
+        "permutation_or_variants": 433,
+        "known_context_pairs": 1
+      },
+      "word_pairs": 97188,
+      "word_pairs_equal": 164,
+      "differences_all": 55570,
+      "differences_without_known": 55569,
+      "equal_all": 89,
+      "equal_without_known": 88,
+      "has_excluded": true
+    }
+  },
+  "BH": {
+    "4": {
+      "distinct_contexts": 2446,
+      "counts": {
+        "permutation_or_variants": 106,
+        "eligible_context_pairs": 2963,
+        "known_context_pairs": 1
+      },
+      "word_pairs": 1807,
+      "word_pairs_equal": 6,
+      "differences_all": 1338,
+      "differences_without_known": 1337,
+      "equal_all": 6,
+      "equal_without_known": 5,
+      "has_excluded": true,
+      "matches": [
+        {
+          "delta": [
+            "اي",
+            "هو"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "فرمايد",
+                "فرموده"
+              ],
+              "value": 335,
+              "example": [
+                [
+                  "BH00814",
+                  7,
+                  34
+                ],
+                [
+                  "BH11742",
+                  5,
+                  9
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "امس",
+            "هوص"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "السلام",
+                "الصلوة"
+              ],
+              "value": 162,
+              "example": [
+                [
+                  "BH04418",
+                  1,
+                  5
+                ],
+                [
+                  "BH07396",
+                  1,
+                  5
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "بيلن",
+            "دحمم"
+          ],
+          "known": true,
+          "entries": [
+            {
+              "words": [
+                "محمد",
+                "نبيل"
+              ],
+              "value": 92,
+              "example": [
+                [
+                  "BH00029",
+                  17,
+                  240
+                ],
+                [
+                  "BH04148",
+                  2,
+                  19
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "يف",
+            "من"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "في",
+                "من"
+              ],
+              "value": 90,
+              "example": [
+                [
+                  "BH04827",
+                  3,
+                  9
+                ],
+                [
+                  "BH04554",
+                  2,
+                  158
+                ]
+              ],
+              "contexts": 5
+            }
+          ]
+        },
+        {
+          "delta": [
+            "لع",
+            "مس"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "سمو",
+                "علو"
+              ],
+              "value": 106,
+              "example": [
+                [
+                  "BH01899",
+                  2,
+                  30
+                ],
+                [
+                  "BH00375",
+                  2,
+                  69
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        },
+        {
+          "delta": [
+            "لع",
+            "نن"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "العلام",
+                "المنان"
+              ],
+              "value": 172,
+              "example": [
+                [
+                  "BH01826",
+                  2,
+                  112
+                ],
+                [
+                  "BH02581",
+                  2,
+                  28
+                ]
+              ],
+              "contexts": 2
+            }
+          ]
+        }
+      ],
+      "controls": {
+        "all": {
+          "mean": 1.5318531853185318,
+          "at_least": 225,
+          "tail": 0.0226,
+          "range": [
+            0,
+            9
+          ],
+          "histogram": [
+            [
+              0,
+              2226
+            ],
+            [
+              1,
+              3278
+            ],
+            [
+              2,
+              2474
+            ],
+            [
+              3,
+              1305
+            ],
+            [
+              4,
+              491
+            ],
+            [
+              5,
+              165
+            ],
+            [
+              6,
+              42
+            ],
+            [
+              7,
+              12
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              9,
+              3
+            ]
+          ]
+        },
+        "decades": {
+          "mean": 1.841884188418842,
+          "at_least": 380,
+          "tail": 0.0381,
+          "range": [
+            0,
+            8
+          ],
+          "histogram": [
+            [
+              0,
+              1581
+            ],
+            [
+              1,
+              2903
+            ],
+            [
+              2,
+              2703
+            ],
+            [
+              3,
+              1668
+            ],
+            [
+              4,
+              764
+            ],
+            [
+              5,
+              270
+            ],
+            [
+              6,
+              79
+            ],
+            [
+              7,
+              24
+            ],
+            [
+              8,
+              7
+            ]
+          ]
+        }
+      },
+      "conservative": 0.0381,
+      "holm": 0.0762
+    },
+    "6": {
+      "distinct_contexts": 350,
+      "counts": {
+        "eligible_context_pairs": 363,
+        "permutation_or_variants": 71
+      },
+      "word_pairs": 280,
+      "word_pairs_equal": 0,
+      "differences_all": 179,
+      "differences_without_known": 179,
+      "equal_all": 0,
+      "equal_without_known": 0,
+      "has_excluded": false
+    },
+    "2": {
+      "distinct_contexts": 42350,
+      "counts": {
+        "eligible_context_pairs": 92359,
+        "permutation_or_variants": 557,
+        "known_context_pairs": 23
+      },
+      "word_pairs": 46394,
+      "word_pairs_equal": 85,
+      "differences_all": 34263,
+      "differences_without_known": 34262,
+      "equal_all": 58,
+      "equal_without_known": 57,
+      "has_excluded": true
+    }
+  },
+  "AB": {
+    "4": {
+      "distinct_contexts": 176,
+      "counts": {
+        "eligible_context_pairs": 198,
+        "permutation_or_variants": 32
+      },
+      "word_pairs": 177,
+      "word_pairs_equal": 1,
+      "differences_all": 159,
+      "differences_without_known": 159,
+      "equal_all": 1,
+      "equal_without_known": 1,
+      "has_excluded": false,
+      "matches": [
+        {
+          "delta": [
+            "اي",
+            "هو"
+          ],
+          "known": false,
+          "entries": [
+            {
+              "words": [
+                "نمايد",
+                "نموده"
+              ],
+              "value": 105,
+              "example": [
+                [
+                  "AB01815",
+                  5,
+                  25
+                ],
+                [
+                  "AB04515",
+                  1,
+                  64
+                ]
+              ],
+              "contexts": 1
+            }
+          ]
+        }
+      ],
+      "controls": {
+        "all": {
+          "mean": 0.16911691169116913,
+          "at_least": 1566,
+          "tail": 0.1567,
+          "range": [
+            0,
+            3
+          ],
+          "histogram": [
+            [
+              0,
+              8433
+            ],
+            [
+              1,
+              1450
+            ],
+            [
+              2,
+              107
+            ],
+            [
+              3,
+              9
+            ]
+          ]
+        },
+        "decades": {
+          "mean": 0.11231123112311231,
+          "at_least": 1049,
+          "tail": 0.105,
+          "range": [
+            0,
+            4
+          ],
+          "histogram": [
+            [
+              0,
+              8950
+            ],
+            [
+              1,
+              982
+            ],
+            [
+              2,
+              61
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        }
+      },
+      "conservative": 0.1567
+    }
+  },
+  "both_excluding_known": [
+    [
+      "يف",
+      "من"
+    ],
+    [
+      "لع",
+      "نن"
+    ]
+  ]
+}
