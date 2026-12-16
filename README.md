@@ -4,6 +4,8 @@ Word of God investigates letter patterns, numerical values, and manuscript layou
 
 **The research has yet to establish a cipher or decode a message.** Word of God is an independent research project with no Bahá’í institutional affiliation. [Project homepage](https://www.empyrien.com/wordofgod/)
 
+**How to test an unknown reading.** Fix the method and leave the wording open. Can readers independently make sense of the Arabic or Persian in the order recovered, even when it is only part of a longer sentence? [Standing reading protocol](READING.md)
+
 ## Sources, methods, and results
 
 - **Original texts.** Read the editions in the Bahá’í Reference Library and manuscript facsimiles of corresponding chapters of the two Bayáns. [Qayyúmu’l-Asmáʾ selections](https://www.bahai.org/fa/library/authoritative-texts/the-bab/selections-writings-bab/3) · [Kitáb-i-Aqdas](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/kitab-i-aqdas) · [Hidden Words](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/hidden-words) · [Arabic Bayán VII.1](https://www.datocms-assets.com/74307/1659043380-inba_v043.pdf#page=31) · [Persian Bayán VII.1](https://www.datocms-assets.com/74307/1741865146-inba_v062-full-doc.pdf#page=242)
