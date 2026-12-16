@@ -1,0 +1,5 @@
+# What the first seven sectors actually allow
+
+After the [plan](three-spokes-plan.md) I inspected spokes 1, 19, 10 and then 2, 18, 3, 17 in that order in the specified print. On track 5 I see ب م ر س ی م ح and on track 6 ف س ح ر و د د, as expected. On track 7 I see **no unambiguous central letters** in those positions. There are small marks near the inner rim (including three short strokes at 1) and the ends of words or dots entering from the central text. No basis to enter a single definite letter in the test. In particular a word touching the border does not supply a free choice of letters. The lists remain unconstrained. This does not score as a successful prediction from three spokes.
+
+Before seeing 4 through 9 and 11 through 16 I expect the same absence of a letter series in the remaining part of ring seven. I will check these alongside the planned sixth-ring sequence. An unfilled field in a print that allows a choice by its owner would make sense. It would say nothing at all about whether a completed example had that series.
