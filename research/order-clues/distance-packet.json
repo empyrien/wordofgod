@@ -1,0 +1,80 @@
+{
+  "pages": [
+    {
+      "n": 35,
+      "types": {
+        "adjacent6": 4,
+        "supplement": 1,
+        "next": 4,
+        "planned": 3,
+        "adjacent8": 3,
+        "authored": 5,
+        "rotated": 4,
+        "baseline": 1,
+        "ordinary": 6,
+        "permuted": 4
+      },
+      "sha256": "540137e4577d605e446c072b43e1d9817dea92f75c40eb60bf9bdf12cd91bce0"
+    },
+    {
+      "n": 35,
+      "types": {
+        "adjacent8": 4,
+        "authored": 6,
+        "permuted": 4,
+        "ordinary": 6,
+        "rotated": 5,
+        "planned": 3,
+        "next": 4,
+        "adjacent6": 3
+      },
+      "sha256": "e2c268066c85d552a906ec118048929a0cdf9d7cfd178c0422eee11bfc84e64f"
+    },
+    {
+      "n": 35,
+      "types": {
+        "rotated": 3,
+        "ordinary": 6,
+        "supplement": 1,
+        "adjacent6": 3,
+        "baseline": 1,
+        "next": 4,
+        "authored": 6,
+        "planned": 3,
+        "adjacent8": 3,
+        "permuted": 5
+      },
+      "sha256": "84a236f54126ff790c684e4f044568886cf5d39977ecfbae982692f35c7e28dd"
+    },
+    {
+      "n": 35,
+      "types": {
+        "baseline": 1,
+        "permuted": 4,
+        "adjacent8": 3,
+        "rotated": 5,
+        "ordinary": 6,
+        "next": 3,
+        "planned": 3,
+        "authored": 7,
+        "adjacent6": 3
+      },
+      "sha256": "a4f085ad5cc1d44f07ab8b4c30a1fbb1a0590d2ca50ec4a000ce6d252fce0a8d"
+    }
+  ],
+  "n": 166,
+  "distinct": 140,
+  "all": {
+    "adjacent6": 13,
+    "planned": 12,
+    "permuted": 17,
+    "rotated": 17,
+    "next": 15,
+    "adjacent8": 39,
+    "supplement": 2,
+    "baseline": 3,
+    "authored": 24,
+    "ordinary": 24
+  },
+  "note": "Every tied start kept. Byte-identical strings sent once each to readers, with multiple coordinates linked to one identifier. The separator after each 15 is a reading aid and says nothing about sentence boundaries. Positions count from one. For distance-A and distance-P these positions are relative to the extracted central 45 words of the independent test example."
+}

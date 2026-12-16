@@ -1,0 +1,928 @@
+{
+  "note": "Same AI model (gpt-6.2-sol) in separate masked sessions, no human review. Each session chose from four shuffled options for each subject. Zero denotes opaque or incompatible, one plausible, two particularly apt. Preserve reader preference independently of ratings and leave errors unchanged. Wrapping to row one is a control. Slopes 0, 1, -1 and 2 correspond to gaps 1, 7, -5 and 13.",
+  "table": {
+    "0": {
+      "unique": {
+        "a": 13,
+        "b": 11,
+        "joint": 11,
+        "both_rows": [
+          1,
+          2,
+          4,
+          6,
+          9,
+          10,
+          11,
+          19,
+          20,
+          21,
+          23
+        ]
+      },
+      "plausible": {
+        "a": 19,
+        "b": 20,
+        "joint": 18,
+        "both_rows": [
+          1,
+          2,
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ]
+      },
+      "strong": {
+        "a": 14,
+        "b": 12,
+        "joint": 12,
+        "both_rows": [
+          1,
+          2,
+          4,
+          6,
+          9,
+          10,
+          11,
+          19,
+          20,
+          21,
+          22,
+          23
+        ]
+      }
+    },
+    "1": {
+      "unique": {
+        "a": 3,
+        "b": 4,
+        "joint": 3,
+        "both_rows": [
+          3,
+          7,
+          17
+        ]
+      },
+      "plausible": {
+        "a": 14,
+        "b": 18,
+        "joint": 14,
+        "both_rows": [
+          1,
+          3,
+          4,
+          5,
+          7,
+          8,
+          10,
+          11,
+          15,
+          17,
+          19,
+          20,
+          21,
+          22
+        ]
+      },
+      "strong": {
+        "a": 3,
+        "b": 4,
+        "joint": 3,
+        "both_rows": [
+          3,
+          7,
+          17
+        ]
+      }
+    },
+    "-1": {
+      "unique": {
+        "a": 2,
+        "b": 3,
+        "joint": 2,
+        "both_rows": [
+          5,
+          12
+        ]
+      },
+      "plausible": {
+        "a": 13,
+        "b": 17,
+        "joint": 12,
+        "both_rows": [
+          2,
+          4,
+          5,
+          7,
+          9,
+          10,
+          12,
+          13,
+          14,
+          21,
+          22,
+          23
+        ]
+      },
+      "strong": {
+        "a": 2,
+        "b": 4,
+        "joint": 2,
+        "both_rows": [
+          5,
+          12
+        ]
+      }
+    },
+    "2": {
+      "unique": {
+        "a": 2,
+        "b": 3,
+        "joint": 2,
+        "both_rows": [
+          14,
+          18
+        ]
+      },
+      "plausible": {
+        "a": 16,
+        "b": 19,
+        "joint": 15,
+        "both_rows": [
+          1,
+          4,
+          5,
+          7,
+          8,
+          9,
+          12,
+          13,
+          14,
+          17,
+          18,
+          19,
+          21,
+          22,
+          23
+        ]
+      },
+      "strong": {
+        "a": 3,
+        "b": 3,
+        "joint": 2,
+        "both_rows": [
+          14,
+          18
+        ]
+      }
+    }
+  },
+  "n_best": {
+    "a": {
+      "0": 1,
+      "1": 20,
+      "2": 2
+    },
+    "b": {
+      "1": 21,
+      "2": 2
+    }
+  },
+  "preferred_below_max": [],
+  "rows": [
+    {
+      "subject": 1,
+      "readers": {
+        "a": {
+          "uid": "0F16FCE3",
+          "points": {
+            "1": 1,
+            "-1": 0,
+            "2": 1,
+            "0": 2
+          },
+          "best": [
+            0
+          ]
+        },
+        "b": {
+          "uid": "8FDE55DD",
+          "points": {
+            "1": 1,
+            "2": 1,
+            "0": 2,
+            "-1": 0
+          },
+          "best": [
+            0
+          ]
+        }
+      }
+    },
+    {
+      "subject": 2,
+      "readers": {
+        "a": {
+          "uid": "CDD01D53",
+          "points": {
+            "0": 2,
+            "-1": 1,
+            "1": 0,
+            "2": 0
+          },
+          "best": [
+            0
+          ]
+        },
+        "b": {
+          "uid": "346DEDB5",
+          "points": {
+            "1": 0,
+            "2": 1,
+            "0": 2,
+            "-1": 1
+          },
+          "best": [
+            0
+          ]
+        }
+      }
+    },
+    {
+      "subject": 3,
+      "readers": {
+        "a": {
+          "uid": "13AD7F5C",
+          "points": {
+            "1": 2,
+            "2": 1,
+            "0": 0,
+            "-1": 0
+          },
+          "best": [
+            1
+          ]
+        },
+        "b": {
+          "uid": "F27D3EF7",
+          "points": {
+            "-1": 1,
+            "0": 0,
+            "1": 2,
+            "2": 0
+          },
+          "best": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "subject": 4,
+      "readers": {
+        "a": {
+          "uid": "D4E7138C",
+          "points": {
+            "2": 1,
+            "-1": 1,
+            "1": 1,
+            "0": 2
+          },
+          "best": [
+            0
+          ]
+        },
+        "b": {
+          "uid": "04998B5A",
+          "points": {
+            "1": 1,
+            "2": 1,
+            "-1": 1,
+            "0": 2
+          },
+          "best": [
+            0
+          ]
+        }
+      }
+    },
+    {
+      "subject": 5,
+      "readers": {
+        "a": {
+          "uid": "D7A6127C",
+          "points": {
+            "0": 1,
+            "2": 1,
+            "-1": 2,
+            "1": 1
+          },
+          "best": [
+            -1
+          ]
+        },
+        "b": {
+          "uid": "10635F49",
+          "points": {
+            "2": 1,
+            "0": 0,
+            "1": 1,
+            "-1": 2
+          },
+          "best": [
+            -1
+          ]
+        }
+      }
+    },
+    {
+      "subject": 6,
+      "readers": {
+        "a": {
+          "uid": "EE35B632",
+          "points": {
+            "1": 0,
+            "-1": 0,
+            "2": 0,
+            "0": 2
+          },
+          "best": [
+            0
+          ]
+        },
+        "b": {
+          "uid": "8221684C",
+          "points": {
+            "1": 0,
+            "2": 1,
+            "0": 2,
+            "-1": 0
+          },
+          "best": [
+            0
+          ]
+        }
+      }
+    },
+    {
+      "subject": 7,
+      "readers": {
+        "a": {
+          "uid": "B2C88E01",
+          "points": {
+            "2": 1,
+            "-1": 1,
+            "0": 1,
+            "1": 2
+          },
+          "best": [
+            1
+          ]
+        },
+        "b": {
+          "uid": "E36AEF0E",
+          "points": {
+            "2": 1,
+            "1": 2,
+            "-1": 1,
+            "0": 1
+          },
+          "best": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "subject": 8,
+      "readers": {
+        "a": {
+          "uid": "A4D3AC25",
+          "points": {
+            "0": 2,
+            "2": 1,
+            "-1": 0,
+            "1": 1
+          },
+          "best": [
+            0
+          ]
+        },
+        "b": {
+          "uid": "2F5B3709",
+          "points": {
+            "0": 1,
+            "-1": 1,
+            "1": 1,
+            "2": 2
+          },
+          "best": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "subject": 9,
+      "readers": {
+        "a": {
+          "uid": "AFFB66E2",
+          "points": {
+            "2": 1,
+            "1": 0,
+            "0": 2,
+            "-1": 1
+          },
+          "best": [
+            0
+          ]
+        },
+        "b": {
+          "uid": "D07A44E7",
+          "points": {
+            "1": 1,
+            "-1": 1,
+            "2": 1,
+            "0": 2
+          },
+          "best": [
+            0
+          ]
+        }
+      }
+    },
+    {
+      "subject": 10,
+      "readers": {
+        "a": {
+          "uid": "EF7CC078",
+          "points": {
+            "1": 1,
+            "2": 0,
+            "-1": 1,
+            "0": 2
+          },
+          "best": [
+            0
+          ]
+        },
+        "b": {
+          "uid": "246677AF",
+          "points": {
+            "2": 0,
+            "1": 1,
+            "-1": 1,
+            "0": 2
+          },
+          "best": [
+            0
+          ]
+        }
+      }
+    },
+    {
+      "subject": 11,
+      "readers": {
+        "a": {
+          "uid": "76F0F20B",
+          "points": {
+            "1": 1,
+            "-1": 0,
+            "0": 2,
+            "2": 0
+          },
+          "best": [
+            0
+          ]
+        },
+        "b": {
+          "uid": "81CF1311",
+          "points": {
+            "-1": 0,
+            "1": 1,
+            "0": 2,
+            "2": 1
+          },
+          "best": [
+            0
+          ]
+        }
+      }
+    },
+    {
+      "subject": 12,
+      "readers": {
+        "a": {
+          "uid": "B025794D",
+          "points": {
+            "-1": 2,
+            "0": 0,
+            "2": 1,
+            "1": 0
+          },
+          "best": [
+            -1
+          ]
+        },
+        "b": {
+          "uid": "357FB896",
+          "points": {
+            "0": 1,
+            "-1": 2,
+            "1": 1,
+            "2": 1
+          },
+          "best": [
+            -1
+          ]
+        }
+      }
+    },
+    {
+      "subject": 13,
+      "readers": {
+        "a": {
+          "uid": "5A074F2A",
+          "points": {
+            "-1": 1,
+            "0": 2,
+            "2": 2,
+            "1": 0
+          },
+          "best": [
+            0,
+            2
+          ]
+        },
+        "b": {
+          "uid": "562EF4D6",
+          "points": {
+            "1": 0,
+            "2": 1,
+            "0": 1,
+            "-1": 2
+          },
+          "best": [
+            -1
+          ]
+        }
+      }
+    },
+    {
+      "subject": 14,
+      "readers": {
+        "a": {
+          "uid": "3532A521",
+          "points": {
+            "2": 2,
+            "-1": 1,
+            "1": 0,
+            "0": 1
+          },
+          "best": [
+            2
+          ]
+        },
+        "b": {
+          "uid": "21A921C7",
+          "points": {
+            "-1": 1,
+            "2": 2,
+            "0": 1,
+            "1": 1
+          },
+          "best": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "subject": 15,
+      "readers": {
+        "a": {
+          "uid": "3E5752DF",
+          "points": {
+            "2": 0,
+            "1": 1,
+            "-1": 0,
+            "0": 1
+          },
+          "best": [
+            0,
+            1
+          ]
+        },
+        "b": {
+          "uid": "E85ADCEB",
+          "points": {
+            "1": 2,
+            "-1": 1,
+            "0": 1,
+            "2": 1
+          },
+          "best": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "subject": 16,
+      "readers": {
+        "a": {
+          "uid": "F0A20391",
+          "points": {
+            "-1": 0,
+            "2": 0,
+            "0": 0,
+            "1": 0
+          },
+          "best": []
+        },
+        "b": {
+          "uid": "D2D450A4",
+          "points": {
+            "-1": 1,
+            "2": 0,
+            "1": 1,
+            "0": 0
+          },
+          "best": [
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "subject": 17,
+      "readers": {
+        "a": {
+          "uid": "EF9E14B0",
+          "points": {
+            "2": 1,
+            "0": 0,
+            "1": 2,
+            "-1": 1
+          },
+          "best": [
+            1
+          ]
+        },
+        "b": {
+          "uid": "3C385935",
+          "points": {
+            "2": 1,
+            "0": 1,
+            "-1": 0,
+            "1": 2
+          },
+          "best": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "subject": 18,
+      "readers": {
+        "a": {
+          "uid": "22D7FF5B",
+          "points": {
+            "0": 1,
+            "2": 2,
+            "-1": 0,
+            "1": 0
+          },
+          "best": [
+            2
+          ]
+        },
+        "b": {
+          "uid": "15811B27",
+          "points": {
+            "1": 0,
+            "2": 2,
+            "-1": 0,
+            "0": 1
+          },
+          "best": [
+            2
+          ]
+        }
+      }
+    },
+    {
+      "subject": 19,
+      "readers": {
+        "a": {
+          "uid": "D469A6B4",
+          "points": {
+            "2": 1,
+            "-1": 0,
+            "0": 2,
+            "1": 1
+          },
+          "best": [
+            0
+          ]
+        },
+        "b": {
+          "uid": "8BCDA968",
+          "points": {
+            "-1": 0,
+            "0": 2,
+            "2": 1,
+            "1": 1
+          },
+          "best": [
+            0
+          ]
+        }
+      }
+    },
+    {
+      "subject": 20,
+      "readers": {
+        "a": {
+          "uid": "78721CBE",
+          "points": {
+            "0": 2,
+            "2": 0,
+            "1": 1,
+            "-1": 0
+          },
+          "best": [
+            0
+          ]
+        },
+        "b": {
+          "uid": "30212647",
+          "points": {
+            "0": 2,
+            "-1": 1,
+            "1": 1,
+            "2": 0
+          },
+          "best": [
+            0
+          ]
+        }
+      }
+    },
+    {
+      "subject": 21,
+      "readers": {
+        "a": {
+          "uid": "1796886F",
+          "points": {
+            "0": 2,
+            "-1": 1,
+            "2": 1,
+            "1": 1
+          },
+          "best": [
+            0
+          ]
+        },
+        "b": {
+          "uid": "BADD498B",
+          "points": {
+            "0": 2,
+            "1": 1,
+            "-1": 1,
+            "2": 1
+          },
+          "best": [
+            0
+          ]
+        }
+      }
+    },
+    {
+      "subject": 22,
+      "readers": {
+        "a": {
+          "uid": "CD790301",
+          "points": {
+            "2": 1,
+            "0": 2,
+            "-1": 1,
+            "1": 1
+          },
+          "best": [
+            0
+          ]
+        },
+        "b": {
+          "uid": "F2143D93",
+          "points": {
+            "-1": 2,
+            "2": 1,
+            "0": 2,
+            "1": 1
+          },
+          "best": [
+            -1,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "subject": 23,
+      "readers": {
+        "a": {
+          "uid": "3C09623E",
+          "points": {
+            "2": 1,
+            "0": 2,
+            "-1": 1,
+            "1": 0
+          },
+          "best": [
+            0
+          ]
+        },
+        "b": {
+          "uid": "F4D487F5",
+          "points": {
+            "2": 1,
+            "1": 0,
+            "-1": 1,
+            "0": 2
+          },
+          "best": [
+            0
+          ]
+        }
+      }
+    }
+  ],
+  "raw": {
+    "a": [
+      "D7A6127C\t1121\tC\tLo, the bird of the Mount has sought to rise. The sacred peak gives the bird's upward movement a natural setting.\tاستنعر (cry or bray)",
+      "AFFB66E2\t1021\tC\tLo, the dove of the delighted one has trilled. The vocal action belongs to a bird and expresses the delight in its epithet.\tاستكفف (beg or hold out the palm); استبلغ",
+      "A4D3AC25\t2101\tA\tLo, the she-dove of joy has cried out. A bird can give voice to joy, although the verb may imply a rougher cry than a dove's call.\tاستنعر (precise kind of cry); استجهر (audible or manifest)",
+      "5A074F2A\t1220\tBC\tLo, the countenance of the red one has become embroidered, or the countenance of beauty has been made to speak. Color suits the patterned appearance, and beauty given voice makes sense as personification.\tالحمراء (referent); استطرز (embroidered or patterned); استدفف",
+      "B025794D\t2010\tA\tLo, the hoopoe of radiance has trilled. The hoopoe can voice the announcement suggested by its luminous epithet.\tاستبلغ; استكفف",
+      "3E5752DF\t0101\tBD\tLo, the houri of majesty has drawn a deep breath, or the houri of beauty has held out her palm. Both verbs can fit an embodied figure, though the epithets give little purchase on either action.\tاستبلغ; استكفف (begging or holding out a palm)",
+      "1796886F\t2111\tA\tLo, the moon of the meeting has split. The moon is a natural subject for a miraculous cleaving, and the meeting can be the occasion of its manifestation.\tاسترفف (flutter or gleam)",
+      "B2C88E01\t1112\tD\tLo, the word of joy has adorned itself. Festive ornament suits joy and can describe the figured expression of a word.\tاستطرز (embroidered or patterned); استغيب (became or was made absent)",
+      "CD790301\t1211\tB\tLo, the hearts of the knowers have emptied themselves. Hearts are readily figured as vessels, and spiritual knowing motivates their emptying.\tاستفرغ (what is emptied is unspecified)",
+      "13AD7F5C\t2100\tA\tLo, the land of the Mount has come into view. The sacred terrain supplies a concrete object for a distant manifestation.\tاستلوح (appeared or gleamed); استطحح",
+      "EF9E14B0\t1021\tC\tLo, the tree of glory has begun to shine. A glorified tree can be pictured as an upright, luminous manifestation.\tالعزية (force and referent of epithet); استجهر (audible or manifest)",
+      "3C09623E\t1210\tB\tLo, the eyes of the confident ones have become tearful. Eyes directly suit the action, and certainty permits tears of devotion or joy.\tاستلوح (appeared or gleamed); استطحح",
+      "78721CBE\t2010\tA\tLo, the sun of the Cloud has begun to shine. Light belongs directly to the sun, and its manifestation out of obscurity gives the Cloud a role.\tالعماء (cloud or spiritual obscurity); استطحح",
+      "EF7CC078\t1012\tD\tLo, the cock of brilliance has adorned itself. A rooster's showy plumage can embody both brilliance and adornment.\tاستطرز (embroidered or patterned); استدفف; استغيب (became or was made absent)",
+      "EE35B632\t0002\tD\tLo, the point of the Book has come into view. A written point is a visible mark whose appearance can signify revelation.\tاستطحح; استبلغ; استلوح (appeared or gleamed)",
+      "76F0F20B\t1020\tC\tLo, the direction of radiance has been disclosed. Radiance can reveal a direction, if the verb allows the sense of coming to light here.\tاستكشف (sought to discover or became disclosed); استجهر (audible or manifest)",
+      "3532A521\t2101\tA\tLo, the point of majesty has begun to shine. A point can be a small source of light, and the radiance makes its majesty perceptible.\tاستجهر (audible or manifest); استحدق (stared or gathered round)",
+      "22D7FF5B\t1200\tB\tLo, the peacock of the Cloud has fluttered. A peacock can flutter in a scene of celestial manifestation, although the Cloud's exact relation to it is unclear.\tاسترفف (flutter or gleam); العماء (cloud or spiritual obscurity)",
+      "F0A20391\t0000\t?\tThe subject نوريه is uncertain as written, so its fit with the epithets and actions cannot be judged securely.\tنوريه; العزية; استدفف",
+      "D4E7138C\t1112\tD\tLo, the peak of the Mount has soared. The exaltation is physically apt for a peak and spiritually apt for the sacred Mount.\tاستبذخ (towered or became proud); استرفف (flutter or gleam); استغيب (became or was made absent)",
+      "D469A6B4\t1021\tC\tLo, the ocean or lexicon of identity has been made to speak. The lexicon reading gives the speaking a direct relation to words, while the ocean reading needs personification.\tقاموس (ocean or lexicon); استدفف",
+      "0F16FCE3\t1012\tD\tLo, the Burāq of oneness has fluttered. Fluttering suggests the aerial movement of a celestial mount, with oneness supplying its spiritual association.\tاسترفف (flutter or gleam); استغيب (became or was made absent)",
+      "CDD01D53\t2100\tA\tLo, the heaven of divine self-sufficiency has sought to rise. Height fits heaven, and rising expresses the exaltation implied by the epithet.\tاسترفع (sought elevation or rose); استنعر (cry or bray)"
+    ],
+    "b": [
+      "246677AF\t0112\tD\tLo, the rooster of radiance has adorned itself. Splendid plumage fits both radiance and adornment.\tاستدفف، استطرز، استغيب",
+      "04998B5A\t1112\tD\tLo, the mountain of al-Ṭūr has vaunted itself. The named sacred mount supports an image of towering pride.\tاستغيب، استرفف، استبذخ",
+      "21A921C7\t1211\tB\tLo, the point of majesty has shone forth. A single radiant point can manifest majesty, if استشرق is read in a luminous sense.\tاستشرق، استجهر، استحدق",
+      "15811B27\t0201\tB\tLo, the peacock of the Cloud has fluttered. Fluttering fits the bird and gives movement to the obscuring Cloud, on a tentative reading.\tاسترفف، استكفف، العزية",
+      "10635F49\t1012\tD\tLo, the bird of al-Ṭūr has risen high. A bird's ascent belongs naturally with the height of the sacred mountain.\tاستنعر",
+      "346DEDB5\t0121\tC\tLo, the heaven of divine self-sufficiency has risen high. Celestial elevation readily expresses that divine attribute.\tاستنعر، استفرغ",
+      "30212647\t2110\tA\tLo, the sun of the Cloud has shone forth. Sunlight coming forth from obscurity gives both words a role, if the verb has a luminous sense.\tاستشرق، استطحح",
+      "2F5B3709\t1112\tD\tLo, the dove of radiance has sounded aloud. Its audible call gives voice to the radiance in a plausible crossing of senses.\tاستنعر، المحبور، استجهر",
+      "8BCDA968\t0211\tB\tLo, the ocean of identity has spoken or been made to speak. The deep source takes voice, though the verb ordinarily implies eliciting speech.\tاستدفف، استنطق، العزية",
+      "E85ADCEB\t2111\tA\tLo, the houri of majesty has drawn a sharp breath. A living figure can gasp, and majesty supplies a setting for awe.\tاستبلغ، استكفف، استشقق",
+      "F4D487F5\t1012\tD\tLo, the eyes of the trusting have brimmed with tears. Eyes are the direct seat of the action, and tears can express trust or devotion.\tاستطحح، استشرق، استدمع",
+      "8221684C\t0120\tC\tLo, the point of the Book has gleamed. A written or spiritual point can become visible as a glimmer, if استلوح has that sense.\tاستلوح، استطحح",
+      "F2143D93\t2121\tAC\tA: Lo, the hearts of encounter have spoken or been made to speak, as a meeting can call forth inner speech. C: Lo, the hearts of the knowers have emptied themselves, as knowledge can be pictured through inner emptying.\tاستنطق، استفرغ",
+      "F27D3EF7\t1020\tC\tLo, the land of al-Ṭūr has gleamed into view. A sacred landscape is a natural subject for a visible apparition.\tاستدمع، استطحح، استلوح",
+      "3C385935\t1102\tD\tLo, the tree of al-ʿizziyya has shone forth. A radiant sacred tree is coherent, though the exact force of the epithet and the verb remains uncertain.\tالعزية، استشرق، استحدق",
+      "BADD498B\t2111\tA\tLo, the moon of encounter has split. A split moon is an intelligible spiritual portent, and encounter provides a setting for revelation.\tاستشقق، استرفف، استشهق، استبذخ",
+      "E36AEF0E\t1211\tB\tLo, the word of joy has adorned itself. Joy lends itself to ornamented expression.\tالمحبور، استطرز، استغيب",
+      "8FDE55DD\t1120\tC\tLo, the Burāq of oneness has fluttered. Fluttering suits the heavenly mount if the rare verb indicates winglike movement or trembling.\tاسترفف، استغيب، استبذخ",
+      "357FB896\t1211\tB\tLo, the hoopoe of brightness has warbled. A bird's call gives an apt voice to surrounding brightness.\tاستبلغ، الحمراء، استكفف",
+      "81CF1311\t0121\tC\tLo, the direction of brightness has become disclosed or has sought disclosure. Light makes orientation or emergence visible, though the verb normally favors an active search.\tاستنعر، استجهر، استكشف، الحمراء",
+      "D07A44E7\t1112\tD\tLo, the dove of the gladdened one has warbled. A dove supplies the song, and being gladdened gives the song an emotional setting.\tالمحبور، استبلغ، استكفف",
+      "D2D450A4\t1010\tAC\tA: Lo, nūriyya/nūrih of beauty has become patterned or embroidered. C: Lo, nūriyya/nūrih of decree has elicited speech or been made to speak. Beauty suits ornament and decree suits utterance, with the subject unresolved in both.\tنوريه، العزية، استطرز، استنطق، استدفف",
+      "562EF4D6\t0112\tD\tLo, the countenance of the Cloud has adorned itself. A countenance suits adornment, and the Cloud can take on a visible aspect.\tاستدفف، استنطق، الحمراء، استطرز"
+    ]
+  }
+}
