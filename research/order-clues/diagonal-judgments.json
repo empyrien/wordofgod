@@ -1,0 +1,901 @@
+{
+  "model": "gpt-6.2-sol",
+  "sessions": 2,
+  "summary": {
+    "BB00005/diagonal": {
+      "n": 6,
+      "both_ge2": 0,
+      "both_11": 0,
+      "either_11": 0
+    },
+    "BB00005/source": {
+      "n": 6,
+      "both_ge2": 0,
+      "both_11": 0,
+      "either_11": 0
+    },
+    "BH00181/diagonal": {
+      "n": 2,
+      "both_ge2": 0,
+      "both_11": 0,
+      "either_11": 0
+    },
+    "BH00181/source": {
+      "n": 2,
+      "both_ge2": 0,
+      "both_11": 0,
+      "either_11": 0
+    },
+    "BH00181/subject": {
+      "n": 2,
+      "both_ge2": 0,
+      "both_11": 0,
+      "either_11": 0
+    },
+    "BH00181/changed_action": {
+      "n": 2,
+      "both_ge2": 0,
+      "both_11": 0,
+      "either_11": 0
+    },
+    "IT06/diagonal": {
+      "n": 6,
+      "both_ge2": 0,
+      "both_11": 0,
+      "either_11": 0
+    },
+    "IT06/source": {
+      "n": 6,
+      "both_ge2": 0,
+      "both_11": 0,
+      "either_11": 0
+    },
+    "IT07/diagonal": {
+      "n": 6,
+      "both_ge2": 0,
+      "both_11": 0,
+      "either_11": 0
+    },
+    "IT07/source": {
+      "n": 6,
+      "both_ge2": 0,
+      "both_11": 0,
+      "either_11": 0
+    },
+    "composed": {
+      "n": 12,
+      "both_ge2": 12,
+      "both_11": 12,
+      "either_11": 12
+    },
+    "historical": {
+      "n": 12,
+      "both_ge2": 12,
+      "both_11": 11,
+      "either_11": 11
+    }
+  },
+  "votes": {
+    "a": {
+      "4A5C86EFF8": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Masters, God, Lord, Light, Beautiful, Sovereign. Repeated vocatives.",
+        "unresolved": "-"
+      },
+      "DA52B5468F": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "Lights shine from the mouth of your Lord’s will across the horizons, and the light of the Bayan shines from his word. Seams supply place and source.",
+        "unresolved": "Open final testimony."
+      },
+      "876B8EC1DA": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Mountain of splendor hid, face of the Cloud appeared, peacock of identity split. Three separate images.",
+        "unresolved": "Unusual verb forms."
+      },
+      "B9AADD664F": {
+        "quality": 2,
+        "joins": "11",
+        "gloss": "Small to the taker, great to the depositor because he gathered it from scattered days’ wages. Seams complete who deposited it and where it came from.",
+        "unresolved": "Open final return clause."
+      },
+      "F2A2F18ECD": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "First, God, Last, Manifest, Hidden, Creator. Repeated vocatives.",
+        "unresolved": "-"
+      },
+      "C1E85920A8": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Manifest, God, Lord, Raiser, Rescuer, Expander. Repeated vocatives.",
+        "unresolved": "-"
+      },
+      "E15D0DFC5B": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "The order number became an unreadable gray blot. She remembered photographing the sheet to send her father and opened her messages. Seams complete what is unreadable and what she photographed.",
+        "unresolved": "-"
+      },
+      "BB15496917": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Glorified and transformed, then the One, Splendid and Majestic. Repeated exaltation with epithets.",
+        "unresolved": "Unusual derivative epithets."
+      },
+      "1480060280": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Greatness, completeness and honor. Repeated exaltation with epithets.",
+        "unresolved": "Unusual derivative epithets."
+      },
+      "15BF42146F": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Answerer, answered, sustainer, rescuer, self-sufficient, exalted, deliverer, executor, savior. Repeated vocatives.",
+        "unresolved": "-"
+      },
+      "814318F7DC": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "From ornament money enough to pay the carpenter. If a trace of age stays in the wall it reaches the eye. Seams specify the fee and the trace.",
+        "unresolved": "Open start."
+      },
+      "233E86845F": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "The Splendid, greatness and the beloved. Repeated exaltation with epithets.",
+        "unresolved": "Unusual derivative epithets."
+      },
+      "AE4F213A17": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Glorified and transformed, then the One and Splendid. Repeated exaltation with epithets.",
+        "unresolved": "Unusual derivative epithets."
+      },
+      "786FE5EA7B": {
+        "quality": 2,
+        "joins": "11",
+        "gloss": "With the trace of ink, express the subtleties of love and union in your heart. I ask God, sovereign of the names, to decree for you. Seams specify the heart’s contents and identify God.",
+        "unresolved": "Open edges."
+      },
+      "BABFE17AB3": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Heaven of self-sufficiency rose, earth of light spread, mountain of Sinai towered. Three separate images.",
+        "unresolved": "Unusual verb forms."
+      },
+      "D9F052A01C": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "God, Hidden, Lord, Opener, Beloved. Repeated vocatives.",
+        "unresolved": "-"
+      },
+      "F6316EEC1F": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Sustainer, savior, encircler, awe-inspiring, lofty, renowned, hoped for, destroyer, frightener. Repeated vocatives.",
+        "unresolved": "-"
+      },
+      "DBD459A9D9": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Rescuer, speaker, manifested, desired, described, sought, praised, resting place, mount. Repeated vocatives.",
+        "unresolved": "Some epithets ambiguous."
+      },
+      "B74AB85FD1": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Rescuer, self-sufficient, exalted, deliverer, executor, savior, purifier, refiner, distinguisher. Repeated vocatives.",
+        "unresolved": "-"
+      },
+      "B0AC86E2E5": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "First, God, Last, Manifest, Hidden, Creator. Repeated vocatives.",
+        "unresolved": "-"
+      },
+      "E109745B8F": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Earth of light appeared, rooster of splendor was adorned, tree of decree shone. Three separate images.",
+        "unresolved": "Unusual verb forms."
+      },
+      "3465024F28": {
+        "quality": 2,
+        "joins": "11",
+        "gloss": "We mentioned in the tablet what we did not disclose to them, for they take explicit truths from allusion and a hint suffices. Seams complete disclosure and the inference.",
+        "unresolved": "Irregular wording and open edges."
+      },
+      "FE47CE7ECE": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "God, First, Last, Manifest, Hidden. Repeated vocatives.",
+        "unresolved": "-"
+      },
+      "F1DB6DCC62": {
+        "quality": 2,
+        "joins": "11",
+        "gloss": "The world nor the books of nations. He who has the Mother of the Book attests. We manifested the Cause and sent down verses. Seams supply the attesting subject and manifested object.",
+        "unresolved": "Open edges."
+      },
+      "D01B5FF743": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Answered, sustainer, rescuer, self-sufficient, exalted, deliverer, executor, savior, purifier. Repeated vocatives.",
+        "unresolved": "-"
+      },
+      "179299C185": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Earth of light spread, rooster of splendor was adorned, tree of decree rounded. Three separate images.",
+        "unresolved": "Unusual verb forms."
+      },
+      "4D87DE369D": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Exalted, compensator, manifested, feared, known, praised, commended, fashioner, answerer. Repeated vocatives.",
+        "unresolved": "-"
+      },
+      "4A3C137FD9": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "God, Subduer, Loving, Majestic, Purifier. Repeated vocatives.",
+        "unresolved": "-"
+      },
+      "92CD2AE6DB": {
+        "quality": 2,
+        "joins": "11",
+        "gloss": "To a maid who found comfort in you, heard your mention, held your love’s cord and approached God, your originator and creator. Seams develop attachment and identify God.",
+        "unresolved": "Final contrasting case open."
+      },
+      "282464DC1B": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Answered, savior, separator, feared, beloved, remembered, asked, restrainer, encourager. Repeated vocatives.",
+        "unresolved": "-"
+      },
+      "CC513248F0": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Answered, sustainer, rescuer, self-sufficient, exalted, deliverer, executor, savior, purifier. Repeated vocatives.",
+        "unresolved": "-"
+      },
+      "F9D076C511": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "The One, Splendid and Majestic. Repeated exaltation with epithets.",
+        "unresolved": "Unusual derivative epithets."
+      },
+      "9A300071A5": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "At the nail’s place he saw his error’s mark when closing the cover and learned by hand what might elude him in lengthy explanation. Seams give timing and what he learned.",
+        "unresolved": "Open initial edge."
+      },
+      "85C0D3DFC1": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "The One, Splendid and Majestic. Repeated exaltation with epithets.",
+        "unresolved": "Unusual derivative epithets."
+      },
+      "060954708A": {
+        "quality": 2,
+        "joins": "11",
+        "gloss": "Clear and evident. Every mention of good sent down in the Bayan meant only himself. Await his days. Seams add the place of revelation and identity of its subject.",
+        "unresolved": "Antecedent absent."
+      },
+      "C4109DC057": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "When I raised my brother’s mention among people and he became renowned, he secretly rose to harm me. Seams add his renown and specify his action.",
+        "unresolved": "Open ending."
+      },
+      "FD12D487BD": {
+        "quality": 2,
+        "joins": "11",
+        "gloss": "Sitting at the front because he forgot his glasses in the hall. At recess Fuad went to the parking lot and caught the man before… Seams locate the glasses and give Fuad’s destination.",
+        "unresolved": "Glasses and pursuit link uncertain."
+      },
+      "4078744C61": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Masters, God, First, Last, Manifest, Hidden. Repeated vocatives.",
+        "unresolved": "-"
+      },
+      "679B15B3D2": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "The Majestic, mercy and holiness. Repeated exaltation with epithets.",
+        "unresolved": "Unusual derivative epithets."
+      },
+      "58D238DAF5": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "The transformed, light, perfection and sovereignty. Repeated exaltation with epithets.",
+        "unresolved": "Unusual derivative epithets."
+      },
+      "562BC1BC28": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "He served my Cause, traveled the lands to raise my name and word, and bore in my path what only… Seams give the purpose of travel and specify what he bore.",
+        "unresolved": "Open final exception."
+      },
+      "C207BF4D5D": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "If the error affected a man’s name, name him in the correction so the reader knows which report to put out of mind. Seams connect the correction to its purpose and specify the report.",
+        "unresolved": "Open ending."
+      },
+      "DECD45EA2B": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "God, First, Last, Manifest, Hidden. Repeated vocatives.",
+        "unresolved": "-"
+      },
+      "0E7ABF0C40": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "Do not hold back. Say this is a youth who came with God’s proof, evidence, signs, greatness and authority. Seams identify the youth and extend his proofs.",
+        "unresolved": "Open final prohibition. Resembles Bahá’í revelation."
+      },
+      "A22F8D823F": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "They killed our loved ones, took our people captive, violated your sanctity in us, and increased in misery and unbelief. Seams locate the violation and specify what increased.",
+        "unresolved": "Open ending and unusual conjunction."
+      },
+      "CAAF76052E": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Sustainer, rescuer, self-sufficient, exalted, deliverer, executor, savior, purifier, refiner. Repeated vocatives.",
+        "unresolved": "-"
+      },
+      "A35D43B932": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "God, Last, Manifest, Hidden, Creator. Repeated vocatives.",
+        "unresolved": "-"
+      },
+      "9FB08528F0": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Mountain of Sinai hid, face of radiance appeared, peacock of might split. Three separate images.",
+        "unresolved": "Unusual verb forms."
+      },
+      "7044C0914D": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Mountain of Sinai towered, face of radiance was unveiled, peacock of might rose. Three separate images.",
+        "unresolved": "Unusual verb forms."
+      },
+      "E91EA1393A": {
+        "quality": 2,
+        "joins": "01",
+        "gloss": "Shining among them like the bright visible sun. By my life, if you knew me in less than an eye’s blink and asked me about knowledge… The second seam completes the measure of time.",
+        "unresolved": "Opening subject and conditional result absent."
+      },
+      "D5488FF996": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Glorified and unified, then eternity, knowledge and patience. Repeated exaltation with epithets.",
+        "unresolved": "Unusual derivative epithets."
+      },
+      "AC5213497B": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Last, God, Lord, Preventer, Witness, Withholder. Repeated vocatives.",
+        "unresolved": "-"
+      },
+      "74BA634421": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "At its front are gates ill to shut. Enter from the wide lane and exit through another passage so carts do not back up. Seams develop access and assign the exit.",
+        "unresolved": "Initial referent absent."
+      },
+      "C67847C49A": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "First, God, Lord, Repeller, Witness, Able. Repeated vocatives.",
+        "unresolved": "-"
+      },
+      "BC628D2F4B": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "Hanging from a nail in the frame, he fastened the thread with a clothespin so it would not tighten on the foot, then cut it and undid… Seams specify fastener and location of tightening.",
+        "unresolved": "Open edges."
+      },
+      "3674496972": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Unified and radiant, then eternity and destiny. Repeated exaltation with epithets.",
+        "unresolved": "Unusual derivative epithets."
+      },
+      "773BAA062B": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "The transformed, the One, Splendid and Majestic. Repeated exaltation with epithets.",
+        "unresolved": "Unusual derivative epithets."
+      },
+      "50A86838AB": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "Chose the grill alone, moved loaves to a lower rack, lit the bottom flame and covered their tops with paper to prevent burning. Seams locate the rack and continue the baking steps.",
+        "unresolved": "Opening grill choice may refer to earlier action."
+      },
+      "3F2324D8BC": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "Water can be strong at dawn and weak when many draw from it. Fairness in this resembles sharing shade. Seams give timing and draw a conclusion about fairness.",
+        "unresolved": "Open initial edge."
+      },
+      "C6D5052867": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "The fitting itself. She shut the valve, set the baking tray beneath the pipe and took the worn rubber ring to the shop. Seams identify the tray and continue the repair sequence.",
+        "unresolved": "Open edges."
+      },
+      "01A3D87118": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Land of Sinai appeared, rooster of radiance was adorned, tree of might shone. Three separate images.",
+        "unresolved": "Unusual verb forms."
+      },
+      "DA690DFBF5": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "The One, Splendid and Majestic. Repeated exaltation with epithets.",
+        "unresolved": "Unusual derivative epithets."
+      },
+      "4133A79636": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Self-sufficient, distinguisher, confirmer, giver, described, worshiped, called, establisher, causer. Repeated vocatives.",
+        "unresolved": "-"
+      },
+      "54F2622035": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Sustainer, rescuer, self-sufficient, exalted, deliverer, executor, savior, purifier, refiner. Repeated vocatives.",
+        "unresolved": "-"
+      },
+      "056E301D1D": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Answerer, executor, releaser, feared, sought, thanked, arrived, praised, turner. Repeated vocatives.",
+        "unresolved": "Some epithets ambiguous."
+      },
+      "1E9E0007CD": {
+        "quality": 2,
+        "joins": "11",
+        "gloss": "One on the shore of holiness, a noble seat of glory. By God, through him or it breezes of permanence blew and the dove sang on the lote tree’s branches. The oath refers back and the dove adds to the scene.",
+        "unresolved": "Pronominal referent uncertain."
+      },
+      "18A1493788": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Buraq of oneness fluttered, heaven of self-sufficiency rose, earth of light spread. Three separate images.",
+        "unresolved": "Unusual verb forms."
+      },
+      "913FA6267C": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "The bus before he returned. His sister waited for him to celebrate in the park. He lacked taxi fare and called her. Seams complete the waiting action and lack of fare.",
+        "unresolved": "Opening bus action absent."
+      }
+    },
+    "b": {
+      "BB15496917": {
+        "quality": 1,
+        "joins": "11",
+        "gloss": "The One, self-unified, then the splendid, resplendently adorned. Modifiers complete each title across the cuts.",
+        "unresolved": "Unusual coined forms"
+      },
+      "BC628D2F4B": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "Fastened to the frame by a nail, secure the thread with a clothespin so it does not tighten on the foot, then cut it. Instrument and object continue.",
+        "unresolved": "-"
+      },
+      "DA52B5468F": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "Lights shone from your Lord's will on the horizons, and the light of utterance shone from your Lord's word. Both prepositional phrases complete the sense.",
+        "unresolved": "-"
+      },
+      "4A5C86EFF8": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Masters, O God, O my Lord, O Light, O Beautiful, O King. Successive calls.",
+        "unresolved": "-"
+      },
+      "01A3D87118": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Lo, Sinai's land appeared, the cock of radiance was adorned, the tree of might shone. Three parallel images.",
+        "unresolved": "Unusual verb forms"
+      },
+      "4133A79636": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "O self-sufficient, O distinguisher, O confirmer, O bestower, O worshipped. Successive titles.",
+        "unresolved": "-"
+      },
+      "50A86838AB": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "Chose the grill alone, moved the loaves to a lower rack, lit the lower flame and covered them with paper so they would not burn. The moves concern the same loaves.",
+        "unresolved": "-"
+      },
+      "85C0D3DFC1": {
+        "quality": 1,
+        "joins": "11",
+        "gloss": "That One, unique and alone; exalted is the like of that splendid one and of that majestic one. Each 'like' takes its complement across the cut.",
+        "unresolved": "Unusual coined forms"
+      },
+      "DBD459A9D9": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "O rescuer, O giver of speech, O manifest one, O desired, O praised. Litany.",
+        "unresolved": "Some epithets unclear"
+      },
+      "814318F7DC": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "From the decoration funds, enough to pay the carpenter's wage; if the old trace remains in the wall, it catches the eye. Wage completes the payment and trace is the subject of remaining.",
+        "unresolved": "Reading of القدم uncertain"
+      },
+      "913FA6267C": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "The bus, before he returned; his sister was waiting to celebrate in the garden and he lacked taxi fare, so he called her. Subject carries into waiting and the negative into lack of fare.",
+        "unresolved": "Opening attachment uncertain"
+      },
+      "4D87DE369D": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "O high one, O compensator, O manifest one, O feared, O renowned, O answerer. Successive titles.",
+        "unresolved": "-"
+      },
+      "DA690DFBF5": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Exalted, like that One, that splendid one, that majestic one. Parallel refrain with successive titles.",
+        "unresolved": "Unusual coined forms"
+      },
+      "B74AB85FD1": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "O helper, O self-sufficient, O high one, O rescuer, O deliverer, O purifier. Litany.",
+        "unresolved": "-"
+      },
+      "D9F052A01C": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "God, O Hidden, O my Lord, O Opener, O Beloved. Repeated calls with interchangeable titles.",
+        "unresolved": "-"
+      },
+      "3465024F28": {
+        "quality": 2,
+        "joins": "11",
+        "gloss": "We mentioned him in the tablet, what we did not disclose to them, for they derive explicit truths from allusion and a hint suffices. Recipient and truths continue across cuts.",
+        "unresolved": "Opening syntax uncertain"
+      },
+      "9FB08528F0": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Lo, Sinai's mountain was hidden, the face of radiance became manifest, the peacock of might split. Parallel images.",
+        "unresolved": "Unusual verb forms"
+      },
+      "3F2324D8BC": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "Water may strengthen early in the morning and weaken when takers multiply, and fairness in this resembles dividing shade. Time expression completes and fairness refers to this variation.",
+        "unresolved": "-"
+      },
+      "F1DB6DCC62": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "The world, nor the nations' books; he who holds the Mother of the Book bears witness. We made manifest the Cause and sent down the verses. Witness subject and manifested object continue.",
+        "unresolved": "Open initial construction"
+      },
+      "C4109DC057": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "When I raised my brother's renown among people and his standing spread, he worked secretly to harm me. Fame develops and the secret action takes its purpose.",
+        "unresolved": "-"
+      },
+      "876B8EC1DA": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Lo, the mountain of brilliance was hidden, the face of the Cloud became manifest, the peacock of identity split. Three parallel images.",
+        "unresolved": "Unusual verb forms"
+      },
+      "562BC1BC28": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "He took up service to my Cause and toured the lands to raise my name and exalt my word, bearing in my path what I alone know… Purpose and path continue.",
+        "unresolved": "Exception visibly open"
+      },
+      "C67847C49A": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "First, O God, O my Lord, O Repeller, O Witness, O Powerful. Repeated cries.",
+        "unresolved": "-"
+      },
+      "CC513248F0": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "O answered one, O sustainer, O helper, O self-sufficient, O rescuer, O deliverer. Litany.",
+        "unresolved": "-"
+      },
+      "4A3C137FD9": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "O God, O Subduer, O Loving, O Majestic, O Purifier. Calls separated by the same address.",
+        "unresolved": "-"
+      },
+      "060954708A": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "Manifest, clear; every good mention sent down in the Bayan meant him alone. Watch for his days, O assembly. Bayan locates revelation and restrictive particle takes its object.",
+        "unresolved": "Bayan named"
+      },
+      "C6D5052867": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "The fitting itself; she shut the valve and put an oven tray under the pipe, then took the worn rubber ring to the shop so he could choose. Tray qualifier and ring material continue.",
+        "unresolved": "-"
+      },
+      "233E86845F": {
+        "quality": 1,
+        "joins": "11",
+        "gloss": "That splendid, cloaked one; exalted like that greatness and that hallowed love. The complement of 'like' crosses each cut.",
+        "unresolved": "Unusual coined forms"
+      },
+      "E109745B8F": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Lo, the land of light appeared, the cock of brilliance was adorned, the tree of decree shone. Independent parallel images.",
+        "unresolved": "Unusual verb forms"
+      },
+      "15BF42146F": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Responsive one, O answered, O sustainer, O helper, O self-sufficient, O rescuer. Litany.",
+        "unresolved": "-"
+      },
+      "BABFE17AB3": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Lo, the sky of eternality rose, the land of light spread, Sinai's mountain towered. Parallel images.",
+        "unresolved": "Unusual verb forms"
+      },
+      "D01B5FF743": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Answered one, O sustainer, O helper, O self-sufficient, O rescuer, O deliverer. Litany.",
+        "unresolved": "-"
+      },
+      "9A300071A5": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "The screw's position; he saw the mark of his error on closing the cover and learned by hand what lengthy explanation might miss. Closing completes 'on' and the missing insight completes 'what'.",
+        "unresolved": "-"
+      },
+      "C207BF4D5D": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "If the error touched a man's name, name him in the correction so readers know what report to discard from memory. Correction and report both continue across cuts.",
+        "unresolved": "-"
+      },
+      "1E9E0007CD": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "Someone on the shore of holiness, an abode of noble might; by God, there blew breezes of eternity and the dove sang on the lote tree's branches. Noble completes might and the dove adds a second event at the abode.",
+        "unresolved": "Opening referent uncertain"
+      },
+      "773BAA062B": {
+        "quality": 1,
+        "joins": "11",
+        "gloss": "Exalted like that One, uniquely alone, and like that splendid one, radiant. Both cuts separate adjacent modifiers of individual titles.",
+        "unresolved": "Unusual coined forms"
+      },
+      "AE4F213A17": {
+        "quality": 1,
+        "joins": "11",
+        "gloss": "His is the cloaked one; exalted like that One, alone, and like that splendid one. Both cuts split demonstrative and title.",
+        "unresolved": "Unusual coined forms"
+      },
+      "B0AC86E2E5": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "O First, O God, O Last, O Manifest, O Hidden, O Originator. Repeated addresses.",
+        "unresolved": "-"
+      },
+      "679B15B3D2": {
+        "quality": 1,
+        "joins": "11",
+        "gloss": "Like that magnified majesty, exalted like that perfected mercy, exalted like that ennobled holiness. Each refrain carries its complement across the cut.",
+        "unresolved": "Unusual coined forms"
+      },
+      "3674496972": {
+        "quality": 1,
+        "joins": "11",
+        "gloss": "His is the solitary splendid one; exalted like that mighty eternity and that accepted decree. Demonstratives take title nouns over the cuts.",
+        "unresolved": "Unusual coined forms"
+      },
+      "DECD45EA2B": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "O God, O First, O Last, O Manifest, O Hidden. Repeated addresses.",
+        "unresolved": "-"
+      },
+      "AC5213497B": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "O Last, O God, O my Lord, O Withholder, O Witness, O Grasper. Repeated addresses.",
+        "unresolved": "-"
+      },
+      "FD12D487BD": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "Sitting in front because he forgot his glasses in the hall; at the break Fuad went out to the parking lot and caught up with the man. Hall locates forgetting and lot locates Fuad's movement.",
+        "unresolved": "-"
+      },
+      "E91EA1393A": {
+        "quality": 3,
+        "joins": "01",
+        "gloss": "Shining among them like the bright, visible sun; by my life, if you recognized me in less than an eye-blink and asked me about some knowledge… New conditional after first image, but timing spans second cut.",
+        "unresolved": "Open conditional"
+      },
+      "F2A2F18ECD": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "First, O God, O Last, O Manifest, O Hidden, O Originator. Repeated addresses.",
+        "unresolved": "-"
+      },
+      "179299C185": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Lo, the land of light spread, the cock of brilliance adorned itself, the tree of decree took on a gaze. Independent images.",
+        "unresolved": "Unusual verb forms"
+      },
+      "B9AADD664F": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "Little to its taker, great to its depositor, for he gathered it from wages of scattered days, and returning it is fitting… Depositor relative clause and source of savings continue.",
+        "unresolved": "-"
+      },
+      "54F2622035": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "O Sustainer, O Helper, O Self-sufficient, O High, O Rescuer, O Purifier. Litany.",
+        "unresolved": "-"
+      },
+      "F6316EEC1F": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Sustainer, O Deliverer, O One who collars, O Awesome, O Lofty, O Famed, O Hoped-for. Litany.",
+        "unresolved": "Some epithet readings uncertain"
+      },
+      "FE47CE7ECE": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "God, O First, O God, O Last, O Manifest, O Hidden. Repeated addresses.",
+        "unresolved": "-"
+      },
+      "A35D43B932": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "O God, O Last, O Manifest, O Hidden, O Originator. Repeated addresses.",
+        "unresolved": "-"
+      },
+      "1480060280": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Exalted like that illumined greatness, like that accomplished completion, like that ascendant honor. Separate parallel refrains.",
+        "unresolved": "Unusual coined forms"
+      },
+      "CAAF76052E": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Sustainer, O Helper, O Self-sufficient, O High, O Rescuer, O Deliverer, O Purifier. Litany.",
+        "unresolved": "-"
+      },
+      "F9D076C511": {
+        "quality": 1,
+        "joins": "11",
+        "gloss": "Like that uniquely solitary One, exalted like that splendid one, exalted like that cloaked majesty. Each 'exalted' refrain carries into its likeness phrase.",
+        "unresolved": "Unusual coined forms"
+      },
+      "74BA634421": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "In its front are gates best left open, and let entrance be from the wide alley and exit by another passage so carts do not back up. Dedicated routes carry forward the access concern and exit takes its route.",
+        "unresolved": "-"
+      },
+      "4078744C61": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Masters, O God, O First, O Last, O Manifest, O Hidden. Repeated addresses.",
+        "unresolved": "-"
+      },
+      "C1E85920A8": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "O Manifest, O God, O my Lord, O Raiser, O Helper, O Extender. Repeated addresses.",
+        "unresolved": "-"
+      },
+      "58D238DAF5": {
+        "quality": 1,
+        "joins": "11",
+        "gloss": "Exalted like that advancing light and like that knowledgeable perfection, and like that patient ruler. Both cuts carry further modifiers of a title.",
+        "unresolved": "Unusual coined forms"
+      },
+      "18A1493788": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Lo, the mount of oneness fluttered, the sky of eternality rose, the land of light spread. Parallel images.",
+        "unresolved": "Unusual verb forms"
+      },
+      "92CD2AE6DB": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "To a woman comforted by you, who heard your mention, held to the rope of your love and drew near through you to God, your originator and creator, and she who never tasted your love… Rope completes held and titles modify God.",
+        "unresolved": "-"
+      },
+      "786FE5EA7B": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "With the trace of ink, express the subtleties of love and union in your heart. I ask God, owner of the names, to decree for you what… Subtleties specify what is in heart and owner modifies God.",
+        "unresolved": "-"
+      },
+      "D5488FF996": {
+        "quality": 1,
+        "joins": "11",
+        "gloss": "Exalted like that ancient pre-existence and that powerful knowledge and that patience. Each cut carries modifiers of the same epithet.",
+        "unresolved": "Unusual coined forms"
+      },
+      "056E301D1D": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Responsive one, O Executor, O Releaser, O Feared, O Sought, O Thanked, O Praised. Successive addresses.",
+        "unresolved": "-"
+      },
+      "282464DC1B": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Answered one, O Deliverer, O Separator, O Awesome, O Beloved, O Remembered, O Asked. Successive addresses.",
+        "unresolved": "-"
+      },
+      "7044C0914D": {
+        "quality": 1,
+        "joins": "00",
+        "gloss": "Lo, Sinai's mountain towered, the face of radiance was uncovered, the peacock of might rose. Parallel images.",
+        "unresolved": "Unusual verb forms"
+      },
+      "0E7ABF0C40": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "Do not be among those who hesitate. Say that this is a youth who has come with God's proof, evidence, signs, greatness and authority. 'That' introduces the youth and the evidence list continues the same assertion.",
+        "unresolved": "-"
+      },
+      "A22F8D823F": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "They killed our loved ones, captured our people, violated your sanctity in us, intensified in wretchedness and increased in unbelief until they stretched their hands against every… In us qualifies violation and unbelief completes increase.",
+        "unresolved": "الي appears where until is expected"
+      },
+      "E15D0DFC5B": {
+        "quality": 3,
+        "joins": "11",
+        "gloss": "The order number became a gray blot from which nothing could be read. She remembered she photographed the paper to send it to her father and opened her messages. Negative continues into passive and photographed takes paper.",
+        "unresolved": "-"
+      }
+    }
+  },
+  "note": "Two independently masked orders, shared model. Ratings and glosses kept as received, including uncertainties. A connective at a boundary counts only if it is part of a developing thought. A low continuity score is compatible with several good local readings."
+}

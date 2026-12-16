@@ -1,0 +1,961 @@
+{
+  "paragraph_words": 88,
+  "template": [
+    "سبحانك",
+    "اللهم",
+    "فاشهد",
+    "علي",
+    "فانني",
+    "انا",
+    "اول"
+  ],
+  "endings": [
+    "العابدين",
+    "الساجدين",
+    "القانتين",
+    "الخاضعين",
+    "الخاشعين",
+    "الذاكرين",
+    "الشاكرين",
+    "المسبحين",
+    "المقدسين",
+    "الموحدين",
+    "المكبرين"
+  ],
+  "fixed_matches": 70,
+  "ending_shape": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "widths": {
+    "0": [
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19
+    ],
+    "1": [
+      18,
+      20,
+      18,
+      20,
+      18,
+      20,
+      18,
+      20,
+      18,
+      20,
+      18,
+      20,
+      18,
+      20,
+      18,
+      20,
+      18,
+      20,
+      18,
+      20,
+      18
+    ],
+    "2": [
+      16,
+      22,
+      16,
+      22,
+      16,
+      22,
+      16,
+      22,
+      16,
+      22,
+      16,
+      22,
+      16,
+      22,
+      16,
+      22,
+      16,
+      22,
+      16,
+      22,
+      16
+    ],
+    "3": [
+      14,
+      24,
+      14,
+      24,
+      14,
+      24,
+      14,
+      24,
+      14,
+      24,
+      14,
+      24,
+      14,
+      24,
+      14,
+      24,
+      14,
+      24,
+      14,
+      24,
+      14
+    ]
+  },
+  "word89": [],
+  "next_paragraph": {
+    "first": [
+      "ان",
+      "لا",
+      "اله",
+      "الا"
+    ],
+    "template_exact": [
+      false,
+      false
+    ],
+    "roots": []
+  },
+  "preceding": [
+    "انتم",
+    "توقنون",
+    "انها",
+    "مرات",
+    "لن",
+    "تشهد",
+    "الا",
+    "علي",
+    "الله",
+    "انه",
+    "لا",
+    "اله",
+    "الا",
+    "هو",
+    "العزيز",
+    "المحبوب"
+  ],
+  "primary": "other_first",
+  "scores": {
+    "other_first": {
+      "longest": {
+        "words": [
+          "الساجدين",
+          "القانتين",
+          "الخاضعين",
+          "الخاشعين",
+          "الراجين",
+          "المعتصمين",
+          null,
+          null,
+          null,
+          null
+        ],
+        "hits": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "overlap": 4,
+        "lcs": [
+          "الساجدين",
+          "القانتين",
+          "الخاضعين",
+          "الخاشعين"
+        ],
+        "inversions": 0,
+        "permutation_tail": [
+          2,
+          720
+        ]
+      },
+      "free": {
+        "words": [
+          "الساجدين",
+          "القانتين",
+          null,
+          null,
+          "الراجين",
+          "المعتصمين",
+          null,
+          null,
+          null,
+          null
+        ],
+        "hits": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "overlap": 2,
+        "lcs": [
+          "الساجدين",
+          "القانتين"
+        ],
+        "inversions": 0,
+        "permutation_tail": [
+          2,
+          24
+        ]
+      },
+      "eight": {
+        "words": [
+          "الساجدين",
+          "القانتين",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "hits": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "overlap": 2,
+        "lcs": [
+          "الساجدين",
+          "القانتين"
+        ],
+        "inversions": 0,
+        "permutation_tail": [
+          1,
+          2
+        ]
+      }
+    },
+    "other_any": {
+      "longest": {
+        "words": [
+          "الساجدين",
+          "القانتين",
+          "العاملين",
+          "القائمين",
+          "الخاضعين",
+          "الخاشعين",
+          "القائمين",
+          "الحامدين",
+          "الشاكرين",
+          "الذاكرين"
+        ],
+        "hits": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "overlap": 6,
+        "lcs": [
+          "الساجدين",
+          "القانتين",
+          "الخاضعين",
+          "الخاشعين",
+          "الشاكرين"
+        ],
+        "inversions": 1,
+        "permutation_tail": [
+          432840,
+          3628800
+        ]
+      },
+      "free": {
+        "words": [
+          "الساجدين",
+          "القانتين",
+          "الخاشعين",
+          "الخاضعين",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "hits": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "overlap": 4,
+        "lcs": [
+          "الساجدين",
+          "القانتين",
+          "الخاشعين"
+        ],
+        "inversions": 1,
+        "permutation_tail": [
+          7,
+          24
+        ]
+      },
+      "eight": {
+        "words": [
+          "الساجدين",
+          "القانتين",
+          "الخاشعين",
+          "الخاضعين",
+          null,
+          null,
+          null,
+          null,
+          null,
+          "الذاكرين"
+        ],
+        "hits": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "overlap": 5,
+        "lcs": [
+          "الساجدين",
+          "القانتين",
+          "الخاشعين",
+          "الذاكرين"
+        ],
+        "inversions": 1,
+        "permutation_tail": [
+          23,
+          120
+        ]
+      },
+      "order8": {
+        "words": [
+          "الساجدين",
+          "القانتين",
+          "العاملين",
+          "اليعلمين",
+          "المؤمنين",
+          "الموقنين",
+          "العالمين",
+          "الخاشعين",
+          "الذاكرين",
+          "الشاكرين"
+        ],
+        "hits": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "overlap": 5,
+        "lcs": [
+          "الساجدين",
+          "القانتين",
+          "الخاشعين",
+          "الذاكرين",
+          "الشاكرين"
+        ],
+        "inversions": 0,
+        "permutation_tail": [
+          312720,
+          3628800
+        ]
+      },
+      "order": {
+        "words": [
+          "الساجدين",
+          "القانتين",
+          "العاملين",
+          "اليعلمين",
+          "المؤمنين",
+          "الموقنين",
+          "العالمين",
+          "الخاشعين",
+          "الذاكرين",
+          "الشاكرين"
+        ],
+        "hits": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "overlap": 5,
+        "lcs": [
+          "الساجدين",
+          "القانتين",
+          "الخاشعين",
+          "الذاكرين",
+          "الشاكرين"
+        ],
+        "inversions": 0,
+        "permutation_tail": [
+          312720,
+          3628800
+        ]
+      },
+      "frequency8": {
+        "words": [
+          "الساجدين",
+          "القانتين",
+          "الذاكرين",
+          "العالمين",
+          "الخاشعين",
+          "الخاضعين",
+          "اليعلمين",
+          "العاملين",
+          "الحامدين",
+          "الشاكرين"
+        ],
+        "hits": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "overlap": 6,
+        "lcs": [
+          "الساجدين",
+          "القانتين",
+          "الذاكرين",
+          "الشاكرين"
+        ],
+        "inversions": 3,
+        "permutation_tail": [
+          432840,
+          3628800
+        ]
+      },
+      "frequency": {
+        "words": [
+          "الساجدين",
+          "القانتين",
+          "الذاكرين",
+          "العالمين",
+          "الخاشعين",
+          "الخاضعين",
+          "اليعلمين",
+          "العاملين",
+          "الحامدين",
+          "الشاكرين"
+        ],
+        "hits": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "overlap": 6,
+        "lcs": [
+          "الساجدين",
+          "القانتين",
+          "الذاكرين",
+          "الشاكرين"
+        ],
+        "inversions": 3,
+        "permutation_tail": [
+          432840,
+          3628800
+        ]
+      }
+    },
+    "earlier_first": {
+      "longest": {
+        "words": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "hits": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "overlap": 0,
+        "lcs": [],
+        "inversions": 0,
+        "permutation_tail": [
+          1,
+          1
+        ]
+      },
+      "free": {
+        "words": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "hits": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "overlap": 0,
+        "lcs": [],
+        "inversions": 0,
+        "permutation_tail": [
+          1,
+          1
+        ]
+      },
+      "eight": {
+        "words": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "hits": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "overlap": 0,
+        "lcs": [],
+        "inversions": 0,
+        "permutation_tail": [
+          1,
+          1
+        ]
+      }
+    },
+    "earlier_any": {
+      "longest": {
+        "words": [
+          "الساجدين",
+          "القانتين",
+          "الذاكرين",
+          "الشاكرين",
+          "الليقلبين",
+          "الليرجعين",
+          "الليبعثين",
+          null,
+          null,
+          null
+        ],
+        "hits": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "overlap": 4,
+        "lcs": [
+          "الساجدين",
+          "القانتين",
+          "الذاكرين",
+          "الشاكرين"
+        ],
+        "inversions": 0,
+        "permutation_tail": [
+          546,
+          5040
+        ]
+      },
+      "free": {
+        "words": [
+          "الساجدين",
+          "القانتين",
+          "الذاكرين",
+          "الشاكرين",
+          null,
+          null,
+          "الليبعثين",
+          null,
+          null,
+          null
+        ],
+        "hits": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "overlap": 4,
+        "lcs": [
+          "الساجدين",
+          "القانتين",
+          "الذاكرين",
+          "الشاكرين"
+        ],
+        "inversions": 0,
+        "permutation_tail": [
+          6,
+          120
+        ]
+      },
+      "eight": {
+        "words": [
+          "الساجدين",
+          "القانتين",
+          "الذاكرين",
+          "الشاكرين",
+          "الخاضعين",
+          "الخاشعين",
+          null,
+          null,
+          null,
+          null
+        ],
+        "hits": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "overlap": 6,
+        "lcs": [
+          "الساجدين",
+          "القانتين",
+          "الذاكرين",
+          "الشاكرين"
+        ],
+        "inversions": 4,
+        "permutation_tail": [
+          191,
+          720
+        ]
+      },
+      "order8": {
+        "words": [
+          "الساجدين",
+          "القانتين",
+          "الذاكرين",
+          "الشاكرين",
+          "الخاضعين",
+          "الخاشعين",
+          "العالمين",
+          "السائلين",
+          "الظاهرين",
+          "القاهرين"
+        ],
+        "hits": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "overlap": 6,
+        "lcs": [
+          "الساجدين",
+          "القانتين",
+          "الذاكرين",
+          "الشاكرين"
+        ],
+        "inversions": 4,
+        "permutation_tail": [
+          432840,
+          3628800
+        ]
+      },
+      "order": {
+        "words": [
+          "الساجدين",
+          "القانتين",
+          "الذاكرين",
+          "الشاكرين",
+          "الخاضعين",
+          "الخاشعين",
+          "العالمين",
+          "الليرجعين",
+          "الليبعثين",
+          "السائلين"
+        ],
+        "hits": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "overlap": 6,
+        "lcs": [
+          "الساجدين",
+          "القانتين",
+          "الذاكرين",
+          "الشاكرين"
+        ],
+        "inversions": 4,
+        "permutation_tail": [
+          432840,
+          3628800
+        ]
+      },
+      "frequency8": {
+        "words": [
+          "الساجدين",
+          "القانتين",
+          "الذاكرين",
+          "الشاكرين",
+          "العالمين",
+          "الخاشعين",
+          "الخاضعين",
+          "السائلين",
+          "الظاهرين",
+          "القاهرين"
+        ],
+        "hits": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "overlap": 6,
+        "lcs": [
+          "الساجدين",
+          "القانتين",
+          "الذاكرين",
+          "الشاكرين"
+        ],
+        "inversions": 5,
+        "permutation_tail": [
+          432840,
+          3628800
+        ]
+      },
+      "frequency": {
+        "words": [
+          "الساجدين",
+          "القانتين",
+          "الذاكرين",
+          "الشاكرين",
+          "العالمين",
+          "الخاشعين",
+          "الخاضعين",
+          "الليرجعين",
+          "السائلين",
+          "الظاهرين"
+        ],
+        "hits": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "overlap": 6,
+        "lcs": [
+          "الساجدين",
+          "القانتين",
+          "الذاكرين",
+          "الشاكرين"
+        ],
+        "inversions": 5,
+        "permutation_tail": [
+          432840,
+          3628800
+        ]
+      }
+    }
+  },
+  "coverage": {
+    "other_first": {
+      "free": {
+        "total": 11,
+        "distinct": 7
+      },
+      "eight": {
+        "total": 9,
+        "distinct": 5
+      }
+    },
+    "other_any": {
+      "free": {
+        "total": 239,
+        "distinct": 125
+      },
+      "eight": {
+        "total": 188,
+        "distinct": 75
+      }
+    },
+    "earlier_first": {
+      "free": {
+        "total": 0,
+        "distinct": 0
+      },
+      "eight": {
+        "total": 0,
+        "distinct": 0
+      }
+    },
+    "earlier_any": {
+      "free": {
+        "total": 33,
+        "distinct": 15
+      },
+      "eight": {
+        "total": 27,
+        "distinct": 10
+      }
+    }
+  }
+}
