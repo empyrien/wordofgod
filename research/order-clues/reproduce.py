@@ -41,10 +41,31 @@ def workflow(folder):
         ("seal", "unopened.tmp", "twin-calls.json"),
         ("twins", "score", "original.tsv", "unopened.tmp", "twin-scores.json"),
         ("twin_contexts", "original.tsv", "twin-contexts.json"),
+        ("cadence", "call", "original.tsv", "cadence.tmp", "cadence-calls.json"),
+        ("cadence", "score", "original.tsv", "cadence.tmp", "cadence-scores.json"),
+        (
+            "other_endings",
+            "call",
+            "original.tsv",
+            "commentary.tsv",
+            "unopened.tmp",
+            "other-calls.json",
+        ),
+        (
+            "other_endings",
+            "score",
+            "original.tsv",
+            "commentary.tsv",
+            "other-calls.json",
+            "other-scores.json",
+        ),
+        ("dependence", "original.tsv", "other-scores.json", "dependence.json"),
     ]
 
 
 FROZEN = {
+    "cadence-calls.json": "dfe46d44fbeeb87061b81bc185bfce297edbf1cee21df9dbabc9732c1066fdb9",
+    "other-calls.json": "d80a32c6436146bef458f079a9e5063975dafe45b9531fe2128fe6f0a5633457",
     "twin-calls.json": "85b303bd7e5bce8b47aa5c0082d27c8d58469ef86395d39b573fb7c3ad7b3bd0",
     "masked.json": "ea4f7ee9f81d96efd565aba7417c92e6303048a9cf3e6c2fb6defc19ed03670b",
     "choices.json": "c684211b19a817a806e63331b203efb1c0fae49253687cfba4a86deb56d8f45b",
@@ -88,7 +109,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "--generate",
         action="store_true",
-        help="Skip comparisons with derived results. All three frozen files must still match.",
+        help="Skip comparisons with derived results. All five frozen files must still match.",
     )
     parser.add_argument("--verbose", action="store_true")
     args = parser.parse_args()

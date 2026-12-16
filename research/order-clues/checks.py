@@ -224,6 +224,64 @@ def recount(path, author):
     )
 
 
+def cadence_checks():
+    from math import comb
+    from cadence import distribution
+
+    # Validate the exact randomization calculation by brute force for small problems.
+    for a, b, c in [(0, 0, 0), (1, 3, 1), (4, 2, 2), (3, 0, 2)]:
+        w = "x" * a + "y" * b + "?" * c
+        for i in range(len(w) + 1):
+            brute = Counter(
+                sum(v == ("x" if j in s else "y") for j, v in enumerate(w))
+                for s in combinations(range(len(w)), i)
+            )
+            assert distribution(a, b, c, i) == brute
+    first_call = saved("cadence-scores")["forced"]["BH"]["A"]["first"]
+    assert first_call["ratio"] == "1/" + str(comb(39, 6))
+    assert first_call["correct"] == 34 and first_call["best_constant"] == 28
+    assert val("العلام") == val("المنان") == 172
+    assert val("الجواد") == val("الوهاب") == 45
+    assert val("العلام") + val("ل") != val("المنان") + val("ن")
+    later = saved("other-scores")
+    assert all(
+        r[-2] == r[7] for r in later["actual"] if r[0].startswith("BH") and r[5].endswith("-172")
+    )
+    assert later["tests"]["BH"]["3-172"]["first"]["ratio"] == "3/406"
+
+
+def direct_regex(cache):
+    import re
+
+    # Independent statement of the two productive contexts. Anchor a known surface
+    # cue and permit at most one separate waw, using lookahead for overlapping calls.
+    pattern = re.compile(
+        r"(?=(?<!\S)(\S*(?:ام|ان)) (?:و )?((?:و?انك انت)|(?:و?انه هو)) المقتدر العزيز (\S+))"
+    )
+    locations = []
+    reported = saved("other-scores")["actual"]
+    excluded = set(saved("cadence-calls")["excluded"])
+    for k, n, t in read(cache):
+        if not k.startswith("BH") or k in excluded:
+            continue
+        for m in pattern.finditer(t):
+            cue, formula, word = m.groups()
+            pos = 1 + t.count(" ", 0, m.start(3))
+            locations.append((k, n, pos, cue, formula.split()[0], word))
+    official = [
+        tuple(r[:5] + [r[-1]])
+        for r in reported
+        if r[0].startswith("BH") and r[5].endswith("-172")
+    ]
+    assert sorted(locations) == sorted(official)
+    print(
+        "All",
+        len(locations),
+        "two-name contexts and exceptions independently matched",
+        flush=True,
+    )
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run without -O to enable checks")
@@ -231,7 +289,9 @@ if __name__ == "__main__":
         raise SystemExit("checks.py [original.tsv commentary.tsv]")
     basic()
     fixture()
+    cadence_checks()
     print("Rule checks passed", flush=True)
     if len(sys.argv) == 3:
+        direct_regex(sys.argv[1])
         for a in ("BB", "BH", "AB"):
             recount(sys.argv[1 if a != "AB" else 2], a)
