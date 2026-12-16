@@ -1,0 +1,261 @@
+{
+  "groups": [
+    7597,
+    2166,
+    1112
+  ],
+  "paragraphs": [
+    24256,
+    6611,
+    3511
+  ],
+  "tokens": [
+    1300270,
+    343154,
+    187761
+  ],
+  "codes": [
+    82407,
+    357,
+    770,
+    789,
+    893,
+    34,
+    35,
+    37
+  ],
+  "weights": {
+    "intercept": -0.243093,
+    "word-word": 0.859313,
+    "class-class": 0.128075,
+    "prefix-prefix": 0.13496,
+    "suffix-suffix": 0.083359,
+    "edges-edges": 0.104677,
+    "shape-shape": 0.236128,
+    "first-first": -0.029664,
+    "last-last": -0.014085,
+    "prefix-suffix": 0.051482,
+    "suffix-prefix": 0.14629,
+    "class-prefix": 0.061015,
+    "prefix-class": 0.031269,
+    "class-suffix": 0.018494,
+    "suffix-class": 0.106847,
+    "last-first": 0.007199
+  },
+  "held_out": {
+    "n": 184250,
+    "true_positive": 116345,
+    "false_positive": 29988,
+    "zero_real": 6,
+    "zero_foil": 3,
+    "greater": 146630,
+    "tie": 1207,
+    "means": [
+      1.111133,
+      -0.7938756
+    ],
+    "medians": [
+      0.4309,
+      -0.555
+    ]
+  },
+  "previous": {
+    "cases": 48,
+    "greater": 43,
+    "equal": 0,
+    "pairs": {
+      "A01": {
+        "intact": -37332,
+        "shuffled": -34104
+      },
+      "A02": {
+        "intact": -37138,
+        "shuffled": -36535
+      },
+      "A03": {
+        "intact": -45433,
+        "shuffled": -43473
+      },
+      "A04": {
+        "intact": -42661,
+        "shuffled": -53523
+      },
+      "A05": {
+        "intact": -35790,
+        "shuffled": -95270
+      },
+      "A06": {
+        "intact": -13867,
+        "shuffled": -59396
+      },
+      "A07": {
+        "intact": -50231,
+        "shuffled": -60737
+      },
+      "A08": {
+        "intact": -57498,
+        "shuffled": -71380
+      },
+      "A09": {
+        "intact": -28457,
+        "shuffled": -66068
+      },
+      "A10": {
+        "intact": -23640,
+        "shuffled": -40450
+      },
+      "A11": {
+        "intact": -26536,
+        "shuffled": -66117
+      },
+      "A12": {
+        "intact": 4271,
+        "shuffled": -57009
+      },
+      "ar01": {
+        "intact": -12519,
+        "shuffled": -81687
+      },
+      "ar02": {
+        "intact": 36808,
+        "shuffled": -64499
+      },
+      "ar03": {
+        "intact": 48698,
+        "shuffled": -80477
+      },
+      "ar04": {
+        "intact": -37477,
+        "shuffled": -35940
+      },
+      "ar05": {
+        "intact": -27353,
+        "shuffled": -55491
+      },
+      "ar06": {
+        "intact": 52437,
+        "shuffled": -36987
+      },
+      "ar07": {
+        "intact": 131431,
+        "shuffled": -166021
+      },
+      "ar08": {
+        "intact": 176184,
+        "shuffled": 6144
+      },
+      "ar09": {
+        "intact": 13697,
+        "shuffled": -101677
+      },
+      "ar10": {
+        "intact": -5704,
+        "shuffled": -136249
+      },
+      "ar11": {
+        "intact": -3084,
+        "shuffled": -86336
+      },
+      "ar12": {
+        "intact": 48431,
+        "shuffled": -86844
+      },
+      "P01": {
+        "intact": -54179,
+        "shuffled": -44791
+      },
+      "P02": {
+        "intact": -27871,
+        "shuffled": -49215
+      },
+      "P03": {
+        "intact": 29140,
+        "shuffled": -26593
+      },
+      "P04": {
+        "intact": -17185,
+        "shuffled": -117081
+      },
+      "P05": {
+        "intact": 16157,
+        "shuffled": -61864
+      },
+      "P06": {
+        "intact": 22951,
+        "shuffled": -58703
+      },
+      "P07": {
+        "intact": -56504,
+        "shuffled": -110001
+      },
+      "P08": {
+        "intact": 9865,
+        "shuffled": -62980
+      },
+      "P09": {
+        "intact": 16753,
+        "shuffled": -69666
+      },
+      "P10": {
+        "intact": -23460,
+        "shuffled": -109064
+      },
+      "P11": {
+        "intact": -51936,
+        "shuffled": -74016
+      },
+      "P12": {
+        "intact": 76717,
+        "shuffled": 32979
+      },
+      "fa01": {
+        "intact": 132444,
+        "shuffled": -26807
+      },
+      "fa02": {
+        "intact": 106758,
+        "shuffled": -215293
+      },
+      "fa03": {
+        "intact": 145860,
+        "shuffled": -222276
+      },
+      "fa04": {
+        "intact": 81213,
+        "shuffled": -211574
+      },
+      "fa05": {
+        "intact": 90358,
+        "shuffled": -38311
+      },
+      "fa06": {
+        "intact": 146053,
+        "shuffled": -43744
+      },
+      "fa07": {
+        "intact": 70823,
+        "shuffled": -108851
+      },
+      "fa08": {
+        "intact": 14250,
+        "shuffled": -59931
+      },
+      "fa09": {
+        "intact": 150955,
+        "shuffled": -6649
+      },
+      "fa10": {
+        "intact": 63909,
+        "shuffled": -57994
+      },
+      "fa11": {
+        "intact": 3600,
+        "shuffled": -95664
+      },
+      "fa12": {
+        "intact": 68106,
+        "shuffled": -197028
+      }
+    }
+  }
+}
