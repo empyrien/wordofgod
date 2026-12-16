@@ -1,0 +1,5374 @@
+{
+  "note": "Pure local differences with a contiguous matching context in the shorter version. Coordinates long_cut/min_cut are 1-based first removed tokens. short_before counts words before an eligible join, incl. repeated alternatives. Width is the entire shift-equivalent range in the longer. No assignment of copying direction. Only the first eligible row/document at flank=8 is primary. Tail models uniform eligible cut classes, not historical error probability. Hashes of joined normalized words.",
+  "seed": 391728,
+  "counts": {
+    "official": 876,
+    "links_1": 828,
+    "links_0": 48,
+    "paired": 826,
+    "PI_words": 788173,
+    "BRL_words": 788306,
+    "same": 121,
+    "duplicate_links": 2
+  },
+  "comparisons": {
+    "8": {
+      "tallies": {
+        "all_spans": 22,
+        "main_lengths": 17,
+        "four": 4,
+        "over60": 1
+      },
+      "summary": {
+        "candidates": 22,
+        "both_ways": 17,
+        "overlapping_or_tandem": 0,
+        "first": {
+          "n": 13,
+          "width3": 0,
+          "widths": {
+            "0": 9,
+            "1": 1,
+            "2": 3
+          },
+          "all": {
+            "expected": 0.0009720827343096977,
+            "tail": 0.9999999999999999
+          },
+          "local": {
+            "expected": 0.0,
+            "tail": 1.0
+          }
+        },
+        "first_rows": [
+          [
+            "BH00015",
+            "PI",
+            2554
+          ],
+          [
+            "BH00086",
+            "PI",
+            909
+          ],
+          [
+            "BH00219",
+            "BRL",
+            2174
+          ],
+          [
+            "BH00235",
+            "PI",
+            1521
+          ],
+          [
+            "BH00262",
+            "PI",
+            223
+          ],
+          [
+            "BH00287",
+            "PI",
+            1773
+          ],
+          [
+            "BH00557",
+            "PI",
+            891
+          ],
+          [
+            "BH00627",
+            "BRL",
+            305
+          ],
+          [
+            "BH00746",
+            "BRL",
+            619
+          ],
+          [
+            "BH01115",
+            "PI",
+            474
+          ],
+          [
+            "BH03667",
+            "BRL",
+            165
+          ],
+          [
+            "BH04383",
+            "BRL",
+            70
+          ],
+          [
+            "BH09735",
+            "PI",
+            31
+          ]
+        ],
+        "random_1000": {
+          "0": 1000
+        },
+        "all_descriptive": {
+          "n": 17,
+          "width3": 0,
+          "widths": {
+            "0": 13,
+            "1": 1,
+            "2": 3
+          },
+          "all": {
+            "expected": 0.0009720827343096977,
+            "tail": 0.9999999999999999
+          },
+          "local": {
+            "expected": 0.0,
+            "tail": 1.0
+          }
+        },
+        "under_in_pi": {
+          "n": 6,
+          "width3": 0,
+          "widths": {
+            "0": 6
+          },
+          "all": {
+            "expected": 0.0,
+            "tail": 1.0
+          },
+          "local": {
+            "expected": 0.0,
+            "tail": 1.0
+          }
+        },
+        "under_in_brl": {
+          "n": 11,
+          "width3": 0,
+          "widths": {
+            "0": 7,
+            "1": 1,
+            "2": 3
+          },
+          "all": {
+            "expected": 0.0009720827343096977,
+            "tail": 0.9999999999999999
+          },
+          "local": {
+            "expected": 0.0,
+            "tail": 1.0
+          }
+        }
+      },
+      "items": [
+        {
+          "pin": "BH00235",
+          "reference": "668075347",
+          "longer": "PI",
+          "long_width": 2295,
+          "short_width": 2407,
+          "n": 17,
+          "long_cut": 1521,
+          "min_cut": 1519,
+          "short_before": 1620,
+          "possible_short": [
+            1620
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "dd698fec4a0d3fe0aa5eececf83dd60c998fbd6e2ef20593ccdba50fa714ba0e",
+          "repeated": "675dd7d15275e5db5eb0b90ae9e12416dce3fd8805fac17dec4754646f0d8881",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              2237
+            ],
+            "local": [
+              0,
+              157
+            ]
+          }
+        },
+        {
+          "pin": "BH09735",
+          "reference": "176213823",
+          "longer": "PI",
+          "long_width": 78,
+          "short_width": 66,
+          "n": 12,
+          "long_cut": 31,
+          "min_cut": 29,
+          "short_before": 30,
+          "possible_short": [
+            28,
+            29,
+            30
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "047cce9e8081995a74ae4912903bd297d217c9d2d2be3770538ad466a553e095",
+          "repeated": "4176cad901d0ce4b76abdc8479c1d884609f1819ce44022ed3dc396972a45f2a",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              48
+            ],
+            "local": [
+              0,
+              48
+            ]
+          }
+        },
+        {
+          "pin": "BH00009",
+          "reference": "757545811",
+          "longer": "BRL",
+          "long_width": 12052,
+          "short_width": 11838,
+          "n": 4,
+          "long_cut": 3838,
+          "min_cut": 3838,
+          "short_before": 3775,
+          "possible_short": [
+            3775
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "36a90ffac59c987cf71ea63c491e97fa0dd97a509d3880ba12f1dd216c3183b2",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00287",
+          "reference": "305002829",
+          "longer": "PI",
+          "long_width": 2003,
+          "short_width": 2022,
+          "n": 34,
+          "long_cut": 1773,
+          "min_cut": 1771,
+          "short_before": 1789,
+          "possible_short": [
+            1789
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "dfbc3618dcda3d7b7cdee8056bb01da484d31926aa969072ae91a0e9ed125fd2",
+          "repeated": "61e20629c17e6211cd055af990cde9dc89bdae3fddec2068e39b442bbdcca056",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              1,
+              1933
+            ],
+            "local": [
+              0,
+              159
+            ]
+          }
+        },
+        {
+          "pin": "BH00627",
+          "reference": "739866017",
+          "longer": "PI",
+          "long_width": 1084,
+          "short_width": 1101,
+          "n": 15,
+          "long_cut": 288,
+          "min_cut": 288,
+          "short_before": 304,
+          "possible_short": [
+            304
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "b2f3692d41e032f70476859d0a6ef57b7bdb810070d167de6497e7e5f3e63bf3",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": true,
+          "control": {
+            "all": [
+              0,
+              1050
+            ],
+            "local": [
+              0,
+              161
+            ]
+          }
+        },
+        {
+          "pin": "BH00627",
+          "reference": "739866017",
+          "longer": "PI",
+          "long_width": 1084,
+          "short_width": 1101,
+          "n": 21,
+          "long_cut": 303,
+          "min_cut": 303,
+          "short_before": 340,
+          "possible_short": [
+            340
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "f9b4004ecbff8bacb9cb79de9c8be597a9d5be57314e88363d3daf95204714ce",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": true,
+          "control": {
+            "all": [
+              0,
+              1045
+            ],
+            "local": [
+              0,
+              161
+            ]
+          }
+        },
+        {
+          "pin": "BH00627",
+          "reference": "739866017",
+          "longer": "BRL",
+          "long_width": 1101,
+          "short_width": 1084,
+          "n": 21,
+          "long_cut": 305,
+          "min_cut": 305,
+          "short_before": 287,
+          "possible_short": [
+            287
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "f9b4004ecbff8bacb9cb79de9c8be597a9d5be57314e88363d3daf95204714ce",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": true,
+          "control": {
+            "all": [
+              0,
+              1061
+            ],
+            "local": [
+              0,
+              160
+            ]
+          }
+        },
+        {
+          "pin": "BH00627",
+          "reference": "739866017",
+          "longer": "BRL",
+          "long_width": 1101,
+          "short_width": 1084,
+          "n": 15,
+          "long_cut": 326,
+          "min_cut": 326,
+          "short_before": 323,
+          "possible_short": [
+            323
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "b2f3692d41e032f70476859d0a6ef57b7bdb810070d167de6497e7e5f3e63bf3",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": true,
+          "control": {
+            "all": [
+              0,
+              1067
+            ],
+            "local": [
+              0,
+              160
+            ]
+          }
+        },
+        {
+          "pin": "BH04383",
+          "reference": "561811091",
+          "longer": "BRL",
+          "long_width": 252,
+          "short_width": 193,
+          "n": 58,
+          "long_cut": 70,
+          "min_cut": 70,
+          "short_before": 69,
+          "possible_short": [
+            69
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "fd61f009490a47f34b3d8e8732cbca99c3b5d3fbb3249dad1c31fa195940d865",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              178
+            ],
+            "local": [
+              0,
+              141
+            ]
+          }
+        },
+        {
+          "pin": "BH00262",
+          "reference": "149293615",
+          "longer": "PI",
+          "long_width": 2243,
+          "short_width": 3272,
+          "n": 9,
+          "long_cut": 223,
+          "min_cut": 223,
+          "short_before": 231,
+          "possible_short": [
+            231
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "5d1675f02570e0d901220fbe7c02be0b0d048b5f85f14135c5a537cdb9073805",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              1,
+              2199
+            ],
+            "local": [
+              0,
+              159
+            ]
+          }
+        },
+        {
+          "pin": "BH00262",
+          "reference": "149293615",
+          "longer": "PI",
+          "long_width": 2243,
+          "short_width": 3272,
+          "n": 11,
+          "long_cut": 649,
+          "min_cut": 649,
+          "short_before": 649,
+          "possible_short": [
+            649
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "3ace721c6d735bb0de67c2b0d9ec2c783c9aa8083c5d868cc6d8de3221216ecc",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              2207
+            ],
+            "local": [
+              0,
+              160
+            ]
+          }
+        },
+        {
+          "pin": "BH00262",
+          "reference": "149293615",
+          "longer": "PI",
+          "long_width": 2243,
+          "short_width": 3272,
+          "n": 4,
+          "long_cut": 1429,
+          "min_cut": 1429,
+          "short_before": 1418,
+          "possible_short": [
+            1418
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "479001b168ff940cb7757240996ced9e3042cdbf8f8c5716126159c596c35776",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00219",
+          "reference": "411429384",
+          "longer": "BRL",
+          "long_width": 2354,
+          "short_width": 2382,
+          "n": 12,
+          "long_cut": 2174,
+          "min_cut": 2174,
+          "short_before": 1235,
+          "possible_short": [
+            1235
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "bf6413032c6d7f8477c36731d2941632b4152035c0108b49de3cf68b90fe1472",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              2319
+            ],
+            "local": [
+              0,
+              161
+            ]
+          }
+        },
+        {
+          "pin": "BH03667",
+          "reference": "986178756",
+          "longer": "BRL",
+          "long_width": 229,
+          "short_width": 220,
+          "n": 9,
+          "long_cut": 165,
+          "min_cut": 165,
+          "short_before": 165,
+          "possible_short": [
+            165
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "d4e2550e0189bc93a7e6ef1cb6f4f449f17fd448ca392e78f07ab9a7ad1fa98a",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              203
+            ],
+            "local": [
+              0,
+              128
+            ]
+          }
+        },
+        {
+          "pin": "BH00015",
+          "reference": "195383813",
+          "longer": "PI",
+          "long_width": 8801,
+          "short_width": 8717,
+          "n": 17,
+          "long_cut": 2554,
+          "min_cut": 2553,
+          "short_before": 2538,
+          "possible_short": [
+            2537,
+            2538
+          ],
+          "width": 1,
+          "tandem": false,
+          "span": "8efa619da9794c8c16bad4275f05bd23bc79bed62bad01ba9de6d358b2ae8873",
+          "repeated": "b0ccb6e97aaa6545a6c771bdb0d2b2cdd36ccc3faedc2323f447920e2bd623a3",
+          "repeat_types": 1,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              8712
+            ],
+            "local": [
+              0,
+              160
+            ]
+          }
+        },
+        {
+          "pin": "BH00015",
+          "reference": "195383813",
+          "longer": "PI",
+          "long_width": 8801,
+          "short_width": 8717,
+          "n": 4,
+          "long_cut": 4759,
+          "min_cut": 4759,
+          "short_before": 4713,
+          "possible_short": [
+            4713
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "4d4b9d7ddab5c0a5670b07eb8b93d88dd86cf467bab3054b37767d90c0fc5211",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00086",
+          "reference": "675384525",
+          "longer": "PI",
+          "long_width": 4178,
+          "short_width": 4034,
+          "n": 5,
+          "long_cut": 909,
+          "min_cut": 909,
+          "short_before": 929,
+          "possible_short": [
+            929
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "20a74e1f40bad8a89ab7391fb97153dc87974bf4cf6b7a8faf089b53951bcd08",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              4141
+            ],
+            "local": [
+              0,
+              161
+            ]
+          }
+        },
+        {
+          "pin": "BH00746",
+          "reference": "810412462",
+          "longer": "BRL",
+          "long_width": 884,
+          "short_width": 892,
+          "n": 12,
+          "long_cut": 619,
+          "min_cut": 619,
+          "short_before": 597,
+          "possible_short": [
+            597
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "7f784e0511feae84da0f04ce22fa1e9e1842965effb35bb7571fd41f88abe44e",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              853
+            ],
+            "local": [
+              0,
+              161
+            ]
+          }
+        },
+        {
+          "pin": "BH00557",
+          "reference": "932344344",
+          "longer": "PI",
+          "long_width": 1194,
+          "short_width": 1230,
+          "n": 5,
+          "long_cut": 891,
+          "min_cut": 891,
+          "short_before": 904,
+          "possible_short": [
+            904
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "06be34b5dcfac475b7f062c24f3b8a73225da6ecd9926d9694e5bc87c1952903",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              1169
+            ],
+            "local": [
+              0,
+              161
+            ]
+          }
+        },
+        {
+          "pin": "BH01115",
+          "reference": "176397225",
+          "longer": "PI",
+          "long_width": 660,
+          "short_width": 535,
+          "n": 18,
+          "long_cut": 474,
+          "min_cut": 474,
+          "short_before": 473,
+          "possible_short": [
+            473
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "426da0082ef9aa03dfac00728956cdcdf440bd5ead13f7bb190a2a831b8f22ea",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              623
+            ],
+            "local": [
+              0,
+              161
+            ]
+          }
+        },
+        {
+          "pin": "BH03033",
+          "reference": "886765183",
+          "longer": "BRL",
+          "long_width": 3073,
+          "short_width": 3070,
+          "n": 4,
+          "long_cut": 1291,
+          "min_cut": 1291,
+          "short_before": 1302,
+          "possible_short": [
+            1302
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "13b859bc984d302ffd70b22c05d5b38031d14b698b4cc6b861504b36d9fc419f",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00095",
+          "reference": "935500985",
+          "longer": "BRL",
+          "long_width": 4182,
+          "short_width": 3973,
+          "n": 106,
+          "long_cut": 3699,
+          "min_cut": 3699,
+          "short_before": 3625,
+          "possible_short": [
+            3625
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "2c7fffdc2d9fb2075937467361500290c0b44202507a30293bec3448cb71ba64",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        }
+      ]
+    },
+    "5": {
+      "tallies": {
+        "all_spans": 40,
+        "main_lengths": 32,
+        "multiple_placements": 2,
+        "four": 4,
+        "over60": 4
+      },
+      "summary": {
+        "candidates": 40,
+        "both_ways": 32,
+        "overlapping_or_tandem": 0,
+        "first": {
+          "n": 20,
+          "width3": 0,
+          "widths": {
+            "0": 15,
+            "1": 2,
+            "2": 3
+          },
+          "all": {
+            "expected": 0.005855518280964705,
+            "tail": 0.9999999999999999
+          },
+          "local": {
+            "expected": 0.0064516129032258064,
+            "tail": 1.0
+          }
+        },
+        "first_rows": [
+          [
+            "BH00015",
+            "PI",
+            2554
+          ],
+          [
+            "BH00067",
+            "BRL",
+            1110
+          ],
+          [
+            "BH00086",
+            "PI",
+            909
+          ],
+          [
+            "BH00219",
+            "BRL",
+            2174
+          ],
+          [
+            "BH00235",
+            "BRL",
+            1235
+          ],
+          [
+            "BH00262",
+            "PI",
+            223
+          ],
+          [
+            "BH00279",
+            "BRL",
+            456
+          ],
+          [
+            "BH00287",
+            "BRL",
+            793
+          ],
+          [
+            "BH00335",
+            "PI",
+            369
+          ],
+          [
+            "BH00557",
+            "PI",
+            891
+          ],
+          [
+            "BH00627",
+            "BRL",
+            305
+          ],
+          [
+            "BH00746",
+            "BRL",
+            619
+          ],
+          [
+            "BH01026",
+            "PI",
+            111
+          ],
+          [
+            "BH01115",
+            "PI",
+            474
+          ],
+          [
+            "BH03230",
+            "BRL",
+            153
+          ],
+          [
+            "BH03315",
+            "PI",
+            7
+          ],
+          [
+            "BH03667",
+            "BRL",
+            165
+          ],
+          [
+            "BH04383",
+            "BRL",
+            70
+          ],
+          [
+            "BH09735",
+            "PI",
+            31
+          ],
+          [
+            "BH11389",
+            "PI",
+            211
+          ]
+        ],
+        "random_1000": {
+          "0": 1000
+        },
+        "all_descriptive": {
+          "n": 32,
+          "width3": 0,
+          "widths": {
+            "0": 23,
+            "1": 3,
+            "2": 6
+          },
+          "all": {
+            "expected": 0.07856669138823456,
+            "tail": 1.0
+          },
+          "local": {
+            "expected": 0.10118845500848897,
+            "tail": 1.0
+          }
+        },
+        "under_in_pi": {
+          "n": 16,
+          "width3": 0,
+          "widths": {
+            "0": 13,
+            "1": 1,
+            "2": 2
+          },
+          "all": {
+            "expected": 0.0726159615706015,
+            "tail": 1.0
+          },
+          "local": {
+            "expected": 0.09473684210526316,
+            "tail": 1.0
+          }
+        },
+        "under_in_brl": {
+          "n": 16,
+          "width3": 0,
+          "widths": {
+            "0": 10,
+            "1": 2,
+            "2": 4
+          },
+          "all": {
+            "expected": 0.005950729817633048,
+            "tail": 1.0
+          },
+          "local": {
+            "expected": 0.0064516129032258064,
+            "tail": 1.0
+          }
+        }
+      },
+      "items": [
+        {
+          "pin": "BH00235",
+          "reference": "668075347",
+          "longer": "PI",
+          "long_width": 2295,
+          "short_width": 2407,
+          "n": 17,
+          "long_cut": 1521,
+          "min_cut": 1519,
+          "short_before": 1622,
+          "possible_short": [
+            1620,
+            1621,
+            1622
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "dd698fec4a0d3fe0aa5eececf83dd60c998fbd6e2ef20593ccdba50fa714ba0e",
+          "repeated": "675dd7d15275e5db5eb0b90ae9e12416dce3fd8805fac17dec4754646f0d8881",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              2239
+            ],
+            "local": [
+              0,
+              157
+            ]
+          }
+        },
+        {
+          "pin": "BH00235",
+          "reference": "668075347",
+          "longer": "BRL",
+          "long_width": 2407,
+          "short_width": 2295,
+          "n": 8,
+          "long_cut": 1235,
+          "min_cut": 1235,
+          "short_before": 1142,
+          "possible_short": [
+            1142
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "52ebe396929df0609fbf690f272c6674618d5505672cc24794afdb930b87249c",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              1,
+              2369
+            ],
+            "local": [
+              0,
+              161
+            ]
+          }
+        },
+        {
+          "pin": "BH09735",
+          "reference": "176213823",
+          "longer": "PI",
+          "long_width": 78,
+          "short_width": 66,
+          "n": 12,
+          "long_cut": 31,
+          "min_cut": 29,
+          "short_before": 30,
+          "possible_short": [
+            28,
+            29,
+            30
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "047cce9e8081995a74ae4912903bd297d217c9d2d2be3770538ad466a553e095",
+          "repeated": "4176cad901d0ce4b76abdc8479c1d884609f1819ce44022ed3dc396972a45f2a",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              54
+            ],
+            "local": [
+              0,
+              54
+            ]
+          }
+        },
+        {
+          "pin": "BH03315",
+          "reference": "538606220",
+          "longer": "PI",
+          "long_width": 242,
+          "short_width": 212,
+          "n": 30,
+          "long_cut": 7,
+          "min_cut": 7,
+          "short_before": 6,
+          "possible_short": [
+            6
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "0ac2bdbc50fd09890abfd65a13321c8dc9e5d73555a27fbae883fa962ad50dcf",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              166
+            ],
+            "local": [
+              0,
+              79
+            ]
+          }
+        },
+        {
+          "pin": "BH03315",
+          "reference": "538606220",
+          "longer": "BRL",
+          "long_width": 212,
+          "short_width": 242,
+          "n": 9,
+          "long_cut": 92,
+          "min_cut": 92,
+          "short_before": 130,
+          "possible_short": [
+            130
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "1cac5e55978dd4dbb4af9a8f985a97add09f5e409de59cfbc2d3fcbb93a8e9ba",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              9,
+              127
+            ],
+            "local": [
+              9,
+              95
+            ]
+          }
+        },
+        {
+          "pin": "BH00009",
+          "reference": "757545811",
+          "longer": "BRL",
+          "long_width": 12052,
+          "short_width": 11838,
+          "n": 4,
+          "long_cut": 3838,
+          "min_cut": 3838,
+          "short_before": 3775,
+          "possible_short": [
+            3775
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "36a90ffac59c987cf71ea63c491e97fa0dd97a509d3880ba12f1dd216c3183b2",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00287",
+          "reference": "305002829",
+          "longer": "PI",
+          "long_width": 2003,
+          "short_width": 2022,
+          "n": 34,
+          "long_cut": 1773,
+          "min_cut": 1771,
+          "short_before": 1791,
+          "possible_short": [
+            1789,
+            1790,
+            1791
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "dfbc3618dcda3d7b7cdee8056bb01da484d31926aa969072ae91a0e9ed125fd2",
+          "repeated": "61e20629c17e6211cd055af990cde9dc89bdae3fddec2068e39b442bbdcca056",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              1,
+              1933
+            ],
+            "local": [
+              0,
+              159
+            ]
+          }
+        },
+        {
+          "pin": "BH00287",
+          "reference": "305002829",
+          "longer": "BRL",
+          "long_width": 2022,
+          "short_width": 2003,
+          "n": 17,
+          "long_cut": 793,
+          "min_cut": 791,
+          "short_before": 828,
+          "possible_short": [
+            828
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "60e544c3039aa99b55c0d6503ea74c64b0287dfe5d984a5ac48bb5c9457d79d2",
+          "repeated": "2f064e7f4a6d8fc51078095e69c1dc8626fbcf999029be36ecd73ca805c9f0f8",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              1973
+            ],
+            "local": [
+              0,
+              158
+            ]
+          }
+        },
+        {
+          "pin": "BH00287",
+          "reference": "305002829",
+          "longer": "BRL",
+          "long_width": 2022,
+          "short_width": 2003,
+          "n": 5,
+          "long_cut": 1445,
+          "min_cut": 1445,
+          "short_before": 1429,
+          "possible_short": [
+            1429
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "d63752122ff83590b46e37c444828fc3771f1e21d6ceecb077cd6adc3a34c94e",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              1986
+            ],
+            "local": [
+              0,
+              161
+            ]
+          }
+        },
+        {
+          "pin": "BH00287",
+          "reference": "305002829",
+          "longer": "BRL",
+          "long_width": 2022,
+          "short_width": 2003,
+          "n": 33,
+          "long_cut": 1792,
+          "min_cut": 1790,
+          "short_before": 1770,
+          "possible_short": [
+            1770
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "a0a2c2b861d9b1226aa9faaee647844ac2db6e5735b73d241dee957387206d1c",
+          "repeated": "61e20629c17e6211cd055af990cde9dc89bdae3fddec2068e39b442bbdcca056",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              1,
+              1957
+            ],
+            "local": [
+              0,
+              157
+            ]
+          }
+        },
+        {
+          "pin": "BH00627",
+          "reference": "739866017",
+          "longer": "PI",
+          "long_width": 1084,
+          "short_width": 1101,
+          "n": 15,
+          "long_cut": 288,
+          "min_cut": 288,
+          "short_before": 304,
+          "possible_short": [
+            304
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "b2f3692d41e032f70476859d0a6ef57b7bdb810070d167de6497e7e5f3e63bf3",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": true,
+          "control": {
+            "all": [
+              0,
+              1055
+            ],
+            "local": [
+              0,
+              161
+            ]
+          }
+        },
+        {
+          "pin": "BH00627",
+          "reference": "739866017",
+          "longer": "PI",
+          "long_width": 1084,
+          "short_width": 1101,
+          "n": 21,
+          "long_cut": 303,
+          "min_cut": 303,
+          "short_before": 340,
+          "possible_short": [
+            340
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "f9b4004ecbff8bacb9cb79de9c8be597a9d5be57314e88363d3daf95204714ce",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": true,
+          "control": {
+            "all": [
+              0,
+              1051
+            ],
+            "local": [
+              0,
+              161
+            ]
+          }
+        },
+        {
+          "pin": "BH00627",
+          "reference": "739866017",
+          "longer": "BRL",
+          "long_width": 1101,
+          "short_width": 1084,
+          "n": 21,
+          "long_cut": 305,
+          "min_cut": 305,
+          "short_before": 287,
+          "possible_short": [
+            287
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "f9b4004ecbff8bacb9cb79de9c8be597a9d5be57314e88363d3daf95204714ce",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": true,
+          "control": {
+            "all": [
+              0,
+              1067
+            ],
+            "local": [
+              0,
+              160
+            ]
+          }
+        },
+        {
+          "pin": "BH00627",
+          "reference": "739866017",
+          "longer": "BRL",
+          "long_width": 1101,
+          "short_width": 1084,
+          "n": 15,
+          "long_cut": 326,
+          "min_cut": 326,
+          "short_before": 323,
+          "possible_short": [
+            323
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "b2f3692d41e032f70476859d0a6ef57b7bdb810070d167de6497e7e5f3e63bf3",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": true,
+          "control": {
+            "all": [
+              0,
+              1072
+            ],
+            "local": [
+              0,
+              160
+            ]
+          }
+        },
+        {
+          "pin": "BH04383",
+          "reference": "561811091",
+          "longer": "BRL",
+          "long_width": 252,
+          "short_width": 193,
+          "n": 58,
+          "long_cut": 70,
+          "min_cut": 70,
+          "short_before": 69,
+          "possible_short": [
+            69
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "fd61f009490a47f34b3d8e8732cbca99c3b5d3fbb3249dad1c31fa195940d865",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              184
+            ],
+            "local": [
+              0,
+              144
+            ]
+          }
+        },
+        {
+          "pin": "BH00305",
+          "reference": "578303202",
+          "longer": "PI",
+          "long_width": 1893,
+          "short_width": 1904,
+          "n": 67,
+          "long_cut": 1475,
+          "min_cut": 1471,
+          "short_before": 1482,
+          "possible_short": [
+            1480,
+            1481,
+            1482
+          ],
+          "width": 4,
+          "tandem": false,
+          "span": "712bce481ea485de9964b1bcc58f9dce3b2ece3d6571e918d61466e3a94783ce",
+          "repeated": "36421cffa8ae3f8ca3b04149eb94212ceab876b7531a4219b15d687135cee9f6",
+          "repeat_types": 4,
+          "repeated_in_short": true
+        },
+        {
+          "pin": "BH00262",
+          "reference": "149293615",
+          "longer": "PI",
+          "long_width": 2243,
+          "short_width": 3272,
+          "n": 9,
+          "long_cut": 223,
+          "min_cut": 223,
+          "short_before": 231,
+          "possible_short": [
+            231
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "5d1675f02570e0d901220fbe7c02be0b0d048b5f85f14135c5a537cdb9073805",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              1,
+              2205
+            ],
+            "local": [
+              0,
+              159
+            ]
+          }
+        },
+        {
+          "pin": "BH00262",
+          "reference": "149293615",
+          "longer": "PI",
+          "long_width": 2243,
+          "short_width": 3272,
+          "n": 11,
+          "long_cut": 649,
+          "min_cut": 649,
+          "short_before": 649,
+          "possible_short": [
+            649
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "3ace721c6d735bb0de67c2b0d9ec2c783c9aa8083c5d868cc6d8de3221216ecc",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              2213
+            ],
+            "local": [
+              0,
+              160
+            ]
+          }
+        },
+        {
+          "pin": "BH00262",
+          "reference": "149293615",
+          "longer": "PI",
+          "long_width": 2243,
+          "short_width": 3272,
+          "n": 4,
+          "long_cut": 1429,
+          "min_cut": 1429,
+          "short_before": 1418,
+          "possible_short": [
+            1418
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "479001b168ff940cb7757240996ced9e3042cdbf8f8c5716126159c596c35776",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00219",
+          "reference": "411429384",
+          "longer": "BRL",
+          "long_width": 2354,
+          "short_width": 2382,
+          "n": 12,
+          "long_cut": 2174,
+          "min_cut": 2174,
+          "short_before": 1235,
+          "possible_short": [
+            1235
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "bf6413032c6d7f8477c36731d2941632b4152035c0108b49de3cf68b90fe1472",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              2325
+            ],
+            "local": [
+              0,
+              161
+            ]
+          }
+        },
+        {
+          "pin": "BH00067",
+          "reference": "787334653",
+          "longer": "BRL",
+          "long_width": 1879,
+          "short_width": 4873,
+          "n": 6,
+          "long_cut": 1110,
+          "min_cut": 1109,
+          "short_before": 1102,
+          "possible_short": [
+            1101,
+            1102
+          ],
+          "width": 1,
+          "tandem": false,
+          "span": "5dbcef421c8eda01a9efbe3ef9617186a30c570cd0740f3a393b11b0d7fd7bba",
+          "repeated": "b0e91feb145157381a94108ad639a3bab7a0f941ab86b8155b2918b13aae6cda",
+          "repeat_types": 1,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              1856
+            ],
+            "local": [
+              0,
+              160
+            ]
+          }
+        },
+        {
+          "pin": "BH00651",
+          "reference": "287407275",
+          "longer": "BRL",
+          "long_width": 1050,
+          "short_width": 1022,
+          "n": 63,
+          "long_cut": 667,
+          "min_cut": 663,
+          "short_before": 725,
+          "possible_short": [
+            725
+          ],
+          "width": 4,
+          "tandem": false,
+          "span": "55cfc0fde2279d725138a03e99b974199f6aa8807dce259938640f98342c5f0e",
+          "repeated": "7b7adb3a6b9a971a42018a35bc6d0be0b37b844ec151111245e13cb3557db18b",
+          "repeat_types": 4,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH03230",
+          "reference": "959521323",
+          "longer": "PI",
+          "long_width": 272,
+          "short_width": 272,
+          "n": 7,
+          "long_cut": 153,
+          "min_cut": 152,
+          "short_before": 152,
+          "possible_short": [
+            151,
+            152
+          ],
+          "width": 1,
+          "tandem": false,
+          "span": "6dc092a10d18d985b51637fbae400809df1d0297ac0a4b6c7b5039be355a985f",
+          "repeated": "c84ff227679cbb0fece6959854295e9075b4d4e64bfd38395b709f6e6de5c34b",
+          "repeat_types": 1,
+          "repeated_in_short": true,
+          "control": {
+            "all": [
+              0,
+              246
+            ],
+            "local": [
+              0,
+              152
+            ]
+          }
+        },
+        {
+          "pin": "BH03230",
+          "reference": "959521323",
+          "longer": "BRL",
+          "long_width": 272,
+          "short_width": 272,
+          "n": 6,
+          "long_cut": 153,
+          "min_cut": 153,
+          "short_before": 152,
+          "possible_short": [
+            152
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "121f5141ad1e969e0c806916fc45dd258cc3c978f1ac715d320641598e7a3ee5",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": true,
+          "control": {
+            "all": [
+              0,
+              244
+            ],
+            "local": [
+              0,
+              152
+            ]
+          }
+        },
+        {
+          "pin": "BH03667",
+          "reference": "986178756",
+          "longer": "BRL",
+          "long_width": 229,
+          "short_width": 220,
+          "n": 9,
+          "long_cut": 165,
+          "min_cut": 165,
+          "short_before": 165,
+          "possible_short": [
+            165
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "d4e2550e0189bc93a7e6ef1cb6f4f449f17fd448ca392e78f07ab9a7ad1fa98a",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              209
+            ],
+            "local": [
+              0,
+              131
+            ]
+          }
+        },
+        {
+          "pin": "BH00015",
+          "reference": "195383813",
+          "longer": "PI",
+          "long_width": 8801,
+          "short_width": 8717,
+          "n": 17,
+          "long_cut": 2554,
+          "min_cut": 2553,
+          "short_before": 2538,
+          "possible_short": [
+            2537,
+            2538
+          ],
+          "width": 1,
+          "tandem": false,
+          "span": "8efa619da9794c8c16bad4275f05bd23bc79bed62bad01ba9de6d358b2ae8873",
+          "repeated": "b0ccb6e97aaa6545a6c771bdb0d2b2cdd36ccc3faedc2323f447920e2bd623a3",
+          "repeat_types": 1,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              8693
+            ],
+            "local": [
+              0,
+              160
+            ]
+          }
+        },
+        {
+          "pin": "BH00015",
+          "reference": "195383813",
+          "longer": "PI",
+          "long_width": 8801,
+          "short_width": 8717,
+          "n": 4,
+          "long_cut": 4759,
+          "min_cut": 4759,
+          "short_before": 4713,
+          "possible_short": [
+            4713
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "4d4b9d7ddab5c0a5670b07eb8b93d88dd86cf467bab3054b37767d90c0fc5211",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00015",
+          "reference": "195383813",
+          "longer": "BRL",
+          "long_width": 8717,
+          "short_width": 8801,
+          "n": 8,
+          "long_cut": 3073,
+          "min_cut": 3073,
+          "short_before": 3106,
+          "possible_short": [
+            3106
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "f1dcca0b9300778bb627d9f1603d2f0bf828a9a13075363f0f3f164d73cb3238",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              2,
+              8611
+            ],
+            "local": [
+              0,
+              156
+            ]
+          }
+        },
+        {
+          "pin": "BH00086",
+          "reference": "675384525",
+          "longer": "PI",
+          "long_width": 4178,
+          "short_width": 4034,
+          "n": 5,
+          "long_cut": 909,
+          "min_cut": 909,
+          "short_before": 929,
+          "possible_short": [
+            929
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "20a74e1f40bad8a89ab7391fb97153dc87974bf4cf6b7a8faf089b53951bcd08",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              4147
+            ],
+            "local": [
+              0,
+              161
+            ]
+          }
+        },
+        {
+          "pin": "BH00746",
+          "reference": "810412462",
+          "longer": "BRL",
+          "long_width": 884,
+          "short_width": 892,
+          "n": 12,
+          "long_cut": 619,
+          "min_cut": 619,
+          "short_before": 597,
+          "possible_short": [
+            597
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "7f784e0511feae84da0f04ce22fa1e9e1842965effb35bb7571fd41f88abe44e",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              859
+            ],
+            "local": [
+              0,
+              161
+            ]
+          }
+        },
+        {
+          "pin": "BH00335",
+          "reference": "998154401",
+          "longer": "PI",
+          "long_width": 1750,
+          "short_width": 1741,
+          "n": 5,
+          "long_cut": 369,
+          "min_cut": 367,
+          "short_before": 366,
+          "possible_short": [
+            365,
+            366
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "86e88b3cbe1af3d08149c654f60f22d57d7b826175275bfd3c695e80912ea554",
+          "repeated": "4790e936ebdb465e0f02d16415b70c8853698233bffa5fff541e7be998d895c3",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              1,
+              1721
+            ],
+            "local": [
+              0,
+              159
+            ]
+          }
+        },
+        {
+          "pin": "BH00335",
+          "reference": "998154401",
+          "longer": "BRL",
+          "long_width": 1741,
+          "short_width": 1750,
+          "n": 5,
+          "long_cut": 372,
+          "min_cut": 372,
+          "short_before": 377,
+          "possible_short": [
+            377
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "c7208df8ed79a0170a7d69aa760dea9282833f0ef817be005726b339addc740d",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              1,
+              1711
+            ],
+            "local": [
+              0,
+              159
+            ]
+          }
+        },
+        {
+          "pin": "BH00557",
+          "reference": "932344344",
+          "longer": "PI",
+          "long_width": 1194,
+          "short_width": 1230,
+          "n": 5,
+          "long_cut": 891,
+          "min_cut": 891,
+          "short_before": 904,
+          "possible_short": [
+            904
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "06be34b5dcfac475b7f062c24f3b8a73225da6ecd9926d9694e5bc87c1952903",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              1175
+            ],
+            "local": [
+              0,
+              161
+            ]
+          }
+        },
+        {
+          "pin": "BH01115",
+          "reference": "176397225",
+          "longer": "PI",
+          "long_width": 660,
+          "short_width": 535,
+          "n": 65,
+          "long_cut": 469,
+          "min_cut": 465,
+          "short_before": 514,
+          "possible_short": [
+            514
+          ],
+          "width": 4,
+          "tandem": false,
+          "span": "1ef4c1680eb3ee9c1399689695a58d0005637922ee4346b22a5b37e37fe6abe1",
+          "repeated": "989b85ab57d605f3a15562eff66cf2c3c081a838e6efa54feff69cfec880c8b8",
+          "repeat_types": 4,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH01115",
+          "reference": "176397225",
+          "longer": "PI",
+          "long_width": 660,
+          "short_width": 535,
+          "n": 18,
+          "long_cut": 474,
+          "min_cut": 474,
+          "short_before": 473,
+          "possible_short": [
+            473
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "426da0082ef9aa03dfac00728956cdcdf440bd5ead13f7bb190a2a831b8f22ea",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              629
+            ],
+            "local": [
+              0,
+              161
+            ]
+          }
+        },
+        {
+          "pin": "BH03033",
+          "reference": "886765183",
+          "longer": "BRL",
+          "long_width": 3073,
+          "short_width": 3070,
+          "n": 4,
+          "long_cut": 1291,
+          "min_cut": 1291,
+          "short_before": 1302,
+          "possible_short": [
+            1302
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "13b859bc984d302ffd70b22c05d5b38031d14b698b4cc6b861504b36d9fc419f",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00279",
+          "reference": "802045764",
+          "longer": "BRL",
+          "long_width": 2035,
+          "short_width": 2009,
+          "n": 8,
+          "long_cut": 456,
+          "min_cut": 456,
+          "short_before": 452,
+          "possible_short": [
+            452
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "4900427645f477cb135747040507a98bc7cbf0a1344ca40b3ba192986dfe89ae",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              2006
+            ],
+            "local": [
+              0,
+              159
+            ]
+          }
+        },
+        {
+          "pin": "BH11389",
+          "reference": "681450351",
+          "longer": "PI",
+          "long_width": 404,
+          "short_width": 399,
+          "n": 6,
+          "long_cut": 211,
+          "min_cut": 211,
+          "short_before": 210,
+          "possible_short": [
+            210
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "b62ac4712e5adb482789e587b221ffe6c9d6bcdee6c46b14ee2ae4dd0ad849b8",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              389
+            ],
+            "local": [
+              0,
+              161
+            ]
+          }
+        },
+        {
+          "pin": "BH01026",
+          "reference": "349988160",
+          "longer": "PI",
+          "long_width": 716,
+          "short_width": 711,
+          "n": 10,
+          "long_cut": 111,
+          "min_cut": 111,
+          "short_before": 110,
+          "possible_short": [
+            110
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "249b4aaf5d97030eead2e3ad4ed16fcc69a8ed20e4a3c6a27268800571ace687",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              3,
+              682
+            ],
+            "local": [
+              1,
+              155
+            ]
+          }
+        },
+        {
+          "pin": "BH00095",
+          "reference": "935500985",
+          "longer": "BRL",
+          "long_width": 4182,
+          "short_width": 3973,
+          "n": 106,
+          "long_cut": 3699,
+          "min_cut": 3699,
+          "short_before": 3625,
+          "possible_short": [
+            3625
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "2c7fffdc2d9fb2075937467361500290c0b44202507a30293bec3448cb71ba64",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        }
+      ]
+    },
+    "3": {
+      "tallies": {
+        "all_spans": 110,
+        "main_lengths": 74,
+        "over60": 31,
+        "multiple_placements": 17,
+        "four": 5
+      },
+      "summary": {
+        "candidates": 110,
+        "both_ways": 74,
+        "overlapping_or_tandem": 0,
+        "first": {
+          "n": 43,
+          "width3": 2,
+          "widths": {
+            "0": 23,
+            "1": 4,
+            "2": 14,
+            "3": 2
+          },
+          "all": {
+            "expected": 0.011454664931632802,
+            "tail": 2.67115342087982e-05
+          },
+          "local": {
+            "expected": 0.021914132379248656,
+            "tail": 9.938382031405287e-05
+          }
+        },
+        "first_rows": [
+          [
+            "BH00009",
+            "PI",
+            9083
+          ],
+          [
+            "BH00015",
+            "PI",
+            526
+          ],
+          [
+            "BH00024",
+            "PI",
+            2438
+          ],
+          [
+            "BH00067",
+            "BRL",
+            1110
+          ],
+          [
+            "BH00086",
+            "PI",
+            909
+          ],
+          [
+            "BH00108",
+            "BRL",
+            488
+          ],
+          [
+            "BH00159",
+            "BRL",
+            1882
+          ],
+          [
+            "BH00219",
+            "BRL",
+            2174
+          ],
+          [
+            "BH00235",
+            "BRL",
+            1235
+          ],
+          [
+            "BH00262",
+            "PI",
+            223
+          ],
+          [
+            "BH00279",
+            "BRL",
+            456
+          ],
+          [
+            "BH00287",
+            "BRL",
+            793
+          ],
+          [
+            "BH00335",
+            "PI",
+            369
+          ],
+          [
+            "BH00394",
+            "PI",
+            1380
+          ],
+          [
+            "BH00407",
+            "BRL",
+            192
+          ],
+          [
+            "BH00485",
+            "BRL",
+            1267
+          ],
+          [
+            "BH00494",
+            "PI",
+            750
+          ],
+          [
+            "BH00510",
+            "BRL",
+            357
+          ],
+          [
+            "BH00529",
+            "PI",
+            827
+          ],
+          [
+            "BH00557",
+            "PI",
+            891
+          ],
+          [
+            "BH00602",
+            "BRL",
+            170
+          ],
+          [
+            "BH00627",
+            "BRL",
+            305
+          ],
+          [
+            "BH00651",
+            "BRL",
+            596
+          ],
+          [
+            "BH00713",
+            "PI",
+            159
+          ],
+          [
+            "BH00746",
+            "BRL",
+            619
+          ],
+          [
+            "BH00811",
+            "BRL",
+            843
+          ],
+          [
+            "BH01026",
+            "PI",
+            298
+          ],
+          [
+            "BH01115",
+            "PI",
+            474
+          ],
+          [
+            "BH01141",
+            "PI",
+            327
+          ],
+          [
+            "BH01525",
+            "BRL",
+            147
+          ],
+          [
+            "BH01911",
+            "PI",
+            122
+          ],
+          [
+            "BH02234",
+            "PI",
+            88
+          ],
+          [
+            "BH02479",
+            "PI",
+            304
+          ],
+          [
+            "BH02777",
+            "PI",
+            215
+          ],
+          [
+            "BH03230",
+            "BRL",
+            153
+          ],
+          [
+            "BH03315",
+            "PI",
+            7
+          ],
+          [
+            "BH03667",
+            "BRL",
+            165
+          ],
+          [
+            "BH04383",
+            "BRL",
+            70
+          ],
+          [
+            "BH09331",
+            "PI",
+            541
+          ],
+          [
+            "BH09735",
+            "PI",
+            31
+          ],
+          [
+            "BH11389",
+            "PI",
+            211
+          ],
+          [
+            "BH11587",
+            "BRL",
+            175
+          ],
+          [
+            "BH11872",
+            "BRL",
+            945
+          ]
+        ],
+        "random_1000": {
+          "1": 486,
+          "2": 514
+        },
+        "all_descriptive": {
+          "n": 74,
+          "width3": 2,
+          "widths": {
+            "0": 41,
+            "1": 7,
+            "2": 24,
+            "3": 2
+          },
+          "all": {
+            "expected": 0.022008293348056245,
+            "tail": 0.00017113296585948929
+          },
+          "local": {
+            "expected": 0.043996955716661956,
+            "tail": 0.0006764795315149704
+          }
+        },
+        "under_in_pi": {
+          "n": 37,
+          "width3": 1,
+          "widths": {
+            "0": 21,
+            "1": 3,
+            "2": 12,
+            "3": 1
+          },
+          "all": {
+            "expected": 0.010949152653618392,
+            "tail": 0.010920740314294925
+          },
+          "local": {
+            "expected": 0.021914132379248656,
+            "tail": 0.021814748558934605
+          }
+        },
+        "under_in_brl": {
+          "n": 37,
+          "width3": 1,
+          "widths": {
+            "0": 20,
+            "1": 4,
+            "2": 12,
+            "3": 1
+          },
+          "all": {
+            "expected": 0.011059140694437851,
+            "tail": 0.011036329361837807
+          },
+          "local": {
+            "expected": 0.0220828233374133,
+            "tail": 0.021980824153406773
+          }
+        }
+      },
+      "items": [
+        {
+          "pin": "BH00713",
+          "reference": "829701132",
+          "longer": "PI",
+          "long_width": 972,
+          "short_width": 1005,
+          "n": 59,
+          "long_cut": 159,
+          "min_cut": 157,
+          "short_before": 165,
+          "possible_short": [
+            165
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "56ea3e266d658c4c2178f52ea4860aff30668249f8e06c7daf7fcbe4402d2288",
+          "repeated": "1d810e1c828c7d8a649f10cadef5890cf5c52a77559bd8c1ac7315ef7feae460",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              901
+            ],
+            "local": [
+              0,
+              159
+            ]
+          }
+        },
+        {
+          "pin": "BH00602",
+          "reference": "916964428",
+          "longer": "PI",
+          "long_width": 1134,
+          "short_width": 1133,
+          "n": 40,
+          "long_cut": 973,
+          "min_cut": 971,
+          "short_before": 970,
+          "possible_short": [
+            969,
+            970
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "b37d83b90f1803817f1be136aabc188307630110751c8cf64ef72927ab33fcd3",
+          "repeated": "16b803c79a6002a0025beed9a16b5e680b6d1e613bfde592cc044ddc231b8a82",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              1062
+            ],
+            "local": [
+              0,
+              153
+            ]
+          }
+        },
+        {
+          "pin": "BH00602",
+          "reference": "916964428",
+          "longer": "BRL",
+          "long_width": 1133,
+          "short_width": 1134,
+          "n": 48,
+          "long_cut": 170,
+          "min_cut": 168,
+          "short_before": 168,
+          "possible_short": [
+            168
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "5276347e5a26163537464ec8b8eec3d94abde5fc50eb4f20891681cb5ab8e2d5",
+          "repeated": "74a329c1fbf273a39edc4af8ce6b0dadccd276405cee85850043776a2864f95f",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              1055
+            ],
+            "local": [
+              0,
+              156
+            ]
+          }
+        },
+        {
+          "pin": "BH00602",
+          "reference": "916964428",
+          "longer": "BRL",
+          "long_width": 1133,
+          "short_width": 1134,
+          "n": 38,
+          "long_cut": 886,
+          "min_cut": 884,
+          "short_before": 922,
+          "possible_short": [
+            921,
+            922
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "e9232571e4bc32d55cfc0a0681826d44900a108236b13f92093c45d7fdc65900",
+          "repeated": "d63cb5d8ff953defb6652dd8e2fd12321df91c22d02acb8007c4f773f667835e",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              1064
+            ],
+            "local": [
+              0,
+              154
+            ]
+          }
+        },
+        {
+          "pin": "BH00304",
+          "reference": "466811419",
+          "longer": "PI",
+          "long_width": 1862,
+          "short_width": 1935,
+          "n": 103,
+          "long_cut": 284,
+          "min_cut": 283,
+          "short_before": 405,
+          "possible_short": [
+            405
+          ],
+          "width": 1,
+          "tandem": false,
+          "span": "310ebf3ffd326c2333f1aa716a347535dd10c901cf80af6f60b97c80656f3e80",
+          "repeated": "57a9cbc7f40970bd2e60e0a53a470e580342e6459e0dc128e06c73198b09809f",
+          "repeat_types": 1,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00010",
+          "reference": "413758691",
+          "longer": "PI",
+          "long_width": 11723,
+          "short_width": 11898,
+          "n": 107,
+          "long_cut": 9408,
+          "min_cut": 9407,
+          "short_before": 9635,
+          "possible_short": [
+            9635
+          ],
+          "width": 1,
+          "tandem": false,
+          "span": "bcf8ced78d4ba46716e2e9d6bc52756144cdc9871cb45a1b7d9c648a024db207",
+          "repeated": "eb2f33f57e34e2bec8a5670566135643089f58e459579b304a3d1c0e5670652c",
+          "repeat_types": 1,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00041",
+          "reference": "486175343",
+          "longer": "PI",
+          "long_width": 6159,
+          "short_width": 6525,
+          "n": 62,
+          "long_cut": 1272,
+          "min_cut": 1270,
+          "short_before": 1296,
+          "possible_short": [
+            1296
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "6c619cfc9a888e5027d36d1be27534de4504b341996e1b1497ab643804c27363",
+          "repeated": "b3b3f1a23ee3105ea45990b4fbbd36deb6fcb9d7a40aaad49d6010606e0f3f5f",
+          "repeat_types": 2,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00041",
+          "reference": "486175343",
+          "longer": "PI",
+          "long_width": 6159,
+          "short_width": 6525,
+          "n": 119,
+          "long_cut": 4357,
+          "min_cut": 4356,
+          "short_before": 4626,
+          "possible_short": [
+            4626
+          ],
+          "width": 1,
+          "tandem": false,
+          "span": "c896acbb536302548af7dd1d618ebc72b2be1fad1f29d3376cf8c3c494f1a232",
+          "repeated": "eb2f33f57e34e2bec8a5670566135643089f58e459579b304a3d1c0e5670652c",
+          "repeat_types": 1,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00235",
+          "reference": "668075347",
+          "longer": "PI",
+          "long_width": 2295,
+          "short_width": 2407,
+          "n": 17,
+          "long_cut": 1521,
+          "min_cut": 1519,
+          "short_before": 1622,
+          "possible_short": [
+            1620,
+            1621,
+            1622
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "dd698fec4a0d3fe0aa5eececf83dd60c998fbd6e2ef20593ccdba50fa714ba0e",
+          "repeated": "675dd7d15275e5db5eb0b90ae9e12416dce3fd8805fac17dec4754646f0d8881",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              2221
+            ],
+            "local": [
+              0,
+              157
+            ]
+          }
+        },
+        {
+          "pin": "BH00235",
+          "reference": "668075347",
+          "longer": "BRL",
+          "long_width": 2407,
+          "short_width": 2295,
+          "n": 8,
+          "long_cut": 1235,
+          "min_cut": 1235,
+          "short_before": 1142,
+          "possible_short": [
+            1142
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "52ebe396929df0609fbf690f272c6674618d5505672cc24794afdb930b87249c",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              1,
+              2355
+            ],
+            "local": [
+              0,
+              161
+            ]
+          }
+        },
+        {
+          "pin": "BH11697",
+          "reference": "858076211",
+          "longer": "PI",
+          "long_width": 969,
+          "short_width": 882,
+          "n": 88,
+          "long_cut": 120,
+          "min_cut": 119,
+          "short_before": 219,
+          "possible_short": [
+            219
+          ],
+          "width": 1,
+          "tandem": false,
+          "span": "b385178b5a0f951bf3e0fd2d33a97aaca6b2a5ca135c3c17c83774edd1dd3925",
+          "repeated": "303e4360bf6ab61ecbc6bb037dd558767046dcbe22e9d20cea10287197979ffb",
+          "repeat_types": 1,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH09735",
+          "reference": "176213823",
+          "longer": "PI",
+          "long_width": 78,
+          "short_width": 66,
+          "n": 12,
+          "long_cut": 31,
+          "min_cut": 29,
+          "short_before": 30,
+          "possible_short": [
+            28,
+            29,
+            30
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "047cce9e8081995a74ae4912903bd297d217c9d2d2be3770538ad466a553e095",
+          "repeated": "4176cad901d0ce4b76abdc8479c1d884609f1819ce44022ed3dc396972a45f2a",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              58
+            ],
+            "local": [
+              0,
+              58
+            ]
+          }
+        },
+        {
+          "pin": "BH03315",
+          "reference": "538606220",
+          "longer": "PI",
+          "long_width": 242,
+          "short_width": 212,
+          "n": 30,
+          "long_cut": 7,
+          "min_cut": 7,
+          "short_before": 6,
+          "possible_short": [
+            6
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "0ac2bdbc50fd09890abfd65a13321c8dc9e5d73555a27fbae883fa962ad50dcf",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              129
+            ],
+            "local": [
+              0,
+              80
+            ]
+          }
+        },
+        {
+          "pin": "BH03315",
+          "reference": "538606220",
+          "longer": "BRL",
+          "long_width": 212,
+          "short_width": 242,
+          "n": 34,
+          "long_cut": 19,
+          "min_cut": 19,
+          "short_before": 48,
+          "possible_short": [
+            48
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "c9a6652c037249738e120568ca8db325ecc1ac4f647a263065ed203c0bde92b8",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              99
+            ],
+            "local": [
+              0,
+              61
+            ]
+          }
+        },
+        {
+          "pin": "BH03315",
+          "reference": "538606220",
+          "longer": "BRL",
+          "long_width": 212,
+          "short_width": 242,
+          "n": 9,
+          "long_cut": 92,
+          "min_cut": 92,
+          "short_before": 130,
+          "possible_short": [
+            130
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "1cac5e55978dd4dbb4af9a8f985a97add09f5e409de59cfbc2d3fcbb93a8e9ba",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              117
+            ],
+            "local": [
+              0,
+              82
+            ]
+          }
+        },
+        {
+          "pin": "BH00811",
+          "reference": "914503559",
+          "longer": "BRL",
+          "long_width": 893,
+          "short_width": 890,
+          "n": 7,
+          "long_cut": 843,
+          "min_cut": 842,
+          "short_before": 847,
+          "possible_short": [
+            847
+          ],
+          "width": 1,
+          "tandem": false,
+          "span": "749a20447f2f9985c00836ae5eb1d78af644deb7855fdbcda6d63014c911ba05",
+          "repeated": "f092407185a6531ef59a7aceafe53e9282e7ea16a6d0fa3f36777141374f1b8b",
+          "repeat_types": 1,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              863
+            ],
+            "local": [
+              0,
+              120
+            ]
+          }
+        },
+        {
+          "pin": "BH00009",
+          "reference": "757545811",
+          "longer": "PI",
+          "long_width": 11838,
+          "short_width": 12052,
+          "n": 69,
+          "long_cut": 519,
+          "min_cut": 519,
+          "short_before": 3450,
+          "possible_short": [
+            3450
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "8a7bdd3a4c1666ae3506a7197325f68697787988512d60fb5ab1c884a2bf0e12",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00009",
+          "reference": "757545811",
+          "longer": "PI",
+          "long_width": 11838,
+          "short_width": 12052,
+          "n": 111,
+          "long_cut": 7619,
+          "min_cut": 7618,
+          "short_before": 1740,
+          "possible_short": [
+            1740
+          ],
+          "width": 1,
+          "tandem": false,
+          "span": "ca33a37b4519db9e470ebf465102147f95321cf550fce5b094d3cb007bead829",
+          "repeated": "9bb98cde476c1032f7e72c5bf4fe10e81e24c4fafebc2863530a00844c349294",
+          "repeat_types": 1,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00009",
+          "reference": "757545811",
+          "longer": "PI",
+          "long_width": 11838,
+          "short_width": 12052,
+          "n": 32,
+          "long_cut": 9083,
+          "min_cut": 9083,
+          "short_before": 9276,
+          "possible_short": [
+            9276
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "740a7c2e2a8b8b9f5d59f9e301842e9e27b24709f8696d262aeda0f1cf2d4104",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              11527
+            ],
+            "local": [
+              0,
+              157
+            ]
+          }
+        },
+        {
+          "pin": "BH00009",
+          "reference": "757545811",
+          "longer": "PI",
+          "long_width": 11838,
+          "short_width": 12052,
+          "n": 33,
+          "long_cut": 11551,
+          "min_cut": 11549,
+          "short_before": 11794,
+          "possible_short": [
+            11792,
+            11793,
+            11794
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "6ab5cbf11825d2a2cf8f179b80ea26d15d733b3e9be5af9732e101f42e9f2d52",
+          "repeated": "ac53d294e0431a0adde9257b28eb3011d27263b1adbbe2963cb0db479fc9b60b",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              2,
+              11499
+            ],
+            "local": [
+              0,
+              155
+            ]
+          }
+        },
+        {
+          "pin": "BH00009",
+          "reference": "757545811",
+          "longer": "BRL",
+          "long_width": 12052,
+          "short_width": 11838,
+          "n": 4,
+          "long_cut": 3838,
+          "min_cut": 3838,
+          "short_before": 3775,
+          "possible_short": [
+            3775
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "36a90ffac59c987cf71ea63c491e97fa0dd97a509d3880ba12f1dd216c3183b2",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00287",
+          "reference": "305002829",
+          "longer": "PI",
+          "long_width": 2003,
+          "short_width": 2022,
+          "n": 113,
+          "long_cut": 1355,
+          "min_cut": 1355,
+          "short_before": 1487,
+          "possible_short": [
+            1487
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "bd213d504ff744ea97fcffc4f67612cd558fd5524e1088bf976bbec4c93631ac",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00287",
+          "reference": "305002829",
+          "longer": "PI",
+          "long_width": 2003,
+          "short_width": 2022,
+          "n": 34,
+          "long_cut": 1773,
+          "min_cut": 1771,
+          "short_before": 1791,
+          "possible_short": [
+            1789,
+            1790,
+            1791
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "dfbc3618dcda3d7b7cdee8056bb01da484d31926aa969072ae91a0e9ed125fd2",
+          "repeated": "61e20629c17e6211cd055af990cde9dc89bdae3fddec2068e39b442bbdcca056",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              1,
+              1870
+            ],
+            "local": [
+              0,
+              158
+            ]
+          }
+        },
+        {
+          "pin": "BH00287",
+          "reference": "305002829",
+          "longer": "BRL",
+          "long_width": 2022,
+          "short_width": 2003,
+          "n": 17,
+          "long_cut": 793,
+          "min_cut": 791,
+          "short_before": 828,
+          "possible_short": [
+            826,
+            827,
+            828
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "60e544c3039aa99b55c0d6503ea74c64b0287dfe5d984a5ac48bb5c9457d79d2",
+          "repeated": "2f064e7f4a6d8fc51078095e69c1dc8626fbcf999029be36ecd73ca805c9f0f8",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              1923
+            ],
+            "local": [
+              0,
+              158
+            ]
+          }
+        },
+        {
+          "pin": "BH00287",
+          "reference": "305002829",
+          "longer": "BRL",
+          "long_width": 2022,
+          "short_width": 2003,
+          "n": 74,
+          "long_cut": 1157,
+          "min_cut": 1155,
+          "short_before": 1142,
+          "possible_short": [
+            1141,
+            1142
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "786cd1ba1c94de043bd19f3ce1c5e50d85b5e51db0c835dea1b3c4b72edfc677",
+          "repeated": "9407f2b4f2762e12d30b7f78807b0f344d80e87593f06b67a6e5ca8406151f20",
+          "repeat_types": 2,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00287",
+          "reference": "305002829",
+          "longer": "BRL",
+          "long_width": 2022,
+          "short_width": 2003,
+          "n": 5,
+          "long_cut": 1445,
+          "min_cut": 1445,
+          "short_before": 1429,
+          "possible_short": [
+            1429
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "d63752122ff83590b46e37c444828fc3771f1e21d6ceecb077cd6adc3a34c94e",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              1930
+            ],
+            "local": [
+              0,
+              159
+            ]
+          }
+        },
+        {
+          "pin": "BH00287",
+          "reference": "305002829",
+          "longer": "BRL",
+          "long_width": 2022,
+          "short_width": 2003,
+          "n": 33,
+          "long_cut": 1792,
+          "min_cut": 1790,
+          "short_before": 1772,
+          "possible_short": [
+            1770,
+            1771,
+            1772
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "a0a2c2b861d9b1226aa9faaee647844ac2db6e5735b73d241dee957387206d1c",
+          "repeated": "61e20629c17e6211cd055af990cde9dc89bdae3fddec2068e39b442bbdcca056",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              1,
+              1914
+            ],
+            "local": [
+              0,
+              157
+            ]
+          }
+        },
+        {
+          "pin": "BH00627",
+          "reference": "739866017",
+          "longer": "PI",
+          "long_width": 1084,
+          "short_width": 1101,
+          "n": 15,
+          "long_cut": 288,
+          "min_cut": 288,
+          "short_before": 304,
+          "possible_short": [
+            304
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "b2f3692d41e032f70476859d0a6ef57b7bdb810070d167de6497e7e5f3e63bf3",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": true,
+          "control": {
+            "all": [
+              0,
+              1053
+            ],
+            "local": [
+              0,
+              161
+            ]
+          }
+        },
+        {
+          "pin": "BH00627",
+          "reference": "739866017",
+          "longer": "PI",
+          "long_width": 1084,
+          "short_width": 1101,
+          "n": 21,
+          "long_cut": 303,
+          "min_cut": 303,
+          "short_before": 340,
+          "possible_short": [
+            340
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "f9b4004ecbff8bacb9cb79de9c8be597a9d5be57314e88363d3daf95204714ce",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": true,
+          "control": {
+            "all": [
+              0,
+              1049
+            ],
+            "local": [
+              0,
+              161
+            ]
+          }
+        },
+        {
+          "pin": "BH00627",
+          "reference": "739866017",
+          "longer": "BRL",
+          "long_width": 1101,
+          "short_width": 1084,
+          "n": 21,
+          "long_cut": 305,
+          "min_cut": 305,
+          "short_before": 287,
+          "possible_short": [
+            287
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "f9b4004ecbff8bacb9cb79de9c8be597a9d5be57314e88363d3daf95204714ce",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": true,
+          "control": {
+            "all": [
+              0,
+              1065
+            ],
+            "local": [
+              0,
+              160
+            ]
+          }
+        },
+        {
+          "pin": "BH00627",
+          "reference": "739866017",
+          "longer": "BRL",
+          "long_width": 1101,
+          "short_width": 1084,
+          "n": 15,
+          "long_cut": 326,
+          "min_cut": 326,
+          "short_before": 323,
+          "possible_short": [
+            323
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "b2f3692d41e032f70476859d0a6ef57b7bdb810070d167de6497e7e5f3e63bf3",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": true,
+          "control": {
+            "all": [
+              0,
+              1070
+            ],
+            "local": [
+              0,
+              160
+            ]
+          }
+        },
+        {
+          "pin": "BH04383",
+          "reference": "561811091",
+          "longer": "BRL",
+          "long_width": 252,
+          "short_width": 193,
+          "n": 58,
+          "long_cut": 70,
+          "min_cut": 70,
+          "short_before": 69,
+          "possible_short": [
+            69
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "fd61f009490a47f34b3d8e8732cbca99c3b5d3fbb3249dad1c31fa195940d865",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              184
+            ],
+            "local": [
+              0,
+              142
+            ]
+          }
+        },
+        {
+          "pin": "BH00305",
+          "reference": "578303202",
+          "longer": "PI",
+          "long_width": 1893,
+          "short_width": 1904,
+          "n": 67,
+          "long_cut": 1475,
+          "min_cut": 1471,
+          "short_before": 1482,
+          "possible_short": [
+            1482
+          ],
+          "width": 4,
+          "tandem": false,
+          "span": "712bce481ea485de9964b1bcc58f9dce3b2ece3d6571e918d61466e3a94783ce",
+          "repeated": "36421cffa8ae3f8ca3b04149eb94212ceab876b7531a4219b15d687135cee9f6",
+          "repeat_types": 4,
+          "repeated_in_short": true
+        },
+        {
+          "pin": "BH00407",
+          "reference": "306466444",
+          "longer": "BRL",
+          "long_width": 343,
+          "short_width": 1508,
+          "n": 59,
+          "long_cut": 192,
+          "min_cut": 192,
+          "short_before": 867,
+          "possible_short": [
+            867
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "9fc166addf18d751f85c3b396d7e7647e3bbc2ac48d030d0935cc4ac31553e3f",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              273
+            ],
+            "local": [
+              0,
+              157
+            ]
+          }
+        },
+        {
+          "pin": "BH00019",
+          "reference": "626414884",
+          "longer": "PI",
+          "long_width": 7451,
+          "short_width": 7542,
+          "n": 78,
+          "long_cut": 2186,
+          "min_cut": 2186,
+          "short_before": 2295,
+          "possible_short": [
+            2295
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "2b162777c48892e3ff7cb38d38e948e425e0547e3eb202d128eb26ebd8b37fd4",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH11587",
+          "reference": "725225231",
+          "longer": "BRL",
+          "long_width": 259,
+          "short_width": 293,
+          "n": 59,
+          "long_cut": 175,
+          "min_cut": 173,
+          "short_before": 157,
+          "possible_short": [
+            157
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "6910b7afbce421c0f73cb31f0da6484d1e9ae2107008473d4428106a123870a4",
+          "repeated": "0af7d14a7b24eacb122bebe0f12c30081766c8de805b200755b5d58e61b0370c",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              86
+            ],
+            "local": [
+              0,
+              44
+            ]
+          }
+        },
+        {
+          "pin": "BH00108",
+          "reference": "164206135",
+          "longer": "BRL",
+          "long_width": 3889,
+          "short_width": 3862,
+          "n": 42,
+          "long_cut": 488,
+          "min_cut": 486,
+          "short_before": 527,
+          "possible_short": [
+            527
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "6de40943aef7b574a16df165b6132a17dc3769f53b55d10ea115452bc73619e5",
+          "repeated": "42df1bb86b8c3fa1657c22083c2209b22ba77831a1bb4e8e314a6893becbfa90",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              3735
+            ],
+            "local": [
+              0,
+              157
+            ]
+          }
+        },
+        {
+          "pin": "BH00510",
+          "reference": "838037451",
+          "longer": "BRL",
+          "long_width": 904,
+          "short_width": 1316,
+          "n": 18,
+          "long_cut": 357,
+          "min_cut": 354,
+          "short_before": 345,
+          "possible_short": [
+            345
+          ],
+          "width": 3,
+          "tandem": false,
+          "span": "d31ecff35d329aeaa57dee1b1ed70d7e3f369c274dcb9c948c01b70d613693ab",
+          "repeated": "b5be34b6ef4e249b49373cf8b5788d29cb0fdb9306e08eceb2091e638d45b620",
+          "repeat_types": 3,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              1,
+              871
+            ],
+            "local": [
+              1,
+              156
+            ]
+          }
+        },
+        {
+          "pin": "BH00510",
+          "reference": "838037451",
+          "longer": "BRL",
+          "long_width": 904,
+          "short_width": 1316,
+          "n": 99,
+          "long_cut": 788,
+          "min_cut": 788,
+          "short_before": 866,
+          "possible_short": [
+            866
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "40c61f068054bef1cae463268735466320858104a7527d6a5fee724745fea3c8",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00281",
+          "reference": "757158993",
+          "longer": "PI",
+          "long_width": 1983,
+          "short_width": 2054,
+          "n": 69,
+          "long_cut": 1130,
+          "min_cut": 1130,
+          "short_before": 1161,
+          "possible_short": [
+            1161
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "b72070a87ec43b80586ec96028a31a0cd584eb7358139a40222dd81a21005381",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00262",
+          "reference": "149293615",
+          "longer": "PI",
+          "long_width": 2243,
+          "short_width": 3272,
+          "n": 9,
+          "long_cut": 223,
+          "min_cut": 223,
+          "short_before": 231,
+          "possible_short": [
+            231
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "5d1675f02570e0d901220fbe7c02be0b0d048b5f85f14135c5a537cdb9073805",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              1,
+              2172
+            ],
+            "local": [
+              0,
+              157
+            ]
+          }
+        },
+        {
+          "pin": "BH00262",
+          "reference": "149293615",
+          "longer": "PI",
+          "long_width": 2243,
+          "short_width": 3272,
+          "n": 11,
+          "long_cut": 649,
+          "min_cut": 649,
+          "short_before": 649,
+          "possible_short": [
+            649
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "3ace721c6d735bb0de67c2b0d9ec2c783c9aa8083c5d868cc6d8de3221216ecc",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              2181
+            ],
+            "local": [
+              0,
+              157
+            ]
+          }
+        },
+        {
+          "pin": "BH00262",
+          "reference": "149293615",
+          "longer": "PI",
+          "long_width": 2243,
+          "short_width": 3272,
+          "n": 7,
+          "long_cut": 725,
+          "min_cut": 723,
+          "short_before": 721,
+          "possible_short": [
+            721
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "29de176db2f21f3e3322aadc29e905b6a0cc40c222cfdd0058f4b990cb2e1021",
+          "repeated": "ff5bc333d91fa56982679a8993efe3cb61e2396ce8e4fbe6cc443a766aff1fe8",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              2173
+            ],
+            "local": [
+              0,
+              151
+            ]
+          }
+        },
+        {
+          "pin": "BH00262",
+          "reference": "149293615",
+          "longer": "PI",
+          "long_width": 2243,
+          "short_width": 3272,
+          "n": 7,
+          "long_cut": 729,
+          "min_cut": 729,
+          "short_before": 718,
+          "possible_short": [
+            718
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "839b0c6d01f02a89d0b862be23aa154ff1634c2ee32259f26902457789ef066f",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              2173
+            ],
+            "local": [
+              0,
+              151
+            ]
+          }
+        },
+        {
+          "pin": "BH00262",
+          "reference": "149293615",
+          "longer": "PI",
+          "long_width": 2243,
+          "short_width": 3272,
+          "n": 4,
+          "long_cut": 1429,
+          "min_cut": 1429,
+          "short_before": 1418,
+          "possible_short": [
+            1418
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "479001b168ff940cb7757240996ced9e3042cdbf8f8c5716126159c596c35776",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00744",
+          "reference": "571360251",
+          "longer": "PI",
+          "long_width": 954,
+          "short_width": 955,
+          "n": 113,
+          "long_cut": 698,
+          "min_cut": 698,
+          "short_before": 810,
+          "possible_short": [
+            810
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "e3746adc8e8d06602c7feddcf6231ab34adefcbc103edb17618c991328a6a58a",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH01911",
+          "reference": "656332213",
+          "longer": "PI",
+          "long_width": 420,
+          "short_width": 425,
+          "n": 53,
+          "long_cut": 122,
+          "min_cut": 121,
+          "short_before": 175,
+          "possible_short": [
+            175
+          ],
+          "width": 1,
+          "tandem": false,
+          "span": "8a904a050dc516b2172263d730c70f945048452a3c7f656dcd27178aff447d10",
+          "repeated": "b16b0d825f30414262cf800d57f02570298c65fd8d3e24251f1014ab3fae77f0",
+          "repeat_types": 1,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              360
+            ],
+            "local": [
+              0,
+              159
+            ]
+          }
+        },
+        {
+          "pin": "BH09331",
+          "reference": "346292348",
+          "longer": "PI",
+          "long_width": 2022,
+          "short_width": 2040,
+          "n": 27,
+          "long_cut": 541,
+          "min_cut": 539,
+          "short_before": 578,
+          "possible_short": [
+            578
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "a9b05821b3cf0c118d1ddcb2139d14db2783b16ba89ede80d6cd4d64c5bf82d8",
+          "repeated": "40448de3d5d081097e18d602823fe584326d9464f53d0d1c5b5100d976d53f2f",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              1966
+            ],
+            "local": [
+              0,
+              158
+            ]
+          }
+        },
+        {
+          "pin": "BH00219",
+          "reference": "411429384",
+          "longer": "BRL",
+          "long_width": 2354,
+          "short_width": 2382,
+          "n": 94,
+          "long_cut": 914,
+          "min_cut": 914,
+          "short_before": 1737,
+          "possible_short": [
+            1737
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "28d7cffeb056b43824640df06e03a175c48a0e3b05748c39b836b79edc9feab6",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00219",
+          "reference": "411429384",
+          "longer": "BRL",
+          "long_width": 2354,
+          "short_width": 2382,
+          "n": 12,
+          "long_cut": 2174,
+          "min_cut": 2174,
+          "short_before": 1235,
+          "possible_short": [
+            1235
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "bf6413032c6d7f8477c36731d2941632b4152035c0108b49de3cf68b90fe1472",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              2310
+            ],
+            "local": [
+              0,
+              161
+            ]
+          }
+        },
+        {
+          "pin": "BH00485",
+          "reference": "507167394",
+          "longer": "BRL",
+          "long_width": 1347,
+          "short_width": 1339,
+          "n": 34,
+          "long_cut": 1267,
+          "min_cut": 1265,
+          "short_before": 1256,
+          "possible_short": [
+            1256
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "389d3eae150022ca15db59d59fd59020bed1a6097536859fbb77f47fdb003126",
+          "repeated": "0b3ee65c867b1d12eabb72e20126fd25bc5a9324350bb8fe8495e265f2c4cef0",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              1290
+            ],
+            "local": [
+              0,
+              115
+            ]
+          }
+        },
+        {
+          "pin": "BH00529",
+          "reference": "894929463",
+          "longer": "PI",
+          "long_width": 1250,
+          "short_width": 1257,
+          "n": 15,
+          "long_cut": 827,
+          "min_cut": 825,
+          "short_before": 831,
+          "possible_short": [
+            831
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "739ae0ea8a9553d71f3b8a0a8c035ee123a85b6a495630143b8fd4296061a8e7",
+          "repeated": "0f6c0d8814b598b212d74811f63e3529702d0e1735901efec868c144885f3e65",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              1202
+            ],
+            "local": [
+              0,
+              155
+            ]
+          }
+        },
+        {
+          "pin": "BH00067",
+          "reference": "787334653",
+          "longer": "PI",
+          "long_width": 4873,
+          "short_width": 1879,
+          "n": 46,
+          "long_cut": 2283,
+          "min_cut": 2281,
+          "short_before": 1338,
+          "possible_short": [
+            1338
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "eb8b0f43a43aa7fb000890be0a60c50fd41443eb8b70362ee21ba57932c9c0db",
+          "repeated": "ce96350585e14f18fcd2c564c8496c6fba5108d19ee7a988bad317c0a5f215b8",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              4770
+            ],
+            "local": [
+              0,
+              159
+            ]
+          }
+        },
+        {
+          "pin": "BH00067",
+          "reference": "787334653",
+          "longer": "BRL",
+          "long_width": 1879,
+          "short_width": 4873,
+          "n": 6,
+          "long_cut": 1110,
+          "min_cut": 1109,
+          "short_before": 1102,
+          "possible_short": [
+            1101,
+            1102
+          ],
+          "width": 1,
+          "tandem": false,
+          "span": "5dbcef421c8eda01a9efbe3ef9617186a30c570cd0740f3a393b11b0d7fd7bba",
+          "repeated": "b0e91feb145157381a94108ad639a3bab7a0f941ab86b8155b2918b13aae6cda",
+          "repeat_types": 1,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              1842
+            ],
+            "local": [
+              0,
+              156
+            ]
+          }
+        },
+        {
+          "pin": "BH00067",
+          "reference": "787334653",
+          "longer": "BRL",
+          "long_width": 1879,
+          "short_width": 4873,
+          "n": 88,
+          "long_cut": 1182,
+          "min_cut": 1182,
+          "short_before": 2473,
+          "possible_short": [
+            2473
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "dd72bbf623e8e61d31cd3199c1645fc33a14288146d6c0b2a60936103198c48a",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00067",
+          "reference": "787334653",
+          "longer": "BRL",
+          "long_width": 1879,
+          "short_width": 4873,
+          "n": 92,
+          "long_cut": 1543,
+          "min_cut": 1543,
+          "short_before": 3883,
+          "possible_short": [
+            3883
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "1b016531ee48419e790bbd2383d739b7b9f78f0e9449104f03b59abff00c80a0",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00067",
+          "reference": "787334653",
+          "longer": "BRL",
+          "long_width": 1879,
+          "short_width": 4873,
+          "n": 113,
+          "long_cut": 1729,
+          "min_cut": 1729,
+          "short_before": 3665,
+          "possible_short": [
+            3665
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "8e41b966f1fb97c2e2e86d5e94a7f69a2f4e74d948853cb6137a3f86ec2d790f",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00651",
+          "reference": "287407275",
+          "longer": "BRL",
+          "long_width": 1050,
+          "short_width": 1022,
+          "n": 60,
+          "long_cut": 596,
+          "min_cut": 594,
+          "short_before": 582,
+          "possible_short": [
+            582
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "474eda25249280abc38d5b7ddb00a4e57e6b55eb4e38dcd4a0197a6a8c1b84a5",
+          "repeated": "d56929551c4ad1ecbb8aadf0267f1cb0196e171410cd63165b862e33c040b384",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              975
+            ],
+            "local": [
+              0,
+              155
+            ]
+          }
+        },
+        {
+          "pin": "BH00651",
+          "reference": "287407275",
+          "longer": "BRL",
+          "long_width": 1050,
+          "short_width": 1022,
+          "n": 63,
+          "long_cut": 667,
+          "min_cut": 663,
+          "short_before": 723,
+          "possible_short": [
+            723
+          ],
+          "width": 4,
+          "tandem": false,
+          "span": "55cfc0fde2279d725138a03e99b974199f6aa8807dce259938640f98342c5f0e",
+          "repeated": "7b7adb3a6b9a971a42018a35bc6d0be0b37b844ec151111245e13cb3557db18b",
+          "repeat_types": 4,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00651",
+          "reference": "287407275",
+          "longer": "BRL",
+          "long_width": 1050,
+          "short_width": 1022,
+          "n": 28,
+          "long_cut": 975,
+          "min_cut": 975,
+          "short_before": 969,
+          "possible_short": [
+            969
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "30c1bcec59e3a01da739aa9af5c10f0e65dc0d2593d2d6ce799dbbdc850a1552",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              1007
+            ],
+            "local": [
+              0,
+              124
+            ]
+          }
+        },
+        {
+          "pin": "BH03230",
+          "reference": "959521323",
+          "longer": "PI",
+          "long_width": 272,
+          "short_width": 272,
+          "n": 7,
+          "long_cut": 153,
+          "min_cut": 152,
+          "short_before": 152,
+          "possible_short": [
+            151,
+            152
+          ],
+          "width": 1,
+          "tandem": false,
+          "span": "6dc092a10d18d985b51637fbae400809df1d0297ac0a4b6c7b5039be355a985f",
+          "repeated": "c84ff227679cbb0fece6959854295e9075b4d4e64bfd38395b709f6e6de5c34b",
+          "repeat_types": 1,
+          "repeated_in_short": true,
+          "control": {
+            "all": [
+              0,
+              248
+            ],
+            "local": [
+              0,
+              152
+            ]
+          }
+        },
+        {
+          "pin": "BH03230",
+          "reference": "959521323",
+          "longer": "BRL",
+          "long_width": 272,
+          "short_width": 272,
+          "n": 6,
+          "long_cut": 153,
+          "min_cut": 153,
+          "short_before": 152,
+          "possible_short": [
+            152
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "121f5141ad1e969e0c806916fc45dd258cc3c978f1ac715d320641598e7a3ee5",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": true,
+          "control": {
+            "all": [
+              0,
+              245
+            ],
+            "local": [
+              0,
+              152
+            ]
+          }
+        },
+        {
+          "pin": "BH02777",
+          "reference": "868284168",
+          "longer": "PI",
+          "long_width": 269,
+          "short_width": 277,
+          "n": 5,
+          "long_cut": 215,
+          "min_cut": 215,
+          "short_before": 226,
+          "possible_short": [
+            226
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "a73c1e20e6ae66b74ef256f0e458cb877a8df09d13672fc1ad017c30b39ab1ec",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": true,
+          "control": {
+            "all": [
+              0,
+              248
+            ],
+            "local": [
+              0,
+              120
+            ]
+          }
+        },
+        {
+          "pin": "BH00652",
+          "reference": "576122484",
+          "longer": "PI",
+          "long_width": 1013,
+          "short_width": 1028,
+          "n": 82,
+          "long_cut": 88,
+          "min_cut": 87,
+          "short_before": 184,
+          "possible_short": [
+            184
+          ],
+          "width": 1,
+          "tandem": false,
+          "span": "8548cfee0f7e57137167d24339a686fcf43e36ec103c8c6ad76a593598cb5347",
+          "repeated": "788c412e0db482609e0a4da1087718e67fd2cffd1b572f766727c9bc449c86e4",
+          "repeat_types": 1,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00652",
+          "reference": "576122484",
+          "longer": "PI",
+          "long_width": 1013,
+          "short_width": 1028,
+          "n": 114,
+          "long_cut": 618,
+          "min_cut": 616,
+          "short_before": 746,
+          "possible_short": [
+            746
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "4e3963af662bfde16295de5c784470d34c77c76de2f74243f7b2372089766dbb",
+          "repeated": "80c129492e60ad9b9a015cc730678bd2c16287b5131cf2552e5dc6314078effc",
+          "repeat_types": 2,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH03667",
+          "reference": "986178756",
+          "longer": "BRL",
+          "long_width": 229,
+          "short_width": 220,
+          "n": 9,
+          "long_cut": 165,
+          "min_cut": 165,
+          "short_before": 165,
+          "possible_short": [
+            165
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "d4e2550e0189bc93a7e6ef1cb6f4f449f17fd448ca392e78f07ab9a7ad1fa98a",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              211
+            ],
+            "local": [
+              0,
+              133
+            ]
+          }
+        },
+        {
+          "pin": "BH00024",
+          "reference": "189585111",
+          "longer": "PI",
+          "long_width": 7163,
+          "short_width": 7299,
+          "n": 54,
+          "long_cut": 2438,
+          "min_cut": 2437,
+          "short_before": 2543,
+          "possible_short": [
+            2543
+          ],
+          "width": 1,
+          "tandem": false,
+          "span": "cda23e41da2d1435647fe88599242cae62073df62b1b436dc25cdebb08c2a308",
+          "repeated": "54c3a2385ae97989b8f40af86eeae347c5c6e4803bb85faa98ebce95eef06015",
+          "repeat_types": 1,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              1,
+              6987
+            ],
+            "local": [
+              0,
+              160
+            ]
+          }
+        },
+        {
+          "pin": "BH00015",
+          "reference": "195383813",
+          "longer": "PI",
+          "long_width": 8801,
+          "short_width": 8717,
+          "n": 35,
+          "long_cut": 526,
+          "min_cut": 526,
+          "short_before": 523,
+          "possible_short": [
+            523
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "6e3bd0f0c3523abfd97e8d39178922dc4af587c96fea3b17cd2789e37916bad6",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              8543
+            ],
+            "local": [
+              0,
+              161
+            ]
+          }
+        },
+        {
+          "pin": "BH00015",
+          "reference": "195383813",
+          "longer": "PI",
+          "long_width": 8801,
+          "short_width": 8717,
+          "n": 17,
+          "long_cut": 2554,
+          "min_cut": 2553,
+          "short_before": 2538,
+          "possible_short": [
+            2537,
+            2538
+          ],
+          "width": 1,
+          "tandem": false,
+          "span": "8efa619da9794c8c16bad4275f05bd23bc79bed62bad01ba9de6d358b2ae8873",
+          "repeated": "b0ccb6e97aaa6545a6c771bdb0d2b2cdd36ccc3faedc2323f447920e2bd623a3",
+          "repeat_types": 1,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              8566
+            ],
+            "local": [
+              0,
+              160
+            ]
+          }
+        },
+        {
+          "pin": "BH00015",
+          "reference": "195383813",
+          "longer": "PI",
+          "long_width": 8801,
+          "short_width": 8717,
+          "n": 56,
+          "long_cut": 4110,
+          "min_cut": 4110,
+          "short_before": 4132,
+          "possible_short": [
+            4132
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "3209bd675367195ce424d34b4fcb8c1fe486d87f5ed85f065d1fefabc54f8efa",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              8489
+            ],
+            "local": [
+              0,
+              157
+            ]
+          }
+        },
+        {
+          "pin": "BH00015",
+          "reference": "195383813",
+          "longer": "PI",
+          "long_width": 8801,
+          "short_width": 8717,
+          "n": 4,
+          "long_cut": 4759,
+          "min_cut": 4759,
+          "short_before": 4713,
+          "possible_short": [
+            4713
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "4d4b9d7ddab5c0a5670b07eb8b93d88dd86cf467bab3054b37767d90c0fc5211",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00015",
+          "reference": "195383813",
+          "longer": "PI",
+          "long_width": 8801,
+          "short_width": 8717,
+          "n": 36,
+          "long_cut": 6135,
+          "min_cut": 6135,
+          "short_before": 6082,
+          "possible_short": [
+            6082
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "e5e7ea197a130cc9576862e9b63f8bbbeaf2c168863999077f45990e7a32ce66",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              3,
+              8530
+            ],
+            "local": [
+              1,
+              152
+            ]
+          }
+        },
+        {
+          "pin": "BH00015",
+          "reference": "195383813",
+          "longer": "PI",
+          "long_width": 8801,
+          "short_width": 8717,
+          "n": 22,
+          "long_cut": 8282,
+          "min_cut": 8282,
+          "short_before": 8225,
+          "possible_short": [
+            8225
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "4d9c0c44c8856c765be57b3c898517b98460c1d1e29c14f4e171b35e0e7b294c",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              1,
+              8560
+            ],
+            "local": [
+              0,
+              158
+            ]
+          }
+        },
+        {
+          "pin": "BH00015",
+          "reference": "195383813",
+          "longer": "BRL",
+          "long_width": 8717,
+          "short_width": 8801,
+          "n": 30,
+          "long_cut": 2333,
+          "min_cut": 2331,
+          "short_before": 2372,
+          "possible_short": [
+            2372
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "0d15f7331b395d47e752a0acfd003263dd15647b131edf30048c7c597787670b",
+          "repeated": "bc0c124da2c70c01be7e5009f43141bf15be6b7d60c2381f50accb92b02649ed",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              8465
+            ],
+            "local": [
+              0,
+              155
+            ]
+          }
+        },
+        {
+          "pin": "BH00015",
+          "reference": "195383813",
+          "longer": "BRL",
+          "long_width": 8717,
+          "short_width": 8801,
+          "n": 45,
+          "long_cut": 3073,
+          "min_cut": 3072,
+          "short_before": 3105,
+          "possible_short": [
+            3105
+          ],
+          "width": 1,
+          "tandem": false,
+          "span": "46081d78376b26038ffcc9d987bf49c029bff9d9e330065d264ad13fadef5f23",
+          "repeated": "c5e8236388e99c22b0edd6d9238da7afbb5a2ae5930d4227e2fd0391fb79a926",
+          "repeat_types": 1,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              8444
+            ],
+            "local": [
+              0,
+              157
+            ]
+          }
+        },
+        {
+          "pin": "BH00015",
+          "reference": "195383813",
+          "longer": "BRL",
+          "long_width": 8717,
+          "short_width": 8801,
+          "n": 8,
+          "long_cut": 3073,
+          "min_cut": 3073,
+          "short_before": 3106,
+          "possible_short": [
+            3106
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "f1dcca0b9300778bb627d9f1603d2f0bf828a9a13075363f0f3f164d73cb3238",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              2,
+              8506
+            ],
+            "local": [
+              0,
+              152
+            ]
+          }
+        },
+        {
+          "pin": "BH00015",
+          "reference": "195383813",
+          "longer": "BRL",
+          "long_width": 8717,
+          "short_width": 8801,
+          "n": 54,
+          "long_cut": 3087,
+          "min_cut": 3087,
+          "short_before": 3161,
+          "possible_short": [
+            3161
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "0f86e230916937ee181d98f47f6cab55a0736f2bea1378df1bca6c53d2a3e3db",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              1,
+              8425
+            ],
+            "local": [
+              0,
+              160
+            ]
+          }
+        },
+        {
+          "pin": "BH00015",
+          "reference": "195383813",
+          "longer": "BRL",
+          "long_width": 8717,
+          "short_width": 8801,
+          "n": 16,
+          "long_cut": 4460,
+          "min_cut": 4460,
+          "short_before": 4493,
+          "possible_short": [
+            4493
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "c20b2d6fc60234898c4279998374413b175633095e424263e1cbe88458e6eb7e",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              1,
+              8470
+            ],
+            "local": [
+              0,
+              155
+            ]
+          }
+        },
+        {
+          "pin": "BH00015",
+          "reference": "195383813",
+          "longer": "BRL",
+          "long_width": 8717,
+          "short_width": 8801,
+          "n": 21,
+          "long_cut": 8204,
+          "min_cut": 8202,
+          "short_before": 8278,
+          "possible_short": [
+            8278
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "de1262ddf215b8327da890f218bdddb0a5d26477c49c05c23f5df3fc1d9b8635",
+          "repeated": "3421fb409c2f42cce8fc0b055740e1901c683b6227e05903dbe38af55ce58f44",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              8462
+            ],
+            "local": [
+              0,
+              154
+            ]
+          }
+        },
+        {
+          "pin": "BH01309",
+          "reference": "576933973",
+          "longer": "PI",
+          "long_width": 541,
+          "short_width": 565,
+          "n": 68,
+          "long_cut": 400,
+          "min_cut": 398,
+          "short_before": 405,
+          "possible_short": [
+            404,
+            405
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "7495d16ec539e30dd0cd22e2e3bac86f340dbdc0d5fbbc172b1a994c4d21db30",
+          "repeated": "09de5f5c7a657202bd381d982f39cad49883fd3a47ef34b9efbacea47796880b",
+          "repeat_types": 2,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00779",
+          "reference": "921092492",
+          "longer": "PI",
+          "long_width": 959,
+          "short_width": 986,
+          "n": 107,
+          "long_cut": 253,
+          "min_cut": 252,
+          "short_before": 258,
+          "possible_short": [
+            257,
+            258
+          ],
+          "width": 1,
+          "tandem": false,
+          "span": "c946db308b3224493e33e309b1547fd7d4ed814dd5221b0b7b23425f3ed47a19",
+          "repeated": "ae1c2d78e0d2fdaaace3c7d7fce31e1b2ddc4818b15e9434b1b3cbe55ce7589e",
+          "repeat_types": 1,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00159",
+          "reference": "614228145",
+          "longer": "BRL",
+          "long_width": 2050,
+          "short_width": 3012,
+          "n": 4,
+          "long_cut": 811,
+          "min_cut": 811,
+          "short_before": 2056,
+          "possible_short": [
+            2056
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "86c7049859059973fd8a164f3a962cf9951dca17b6cc5bb188557361957c7268",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00159",
+          "reference": "614228145",
+          "longer": "BRL",
+          "long_width": 2050,
+          "short_width": 3012,
+          "n": 66,
+          "long_cut": 1303,
+          "min_cut": 1303,
+          "short_before": 1345,
+          "possible_short": [
+            1345
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "7aa2c6dc0c1ffbd0060f90d3ae172a7ccfc13cabcc226a291ce6a37b1080c0b3",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00159",
+          "reference": "614228145",
+          "longer": "BRL",
+          "long_width": 2050,
+          "short_width": 3012,
+          "n": 94,
+          "long_cut": 1764,
+          "min_cut": 1761,
+          "short_before": 1724,
+          "possible_short": [
+            1724
+          ],
+          "width": 3,
+          "tandem": false,
+          "span": "bbc406607170602b64e70904db16b2d9f4c8f89f8e40819b08ef6954c8cf5fb5",
+          "repeated": "d0e14386c2b5037a2c3c893e850a53631894c1fba46c5d6b6f96f01ecb87b00f",
+          "repeat_types": 3,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00159",
+          "reference": "614228145",
+          "longer": "BRL",
+          "long_width": 2050,
+          "short_width": 3012,
+          "n": 67,
+          "long_cut": 1764,
+          "min_cut": 1764,
+          "short_before": 1726,
+          "possible_short": [
+            1726
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "ddc0ba9f4c3decdb564f8372dd9beda687194c04a7e52f1820628b8499109720",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00159",
+          "reference": "614228145",
+          "longer": "BRL",
+          "long_width": 2050,
+          "short_width": 3012,
+          "n": 24,
+          "long_cut": 1882,
+          "min_cut": 1882,
+          "short_before": 2867,
+          "possible_short": [
+            2867
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "3ef8519f338512e2d811ee97a4847020a6f2b8fde536fce713b079ca02fc3a20",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              1975
+            ],
+            "local": [
+              0,
+              157
+            ]
+          }
+        },
+        {
+          "pin": "BH00086",
+          "reference": "675384525",
+          "longer": "PI",
+          "long_width": 4178,
+          "short_width": 4034,
+          "n": 5,
+          "long_cut": 909,
+          "min_cut": 909,
+          "short_before": 929,
+          "possible_short": [
+            929
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "20a74e1f40bad8a89ab7391fb97153dc87974bf4cf6b7a8faf089b53951bcd08",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              4101
+            ],
+            "local": [
+              0,
+              159
+            ]
+          }
+        },
+        {
+          "pin": "BH00086",
+          "reference": "675384525",
+          "longer": "BRL",
+          "long_width": 4034,
+          "short_width": 4178,
+          "n": 59,
+          "long_cut": 1767,
+          "min_cut": 1767,
+          "short_before": 1756,
+          "possible_short": [
+            1756
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "2823a534e403c8dd5de01a07fd72d2697542ca621efa0b17c26aa011931aa03b",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              3924
+            ],
+            "local": [
+              0,
+              158
+            ]
+          }
+        },
+        {
+          "pin": "BH00746",
+          "reference": "810412462",
+          "longer": "BRL",
+          "long_width": 884,
+          "short_width": 892,
+          "n": 12,
+          "long_cut": 619,
+          "min_cut": 619,
+          "short_before": 597,
+          "possible_short": [
+            597
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "7f784e0511feae84da0f04ce22fa1e9e1842965effb35bb7571fd41f88abe44e",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              863
+            ],
+            "local": [
+              0,
+              161
+            ]
+          }
+        },
+        {
+          "pin": "BH11872",
+          "reference": "970094195",
+          "longer": "BRL",
+          "long_width": 2168,
+          "short_width": 2122,
+          "n": 34,
+          "long_cut": 945,
+          "min_cut": 943,
+          "short_before": 923,
+          "possible_short": [
+            922,
+            923
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "11ad2612bc39de4cc4bda39f55c8f2c53e6a40cfe360f7c9bc42114f69ede8a6",
+          "repeated": "a64565ec61e8a0b40e9baeb1be8568760213c0ff1d6d98b94cdf7ac21d0ee3a0",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              2096
+            ],
+            "local": [
+              0,
+              158
+            ]
+          }
+        },
+        {
+          "pin": "BH00394",
+          "reference": "520510658",
+          "longer": "PI",
+          "long_width": 1535,
+          "short_width": 1537,
+          "n": 10,
+          "long_cut": 1380,
+          "min_cut": 1380,
+          "short_before": 1391,
+          "possible_short": [
+            1391
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "b874053e1c518bc78d4b53c62118a2ec85ce8afbf970420852cb8b38ea32d589",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              1505
+            ],
+            "local": [
+              0,
+              159
+            ]
+          }
+        },
+        {
+          "pin": "BH01525",
+          "reference": "371649689",
+          "longer": "BRL",
+          "long_width": 506,
+          "short_width": 507,
+          "n": 46,
+          "long_cut": 147,
+          "min_cut": 145,
+          "short_before": 193,
+          "possible_short": [
+            193
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "deb5ce6dabce2e4513b975f3c10e981fdfcfa60ef09c99e55b3f5dd7a05e6b37",
+          "repeated": "52f3cc5c81e620b1c01a348ea4350bdde73ffb4ab86c5558e9e5c041d576aac1",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              442
+            ],
+            "local": [
+              0,
+              154
+            ]
+          }
+        },
+        {
+          "pin": "BH00630",
+          "reference": "310883580",
+          "longer": "PI",
+          "long_width": 1063,
+          "short_width": 1105,
+          "n": 107,
+          "long_cut": 563,
+          "min_cut": 561,
+          "short_before": 573,
+          "possible_short": [
+            573
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "9c73462f025f7165d41339054b8ea90c3cefccbf787cf6d103e138bc848cf3cc",
+          "repeated": "48fba7b3946d57fdf839048821b74c00694a4476737daf0a49c9be64d6b3bc90",
+          "repeat_types": 2,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH02479",
+          "reference": "824758250",
+          "longer": "PI",
+          "long_width": 321,
+          "short_width": 357,
+          "n": 100,
+          "long_cut": 216,
+          "min_cut": 216,
+          "short_before": 95,
+          "possible_short": [
+            95
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "b4517975694f8cbd6f0c279182a9001aeca64c598977150b7487e9527622aa95",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH02479",
+          "reference": "824758250",
+          "longer": "PI",
+          "long_width": 321,
+          "short_width": 357,
+          "n": 12,
+          "long_cut": 304,
+          "min_cut": 304,
+          "short_before": 193,
+          "possible_short": [
+            193
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "38d05cbcbcb255d1e9a729e7fc8e7017d0a7dc1895c7d1fc5fadf04752572b0c",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              301
+            ],
+            "local": [
+              0,
+              84
+            ]
+          }
+        },
+        {
+          "pin": "BH00335",
+          "reference": "998154401",
+          "longer": "PI",
+          "long_width": 1750,
+          "short_width": 1741,
+          "n": 5,
+          "long_cut": 369,
+          "min_cut": 367,
+          "short_before": 367,
+          "possible_short": [
+            365,
+            366,
+            367
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "86e88b3cbe1af3d08149c654f60f22d57d7b826175275bfd3c695e80912ea554",
+          "repeated": "4790e936ebdb465e0f02d16415b70c8853698233bffa5fff541e7be998d895c3",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              1,
+              1716
+            ],
+            "local": [
+              0,
+              157
+            ]
+          }
+        },
+        {
+          "pin": "BH00335",
+          "reference": "998154401",
+          "longer": "BRL",
+          "long_width": 1741,
+          "short_width": 1750,
+          "n": 5,
+          "long_cut": 372,
+          "min_cut": 372,
+          "short_before": 377,
+          "possible_short": [
+            377
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "c7208df8ed79a0170a7d69aa760dea9282833f0ef817be005726b339addc740d",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              1,
+              1710
+            ],
+            "local": [
+              0,
+              157
+            ]
+          }
+        },
+        {
+          "pin": "BH00557",
+          "reference": "932344344",
+          "longer": "PI",
+          "long_width": 1194,
+          "short_width": 1230,
+          "n": 5,
+          "long_cut": 891,
+          "min_cut": 891,
+          "short_before": 904,
+          "possible_short": [
+            904
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "06be34b5dcfac475b7f062c24f3b8a73225da6ecd9926d9694e5bc87c1952903",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              1171
+            ],
+            "local": [
+              0,
+              157
+            ]
+          }
+        },
+        {
+          "pin": "BH01115",
+          "reference": "176397225",
+          "longer": "PI",
+          "long_width": 660,
+          "short_width": 535,
+          "n": 65,
+          "long_cut": 469,
+          "min_cut": 465,
+          "short_before": 512,
+          "possible_short": [
+            512
+          ],
+          "width": 4,
+          "tandem": false,
+          "span": "1ef4c1680eb3ee9c1399689695a58d0005637922ee4346b22a5b37e37fe6abe1",
+          "repeated": "989b85ab57d605f3a15562eff66cf2c3c081a838e6efa54feff69cfec880c8b8",
+          "repeat_types": 4,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH01115",
+          "reference": "176397225",
+          "longer": "PI",
+          "long_width": 660,
+          "short_width": 535,
+          "n": 18,
+          "long_cut": 474,
+          "min_cut": 474,
+          "short_before": 473,
+          "possible_short": [
+            473
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "426da0082ef9aa03dfac00728956cdcdf440bd5ead13f7bb190a2a831b8f22ea",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              629
+            ],
+            "local": [
+              0,
+              157
+            ]
+          }
+        },
+        {
+          "pin": "BH02234",
+          "reference": "542002050",
+          "longer": "PI",
+          "long_width": 353,
+          "short_width": 358,
+          "n": 34,
+          "long_cut": 88,
+          "min_cut": 88,
+          "short_before": 88,
+          "possible_short": [
+            88
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "649c878b6a754d48a3de6fc5ec53a36e08259f29ec8796ac7328115a71f00797",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              311
+            ],
+            "local": [
+              0,
+              159
+            ]
+          }
+        },
+        {
+          "pin": "BH03033",
+          "reference": "886765183",
+          "longer": "BRL",
+          "long_width": 3073,
+          "short_width": 3070,
+          "n": 4,
+          "long_cut": 1291,
+          "min_cut": 1291,
+          "short_before": 1302,
+          "possible_short": [
+            1302
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "13b859bc984d302ffd70b22c05d5b38031d14b698b4cc6b861504b36d9fc419f",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH09698",
+          "reference": "454126753",
+          "longer": "PI",
+          "long_width": 5142,
+          "short_width": 5173,
+          "n": 81,
+          "long_cut": 3759,
+          "min_cut": 3756,
+          "short_before": 3848,
+          "possible_short": [
+            3848
+          ],
+          "width": 3,
+          "tandem": false,
+          "span": "1215242f8326711e9c97fccd5b213dcbeb2666dbebee2ff3218d2c7176e3de4a",
+          "repeated": "5924bbf7351b44fd08ea592aced5d0583243981cb0a3a1fc650a4ae23e62bb12",
+          "repeat_types": 3,
+          "repeated_in_short": false
+        },
+        {
+          "pin": "BH00279",
+          "reference": "802045764",
+          "longer": "BRL",
+          "long_width": 2035,
+          "short_width": 2009,
+          "n": 8,
+          "long_cut": 456,
+          "min_cut": 456,
+          "short_before": 452,
+          "possible_short": [
+            452
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "4900427645f477cb135747040507a98bc7cbf0a1344ca40b3ba192986dfe89ae",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              1999
+            ],
+            "local": [
+              0,
+              159
+            ]
+          }
+        },
+        {
+          "pin": "BH00494",
+          "reference": "736307138",
+          "longer": "PI",
+          "long_width": 1316,
+          "short_width": 1330,
+          "n": 37,
+          "long_cut": 750,
+          "min_cut": 750,
+          "short_before": 762,
+          "possible_short": [
+            762
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "18299b15358d07db775b029e703996a9c2c82051e91f920dd853500b104bb9e6",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              1265
+            ],
+            "local": [
+              0,
+              158
+            ]
+          }
+        },
+        {
+          "pin": "BH11389",
+          "reference": "681450351",
+          "longer": "PI",
+          "long_width": 404,
+          "short_width": 399,
+          "n": 6,
+          "long_cut": 211,
+          "min_cut": 211,
+          "short_before": 210,
+          "possible_short": [
+            210
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "b62ac4712e5adb482789e587b221ffe6c9d6bcdee6c46b14ee2ae4dd0ad849b8",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              391
+            ],
+            "local": [
+              0,
+              159
+            ]
+          }
+        },
+        {
+          "pin": "BH01026",
+          "reference": "349988160",
+          "longer": "PI",
+          "long_width": 716,
+          "short_width": 711,
+          "n": 9,
+          "long_cut": 298,
+          "min_cut": 295,
+          "short_before": 305,
+          "possible_short": [
+            305
+          ],
+          "width": 3,
+          "tandem": false,
+          "span": "f9b691b597883ed8a915061d4b5a76d73b39d16f2b64a5cdb5d6f123ea7d52c7",
+          "repeated": "c8587bd8665e640e96a3b6041fb15a63840415435c185f05033c4b4ee95cbef7",
+          "repeat_types": 3,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              5,
+              575
+            ],
+            "local": [
+              2,
+              129
+            ]
+          }
+        },
+        {
+          "pin": "BH01026",
+          "reference": "349988160",
+          "longer": "BRL",
+          "long_width": 711,
+          "short_width": 716,
+          "n": 47,
+          "long_cut": 433,
+          "min_cut": 433,
+          "short_before": 477,
+          "possible_short": [
+            477
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "06b874317d467b79e1e433258f43dd3138735a42ad51985a84135e57a29c8aae",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              4,
+              513
+            ],
+            "local": [
+              2,
+              129
+            ]
+          }
+        },
+        {
+          "pin": "BH01141",
+          "reference": "222954980",
+          "longer": "PI",
+          "long_width": 626,
+          "short_width": 627,
+          "n": 13,
+          "long_cut": 327,
+          "min_cut": 325,
+          "short_before": 326,
+          "possible_short": [
+            325,
+            326
+          ],
+          "width": 2,
+          "tandem": false,
+          "span": "2ceee096401adf26b7639c95afceb0eccf54c7b3afc51d6bad8c5cfbbb3831e2",
+          "repeated": "166c60332d210348babd68d86e61dc23451a3328123e0df3eb233376a545ff80",
+          "repeat_types": 2,
+          "repeated_in_short": false,
+          "control": {
+            "all": [
+              0,
+              596
+            ],
+            "local": [
+              0,
+              157
+            ]
+          }
+        },
+        {
+          "pin": "BH00095",
+          "reference": "935500985",
+          "longer": "BRL",
+          "long_width": 4182,
+          "short_width": 3973,
+          "n": 106,
+          "long_cut": 3699,
+          "min_cut": 3699,
+          "short_before": 3625,
+          "possible_short": [
+            3625
+          ],
+          "width": 0,
+          "tandem": false,
+          "span": "2c7fffdc2d9fb2075937467361500290c0b44202507a30293bec3448cb71ba64",
+          "repeated": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "repeat_types": 0,
+          "repeated_in_short": false
+        }
+      ]
+    }
+  }
+}
