@@ -1,0 +1,18 @@
+# What two names would make 621?
+
+[Forecast before the images](https://github.com/empyrien/wordofgod/commit/1739312) · [Bayanic image 133](https://bayanic.com/lib/scan/sacred/Point/Kowthar/ks133.jpg) · [H-Bahai PDF 15](https://www.h-net.org/~bahai/areprint/bab/S-Z/tafkaw/Bab_Tafsir_Surih_Kawthar_201_end.pdf#page=15)
+
+The first test called a 621 difference between احد and الابتر, with the second word the larger. It also called 96 between هو and كفوا. I see neither numeral written out at the comparison in either copy. The first figure can be reconstructed under an interesting reading which needs testing. We must distinguish the advance 621 forecast from the following interpretation **after** seeing the page.
+
+## Reconstruction to test
+
+The bottom left on Bayanic, p. 131, lines 11–13, after the addition instruction, appears to name الحي, the **last letter** of المميت, two names, and specifically an alif. In H-Bahai the right-hand page has a similar but less clear passage, with what looks like اسمي الجامعين and no clear addition of an alif. The last letter of either الميت or المميت is ت, worth 400. The [typed ¶852](https://oceanoflights.org/file/Bab-BKW-06.pdf#page=181) gives an extra 139 and associates it with ʿAlī, the name الحي, and هو. Their values 110 + 18 + 11 give 139 **if one takes the name حي without its article**. The 128 and the 16 on that page similarly allow حسين and جواد without the article.
+
+In the final pair, then, **621 − 18 − 400 − 1 = 202**. This is the value of the Báb’s two personal names, علي (110) and محمد (92). We knew 202 and the name equivalence well before this task. It is also رب. A sum alone cannot distinguish them. The wording matters greatly.
+
+I have seen the local name passage and independent AI readers’ uncertain transcriptions. I have not yet conducted the following vocabulary check. The history of the two names and the formula for the number 202 are already well known.
+
+1. Search all BB and BH for the exact dual expressions الاسمين الجامعين, اسمي الجامعين, اسماي الجامعان, the dual of اسم near جامع or جمع, as well as the spelling combinations of جامعين and names. Check for terms identifying the same two names with 202, رب or the names علي and محمد explicitly within the next or preceding 50 words, and separately at any distance in the paragraph. Where none, check occurrences of “the two names” near combinations of those letters with or without an article. Preserve contrary readings, including divine epithets. Exclude the current passage. **Prediction** at least one distinct text gives two names in connection with جامع and explicitly identifies them with علي محمد or their number.
+2. Contrast with the two immediately preceding epithets حي and مميت as a possible referent. Test whether 202 would be unique among pairs of the twelve Imams’ personal names, and then among pairs of names already used in these paragraphs. Give the candidate sets. Show all four possibilities of including the article on حي and the alif. Check whether the other witness actually lacks the one or uses an alternative spelling.
+3. Seek another copy or quotation explicitly giving these steps. Do not use the result to choose between disputed words on a page. Do not infer that the author always means his own name by “two names”. Absent independent identification, report a conditional reconstruction.
+4. A separate unresolved observation in the earlier pair is that 92 + 3 is 95, within one of 96. Test **كفو** without the accusative alif, or كفوا less one. Report whether either witness actually permits omission. Do not move an alif from one set of lines to another to force both. Check variants of the number of worlds and whether the operation on three is specified at all.
