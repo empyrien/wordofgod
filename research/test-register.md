@@ -2151,3 +2151,211 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **No independent confirmation in six occurrences.** Five records include a repeated address. One catalogue entry names Ḥusayn-‘Alí among the recipients.
 - **Statistical significance** · Small targeted check. The full name was required. Titles alone and neighboring recipients did not score.
 - **Previously known?** New prediction on a selected spelling. The phrase was known before the six contexts were opened.
+
+## Selecting letters, equal values and the written ending before a prayer formula
+
+These trials use the pinned original-language inventory. The specific scores concern known texts and local word choices. They do not identify additional teachings.
+
+### [Does the difficult clause in BB00342 end with the proposed wording starting وزن?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/letters.md)
+
+- **The first word failed in both scanned readings.** The Bayanic copy has رمز خفي وحكم جلي. The digital readings differ.
+- **Statistical significance** · Textual comparison. No numerical test.
+- **Previously known?** New restoration attempt. Princeton MS 7 and Bayanic collection 3 are the relevant checks.
+
+### [Does BB00342 direct a reader to take the first, last and middle of ‘Alí-Muḥammad?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/letters.md)
+
+- **Two copies support the middle position, two transcripts repeat the last.** Of 367 seven-letter forms in the prior name pool only علي محمد supplies عدم. Three odd-length forms do.
+- **Statistical significance** · Constrained enumeration. The starting name and the act of joining remain inferred.
+- **Previously known?** New comparison of readings. The middle call for a second copy followed inspection of Princeton.
+
+### [Do the same three positions in the two seven-letter names give absence and Ḥín?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/letters.md)
+
+- **Only 1, 7, 4 gives both outputs among the 210 ordered choices.** Either target alone has two orders. Three seven-letter name pairs yield حين, and deleting س from حسين does too.
+- **Statistical significance** · Descriptive only. Both words were recognized before enumeration. No probability of discovery follows.
+- **Previously known?** Known numerical reading, proposed derivation. Twelve Table Talks chapter 10 explains Ḥín and the date. The transfer from the Báb’s three letters is a conjecture.
+
+### [Are عدم and حين unusually common around seven-letter signals?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/letters.md)
+
+- **Zero and one hits, or zero and three in the expanded screen.** The first comparison had 237 signals and 5,846 window tokens. Including the extra written forms gave 242 and 6,004.
+- **Statistical significance** · No excess by the rate comparison. The wider expectation was 0.631 and 5.987. Removing two motivating works left zero and two hits.
+- **Previously known?** New test on known words. The correction preserved the original screen and documented token joins.
+
+### [Does less than a moment in BH05909 specifically confirm the seven-letter extraction?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/letters.md)
+
+- **The phrase is outside the window and occurs in 26 other BH records.** It follows the signal by 75 intervening tokens. Five of 7,418 comparably sized BH records also have the expression.
+- **Statistical significance** · Exploratory. The expression was visible before the length control.
+- **Previously known?** New check of a known phrase. The literal name ‘Alí-Nabíl also changes the first projected output.
+
+### [Is Ḥusayn-‘Alí glossed by Ḥín or 68 in BH00121 ¶19?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/letters.md)
+
+- **Neither specified marker occurs.** The name paragraph continues with رسمت. A wider screen identified 215 potential explanatory passages and no specified spelling or numerical link in them.
+- **Statistical significance** · Single fixed check and keyword screen. No claim of exhaustive semantic coverage.
+- **Previously known?** New forecast from partial wording. An independent numerical explanation in BH00048 does not supply the derivation.
+
+### [Does a second explanation of the two sevens give ‘Alí-Muḥammad then Ḥusayn-‘Alí?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/letters.md)
+
+- **The two names occur in order, with a conjunction in one edition.** Má’idiy-i-Ásmání 2 p. 75 agrees exactly. The pinned AB02359 ¶6 and Selections 4 p. 193 insert و in the second.
+- **Statistical significance** · Single passage. One partial name and the double seven were visible before the call. Neither 68 nor the three positions are given.
+- **Previously known?** Known names, new edition comparison. This is an explanation of Qur’an 15:87 by ‘Abdu’l-Bahá.
+
+### [Does AB03527 ¶4 resolve the seven letters of the Greatest Name as بهاء الله?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/letters.md)
+
+- **The spelling is not supplied.** The passage mentions the number but does not expand the name or prescribe omission of hamza.
+- **Statistical significance** · No scorable identification. An independent explicit expansion would be necessary.
+- **Previously known?** New prediction. The count alone also admits alternatives.
+
+### [Does reversing triangle and square in BB00032 specify Muḥammad-‘Alí?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/geometry.md)
+
+- **Both name orders appear later in the same answer.** Of 182 four-plus-three forms, the total 202 leaves two. The exact reverse is an extra assumption.
+- **Statistical significance** · Textual comparison. The tentative attribution may derive from the same sentence.
+- **Previously known?** New call on an earlier interpretive problem. The earlier weekday study supplied the forward example. Compare INBA 69 and 14.
+
+### [Do explicit shape directions predict the actual ordered name within three paragraphs?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/geometry.md)
+
+- **No exact local confirmation in six additional masked cases.** Among eight directions two had already motivated the test. The full screen included 42 shape pairs.
+- **Statistical significance** · No formal significance test. Exact paired names or separate identifications were required. A missing explanation does not refute an identity.
+- **Previously known?** Replication and masked comparison. The earlier weekday study and parallel branch had already examined related examples. Saiedi discusses the imagery.
+
+### [Can the order of heykal and hayʾa decide when shape order is ambiguous?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/geometry.md)
+
+- **No explicit word expansion at the one discriminating location.** BH00335 ¶11 reverses the relation. The other three examples do not distinguish the two new readings. The commentary sample had no directional pair.
+- **Statistical significance** · No independent criterion. The known reading of BH00076 as Ḥusayn-‘Alí also conflicts with a universal Muḥammad-‘Alí expansion.
+- **Previously known?** New contrast on known readings. The Sūriy-i-Aṣḥáb study gives the latter example.
+
+### [Does another passage fill the same syntactic position as the triangle-before-square title?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/geometry.md)
+
+- **Zero alternatives for 34 spans with three flanking words, 43 across six queries with two.** BB00003 ¶3096 has a parallel in BH01816 ¶1 with عليا قبل محمد. That shorter frame also has 17 other alternatives.
+- **Statistical significance** · Sensitivity result only. The longer comparison gave no matches. Narrowing to a testimony was designed afterwards.
+- **Previously known?** Known interpretation, new contextual check. Compare Bayanic D 378 and INBA 36 p. 103.
+
+### [Does changing the predicate of the testimony to مظهر امره preserve the exact predicted subject?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/geometry.md)
+
+- **Zero of three mechanical matches gave عليا قبل محمد.** Two are close copies where the span runs into another predicate. The original predicate had six hits including the triangle and two alternative names.
+- **Statistical significance** · Exact transfer. No independence assumption.
+- **Previously known?** New predicate check. The earlier مظهر نفسه case motivated the rule.
+
+### [Do eight letters in BB00666 ¶5 specify باب الباب?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/geometry.md)
+
+- **No named local link.** There were 29 eight-letter markers in the two-author screen. The actual title was seen elsewhere and another eight-letter form occurs in this work’s opening.
+- **Statistical significance** · Bounded search. Neither an explicit equation nor an unambiguous refutation.
+- **Previously known?** New local forecast. The catalogue description of the first believer had already been seen.
+
+### [Does thāʾ and the fruit support the identification suggested by the shape clue?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/geometry.md)
+
+- **The two markers coincide in one paragraph per author in the narrow screen.** BH09581 is already linked to this symbolism in published commentary. BB00204 has attribution questions. BH00181 has indirect corroboration only.
+- **Statistical significance** · Targeted witness checks. A survey of broader spellings and whole works gives more candidates.
+- **Previously known?** Known symbolism. See Rafatí and the note on the Báb’s use of thāʾ. The exact two-name test still failed.
+
+### [What follows ‘Alí before in the sixteenth epistle, BB00339 ¶7?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/geometry.md)
+
+- **The committed choice محمد is present in the inventory and printed p. 40.** Two other epistles use three before four in testimony. The printed ninth differs from the inventory at المثمر.
+- **Statistical significance** · One exact word from a known fragment. The full prefix occurs only once in the BB data. The same prefix takes two different answers in BH.
+- **Previously known?** New narrow forecast. The printed collection and formula are known. Only the one completion was withheld.
+
+### [Do the soft and extended alifs and two points in BB00006 give يا باب?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/checks.md)
+
+- **No explicit resolution in the next three paragraphs.** The rival يا هو also lacks a local explanation. Both examples of يا باب in the BB search continue with الله.
+- **Statistical significance** · Bounded address search. The assumed soft-alif conversion is unverified.
+- **Previously known?** New reading. Other passages already put an alif between two bāʾs.
+
+### [Can the central alif and two bāʾs resolve the written word باب?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/checks.md)
+
+- **The Arabic Bayán gives the prefixed word, and BB00657 explicitly writes باب.** BH08535 gives the counted letters and an editorial heading. Neither an address nor an identification with the Báb follows automatically.
+- **Statistical significance** · Textual controls. A cave comparison lacks independent support for a final-digit rule.
+- **Previously known?** Known device, new checks. The Arabic Bayán and BB00657 are the positive comparisons.
+
+### [Does a letter stand for the position of a different letter inside a named word?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/checks.md)
+
+- **No second strict opportunity after BB00204.** Only removing the article makes ج as 3 select ر in ثمر. In eleven broader cases six were out of range, three unscored and two misses.
+- **Statistical significance** · No independent replication. The alternative between-two-letters screen recovered the starting example and one miss with a named target.
+- **Previously known?** New positional reading. The manuscript already spells the three letters. The voice of this passage merits caution.
+
+### [Is the Báb’s raising of eleven applied explicitly to both Muḥammad and Ḥasan?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/checks.md)
+
+- **Neither further promotion was demonstrated.** BB00067 gives reductions. The expected 110 and 100 promotions were not identified there or in the other bounded screens.
+- **Statistical significance** · Two textual predictions. Five four-letter components in the earlier list lead to ‘Alí under the assumed operation.
+- **Previously known?** Known procedure, new extrapolation. BB00047 ¶52 explicitly raises eleven in a different discussion.
+
+### [Which two words accompany the written numbers 11 and 110 in BB00012 ¶92?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/checks.md)
+
+- **Both هو and علي were correctly anticipated.** The passage mentions the point and zero. The witnesses differ on the preceding letter and the rule does not explicitly supply a universal multiplication.
+- **Statistical significance** · One forecast from the supplied digits. Typed and handwritten readings were kept separate.
+- **Previously known?** New check in a known text. Compare INBA 60, INBA 98 and Princeton MS 14.
+
+### [Is the first of two numerals in BB00022 ¶12 equal to 111?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/checks.md)
+
+- **The two witnesses appear to differ by one.** INBA 53 supports 111 then 11 and INBA 14 appears to read 110 then 11.
+- **Statistical significance** · Manuscript check. No correction to a single preferred value.
+- **Previously known?** New collation. The forecast was based on the surrounding 92 and 8.
+
+### [Can a lower analogue of ظهور at 121 enfold هو?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/checks.md)
+
+- **None of 53 scorable four-letter types at 121 has that centre.** Only ظهور among twelve at 1111 has the centre. The four visible readings are retained and the three concealed remain unresolved.
+- **Statistical significance** · Exhaustive within the chosen vocabulary. The AB comparison had zero of 37 at 121.
+- **Previously known?** Earlier 1111 identity, new lower analogue. The earlier fourteen-stage study connects ظهور and باب ظاهر.
+
+### [Can a four-token context choose Muḥammad or Nabíl in the same testimony?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/alternatives.md)
+
+- **5/11 for right words, right values or left words.** The training majority gave 4 and the best fixed test answer 7. Neither of the projected three-letter cues covered a position.
+- **Statistical significance** · Holm-adjusted upper tails 1. Each had 210 of 330 assignments at least as good. Eleven record-level calls were saved before scoring.
+- **Previously known?** New test of known equivalents. The aggregate labels and eight training records had been seen.
+
+### [Can identical length, totals and all thirteen surrounding words leave an ambiguity?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/alternatives.md)
+
+- **Two attested names fit a 41-letter span of value 3962.** BH00029 takes محمد. BH04148 and BH03456 take نبيل. The two latter letters share 101 initial tokens after removing paragraph breaks.
+- **Statistical significance** · Explicit counterexample. No deterministic choice from just those inputs can recover both.
+- **Previously known?** Known name equivalence, new limiting example. Compare Asrár-i-Áthár 5, INBA 36 and INBA 71.
+
+### [Do more context-matched alternatives preserve value than under shuffled letter weights?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/alternatives.md)
+
+- **30 of 17,403 BB and 5 of 1,337 BH after removing the known change.** Each remaining letter difference votes once. The Báb and Bahá’u’lláh share two of those changes.
+- **Statistical significance** · Adjusted upper tails .1809 and .0762. 9,999 draws per control. Use the larger full or decade-blocked tail and Holm over BB and BH. Neither passes .05.
+- **Previously known?** New matched comparison. The motivating Muhammad and Nabil difference was excluded. The two- and six-token widths were diagnostics.
+
+### [Do the other five-column pairs in the 361 names predict the exact missing word?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/alternatives.md)
+
+- **Zero of 60 against 35 for the training mode.** All new calls were in 20 frames across 56 records. Even conditional on a change the score was 0/54 against 29.
+- **Statistical significance** · Fixed reserve score. One-word flanks and the two known pairs each scored zero. Those diagnostics overlap.
+- **Previously known?** New test on earlier table. The four actual predictions never occurred in the reserve.
+
+### [Do different names in like contexts preserve all five values in another row of the Báb’s table?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/alternatives.md)
+
+- **No new match in 265 differences with two-token flanks, or 1,820 with one.** The prior two pairs and four-token findings were excluded. This screen had low sensitivity.
+- **Statistical significance** · Very low expected counts. Random-key means .078 and .054 on the primary width. A zero count is unsurprising.
+- **Previously known?** Follow-up to the 17 and 70 comparison. Equal profile entries are often consequences of the same templates, not independent coincidences.
+
+### [Do the cue endings ام and ان choose the next word after انك انت المقتدر العزيز?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/cadence.md)
+
+- **34/39 exact compared with 28 for the strongest fixed answer.** Six العلّام and 28 المنّان were anticipated. Four المستعان and one الوهّاب missed. There were 338 possible positions before filtering.
+- **Statistical significance** · Adjusted upper tail 0.000000613. 1 in 3,262,623 before Holm across two leads. Identical inputs collapsed to 9/11 against 5. The rule using endings and frequency alone gave identical answers.
+- **Previously known?** Rhymed prose is established. The narrow calls were saved in 756626f. Reused formulas and prior exploration limit generalization.
+
+### [Can the same 172 pair follow two other words starting with the article?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/cadence.md)
+
+- **Only 2/15 against 4 for the most common word.** There were 1,575 possible two-article positions before filtering. Four similar BB trials all missed.
+- **Statistical significance** · Adjusted upper tail .867. The exact upper tail conditioned on the two leading words was 1.
+- **Previously known?** New transfer test. The two initial examples shared المقتدر العزيز.
+
+### [Can the cue ending predict all three words after انك انت without seeing the lead?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/cadence.md)
+
+- **668/2,401 complete triples, below the fixed baseline of 684.** The one-letter rule gave 673 and training the two-letter predictor on the Báb alone gave 15. Unseen cues gave 62/401 versus 75.
+- **Statistical significance** · Descriptive held-out result. Compared with the most frequent triple there were 47 gains and 63 losses. First per work scored 489/1,528 against 500.
+- **Previously known?** New extension. The complete call list was committed by hash with the two word choices.
+
+### [Does the choice at 172 transfer to انه هو المقتدر العزيز?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/cadence.md)
+
+- **27/30 first calls against 26 for the best constant answer.** All positions gave 28/31. The choice for 13 distinct inputs was right ten times. No prediction differed from the nonnumerical BH rhyme control.
+- **Statistical significance** · Adjusted upper tail .0222. Raw 3/406 and Holm across three new tests. A one-word gain on an imbalanced comparison.
+- **Previously known?** New pronoun transfer. Predictions fixed in 74048a8 after the second-person test was known.
+
+### [Can اد and اب select the other paired closing words at value 45?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/cadence.md)
+
+- **3/4 in the direct address and 0/4 in the third person.** The best constant scored 3 in each. Only الوهاب succeeded, never الجواد.
+- **Statistical significance** · Holm-adjusted .50 and 1. These comparisons share the three-test correction with the third-person 172 rule.
+- **Previously known?** Known table pair, new endings. The two epithets occur in rows 31 and 34 of the 361-name table.
+
+### [Can a whole-document duplication screen account for the 172 result?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/cadence.md)
+
+- **The only pair above 60% in 82 records was the known name-choice pair.** The two scored sets were disjoint. Neither score changed after checking full text or distinct masks and grouping above 60% or 80% of the shorter set of five-word strings.
+- **Statistical significance** · Post-score dependence check. This cannot exclude shared models or shorter embedded copies.
+- **Previously known?** New sensitivity check. The motivation was the overlap of BH03456 and BH04148.
