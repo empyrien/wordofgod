@@ -1,0 +1,848 @@
+{
+  "values": [
+    187,
+    1274,
+    450,
+    824
+  ],
+  "banks": {
+    "simple": {
+      "literal": {
+        "all": {
+          "bank": 12192,
+          "pairs": 148644864,
+          "prefix_firsts": 20,
+          "prefix_only": 243840,
+          "full_only": 23607,
+          "split_given": {
+            "450": 8,
+            "824": 8
+          },
+          "both": 84,
+          "nfirst": 13,
+          "nsecond": 84,
+          "all_locations": 101,
+          "strict_order": true,
+          "backwards": false,
+          "narrow": {
+            "initial_h": 8,
+            "root": 8,
+            "final": 1,
+            "root_final": 1,
+            "shift_11": 8,
+            "plus_11": 8,
+            "both_end_letters": 1,
+            "same_two_quoted": 8
+          },
+          "exact_end_locations": null
+        },
+        "end": {
+          "bank": 1144,
+          "pairs": 1308736,
+          "prefix_firsts": 2,
+          "prefix_only": 2288,
+          "full_only": 194,
+          "split_given": {
+            "450": 2,
+            "824": 1
+          },
+          "both": 1,
+          "nfirst": 1,
+          "nsecond": 1,
+          "all_locations": 1,
+          "strict_order": true,
+          "backwards": false,
+          "narrow": {
+            "initial_h": 1,
+            "root": 1,
+            "final": 1,
+            "root_final": 1,
+            "shift_11": 1,
+            "plus_11": 1,
+            "both_end_letters": 1,
+            "same_two_quoted": 1
+          },
+          "exact_end_locations": [
+            [
+              [
+                [
+                  "3.173",
+                  14,
+                  17,
+                  0
+                ]
+              ],
+              [
+                [
+                  "8.40",
+                  7,
+                  10,
+                  0
+                ]
+              ]
+            ]
+          ]
+        },
+        "whole": {
+          "bank": 125,
+          "pairs": 15625,
+          "prefix_firsts": 0,
+          "prefix_only": 0,
+          "full_only": 0,
+          "split_given": {
+            "450": 0,
+            "824": 0
+          },
+          "both": 0,
+          "nfirst": 0,
+          "nsecond": 0,
+          "all_locations": 0,
+          "strict_order": false,
+          "backwards": false,
+          "narrow": {
+            "initial_h": 0,
+            "root": 0,
+            "final": 0,
+            "root_final": 0,
+            "shift_11": 0,
+            "plus_11": 0,
+            "both_end_letters": 0,
+            "same_two_quoted": 0
+          },
+          "exact_end_locations": []
+        },
+        "total38": {
+          "all": 3701503514,
+          "total": 592571,
+          "crossing": 133,
+          "both_inside": 2326,
+          "single_contiguous_total": 3,
+          "single_contiguous_both": 0
+        }
+      },
+      "flexible": {
+        "all": {
+          "bank": 13786,
+          "pairs": 190053796,
+          "prefix_firsts": 23,
+          "prefix_only": 317078,
+          "full_only": 30135,
+          "split_given": {
+            "450": 9,
+            "824": 11
+          },
+          "both": 119,
+          "nfirst": 16,
+          "nsecond": 119,
+          "all_locations": 141,
+          "strict_order": true,
+          "backwards": false,
+          "narrow": {
+            "initial_h": 11,
+            "root": 11,
+            "final": 1,
+            "root_final": 1,
+            "shift_11": 19,
+            "plus_11": 19,
+            "both_end_letters": 1,
+            "same_two_quoted": 11
+          },
+          "exact_end_locations": null
+        },
+        "end": {
+          "bank": 1323,
+          "pairs": 1750329,
+          "prefix_firsts": 3,
+          "prefix_only": 3969,
+          "full_only": 244,
+          "split_given": {
+            "450": 2,
+            "824": 1
+          },
+          "both": 2,
+          "nfirst": 2,
+          "nsecond": 2,
+          "all_locations": 2,
+          "strict_order": true,
+          "backwards": false,
+          "narrow": {
+            "initial_h": 1,
+            "root": 1,
+            "final": 1,
+            "root_final": 1,
+            "shift_11": 2,
+            "plus_11": 2,
+            "both_end_letters": 1,
+            "same_two_quoted": 1
+          },
+          "exact_end_locations": [
+            [
+              [
+                [
+                  "3.173",
+                  14,
+                  17,
+                  0
+                ]
+              ],
+              [
+                [
+                  "8.40",
+                  7,
+                  10,
+                  0
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "27.8",
+                  11,
+                  14,
+                  1
+                ]
+              ],
+              [
+                [
+                  "10.40",
+                  9,
+                  12,
+                  0
+                ]
+              ]
+            ]
+          ]
+        },
+        "whole": {
+          "bank": 125,
+          "pairs": 15625,
+          "prefix_firsts": 0,
+          "prefix_only": 0,
+          "full_only": 0,
+          "split_given": {
+            "450": 0,
+            "824": 0
+          },
+          "both": 0,
+          "nfirst": 0,
+          "nsecond": 0,
+          "all_locations": 0,
+          "strict_order": false,
+          "backwards": false,
+          "narrow": {
+            "initial_h": 0,
+            "root": 0,
+            "final": 0,
+            "root_final": 0,
+            "shift_11": 0,
+            "plus_11": 0,
+            "both_end_letters": 0,
+            "same_two_quoted": 0
+          },
+          "exact_end_locations": []
+        },
+        "total38": {
+          "all": 4687379242,
+          "total": 747925,
+          "crossing": 148,
+          "both_inside": 3087,
+          "single_contiguous_total": 3,
+          "single_contiguous_both": 0
+        }
+      }
+    },
+    "json": {
+      "literal": {
+        "all": {
+          "bank": 12262,
+          "pairs": 150356644,
+          "prefix_firsts": 27,
+          "prefix_only": 331074,
+          "full_only": 22692,
+          "split_given": {
+            "450": 9,
+            "824": 12
+          },
+          "both": 143,
+          "nfirst": 20,
+          "nsecond": 143,
+          "all_locations": 172,
+          "strict_order": true,
+          "backwards": false,
+          "narrow": {
+            "initial_h": 12,
+            "root": 12,
+            "final": 1,
+            "root_final": 1,
+            "shift_11": 12,
+            "plus_11": 12,
+            "both_end_letters": 1,
+            "same_two_quoted": 12
+          },
+          "exact_end_locations": null
+        },
+        "end": {
+          "bank": 1163,
+          "pairs": 1352569,
+          "prefix_firsts": 2,
+          "prefix_only": 2326,
+          "full_only": 158,
+          "split_given": {
+            "450": 2,
+            "824": 2
+          },
+          "both": 2,
+          "nfirst": 1,
+          "nsecond": 2,
+          "all_locations": 2,
+          "strict_order": true,
+          "backwards": false,
+          "narrow": {
+            "initial_h": 2,
+            "root": 2,
+            "final": 1,
+            "root_final": 1,
+            "shift_11": 2,
+            "plus_11": 2,
+            "both_end_letters": 1,
+            "same_two_quoted": 2
+          },
+          "exact_end_locations": [
+            [
+              [
+                [
+                  "3.173",
+                  14,
+                  17,
+                  0
+                ]
+              ],
+              [
+                [
+                  "8.40",
+                  7,
+                  10,
+                  0
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "3.173",
+                  14,
+                  17,
+                  0
+                ]
+              ],
+              [
+                [
+                  "11.45",
+                  12,
+                  15,
+                  0
+                ]
+              ]
+            ]
+          ]
+        },
+        "whole": {
+          "bank": 121,
+          "pairs": 14641,
+          "prefix_firsts": 0,
+          "prefix_only": 0,
+          "full_only": 0,
+          "split_given": {
+            "450": 0,
+            "824": 0
+          },
+          "both": 0,
+          "nfirst": 0,
+          "nsecond": 0,
+          "all_locations": 0,
+          "strict_order": false,
+          "backwards": false,
+          "narrow": {
+            "initial_h": 0,
+            "root": 0,
+            "final": 0,
+            "root_final": 0,
+            "shift_11": 0,
+            "plus_11": 0,
+            "both_end_letters": 0,
+            "same_two_quoted": 0
+          },
+          "exact_end_locations": []
+        },
+        "total38": {
+          "all": 3728179504,
+          "total": 557418,
+          "crossing": 102,
+          "both_inside": 2353,
+          "single_contiguous_total": 2,
+          "single_contiguous_both": 0
+        }
+      },
+      "flexible": {
+        "all": {
+          "bank": 13833,
+          "pairs": 191351889,
+          "prefix_firsts": 31,
+          "prefix_only": 428823,
+          "full_only": 28562,
+          "split_given": {
+            "450": 9,
+            "824": 14
+          },
+          "both": 202,
+          "nfirst": 24,
+          "nsecond": 188,
+          "all_locations": 238,
+          "strict_order": true,
+          "backwards": false,
+          "narrow": {
+            "initial_h": 14,
+            "root": 14,
+            "final": 1,
+            "root_final": 1,
+            "shift_11": 14,
+            "plus_11": 14,
+            "both_end_letters": 1,
+            "same_two_quoted": 14
+          },
+          "exact_end_locations": null
+        },
+        "end": {
+          "bank": 1339,
+          "pairs": 1792921,
+          "prefix_firsts": 2,
+          "prefix_only": 2678,
+          "full_only": 214,
+          "split_given": {
+            "450": 2,
+            "824": 2
+          },
+          "both": 2,
+          "nfirst": 1,
+          "nsecond": 2,
+          "all_locations": 2,
+          "strict_order": true,
+          "backwards": false,
+          "narrow": {
+            "initial_h": 2,
+            "root": 2,
+            "final": 1,
+            "root_final": 1,
+            "shift_11": 2,
+            "plus_11": 2,
+            "both_end_letters": 1,
+            "same_two_quoted": 2
+          },
+          "exact_end_locations": [
+            [
+              [
+                [
+                  "3.173",
+                  14,
+                  17,
+                  0
+                ]
+              ],
+              [
+                [
+                  "8.40",
+                  7,
+                  10,
+                  0
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  "3.173",
+                  14,
+                  17,
+                  0
+                ]
+              ],
+              [
+                [
+                  "11.45",
+                  12,
+                  15,
+                  0
+                ]
+              ]
+            ]
+          ]
+        },
+        "whole": {
+          "bank": 121,
+          "pairs": 14641,
+          "prefix_firsts": 0,
+          "prefix_only": 0,
+          "full_only": 0,
+          "split_given": {
+            "450": 0,
+            "824": 0
+          },
+          "both": 0,
+          "nfirst": 0,
+          "nsecond": 0,
+          "all_locations": 0,
+          "strict_order": false,
+          "backwards": false,
+          "narrow": {
+            "initial_h": 0,
+            "root": 0,
+            "final": 0,
+            "root_final": 0,
+            "shift_11": 0,
+            "plus_11": 0,
+            "both_end_letters": 0,
+            "same_two_quoted": 0
+          },
+          "exact_end_locations": []
+        },
+        "total38": {
+          "all": 4731258867,
+          "total": 705030,
+          "crossing": 117,
+          "both_inside": 3105,
+          "single_contiguous_total": 2,
+          "single_contiguous_both": 0
+        }
+      }
+    }
+  },
+  "shortlists": {
+    "twenty": {
+      "fixed": {
+        "bank": 15,
+        "pairs": 225,
+        "prefix_firsts": 0,
+        "prefix_only": 0,
+        "full_only": 0,
+        "split_given": {
+          "450": 0,
+          "824": 0
+        },
+        "both": 0,
+        "nfirst": 0,
+        "nsecond": 0,
+        "all_locations": 0,
+        "strict_order": false,
+        "backwards": false,
+        "narrow": {
+          "initial_h": 0,
+          "root": 0,
+          "final": 0,
+          "root_final": 0,
+          "shift_11": 0,
+          "plus_11": 0,
+          "both_end_letters": 0,
+          "same_two_quoted": 0
+        },
+        "exact_end_locations": []
+      },
+      "unrestricted": {
+        "bank": 20,
+        "pairs": 400,
+        "prefix_firsts": 0,
+        "prefix_only": 0,
+        "full_only": 0,
+        "split_given": {
+          "450": 0,
+          "824": 0
+        },
+        "both": 0,
+        "nfirst": 0,
+        "nsecond": 0,
+        "all_locations": 0,
+        "strict_order": false,
+        "backwards": false,
+        "narrow": {
+          "initial_h": 0,
+          "root": 0,
+          "final": 0,
+          "root_final": 0,
+          "shift_11": 0,
+          "plus_11": 0,
+          "both_end_letters": 0,
+          "same_two_quoted": 0
+        },
+        "exact_end_locations": []
+      }
+    },
+    "variants": {
+      "fixed": {
+        "bank": 18,
+        "pairs": 324,
+        "prefix_firsts": 0,
+        "prefix_only": 0,
+        "full_only": 0,
+        "split_given": {
+          "450": 0,
+          "824": 0
+        },
+        "both": 0,
+        "nfirst": 0,
+        "nsecond": 0,
+        "all_locations": 0,
+        "strict_order": false,
+        "backwards": false,
+        "narrow": {
+          "initial_h": 0,
+          "root": 0,
+          "final": 0,
+          "root_final": 0,
+          "shift_11": 0,
+          "plus_11": 0,
+          "both_end_letters": 0,
+          "same_two_quoted": 0
+        },
+        "exact_end_locations": []
+      },
+      "unrestricted": {
+        "bank": 20,
+        "pairs": 400,
+        "prefix_firsts": 0,
+        "prefix_only": 0,
+        "full_only": 0,
+        "split_given": {
+          "450": 0,
+          "824": 0
+        },
+        "both": 0,
+        "nfirst": 0,
+        "nsecond": 0,
+        "all_locations": 0,
+        "strict_order": false,
+        "backwards": false,
+        "narrow": {
+          "initial_h": 0,
+          "root": 0,
+          "final": 0,
+          "root_final": 0,
+          "shift_11": 0,
+          "plus_11": 0,
+          "both_end_letters": 0,
+          "same_two_quoted": 0
+        },
+        "exact_end_locations": []
+      }
+    },
+    "album": {
+      "fixed": {
+        "bank": 7,
+        "pairs": 49,
+        "prefix_firsts": 1,
+        "prefix_only": 7,
+        "full_only": 0,
+        "split_given": {
+          "450": 1,
+          "824": 0
+        },
+        "both": 0,
+        "nfirst": 0,
+        "nsecond": 0,
+        "all_locations": 0,
+        "strict_order": false,
+        "backwards": false,
+        "narrow": {
+          "initial_h": 0,
+          "root": 0,
+          "final": 0,
+          "root_final": 0,
+          "shift_11": 0,
+          "plus_11": 0,
+          "both_end_letters": 0,
+          "same_two_quoted": 0
+        },
+        "exact_end_locations": []
+      },
+      "unrestricted": {
+        "bank": 7,
+        "pairs": 49,
+        "prefix_firsts": 1,
+        "prefix_only": 7,
+        "full_only": 0,
+        "split_given": {
+          "450": 1,
+          "824": 0
+        },
+        "both": 0,
+        "nfirst": 0,
+        "nsecond": 0,
+        "all_locations": 0,
+        "strict_order": false,
+        "backwards": false,
+        "narrow": {
+          "initial_h": 0,
+          "root": 0,
+          "final": 0,
+          "root_final": 0,
+          "shift_11": 0,
+          "plus_11": 0,
+          "both_end_letters": 0,
+          "same_two_quoted": 0
+        },
+        "exact_end_locations": []
+      }
+    },
+    "post": {
+      "fixed": {
+        "bank": 36,
+        "pairs": 1296,
+        "prefix_firsts": 1,
+        "prefix_only": 36,
+        "full_only": 2,
+        "split_given": {
+          "450": 1,
+          "824": 1
+        },
+        "both": 1,
+        "nfirst": 1,
+        "nsecond": 1,
+        "all_locations": 1,
+        "strict_order": true,
+        "backwards": false,
+        "narrow": {
+          "initial_h": 1,
+          "root": 1,
+          "final": 1,
+          "root_final": 1,
+          "shift_11": 1,
+          "plus_11": 1,
+          "both_end_letters": 1,
+          "same_two_quoted": 1
+        },
+        "exact_end_locations": [
+          [
+            [
+              36
+            ],
+            [
+              8
+            ]
+          ]
+        ]
+      },
+      "unrestricted": {
+        "bank": 46,
+        "pairs": 2116,
+        "prefix_firsts": 1,
+        "prefix_only": 46,
+        "full_only": 4,
+        "split_given": {
+          "450": 1,
+          "824": 1
+        },
+        "both": 1,
+        "nfirst": 1,
+        "nsecond": 1,
+        "all_locations": 1,
+        "strict_order": true,
+        "backwards": false,
+        "narrow": {
+          "initial_h": 1,
+          "root": 1,
+          "final": 1,
+          "root_final": 1,
+          "shift_11": 1,
+          "plus_11": 1,
+          "both_end_letters": 1,
+          "same_two_quoted": 1
+        },
+        "exact_end_locations": [
+          [
+            [
+              36
+            ],
+            [
+              8
+            ]
+          ]
+        ]
+      }
+    },
+    "merged": {
+      "fixed": {
+        "bank": 50,
+        "pairs": 2500,
+        "prefix_firsts": 1,
+        "prefix_only": 50,
+        "full_only": 2,
+        "split_given": {
+          "450": 1,
+          "824": 1
+        },
+        "both": 1,
+        "nfirst": 1,
+        "nsecond": 1,
+        "all_locations": 1,
+        "strict_order": true,
+        "backwards": false,
+        "narrow": {
+          "initial_h": 1,
+          "root": 1,
+          "final": 1,
+          "root_final": 1,
+          "shift_11": 1,
+          "plus_11": 1,
+          "both_end_letters": 1,
+          "same_two_quoted": 1
+        },
+        "exact_end_locations": [
+          [
+            [
+              25
+            ],
+            [
+              35
+            ]
+          ]
+        ]
+      },
+      "unrestricted": {
+        "bank": 64,
+        "pairs": 4096,
+        "prefix_firsts": 1,
+        "prefix_only": 64,
+        "full_only": 4,
+        "split_given": {
+          "450": 1,
+          "824": 1
+        },
+        "both": 1,
+        "nfirst": 1,
+        "nsecond": 1,
+        "all_locations": 1,
+        "strict_order": true,
+        "backwards": false,
+        "narrow": {
+          "initial_h": 1,
+          "root": 1,
+          "final": 1,
+          "root_final": 1,
+          "shift_11": 1,
+          "plus_11": 1,
+          "both_end_letters": 1,
+          "same_two_quoted": 1
+        },
+        "exact_end_locations": [
+          [
+            [
+              25
+            ],
+            [
+              35
+            ]
+          ]
+        ]
+      }
+    }
+  }
+}
