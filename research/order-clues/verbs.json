@@ -1,0 +1,807 @@
+{
+  "calls": "35db29aae93fc5410df599d086cd45896a16d0f975f35fd9939f7e13a871ba2b",
+  "seed": 1274187,
+  "trials": 99999,
+  "example": {
+    "left": [
+      "الله",
+      "او",
+      "تسبحون",
+      "وتحمدون"
+    ],
+    "right": [
+      "الله",
+      "او",
+      "تعظمون",
+      "وتعززون"
+    ],
+    "shifts": {
+      "-1": [
+        [
+          580,
+          1061,
+          19
+        ],
+        [
+          750,
+          1377,
+          19
+        ],
+        false
+      ],
+      "0": [
+        [
+          73,
+          1231,
+          19
+        ],
+        [
+          73,
+          1377,
+          19
+        ],
+        true
+      ],
+      "1": [
+        [
+          481,
+          1231,
+          19
+        ],
+        [
+          627,
+          1377,
+          19
+        ],
+        false
+      ]
+    },
+    "left_value": 526,
+    "right_value": 1466,
+    "grammatical": true,
+    "right_success": false,
+    "left_success": false
+  },
+  "arithmetic_at_19": {
+    "BB": [
+      [
+        "BB00004",
+        568,
+        9,
+        3,
+        1231,
+        1377
+      ],
+      [
+        "BB00430",
+        3,
+        8,
+        0,
+        1100,
+        1714
+      ],
+      [
+        "BB00026",
+        85,
+        8,
+        0,
+        641,
+        937
+      ]
+    ],
+    "BH": [
+      [
+        "BH00037",
+        25,
+        65,
+        0,
+        895,
+        1307
+      ],
+      [
+        "BH00018",
+        15,
+        10,
+        0,
+        1382,
+        2106
+      ],
+      [
+        "BH00165",
+        21,
+        85,
+        0,
+        431,
+        709
+      ],
+      [
+        "BH02848",
+        4,
+        11,
+        0,
+        570,
+        994
+      ],
+      [
+        "BH00790",
+        8,
+        5,
+        0,
+        709,
+        1615
+      ],
+      [
+        "BH01326",
+        7,
+        41,
+        0,
+        1468,
+        1980
+      ],
+      [
+        "BH10769",
+        2,
+        14,
+        0,
+        408,
+        780
+      ],
+      [
+        "BH00353",
+        16,
+        63,
+        0,
+        1016,
+        1552
+      ]
+    ],
+    "omitted": [
+      [
+        "BH00075",
+        40,
+        21,
+        1,
+        450,
+        824
+      ],
+      [
+        "BB00032",
+        76,
+        8,
+        1,
+        450,
+        824
+      ]
+    ],
+    "AB": [
+      [
+        "AB02046",
+        1,
+        15,
+        0,
+        941,
+        1425
+      ],
+      [
+        "AB02717",
+        1,
+        107,
+        0,
+        539,
+        1143
+      ],
+      [
+        "AB05463",
+        4,
+        20,
+        0,
+        674,
+        1358
+      ],
+      [
+        "AB01760",
+        3,
+        10,
+        0,
+        1775,
+        2777
+      ]
+    ],
+    "IT": [
+      [
+        "IT02",
+        2295,
+        25,
+        0,
+        560,
+        1048
+      ]
+    ]
+  },
+  "tables": {
+    "BH": {
+      "19": {
+        "n": 5,
+        "occurrences": 5,
+        "slot": {
+          "4": 3,
+          "2": 1,
+          "1": 1
+        },
+        "arithmetic_inc_shift": {},
+        "matched": 0,
+        "substitutions": 0,
+        "locations": [],
+        "two_successive_steps": [],
+        "controls": {
+          "groups": 5,
+          "expected": 0.0,
+          "positive": []
+        }
+      },
+      "same": {
+        "n": 73,
+        "occurrences": 80,
+        "slot": {
+          "4": 24,
+          "3": 16,
+          "2": 15,
+          "1": 18
+        },
+        "arithmetic_inc_shift": {},
+        "matched": 0,
+        "substitutions": 0,
+        "locations": [],
+        "two_successive_steps": [],
+        "controls": {
+          "groups": 57,
+          "expected": 0.0,
+          "positive": []
+        }
+      },
+      "free": {
+        "n": 485,
+        "occurrences": 572,
+        "slot": {
+          "1": 149,
+          "4": 154,
+          "3": 92,
+          "2": 90
+        },
+        "arithmetic_inc_shift": {},
+        "matched": 0,
+        "substitutions": 0,
+        "locations": [],
+        "two_successive_steps": [],
+        "controls": {
+          "groups": 325,
+          "expected": 0.0,
+          "positive": []
+        }
+      }
+    },
+    "BB": {
+      "19": {
+        "n": 80,
+        "occurrences": 80,
+        "slot": {
+          "4": 20,
+          "3": 18,
+          "2": 20,
+          "1": 22
+        },
+        "arithmetic_inc_shift": {
+          "0": 1,
+          "-1": 1
+        },
+        "matched": 1,
+        "substitutions": 1,
+        "locations": [
+          [
+            "BB00004",
+            568,
+            9,
+            3,
+            1231,
+            1377,
+            [
+              [
+                0,
+                19,
+                19,
+                3
+              ]
+            ]
+          ]
+        ],
+        "two_successive_steps": [],
+        "controls": {
+          "groups": 52,
+          "expected": 0.5,
+          "positive": [
+            [
+              2,
+              1,
+              1,
+              1
+            ]
+          ]
+        }
+      },
+      "same": {
+        "n": 755,
+        "occurrences": 760,
+        "slot": {
+          "1": 200,
+          "4": 204,
+          "3": 172,
+          "2": 179
+        },
+        "arithmetic_inc_shift": {
+          "0": 1,
+          "-1": 1
+        },
+        "matched": 1,
+        "substitutions": 1,
+        "locations": [
+          [
+            "BB00004",
+            568,
+            9,
+            3,
+            1231,
+            1377,
+            [
+              [
+                0,
+                19,
+                19,
+                3
+              ]
+            ]
+          ]
+        ],
+        "two_successive_steps": [],
+        "controls": {
+          "groups": 236,
+          "expected": 0.5,
+          "positive": [
+            [
+              2,
+              1,
+              1,
+              1
+            ]
+          ]
+        }
+      },
+      "free": {
+        "n": 3126,
+        "occurrences": 3210,
+        "slot": {
+          "2": 677,
+          "1": 885,
+          "4": 886,
+          "3": 678
+        },
+        "arithmetic_inc_shift": {
+          "0": 1,
+          "-1": 2
+        },
+        "matched": 1,
+        "substitutions": 1,
+        "locations": [
+          [
+            "BB00004",
+            568,
+            9,
+            3,
+            1231,
+            1377,
+            [
+              [
+                0,
+                19,
+                19,
+                3
+              ]
+            ]
+          ]
+        ],
+        "two_successive_steps": [],
+        "controls": {
+          "groups": 1002,
+          "expected": 0.8867320525424734,
+          "positive": [
+            [
+              2,
+              1,
+              1,
+              1
+            ]
+          ]
+        }
+      }
+    },
+    "AB": {
+      "19": {
+        "n": 2,
+        "occurrences": 2,
+        "slot": {
+          "1": 1,
+          "4": 1
+        },
+        "arithmetic_inc_shift": {},
+        "matched": 0,
+        "substitutions": 0,
+        "locations": [],
+        "two_successive_steps": [],
+        "controls": {
+          "groups": 2,
+          "expected": 0.0,
+          "positive": []
+        }
+      },
+      "same": {
+        "n": 28,
+        "occurrences": 28,
+        "slot": {
+          "1": 9,
+          "3": 5,
+          "2": 7,
+          "4": 7
+        },
+        "arithmetic_inc_shift": {},
+        "matched": 0,
+        "substitutions": 0,
+        "locations": [],
+        "two_successive_steps": [],
+        "controls": {
+          "groups": 25,
+          "expected": 0.0,
+          "positive": []
+        }
+      },
+      "free": {
+        "n": 362,
+        "occurrences": 364,
+        "slot": {
+          "4": 106,
+          "1": 131,
+          "3": 65,
+          "2": 60
+        },
+        "arithmetic_inc_shift": {},
+        "matched": 0,
+        "substitutions": 0,
+        "locations": [],
+        "two_successive_steps": [],
+        "controls": {
+          "groups": 216,
+          "expected": 0.03333333333333333,
+          "positive": []
+        }
+      }
+    },
+    "IT": {
+      "19": {
+        "n": 4,
+        "occurrences": 4,
+        "slot": {
+          "1": 1,
+          "4": 3
+        },
+        "arithmetic_inc_shift": {},
+        "matched": 0,
+        "substitutions": 0,
+        "locations": [],
+        "two_successive_steps": [],
+        "controls": {
+          "groups": 4,
+          "expected": 0.0,
+          "positive": []
+        }
+      },
+      "same": {
+        "n": 219,
+        "occurrences": 273,
+        "slot": {
+          "4": 62,
+          "1": 67,
+          "3": 44,
+          "2": 46
+        },
+        "arithmetic_inc_shift": {},
+        "matched": 0,
+        "substitutions": 0,
+        "locations": [],
+        "two_successive_steps": [],
+        "controls": {
+          "groups": 160,
+          "expected": 0.0,
+          "positive": []
+        }
+      },
+      "free": {
+        "n": 1977,
+        "occurrences": 3004,
+        "slot": {
+          "2": 378,
+          "1": 610,
+          "4": 593,
+          "3": 396
+        },
+        "arithmetic_inc_shift": {},
+        "matched": 0,
+        "substitutions": 0,
+        "locations": [],
+        "two_successive_steps": [],
+        "controls": {
+          "groups": 824,
+          "expected": 0.6738492182905732,
+          "positive": []
+        }
+      }
+    },
+    "omitted": {
+      "19": {
+        "n": 0,
+        "occurrences": 0,
+        "slot": {},
+        "arithmetic_inc_shift": {},
+        "matched": 0,
+        "substitutions": 0,
+        "locations": [],
+        "two_successive_steps": [],
+        "controls": {
+          "groups": 0,
+          "expected": 0,
+          "positive": []
+        }
+      },
+      "same": {
+        "n": 0,
+        "occurrences": 0,
+        "slot": {},
+        "arithmetic_inc_shift": {},
+        "matched": 0,
+        "substitutions": 0,
+        "locations": [],
+        "two_successive_steps": [],
+        "controls": {
+          "groups": 0,
+          "expected": 0,
+          "positive": []
+        }
+      },
+      "free": {
+        "n": 12,
+        "occurrences": 12,
+        "slot": {
+          "1": 3,
+          "4": 3,
+          "3": 4,
+          "2": 2
+        },
+        "arithmetic_inc_shift": {},
+        "matched": 0,
+        "substitutions": 0,
+        "locations": [],
+        "two_successive_steps": [],
+        "controls": {
+          "groups": 7,
+          "expected": 0.0,
+          "positive": []
+        }
+      }
+    }
+  },
+  "controls": {
+    "all": {
+      "19": {
+        "BH": {
+          "mean": 0.00024000240002400024,
+          "any": 24,
+          "multiple": 0
+        },
+        "BB": {
+          "mean": 0.0027700277002770026,
+          "any": 277,
+          "multiple": 0
+        },
+        "AB": {
+          "mean": 4.000040000400004e-05,
+          "any": 4,
+          "multiple": 0
+        },
+        "IT": {
+          "mean": 3.000030000300003e-05,
+          "any": 3,
+          "multiple": 0
+        },
+        "omitted": {
+          "mean": 0.0,
+          "any": 0,
+          "multiple": 0
+        },
+        "pooled": {
+          "mean": 0.003080030800308003,
+          "any": 308,
+          "multiple": 0
+        }
+      },
+      "same": {
+        "BH": {
+          "mean": 0.0042000420004200045,
+          "any": 407,
+          "multiple": 13
+        },
+        "BB": {
+          "mean": 0.04256042560425604,
+          "any": 3971,
+          "multiple": 244
+        },
+        "AB": {
+          "mean": 0.0016800168001680016,
+          "any": 167,
+          "multiple": 1
+        },
+        "IT": {
+          "mean": 0.012620126201262013,
+          "any": 986,
+          "multiple": 141
+        },
+        "omitted": {
+          "mean": 0.0,
+          "any": 0,
+          "multiple": 0
+        },
+        "pooled": {
+          "mean": 0.06106061060610606,
+          "any": 5419,
+          "multiple": 482
+        }
+      },
+      "free": {
+        "BH": {
+          "mean": 0.04997049970499705,
+          "any": 4713,
+          "multiple": 254
+        },
+        "BB": {
+          "mean": 0.2876528765287653,
+          "any": 21714,
+          "multiple": 5438
+        },
+        "AB": {
+          "mean": 0.03434034340343403,
+          "any": 3335,
+          "multiple": 98
+        },
+        "IT": {
+          "mean": 0.2083420834208342,
+          "any": 12729,
+          "multiple": 5357
+        },
+        "omitted": {
+          "mean": 0.0014400144001440014,
+          "any": 144,
+          "multiple": 0
+        },
+        "pooled": {
+          "mean": 0.5803058030580306,
+          "any": 35540,
+          "multiple": 13647
+        }
+      },
+      "any_related_at_19": {
+        "mean": 0.12573125731257312,
+        "any": 11443,
+        "multiple": 1010
+      }
+    },
+    "within_magnitude": {
+      "19": {
+        "BH": {
+          "mean": 0.00017000170001700018,
+          "any": 17,
+          "multiple": 0
+        },
+        "BB": {
+          "mean": 0.00900009000090001,
+          "any": 896,
+          "multiple": 3
+        },
+        "AB": {
+          "mean": 0.0,
+          "any": 0,
+          "multiple": 0
+        },
+        "IT": {
+          "mean": 0.0007900079000790008,
+          "any": 79,
+          "multiple": 0
+        },
+        "omitted": {
+          "mean": 0.0,
+          "any": 0,
+          "multiple": 0
+        },
+        "pooled": {
+          "mean": 0.00996009960099601,
+          "any": 991,
+          "multiple": 4
+        }
+      },
+      "same": {
+        "BH": {
+          "mean": 0.017240172401724017,
+          "any": 1661,
+          "multiple": 63
+        },
+        "BB": {
+          "mean": 0.1055410554105541,
+          "any": 9651,
+          "multiple": 844
+        },
+        "AB": {
+          "mean": 0.007750077500775008,
+          "any": 772,
+          "multiple": 3
+        },
+        "IT": {
+          "mean": 0.05524055240552406,
+          "any": 4178,
+          "multiple": 737
+        },
+        "omitted": {
+          "mean": 0.0,
+          "any": 0,
+          "multiple": 0
+        },
+        "pooled": {
+          "mean": 0.18577185771857718,
+          "any": 15483,
+          "multiple": 2237
+        }
+      },
+      "free": {
+        "BH": {
+          "mean": 0.15426154261542616,
+          "any": 13888,
+          "multiple": 1284
+        },
+        "BB": {
+          "mean": 0.6269462694626946,
+          "any": 42438,
+          "multiple": 14611
+        },
+        "AB": {
+          "mean": 0.0951609516095161,
+          "any": 9023,
+          "multiple": 475
+        },
+        "IT": {
+          "mean": 0.6206862068620687,
+          "any": 34760,
+          "multiple": 17157
+        },
+        "omitted": {
+          "mean": 0.003050030500305003,
+          "any": 305,
+          "multiple": 0
+        },
+        "pooled": {
+          "mean": 1.4970549705497056,
+          "any": 70015,
+          "multiple": 41103
+        }
+      },
+      "any_related_at_19": {
+        "mean": 0.37583375833758337,
+        "any": 31600,
+        "multiple": 5302
+      }
+    }
+  }
+}
