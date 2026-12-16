@@ -1,0 +1,1083 @@
+{
+  "sheet": {
+    "a": "d11c7cb7c8788f283f03012651e2b0363428e0da00b4dd0b7e061ec9aad08ade",
+    "b": "d950ea963f3866f73bbed1c8b0d49ed459de9f6e2a20045f1f934ca021ff6bca"
+  },
+  "distinct": 50,
+  "total": 50,
+  "rows": [
+    {
+      "group": "2BH",
+      "case": "BH00009",
+      "kind": "full",
+      "uid": "884D20597A",
+      "scored_as": "884D20597A",
+      "sha256": "50ca2a908351e9d1af8c75678bfe724a75a17c6424787bac6f862a9ba515f045",
+      "count": 15,
+      "joins": [
+        2,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "prior_sheet": false
+    },
+    {
+      "group": "2BH",
+      "case": "BH00009",
+      "kind": "reading",
+      "uid": "C675FE7239",
+      "scored_as": "C675FE7239",
+      "sha256": "807c327b956913a225d82c5c161a03bdc0ff0d2ed2044146a622f039475ca40b",
+      "count": 13,
+      "joins": [
+        2,
+        6,
+        8,
+        10,
+        12
+      ],
+      "prior_sheet": false,
+      "eligible": true,
+      "omission": 3,
+      "bridge": 2,
+      "inherited": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "group": "2BH",
+      "case": "BH00009",
+      "kind": "alternative",
+      "uid": "8C85F942A1",
+      "scored_as": "8C85F942A1",
+      "sha256": "60227824e69aca3190736ecb43480b350a837d5a109de20cd5f5467609fe3946",
+      "count": 11,
+      "joins": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "prior_sheet": false,
+      "eligible": true,
+      "omission": 2,
+      "bridge": 1,
+      "inherited": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "group": "1BH",
+      "case": "BH00004",
+      "kind": "full",
+      "uid": "5E7671603A",
+      "scored_as": "5E7671603A",
+      "sha256": "63e344cb144ec1abe6da5e7c44c3234eea32b6522dcf12d40fa16a703ce38bfe",
+      "count": 27,
+      "joins": [
+        4,
+        8,
+        11,
+        15,
+        17,
+        23
+      ],
+      "prior_sheet": false
+    },
+    {
+      "group": "1BH",
+      "case": "BH00004",
+      "kind": "reading",
+      "uid": "AF61572731",
+      "scored_as": "AF61572731",
+      "sha256": "be166d365b8889c7585538e4ad0372a6501fdb9fdb14fa472fb84d54e8a5fe7f",
+      "count": 25,
+      "joins": [
+        4,
+        8,
+        11,
+        15,
+        21
+      ],
+      "prior_sheet": false,
+      "eligible": true,
+      "omission": 5,
+      "bridge": 4,
+      "inherited": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "group": "1BH",
+      "case": "BH00004",
+      "kind": "alternative",
+      "uid": "B5ADA7B93F",
+      "scored_as": "B5ADA7B93F",
+      "sha256": "4bd923ce12ad8b973410bd1d658f6940bb0dff02a2c9948a855e258e014ce11a",
+      "count": 21,
+      "joins": [
+        4,
+        8,
+        11,
+        15,
+        17
+      ],
+      "prior_sheet": false,
+      "eligible": true,
+      "omission": 6,
+      "bridge": 5,
+      "inherited": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "group": "1BH",
+      "case": "BH00004",
+      "kind": "next",
+      "uid": "FFE41F34F3",
+      "scored_as": "FFE41F34F3",
+      "sha256": "25176f956050e34d8a83e79161dc687c9df84ef05733fbeab0b69c3c8e149ea3",
+      "count": 18,
+      "joins": [
+        4,
+        7,
+        8,
+        11,
+        14
+      ],
+      "prior_sheet": false
+    },
+    {
+      "group": "1BH",
+      "case": "BH00006",
+      "kind": "full",
+      "uid": "2D9FC9E0B3",
+      "scored_as": "2D9FC9E0B3",
+      "sha256": "5e5e4a22bbaaa5f5f92e8e39c636dadfa1ccea8d6fd4a6557014b9d01d4692df",
+      "count": 23,
+      "joins": [
+        1,
+        4,
+        10,
+        11,
+        13,
+        18
+      ],
+      "prior_sheet": false
+    },
+    {
+      "group": "1BH",
+      "case": "BH00006",
+      "kind": "reading",
+      "uid": "938F6EEEB2",
+      "scored_as": "938F6EEEB2",
+      "sha256": "9138405cf19a2b6a7b927eb13e1c545e836ecf5c55c7e3edacdd86c3200caa77",
+      "count": 17,
+      "joins": [
+        1,
+        4,
+        5,
+        7,
+        12
+      ],
+      "prior_sheet": false,
+      "eligible": true,
+      "omission": 3,
+      "bridge": 2,
+      "inherited": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "group": "1BH",
+      "case": "BH00006",
+      "kind": "alternative",
+      "uid": "78E15B459C",
+      "scored_as": "78E15B459C",
+      "sha256": "6cd71280ad889bba73ddb307101d772f0b96ff59f38efda0dd7e1c1f2cb9d788",
+      "count": 18,
+      "joins": [
+        1,
+        4,
+        10,
+        11,
+        13
+      ],
+      "prior_sheet": false,
+      "eligible": true,
+      "omission": 6,
+      "bridge": 5,
+      "inherited": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "group": "1BH",
+      "case": "BH00006",
+      "kind": "next",
+      "uid": "226F94E894",
+      "scored_as": "226F94E894",
+      "sha256": "13d22f871e834f07632e3eee86341f111bc7f287654dcdd9390e2393d173e17d",
+      "count": 7,
+      "joins": [
+        1
+      ],
+      "prior_sheet": false
+    },
+    {
+      "group": "2BB",
+      "case": "BB00003",
+      "kind": "full",
+      "uid": "E715E6FAB9",
+      "scored_as": "E715E6FAB9",
+      "sha256": "658052242df0caca9810762abf3c3ef1d02ffa626914e72be33867911acb2603",
+      "count": 26,
+      "joins": [
+        5,
+        8,
+        13,
+        15,
+        18,
+        24
+      ],
+      "prior_sheet": false
+    },
+    {
+      "group": "2BB",
+      "case": "BB00003",
+      "kind": "reading",
+      "uid": "C5F184BBC3",
+      "scored_as": "C5F184BBC3",
+      "sha256": "09229b3b32f1d0460ca49c657c43e4eaa34820acef887dcf15b00063c879ce31",
+      "count": 23,
+      "joins": [
+        5,
+        10,
+        12,
+        15,
+        21
+      ],
+      "prior_sheet": false,
+      "eligible": true,
+      "omission": 2,
+      "bridge": 1,
+      "inherited": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "group": "2BB",
+      "case": "BB00003",
+      "kind": "alternative",
+      "uid": "17B8E79038",
+      "scored_as": "17B8E79038",
+      "sha256": "aac1b92f6bdd80ebadcb961b5b5bc3661dfc0896b7f0acf8d00d3c210f653d74",
+      "count": 21,
+      "joins": [
+        5,
+        8,
+        10,
+        13,
+        19
+      ],
+      "prior_sheet": false,
+      "eligible": true,
+      "omission": 3,
+      "bridge": 2,
+      "inherited": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "group": "2BB",
+      "case": "BB00003",
+      "kind": "next",
+      "uid": "862A05A958",
+      "scored_as": "862A05A958",
+      "sha256": "659ffed6ad2a5f1e2f184c7f67108d064a2b1f934490040ae6f165fd7643bed8",
+      "count": 16,
+      "joins": [
+        2,
+        3,
+        5,
+        6,
+        11
+      ],
+      "prior_sheet": false
+    },
+    {
+      "group": "2BB",
+      "case": "BB00002",
+      "kind": "full",
+      "uid": "499A3A50B0",
+      "scored_as": "499A3A50B0",
+      "sha256": "0b59c44583407ec100ee7271efa05c38dcb599f0ac52c66b9606cbf7be6f8add",
+      "count": 21,
+      "joins": [
+        2,
+        3,
+        6,
+        12,
+        16,
+        19
+      ],
+      "prior_sheet": false
+    },
+    {
+      "group": "2BB",
+      "case": "BB00002",
+      "kind": "reading",
+      "uid": "FF25931FA9",
+      "scored_as": "FF25931FA9",
+      "sha256": "d6f2a81fdc7b10c3b277ccfedf5ca7379173df7bbc1f727e85261186bf91e475",
+      "count": 18,
+      "joins": [
+        2,
+        3,
+        9,
+        13,
+        16
+      ],
+      "prior_sheet": false,
+      "eligible": true,
+      "omission": 3,
+      "bridge": 2,
+      "inherited": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "group": "2BB",
+      "case": "BB00002",
+      "kind": "alternative",
+      "uid": "B143F18E44",
+      "scored_as": "B143F18E44",
+      "sha256": "fea6e548a8c770286ed4d8b32b6d18cdfbd90808e8b1634f2d681a5a3ecd3c26",
+      "count": 15,
+      "joins": [
+        2,
+        3,
+        6,
+        10,
+        13
+      ],
+      "prior_sheet": false,
+      "eligible": true,
+      "omission": 4,
+      "bridge": 3,
+      "inherited": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "group": "2BB",
+      "case": "BB00002",
+      "kind": "next",
+      "uid": "2B1DBD74A7",
+      "scored_as": "2B1DBD74A7",
+      "sha256": "36d5116156da78a35c7cceddb0bd2fcc353dba01e4a9926e37d4411af626b69f",
+      "count": 16,
+      "joins": [
+        2,
+        7,
+        9,
+        12,
+        14
+      ],
+      "prior_sheet": false
+    },
+    {
+      "group": "1BB",
+      "case": "BB00005",
+      "kind": "full",
+      "uid": "76B31AEF49",
+      "scored_as": "76B31AEF49",
+      "sha256": "4acb9bba0a13d69278fd925cb4c5a3334229b2d01e7b809ce2d98e37932d16f5",
+      "count": 19,
+      "joins": [
+        1,
+        5,
+        6,
+        10,
+        16,
+        17
+      ],
+      "prior_sheet": false
+    },
+    {
+      "group": "1BB",
+      "case": "BB00005",
+      "kind": "reading",
+      "uid": "7A6ED0D6DE",
+      "scored_as": "7A6ED0D6DE",
+      "sha256": "39cf613f512f682260cc11ba2b8a0a420d57ef1a2b023810cf578a35cd1b8aa3",
+      "count": 13,
+      "joins": [
+        1,
+        5,
+        6,
+        10,
+        11
+      ],
+      "prior_sheet": false,
+      "eligible": true,
+      "omission": 5,
+      "bridge": 4,
+      "inherited": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "group": "1BB",
+      "case": "BB00005",
+      "kind": "alternative",
+      "uid": "5440FACD15",
+      "scored_as": "5440FACD15",
+      "sha256": "958225b9388059b3e12fc240f6727d40ce57002a54441954f5b0e755e4dac164",
+      "count": 18,
+      "joins": [
+        1,
+        5,
+        6,
+        10,
+        16
+      ],
+      "prior_sheet": false,
+      "eligible": true,
+      "omission": 6,
+      "bridge": 5,
+      "inherited": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "group": "1BB",
+      "case": "BB00007",
+      "kind": "full",
+      "uid": "E03A03BA18",
+      "scored_as": "E03A03BA18",
+      "sha256": "4c500d5be6ef60f73b6e693438695832d1dc4e3e168f823e4b7968f7722d67bc",
+      "count": 18,
+      "joins": [
+        2,
+        3,
+        9,
+        13,
+        14,
+        17
+      ],
+      "prior_sheet": false
+    },
+    {
+      "group": "1BB",
+      "case": "BB00007",
+      "kind": "reading",
+      "uid": "E8B8B5ADC1",
+      "scored_as": "E8B8B5ADC1",
+      "sha256": "d3d999f37472db960ac21efe8d73e1872634e9b0cbe4ac9d1d04bd37593e81e2",
+      "count": 12,
+      "joins": [
+        2,
+        3,
+        7,
+        8,
+        11
+      ],
+      "prior_sheet": false,
+      "eligible": true,
+      "omission": 3,
+      "bridge": 2,
+      "inherited": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "group": "1BB",
+      "case": "BB00007",
+      "kind": "alternative",
+      "uid": "3F6F6C4398",
+      "scored_as": "3F6F6C4398",
+      "sha256": "4b5e28fe8627a21df67ceddd96be753530a163d1c399f3b3459ebb03e5739aa8",
+      "count": 14,
+      "joins": [
+        2,
+        3,
+        9,
+        10,
+        13
+      ],
+      "prior_sheet": false,
+      "eligible": true,
+      "omission": 4,
+      "bridge": 3,
+      "inherited": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "group": "1BB",
+      "case": "BB00007",
+      "kind": "next",
+      "uid": "AB5BAE5E58",
+      "scored_as": "AB5BAE5E58",
+      "sha256": "8aabdfbb2e79af54b5378d781bdd20bb85cc47357a7944e4506104c3c95e28cb",
+      "count": 2,
+      "joins": [
+        1
+      ],
+      "prior_sheet": false
+    },
+    {
+      "group": "ar-composed",
+      "case": "distance-A01",
+      "kind": "positive",
+      "uid": "6FE316206F",
+      "scored_as": "6FE316206F",
+      "sha256": "f4ef7b7fa3c6075eefe0b54153df51e8a11136cead9fdfb7fa6362c301166064",
+      "count": 18,
+      "joins": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "prior_sheet": true,
+      "synthetic": false,
+      "omission": 4,
+      "bridge": 3
+    },
+    {
+      "group": "ar-composed",
+      "case": "distance-A01",
+      "kind": "permuted",
+      "uid": "4824223E2C",
+      "scored_as": "4824223E2C",
+      "sha256": "d8ca76ec7ba53e15af8428c5d85ab380a1b61beee4c0e8f530fb984d2faff596",
+      "count": 18,
+      "joins": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "prior_sheet": false,
+      "synthetic": false,
+      "eligible": true,
+      "omission": 3,
+      "bridge": 2
+    },
+    {
+      "group": "ar-composed",
+      "case": "distance-A02",
+      "kind": "positive",
+      "uid": "78599303AC",
+      "scored_as": "78599303AC",
+      "sha256": "8072e9ac2a654bf0f60444a98174d307dd1d14931edeb2558efe4e456c14a8b7",
+      "count": 18,
+      "joins": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "prior_sheet": true,
+      "synthetic": false,
+      "omission": 4,
+      "bridge": 3
+    },
+    {
+      "group": "ar-composed",
+      "case": "distance-A02",
+      "kind": "permuted",
+      "uid": "BEF49058BB",
+      "scored_as": "BEF49058BB",
+      "sha256": "8822dab66f99ae38bc6af6c02b99a8519576ad5c5c9092585012e99436f4bd2f",
+      "count": 18,
+      "joins": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "prior_sheet": false,
+      "synthetic": false,
+      "eligible": true,
+      "omission": 3,
+      "bridge": 2
+    },
+    {
+      "group": "ar-composed",
+      "case": "distance-A03",
+      "kind": "positive",
+      "uid": "A245E27FF5",
+      "scored_as": "A245E27FF5",
+      "sha256": "3b5d3bcce02ee23c76fada80e31fdb31c6fdeaec2d4de373ce385d11d3d641bd",
+      "count": 18,
+      "joins": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "prior_sheet": true,
+      "synthetic": false,
+      "omission": 4,
+      "bridge": 3
+    },
+    {
+      "group": "ar-composed",
+      "case": "distance-A03",
+      "kind": "permuted",
+      "uid": "AA3249E923",
+      "scored_as": "AA3249E923",
+      "sha256": "64d47b2b6a8c6dc11955a7ee6f57bfa6120dfb205e4c6e20c8062faf18a13eb7",
+      "count": 18,
+      "joins": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "prior_sheet": false,
+      "synthetic": false,
+      "eligible": true,
+      "omission": 3,
+      "bridge": 2
+    },
+    {
+      "group": "ar-source",
+      "case": "distance-BH00636",
+      "kind": "positive",
+      "uid": "8B18D7879C",
+      "scored_as": "8B18D7879C",
+      "sha256": "f0f387948ab930bbd5a43cce34ff30faceb9539cca3dd04108fefd11e23a501c",
+      "count": 18,
+      "joins": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "prior_sheet": true,
+      "synthetic": false,
+      "omission": 4,
+      "bridge": 3
+    },
+    {
+      "group": "ar-source",
+      "case": "distance-BH00636",
+      "kind": "permuted",
+      "uid": "FC8FBBE8C4",
+      "scored_as": "FC8FBBE8C4",
+      "sha256": "3264fcd79cdfcba131d72811828781229f7c404e1c69b0d7721dbe387d899114",
+      "count": 18,
+      "joins": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "prior_sheet": false,
+      "synthetic": false,
+      "eligible": true,
+      "omission": 2,
+      "bridge": 1
+    },
+    {
+      "group": "ar-source",
+      "case": "distance-BH00947",
+      "kind": "positive",
+      "uid": "232BFC8EC6",
+      "scored_as": "232BFC8EC6",
+      "sha256": "0c23a64a7db7284445c1128d8ca1ad70f78498034f4f79b5c0f9e0a5bfa3c58e",
+      "count": 18,
+      "joins": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "prior_sheet": true,
+      "synthetic": false,
+      "omission": 4,
+      "bridge": 3
+    },
+    {
+      "group": "ar-source",
+      "case": "distance-BH00947",
+      "kind": "permuted",
+      "uid": "37743B76EE",
+      "scored_as": "37743B76EE",
+      "sha256": "c3cbf9aed8884dca71e456fee19fda1f41da0ac6b93ab4631e619deb13660cb3",
+      "count": 18,
+      "joins": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "prior_sheet": false,
+      "synthetic": false,
+      "eligible": true,
+      "omission": 6,
+      "bridge": 5
+    },
+    {
+      "group": "ar-source",
+      "case": "distance-BH00899",
+      "kind": "positive",
+      "uid": "B2268519DC",
+      "scored_as": "B2268519DC",
+      "sha256": "a9856d5ac344e4652ffbb1a0a1532ef3b9bd97ff813a2879d15aa07fbf665771",
+      "count": 18,
+      "joins": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "prior_sheet": true,
+      "synthetic": false,
+      "omission": 4,
+      "bridge": 3
+    },
+    {
+      "group": "ar-source",
+      "case": "distance-BH00899",
+      "kind": "permuted",
+      "uid": "60AF9CD87C",
+      "scored_as": "60AF9CD87C",
+      "sha256": "0baa869ac442d7716e7ee066d9f56f011314779aba915a7544ead985d18af057",
+      "count": 18,
+      "joins": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "prior_sheet": false,
+      "synthetic": false,
+      "eligible": true,
+      "omission": 5,
+      "bridge": 4
+    },
+    {
+      "group": "fa-composed",
+      "case": "distance-P01",
+      "kind": "positive",
+      "uid": "540753B194",
+      "scored_as": "540753B194",
+      "sha256": "9397b431a8e34c8dd96538df59c32791b608a7aeaaec3347e6c008c311b1e75b",
+      "count": 18,
+      "joins": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "prior_sheet": true,
+      "synthetic": true,
+      "omission": 4,
+      "bridge": 3
+    },
+    {
+      "group": "fa-composed",
+      "case": "distance-P01",
+      "kind": "permuted",
+      "uid": "17D59D0FE2",
+      "scored_as": "17D59D0FE2",
+      "sha256": "6b26c5d06e0eb15d7f4d5a0602bedf6c5b164be414d9d4ffa54f56539c0f5f13",
+      "count": 18,
+      "joins": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "prior_sheet": false,
+      "synthetic": true,
+      "eligible": true,
+      "omission": 5,
+      "bridge": 4
+    },
+    {
+      "group": "fa-composed",
+      "case": "distance-P02",
+      "kind": "positive",
+      "uid": "3971FC00CE",
+      "scored_as": "3971FC00CE",
+      "sha256": "a8970ccdbadf0a88f8e4706025bd2b7e9f1bdb97a6372182e8d2f37f11d8a459",
+      "count": 18,
+      "joins": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "prior_sheet": true,
+      "synthetic": false,
+      "omission": 4,
+      "bridge": 3
+    },
+    {
+      "group": "fa-composed",
+      "case": "distance-P02",
+      "kind": "permuted",
+      "uid": "B06055A780",
+      "scored_as": "B06055A780",
+      "sha256": "c78f676495aff2458e7858b6cbd5adef47f054cffb18f425b3e7f75105494836",
+      "count": 18,
+      "joins": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "prior_sheet": false,
+      "synthetic": false,
+      "eligible": true,
+      "omission": 5,
+      "bridge": 4
+    },
+    {
+      "group": "fa-composed",
+      "case": "distance-P03",
+      "kind": "positive",
+      "uid": "3C6F971534",
+      "scored_as": "3C6F971534",
+      "sha256": "f172f974d62a46df48d90fe895ec823516cf20a11bc67623b27ea71ae79d5c5a",
+      "count": 18,
+      "joins": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "prior_sheet": true,
+      "synthetic": true,
+      "omission": 4,
+      "bridge": 3
+    },
+    {
+      "group": "fa-composed",
+      "case": "distance-P03",
+      "kind": "permuted",
+      "uid": "14801C2D85",
+      "scored_as": "14801C2D85",
+      "sha256": "163c41f6032d568c0de42768a02c5552098a95c55dbe582df6c0482d7e830a6c",
+      "count": 18,
+      "joins": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "prior_sheet": false,
+      "synthetic": true,
+      "eligible": true,
+      "omission": 5,
+      "bridge": 4
+    },
+    {
+      "group": "fa-source",
+      "case": "distance-BH00698",
+      "kind": "positive",
+      "uid": "3B0495DE6C",
+      "scored_as": "3B0495DE6C",
+      "sha256": "8dc12d6661a00e6de96c7cc3b0f10c5a0c8a226db80fc08818d9d2c0e11f79ce",
+      "count": 18,
+      "joins": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "prior_sheet": true,
+      "synthetic": false,
+      "omission": 4,
+      "bridge": 3
+    },
+    {
+      "group": "fa-source",
+      "case": "distance-BH00698",
+      "kind": "permuted",
+      "uid": "030117C0F6",
+      "scored_as": "030117C0F6",
+      "sha256": "ebda47bf9d427a5a17d757766515da3b4cd43c82adc3d575aa215921880ca143",
+      "count": 18,
+      "joins": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "prior_sheet": false,
+      "synthetic": false,
+      "eligible": true,
+      "omission": 5,
+      "bridge": 4
+    },
+    {
+      "group": "fa-source",
+      "case": "distance-BH00638",
+      "kind": "positive",
+      "uid": "342F904179",
+      "scored_as": "342F904179",
+      "sha256": "1db5a2e6ba8d4c739c431de824c35849da5066079729fdfafee5dbdcc4fcdb45",
+      "count": 18,
+      "joins": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "prior_sheet": true,
+      "synthetic": false,
+      "omission": 4,
+      "bridge": 3
+    },
+    {
+      "group": "fa-source",
+      "case": "distance-BH00638",
+      "kind": "permuted",
+      "uid": "112296E216",
+      "scored_as": "112296E216",
+      "sha256": "e82b486e11b2fefc925c371f3794616c9331a4213226cf150ce82569672213db",
+      "count": 18,
+      "joins": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "prior_sheet": false,
+      "synthetic": false,
+      "eligible": true,
+      "omission": 2,
+      "bridge": 1
+    },
+    {
+      "group": "fa-source",
+      "case": "distance-BH11663",
+      "kind": "positive",
+      "uid": "C8010F0C5B",
+      "scored_as": "C8010F0C5B",
+      "sha256": "8b42f355fa705b2f68264e6021694b2b0c3cf1750335a5f212bbcfa7bd148f14",
+      "count": 18,
+      "joins": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "prior_sheet": true,
+      "synthetic": false,
+      "omission": 4,
+      "bridge": 3
+    },
+    {
+      "group": "fa-source",
+      "case": "distance-BH11663",
+      "kind": "permuted",
+      "uid": "B191593143",
+      "scored_as": "B191593143",
+      "sha256": "c8a120d92f26005b13564aa8d52667fb3bea961f3f1feb0484927ab0f57e6be7",
+      "count": 18,
+      "joins": [
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "prior_sheet": false,
+      "synthetic": false,
+      "eligible": true,
+      "omission": 6,
+      "bridge": 5
+    }
+  ]
+}
