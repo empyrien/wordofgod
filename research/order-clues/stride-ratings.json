@@ -1,0 +1,6274 @@
+{
+  "model": "gpt-6.2-sol",
+  "sessions": 6,
+  "note": "Two AI sessions per page. The same masked order was used within a page. Ratings and glosses are raw study observations, including errors, with no human review implied. Open ends allowed. A screen of two ratings of 2 or higher requires a further check of whether the same thought is understood. A shared work or overlapping positions are dependent.",
+  "summary": {
+    "authored": {
+      "items": 12,
+      "both_ge2": 12,
+      "either_ge2": 12,
+      "same_score": 12,
+      "counts": {
+        "33": 12
+      }
+    },
+    "drift": {
+      "items": 3,
+      "both_ge2": 0,
+      "either_ge2": 0,
+      "same_score": 3,
+      "counts": {
+        "11": 3
+      }
+    },
+    "eight": {
+      "items": 3,
+      "both_ge2": 0,
+      "either_ge2": 0,
+      "same_score": 3,
+      "counts": {
+        "11": 3
+      }
+    },
+    "function_fixed": {
+      "items": 18,
+      "both_ge2": 0,
+      "either_ge2": 0,
+      "same_score": 17,
+      "counts": {
+        "10": 1,
+        "11": 17
+      }
+    },
+    "neighbor": {
+      "items": 18,
+      "both_ge2": 0,
+      "either_ge2": 0,
+      "same_score": 18,
+      "counts": {
+        "11": 18
+      }
+    },
+    "next": {
+      "items": 16,
+      "both_ge2": 0,
+      "either_ge2": 0,
+      "same_score": 16,
+      "counts": {
+        "11": 16
+      }
+    },
+    "other_raw": {
+      "items": 6,
+      "both_ge2": 0,
+      "either_ge2": 0,
+      "same_score": 6,
+      "counts": {
+        "11": 6
+      }
+    },
+    "paired": {
+      "items": 3,
+      "both_ge2": 0,
+      "either_ge2": 0,
+      "same_score": 3,
+      "counts": {
+        "11": 3
+      }
+    },
+    "permuted": {
+      "items": 18,
+      "both_ge2": 0,
+      "either_ge2": 1,
+      "same_score": 16,
+      "counts": {
+        "10": 1,
+        "11": 16,
+        "12": 1
+      }
+    },
+    "primary": {
+      "items": 12,
+      "both_ge2": 0,
+      "either_ge2": 0,
+      "same_score": 11,
+      "counts": {
+        "10": 1,
+        "11": 11
+      }
+    },
+    "six": {
+      "items": 3,
+      "both_ge2": 0,
+      "either_ge2": 0,
+      "same_score": 3,
+      "counts": {
+        "11": 3
+      }
+    },
+    "uninterrupted": {
+      "items": 12,
+      "both_ge2": 10,
+      "either_ge2": 11,
+      "same_score": 8,
+      "counts": {
+        "11": 1,
+        "12": 1,
+        "23": 2,
+        "32": 1,
+        "33": 7
+      }
+    }
+  },
+  "distinct": 124,
+  "rows": [
+    {
+      "uid": "19281F7",
+      "page": 1,
+      "kind": "primary",
+      "screen": "primary",
+      "key": 0,
+      "pin": "BH00004",
+      "positions": [
+        15589,
+        15596,
+        15603,
+        15610,
+        15617,
+        15624,
+        15631,
+        15638,
+        15645,
+        15652,
+        15659,
+        15666,
+        15673,
+        15680,
+        15687
+      ],
+      "sum_micro": 12106529,
+      "known": 12,
+      "consecutive": 8,
+      "cues": 6,
+      "distinct": 14,
+      "eligible": true,
+      "digest": "32f6d30d2d33a210537a2b964f742bca3d6553c11921958b29a3b7fdb84b928f",
+      "details": null,
+      "family": "BB00060",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "And by your love; and that you do; the Greatest and the letter nūn; from him; by it; while you are; to what you are in; shedding; and you did in your deeds. Local verbs have unclear subjects or complements when linked across the whole.",
+          "unresolved": "وتفعلوا الاعظم والنون عنه به؛ وانتم الي ما انتم في سفك",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "By your love; and that you do; the greatest and the nūn; from him; with it; you are toward what you are in; shedding; you did in your deeds.",
+          "unresolved": "الاعظم والنون; عنه به; الي ما انتم في سفك",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "0E41BB4",
+      "page": 2,
+      "kind": "function_fixed",
+      "screen": "primary",
+      "key": 0,
+      "pin": "BH00004",
+      "positions": [
+        15589,
+        15673,
+        15603,
+        15610,
+        15666,
+        15624,
+        15596,
+        15638,
+        15645,
+        15652,
+        15659,
+        15687,
+        15631,
+        15680,
+        15617
+      ],
+      "sum_micro": 10330315,
+      "known": 12,
+      "consecutive": 5,
+      "cues": 6,
+      "distinct": 14,
+      "eligible": true,
+      "digest": "eff5db22ee9d1ed1568cabdb5aede4495d5171d689d0fb1a87087d0004482ad5",
+      "details": {
+        "changed": 6
+      },
+      "family": "BB00060",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "“By your love” and “you did” are local; what you are in your deeds has an internal construction.",
+          "unresolved": "the most great and Nun; spilled by it; and you do to; in from it",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'And by your love', 'you did', and 'you are in your deeds' are local units.",
+          "unresolved": "الاعظم والنون سفك به وتفعلوا الي and في عنه",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "0F2E8CD",
+      "page": 3,
+      "kind": "permuted",
+      "screen": "primary",
+      "key": 0,
+      "pin": "BH00004",
+      "positions": [
+        15610,
+        15603,
+        15589,
+        15666,
+        15687,
+        15617,
+        15652,
+        15673,
+        15596,
+        15631,
+        15638,
+        15624,
+        15645,
+        15659,
+        15680
+      ],
+      "sum_micro": -17956189,
+      "known": 12,
+      "consecutive": 5,
+      "cues": 6,
+      "distinct": 14,
+      "eligible": true,
+      "digest": "9b271fd8152f19d84dd51850819476f5b4b53348cdeaf53fd4389a256d1cc272",
+      "details": {
+        "changed": 14
+      },
+      "family": "BB00060",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "And the greatest Nun, by your love, shedding, your deeds, from him, you did, do; subject and complements fail to connect.",
+          "unresolved": "سفك افعالكم عنه انتم وفعلتم وتفعلوا وانتم الي به ما في في",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "And the greatest Nūn; through your love; shedding; your deeds; away from him; you did and you do.",
+          "unresolved": "Object of سفك and stranded pronouns and prepositions.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "2B2E61C",
+      "page": 2,
+      "kind": "next",
+      "screen": "primary",
+      "key": 0,
+      "pin": "BH00004",
+      "positions": [
+        15694,
+        15701,
+        15708,
+        15715,
+        15722,
+        15729,
+        15736,
+        15743,
+        15750,
+        15757,
+        15764,
+        15771,
+        15778,
+        15785,
+        15792
+      ],
+      "sum_micro": -27103714,
+      "known": 15,
+      "consecutive": 5,
+      "cues": 5,
+      "distinct": 14,
+      "eligible": true,
+      "digest": "4d85b5c512d514eb82f9613c302bc814d443cd800838cb24750811a5665b0746",
+      "details": null,
+      "family": "BB00060",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "“Self-subsistent souls” and “sacred point” are possible local nouns with no clear assertion.",
+          "unresolved": "lam wa-innahu kun; ke la; his mention souls now ra; Mirza",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'Be' and 'eternal souls' can be read individually; 'his mention' and 'my point' give no continuous syntax.",
+          "unresolved": "لم وانه, که لا ذکرش نفوس حال را and میرزا مقدسه",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "CCD49EC",
+      "page": 3,
+      "kind": "neighbor",
+      "screen": "primary",
+      "key": 0,
+      "pin": "BH00004",
+      "positions": [
+        15590,
+        15597,
+        15604,
+        15611,
+        15618,
+        15625,
+        15632,
+        15639,
+        15646,
+        15653,
+        15660,
+        15667,
+        15674,
+        15681,
+        15688
+      ],
+      "sum_micro": -33607851,
+      "known": 15,
+      "consecutive": 7,
+      "cues": 7,
+      "distinct": 12,
+      "eligible": true,
+      "digest": "2da6462490d2996a0c0640d8037c9d9b325e606f6fcf6795c551c189dc078714",
+      "details": null,
+      "family": "BB00060",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "This is what, then, O, in in, appeared, no, maidservants, blood, all, and thereby; only isolated joins.",
+          "unresolved": "ثم ويا في في ما ان ظهرت لا اماء الدماء ما كل",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "This is what; then and O; in in; when she appeared; handmaidens; blood; what every; and thus.",
+          "unresolved": "Repeated في and missing vocative and clause links.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "E5293FF",
+      "page": 1,
+      "kind": "primary",
+      "screen": "primary",
+      "key": 1,
+      "pin": "BH01887",
+      "positions": [
+        213,
+        220,
+        227,
+        234,
+        241,
+        248,
+        255,
+        262,
+        269,
+        276,
+        283,
+        290,
+        297,
+        304,
+        311
+      ],
+      "sum_micro": 9470529,
+      "known": 15,
+      "consecutive": 11,
+      "cues": 3,
+      "distinct": 14,
+      "eligible": true,
+      "digest": "47e64c531c4b8b90b5257615726c80a4725c9684e00750ca66bfb6d423aeb4ae",
+      "details": null,
+      "family": "BH01887",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Without how; yourself; no; by a word; to this; then how; and indeed; with whom; aspects of yourself; that other than you. Operators and pronouns lack recoverable dependencies.",
+          "unresolved": "بلا كيف نفسك؛ لا بكلمة؛ وان عند من؛ بان غيرك",
+          "recognized": "-"
+        },
+        {
+          "rating": 0,
+          "gloss": "Without how; yourself; by a word; to this; how then; at whom; affairs of yourself; that another.",
+          "unresolved": "Most attachments unresolved",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "6EAFA9C",
+      "page": 2,
+      "kind": "function_fixed",
+      "screen": "primary",
+      "key": 1,
+      "pin": "BH01887",
+      "positions": [
+        311,
+        227,
+        241,
+        234,
+        290,
+        248,
+        304,
+        276,
+        269,
+        213,
+        283,
+        255,
+        297,
+        262,
+        220
+      ],
+      "sum_micro": -22085117,
+      "known": 15,
+      "consecutive": 7,
+      "cues": 3,
+      "distinct": 14,
+      "eligible": true,
+      "digest": "9c2cae39fc8680098530763aa7523e0f031c79b4a6e15ae661d191adf6ed5fe9",
+      "details": {
+        "changed": 10
+      },
+      "family": "BH01887",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "“Other than You,” “Yourself,” “by a word,” and “so how” occur without a connected proposition.",
+          "unresolved": "la shu'unat ila ban ind; wa-in bila min; doubled kayf",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'Other than you', 'yourself', 'by a word', and 'so how' do not produce continuous syntax.",
+          "unresolved": "لا شئونات الي بان عند وان بلا من هذا نفسك",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "C1471B0",
+      "page": 3,
+      "kind": "permuted",
+      "screen": "primary",
+      "key": 1,
+      "pin": "BH01887",
+      "positions": [
+        311,
+        227,
+        248,
+        241,
+        290,
+        304,
+        234,
+        276,
+        283,
+        213,
+        269,
+        255,
+        297,
+        262,
+        220
+      ],
+      "sum_micro": -9628654,
+      "known": 15,
+      "consecutive": 6,
+      "cues": 3,
+      "distinct": 14,
+      "eligible": true,
+      "digest": "4c3412d0c9230961c541897eef01a48a5943b23e27eced7cde05736befcd2785",
+      "details": {
+        "changed": 14
+      },
+      "family": "BH01887",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Other than you, yourself, to me, by a word, affairs, and repeated how give isolated pieces.",
+          "unresolved": "بان لا عند من بلا وان هذا نفسك",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Other than you, yourself, to me, with a word of affairs; whoever has no, and how how offer no continuous predication.",
+          "unresolved": "Most words after with a word lack attachments.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "7AE5FBF",
+      "page": 2,
+      "kind": "next",
+      "screen": "primary",
+      "key": 1,
+      "pin": "BH01887",
+      "positions": [
+        318,
+        325,
+        332,
+        339,
+        346,
+        353,
+        360,
+        367,
+        374,
+        381,
+        388,
+        395,
+        402,
+        409,
+        416
+      ],
+      "sum_micro": -20124503,
+      "known": 15,
+      "consecutive": 1,
+      "cues": 4,
+      "distinct": 15,
+      "eligible": true,
+      "digest": "3d6afef54a7a608baa48c8adf1f4d2751b74b29e98f4ee5e86ace5e8597730d7",
+      "details": null,
+      "family": "BH01887",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "“Be silent,” “melt,” and “rest” could be separate verbs, as could “make manifest and decree.”",
+          "unresolved": "toward the thirsty from my God; glory from harm what; hide that",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'Be silent', 'you melt', and '[he] rests toward the thirsty one' are possible local readings.",
+          "unresolved": "من الهي البهاء عن ضر ما and وتستر ان فاظهر وقدر",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "C0DF6ED",
+      "page": 3,
+      "kind": "neighbor",
+      "screen": "primary",
+      "key": 1,
+      "pin": "BH01887",
+      "positions": [
+        214,
+        221,
+        228,
+        235,
+        242,
+        249,
+        256,
+        263,
+        270,
+        277,
+        284,
+        291,
+        298,
+        305,
+        312
+      ],
+      "sum_micro": -12400723,
+      "known": 15,
+      "consecutive": 4,
+      "cues": 1,
+      "distinct": 14,
+      "eligible": false,
+      "digest": "04a02fed3cb26c93752802da0180fd53172125de6c0873c08d71c11adef7f255",
+      "details": null,
+      "family": "BH01887",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Existence, stands firm, from, ascends, your command, your essence, station, waves, this is your creation, by your might; local joins.",
+          "unresolved": "وجود يثبت عن يرتقي امرك ذاتك المقام مقام ذكر تموجات ذكر لا",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Existence is established; ascends; Your command; Your essence; the station; station of mention; surges; this is Your creation; by Your might.",
+          "unresolved": "Missing object of عن and joins around تموجات and ذكر لا.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "9352DAB",
+      "page": 1,
+      "kind": "primary",
+      "screen": "primary",
+      "key": 2,
+      "pin": "BH00386",
+      "positions": [
+        1011,
+        1018,
+        1025,
+        1032,
+        1039,
+        1046,
+        1053,
+        1060,
+        1067,
+        1074,
+        1081,
+        1088,
+        1095,
+        1102,
+        1109
+      ],
+      "sum_micro": 9212810,
+      "known": 14,
+      "consecutive": 9,
+      "cues": 4,
+      "distinct": 12,
+      "eligible": true,
+      "digest": "98bee2241899179d142a25b9d720675c77aa5070713018acd54b6ec6a58386a8",
+      "details": null,
+      "family": "BH00386",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "The human in the human to the human; how not; light; my care; so race ahead; and it is; humiliation befell you in existence. The final subject and verb form a local clause but the preceding material is unattached.",
+          "unresolved": "كيف لا النور عنايتي؛ وهو before اصابتك",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Man in man to man; how not; light; my providence; race ahead; abasement befell you in existence.",
+          "unresolved": "كيف لا النور عنايتي; وهو اصابتك",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "5739F9E",
+      "page": 2,
+      "kind": "function_fixed",
+      "screen": "primary",
+      "key": 2,
+      "pin": "BH00386",
+      "positions": [
+        1011,
+        1018,
+        1025,
+        1032,
+        1060,
+        1046,
+        1053,
+        1109,
+        1095,
+        1067,
+        1081,
+        1074,
+        1088,
+        1102,
+        1039
+      ],
+      "sum_micro": 3945948,
+      "known": 14,
+      "consecutive": 7,
+      "cues": 4,
+      "distinct": 12,
+      "eligible": true,
+      "digest": "1c7f0567b512e64b6774b9f29e9e6ed0564c7b9167f1cfb6e10fe8c958673994",
+      "details": {
+        "changed": 7
+      },
+      "family": "BH00386",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "“In man” and “toward the light” are local prepositional phrases; “so precede” could be imperative.",
+          "unresolved": "how no existence humiliation my care; and he; your affliction",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'Man within man' and 'toward the light' are possible phrase readings; 'so race ahead' does not resolve the sequence.",
+          "unresolved": "كيف لا الوجود ذلة عنايتي وهو and اصابتك",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "140573D",
+      "page": 3,
+      "kind": "permuted",
+      "screen": "primary",
+      "key": 2,
+      "pin": "BH00386",
+      "positions": [
+        1046,
+        1081,
+        1039,
+        1095,
+        1011,
+        1025,
+        1067,
+        1018,
+        1074,
+        1053,
+        1102,
+        1032,
+        1060,
+        1109,
+        1088
+      ],
+      "sum_micro": -17452152,
+      "known": 14,
+      "consecutive": 2,
+      "cues": 4,
+      "distinct": 12,
+      "eligible": false,
+      "digest": "22b5ebe2e55a7a303e35c80152128309f905c3a3bc4db8abf981b3a1fb999e42",
+      "details": {
+        "changed": 13
+      },
+      "family": "BH00386",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "How, while he is the human, humiliation of the human, my care, race ahead, to the light; no sustained syntax.",
+          "unresolved": "الانسان عنايتي في فاستبق لا في الي النور الوجود اصابتك",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "How, while he is the human; the human's abasement; my care in; so race ahead; the light of existence; it struck you.",
+          "unresolved": "Repeated الانسان and stranded prepositions.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "758E357",
+      "page": 2,
+      "kind": "next",
+      "screen": "primary",
+      "key": 2,
+      "pin": "BH00386",
+      "positions": [
+        1116,
+        1123,
+        1130,
+        1137,
+        1144,
+        1151,
+        1158,
+        1165,
+        1172,
+        1179,
+        1186,
+        1193,
+        1200,
+        1207,
+        1214
+      ],
+      "sum_micro": -12881539,
+      "known": 14,
+      "consecutive": 1,
+      "cues": 1,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "95199e54fffbceb789da9cbd39465d2bf2051388f19e60c0d271d094daef7d03",
+      "details": null,
+      "family": "BH00386",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "“Leave existence” and “so that you may spend” are possible verb constructions among disconnected nouns.",
+          "unresolved": "sultan of abasement time state; the gold you; you the richness; and that O",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'Sultan of abasement', 'leave existence', and 'so that you spend' are local joins or commands.",
+          "unresolved": "الزمان الدولة, الذهب انت وانت الغناء وذلك يا and تفني انفاق",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "5C90B46",
+      "page": 3,
+      "kind": "neighbor",
+      "screen": "primary",
+      "key": 2,
+      "pin": "BH00386",
+      "positions": [
+        1012,
+        1019,
+        1026,
+        1033,
+        1040,
+        1047,
+        1054,
+        1061,
+        1068,
+        1075,
+        1082,
+        1089,
+        1096,
+        1103,
+        1110
+      ],
+      "sum_micro": -19692751,
+      "known": 15,
+      "consecutive": 3,
+      "cues": 3,
+      "distinct": 14,
+      "eligible": false,
+      "digest": "df1b03cb328954cb93a916a73fd770840d1f649996add5fc680724d7942c6551",
+      "details": null,
+      "family": "BH00386",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "For all my decree, the beloved, forgiveness; that you proceed, hold to a love; some local joins without a sustained relation.",
+          "unresolved": "ظاهره اليه امري نعمة لا حين ان",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "For every decree of mine, loving, forgiveness; that you proceed, hold fast; love whose outward aspect is toward Him; my affair, a blessing.",
+          "unresolved": "Grammatical connections and subjects between these groups.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "D08044C",
+      "page": 1,
+      "kind": "primary",
+      "screen": "primary",
+      "key": 3,
+      "pin": "BH01918",
+      "positions": [
+        98,
+        105,
+        112,
+        119,
+        126,
+        133,
+        140,
+        147,
+        154,
+        161,
+        168,
+        175,
+        182,
+        189,
+        196
+      ],
+      "sum_micro": 8763726,
+      "known": 14,
+      "consecutive": 10,
+      "cues": 4,
+      "distinct": 14,
+      "eligible": true,
+      "digest": "30e432093cbbbb0fc82ed62c246f798956d7eed55909b01f35728055745ca7c5",
+      "details": null,
+      "family": "BH01918",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "The mighty, beloved, impregnable; in remembering him; through praising him rejoice or I rejoice; the great is upright; and his command; from or who descended with truth; from those who. Epithets and verbal chunks lack clear roles across their borders.",
+          "unresolved": "افرح يستقيم العظيم؛ وامره من نزلت",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "The mighty beloved impregnable one; in his remembrance or mention; rejoice in his praise; stands upright; the great; and his command; was revealed in truth.",
+          "unresolved": "يستقيم العظيم وامره من; subject of نزلت unclear",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "9D84983",
+      "page": 2,
+      "kind": "function_fixed",
+      "screen": "primary",
+      "key": 3,
+      "pin": "BH01918",
+      "positions": [
+        112,
+        154,
+        98,
+        119,
+        126,
+        147,
+        182,
+        140,
+        105,
+        161,
+        168,
+        133,
+        175,
+        189,
+        196
+      ],
+      "sum_micro": -7409242,
+      "known": 14,
+      "consecutive": 5,
+      "cues": 4,
+      "distinct": 14,
+      "eligible": true,
+      "digest": "9f4ac757862b51df014c0ff088a2a76ea2b0042846b36717899025895b41842c",
+      "details": {
+        "changed": 9
+      },
+      "family": "BH01918",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Three epithets link, “stands upright in his mention by the truth” and “he gladdened the beloved” are possible local clauses.",
+          "unresolved": "his command; with his praise; descended from those who",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'The impregnable, great, mighty'; 'stands upright in truth' and 'descended from those who' are local joins.",
+          "unresolved": "افرَح المحبوب and وامره من بثنائه ambiguous or unconnected",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "C9EA6B9",
+      "page": 3,
+      "kind": "permuted",
+      "screen": "primary",
+      "key": 3,
+      "pin": "BH01918",
+      "positions": [
+        126,
+        112,
+        119,
+        196,
+        147,
+        182,
+        189,
+        140,
+        154,
+        98,
+        133,
+        161,
+        175,
+        168,
+        105
+      ],
+      "sum_micro": -12953452,
+      "known": 14,
+      "consecutive": 4,
+      "cues": 4,
+      "distinct": 14,
+      "eligible": true,
+      "digest": "0845b321c7f03cf5904ac14b3c46410c6feb33d02fd21ce84c8c6217765941fc",
+      "details": {
+        "changed": 13
+      },
+      "family": "BH01918",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "His impregnable remembrance, those who stand firm, from one who gladdens, by His praise and command, descended from the Beloved; discontinuous.",
+          "unresolved": "في الذين يستقيم بالحق من افرح العظيم العزيز",
+          "recognized": "-"
+        },
+        {
+          "rating": 2,
+          "gloss": "Mention of Him, the Inaccessible, among those who stand firm in truth, from one who gladdened the Mighty, the Glorious with His praise and command; [it] came down from the Beloved.",
+          "unresolved": "Agreement of يستقيم with الذين irregular; من may instead open a question.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "361F2B0",
+      "page": 2,
+      "kind": "next",
+      "screen": "primary",
+      "key": 3,
+      "pin": "BH01918",
+      "positions": [
+        203,
+        210,
+        217,
+        224,
+        231,
+        238,
+        245,
+        252,
+        259,
+        266,
+        273,
+        280,
+        287,
+        294,
+        301
+      ],
+      "sum_micro": -7687960,
+      "known": 14,
+      "consecutive": 4,
+      "cues": 4,
+      "distinct": 13,
+      "eligible": false,
+      "digest": "3f80eb116b8ed5663e3a9f1e8f2d5cc5f6f680fd1250577a734e42759200fdcb",
+      "details": null,
+      "family": "BH01918",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "“Your Lord,” “blessed,” and “you attained” are locally recognizable; “you performed” is another possible verbal reading.",
+          "unresolved": "from and the lands; attention to command from those who; qibla from every your abode",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'Turned to the command', 'from all your lands', and 'you attained' are locally intelligible.",
+          "unresolved": "من والارضين, من الذين قبلة and ربك طوبى ... وكنت واديت",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "B366103",
+      "page": 3,
+      "kind": "neighbor",
+      "screen": "primary",
+      "key": 3,
+      "pin": "BH01918",
+      "positions": [
+        99,
+        106,
+        113,
+        120,
+        127,
+        134,
+        141,
+        148,
+        155,
+        162,
+        169,
+        176,
+        183,
+        190,
+        197
+      ],
+      "sum_micro": -15926342,
+      "known": 15,
+      "consecutive": 5,
+      "cues": 3,
+      "distinct": 14,
+      "eligible": false,
+      "digest": "ebd666b63e10938933b21c1e9e615349f338a79a26968d13572c4bede2ea3253",
+      "details": null,
+      "family": "BH01918",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "The Wise, and I or she entered, by God, this, in, between, by mentioning, from, each, they circle; only local syntax.",
+          "unresolved": "هذا في بين بذكر بها ان ثم لدن لكل ان يذكر",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "The Wise; and she entered; by God; this in between; by remembering; that there; for each; that he mention; they circle.",
+          "unresolved": "Stacked prepositions and particles lack attachments.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "99440BD",
+      "page": 1,
+      "kind": "other_raw",
+      "screen": "other_raw",
+      "key": 4,
+      "pin": "BH05347",
+      "positions": [
+        20,
+        27,
+        34,
+        41,
+        48,
+        55,
+        62,
+        69,
+        76,
+        83,
+        90,
+        97,
+        104,
+        111,
+        118
+      ],
+      "sum_micro": 10298487,
+      "known": 14,
+      "consecutive": 8,
+      "cues": 3,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "cc12a2051fbdd3efb858e76724e7e05c1571a79ca7ef59591c7ddeb776abf15f",
+      "details": null,
+      "family": "BH05347",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Apparently direct or receive those turning toward, to those turning away; in affairs something may befall you; permanence of dominion; nor everything; and indeed God is merciful. The apparent opening verb and middle dependencies remain unclear.",
+          "unresolved": "استدف؛ ما بقاء الملك ولا كلشيء",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Address or summon the receptive towards the rejecters in affairs; it may befall you; permanence of sovereignty; and God the Merciful.",
+          "unresolved": "استدف form uncertain; ما بقاء الملك; ولا كلشيء",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "F44CFD7",
+      "page": 2,
+      "kind": "function_fixed",
+      "screen": "other_raw",
+      "key": 4,
+      "pin": "BH05347",
+      "positions": [
+        97,
+        111,
+        34,
+        55,
+        48,
+        118,
+        62,
+        69,
+        76,
+        41,
+        104,
+        20,
+        90,
+        83,
+        27
+      ],
+      "sum_micro": -12232563,
+      "known": 14,
+      "consecutive": 4,
+      "cues": 3,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "14feee35bf77e639018c51587dd274472de446be4446b96cb52a335d3b5f51e9",
+      "details": {
+        "changed": 10
+      },
+      "family": "BH05347",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "“May what … befall you” is possible locally, and those who turn away and those who turn toward are separate epithets.",
+          "unresolved": "everything God toward affairs in the Merciful; baqa; istadaf; nor the king",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'The affairs', 'the All-Merciful', and 'the continuance of those who turn away' are local phrases.",
+          "unresolved": "كلشيء الله الي, يصبك ما and وان استدف ولا الملك المقبلين",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "E88A40E",
+      "page": 3,
+      "kind": "permuted",
+      "screen": "other_raw",
+      "key": 4,
+      "pin": "BH05347",
+      "positions": [
+        97,
+        48,
+        62,
+        90,
+        76,
+        34,
+        111,
+        55,
+        118,
+        69,
+        20,
+        41,
+        83,
+        104,
+        27
+      ],
+      "sum_micro": -2069768,
+      "known": 14,
+      "consecutive": 6,
+      "cues": 3,
+      "distinct": 15,
+      "eligible": true,
+      "digest": "5d6c53ee208b15baee671ad9f325f4fba1eb70a5aa079a0868b5dc125df6babb",
+      "details": {
+        "changed": 15
+      },
+      "family": "BH05347",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "All things, it strikes you, no permanence, affairs belong to God, the Merciful, those turning away and those advancing; joins are local.",
+          "unresolved": "في الرحمن ما استدف المعرضين الملك",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Everything; may strike you; no permanence; affairs belong to God; the Merciful; the opposers; the King and those who turn toward [Him].",
+          "unresolved": "في يصبك and ما استدف.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "F6082B5",
+      "page": 3,
+      "kind": "neighbor",
+      "screen": "other_raw",
+      "key": 4,
+      "pin": "BH05347",
+      "positions": [
+        21,
+        28,
+        35,
+        42,
+        49,
+        56,
+        63,
+        70,
+        77,
+        84,
+        91,
+        98,
+        105,
+        112,
+        119
+      ],
+      "sum_micro": -16433689,
+      "known": 13,
+      "consecutive": 5,
+      "cues": 5,
+      "distinct": 15,
+      "eligible": true,
+      "digest": "0f9328360286c38854544c414c4d487003252c64be7601fa761d4345658f7e3a",
+      "details": null,
+      "family": "BH05347",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "You are a lote tree; a way to one to whom something happened; so that he adorns it; the sequence lacks syntax.",
+          "unresolved": "في ان سبيل المتعالي تتبعي قلوب لن وهذا",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "And You are a lote tree; a way to whom it happened; the Exalted; follow; to adorn it, hearts; never and this.",
+          "unresolved": "Particle ان, agreement of adorn, and links around حدث له.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "102F0EA",
+      "page": 1,
+      "kind": "other_raw",
+      "screen": "other_raw",
+      "key": 5,
+      "pin": "BH04743",
+      "positions": [
+        68,
+        75,
+        82,
+        89,
+        96,
+        103,
+        110,
+        117,
+        124,
+        131,
+        138,
+        145,
+        152,
+        159,
+        166
+      ],
+      "sum_micro": 9146922,
+      "known": 15,
+      "consecutive": 9,
+      "cues": 2,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "014a642db713a84c00e77d04924eab30ff61ddc896dc9d004f6c35785007534b",
+      "details": null,
+      "family": "BH04743",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "And I or you associated with your holiness; from; and your good pleasure; except himself; certain of you; what you made; my God; apart from you; and indeed you are the giver. The final assertion is clear but the earlier connectors leave arguments unresolved.",
+          "unresolved": "قدسك عن ورضائك الا نفسه؛ لك موقنا ما جعلت",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "And I associated with your holiness; from and your good pleasure; except himself assured of you; what you made, my God, apart from you; you are the giver.",
+          "unresolved": "عن ورضائك; الا نفسه لك موقنا; connection of ما جعلت unclear",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "5C80399",
+      "page": 2,
+      "kind": "function_fixed",
+      "screen": "other_raw",
+      "key": 5,
+      "pin": "BH04743",
+      "positions": [
+        89,
+        75,
+        82,
+        152,
+        96,
+        117,
+        110,
+        159,
+        124,
+        103,
+        166,
+        131,
+        68,
+        145,
+        138
+      ],
+      "sum_micro": -22008455,
+      "known": 15,
+      "consecutive": 4,
+      "cues": 2,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "e70ba17f5397e863e95e5c64f11ea5f59fbf05d9cdccdd2c33e0371fbba1c5c6",
+      "details": {
+        "changed": 10
+      },
+      "family": "BH04743",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "For Your good pleasure, apart from You, and my God are prayer fragments with no clear governing syntax across the line.",
+          "unresolved": "qadsaka an; except convinced; what himself the giver; you made and associated",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'Your good pleasure', 'certain of you', and 'besides you, my God' are local joins.",
+          "unresolved": "قدسك عن وانك الا and انت ما نفسه الباذل جعلت وعاشرت",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "AB64B36",
+      "page": 3,
+      "kind": "permuted",
+      "screen": "other_raw",
+      "key": 5,
+      "pin": "BH04743",
+      "positions": [
+        89,
+        75,
+        82,
+        117,
+        110,
+        138,
+        159,
+        103,
+        166,
+        96,
+        152,
+        131,
+        124,
+        68,
+        145
+      ],
+      "sum_micro": -19691389,
+      "known": 15,
+      "consecutive": 4,
+      "cues": 2,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "bbf1eb6b96b6a57d8c00cc4acc58fb47485d25ce298bb3ca574a34a75dd2c4d0",
+      "details": {
+        "changed": 13
+      },
+      "family": "BH04743",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Your pleasure, your sanctity, convinced, to you my God, you, his self, the giver; indeed you made; joins fail.",
+          "unresolved": "قدسك عن موقنا لك انت نفسه الباذل الا ما وعاشرت دونك",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Your good pleasure; sanctified You; certain for You; my God, You; the giver; You made what; and I associated with those below You.",
+          "unresolved": "عن and dangling موقنا, نفسه, ما.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "E1F54A2",
+      "page": 3,
+      "kind": "neighbor",
+      "screen": "other_raw",
+      "key": 5,
+      "pin": "BH04743",
+      "positions": [
+        69,
+        76,
+        83,
+        90,
+        97,
+        104,
+        111,
+        118,
+        125,
+        132,
+        139,
+        146,
+        153,
+        160,
+        167
+      ],
+      "sum_micro": -15674110,
+      "known": 14,
+      "consecutive": 4,
+      "cues": 2,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "049b7d684bafda6c3a11010e8c8f5923ee4700944cd46be67c12458e0c935f7b",
+      "details": null,
+      "family": "BH04743",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "With fragrances of your gate, for a gate, except praise, by your verses, you commanded me, my heart, you are the Knowing and Powerful.",
+          "unresolved": "لان باب الا الحمد باياتك امرتني قلبي في ويستقيمني",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "With the outpourings of Your gate; because the gate; except praise; by Your verses You commanded me; my heart in; You are the Knowing, the Mighty.",
+          "unresolved": "لان باب الا and gaps around قلبي and ويستقيمني.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "82C29F5",
+      "page": 1,
+      "kind": "paired",
+      "screen": "paired",
+      "key": 6,
+      "pin": "BH00020",
+      "positions": [
+        6243,
+        6249,
+        6257,
+        6263,
+        6271,
+        6279,
+        6285,
+        6293,
+        6299,
+        6305,
+        6313,
+        6319,
+        6327,
+        6333,
+        6341
+      ],
+      "sum_micro": 22785922,
+      "known": 14,
+      "consecutive": 12,
+      "cues": 5,
+      "distinct": 12,
+      "eligible": true,
+      "digest": "db14a8369b986f23ec0f6b5da67040e756b7705c5edba41b2057b7d2b38cf931",
+      "details": null,
+      "family": "BH00020",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Which is in this thousand or alif; in numbers; in, toward a stone; you witness therein, therein; about those who; they do not appear. The prepositions collide and the relative wording is malformed.",
+          "unresolved": "في لحجر؛ فيه فيه؛ الذينهم",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "That which is in this thousand among the numbers; at a stone; you witness in it; concerning those who; does not appear.",
+          "unresolved": "في لحجر; double فيه; الذينهم and لا يظهر disagree under usual parsing",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "2D8E489",
+      "page": 1,
+      "kind": "drift",
+      "screen": "drift",
+      "key": 7,
+      "pin": "BH00020",
+      "positions": [
+        6215,
+        6222,
+        6229,
+        6236,
+        6243,
+        6250,
+        6256,
+        6263,
+        6270,
+        6277,
+        6284,
+        6291,
+        6298,
+        6305,
+        6312
+      ],
+      "sum_micro": 20852067,
+      "known": 15,
+      "consecutive": 12,
+      "cues": 3,
+      "distinct": 14,
+      "eligible": true,
+      "digest": "493390dd1003752593b22f4d43adb5d02583f0a70dd7f4262e975f5f475f9dc8",
+      "details": null,
+      "family": "BH00020",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Because the things; and you witness this which; their kind in the thousand or alif; one; after; you see; and you are in it; because. The local witness and sight clauses do not fix the relative clause or causal markers.",
+          "unresolved": "لان الاشياء؛ جنسها في الالف واحد بعد؛ لان",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Because the things; and you witness this; whose kind in the thousand or alif is one; after; you see; and you are in it; because.",
+          "unresolved": "لان الاشياء lacks predicate; بعد انتم; possible clause جنسها في الالف واحد",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "A4D1C80",
+      "page": 1,
+      "kind": "six",
+      "screen": "six",
+      "key": 8,
+      "pin": "BH00849",
+      "positions": [
+        545,
+        551,
+        557,
+        563,
+        569,
+        575,
+        581,
+        587,
+        593,
+        599,
+        605,
+        611,
+        617,
+        623,
+        629
+      ],
+      "sum_micro": 13262473,
+      "known": 15,
+      "consecutive": 10,
+      "cues": 6,
+      "distinct": 12,
+      "eligible": true,
+      "digest": "6d25587a000c0b8dabc5419e577e66ff294f452d71f6cd09f8d3c66dc49b4255",
+      "details": null,
+      "family": "BH00849",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Your Lord; among the grateful; what the All-Seeing commands you; about those before; from this pen of his; from; and the Promised One. The injunction-like and revelatory phrases leave incompatible connectors in sequence.",
+          "unresolved": "ربك من الشاكرين؛ هذا من والموعود",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Your Lord; among the grateful; what the discerning one commands you; concerning those before; from his pen; this; and the promised one.",
+          "unresolved": "Function of ربك and تعلق of عن; this from and the promised one",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "FE85147",
+      "page": 1,
+      "kind": "eight",
+      "screen": "eight",
+      "key": 9,
+      "pin": "BH05504",
+      "positions": [
+        2,
+        10,
+        18,
+        26,
+        34,
+        42,
+        50,
+        58,
+        66,
+        74,
+        82,
+        90,
+        98,
+        106,
+        114
+      ],
+      "sum_micro": 9680177,
+      "known": 14,
+      "consecutive": 10,
+      "cues": 5,
+      "distinct": 13,
+      "eligible": true,
+      "digest": "fc44977ac496a2c651db8031895417488815d4adcb47621fc5dec1b5c407be7f",
+      "details": null,
+      "family": "BH05504",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "God; among the successful; rank or affair; by what is in your book; this tablet; in; the Powerful; for you; that his power; in. The two document phrases and divine epithet have no continuous clause.",
+          "unresolved": "شان؛ هذا اللوح في القدير لك ان قدرته",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "God; among the successful; standing or affair; by what is in your book; this tablet; the powerful; yours; his power.",
+          "unresolved": "شان بما; في القدير; ان قدرته in either nominal or verbal reading",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "1FC594F",
+      "page": 1,
+      "kind": "primary",
+      "screen": "primary",
+      "key": 10,
+      "pin": "BH00317",
+      "positions": [
+        767,
+        774,
+        781,
+        788,
+        795,
+        802,
+        809,
+        816,
+        823,
+        830,
+        837,
+        844,
+        851,
+        858,
+        865
+      ],
+      "sum_micro": 12290038,
+      "known": 15,
+      "consecutive": 11,
+      "cues": 9,
+      "distinct": 12,
+      "eligible": true,
+      "digest": "2ce798560100db98d9bc46cae63cc16beecd42aa476097500b254742cba54ff7",
+      "details": null,
+      "family": "BH00317",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Said; in this; from the Truth; for the successful; the spirit of his words; like this; is, is that in. The Arabic beneficiary phrase and repeated copula interrupt the Persian syntax.",
+          "unresolved": "در اين از حق؛ للفائزين؛ است است",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "He said; in this; from God; for the successful; spirit of his words; it is like this.",
+          "unresolved": "در اين از حق; double است",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "9664B2D",
+      "page": 2,
+      "kind": "function_fixed",
+      "screen": "primary",
+      "key": 10,
+      "pin": "BH00317",
+      "positions": [
+        795,
+        774,
+        781,
+        788,
+        809,
+        816,
+        802,
+        767,
+        823,
+        830,
+        837,
+        844,
+        851,
+        858,
+        865
+      ],
+      "sum_micro": 9533205,
+      "known": 15,
+      "consecutive": 11,
+      "cues": 9,
+      "distinct": 12,
+      "eligible": true,
+      "digest": "99fd183c7b6dd18ad579a6c3416013296bd11ae4efb572f13f00967b5903ba40",
+      "details": {
+        "changed": 5
+      },
+      "family": "BH00317",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "“What he said is like this” is possible locally, with a doubled copula and disconnected preceding phrases.",
+          "unresolved": "truth in this from spirit of words for the successful",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'He said' and 'such as this' are identifiable, with 'for the successful' locally legible.",
+          "unresolved": "حق در این از روح کلمات and duplicate است with following که در",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "6C39899",
+      "page": 3,
+      "kind": "permuted",
+      "screen": "primary",
+      "key": 10,
+      "pin": "BH00317",
+      "positions": [
+        774,
+        795,
+        851,
+        781,
+        809,
+        788,
+        816,
+        823,
+        837,
+        844,
+        802,
+        858,
+        767,
+        865,
+        830
+      ],
+      "sum_micro": 6758527,
+      "known": 15,
+      "consecutive": 11,
+      "cues": 9,
+      "distinct": 12,
+      "eligible": true,
+      "digest": "20adca065166fdc4cbf848de7443da850c1094fa1aea42b69d9759afa9d2c27b",
+      "details": {
+        "changed": 15
+      },
+      "family": "BH00317",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Concerning the truth, this spirit, from his words, this is, for the victorious, which he said, in examples; only local joins.",
+          "unresolved": "اين روح از كلمات او اين است للفائزين",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Is concerning the truth; this spirit from His words; this is for the winners; which He stated in examples. Local joins compete.",
+          "unresolved": "Scope of this spirit and repeated is.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "71D5BBB",
+      "page": 2,
+      "kind": "next",
+      "screen": "primary",
+      "key": 10,
+      "pin": "BH00317",
+      "positions": [
+        872,
+        879,
+        886,
+        893,
+        900,
+        907,
+        914,
+        921,
+        928,
+        935,
+        942,
+        949,
+        956,
+        963,
+        970
+      ],
+      "sum_micro": -23713249,
+      "known": 14,
+      "consecutive": 0,
+      "cues": 1,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "b4e4018bb1b7bc5155b4eab49d640d09fdf1c1b32e61efaedd318e7aa9816638",
+      "details": null,
+      "family": "BH00317",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "“Like the heart” and “our purpose” are locally possible, with multiple Persian verbs and Arabic “wants” lacking a joint construction.",
+          "unresolved": "barpa; what this much permissible; helpless with what; ending object marker",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'Like a heart', 'this much is permissible', and 'our purpose' are local meanings.",
+          "unresolved": "برپا بمثل قلب انچه and يريد نمایند دارند ... عاجز بما اینکه را",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "93DAC26",
+      "page": 3,
+      "kind": "neighbor",
+      "screen": "primary",
+      "key": 10,
+      "pin": "BH00317",
+      "positions": [
+        768,
+        775,
+        782,
+        789,
+        796,
+        803,
+        810,
+        817,
+        824,
+        831,
+        838,
+        845,
+        852,
+        859,
+        866
+      ],
+      "sum_micro": -20976615,
+      "known": 15,
+      "consecutive": 4,
+      "cues": 4,
+      "distinct": 15,
+      "eligible": true,
+      "digest": "cbffe8d887cff6c8582d6d77fe9b7f5d274865d4d7a3b17915d1d5e7f865c908",
+      "details": null,
+      "family": "BH00317",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "All their affairs today, it ended, blessed, servant, by the life, heart of chastity; mixed local phrases.",
+          "unresolved": "نهيا انتهي ما مبارك را او عبد چه لعمر",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "All affairs of rank; today ended; the blessed ...; His servant; by the life of the heart of chastity.",
+          "unresolved": "نهيا and roles of ما, را, چه.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "9911FB1",
+      "page": 1,
+      "kind": "primary",
+      "screen": "primary",
+      "key": 11,
+      "pin": "BH00113",
+      "positions": [
+        1212,
+        1219,
+        1226,
+        1233,
+        1240,
+        1247,
+        1254,
+        1261,
+        1268,
+        1275,
+        1282,
+        1289,
+        1296,
+        1303,
+        1310
+      ],
+      "sum_micro": 11918291,
+      "known": 12,
+      "consecutive": 6,
+      "cues": 4,
+      "distinct": 15,
+      "eligible": true,
+      "digest": "bbaa3fbbba96d4db9f467d4da05b0cb8ebaadd5b11281a64d600c1c227d60c8f",
+      "details": null,
+      "family": "BH00113",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "For you I made or showed; I nurtured; I commanded or said; there were gifts; to fruition; by conjecture; forgetting; a seat; in passing found. Several past verbs occur but their objects and later modifiers do not attach consistently.",
+          "unresolved": "بود بخششهاي بثمر؛ وبگمان فراموش مقر در مرور يافت",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "For you I did it, nurtured it, said it; there were gifts; to fruition; supposedly forgotten; seat; found in passing.",
+          "unresolved": "Objects and subjects change unresolved around بود and بثمر وبگمان فراموش مقر",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "89CB764",
+      "page": 2,
+      "kind": "function_fixed",
+      "screen": "primary",
+      "key": 11,
+      "pin": "BH00113",
+      "positions": [
+        1212,
+        1219,
+        1261,
+        1247,
+        1303,
+        1226,
+        1254,
+        1282,
+        1310,
+        1275,
+        1268,
+        1233,
+        1296,
+        1240,
+        1289
+      ],
+      "sum_micro": -1926461,
+      "known": 12,
+      "consecutive": 3,
+      "cues": 4,
+      "distinct": 15,
+      "eligible": true,
+      "digest": "f8a1fcda982abbb3b2c8b5af4708795d3a4864de83dc43eec5f8895b6e3ab9dd",
+      "details": {
+        "changed": 10
+      },
+      "family": "BH00113",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "“I commanded,” “was,” and “I nurtured” have local meanings, but their objects and adjuncts do not form a continuous account.",
+          "unresolved": "for the gifts of; your passing; found forgotten; in supposition; to fruit; in; seat",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'For the gifts', 'I said', and 'it was your passage' are locally intelligible without a sustained construction.",
+          "unresolved": "فراموش یافت وبگمان بثمر نمودم در پروردم مقر",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "81009A1",
+      "page": 3,
+      "kind": "permuted",
+      "screen": "primary",
+      "key": 11,
+      "pin": "BH00113",
+      "positions": [
+        1261,
+        1247,
+        1303,
+        1226,
+        1212,
+        1282,
+        1296,
+        1219,
+        1275,
+        1254,
+        1310,
+        1268,
+        1233,
+        1240,
+        1289
+      ],
+      "sum_micro": -15471806,
+      "known": 12,
+      "consecutive": 1,
+      "cues": 4,
+      "distinct": 15,
+      "eligible": true,
+      "digest": "fb1f308fa699cc75fb115d99a9051bc76c9864c7677a9e8f58ba33ac3256afc5",
+      "details": {
+        "changed": 15
+      },
+      "family": "BH00113",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Gifts, I said, passage, you, forgotten, for, I supposed, found, I brought to fruition, I nurtured; isolated predicates.",
+          "unresolved": "بخششهاي فرمودم مرور تو از فراموش در براي وبگمان بود يافت مقر",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Gifts; I said; your passage; from forgetting; in; for; and in thought; was; found; brought to fruition; I nurtured; seat.",
+          "unresolved": "Broken prepositional series and objects of final verbs.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "CCE831C",
+      "page": 2,
+      "kind": "next",
+      "screen": "primary",
+      "key": 11,
+      "pin": "BH00113",
+      "positions": [
+        1317,
+        1324,
+        1331,
+        1338,
+        1345,
+        1352,
+        1359,
+        1366,
+        1373,
+        1380,
+        1387,
+        1394,
+        1401,
+        1408,
+        1415
+      ],
+      "sum_micro": -12797911,
+      "known": 12,
+      "consecutive": 0,
+      "cues": 1,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "cc852ec6518accb06216f7b2d05dc1c50d5b2305deb521dba604e090f3557e55",
+      "details": null,
+      "family": "BH00113",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Son, do not desire, and “scatter wisdom” may be commands, with disconnected heart, love and tongue expressions.",
+          "unresolved": "worlds/my; causes of love and soul; my witty tongue",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'Do not desire' and 'scatter wisdom' are imperatives amid unjoined noun phrases.",
+          "unresolved": "پسر, جهانیان/عالمیان من, مخالف علتهای حب and علم lack attachment",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "4E9BDD3",
+      "page": 3,
+      "kind": "neighbor",
+      "screen": "primary",
+      "key": 11,
+      "pin": "BH00113",
+      "positions": [
+        1213,
+        1220,
+        1227,
+        1234,
+        1241,
+        1248,
+        1255,
+        1262,
+        1269,
+        1276,
+        1283,
+        1290,
+        1297,
+        1304,
+        1311
+      ],
+      "sum_micro": -13375518,
+      "known": 15,
+      "consecutive": 1,
+      "cues": 2,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "89681b00fdf997c95a35c352489ea56fc3ebc56323afc6acd20dc755104e98a1",
+      "details": null,
+      "family": "BH00113",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "I appointed [it] to your inward part; you came, nullified, found; at dawn [someone] did; connectors interrupted.",
+          "unresolved": "وبصرف واز ومقصود كه غيبي",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "I assigned your interior; and at expense and from and intended; you came unseen, nullified, found; at dawn he did.",
+          "unresolved": "بصرف واز ومقصود and links among finite verbs.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "294C97A",
+      "page": 1,
+      "kind": "primary",
+      "screen": "primary",
+      "key": 12,
+      "pin": "BH01092",
+      "positions": [
+        298,
+        305,
+        312,
+        319,
+        326,
+        333,
+        340,
+        347,
+        354,
+        361,
+        368,
+        375,
+        382,
+        389,
+        396
+      ],
+      "sum_micro": 10461692,
+      "known": 15,
+      "consecutive": 11,
+      "cues": 4,
+      "distinct": 15,
+      "eligible": true,
+      "digest": "3604e23736513fa6f9c03d557476ca9055a8597a9e2a8fb5d050b1c7e6f26ab6",
+      "details": null,
+      "family": "BH01092",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "That or whoever; contentment and time as object; upon himself; remaining; by the Lord of the worlds; glory of the Truth; His Holiness Muhammad; by right or truly mine. The object phrase never reaches a verb and the oath interrupts the Persian dependencies.",
+          "unresolved": "انكه قناعت ووقت را بر خود باقي؛ بهاء حق حضرت محمد بحق من",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "That one or that; contentment and time as object; remaining upon oneself; by the Lord of worlds; glory of truth; Muhammad in truth from or my.",
+          "unresolved": "باقي lacks governing verb; ambiguous closing relation",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "4F69CBB",
+      "page": 2,
+      "kind": "function_fixed",
+      "screen": "primary",
+      "key": 12,
+      "pin": "BH01092",
+      "positions": [
+        298,
+        361,
+        347,
+        319,
+        326,
+        375,
+        305,
+        312,
+        354,
+        382,
+        389,
+        333,
+        368,
+        340,
+        396
+      ],
+      "sum_micro": -15211251,
+      "known": 15,
+      "consecutive": 5,
+      "cues": 4,
+      "distinct": 15,
+      "eligible": true,
+      "digest": "3a362c3fdc0d56bafb85796707dabcd272f22f336cb0565377fff110f4169bc0",
+      "details": {
+        "changed": 10
+      },
+      "family": "BH01092",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "“Baha and Lord” and “Lord of the worlds” have components here, but their order and the object marker prevent the larger construction.",
+          "unresolved": "ra bar hazrat; contentment and time; haqq baqi man",
+          "recognized": "-"
+        },
+        {
+          "rating": 0,
+          "gloss": "Persian and Arabic pieces include 'contentment and time' and 'in truth', with no discernible overall grammatical relation.",
+          "unresolved": "انکه بهاء ورب را بر حضرت and العالمین محمد بحق خود حق باقی من",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "FC6041D",
+      "page": 3,
+      "kind": "permuted",
+      "screen": "primary",
+      "key": 12,
+      "pin": "BH01092",
+      "positions": [
+        298,
+        361,
+        396,
+        326,
+        319,
+        375,
+        305,
+        347,
+        312,
+        382,
+        389,
+        333,
+        368,
+        340,
+        354
+      ],
+      "sum_micro": -24218406,
+      "known": 15,
+      "consecutive": 6,
+      "cues": 4,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "4ff679be041355431700267b72063e12bdba485381c28655065c81de07e62b62",
+      "details": {
+        "changed": 13
+      },
+      "family": "BH01092",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "The one who, glory, I, on, object marker, Presence, contentment, Lord, time, Muhammad, right, self, everlasting, worlds; only local expressions.",
+          "unresolved": "انكه بهاء من بر را حضرت قناعت ورب ووقت محمد بحق خود حق باقي العالمين",
+          "recognized": "-"
+        },
+        {
+          "rating": 0,
+          "gloss": "That; glory; I; upon; object marker; presence; contentment; Lord; time; Muhammad; by right; self; truth; abiding; worlds.",
+          "unresolved": "No stable attachment beyond isolated nouns and particles.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "BCC3D19",
+      "page": 2,
+      "kind": "next",
+      "screen": "primary",
+      "key": 12,
+      "pin": "BH01092",
+      "positions": [
+        403,
+        410,
+        417,
+        424,
+        431,
+        438,
+        445,
+        452,
+        459,
+        466,
+        473,
+        480,
+        487,
+        494,
+        501
+      ],
+      "sum_micro": -10681018,
+      "known": 15,
+      "consecutive": 6,
+      "cues": 5,
+      "distinct": 13,
+      "eligible": true,
+      "digest": "f37b42eab17872c61ef89bafd73bfff2d69fcf1c7c06d317b697428ad56bfb17",
+      "details": null,
+      "family": "BH01092",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "“I seek” could govern supplication via Persian ra, but an extra copula and the preceding material disrupt it.",
+          "unresolved": "and other than and adversary; not because of uprising; is worthy",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'It is that all' and 'I seek' frame disconnected expressions including 'because of rising'.",
+          "unresolved": "ودون وخصم, ومحزون وابتهال را است and سزاوار",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "D0AFA2B",
+      "page": 3,
+      "kind": "neighbor",
+      "screen": "primary",
+      "key": 12,
+      "pin": "BH01092",
+      "positions": [
+        299,
+        306,
+        313,
+        320,
+        327,
+        334,
+        341,
+        348,
+        355,
+        362,
+        369,
+        376,
+        383,
+        390,
+        397
+      ],
+      "sum_micro": -15341904,
+      "known": 15,
+      "consecutive": 3,
+      "cues": 2,
+      "distinct": 14,
+      "eligible": false,
+      "digest": "806323df2a7b61b11df1fe4553592d4cf6f681d4eba46ae1feb504c085659be3",
+      "details": null,
+      "family": "BH01092",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Your Honor, may [they] do, rare, trouble, mention of recourse; they are successful, Mr. Fayyaz is attentive to Ali or the High.",
+          "unresolved": "نمايند كمياب زحمت ذكر رجوع العلم ما ذكر الله",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Your honor may do; rare; the trouble of mention; return of knowledge; God is mentioned; they are successful; Mr. Fayyaz is attentive to Ali.",
+          "unresolved": "Role of كمياب and joins through موفقند.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "31BF2B6",
+      "page": 1,
+      "kind": "primary",
+      "screen": "primary",
+      "key": 13,
+      "pin": "BH00244",
+      "positions": [
+        1748,
+        1755,
+        1762,
+        1769,
+        1776,
+        1783,
+        1790,
+        1797,
+        1804,
+        1811,
+        1818,
+        1825,
+        1832,
+        1839,
+        1846
+      ],
+      "sum_micro": 10142907,
+      "known": 14,
+      "consecutive": 10,
+      "cues": 6,
+      "distinct": 12,
+      "eligible": true,
+      "digest": "ac89e1b5f1ce79e20e82e93509680497080cfe154b066fc7010dad8af2f9ff0e",
+      "details": null,
+      "family": "BH00244",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "None; the Báb or a chapter; written; they said that; a dispatch was written; that in the country. Local reporting formulas leave the objects and modifiers unlinked.",
+          "unresolved": "هيچكدام باب؛ در هم ارسال؛ ديار را",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "None; Báb; their letter; he said that; sending; was written; final object marker lacks a governor.",
+          "unresolved": "در هم ارسال; در ديار را",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "5046F9D",
+      "page": 2,
+      "kind": "function_fixed",
+      "screen": "primary",
+      "key": 13,
+      "pin": "BH00244",
+      "positions": [
+        1797,
+        1804,
+        1748,
+        1811,
+        1769,
+        1783,
+        1790,
+        1776,
+        1839,
+        1755,
+        1818,
+        1825,
+        1832,
+        1762,
+        1846
+      ],
+      "sum_micro": -9339784,
+      "known": 14,
+      "consecutive": 6,
+      "cues": 6,
+      "distinct": 12,
+      "eligible": true,
+      "digest": "c6773f427301a7042ae6acb8d2a04f9683a8aa21203e2ae68613d806802a1b8e",
+      "details": {
+        "changed": 9
+      },
+      "family": "BH00244",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Sending and their letter occur, followed by two Persian relative clause openings and a dangling object marker.",
+          "unresolved": "none; in said; abode of the Bab; final ra",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'Their written communication' and 'was in the Báb's land' are possible local readings.",
+          "unresolved": "هم ارسال هیچکدام and که در فرموده ... که در مرقوم را",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "F68E75A",
+      "page": 3,
+      "kind": "permuted",
+      "screen": "primary",
+      "key": 13,
+      "pin": "BH00244",
+      "positions": [
+        1783,
+        1797,
+        1804,
+        1748,
+        1825,
+        1790,
+        1811,
+        1818,
+        1769,
+        1776,
+        1832,
+        1839,
+        1755,
+        1762,
+        1846
+      ],
+      "sum_micro": -5862922,
+      "known": 14,
+      "consecutive": 9,
+      "cues": 6,
+      "distinct": 12,
+      "eligible": true,
+      "digest": "46bb79fb776d36a2d611c933f7705bf26d1c47e4235cb5149fc26accea68ab17",
+      "details": {
+        "changed": 14
+      },
+      "family": "BH00244",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Sending, none, what was in the letter, they stated, in the lands, the communication concerning; only local phrases.",
+          "unresolved": "كه هم ارسال هيچكدام كه در مرقوم بود در ديار باب مرقوم را",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "That also sending none of them, which was written; they stated in the land of Bāb; the letter [object].",
+          "unresolved": "How إرسال links to finite verbs and role of باب.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "8535BEA",
+      "page": 2,
+      "kind": "next",
+      "screen": "primary",
+      "key": 13,
+      "pin": "BH00244",
+      "positions": [
+        1853,
+        1860,
+        1867,
+        1874,
+        1881,
+        1888,
+        1895,
+        1902,
+        1909,
+        1916,
+        1923,
+        1930,
+        1937,
+        1944,
+        1951
+      ],
+      "sum_micro": -17675253,
+      "known": 15,
+      "consecutive": 1,
+      "cues": 1,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "253e485c3129286b2246a22424fcc5a591916be401269eb3eaa64decd45d6f6e",
+      "details": null,
+      "family": "BH00244",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "“There was no content” and “recite” are possible local constructions, with an unattached petition and other nouns.",
+          "unresolved": "arrival; prosperity effect; you who an excuse declaration; end; towards may it not be",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'There was no content', 'their request', and 'read' are local readings without a connected passage.",
+          "unresolved": "وصول واستدعای ایشان رخاء اثر and وتو که عذری اظهار ... سوی مباد",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "C638EBB",
+      "page": 3,
+      "kind": "neighbor",
+      "screen": "primary",
+      "key": 13,
+      "pin": "BH00244",
+      "positions": [
+        1749,
+        1756,
+        1763,
+        1770,
+        1777,
+        1784,
+        1791,
+        1798,
+        1805,
+        1812,
+        1819,
+        1826,
+        1833,
+        1840,
+        1847
+      ],
+      "sum_micro": -15646289,
+      "known": 15,
+      "consecutive": 6,
+      "cues": 4,
+      "distinct": 14,
+      "eligible": true,
+      "digest": "a497f2ee38a1889b60e59c3af8b5dd5ce3c2e3779992981ffcffd3b9fd17f83d",
+      "details": null,
+      "family": "BH00244",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "In two, was, had descended, verses, what it holds, he stated in the Tablet; those joins do not compose.",
+          "unresolved": "در دو بود نازل بودند ايات اين انچه ميدارد الواح تصريحا احاطه",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "In two; was; were revealed; these verses; what holds; stated in the tablet of tablets, explicitly.",
+          "unresolved": "Initial numeral and joins between revealing, stating, and encompassing.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "9E72579",
+      "page": 1,
+      "kind": "other_raw",
+      "screen": "other_raw",
+      "key": 14,
+      "pin": "BH00669",
+      "positions": [
+        680,
+        687,
+        694,
+        701,
+        708,
+        715,
+        722,
+        729,
+        736,
+        743,
+        750,
+        757,
+        764,
+        771,
+        778
+      ],
+      "sum_micro": 10513927,
+      "known": 15,
+      "consecutive": 10,
+      "cues": 2,
+      "distinct": 14,
+      "eligible": false,
+      "digest": "bf5a3196b0f10a25195db8e96931c7919e1861110e1a0c72402689e6422ca2bb",
+      "details": null,
+      "family": "BH00669",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "And we show accordingly; and from affairs; it is the state of scholars; no single soul; now that they intend; in reality, manifestation. The nominal chunks do not form a continuous complement.",
+          "unresolved": "واز امور؛ علماي است؛ نه يكنفس حال",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "And we show by that same means; affairs of; scholars; it is not one person; when they intend; in truth the manifestation.",
+          "unresolved": "حالا/حال attachments; علماي است lacks complement",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "A0F1E6D",
+      "page": 2,
+      "kind": "function_fixed",
+      "screen": "other_raw",
+      "key": 14,
+      "pin": "BH00669",
+      "positions": [
+        694,
+        757,
+        680,
+        729,
+        743,
+        687,
+        722,
+        778,
+        701,
+        771,
+        750,
+        764,
+        715,
+        708,
+        736
+      ],
+      "sum_micro": -22880767,
+      "known": 15,
+      "consecutive": 2,
+      "cues": 2,
+      "distinct": 14,
+      "eligible": false,
+      "digest": "a684f5b2fc1a9feede7a82c91d36a1e69b03e9825adb371ca15371741baadb51",
+      "details": {
+        "changed": 12
+      },
+      "family": "BH00669",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "“Manifestation of affairs” and “in reality” are recoverable; we show and they do do not connect the noun groups.",
+          "unresolved": "and from intention; with the same not state; scholars of state a soul",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'We show' and 'the manifestation of affairs' plus 'in reality' are disconnected.",
+          "unresolved": "واز اراده وبهمان نه حال and که نمایند علمای حال یکنفس",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "6240386",
+      "page": 3,
+      "kind": "permuted",
+      "screen": "other_raw",
+      "key": 14,
+      "pin": "BH00669",
+      "positions": [
+        757,
+        729,
+        694,
+        743,
+        687,
+        778,
+        701,
+        722,
+        771,
+        680,
+        764,
+        715,
+        750,
+        708,
+        736
+      ],
+      "sum_micro": -16450336,
+      "known": 15,
+      "consecutive": 4,
+      "cues": 2,
+      "distinct": 14,
+      "eligible": false,
+      "digest": "8796e8c0c1a506bc60da7eae3e3f32582249027fda4e7635bfc847d90c738fd9",
+      "details": {
+        "changed": 14
+      },
+      "family": "BH00669",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Will, no, from the state we show; it is the manifestation of affairs; in truth and in the same way they do, scholars; local joins only.",
+          "unresolved": "اراده نه واز حال مينمائيم وبهمان نمايند علماي كه حال يكنفس",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Will; no; and from now we do; it is manifestation of affairs; in truth; and to that same [one] may do; scholars who; now one soul.",
+          "unresolved": "Initial negatives and subjects and objects surrounding نمايند.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "A7DE56A",
+      "page": 2,
+      "kind": "next",
+      "screen": "other_raw",
+      "key": 14,
+      "pin": "BH00669",
+      "positions": [
+        785,
+        792,
+        799,
+        806,
+        813,
+        820,
+        827,
+        834,
+        841,
+        848,
+        855,
+        862,
+        869,
+        876,
+        883
+      ],
+      "sum_micro": -20285567,
+      "known": 15,
+      "consecutive": 2,
+      "cues": 1,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "62f0d253cf2bc96e5208ae4db20840dd70e9cf3b847556101fbd062691fa0c34",
+      "details": null,
+      "family": "BH00669",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "“They make imaginings” and “you confirmed” are local possibilities; there is a mention of Dawlatabadi.",
+          "unresolved": "testimony fabrications support object marker; God the firm; assistance repelling Dawlatabadi have become; statement of the world",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'They imagine', 'testimony of fabrications', and 'you affirmed' are possible local readings; 'have become' lacks a clear complement.",
+          "unresolved": "تایید را الله المحكم نمودید and ونصرت دفع دولت‌آبادی شده‌اند وبیان العالم",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "CB7001E",
+      "page": 3,
+      "kind": "neighbor",
+      "screen": "other_raw",
+      "key": 14,
+      "pin": "BH00669",
+      "positions": [
+        681,
+        688,
+        695,
+        702,
+        709,
+        716,
+        723,
+        730,
+        737,
+        744,
+        751,
+        758,
+        765,
+        772,
+        779
+      ],
+      "sum_micro": -11461617,
+      "known": 15,
+      "consecutive": 5,
+      "cues": 4,
+      "distinct": 13,
+      "eligible": false,
+      "digest": "ff5c168a8be9dd9389f886cc6ee0a7a4d61abb5f8fa72c3d10a1fdf1ab51382d",
+      "details": null,
+      "family": "BH00669",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Foot or advance, lights of thought, concealed, Shia, all, anew, they did, they are successful; local phrases.",
+          "unresolved": "قدم تا انوار تفكر مستور شيعه از وكل از مجدد ابدا نمودهاند وبر از",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Step; until the lights; reflection; hidden; Shiʿa; from all; from a renewer; never; they have done; they are successful.",
+          "unresolved": "Attachments of repeated از, وكل and وبر.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "8F7898E",
+      "page": 1,
+      "kind": "other_raw",
+      "screen": "other_raw",
+      "key": 15,
+      "pin": "BH00116",
+      "positions": [
+        1196,
+        1203,
+        1210,
+        1217,
+        1224,
+        1231,
+        1238,
+        1245,
+        1252,
+        1259,
+        1266,
+        1273,
+        1280,
+        1287,
+        1294
+      ],
+      "sum_micro": 9776078,
+      "known": 15,
+      "consecutive": 8,
+      "cues": 2,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "59b838e62701a22634bae3785d24a78d70b6287b7bf515c0629dd020d3f498ea",
+      "details": null,
+      "family": "BH00116",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Souls; attention; who exist; but what shall they become; likewise must; they adorned or ordered; and attained; consultation; trustee; letter. Several local clauses leave the obligation and closing nouns unlinked.",
+          "unresolved": "نفوس توجه؛ بايد مزين فرمودند؛ وفاز مشورت امين مكتوب",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Persons; attention; who exist; but what will they become; similarly it must; they adorned; attained; counsel; trustworthy; written.",
+          "unresolved": "نفوس توجه; بايد مزين فرمودند; وفاز مشورت امين مكتوب",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "6A0E943",
+      "page": 2,
+      "kind": "function_fixed",
+      "screen": "other_raw",
+      "key": 15,
+      "pin": "BH00116",
+      "positions": [
+        1287,
+        1238,
+        1210,
+        1217,
+        1245,
+        1231,
+        1266,
+        1273,
+        1252,
+        1196,
+        1259,
+        1224,
+        1203,
+        1280,
+        1294
+      ],
+      "sum_micro": -5789616,
+      "known": 15,
+      "consecutive": 5,
+      "cues": 2,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "76aeb1bd9dbe44fe233d556b0df319b34cfaa4f1bb5908f04ab4eb925c45370a",
+      "details": {
+        "changed": 10
+      },
+      "family": "BH00116",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Let them become trustworthy and they exist are local clauses; souls must be adorned is a possible unfinished predicate.",
+          "unresolved": "and also what they said and he attained; attention consultation written",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'Let them become trustworthy', 'they exist', and 'souls must be adorned' are local Persian clauses without a continuous relation.",
+          "unresolved": "وهمچنین چه فرمودند وفاز and توجه مشورت مکتوب",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "95B5DAA",
+      "page": 3,
+      "kind": "permuted",
+      "screen": "other_raw",
+      "key": 15,
+      "pin": "BH00116",
+      "positions": [
+        1287,
+        1231,
+        1238,
+        1210,
+        1217,
+        1266,
+        1224,
+        1245,
+        1252,
+        1196,
+        1259,
+        1203,
+        1273,
+        1280,
+        1294
+      ],
+      "sum_micro": -3141385,
+      "known": 15,
+      "consecutive": 6,
+      "cues": 2,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "f18badfe856c1ded75f4fb92752f3d439429a0dd965292fad978384a20b6e677",
+      "details": {
+        "changed": 12
+      },
+      "family": "BH00116",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Amin and they said appear with an obligation concerning adorned souls or persons; no clean connection across the sequence.",
+          "unresolved": "امين چه شوند كه موجودند ولكن وفاز مشورت مكتوب",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "What should the trustee become, since they are present; they said; however; likewise souls must be adorned.",
+          "unresolved": "Shifts at ولكن and attachment of توجه وفاز مشورت مكتوب.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "68F6C02",
+      "page": 2,
+      "kind": "next",
+      "screen": "other_raw",
+      "key": 15,
+      "pin": "BH00116",
+      "positions": [
+        1301,
+        1308,
+        1315,
+        1322,
+        1329,
+        1336,
+        1343,
+        1350,
+        1357,
+        1364,
+        1371,
+        1378,
+        1385,
+        1392,
+        1399
+      ],
+      "sum_micro": -12836588,
+      "known": 14,
+      "consecutive": 2,
+      "cues": 0,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "5e27091d8257c0a602ede71c63a7fe8c5e19758cb18692fd2d056e39cab26f87",
+      "details": null,
+      "family": "BH00116",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "“Sincere friends,” “write,” and “call of the Lote Tree” are locally intelligible but do not form one construction.",
+          "unresolved": "and are attention speech; and mercy oppression world dust; unite manifest",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'Sincere friends', 'write', and 'call of the tree of unity' can be read locally.",
+          "unresolved": "وهستند توجه نطق and ورحمتي ظلم عالم تراب ... نمایند ظاهر",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "357B758",
+      "page": 3,
+      "kind": "neighbor",
+      "screen": "other_raw",
+      "key": 15,
+      "pin": "BH00116",
+      "positions": [
+        1197,
+        1204,
+        1211,
+        1218,
+        1225,
+        1232,
+        1239,
+        1246,
+        1253,
+        1260,
+        1267,
+        1274,
+        1281,
+        1288,
+        1295
+      ],
+      "sum_micro": -14698669,
+      "known": 14,
+      "consecutive": 5,
+      "cues": 2,
+      "distinct": 14,
+      "eligible": false,
+      "digest": "eaae1ad56fc4ecd712ca66b0b2589e3435fcb7a18563cdc289a0fb1ae7d05ac5",
+      "details": null,
+      "family": "BH00116",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Upright, they should act, likewise one must, if the people around are well-mannered; yes, at my meeting; discontinuous.",
+          "unresolved": "مستقيمه نمايند در نعم بلقائي نمايند عليه ذكر",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Upright; may do; likewise one must; if local people have character; yes; at My meeting may do; upon him mention.",
+          "unresolved": "Stranded در and missing links after بايد and بلقائي.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "A66B143",
+      "page": 1,
+      "kind": "paired",
+      "screen": "paired",
+      "key": 16,
+      "pin": "BH00064",
+      "positions": [
+        4174,
+        4182,
+        4188,
+        4196,
+        4202,
+        4208,
+        4216,
+        4224,
+        4230,
+        4238,
+        4244,
+        4252,
+        4258,
+        4266,
+        4272
+      ],
+      "sum_micro": 19166095,
+      "known": 14,
+      "consecutive": 11,
+      "cues": 5,
+      "distinct": 15,
+      "eligible": true,
+      "digest": "0c464ab960bc5a32770b2aebc69e9e4757ac404b88e193bea13d861b8d39de1e",
+      "details": null,
+      "family": "BH00064",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Maryam; that until; head upon them; she may do; hairs and absence as object; from calamity; strikes; and by chance. Potential subject and finite verbs survive but the object and modifiers do not connect.",
+          "unresolved": "تا سر بر ايشان نمايد؛ موهاي ونبود را؛ از مصيبت زند",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Mary; until she raises or turns her head toward them; hairs; absence as object; from calamity; struck; as it happened.",
+          "unresolved": "موهاي ونبود را; subject and object of زند unclear",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "F05AA7D",
+      "page": 1,
+      "kind": "drift",
+      "screen": "drift",
+      "key": 17,
+      "pin": "BH00244",
+      "positions": [
+        1769,
+        1776,
+        1783,
+        1790,
+        1797,
+        1804,
+        1811,
+        1818,
+        1825,
+        1832,
+        1839,
+        1846,
+        1852,
+        1859,
+        1866
+      ],
+      "sum_micro": 16547666,
+      "known": 15,
+      "consecutive": 12,
+      "cues": 8,
+      "distinct": 12,
+      "eligible": true,
+      "digest": "5dcc21ecc50823b98259a9103ce25e97a05e51dcadc2fb5187149fc843408904",
+      "details": null,
+      "family": "BH00244",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "They said that; was written for dispatch; that in the country; object marker; that the friends from. Reporting verbs are recognizable but their embedded complements break internally.",
+          "unresolved": "در هم ارسال؛ در ديار را",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "He said that; in; also sending; it was written that; in; realms as object; that the friends from.",
+          "unresolved": "در هم ارسال; در ديار را",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "8337E00",
+      "page": 1,
+      "kind": "six",
+      "screen": "six",
+      "key": 18,
+      "pin": "BH00128",
+      "positions": [
+        2278,
+        2284,
+        2290,
+        2296,
+        2302,
+        2308,
+        2314,
+        2320,
+        2326,
+        2332,
+        2338,
+        2344,
+        2350,
+        2356,
+        2362
+      ],
+      "sum_micro": 14197839,
+      "known": 14,
+      "consecutive": 8,
+      "cues": 3,
+      "distinct": 14,
+      "eligible": true,
+      "digest": "a7d344fa5d863d27325d852e77841388aba6b84c05ccbdcf87c413e6b146bed0",
+      "details": null,
+      "family": "BH00033",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Having placed; let them not consider; and from every; the Wronged One; end of quotation; let them consider; all feet are flying; the verses as object, from. Local instructions and a nominal clause do not bridge the quote ending.",
+          "unresolved": "واز هر المظلوم انتهي؛ ايات را از",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Having left; let them disregard; and from every; the Wronged One, end of quotation; let them consider; all are quick to act or steps are flying; verses as object.",
+          "unresolved": "از هر المظلوم; جميع اقدام طائرند ambiguous",
+          "recognized": "Bahá’í idiom; specific source uncertain"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "5E4601B",
+      "page": 1,
+      "kind": "eight",
+      "screen": "eight",
+      "key": 19,
+      "pin": "BH00908",
+      "positions": [
+        444,
+        452,
+        460,
+        468,
+        476,
+        484,
+        492,
+        500,
+        508,
+        516,
+        524,
+        532,
+        540,
+        548,
+        556
+      ],
+      "sum_micro": 10467800,
+      "known": 15,
+      "consecutive": 8,
+      "cues": 4,
+      "distinct": 13,
+      "eligible": true,
+      "digest": "93e79e42d66c9729f4d8b76f78c883202063463f0662dc2a61cef2d75b10d51f",
+      "details": null,
+      "family": "BH00908",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "A petition on behalf of; to the friends; may they be; they wrote to them; now upon; may they wish; let them say on behalf of; if. The reported writing has a recipient but the preceding beneficiary phrase and subsequent particles do not join.",
+          "unresolved": "از قبل بدوستان باشند؛ حال بر؛ از قبل اگر",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "A petition on behalf of the friends; may they be; they wrote to them; now; if they wish, let them say.",
+          "unresolved": "حال بر; dangling از قبل اگر",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "A37721F",
+      "page": 1,
+      "kind": "primary",
+      "screen": "primary",
+      "key": 20,
+      "pin": "BH01092",
+      "positions": [
+        319,
+        326,
+        333,
+        340,
+        347,
+        354,
+        361,
+        368,
+        375,
+        382,
+        389,
+        396,
+        403,
+        410,
+        417
+      ],
+      "sum_micro": 11231726,
+      "known": 15,
+      "consecutive": 12,
+      "cues": 5,
+      "distinct": 15,
+      "eligible": true,
+      "digest": "1acb9f7aadafc870e3fb5257fda20609650044bf28489f15c3b4e9d733f52ba5",
+      "details": null,
+      "family": "BH01092",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Object marker; upon himself; remaining; by the Lord of the worlds; glory of the Truth; His Holiness Muhammad; by right or truly; is mine; that all. The oath-like Arabic and Persian copula do not identify a continuous subject from the intervening words.",
+          "unresolved": "بر خود باقي؛ بهاء حق حضرت محمد بحق من است",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Object marker; remaining upon oneself; by the Lord of the worlds; glory of truth; Muhammad is rightfully mine or true; that all.",
+          "unresolved": "باقي lacks governing verb; بهاء حق and بحق من ambiguous",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "4D7A023",
+      "page": 2,
+      "kind": "function_fixed",
+      "screen": "primary",
+      "key": 20,
+      "pin": "BH01092",
+      "positions": [
+        319,
+        326,
+        333,
+        340,
+        347,
+        354,
+        361,
+        382,
+        389,
+        368,
+        375,
+        396,
+        403,
+        410,
+        417
+      ],
+      "sum_micro": 2665558,
+      "known": 15,
+      "consecutive": 11,
+      "cues": 5,
+      "distinct": 15,
+      "eligible": true,
+      "digest": "6713ebef4c28214f44576b0dfd65979e4cf165337754f5e7769332bdd0aa27ef",
+      "details": {
+        "changed": 4
+      },
+      "family": "BH01092",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Keep upon oneself and Lord of the worlds coexist with names and a possible clause “is mine, that all.”",
+          "unresolved": "Baha Muhammad; bi-haqq haqq",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'Upon oneself' and 'Lord of the worlds'; 'my presence is that all' opens a subordinate clause without connecting the preceding names.",
+          "unresolved": "را, باقی and بهاء محمد بحق حق lack clear attachment",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "919FA49",
+      "page": 3,
+      "kind": "permuted",
+      "screen": "primary",
+      "key": 20,
+      "pin": "BH01092",
+      "positions": [
+        396,
+        333,
+        340,
+        410,
+        319,
+        326,
+        354,
+        403,
+        361,
+        382,
+        389,
+        347,
+        368,
+        375,
+        417
+      ],
+      "sum_micro": -16360726,
+      "known": 15,
+      "consecutive": 10,
+      "cues": 5,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "5a87077d0f5ce519de4a6d419788b775635ff2b92172aa69c7422d09d9b98d88",
+      "details": {
+        "changed": 12
+      },
+      "family": "BH01092",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "I myself, lasting, upon the worlds, glory, Muhammad, by right, Lord of truth; local formulae.",
+          "unresolved": "باقي كه را بر العالمين است بهاء محمد بحق ورب حق حضرت جميع",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "I myself remain; to whom; upon the worlds; is Bahā; Muhammad by right; Lord; truth; presence of all.",
+          "unresolved": "Roles of كه را بر and broken invocation.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "1C5424B",
+      "page": 2,
+      "kind": "next",
+      "screen": "primary",
+      "key": 20,
+      "pin": "BH01092",
+      "positions": [
+        424,
+        431,
+        438,
+        445,
+        452,
+        459,
+        466,
+        473,
+        480,
+        487,
+        494,
+        501,
+        508,
+        515,
+        522
+      ],
+      "sum_micro": -17740915,
+      "known": 15,
+      "consecutive": 4,
+      "cues": 3,
+      "distinct": 15,
+      "eligible": true,
+      "digest": "839995bd7f97b50a91ea3ebeed1ea6efe3a435ba7c3f05defdf21d168f8b6bff",
+      "details": null,
+      "family": "BH01092",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "“I seek supplication” is recoverable if one skips an extra copula, and “to him and blessing” is locally recognizable.",
+          "unresolved": "other than and adversary; not because of arising and grieving; worthy",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'I seek' and 'toward him' are readable among isolated nouns including 'adversary' and 'supplication'.",
+          "unresolved": "ودون وخصم که نه بسبب قیام ومحزون وابتهال را است and سزاوار اليه",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "37F40FC",
+      "page": 3,
+      "kind": "neighbor",
+      "screen": "primary",
+      "key": 20,
+      "pin": "BH01092",
+      "positions": [
+        320,
+        327,
+        334,
+        341,
+        348,
+        355,
+        362,
+        369,
+        376,
+        383,
+        390,
+        397,
+        404,
+        411,
+        418
+      ],
+      "sum_micro": -17603402,
+      "known": 15,
+      "consecutive": 3,
+      "cues": 2,
+      "distinct": 14,
+      "eligible": false,
+      "digest": "945ed1e8f94d2f18d1f6814b3b0e22dba48bcff9ab59eaccd0ec687d5ead630f",
+      "details": null,
+      "family": "BH01092",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Trouble, mention of recourse, knowledge, what God mentioned; they are successful; Mr. Fayyaz is attentive; the learned one or world of the people of the regions.",
+          "unresolved": "زحمت ذكر رجوع العلم ما ذكر الله علي وعالم اهل جهات",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "The trouble of mentioning; return of knowledge; what God mentioned; they are successful; Mr. Fayyaz attends to Ali and the scholar among people of the directions.",
+          "unresolved": "Role of ما, links before موفقند, and possible alternate parsing of علي وعالم.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "115DDBC",
+      "page": 1,
+      "kind": "primary",
+      "screen": "primary",
+      "key": 21,
+      "pin": "BH00312",
+      "positions": [
+        1598,
+        1605,
+        1612,
+        1619,
+        1626,
+        1633,
+        1640,
+        1647,
+        1654,
+        1661,
+        1668,
+        1675,
+        1682,
+        1689,
+        1696
+      ],
+      "sum_micro": 8589791,
+      "known": 15,
+      "consecutive": 10,
+      "cues": 7,
+      "distinct": 13,
+      "eligible": true,
+      "digest": "0fe0b3f28b338950f29e18fde25a5105d3651dbd522f4f794a1b10e26f04ac4b",
+      "details": null,
+      "family": "BH00312",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "That they be trained; that the rest; the greatest speech occur; that it descended in; the aforementioned; from completion. The embedded verbs are recognizable but their intervening complements are unattached.",
+          "unresolved": "بر؛ باقي تكلم اعظم؛ في مذكور از اتمام",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "That they be trained; that remaining; the greatest speech or speaking become; that was revealed in; mentioned; from completion.",
+          "unresolved": "بر before passive; باقي تكلم; في مذكور از اتمام",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "B980872",
+      "page": 2,
+      "kind": "function_fixed",
+      "screen": "primary",
+      "key": 21,
+      "pin": "BH00312",
+      "positions": [
+        1598,
+        1605,
+        1633,
+        1668,
+        1626,
+        1647,
+        1619,
+        1612,
+        1654,
+        1661,
+        1682,
+        1675,
+        1696,
+        1689,
+        1640
+      ],
+      "sum_micro": -5552243,
+      "known": 15,
+      "consecutive": 9,
+      "cues": 7,
+      "distinct": 13,
+      "eligible": true,
+      "digest": "89d0d646619265d4b08065b8031a3ec5b56054432cd903489de1e962f04b9e00",
+      "details": {
+        "changed": 8
+      },
+      "family": "BH00312",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "“May become greatest” and “be educated” are Persian predicates unattached to a clear subject.",
+          "unresolved": "on the remainder was sent down; mentioned in completion from speech",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'That they become greatest' and 'may be trained' are local clauses without a readable continuous construction.",
+          "unresolved": "که بر باقی نزل and که مذکور في اتمام از تکلم",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "9413011",
+      "page": 3,
+      "kind": "permuted",
+      "screen": "primary",
+      "key": 21,
+      "pin": "BH00312",
+      "positions": [
+        1633,
+        1668,
+        1661,
+        1605,
+        1647,
+        1675,
+        1619,
+        1626,
+        1612,
+        1598,
+        1689,
+        1682,
+        1696,
+        1640,
+        1654
+      ],
+      "sum_micro": -16565281,
+      "known": 15,
+      "consecutive": 7,
+      "cues": 7,
+      "distinct": 13,
+      "eligible": true,
+      "digest": "cc353b8b498845a5546139835fbcc79af86817023e401b018e2602cb120b583c",
+      "details": {
+        "changed": 14
+      },
+      "family": "BH00312",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Remained, descended, greatest, education, completion of speech; some Persian and Arabic local phrases.",
+          "unresolved": "كه بر اعظم في شوند كه تربيت كه از مذكور",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Remaining; was sent down; the Most Great; should become; education; from the mentioned; end of speech.",
+          "unresolved": "في without complement and repeated كه.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "8136AE4",
+      "page": 2,
+      "kind": "next",
+      "screen": "primary",
+      "key": 21,
+      "pin": "BH00312",
+      "positions": [
+        1703,
+        1710,
+        1717,
+        1724,
+        1731,
+        1738,
+        1745,
+        1752,
+        1759,
+        1766,
+        1773,
+        1780,
+        1787,
+        1794,
+        1801
+      ],
+      "sum_micro": -19313172,
+      "known": 15,
+      "consecutive": 1,
+      "cues": 4,
+      "distinct": 14,
+      "eligible": true,
+      "digest": "fccde36b09e84947ac2f44020c7771058288860526c2b14dc0877b320cce8d0a",
+      "details": null,
+      "family": "BH00312",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "We ask and may He have mercy on him are Arabic units; O merciful waves is a Persian vocative.",
+          "unresolved": "tab Ali; harm and cause and absence; view of meanings",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'We ask', 'may He have mercy on him', and 'O merciful waves' are local formulas without shared syntax.",
+          "unresolved": "تاب علی and ضر وسبب وعدم بود unresolved",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "32C17E5",
+      "page": 3,
+      "kind": "neighbor",
+      "screen": "primary",
+      "key": 21,
+      "pin": "BH00312",
+      "positions": [
+        1599,
+        1606,
+        1613,
+        1620,
+        1627,
+        1634,
+        1641,
+        1648,
+        1655,
+        1662,
+        1669,
+        1676,
+        1683,
+        1690,
+        1697
+      ],
+      "sum_micro": -22385547,
+      "known": 15,
+      "consecutive": 4,
+      "cues": 4,
+      "distinct": 15,
+      "eligible": true,
+      "digest": "fa42959e809626c3b7fb86b8f6491b3343da9e78b49924fd151d1affa560cda0",
+      "details": null,
+      "family": "BH00312",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "He called to someone, in a manner, did not remain, would not say, he says, before, in the Bayan; no sustained relation.",
+          "unresolved": "وبشاني از نمانده نميفرمودند قبل هر في البيان است الواح الف",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "They called someone; they would not say; He says; before every; in the Bayān; tablets, a thousand.",
+          "unresolved": "وبشاني از نمانده and attachment of قبل هر.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "C7CC71A",
+      "page": 1,
+      "kind": "primary",
+      "screen": "primary",
+      "key": 22,
+      "pin": "BH00010",
+      "positions": [
+        7842,
+        7849,
+        7856,
+        7863,
+        7870,
+        7877,
+        7884,
+        7891,
+        7898,
+        7905,
+        7912,
+        7919,
+        7926,
+        7933,
+        7940
+      ],
+      "sum_micro": 8210156,
+      "known": 15,
+      "consecutive": 10,
+      "cues": 6,
+      "distinct": 13,
+      "eligible": true,
+      "digest": "ea7f60e3ddf735c8875a978997c0091ce6fe209391ca4d6cb3e8fa36bb38e5a5",
+      "details": null,
+      "family": "BH00010",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "No, in service; in a servant; that perhaps; that enumeration of a beloved; tablets in all the world; a hundred thousand. Local nominal groups lack a coherent predicate.",
+          "unresolved": "لا في خدمة في خادم؛ كه شايد كه؛ احصاي محبوبي",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Not in service; in a servant; perhaps; counting; a beloved; tablets throughout the world; a hundred thousand.",
+          "unresolved": "خادم كه شايد كه احصاي lacks construction or verb",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "24514CE",
+      "page": 2,
+      "kind": "function_fixed",
+      "screen": "primary",
+      "key": 22,
+      "pin": "BH00010",
+      "positions": [
+        7842,
+        7849,
+        7856,
+        7863,
+        7905,
+        7877,
+        7933,
+        7891,
+        7940,
+        7926,
+        7912,
+        7919,
+        7870,
+        7884,
+        7898
+      ],
+      "sum_micro": -7179206,
+      "known": 15,
+      "consecutive": 9,
+      "cues": 6,
+      "distinct": 13,
+      "eligible": true,
+      "digest": "73f5dcda7b1fa888201f65096274e4b7fb2acd41fe114417e14f4d5351b799a6",
+      "details": {
+        "changed": 7
+      },
+      "family": "BH00010",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "“My beloved” and “all the Tablets” are recoverable, yet the relative markers and prepositions cannot attach throughout.",
+          "unresolved": "not in service in; world that a hundred thousand; in servant",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'In service', 'my beloved', and 'all the tablets' are local phrases.",
+          "unresolved": "لا في خدمة في, که عالم که صدهزار and در خادم شاید احصای",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "24F378E",
+      "page": 3,
+      "kind": "permuted",
+      "screen": "primary",
+      "key": 22,
+      "pin": "BH00010",
+      "positions": [
+        7856,
+        7842,
+        7905,
+        7919,
+        7933,
+        7940,
+        7849,
+        7926,
+        7870,
+        7884,
+        7863,
+        7898,
+        7912,
+        7891,
+        7877
+      ],
+      "sum_micro": -18717967,
+      "known": 15,
+      "consecutive": 5,
+      "cues": 6,
+      "distinct": 13,
+      "eligible": true,
+      "digest": "c9762abc20930f1318c50c4ecbeb96da72276b130ac5a4320b1af32807c19845",
+      "details": {
+        "changed": 15
+      },
+      "family": "BH00010",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Service, no beloved in the world, a hundred thousand, in all, servant, perhaps, in counting Tablets; only local ties.",
+          "unresolved": "خدمة لا محبوبي در عالم صدهزار في جميع خادم شايد في احصاي الواح كه كه",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Service; no; my beloved in the world; a hundred thousand; in all; servant; perhaps; in counting the tablets.",
+          "unresolved": "Relation of numbers, servant, and repeated كه.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "7B02353",
+      "page": 2,
+      "kind": "next",
+      "screen": "primary",
+      "key": 22,
+      "pin": "BH00010",
+      "positions": [
+        7947,
+        7954,
+        7961,
+        7968,
+        7975,
+        7982,
+        7989,
+        7996,
+        8003,
+        8010,
+        8017,
+        8024,
+        8031,
+        8038,
+        8045
+      ],
+      "sum_micro": -18130328,
+      "known": 15,
+      "consecutive": 1,
+      "cues": 1,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "f3aca14496bb6096bad8d475290f30c4bf3f54f6e31b0c8321bcdeea4c34ac99",
+      "details": null,
+      "family": "BH00010",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Germination in his hand and “His saying: He is the oppressed” are local phrases but the faithful acting on truth does not join them.",
+          "unresolved": "an-hazrat; ahadiyya; their Euphrates of meeting",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'Growth is in his hand' and 'his saying: He is the wronged one' are isolated possible joins.",
+          "unresolved": "حقرا عمل اهل هست and شیخ انحضرت احدیه ایشان فرات لقا",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "726127A",
+      "page": 3,
+      "kind": "neighbor",
+      "screen": "primary",
+      "key": 22,
+      "pin": "BH00010",
+      "positions": [
+        7843,
+        7850,
+        7857,
+        7864,
+        7871,
+        7878,
+        7885,
+        7892,
+        7899,
+        7906,
+        7913,
+        7920,
+        7927,
+        7934,
+        7941
+      ],
+      "sum_micro": -9754889,
+      "known": 15,
+      "consecutive": 5,
+      "cues": 1,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "06dc5437a17e039e520599899483c16e5de7ac015d00b1c465a611e4ec153f1a",
+      "details": null,
+      "family": "BH00010",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "That you be, care of the Cause, heavens, for I, people of truth, disagreement, your beloved, he says, body through deeds because of soul.",
+          "unresolved": "تكونوا عناية الامر السموات فاني از اهل حق اختلاف ومحبوبكم ميفرمايد جسد باعمال بسبب جان",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "You be; care; the Cause; heavens; for I; among people of truth; disagreement; your beloved; He says; body by deeds because of soul.",
+          "unresolved": "Joins through فاني and link between body and the causal phrases.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "5D09CFC",
+      "page": 1,
+      "kind": "primary",
+      "screen": "primary",
+      "key": 23,
+      "pin": "BH00403",
+      "positions": [
+        27,
+        34,
+        41,
+        48,
+        55,
+        62,
+        69,
+        76,
+        83,
+        90,
+        97,
+        104,
+        111,
+        118,
+        125
+      ],
+      "sum_micro": 7358797,
+      "known": 14,
+      "consecutive": 8,
+      "cues": 4,
+      "distinct": 14,
+      "eligible": true,
+      "digest": "6ec90d0ab2ff351a126528f92c1241fad70e053670a817f759cf19065f58463d",
+      "details": null,
+      "family": "BH00403",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Which or she; he does not love manifestation; from those brought near among the servants; will with sight; and transgressors and veiled; God as object; prohibition. A local negated clause does not account for the changing noun roles.",
+          "unresolved": "التي؛ مشية ببصر؛ ومحجوب الله را منع",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Which; he does not love the manifestation; among the near servants; volition; with sight; transgressors; and veiled; God; prevent.",
+          "unresolved": "Relative antecedent and agreement unclear; مشية ببصر ومعتدين; final mixed-language object",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "0CA870B",
+      "page": 2,
+      "kind": "function_fixed",
+      "screen": "primary",
+      "key": 23,
+      "pin": "BH00403",
+      "positions": [
+        76,
+        34,
+        90,
+        27,
+        55,
+        62,
+        69,
+        111,
+        41,
+        83,
+        104,
+        97,
+        48,
+        118,
+        125
+      ],
+      "sum_micro": -4123840,
+      "known": 14,
+      "consecutive": 7,
+      "cues": 4,
+      "distinct": 14,
+      "eligible": true,
+      "digest": "e4ba7b924912c910d1a204319695bb99553d03d82bdf9c3ecaddbcd4346bdaa9",
+      "details": {
+        "changed": 9
+      },
+      "family": "BH00403",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "“Among those brought near” and “he loves” are local units; Persian “prevent the manifestation” follows.",
+          "unresolved": "la bi-basar allati; volition and veiled and transgressors",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'From those brought near', 'God loves' or 'loves from God', and 'prevent the manifestation' are only local possibilities.",
+          "unresolved": "لا ببصر التي and مشية ومحجوب ومعتدين",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "2CF5E28",
+      "page": 3,
+      "kind": "permuted",
+      "screen": "primary",
+      "key": 23,
+      "pin": "BH00403",
+      "positions": [
+        55,
+        76,
+        27,
+        62,
+        69,
+        90,
+        118,
+        41,
+        111,
+        48,
+        83,
+        125,
+        34,
+        104,
+        97
+      ],
+      "sum_micro": -14382388,
+      "known": 14,
+      "consecutive": 3,
+      "cues": 4,
+      "distinct": 14,
+      "eligible": true,
+      "digest": "1e70c6d4714c98b8f1c5a09d2e231684f94679b8cf7b3be1973eff9267894695",
+      "details": {
+        "changed": 14
+      },
+      "family": "BH00403",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Of the servants, the near ones, God loves, manifestation, will, prohibition, veiled and transgressors; isolated joins.",
+          "unresolved": "التي المقربين من ببصر را الظهور مشية منع لا ومحجوب ومعتدين",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Among the servants; those brought near; with sight; God loves; manifestation; will; prevention; veiled and aggressors.",
+          "unresolved": "Relative التي lacks predicate, and Persian را separates Arabic pieces.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "454282E",
+      "page": 2,
+      "kind": "next",
+      "screen": "primary",
+      "key": 23,
+      "pin": "BH00403",
+      "positions": [
+        132,
+        139,
+        146,
+        153,
+        160,
+        167,
+        174,
+        181,
+        188,
+        195,
+        202,
+        209,
+        216,
+        223,
+        230
+      ],
+      "sum_micro": -19284581,
+      "known": 15,
+      "consecutive": 3,
+      "cues": 4,
+      "distinct": 14,
+      "eligible": true,
+      "digest": "76f0307683299278c9f0b03a9b36aa2a86cdcc01d38553d01a69f8942e65cc2c",
+      "details": null,
+      "family": "BH00403",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Heard that al-ta goes with fierce wrath and in heedlessness, but the verbs of showing and doing do not connect the nominal material.",
+          "unresolved": "al-ta; each compassion; corruption",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'Entered and heard that'; later 'with severe wrath' and 'in the tablets' lack a continuous predicate.",
+          "unresolved": "الطاء and شفقت through کند وفساد unresolved in context",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "6E23E3D",
+      "page": 3,
+      "kind": "neighbor",
+      "screen": "primary",
+      "key": 23,
+      "pin": "BH00403",
+      "positions": [
+        28,
+        35,
+        42,
+        49,
+        56,
+        63,
+        70,
+        77,
+        84,
+        91,
+        98,
+        105,
+        112,
+        119,
+        126
+      ],
+      "sum_micro": -20585737,
+      "known": 14,
+      "consecutive": 0,
+      "cues": 0,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "be8a2329f2bb7ae58ec89dc080454d4c160cb050e1928570c3bbf233a1f1570f",
+      "details": null,
+      "family": "BH00403",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Preceded, he dares, its manifestation, His servants, kingdom; he said; the heedless occurs at the end.",
+          "unresolved": "سبقت يتجاسر اظهاره قال اعتدي كذلك ظاهر وظالمين ملاحظه سكر غافل كرده",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Preceded; he dares reveal it; His servants; the kingdom; he said; I transgress; our Lord; manifest; heedless.",
+          "unresolved": "Joins between Arabic clauses and Persian ملاحظه ... كرده.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "BE950E4",
+      "page": 1,
+      "kind": "other_raw",
+      "screen": "other_raw",
+      "key": 24,
+      "pin": "BH00778",
+      "positions": [
+        130,
+        137,
+        144,
+        151,
+        158,
+        165,
+        172,
+        179,
+        186,
+        193,
+        200,
+        207,
+        214,
+        221,
+        228
+      ],
+      "sum_micro": 8126505,
+      "known": 14,
+      "consecutive": 4,
+      "cues": 3,
+      "distinct": 14,
+      "eligible": false,
+      "digest": "daf94082fd11634e23f9296ae620b9a75a8337359395da9703bdc0d1ca236156",
+      "details": null,
+      "family": "BH00778",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "And you manifested him or it; all by it; and your commands and good pleasure; they fasted and disbelieved; your words; he wanted you; in; by your command; and you sent him with what descended in. Local predicates work but their intervening objects and prepositions fail to join.",
+          "unresolved": "كل به؛ واوامرك ورضائك؛ كلماتك ارادك في بامرك",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "And you manifested him; all; through him; your commands and good pleasure; they fasted and disbelieved your words; and you sent him with what was revealed.",
+          "unresolved": "كل به; attachment of واوامرك ورضائك; ارادك في بامرك",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "EED0DA6",
+      "page": 2,
+      "kind": "function_fixed",
+      "screen": "other_raw",
+      "key": 24,
+      "pin": "BH00778",
+      "positions": [
+        158,
+        186,
+        144,
+        172,
+        207,
+        200,
+        151,
+        179,
+        214,
+        193,
+        137,
+        130,
+        221,
+        165,
+        228
+      ],
+      "sum_micro": -7958179,
+      "known": 14,
+      "consecutive": 3,
+      "cues": 3,
+      "distinct": 14,
+      "eligible": false,
+      "digest": "1325c6f401f4909bde316eeff94259287309cab81dd6fe84008d9db7bdc6c95c",
+      "details": {
+        "changed": 11
+      },
+      "family": "BH00778",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "“You sent him by Your command” and “you manifested him” occur among disconnected pronouns, nouns and verbs.",
+          "unresolved": "Your good pleasure; desired You by it; with what is in every; descended they fasted",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'They disbelieved; I sent him at your command' is a local join; later 'I manifested him' has no continuous construction with the rest.",
+          "unresolved": "ارادك به, واوامرك كلماتك بما في كل and نزل صاموا في",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "1C1C201",
+      "page": 3,
+      "kind": "permuted",
+      "screen": "other_raw",
+      "key": 24,
+      "pin": "BH00778",
+      "positions": [
+        193,
+        158,
+        186,
+        200,
+        172,
+        207,
+        179,
+        214,
+        137,
+        221,
+        151,
+        165,
+        228,
+        130,
+        144
+      ],
+      "sum_micro": -17796317,
+      "known": 14,
+      "consecutive": 2,
+      "cues": 3,
+      "distinct": 14,
+      "eligible": false,
+      "digest": "86d5b7cd0d843f2667d77015ecfec9ef5bda43d20495c040023bb887e1a59f92",
+      "details": {
+        "changed": 15
+      },
+      "family": "BH00778",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Your pleasure, wanted you, by your command, they disbelieved, you sent him, your words, he descended, they fasted; scattered predicates.",
+          "unresolved": "في ورضائك بما كل واوامرك صاموا في واظهرته به",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Your good pleasure; He wanted you; by Your command; they disbelieved; You sent him; Your words; they fasted; You manifested him by ...",
+          "unresolved": "Missing prepositional objects and links from كلماتك to اوامرك.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "5388C1C",
+      "page": 2,
+      "kind": "next",
+      "screen": "other_raw",
+      "key": 24,
+      "pin": "BH00778",
+      "positions": [
+        235,
+        242,
+        249,
+        256,
+        263,
+        270,
+        277,
+        284,
+        291,
+        298,
+        305,
+        312,
+        319,
+        326,
+        333
+      ],
+      "sum_micro": -17030962,
+      "known": 15,
+      "consecutive": 1,
+      "cues": 1,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "234ae660b340b125781f7e3f247fc9728b7bc98c0ded011cce212ad38938b855",
+      "details": null,
+      "family": "BH00778",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "“You/I turned” and “I created it” are possible local verbs; the world comes near a relative-style clause but the center is disconnected.",
+          "unresolved": "by a hem from what reached you; I appears befits; manifested; by that ran and ceased",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'I turned to the hem' and 'what reached you' are locally legible; 'the world' may be what he created.",
+          "unresolved": "عما وصلك اني يظهر يليق تجليت هذا بان جري وانقطع disrupts the syntax",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "7399CE4",
+      "page": 3,
+      "kind": "neighbor",
+      "screen": "other_raw",
+      "key": 24,
+      "pin": "BH00778",
+      "positions": [
+        131,
+        138,
+        145,
+        152,
+        159,
+        166,
+        173,
+        180,
+        187,
+        194,
+        201,
+        208,
+        215,
+        222,
+        229
+      ],
+      "sum_micro": -18243727,
+      "known": 13,
+      "consecutive": 1,
+      "cues": 2,
+      "distinct": 14,
+      "eligible": false,
+      "digest": "7f64f967d853440ce2babf88a11b77aabc0655b2e41b471156043eb3ca49a2e1",
+      "details": null,
+      "family": "BH00778",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "By your sovereignty, the directions, so that we might know you, the Book, you singled him out, you enabled us; local ties.",
+          "unresolved": "وبما وصمت اي في بنفسك اي علي عليه كتبك",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "By Your authority; directions; by what; and You fasted; by Yourself; so that we know You; the book; You singled him out; You enabled us.",
+          "unresolved": "Repeated اي, attachment of الكتاب and كتبك.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "CAF0C1F",
+      "page": 1,
+      "kind": "other_raw",
+      "screen": "other_raw",
+      "key": 25,
+      "pin": "BH00293",
+      "positions": [
+        712,
+        719,
+        726,
+        733,
+        740,
+        747,
+        754,
+        761,
+        768,
+        775,
+        782,
+        789,
+        796,
+        803,
+        810
+      ],
+      "sum_micro": 7587665,
+      "known": 14,
+      "consecutive": 9,
+      "cues": 3,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "8ac9ad0eb49ee8c6bf1ee9ad9b28521a091fa4d059f7322c36007ec6f9b7a495",
+      "details": null,
+      "family": "BH00293",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Luminary of radiance; and kill; must; a cause of causes; fitting that; this upon a book; compassionately; indeed he is. The changes of predicate and language leave several unattached units.",
+          "unresolved": "نير اشراق؛ وقتل نمايد؛ سبب اسبابيست سزاوار كه؛ مشفقانه",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Luminary of radiance; may he kill; it must; it is the cause of causes; worthy; this is upon a book; compassionately; indeed he.",
+          "unresolved": "سزاوار كه هذا; مشفقانه attachment",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "44A1A54",
+      "page": 2,
+      "kind": "function_fixed",
+      "screen": "other_raw",
+      "key": 25,
+      "pin": "BH00293",
+      "positions": [
+        747,
+        754,
+        726,
+        803,
+        761,
+        740,
+        789,
+        719,
+        768,
+        796,
+        782,
+        775,
+        712,
+        733,
+        810
+      ],
+      "sum_micro": -17979723,
+      "known": 14,
+      "consecutive": 3,
+      "cues": 3,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "b922f9e86b439acc33331a252809454f68337e21cbde5339381bedb3b39165f0",
+      "details": {
+        "changed": 11
+      },
+      "family": "BH00293",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "“Is cause of causes” opens a possible predicate; Book of Illumination and “upon this” stand locally.",
+          "unresolved": "and killing that he; worthy must; compassionately; nayyir; he",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'Is a cause of causes' is a Persian nominal predicate; 'on this basis' is locally intelligible.",
+          "unresolved": "وقتل انه سزاوار باید, کتاب اشراق and نیر نماید هو lack clear links",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "FBFA3E8",
+      "page": 3,
+      "kind": "permuted",
+      "screen": "other_raw",
+      "key": 25,
+      "pin": "BH00293",
+      "positions": [
+        747,
+        754,
+        803,
+        761,
+        810,
+        740,
+        789,
+        726,
+        782,
+        719,
+        796,
+        775,
+        712,
+        768,
+        733
+      ],
+      "sum_micro": -28291492,
+      "known": 14,
+      "consecutive": 3,
+      "cues": 3,
+      "distinct": 15,
+      "eligible": true,
+      "digest": "18cd1c65bc5a126ab037957626b78596fa903e268fea05a910abbc2ffbe3e072",
+      "details": {
+        "changed": 15
+      },
+      "family": "BH00293",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "It is the cause of causes, indeed he, worthy, he must, book, killing, on radiance, compassionately, this luminary; no continuous parse.",
+          "unresolved": "انه سزاوار هو بايد كتاب وقتل علي اشراق مشفقانه هذا نير كه نمايد",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "It is the cause of causes; indeed he; fitting; he; must; book; killing; Ali or upon; Ishrāq; compassionately; this luminary; may do.",
+          "unresolved": "Joins between languages around سزاوار and book through luminary.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "CFC2C9B",
+      "page": 2,
+      "kind": "next",
+      "screen": "other_raw",
+      "key": 25,
+      "pin": "BH00293",
+      "positions": [
+        817,
+        824,
+        831,
+        838,
+        845,
+        852,
+        859,
+        866,
+        873,
+        880,
+        887,
+        894,
+        901,
+        908,
+        915
+      ],
+      "sum_micro": -14207701,
+      "known": 15,
+      "consecutive": 1,
+      "cues": 2,
+      "distinct": 14,
+      "eligible": false,
+      "digest": "2976fc10ad439708d9ef870c77300c70359ea0c78fd54465e6b9d72a4f6ab11c",
+      "details": null,
+      "family": "BH00293",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "It would happen and this oppressed one recur, with local “my helper” and “he mentions, we ask.”",
+          "unresolved": "acceptance and every; certainty stronger; to that same",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "'Would happen' and 'this wronged one' recur near 'acceptance' and 'assurance'; no continuous clause.",
+          "unresolved": "الناظر است, اطمینانی اشد, وبهمان ناصر من",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "F6D322E",
+      "page": 3,
+      "kind": "neighbor",
+      "screen": "other_raw",
+      "key": 25,
+      "pin": "BH00293",
+      "positions": [
+        713,
+        720,
+        727,
+        734,
+        741,
+        748,
+        755,
+        762,
+        769,
+        776,
+        783,
+        790,
+        797,
+        804,
+        811
+      ],
+      "sum_micro": -25761190,
+      "known": 14,
+      "consecutive": 8,
+      "cues": 4,
+      "distinct": 14,
+      "eligible": true,
+      "digest": "4ca76bddd5165c02cef6a7be3b4641b613dc51b6bccecec04569710000e3b3ec",
+      "details": null,
+      "family": "BH00293",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "May [he] unite; reform and its benefit appear amid disconnected particles; God knows, He is the One.",
+          "unresolved": "وما ودر كل اصلاح كه نبوده منفعتش ما ما",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Let [him] unite, and what, and in every reform that was not, its benefit; God is knowing, He is the Single.",
+          "unresolved": "Repeated ما and joins in Persian stretch.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "B0BBE36",
+      "page": 1,
+      "kind": "paired",
+      "screen": "paired",
+      "key": 26,
+      "pin": "BH02097",
+      "positions": [
+        242,
+        250,
+        256,
+        262,
+        270,
+        278,
+        284,
+        292,
+        298,
+        306,
+        312,
+        318,
+        326,
+        332,
+        340
+      ],
+      "sum_micro": 22446751,
+      "known": 15,
+      "consecutive": 11,
+      "cues": 3,
+      "distinct": 15,
+      "eligible": true,
+      "digest": "5ce658b79772f4ed4d42ac26b179192f8fdeacba4451afceabec9c7b32791bdb",
+      "details": null,
+      "family": "BH02097",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Speaking; hearts and spirits as object; from the veiled; say, God; any one; by this firm one; and he is the knower; the seas. The imperative and epithet do not resolve the Persian object or final Arabic noun.",
+          "unresolved": "ناطق قلوب وارواح را؛ قل الله من احد؛ العالم البحار",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Speaker; hearts and spirits as object; from the veiled; say God; anyone; by this firm one; he is the knower; seas.",
+          "unresolved": "ناطق قلوب وارواح را; الله من احد; البحار unattached or malformed genitive",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "FF32B31",
+      "page": 1,
+      "kind": "drift",
+      "screen": "drift",
+      "key": 27,
+      "pin": "BH00004",
+      "positions": [
+        24678,
+        24685,
+        24692,
+        24699,
+        24706,
+        24714,
+        24721,
+        24728,
+        24735,
+        24742,
+        24749,
+        24756,
+        24763,
+        24770,
+        24777
+      ],
+      "sum_micro": 18405905,
+      "known": 15,
+      "consecutive": 12,
+      "cues": 5,
+      "distinct": 14,
+      "eligible": true,
+      "digest": "543d830a9e7378fb44bc319adbe9338d50f10ced67cba2d4ce9de79497019884",
+      "details": null,
+      "family": "BB00060",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "Mightiest of all; by him; himself; from the presence of a manifestation; appears from; for you are; away from him; that manifestation; until. The local emergence phrase is interrupted and the pronouns do not have clear syntactic roles.",
+          "unresolved": "اعز كل به نفسه؛ يظهر من فانكم عنه",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "Most precious; all; by him; himself; at a manifestation that appears; indeed you; from him; that manifestation; until.",
+          "unresolved": "اعز كل به نفسه; من فانكم; عنه ذلك",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "43BC0CF",
+      "page": 1,
+      "kind": "six",
+      "screen": "six",
+      "key": 28,
+      "pin": "BH00231",
+      "positions": [
+        633,
+        639,
+        645,
+        651,
+        657,
+        663,
+        669,
+        675,
+        681,
+        687,
+        693,
+        699,
+        705,
+        711,
+        717
+      ],
+      "sum_micro": 13361786,
+      "known": 15,
+      "consecutive": 11,
+      "cues": 5,
+      "distinct": 15,
+      "eligible": true,
+      "digest": "125072d823f54cfc6ac2927320b879468625fd1597f13eb69b9b3bb48d4eaa9a",
+      "details": null,
+      "family": "BH00231",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "It is awareness; an oath or kind; from a person; self; let him not do; in all; to him; captive of God; upon; indeed he does not. Several local complements have no governing predicate.",
+          "unresolved": "قسم از نفسي خود؛ در جميع باو؛ اسير الله علي",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "It is heedfulness; oath or division; from a person; may he not display himself; in all; captive; God; that he does not.",
+          "unresolved": "قسم از نفسي; در جميع باو; علي انه",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "E50BDDF",
+      "page": 1,
+      "kind": "eight",
+      "screen": "eight",
+      "key": 29,
+      "pin": "BH00406",
+      "positions": [
+        271,
+        279,
+        287,
+        295,
+        303,
+        311,
+        319,
+        327,
+        335,
+        343,
+        351,
+        359,
+        367,
+        375,
+        383
+      ],
+      "sum_micro": 9831466,
+      "known": 11,
+      "consecutive": 8,
+      "cues": 6,
+      "distinct": 13,
+      "eligible": true,
+      "digest": "31db7977f07c3e3eda97e64f0289732389485e6a12d010c3109609662c170537",
+      "details": null,
+      "family": "BH00406",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "It has become that; with; though they are from them; by his sleep; end it or indeed; in everything; God's remembrance; if or that remembrance has been made. The reporting fragments do not explain the central mixed-language material.",
+          "unresolved": "مع حلوكه منهايند بنومه انهيا",
+          "recognized": "-"
+        },
+        {
+          "rating": 1,
+          "gloss": "It has become; with; who are of them; in everything mention of God; if mention has been made.",
+          "unresolved": "مع حلوكه; بنومه انهيا",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "99F4F14",
+      "page": 1,
+      "kind": "authored",
+      "screen": "ar",
+      "key": "A01",
+      "pin": "A01",
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "sum_micro": -1859990,
+      "known": 8,
+      "consecutive": 0,
+      "cues": 1,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "4f3cdcb3bd8bfb0967edeffb6049834bb11a8498cfa644c55bade3383a6630a0",
+      "details": null,
+      "family": null,
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "The library worker returned the chair to its place after the girl left the room and left a blue slip under the table. The girl is the understood subject of the second subordinate verb.",
+          "unresolved": "-",
+          "recognized": "-"
+        },
+        {
+          "rating": 3,
+          "gloss": "The library worker returned the chair to its place after the girl left the hall and left a blue slip under the table.",
+          "unresolved": "—",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "uid": "F6D8E4F",
+      "page": 2,
+      "kind": "authored",
+      "screen": "ar",
+      "key": "A02",
+      "pin": "A02",
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "sum_micro": -1280929,
+      "known": 13,
+      "consecutive": 1,
+      "cues": 1,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "64b1c22a7bd4b802729159a20267583e16c80a842408f056f2a4a974fcc9cca8",
+      "details": null,
+      "family": null,
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "Samer waited for the bus near the bakery until he caught sight of his son waving to him from the small window next to the driver.",
+          "unresolved": "-",
+          "recognized": "-"
+        },
+        {
+          "rating": 3,
+          "gloss": "Samer waited for the bus near the bakery until he glimpsed his son waving to him from the small window next to the driver; the waving clause describes the son.",
+          "unresolved": "-",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "uid": "7701A89",
+      "page": 3,
+      "kind": "authored",
+      "screen": "ar",
+      "key": "A03",
+      "pin": "A03",
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "sum_micro": -4444659,
+      "known": 9,
+      "consecutive": 0,
+      "cues": 2,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "1640c385e38584410e36ca0fbefc2bf0578485a43a38ca513a022ff184e3ab94",
+      "details": null,
+      "family": null,
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "Layla spread a thick towel on the windowsill so her shoes would dry before evening practice.",
+          "unresolved": "-",
+          "recognized": "-"
+        },
+        {
+          "rating": 3,
+          "gloss": "Layla spread a thick towel on the windowsill so her shoe would dry before evening practice; Layla is subject of spread and shoe of dry.",
+          "unresolved": "-",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "uid": "90A6083",
+      "page": 1,
+      "kind": "authored",
+      "screen": "ar",
+      "key": "A04",
+      "pin": "A04",
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "sum_micro": -678679,
+      "known": 10,
+      "consecutive": 1,
+      "cues": 2,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "fd9585875561c3127fb4efc90f46540d6239cd1d8488c0737673b3813b6167ea",
+      "details": null,
+      "family": null,
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "The tailor sat beside the customer and asked him whether he preferred an inside pocket for carrying keys while riding a bicycle. The question and purpose phrase attach to the asking and pocket respectively.",
+          "unresolved": "-",
+          "recognized": "-"
+        },
+        {
+          "rating": 3,
+          "gloss": "The tailor sat beside the customer and asked him whether he preferred an inside pocket for carrying keys while riding a bicycle.",
+          "unresolved": "—",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "uid": "A78AF5B",
+      "page": 2,
+      "kind": "authored",
+      "screen": "ar",
+      "key": "A05",
+      "pin": "A05",
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "sum_micro": -1457604,
+      "known": 11,
+      "consecutive": 4,
+      "cues": 2,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "406195a480a59cb056b27d4ca38c8c220f6185887526fd28126a52013f339ab5",
+      "details": null,
+      "family": null,
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "The gardener lifted the mint pot off the steps when he saw water leaking from it toward the house entrance.",
+          "unresolved": "-",
+          "recognized": "-"
+        },
+        {
+          "rating": 3,
+          "gloss": "The gardener lifted the mint pot off the stairs when he saw water leaking from it toward the entrance of the house; temporal clause embeds what he saw.",
+          "unresolved": "-",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "uid": "BFF2AF9",
+      "page": 3,
+      "kind": "authored",
+      "screen": "ar",
+      "key": "A06",
+      "pin": "A06",
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "sum_micro": -3270770,
+      "known": 11,
+      "consecutive": 1,
+      "cues": 2,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "c9e5f07b9fc72c5faf1117f701b9cbddadeb4c983d0a05e67d059a76697c7c98",
+      "details": null,
+      "family": null,
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "The nurse left her colleague a short note explaining why she moved the fan from the shared room to the hallway.",
+          "unresolved": "-",
+          "recognized": "-"
+        },
+        {
+          "rating": 3,
+          "gloss": "The nurse left her colleague a short message explaining why the fan was moved from the shared room to the hallway; she is subject of both finite verbs.",
+          "unresolved": "-",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "uid": "C48704F",
+      "page": 1,
+      "kind": "uninterrupted",
+      "screen": "ar",
+      "key": "ar01",
+      "pin": "BH00875",
+      "positions": [
+        520,
+        521,
+        522,
+        523,
+        524,
+        525,
+        526,
+        527,
+        528,
+        529,
+        530,
+        531,
+        532,
+        533,
+        534
+      ],
+      "sum_micro": 8697758,
+      "known": 15,
+      "consecutive": 10,
+      "cues": 3,
+      "distinct": 13,
+      "eligible": false,
+      "digest": "1c36724399106c469b85e7e855869c6a682e82c0143ff4a1328ce180e91affbe",
+      "details": null,
+      "family": "BH00875",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "You do not reflect; say to whoever turned aside, do you see yourself upon a matter; a preserved tablet; say, then be fair. The question breaks at the negation before the tablet phrase.",
+          "unresolved": "لا و before لوح محفوظ",
+          "recognized": "Qur'anic expression “preserved tablet” (85:22), local only"
+        },
+        {
+          "rating": 1,
+          "gloss": "Do you not reflect? Say to him who turned away: do you see yourself upon a matter? Protected tablet; say, judge fairly.",
+          "unresolved": "لا ولوح breaks the question",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "72E8781",
+      "page": 2,
+      "kind": "uninterrupted",
+      "screen": "ar",
+      "key": "ar02",
+      "pin": "BH01279",
+      "positions": [
+        361,
+        362,
+        363,
+        364,
+        365,
+        366,
+        367,
+        368,
+        369,
+        370,
+        371,
+        372,
+        373,
+        374,
+        375
+      ],
+      "sum_micro": 1600778,
+      "known": 14,
+      "consecutive": 4,
+      "cues": 4,
+      "distinct": 14,
+      "eligible": true,
+      "digest": "c8dfa7793c79cdf4e7c57c7d32a0541772205c0236099fa69e50c0a2e41bb9e5",
+      "details": null,
+      "family": "BH01279",
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "On the day when minds are shaken, souls are crushed and the eyes of the worlds stare fixedly, as you see in that … .",
+          "unresolved": "-",
+          "recognized": "Resembles Quran 14:42 in the fixed gaze, with different wording."
+        },
+        {
+          "rating": 3,
+          "gloss": "'The day on which minds are unsettled, souls are crushed and the eyes of the worlds stare, as you see in that ...'; coordinated clauses describe the day.",
+          "unresolved": "يوم الذي is irregular for 'the day on which'",
+          "recognized": "Qur’anic diction, especially 14:42; no exact quotation identified"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "uid": "C0B1EA5",
+      "page": 3,
+      "kind": "uninterrupted",
+      "screen": "ar",
+      "key": "ar03",
+      "pin": "BH00327",
+      "positions": [
+        1475,
+        1476,
+        1477,
+        1478,
+        1479,
+        1480,
+        1481,
+        1482,
+        1483,
+        1484,
+        1485,
+        1486,
+        1487,
+        1488,
+        1489
+      ],
+      "sum_micro": 15947603,
+      "known": 15,
+      "consecutive": 10,
+      "cues": 2,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "afd3a4d41940b0d8c477b0ecd25a3632f0f240aaacafcea64f5da11ea369cc89",
+      "details": null,
+      "family": "BH00327",
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "[The] spirit from the former and latter ones; then after that the wondrous spirit breathed into the forms of all contingent beings, to [edge].",
+          "unresolved": "-",
+          "recognized": "-"
+        },
+        {
+          "rating": 3,
+          "gloss": "The Spirit, from the first and the last; then after that the Wondrous spirit breathed into the forms of all possible beings, toward ...",
+          "unresolved": "-",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "uid": "ED8B79E",
+      "page": 1,
+      "kind": "uninterrupted",
+      "screen": "ar",
+      "key": "ar04",
+      "pin": "BH01049",
+      "positions": [
+        668,
+        669,
+        670,
+        671,
+        672,
+        673,
+        674,
+        675,
+        676,
+        677,
+        678,
+        679,
+        680,
+        681,
+        682
+      ],
+      "sum_micro": -2834463,
+      "known": 12,
+      "consecutive": 1,
+      "cues": 2,
+      "distinct": 14,
+      "eligible": false,
+      "digest": "cd6e667e69c7de3d7bcc96429566891bff86a7a02310fc5c1c6445aaff4fb0d6",
+      "details": null,
+      "family": "BH01049",
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "Which of the two is greater? Perhaps through their assent or belief the sun of fairness will rise from your hearts and you will surely be among the fair-minded. Thus We commanded and taught you. The question refers back to a pair beyond the edge.",
+          "unresolved": "The pair and the people denoted by “their” are unspecified.",
+          "recognized": "-"
+        },
+        {
+          "rating": 3,
+          "gloss": "Which of the two is greater? Perhaps by affirming them the sun of fairness will rise from your hearts and you will surely be just; thus we commanded and taught you.",
+          "unresolved": "بتصديقهم can mean by affirming them or by their affirmation",
+          "recognized": "Bahá’í idiom; specific source uncertain"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "uid": "C9A6E8D",
+      "page": 2,
+      "kind": "uninterrupted",
+      "screen": "ar",
+      "key": "ar05",
+      "pin": "BH01495",
+      "positions": [
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232
+      ],
+      "sum_micro": 5056473,
+      "known": 14,
+      "consecutive": 7,
+      "cues": 2,
+      "distinct": 14,
+      "eligible": false,
+      "digest": "04cfb0c690ecb06f0da831cba8dd0d27e79234f9fa67698f07ca6299c44d7307",
+      "details": null,
+      "family": "BH01495",
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "I came before the Face and saw the verses from their dayspring and source of revelation and the proofs from their rising place; I know the station of this testimony.",
+          "unresolved": "hadartu and a'rifu could have other persons or moods without vowels.",
+          "recognized": "-"
+        },
+        {
+          "rating": 3,
+          "gloss": "'I appeared before the Face and saw the signs from their rising place and place of revelation and the proofs from their dawning place; I know the station of this testimony'; coordinated objects and sources.",
+          "unresolved": "حضرت can mean attended; اعرف could also be imperative",
+          "recognized": "Bahá’í devotional diction; no exact work identified"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "uid": "3D5C381",
+      "page": 3,
+      "kind": "uninterrupted",
+      "screen": "ar",
+      "key": "ar06",
+      "pin": "BH01738",
+      "positions": [
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275
+      ],
+      "sum_micro": -2401418,
+      "known": 15,
+      "consecutive": 6,
+      "cues": 2,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "1bb738e44438251d522aae9128ae61f6a92063c1b1b936fec45ed42ef3f7a6b8",
+      "details": null,
+      "family": "BH01738",
+      "readings": [
+        {
+          "rating": 2,
+          "gloss": "[No/not at left edge], and by the Revealer of the verses, indeed he calls you sincerely for God's sake when the polytheists surrounded him on all sides; call [at right edge].",
+          "unresolved": "-",
+          "recognized": "-"
+        },
+        {
+          "rating": 3,
+          "gloss": "No, by the Revealer of verses, he invokes You sincerely for God's sake when the polytheists surround him on all sides; call/leave [at edge].",
+          "unresolved": "-",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "uid": "16F7D8A",
+      "page": 1,
+      "kind": "authored",
+      "screen": "fa",
+      "key": "P01",
+      "pin": "P01",
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "sum_micro": -3080303,
+      "known": 13,
+      "consecutive": 2,
+      "cues": 3,
+      "distinct": 15,
+      "eligible": true,
+      "digest": "67e4607cbdc517a3679d88fabf94de2fd88b853a064b938dd6aafd1b28d96a3d",
+      "details": null,
+      "family": null,
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "Mina stood by the window to see from which branch the cat jumps onto the neighbor's roof. The purpose clause contains an embedded question with the cat as subject.",
+          "unresolved": "-",
+          "recognized": "-"
+        },
+        {
+          "rating": 3,
+          "gloss": "Mina stood by the window to see from which branch the cat jumps onto the neighbor's roof.",
+          "unresolved": "—",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "uid": "74528B6",
+      "page": 2,
+      "kind": "authored",
+      "screen": "fa",
+      "key": "P02",
+      "pin": "P02",
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "sum_micro": -7160081,
+      "known": 13,
+      "consecutive": 2,
+      "cues": 2,
+      "distinct": 14,
+      "eligible": false,
+      "digest": "3cf95d38612debf050bcedf03f9178a291d4a8391415f9b5a0d2518dd7102af3",
+      "details": null,
+      "family": null,
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "The night watchman took the rusty key, but the storeroom door opened only with a new key.",
+          "unresolved": "-",
+          "recognized": "-"
+        },
+        {
+          "rating": 3,
+          "gloss": "The night watchman took the rusty key, but the storeroom door opened only with the new key; در is the subject 'door' after اما.",
+          "unresolved": "-",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "uid": "2964513",
+      "page": 3,
+      "kind": "authored",
+      "screen": "fa",
+      "key": "P03",
+      "pin": "P03",
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "sum_micro": -425231,
+      "known": 11,
+      "consecutive": 4,
+      "cues": 4,
+      "distinct": 15,
+      "eligible": true,
+      "digest": "f48cd0a97a0277d3ba9573f0a1b3c7ec9b6d891911199f4a4c8410e471e4b0fb",
+      "details": null,
+      "family": null,
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "Bahman brought his sister soup because the smell of fried rice was still making her feel ill.",
+          "unresolved": "-",
+          "recognized": "-"
+        },
+        {
+          "rating": 3,
+          "gloss": "Bahman brought soup for his sister because the smell of fried rice still made her feel ill; the smell is subject of the causal clause.",
+          "unresolved": "-",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "uid": "F67842E",
+      "page": 1,
+      "kind": "authored",
+      "screen": "fa",
+      "key": "P04",
+      "pin": "P04",
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "sum_micro": -2614666,
+      "known": 12,
+      "consecutive": 2,
+      "cues": 2,
+      "distinct": 14,
+      "eligible": false,
+      "digest": "89c983e7de81cc474ddc5130d3d2cc4d94b2b506f9327c20c995b6b9d6617aa1",
+      "details": null,
+      "family": null,
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "The potter's apprentice saw their own fingerprint on the bowl and smoothed that part with a sponge. Coordinated past verbs share the apprentice as subject.",
+          "unresolved": "-",
+          "recognized": "-"
+        },
+        {
+          "rating": 3,
+          "gloss": "The potter's apprentice saw his own fingerprint on the bowl and smoothed that area with a sponge.",
+          "unresolved": "—",
+          "recognized": "—"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "uid": "89983E9",
+      "page": 2,
+      "kind": "authored",
+      "screen": "fa",
+      "key": "P05",
+      "pin": "P05",
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "sum_micro": 1937718,
+      "known": 11,
+      "consecutive": 3,
+      "cues": 4,
+      "distinct": 15,
+      "eligible": true,
+      "digest": "784d272072a25d0238ca0a9ed1aa31c46d4b75ffd0e67d3f19305d54e4f51934",
+      "details": null,
+      "family": null,
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "The vendor turned off the loudspeaker because a child had fallen asleep on a chair next to the counter.",
+          "unresolved": "-",
+          "recognized": "-"
+        },
+        {
+          "rating": 3,
+          "gloss": "The salesperson switched off the loudspeaker because a child had fallen asleep on a chair by the counter; چون marks the cause.",
+          "unresolved": "-",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "uid": "A1A04A0",
+      "page": 3,
+      "kind": "authored",
+      "screen": "fa",
+      "key": "P06",
+      "pin": "P06",
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "sum_micro": -910303,
+      "known": 15,
+      "consecutive": 6,
+      "cues": 5,
+      "distinct": 14,
+      "eligible": true,
+      "digest": "f1ccf29b50043c365c4a5e41b6393b5c49e824a32168be29c9a6627cd5cc0413",
+      "details": null,
+      "family": null,
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "Rana took Uncle's old photo out of its frame to read the writing on its back.",
+          "unresolved": "-",
+          "recognized": "-"
+        },
+        {
+          "rating": 3,
+          "gloss": "Rana took the old photograph of her uncle out of the frame so she could read the writing on its back; Persian purpose clause.",
+          "unresolved": "-",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "uid": "11AF51D",
+      "page": 1,
+      "kind": "uninterrupted",
+      "screen": "fa",
+      "key": "fa01",
+      "pin": "BH01039",
+      "positions": [
+        676,
+        677,
+        678,
+        679,
+        680,
+        681,
+        682,
+        683,
+        684,
+        685,
+        686,
+        687,
+        688,
+        689,
+        690
+      ],
+      "sum_micro": 16675004,
+      "known": 15,
+      "consecutive": 10,
+      "cues": 0,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "bb0cbc919c2ceb8ac16232973d624cb1c60dbd0ea8f3d026ea1410c731124c20",
+      "details": null,
+      "family": "BH01039",
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "Your honor and the other friends must exert noble effort and earnest endeavor. Glory be upon you and your mother. The opening “item” can be read as an edge label.",
+          "unresolved": "Opening فقره may be a heading or the end of preceding material.",
+          "recognized": "-"
+        },
+        {
+          "rating": 3,
+          "gloss": "In this matter you and the other friends must exert great and earnest effort; glory be upon you and your mother.",
+          "unresolved": "—",
+          "recognized": "Bahá’í epistolary idiom; specific source uncertain"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "uid": "234F429",
+      "page": 2,
+      "kind": "uninterrupted",
+      "screen": "fa",
+      "key": "fa02",
+      "pin": "BH01571",
+      "positions": [
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196
+      ],
+      "sum_micro": 12900628,
+      "known": 15,
+      "consecutive": 9,
+      "cues": 4,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "0f0597330616d39b9a4b0365639d3ceedf8e3967d23f2c57ddc1295c60c91b7f",
+      "details": null,
+      "family": "BH01571",
+      "readings": [
+        {
+          "rating": 1,
+          "gloss": "They should consider his words, then not by creating the Bayan and what was revealed in it; because all through His word from … opens another clause.",
+          "unresolved": "not by creating the Bayan, attachment unclear",
+          "recognized": "-"
+        },
+        {
+          "rating": 2,
+          "gloss": "'Let them consider his words, instead of the creation of the Bayán and what descended in it, for all by his word from ...'; Persian exhortation and causal clause with open right edge.",
+          "unresolved": "خلق can mean creation or creatures",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": false
+    },
+    {
+      "uid": "6FB7C35",
+      "page": 3,
+      "kind": "uninterrupted",
+      "screen": "fa",
+      "key": "fa03",
+      "pin": "BH01406",
+      "positions": [
+        347,
+        348,
+        349,
+        350,
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        361
+      ],
+      "sum_micro": 904211,
+      "known": 15,
+      "consecutive": 7,
+      "cues": 2,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "8adda4d92aa958a8c23a3f91f6216ed15f0b501d02a2ad128c0d1f1de43b0dfe",
+      "details": null,
+      "family": "BH01406",
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "I had [it], and each conveys the takbir and the most wondrous, highest remembrance to Your Honor and those with you; new topic begins with what concerns.",
+          "unresolved": "-",
+          "recognized": "-"
+        },
+        {
+          "rating": 3,
+          "gloss": "I had [something], and each conveys takbir and the most wondrous, exalted remembrance to your honor and those with you; as for what concerns ...",
+          "unresolved": "-",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "uid": "CFED0EA",
+      "page": 1,
+      "kind": "uninterrupted",
+      "screen": "fa",
+      "key": "fa04",
+      "pin": "BH01350",
+      "positions": [
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183
+      ],
+      "sum_micro": 12879495,
+      "known": 15,
+      "consecutive": 12,
+      "cues": 5,
+      "distinct": 13,
+      "eligible": true,
+      "digest": "542dcd2d2791c7f76bfdd908ca7f8e147c3113743e20c4286adeca7b4a8ac9d2",
+      "details": null,
+      "family": "BH01350",
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "They should keep away from anyone in whom they perceive the scent of hatred toward the All-Glorious Beauty. The initial relative phrase identifies the same person as the avoidance complement.",
+          "unresolved": "The second از can mark the source of perception or the direction of hatred.",
+          "recognized": "-"
+        },
+        {
+          "rating": 3,
+          "gloss": "They should shun anyone from whom they perceive the scent of hatred toward the most glorious Beauty.",
+          "unresolved": "The second از can mark source or the person toward whom hatred is directed",
+          "recognized": "Bahá’í idiom; specific source uncertain"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "uid": "701B683",
+      "page": 2,
+      "kind": "uninterrupted",
+      "screen": "fa",
+      "key": "fa05",
+      "pin": "BH00374",
+      "positions": [
+        1313,
+        1314,
+        1315,
+        1316,
+        1317,
+        1318,
+        1319,
+        1320,
+        1321,
+        1322,
+        1323,
+        1324,
+        1325,
+        1326,
+        1327
+      ],
+      "sum_micro": 7682586,
+      "known": 15,
+      "consecutive": 8,
+      "cues": 2,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "f69d926f1a81321272d9990220fa21eedd27fe7aac4664e4a4dcda1da8adec9e",
+      "details": null,
+      "family": "BH00374",
+      "readings": [
+        {
+          "rating": 2,
+          "gloss": "Each is manifest, shining and distinct; the Tongue of Pre-existence spoke these words; Baha of God be upon them, but … .",
+          "unresolved": "The punctuation between the assertions is inferred.",
+          "recognized": "-"
+        },
+        {
+          "rating": 3,
+          "gloss": "'Each one is manifest, radiant and distinctive; the Tongue of Antiquity uttered this word: upon them be the glory of God, but ...'; Persian serial predicates and Arabic blessing.",
+          "unresolved": "مخصوص could be 'particular' or 'exclusive'",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    },
+    {
+      "uid": "19BA6D8",
+      "page": 3,
+      "kind": "uninterrupted",
+      "screen": "fa",
+      "key": "fa06",
+      "pin": "BH01375",
+      "positions": [
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142
+      ],
+      "sum_micro": 7701623,
+      "known": 15,
+      "consecutive": 7,
+      "cues": 2,
+      "distinct": 15,
+      "eligible": false,
+      "digest": "c34a13590fef32d1e01f6b034d65f46ebcbb98403b4f42b2c5440a4fc751ed13",
+      "details": null,
+      "family": "BH01375",
+      "readings": [
+        {
+          "rating": 3,
+          "gloss": "[It] was adorned with mention of God, exalted be His majesty, and likewise embellished with glad news of the health and safety of the friends of that land and Your Honor.",
+          "unresolved": "-",
+          "recognized": "-"
+        },
+        {
+          "rating": 2,
+          "gloss": "[It] was adorned with mention of God, exalted be His glory, and likewise embroidered with glad news of the health and safety of the friends of that land and of your honor; Persian passive predicates.",
+          "unresolved": "Scope of and your honor ambiguous.",
+          "recognized": "-"
+        }
+      ],
+      "both_ge2": true
+    }
+  ]
+}
