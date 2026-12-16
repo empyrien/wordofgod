@@ -1,0 +1,6466 @@
+{
+  "forms": {
+    "C": "01ي2",
+    "A": "0ا12",
+    "D": "01ا2",
+    "T": "مت012",
+    "M": "م012",
+    "I": "م0ت12",
+    "S": "مست012",
+    "F": "0ي1و2"
+  },
+  "literal": {
+    "groups": {
+      "BB": {
+        "pairs": {
+          "article.-A": {
+            "n": 57,
+            "right_shape": 3,
+            "exact": 3,
+            "copy": 0
+          },
+          "article.-C": {
+            "n": 57,
+            "right_shape": 1,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.-D": {
+            "n": 57,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.A+": {
+            "n": 6758,
+            "right_shape": 3,
+            "exact": 3,
+            "copy": 29
+          },
+          "article.C+": {
+            "n": 5718,
+            "right_shape": 1,
+            "exact": 0,
+            "copy": 39
+          },
+          "article.D+": {
+            "n": 13935,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 4
+          },
+          "ending.-A": {
+            "n": 9,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.-C": {
+            "n": 9,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.-D": {
+            "n": 9,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.A+": {
+            "n": 4269,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 11
+          },
+          "ending.C+": {
+            "n": 5326,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 97
+          },
+          "ending.D+": {
+            "n": 2165,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 5
+          },
+          "plain.-A": {
+            "n": 1222,
+            "right_shape": 141,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-C": {
+            "n": 1222,
+            "right_shape": 15,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-D": {
+            "n": 1222,
+            "right_shape": 18,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.A+": {
+            "n": 30426,
+            "right_shape": 141,
+            "exact": 0,
+            "copy": 59
+          },
+          "plain.C+": {
+            "n": 25798,
+            "right_shape": 15,
+            "exact": 0,
+            "copy": 51
+          },
+          "plain.D+": {
+            "n": 23545,
+            "right_shape": 18,
+            "exact": 0,
+            "copy": 15
+          }
+        },
+        "simple": [
+          [
+            [
+              "article",
+              "A",
+              "القادم",
+              "القيدوم"
+            ],
+            2
+          ],
+          [
+            [
+              "article",
+              "A",
+              "القارب",
+              "القيروب"
+            ],
+            1
+          ]
+        ],
+        "examples": [
+          [
+            "article",
+            "A",
+            "BB00005",
+            1091,
+            62
+          ],
+          [
+            "article",
+            "A",
+            "BB00005",
+            1095,
+            140
+          ],
+          [
+            "article",
+            "A",
+            "BB00005",
+            1195,
+            43
+          ]
+        ],
+        "triple": {
+          "article.AI": {
+            "results": {
+              "n": 10,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 10,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.AM": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.AS": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.AT": {
+            "results": {
+              "n": 5,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.CI": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.CM": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.DI": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.DM": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.DT": {
+            "results": {
+              "n": 4,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 4,
+              "C": 2,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.IA": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 3,
+              "frequency_available": 3,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.IC": {
+            "results": {
+              "n": 21,
+              "copy": 0,
+              "frequency": 2,
+              "frequency_available": 21,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.MA": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.MC": {
+            "results": {
+              "n": 4,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 4,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.TC": {
+            "results": {
+              "n": 4,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 4,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.TD": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.all": {
+            "results": {
+              "n": 62,
+              "copy": 0,
+              "frequency": 5,
+              "frequency_available": 62,
+              "C": 2,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.AI": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 3,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.AM": {
+            "results": {
+              "n": 19,
+              "copy": 0,
+              "frequency": 3,
+              "frequency_available": 19,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.AS": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.DI": {
+            "results": {
+              "n": 28,
+              "copy": 0,
+              "frequency": 4,
+              "frequency_available": 28,
+              "C": 13,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.DM": {
+            "results": {
+              "n": 5,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.DT": {
+            "results": {
+              "n": 4,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 4,
+              "C": 1,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.IC": {
+            "results": {
+              "n": 25,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 25,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.MC": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.all": {
+            "results": {
+              "n": 87,
+              "copy": 0,
+              "frequency": 8,
+              "frequency_available": 87,
+              "C": 14,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.AI": {
+            "results": {
+              "n": 11,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 11,
+              "C": 10,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.AM": {
+            "results": {
+              "n": 16,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 16,
+              "C": 1,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.AS": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.CI": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.DI": {
+            "results": {
+              "n": 35,
+              "copy": 0,
+              "frequency": 5,
+              "frequency_available": 35,
+              "C": 26,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.DM": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 3,
+              "C": 2,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.DT": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 3,
+              "C": 2,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.IC": {
+            "results": {
+              "n": 114,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 114,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.MA": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.MC": {
+            "results": {
+              "n": 7,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 7,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.MD": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.SA": {
+            "results": {
+              "n": 5,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.TC": {
+            "results": {
+              "n": 7,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 7,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.all": {
+            "results": {
+              "n": 209,
+              "copy": 0,
+              "frequency": 5,
+              "frequency_available": 209,
+              "C": 41,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          }
+        }
+      },
+      "rest15": {
+        "pairs": {
+          "article.-A": {
+            "n": 15,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.-C": {
+            "n": 15,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.-D": {
+            "n": 15,
+            "right_shape": 2,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.A+": {
+            "n": 35,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.C+": {
+            "n": 46,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.D+": {
+            "n": 45,
+            "right_shape": 2,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.A+": {
+            "n": 8,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.C+": {
+            "n": 25,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.D+": {
+            "n": 2,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-A": {
+            "n": 9,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-C": {
+            "n": 9,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-D": {
+            "n": 9,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.A+": {
+            "n": 110,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.C+": {
+            "n": 53,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.D+": {
+            "n": 65,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          }
+        },
+        "simple": [],
+        "examples": [],
+        "triple": {
+          "article.CT": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0,
+              "right_shape": 1
+            },
+            "successes": []
+          },
+          "article.DI": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.DM": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.SC": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.all": {
+            "results": {
+              "n": 5,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 5,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0,
+              "right_shape": 1
+            },
+            "successes": []
+          }
+        }
+      },
+      "BH": {
+        "pairs": {
+          "article.-A": {
+            "n": 45,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.-C": {
+            "n": 45,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.-D": {
+            "n": 45,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.A+": {
+            "n": 16914,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 1
+          },
+          "article.C+": {
+            "n": 47206,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 14
+          },
+          "article.D+": {
+            "n": 33586,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 10
+          },
+          "ending.-A": {
+            "n": 8,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.-C": {
+            "n": 8,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.-D": {
+            "n": 8,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.A+": {
+            "n": 8062,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 3
+          },
+          "ending.C+": {
+            "n": 6242,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 4
+          },
+          "ending.D+": {
+            "n": 1668,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 1
+          },
+          "plain.-A": {
+            "n": 5694,
+            "right_shape": 476,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-C": {
+            "n": 5694,
+            "right_shape": 81,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-D": {
+            "n": 5694,
+            "right_shape": 98,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.A+": {
+            "n": 121663,
+            "right_shape": 476,
+            "exact": 0,
+            "copy": 116
+          },
+          "plain.C+": {
+            "n": 96175,
+            "right_shape": 81,
+            "exact": 0,
+            "copy": 200
+          },
+          "plain.D+": {
+            "n": 96612,
+            "right_shape": 98,
+            "exact": 0,
+            "copy": 167
+          }
+        },
+        "simple": [],
+        "examples": [],
+        "triple": {
+          "article.AI": {
+            "results": {
+              "n": 37,
+              "copy": 0,
+              "frequency": 13,
+              "frequency_available": 37,
+              "C": 7,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.AM": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.CI": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.DM": {
+            "results": {
+              "n": 9,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 9,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.IA": {
+            "results": {
+              "n": 5,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 5,
+              "C": 1,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.IC": {
+            "results": {
+              "n": 1108,
+              "copy": 0,
+              "frequency": 78,
+              "frequency_available": 1108,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.ID": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.MC": {
+            "results": {
+              "n": 21,
+              "copy": 0,
+              "frequency": 4,
+              "frequency_available": 21,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.TC": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 3,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.TD": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.all": {
+            "results": {
+              "n": 1188,
+              "copy": 0,
+              "frequency": 95,
+              "frequency_available": 1188,
+              "C": 8,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.AI": {
+            "results": {
+              "n": 7,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 7,
+              "C": 2,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.AM": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.AT": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.DI": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.DT": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.IC": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.all": {
+            "results": {
+              "n": 15,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 15,
+              "C": 2,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.AI": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.AM": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.CI": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.CM": {
+            "results": {
+              "n": 20,
+              "copy": 0,
+              "frequency": 8,
+              "frequency_available": 20,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.DI": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.DM": {
+            "results": {
+              "n": 4,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 4,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.IA": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.IC": {
+            "results": {
+              "n": 141,
+              "copy": 0,
+              "frequency": 13,
+              "frequency_available": 141,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0,
+              "right_shape": 1
+            },
+            "successes": []
+          },
+          "plain.MA": {
+            "results": {
+              "n": 5,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 5,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.MC": {
+            "results": {
+              "n": 6,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 6,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.MD": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.TC": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.all": {
+            "results": {
+              "n": 186,
+              "copy": 0,
+              "frequency": 21,
+              "frequency_available": 186,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0,
+              "right_shape": 1
+            },
+            "successes": []
+          }
+        }
+      },
+      "related": {
+        "pairs": {
+          "article.-A": {
+            "n": 12,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.-C": {
+            "n": 12,
+            "right_shape": 3,
+            "exact": 3,
+            "copy": 0
+          },
+          "article.-D": {
+            "n": 12,
+            "right_shape": 2,
+            "exact": 1,
+            "copy": 0
+          },
+          "article.A+": {
+            "n": 5,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.C+": {
+            "n": 11,
+            "right_shape": 3,
+            "exact": 3,
+            "copy": 0
+          },
+          "article.D+": {
+            "n": 10,
+            "right_shape": 2,
+            "exact": 1,
+            "copy": 0
+          },
+          "ending.A+": {
+            "n": 2,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-A": {
+            "n": 2,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-C": {
+            "n": 2,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-D": {
+            "n": 2,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.A+": {
+            "n": 11,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.C+": {
+            "n": 12,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.D+": {
+            "n": 11,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          }
+        },
+        "simple": [
+          [
+            [
+              "article",
+              "C",
+              "العزيز",
+              "العيزوز"
+            ],
+            3
+          ],
+          [
+            [
+              "article",
+              "D",
+              "الظهار",
+              "الظيهور"
+            ],
+            1
+          ]
+        ],
+        "examples": [
+          [
+            "article",
+            "D",
+            "BB00447",
+            6,
+            34
+          ],
+          [
+            "article",
+            "C",
+            "BB00447",
+            7,
+            9
+          ],
+          [
+            "article",
+            "C",
+            "BB00448",
+            5,
+            45
+          ],
+          [
+            "article",
+            "C",
+            "BB00446",
+            7,
+            8
+          ]
+        ],
+        "triple": {
+          "article.CT": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.IC": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.all": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          }
+        }
+      },
+      "seed": {
+        "pairs": {
+          "article.-A": {
+            "n": 8,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.-C": {
+            "n": 8,
+            "right_shape": 3,
+            "exact": 1,
+            "copy": 0
+          },
+          "article.-D": {
+            "n": 8,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.A+": {
+            "n": 8,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.C+": {
+            "n": 10,
+            "right_shape": 3,
+            "exact": 1,
+            "copy": 0
+          },
+          "article.D+": {
+            "n": 6,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-A": {
+            "n": 2,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-C": {
+            "n": 2,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-D": {
+            "n": 2,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.A+": {
+            "n": 16,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.C+": {
+            "n": 9,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.D+": {
+            "n": 4,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          }
+        },
+        "simple": [
+          [
+            [
+              "article",
+              "C",
+              "الكبير",
+              "الكيبور"
+            ],
+            1
+          ]
+        ],
+        "examples": [
+          [
+            "article",
+            "C",
+            "BB00420",
+            5,
+            29
+          ]
+        ],
+        "triple": {
+          "article.CT": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 1,
+              "right_shape": 1
+            },
+            "successes": [
+              {
+                "k": "BB00440",
+                "p": 6,
+                "position": 116,
+                "shapes": "CT",
+                "words": [
+                  "العزيز",
+                  "المتعزز"
+                ],
+                "next": "العيزوز",
+                "frequency": null,
+                "prior_in_other_work": false,
+                "instances": 1
+              }
+            ]
+          },
+          "article.DI": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 1,
+              "right_shape": 1
+            },
+            "successes": [
+              {
+                "k": "BB00420",
+                "p": 5,
+                "position": 8,
+                "shapes": "DI",
+                "words": [
+                  "القهار",
+                  "المقتهر"
+                ],
+                "next": "القيهور",
+                "frequency": null,
+                "prior_in_other_work": false,
+                "instances": 1
+              }
+            ]
+          },
+          "article.TC": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 1,
+              "right_shape": 1
+            },
+            "successes": [
+              {
+                "k": "BB00420",
+                "p": 5,
+                "position": 28,
+                "shapes": "TC",
+                "words": [
+                  "المتكبر",
+                  "الكبير"
+                ],
+                "next": "الكيبور",
+                "frequency": null,
+                "prior_in_other_work": false,
+                "instances": 1
+              }
+            ]
+          },
+          "article.all": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 3,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 3,
+              "right_shape": 3
+            },
+            "successes": [
+              {
+                "k": "BB00420",
+                "p": 5,
+                "position": 8,
+                "shapes": "DI",
+                "words": [
+                  "القهار",
+                  "المقتهر"
+                ],
+                "next": "القيهور",
+                "frequency": "العيزوز",
+                "prior_in_other_work": false,
+                "instances": 1
+              },
+              {
+                "k": "BB00420",
+                "p": 5,
+                "position": 28,
+                "shapes": "TC",
+                "words": [
+                  "المتكبر",
+                  "الكبير"
+                ],
+                "next": "الكيبور",
+                "frequency": "العيزوز",
+                "prior_in_other_work": false,
+                "instances": 1
+              },
+              {
+                "k": "BB00440",
+                "p": 6,
+                "position": 116,
+                "shapes": "CT",
+                "words": [
+                  "العزيز",
+                  "المتعزز"
+                ],
+                "next": "العيزوز",
+                "frequency": "القيهور",
+                "prior_in_other_work": false,
+                "instances": 1
+              }
+            ]
+          }
+        }
+      },
+      "AB": {
+        "pairs": {
+          "article.-A": {
+            "n": 34,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.-C": {
+            "n": 34,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.-D": {
+            "n": 34,
+            "right_shape": 14,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.A+": {
+            "n": 1925,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.C+": {
+            "n": 7453,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 1
+          },
+          "article.D+": {
+            "n": 6339,
+            "right_shape": 14,
+            "exact": 0,
+            "copy": 28
+          },
+          "ending.-A": {
+            "n": 8,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.-C": {
+            "n": 8,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.-D": {
+            "n": 8,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.A+": {
+            "n": 1994,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 1
+          },
+          "ending.C+": {
+            "n": 1349,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 3
+          },
+          "ending.D+": {
+            "n": 1657,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-A": {
+            "n": 1880,
+            "right_shape": 171,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-C": {
+            "n": 1880,
+            "right_shape": 32,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-D": {
+            "n": 1880,
+            "right_shape": 51,
+            "exact": 1,
+            "copy": 0
+          },
+          "plain.A+": {
+            "n": 60809,
+            "right_shape": 171,
+            "exact": 0,
+            "copy": 21
+          },
+          "plain.C+": {
+            "n": 59326,
+            "right_shape": 32,
+            "exact": 0,
+            "copy": 72
+          },
+          "plain.D+": {
+            "n": 54880,
+            "right_shape": 51,
+            "exact": 1,
+            "copy": 76
+          }
+        },
+        "simple": [
+          [
+            [
+              "plain",
+              "D",
+              "وكان",
+              "ويكون"
+            ],
+            1
+          ]
+        ],
+        "examples": [
+          [
+            "plain",
+            "D",
+            "AB00258",
+            4,
+            69
+          ]
+        ],
+        "triple": {
+          "article.AI": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.AM": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 3,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.CI": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.CM": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.IA": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 3,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.IC": {
+            "results": {
+              "n": 6,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 6,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.MA": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 3,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.all": {
+            "results": {
+              "n": 21,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 21,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.AM": {
+            "results": {
+              "n": 9,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 9,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.DI": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.all": {
+            "results": {
+              "n": 10,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 10,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.AM": {
+            "results": {
+              "n": 15,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 15,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.AT": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.CI": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.DM": {
+            "results": {
+              "n": 4,
+              "copy": 0,
+              "frequency": 1,
+              "frequency_available": 4,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.IC": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.MA": {
+            "results": {
+              "n": 17,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 17,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.MC": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.MD": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.SA": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.SC": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.all": {
+            "results": {
+              "n": 45,
+              "copy": 0,
+              "frequency": 2,
+              "frequency_available": 45,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          }
+        }
+      },
+      "IT": {
+        "pairs": {
+          "article.-A": {
+            "n": 12,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.-C": {
+            "n": 12,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.-D": {
+            "n": 12,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.A+": {
+            "n": 6058,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 2
+          },
+          "article.C+": {
+            "n": 11040,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 16
+          },
+          "article.D+": {
+            "n": 14415,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 14
+          },
+          "ending.-A": {
+            "n": 9,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.-C": {
+            "n": 9,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.-D": {
+            "n": 9,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.A+": {
+            "n": 3533,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 17
+          },
+          "ending.C+": {
+            "n": 4388,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 5
+          },
+          "ending.D+": {
+            "n": 1897,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 5
+          },
+          "plain.-A": {
+            "n": 1072,
+            "right_shape": 20,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-C": {
+            "n": 1072,
+            "right_shape": 38,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-D": {
+            "n": 1072,
+            "right_shape": 17,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.A+": {
+            "n": 28290,
+            "right_shape": 20,
+            "exact": 0,
+            "copy": 4
+          },
+          "plain.C+": {
+            "n": 42037,
+            "right_shape": 38,
+            "exact": 0,
+            "copy": 60
+          },
+          "plain.D+": {
+            "n": 20112,
+            "right_shape": 17,
+            "exact": 0,
+            "copy": 5
+          }
+        },
+        "simple": [],
+        "examples": [],
+        "triple": {
+          "article.AI": {
+            "results": {
+              "n": 9,
+              "copy": 0,
+              "frequency": 4,
+              "frequency_available": 9,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 1,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.AM": {
+            "results": {
+              "n": 34,
+              "copy": 0,
+              "frequency": 5,
+              "frequency_available": 34,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.CI": {
+            "results": {
+              "n": 4,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 4,
+              "C": 0,
+              "A": 1,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.CM": {
+            "results": {
+              "n": 24,
+              "copy": 0,
+              "frequency": 12,
+              "frequency_available": 24,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.CT": {
+            "results": {
+              "n": 10,
+              "copy": 0,
+              "frequency": 9,
+              "frequency_available": 10,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.DM": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.IA": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.MA": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 3,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.MC": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.MD": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.SD": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 2,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.TD": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.all": {
+            "results": {
+              "n": 94,
+              "copy": 0,
+              "frequency": 32,
+              "frequency_available": 94,
+              "C": 0,
+              "A": 1,
+              "D": 0,
+              "T": 0,
+              "M": 1,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.AM": {
+            "results": {
+              "n": 22,
+              "copy": 0,
+              "frequency": 10,
+              "frequency_available": 22,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.CI": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 2,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0,
+              "right_shape": 2
+            },
+            "successes": []
+          },
+          "ending.CM": {
+            "results": {
+              "n": 5,
+              "copy": 0,
+              "frequency": 5,
+              "frequency_available": 5,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.CT": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.MA": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.all": {
+            "results": {
+              "n": 32,
+              "copy": 0,
+              "frequency": 17,
+              "frequency_available": 32,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0,
+              "right_shape": 2
+            },
+            "successes": []
+          },
+          "plain.AI": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.AM": {
+            "results": {
+              "n": 10,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 10,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.CI": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.TC": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.all": {
+            "results": {
+              "n": 14,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 14,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          }
+        }
+      }
+    },
+    "ambiguity": {
+      "1.answers": 1973,
+      "1.analyses": 1973
+    }
+  },
+  "allow_waw": {
+    "groups": {
+      "BB": {
+        "pairs": {
+          "article.-A": {
+            "n": 71,
+            "right_shape": 3,
+            "exact": 3,
+            "copy": 0
+          },
+          "article.-C": {
+            "n": 71,
+            "right_shape": 1,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.-D": {
+            "n": 71,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.A+": {
+            "n": 7374,
+            "right_shape": 3,
+            "exact": 3,
+            "copy": 40
+          },
+          "article.C+": {
+            "n": 5986,
+            "right_shape": 1,
+            "exact": 0,
+            "copy": 43
+          },
+          "article.D+": {
+            "n": 16515,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 9
+          },
+          "ending.-A": {
+            "n": 48,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.-C": {
+            "n": 48,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.-D": {
+            "n": 48,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.A+": {
+            "n": 3439,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 3
+          },
+          "ending.C+": {
+            "n": 5469,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 97
+          },
+          "ending.D+": {
+            "n": 2282,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 6
+          },
+          "plain.-A": {
+            "n": 1113,
+            "right_shape": 143,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-C": {
+            "n": 1113,
+            "right_shape": 12,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-D": {
+            "n": 1113,
+            "right_shape": 19,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.A+": {
+            "n": 31732,
+            "right_shape": 143,
+            "exact": 0,
+            "copy": 62
+          },
+          "plain.C+": {
+            "n": 28178,
+            "right_shape": 12,
+            "exact": 0,
+            "copy": 71
+          },
+          "plain.D+": {
+            "n": 25289,
+            "right_shape": 19,
+            "exact": 0,
+            "copy": 26
+          }
+        },
+        "simple": [
+          [
+            [
+              "article",
+              "A",
+              "القادم",
+              "القيدوم"
+            ],
+            2
+          ],
+          [
+            [
+              "article",
+              "A",
+              "القارب",
+              "القيروب"
+            ],
+            1
+          ]
+        ],
+        "examples": [
+          [
+            "article",
+            "A",
+            "BB00005",
+            1091,
+            62
+          ],
+          [
+            "article",
+            "A",
+            "BB00005",
+            1095,
+            140
+          ],
+          [
+            "article",
+            "A",
+            "BB00005",
+            1195,
+            43
+          ]
+        ],
+        "triple": {
+          "article.AI": {
+            "results": {
+              "n": 23,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 23,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.AM": {
+            "results": {
+              "n": 5,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 5,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.AS": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.AT": {
+            "results": {
+              "n": 8,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 8,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.CI": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.CM": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 2,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.DI": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.DM": {
+            "results": {
+              "n": 12,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 12,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.DT": {
+            "results": {
+              "n": 4,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 4,
+              "C": 2,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.IA": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 3,
+              "frequency_available": 3,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.IC": {
+            "results": {
+              "n": 21,
+              "copy": 0,
+              "frequency": 2,
+              "frequency_available": 21,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.MA": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.MC": {
+            "results": {
+              "n": 5,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 5,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.TC": {
+            "results": {
+              "n": 4,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 4,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.TD": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.all": {
+            "results": {
+              "n": 94,
+              "copy": 0,
+              "frequency": 5,
+              "frequency_available": 94,
+              "C": 2,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.AI": {
+            "results": {
+              "n": 8,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 8,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.AM": {
+            "results": {
+              "n": 21,
+              "copy": 0,
+              "frequency": 3,
+              "frequency_available": 21,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.AS": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.DI": {
+            "results": {
+              "n": 33,
+              "copy": 0,
+              "frequency": 5,
+              "frequency_available": 33,
+              "C": 18,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.DM": {
+            "results": {
+              "n": 5,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.DT": {
+            "results": {
+              "n": 4,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 4,
+              "C": 1,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.IC": {
+            "results": {
+              "n": 36,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 36,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.MC": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 3,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.TC": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.all": {
+            "results": {
+              "n": 113,
+              "copy": 0,
+              "frequency": 9,
+              "frequency_available": 113,
+              "C": 19,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.AI": {
+            "results": {
+              "n": 11,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 11,
+              "C": 10,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.AM": {
+            "results": {
+              "n": 18,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 18,
+              "C": 1,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.AS": {
+            "results": {
+              "n": 17,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.CI": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.CT": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 1,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.DI": {
+            "results": {
+              "n": 35,
+              "copy": 0,
+              "frequency": 5,
+              "frequency_available": 35,
+              "C": 26,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.DM": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 3,
+              "C": 2,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.DT": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 3,
+              "C": 2,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.IC": {
+            "results": {
+              "n": 114,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 114,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.MA": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 3,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.MC": {
+            "results": {
+              "n": 8,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 8,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.MD": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 3,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.SA": {
+            "results": {
+              "n": 5,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.TC": {
+            "results": {
+              "n": 7,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 7,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.all": {
+            "results": {
+              "n": 230,
+              "copy": 0,
+              "frequency": 5,
+              "frequency_available": 230,
+              "C": 41,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 1,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          }
+        }
+      },
+      "rest15": {
+        "pairs": {
+          "article.-A": {
+            "n": 15,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.-C": {
+            "n": 15,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.-D": {
+            "n": 15,
+            "right_shape": 2,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.A+": {
+            "n": 35,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.C+": {
+            "n": 46,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.D+": {
+            "n": 46,
+            "right_shape": 2,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.A+": {
+            "n": 6,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.C+": {
+            "n": 25,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.D+": {
+            "n": 2,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-A": {
+            "n": 9,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-C": {
+            "n": 9,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-D": {
+            "n": 9,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.A+": {
+            "n": 111,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.C+": {
+            "n": 60,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.D+": {
+            "n": 65,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          }
+        },
+        "simple": [],
+        "examples": [],
+        "triple": {
+          "article.CT": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0,
+              "right_shape": 1
+            },
+            "successes": []
+          },
+          "article.DI": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.DM": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.SC": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.all": {
+            "results": {
+              "n": 5,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 5,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0,
+              "right_shape": 1
+            },
+            "successes": []
+          }
+        }
+      },
+      "BH": {
+        "pairs": {
+          "article.-A": {
+            "n": 45,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.-C": {
+            "n": 45,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.-D": {
+            "n": 45,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.A+": {
+            "n": 18432,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 4
+          },
+          "article.C+": {
+            "n": 47630,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 15
+          },
+          "article.D+": {
+            "n": 37341,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 10
+          },
+          "ending.-A": {
+            "n": 6,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.-C": {
+            "n": 6,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.-D": {
+            "n": 6,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.A+": {
+            "n": 10504,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.C+": {
+            "n": 7072,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 5
+          },
+          "ending.D+": {
+            "n": 2134,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 1
+          },
+          "plain.-A": {
+            "n": 4590,
+            "right_shape": 486,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-C": {
+            "n": 4590,
+            "right_shape": 42,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-D": {
+            "n": 4590,
+            "right_shape": 82,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.A+": {
+            "n": 132045,
+            "right_shape": 486,
+            "exact": 0,
+            "copy": 142
+          },
+          "plain.C+": {
+            "n": 102796,
+            "right_shape": 42,
+            "exact": 0,
+            "copy": 231
+          },
+          "plain.D+": {
+            "n": 108007,
+            "right_shape": 82,
+            "exact": 0,
+            "copy": 199
+          }
+        },
+        "simple": [],
+        "examples": [],
+        "triple": {
+          "article.AI": {
+            "results": {
+              "n": 37,
+              "copy": 0,
+              "frequency": 13,
+              "frequency_available": 37,
+              "C": 7,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.AM": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.CI": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.DM": {
+            "results": {
+              "n": 9,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 9,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.IA": {
+            "results": {
+              "n": 5,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 5,
+              "C": 1,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.IC": {
+            "results": {
+              "n": 1110,
+              "copy": 0,
+              "frequency": 78,
+              "frequency_available": 1110,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.ID": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.MC": {
+            "results": {
+              "n": 21,
+              "copy": 0,
+              "frequency": 4,
+              "frequency_available": 21,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.TC": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 3,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.TD": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.all": {
+            "results": {
+              "n": 1190,
+              "copy": 0,
+              "frequency": 95,
+              "frequency_available": 1190,
+              "C": 8,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.AI": {
+            "results": {
+              "n": 7,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 7,
+              "C": 2,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.AM": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.AT": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.DI": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.DT": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.IC": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.all": {
+            "results": {
+              "n": 15,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 15,
+              "C": 2,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.AI": {
+            "results": {
+              "n": 19,
+              "copy": 0,
+              "frequency": 5,
+              "frequency_available": 19,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.AM": {
+            "results": {
+              "n": 7,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 7,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.AS": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.AT": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.CI": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.CM": {
+            "results": {
+              "n": 20,
+              "copy": 0,
+              "frequency": 8,
+              "frequency_available": 20,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.DI": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.DM": {
+            "results": {
+              "n": 4,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 4,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.IA": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.IC": {
+            "results": {
+              "n": 141,
+              "copy": 0,
+              "frequency": 13,
+              "frequency_available": 141,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.MA": {
+            "results": {
+              "n": 5,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 5,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.MC": {
+            "results": {
+              "n": 7,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 7,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.MD": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 3,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.SC": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.TC": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.all": {
+            "results": {
+              "n": 214,
+              "copy": 0,
+              "frequency": 26,
+              "frequency_available": 214,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          }
+        }
+      },
+      "related": {
+        "pairs": {
+          "article.-A": {
+            "n": 12,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.-C": {
+            "n": 12,
+            "right_shape": 3,
+            "exact": 3,
+            "copy": 0
+          },
+          "article.-D": {
+            "n": 12,
+            "right_shape": 2,
+            "exact": 1,
+            "copy": 0
+          },
+          "article.A+": {
+            "n": 5,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.C+": {
+            "n": 11,
+            "right_shape": 3,
+            "exact": 3,
+            "copy": 0
+          },
+          "article.D+": {
+            "n": 10,
+            "right_shape": 2,
+            "exact": 1,
+            "copy": 0
+          },
+          "ending.A+": {
+            "n": 2,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-A": {
+            "n": 2,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-C": {
+            "n": 2,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-D": {
+            "n": 2,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.A+": {
+            "n": 11,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.C+": {
+            "n": 13,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.D+": {
+            "n": 11,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          }
+        },
+        "simple": [
+          [
+            [
+              "article",
+              "C",
+              "العزيز",
+              "العيزوز"
+            ],
+            3
+          ],
+          [
+            [
+              "article",
+              "D",
+              "الظهار",
+              "الظيهور"
+            ],
+            1
+          ]
+        ],
+        "examples": [
+          [
+            "article",
+            "D",
+            "BB00447",
+            6,
+            34
+          ],
+          [
+            "article",
+            "C",
+            "BB00447",
+            7,
+            9
+          ],
+          [
+            "article",
+            "C",
+            "BB00448",
+            5,
+            45
+          ],
+          [
+            "article",
+            "C",
+            "BB00446",
+            7,
+            8
+          ]
+        ],
+        "triple": {
+          "article.CT": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.IC": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.all": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          }
+        }
+      },
+      "seed": {
+        "pairs": {
+          "article.-A": {
+            "n": 8,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.-C": {
+            "n": 8,
+            "right_shape": 3,
+            "exact": 1,
+            "copy": 0
+          },
+          "article.-D": {
+            "n": 8,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.A+": {
+            "n": 8,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.C+": {
+            "n": 11,
+            "right_shape": 3,
+            "exact": 1,
+            "copy": 0
+          },
+          "article.D+": {
+            "n": 6,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-A": {
+            "n": 2,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-C": {
+            "n": 2,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-D": {
+            "n": 2,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.A+": {
+            "n": 16,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.C+": {
+            "n": 11,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.D+": {
+            "n": 4,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          }
+        },
+        "simple": [
+          [
+            [
+              "article",
+              "C",
+              "الكبير",
+              "الكيبور"
+            ],
+            1
+          ]
+        ],
+        "examples": [
+          [
+            "article",
+            "C",
+            "BB00420",
+            5,
+            29
+          ]
+        ],
+        "triple": {
+          "article.CT": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 1,
+              "right_shape": 1
+            },
+            "successes": [
+              {
+                "k": "BB00440",
+                "p": 6,
+                "position": 116,
+                "shapes": "CT",
+                "words": [
+                  "العزيز",
+                  "المتعزز"
+                ],
+                "next": "العيزوز",
+                "frequency": null,
+                "prior_in_other_work": false,
+                "instances": 1
+              }
+            ]
+          },
+          "article.DI": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 1,
+              "right_shape": 1
+            },
+            "successes": [
+              {
+                "k": "BB00420",
+                "p": 5,
+                "position": 8,
+                "shapes": "DI",
+                "words": [
+                  "القهار",
+                  "المقتهر"
+                ],
+                "next": "القيهور",
+                "frequency": null,
+                "prior_in_other_work": false,
+                "instances": 1
+              }
+            ]
+          },
+          "article.TC": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 1,
+              "right_shape": 1
+            },
+            "successes": [
+              {
+                "k": "BB00420",
+                "p": 5,
+                "position": 28,
+                "shapes": "TC",
+                "words": [
+                  "المتكبر",
+                  "الكبير"
+                ],
+                "next": "الكيبور",
+                "frequency": null,
+                "prior_in_other_work": false,
+                "instances": 1
+              }
+            ]
+          },
+          "article.all": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 3,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 3,
+              "right_shape": 3
+            },
+            "successes": [
+              {
+                "k": "BB00420",
+                "p": 5,
+                "position": 8,
+                "shapes": "DI",
+                "words": [
+                  "القهار",
+                  "المقتهر"
+                ],
+                "next": "القيهور",
+                "frequency": "العيزوز",
+                "prior_in_other_work": false,
+                "instances": 1
+              },
+              {
+                "k": "BB00420",
+                "p": 5,
+                "position": 28,
+                "shapes": "TC",
+                "words": [
+                  "المتكبر",
+                  "الكبير"
+                ],
+                "next": "الكيبور",
+                "frequency": "العيزوز",
+                "prior_in_other_work": false,
+                "instances": 1
+              },
+              {
+                "k": "BB00440",
+                "p": 6,
+                "position": 116,
+                "shapes": "CT",
+                "words": [
+                  "العزيز",
+                  "المتعزز"
+                ],
+                "next": "العيزوز",
+                "frequency": "القيهور",
+                "prior_in_other_work": false,
+                "instances": 1
+              }
+            ]
+          }
+        }
+      },
+      "AB": {
+        "pairs": {
+          "article.-A": {
+            "n": 39,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.-C": {
+            "n": 39,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.-D": {
+            "n": 39,
+            "right_shape": 14,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.A+": {
+            "n": 2121,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.C+": {
+            "n": 7613,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 2
+          },
+          "article.D+": {
+            "n": 7277,
+            "right_shape": 14,
+            "exact": 0,
+            "copy": 28
+          },
+          "ending.-A": {
+            "n": 5,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.-C": {
+            "n": 5,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.-D": {
+            "n": 5,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.A+": {
+            "n": 1898,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 1
+          },
+          "ending.C+": {
+            "n": 1368,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 6
+          },
+          "ending.D+": {
+            "n": 2109,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-A": {
+            "n": 1756,
+            "right_shape": 181,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-C": {
+            "n": 1756,
+            "right_shape": 35,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-D": {
+            "n": 1756,
+            "right_shape": 65,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.A+": {
+            "n": 67711,
+            "right_shape": 181,
+            "exact": 0,
+            "copy": 27
+          },
+          "plain.C+": {
+            "n": 69577,
+            "right_shape": 35,
+            "exact": 0,
+            "copy": 74
+          },
+          "plain.D+": {
+            "n": 64704,
+            "right_shape": 65,
+            "exact": 0,
+            "copy": 94
+          }
+        },
+        "simple": [],
+        "examples": [],
+        "triple": {
+          "article.AI": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.AM": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 3,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.CI": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.CM": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.IA": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 3,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.IC": {
+            "results": {
+              "n": 6,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 6,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.MA": {
+            "results": {
+              "n": 4,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 4,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.SD": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.all": {
+            "results": {
+              "n": 23,
+              "copy": 0,
+              "frequency": 1,
+              "frequency_available": 23,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.AM": {
+            "results": {
+              "n": 11,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 11,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.DI": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.all": {
+            "results": {
+              "n": 12,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 12,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.AI": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.AM": {
+            "results": {
+              "n": 22,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 22,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.AT": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.CI": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.DM": {
+            "results": {
+              "n": 5,
+              "copy": 0,
+              "frequency": 1,
+              "frequency_available": 5,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.IC": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.MA": {
+            "results": {
+              "n": 19,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 19,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.MC": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 3,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.MD": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.SA": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.SC": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.all": {
+            "results": {
+              "n": 58,
+              "copy": 0,
+              "frequency": 1,
+              "frequency_available": 58,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          }
+        }
+      },
+      "IT": {
+        "pairs": {
+          "article.-A": {
+            "n": 23,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.-C": {
+            "n": 23,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.-D": {
+            "n": 23,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "article.A+": {
+            "n": 6633,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 7
+          },
+          "article.C+": {
+            "n": 11578,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 17
+          },
+          "article.D+": {
+            "n": 15914,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 20
+          },
+          "ending.-A": {
+            "n": 10,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.-C": {
+            "n": 10,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.-D": {
+            "n": 10,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 0
+          },
+          "ending.A+": {
+            "n": 2994,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 1
+          },
+          "ending.C+": {
+            "n": 5107,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 6
+          },
+          "ending.D+": {
+            "n": 2138,
+            "right_shape": 0,
+            "exact": 0,
+            "copy": 10
+          },
+          "plain.-A": {
+            "n": 546,
+            "right_shape": 9,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-C": {
+            "n": 546,
+            "right_shape": 11,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.-D": {
+            "n": 546,
+            "right_shape": 8,
+            "exact": 0,
+            "copy": 0
+          },
+          "plain.A+": {
+            "n": 30255,
+            "right_shape": 9,
+            "exact": 0,
+            "copy": 4
+          },
+          "plain.C+": {
+            "n": 44616,
+            "right_shape": 11,
+            "exact": 0,
+            "copy": 91
+          },
+          "plain.D+": {
+            "n": 21843,
+            "right_shape": 8,
+            "exact": 0,
+            "copy": 9
+          }
+        },
+        "simple": [],
+        "examples": [],
+        "triple": {
+          "article.AI": {
+            "results": {
+              "n": 14,
+              "copy": 0,
+              "frequency": 4,
+              "frequency_available": 14,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 1,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.AM": {
+            "results": {
+              "n": 35,
+              "copy": 0,
+              "frequency": 8,
+              "frequency_available": 35,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 1,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.CI": {
+            "results": {
+              "n": 4,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 4,
+              "C": 0,
+              "A": 1,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.CM": {
+            "results": {
+              "n": 24,
+              "copy": 0,
+              "frequency": 13,
+              "frequency_available": 24,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.CT": {
+            "results": {
+              "n": 10,
+              "copy": 0,
+              "frequency": 9,
+              "frequency_available": 10,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.DM": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.IA": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.MA": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 3,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.MC": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.MD": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.SD": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 2,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.TD": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "article.all": {
+            "results": {
+              "n": 100,
+              "copy": 0,
+              "frequency": 36,
+              "frequency_available": 100,
+              "C": 0,
+              "A": 1,
+              "D": 0,
+              "T": 1,
+              "M": 1,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.AI": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.AM": {
+            "results": {
+              "n": 22,
+              "copy": 0,
+              "frequency": 10,
+              "frequency_available": 22,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.CI": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 2,
+              "frequency_available": 2,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0,
+              "right_shape": 2
+            },
+            "successes": []
+          },
+          "ending.CM": {
+            "results": {
+              "n": 5,
+              "copy": 0,
+              "frequency": 5,
+              "frequency_available": 5,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.CT": {
+            "results": {
+              "n": 2,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.DI": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.MA": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.MC": {
+            "results": {
+              "n": 9,
+              "copy": 0,
+              "frequency": 6,
+              "frequency_available": 9,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "ending.all": {
+            "results": {
+              "n": 43,
+              "copy": 0,
+              "frequency": 23,
+              "frequency_available": 43,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0,
+              "right_shape": 2
+            },
+            "successes": []
+          },
+          "plain.AI": {
+            "results": {
+              "n": 3,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 3,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.AM": {
+            "results": {
+              "n": 11,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 11,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.AT": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.CI": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.MC": {
+            "results": {
+              "n": 14,
+              "copy": 0,
+              "frequency": 3,
+              "frequency_available": 14,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.TC": {
+            "results": {
+              "n": 1,
+              "copy": 0,
+              "frequency": 0,
+              "frequency_available": 0,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          },
+          "plain.all": {
+            "results": {
+              "n": 31,
+              "copy": 0,
+              "frequency": 3,
+              "frequency_available": 31,
+              "C": 0,
+              "A": 0,
+              "D": 0,
+              "T": 0,
+              "M": 0,
+              "I": 0,
+              "S": 0,
+              "F": 0
+            },
+            "successes": []
+          }
+        }
+      }
+    },
+    "ambiguity": {
+      "1.answers": 2133,
+      "1.analyses": 2133
+    }
+  }
+}
