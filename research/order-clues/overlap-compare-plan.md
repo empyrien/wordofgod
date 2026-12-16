@@ -1,0 +1,13 @@
+# Test whether the local gap is real before grading a reading
+
+[Initial plan](overlap-plan.md) · [Rule](two-endings-plan.md) · [Automatic calls](overlap-calls.json)
+
+The registered search has 4, 9, 33 cases with a repeated ending under 8, 5, 3 matching words on each side respectively. Before seeing the rest of the longer versions I have seen the shorter contexts specified in the earlier note, the complete parallel prayer BH09735 / BH09736, and the counts of alternative readings in other documents. The strongest additional candidate, BH00811, has 30 words of added context for a seven-word gap including a recurrent word. Use all cases, including those without candidates. For BH09735 the number of candidates using the final two words increases from one to six if the length is unknown. The same reading has the longest additional context either way.
+
+## Exact comparison
+
+1. For a gap at words i through i+n−1 to count, the join with its two flanks must fit inside **a globally optimal alignment** of the entire two texts. Recompute the minimum single-token edit cost with this gap and flanks fixed, minimizing over the whole range of equivalent cuts and eligible short positions. Compare with unrestricted insertions, deletions and substitutions at cost 1 each. Also report the result when substitution costs 2. Where the cost exceeds the minimum, keep the excess and investigate small disagreements. Equality can also arise with tied alignments and gives no direction of copying.
+2. Test the proposed repeated ending with no other target content supplied. Retrieve the unique spelling with the most additional surrounding words, using the given length and then allowing every length 5–60. Separately choose the most frequent spelling across other records, withholding on a tie. Known ending is one or two words depending on width. Give results both with these left out and with the entire span. Also remove any additional word forced by a wider repeated ending. Show whole span, first three, positions in agreement and edit distance. A correct local reading at an apparent gap that fails the global test cannot count as a success.
+3. Among entries with a gap within one word of an optimal alignment, distinguish a nearly matching alternative **text** from an alternative **alignment**. For a near miss by up to five word or letter edits in the predicted text search for a source reading and record the uncorrected score. Read in context to identify quotations and duplicates.
+
+These tests recover existing wording. The [project protocol](../../READING.md) evaluates a proposed new text by intelligibility independently of recovery.
