@@ -2,6 +2,8 @@
 
 16 December 2026 · Original Arabic and Persian · [Full instructions to reproduce](reproduction.md)
 
+**New direction.** [Can we read an unexpected passage without supplying its words?](reading.md) Two blinded readings of an Arabic fragment agree on its meaning. A stricter comparison shows how easily the source grammar can produce comparable language. The separate trial located the eight ordered names of Qur’án 59:23 inside a longer prayer. [Standing protocol](../../READING.md) · [Repeat the tests](reading-reproduce.md)
+
 **We predicted the exact missing word 34 times in 39 other records of Bahá’u’lláh.** A follow-up changing the pronouns got 27 of 30. The useful cue was the end of an earlier word. Both possible answers have the same written abjad value, 172. The rule can select between them without using the number.
 
 ## A pair you can see on the page
