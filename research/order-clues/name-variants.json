@@ -1,0 +1,5020 @@
+{
+  "families": [
+    "بتثني",
+    "جحخ",
+    "دذ",
+    "رز",
+    "سش",
+    "صض",
+    "طظ",
+    "عغ",
+    "فق"
+  ],
+  "results": {
+    "main": {
+      "groups": {
+        "AB.article.any": {
+          "nearby_pairs": 93,
+          "nearby.012.ties": 93,
+          "adjacent_pairs": 21,
+          "adjacent.012.ties": 21
+        },
+        "AB.article.other": {
+          "nearby_pairs": 93,
+          "nearby.012.ties": 93,
+          "adjacent_pairs": 21,
+          "adjacent.012.ties": 21
+        },
+        "AB.ending.DI": {
+          "nearby_pairs": 2,
+          "adjacent_pairs": 1,
+          "DI_directed_pairs": 1,
+          "nearby.012.ties": 2,
+          "adjacent.012.ties": 1,
+          "DI_directed.012.ties": 1
+        },
+        "AB.ending.any": {
+          "nearby_pairs": 12,
+          "adjacent_pairs": 10,
+          "nearby.012.ties": 12,
+          "adjacent.012.ties": 10,
+          "DI_directed_pairs": 1,
+          "DI_directed.012.ties": 1
+        },
+        "AB.ending.other": {
+          "nearby_pairs": 10,
+          "adjacent_pairs": 9,
+          "nearby.012.ties": 10,
+          "adjacent.012.ties": 9
+        },
+        "AB.plain.DI": {
+          "nearby_pairs": 1,
+          "nearby.012.ties": 1
+        },
+        "AB.plain.any": {
+          "nearby_pairs": 134,
+          "nearby.012.ties": 134,
+          "adjacent_pairs": 45,
+          "adjacent.012.ties": 45,
+          "nearby.021.ties": 1,
+          "adjacent.021.ties": 1
+        },
+        "AB.plain.other": {
+          "nearby_pairs": 133,
+          "nearby.012.ties": 133,
+          "adjacent_pairs": 45,
+          "adjacent.012.ties": 45,
+          "nearby.021.ties": 1,
+          "adjacent.021.ties": 1
+        },
+        "BB.article.DI": {
+          "nearby_pairs": 12,
+          "nearby.012.ties": 12,
+          "nearby.021.ties": 1,
+          "adjacent_pairs": 1,
+          "DI_directed_pairs": 1,
+          "adjacent.012.ties": 1,
+          "DI_directed.012.ties": 1
+        },
+        "BB.article.any": {
+          "nearby_pairs": 168,
+          "adjacent_pairs": 62,
+          "nearby.012.ties": 168,
+          "adjacent.012.ties": 62,
+          "nearby.021.ties": 14,
+          "adjacent.021.ties": 2,
+          "nearby.012.exact": 4,
+          "DI_directed_pairs": 1,
+          "DI_directed.012.ties": 1
+        },
+        "BB.article.other": {
+          "nearby_pairs": 156,
+          "adjacent_pairs": 61,
+          "nearby.012.ties": 156,
+          "adjacent.012.ties": 61,
+          "nearby.021.ties": 13,
+          "adjacent.021.ties": 2,
+          "nearby.012.exact": 4
+        },
+        "BB.ending.DI": {
+          "nearby_pairs": 33,
+          "adjacent_pairs": 28,
+          "DI_directed_pairs": 28,
+          "nearby.012.ties": 33,
+          "adjacent.012.ties": 28,
+          "DI_directed.012.ties": 28
+        },
+        "BB.ending.any": {
+          "nearby_pairs": 130,
+          "adjacent_pairs": 87,
+          "DI_directed_pairs": 28,
+          "nearby.012.ties": 130,
+          "adjacent.012.ties": 87,
+          "DI_directed.012.ties": 28,
+          "nearby.021.ties": 4,
+          "adjacent.021.ties": 3
+        },
+        "BB.ending.other": {
+          "nearby_pairs": 97,
+          "nearby.012.ties": 97,
+          "adjacent_pairs": 59,
+          "adjacent.012.ties": 59,
+          "nearby.021.ties": 4,
+          "adjacent.021.ties": 3
+        },
+        "BB.plain.DI": {
+          "nearby_pairs": 38,
+          "adjacent_pairs": 35,
+          "DI_directed_pairs": 35,
+          "nearby.012.ties": 38,
+          "adjacent.012.ties": 35,
+          "DI_directed.012.ties": 35,
+          "nearby.021.ties": 5,
+          "adjacent.021.ties": 5,
+          "DI_directed.021.ties": 5
+        },
+        "BB.plain.any": {
+          "nearby_pairs": 347,
+          "adjacent_pairs": 209,
+          "nearby.012.ties": 347,
+          "adjacent.012.ties": 209,
+          "nearby.021.ties": 30,
+          "adjacent.021.ties": 21,
+          "DI_directed_pairs": 35,
+          "DI_directed.012.ties": 35,
+          "nearby.012.one": 3,
+          "nearby.012.exact": 1,
+          "DI_directed.021.ties": 5
+        },
+        "BB.plain.other": {
+          "nearby_pairs": 309,
+          "adjacent_pairs": 174,
+          "nearby.012.ties": 309,
+          "adjacent.012.ties": 174,
+          "nearby.021.ties": 25,
+          "adjacent.021.ties": 16,
+          "nearby.012.one": 3,
+          "nearby.012.exact": 1
+        },
+        "BH.article.DI": {
+          "nearby_pairs": 1,
+          "adjacent_pairs": 1,
+          "nearby.012.ties": 1,
+          "adjacent.012.ties": 1
+        },
+        "BH.article.any": {
+          "nearby_pairs": 2640,
+          "adjacent_pairs": 1188,
+          "nearby.012.ties": 2640,
+          "adjacent.012.ties": 1188,
+          "nearby.012.one": 2,
+          "adjacent.012.one": 1,
+          "nearby.021.ties": 3,
+          "adjacent.021.ties": 1
+        },
+        "BH.article.other": {
+          "nearby_pairs": 2639,
+          "adjacent_pairs": 1187,
+          "nearby.012.ties": 2639,
+          "adjacent.012.ties": 1187,
+          "nearby.012.one": 2,
+          "adjacent.012.one": 1,
+          "nearby.021.ties": 3,
+          "adjacent.021.ties": 1
+        },
+        "BH.ending.DI": {
+          "nearby_pairs": 2,
+          "adjacent_pairs": 2,
+          "DI_directed_pairs": 2,
+          "nearby.012.ties": 2,
+          "adjacent.012.ties": 2,
+          "DI_directed.012.ties": 2
+        },
+        "BH.ending.any": {
+          "nearby_pairs": 24,
+          "nearby.012.ties": 24,
+          "adjacent_pairs": 15,
+          "DI_directed_pairs": 2,
+          "adjacent.012.ties": 15,
+          "DI_directed.012.ties": 2,
+          "nearby.021.ties": 1,
+          "adjacent.021.ties": 1
+        },
+        "BH.ending.other": {
+          "nearby_pairs": 22,
+          "nearby.012.ties": 22,
+          "adjacent_pairs": 13,
+          "adjacent.012.ties": 13,
+          "nearby.021.ties": 1,
+          "adjacent.021.ties": 1
+        },
+        "BH.plain.DI": {
+          "nearby_pairs": 3,
+          "nearby.012.ties": 3,
+          "adjacent_pairs": 1,
+          "DI_directed_pairs": 1,
+          "adjacent.012.ties": 1,
+          "DI_directed.012.ties": 1
+        },
+        "BH.plain.any": {
+          "nearby_pairs": 535,
+          "nearby.012.ties": 535,
+          "adjacent_pairs": 186,
+          "adjacent.012.ties": 186,
+          "nearby.021.ties": 4,
+          "nearby.012.one": 2,
+          "DI_directed_pairs": 1,
+          "DI_directed.012.ties": 1,
+          "adjacent.021.ties": 1
+        },
+        "BH.plain.other": {
+          "nearby_pairs": 532,
+          "nearby.012.ties": 532,
+          "adjacent_pairs": 185,
+          "adjacent.012.ties": 185,
+          "nearby.021.ties": 4,
+          "nearby.012.one": 2,
+          "adjacent.021.ties": 1
+        },
+        "IT.article.any": {
+          "nearby_pairs": 127,
+          "adjacent_pairs": 94,
+          "nearby.012.ties": 127,
+          "adjacent.012.ties": 94,
+          "nearby.021.ties": 1,
+          "adjacent.021.ties": 1
+        },
+        "IT.article.other": {
+          "nearby_pairs": 127,
+          "adjacent_pairs": 94,
+          "nearby.012.ties": 127,
+          "adjacent.012.ties": 94,
+          "nearby.021.ties": 1,
+          "adjacent.021.ties": 1
+        },
+        "IT.ending.any": {
+          "nearby_pairs": 34,
+          "nearby.012.ties": 34,
+          "adjacent_pairs": 32,
+          "adjacent.012.ties": 32,
+          "nearby.021.ties": 1,
+          "adjacent.021.ties": 1
+        },
+        "IT.ending.other": {
+          "nearby_pairs": 34,
+          "nearby.012.ties": 34,
+          "adjacent_pairs": 32,
+          "adjacent.012.ties": 32,
+          "nearby.021.ties": 1,
+          "adjacent.021.ties": 1
+        },
+        "IT.plain.any": {
+          "nearby_pairs": 164,
+          "adjacent_pairs": 14,
+          "nearby.012.ties": 164,
+          "adjacent.012.ties": 14,
+          "nearby.021.ties": 4,
+          "adjacent.021.ties": 1
+        },
+        "IT.plain.other": {
+          "nearby_pairs": 164,
+          "adjacent_pairs": 14,
+          "nearby.012.ties": 164,
+          "adjacent.012.ties": 14,
+          "nearby.021.ties": 4,
+          "adjacent.021.ties": 1
+        },
+        "Labib.article.DI": {
+          "nearby_pairs": 1,
+          "adjacent_pairs": 1,
+          "DI_directed_pairs": 1,
+          "nearby.012.ties": 1,
+          "nearby.012.exact": 1,
+          "adjacent.012.ties": 1,
+          "adjacent.012.exact": 1,
+          "DI_directed.012.ties": 1,
+          "DI_directed.012.exact": 1
+        },
+        "Labib.article.any": {
+          "nearby_pairs": 10,
+          "adjacent_pairs": 9,
+          "nearby.012.ties": 10,
+          "adjacent.012.ties": 9,
+          "nearby.021.ties": 5,
+          "adjacent.021.ties": 4,
+          "nearby.012.exact": 4,
+          "adjacent.012.exact": 4,
+          "nearby.021.exact": 1,
+          "adjacent.021.exact": 1,
+          "DI_directed_pairs": 1,
+          "DI_directed.012.ties": 1,
+          "DI_directed.012.exact": 1
+        },
+        "Labib.article.other": {
+          "nearby_pairs": 9,
+          "adjacent_pairs": 8,
+          "nearby.012.ties": 9,
+          "adjacent.012.ties": 8,
+          "nearby.021.ties": 5,
+          "adjacent.021.ties": 4,
+          "nearby.012.exact": 3,
+          "adjacent.012.exact": 3,
+          "nearby.021.exact": 1,
+          "adjacent.021.exact": 1
+        },
+        "series.article.DI": {
+          "nearby_pairs": 2,
+          "adjacent_pairs": 2,
+          "DI_directed_pairs": 2,
+          "nearby.012.ties": 2,
+          "nearby.012.one": 1,
+          "adjacent.012.ties": 2,
+          "adjacent.012.one": 1,
+          "DI_directed.012.ties": 2,
+          "DI_directed.012.one": 1,
+          "nearby.012.exact": 1,
+          "adjacent.012.exact": 1,
+          "DI_directed.012.exact": 1
+        },
+        "series.article.any": {
+          "nearby_pairs": 10,
+          "adjacent_pairs": 10,
+          "DI_directed_pairs": 2,
+          "nearby.012.ties": 10,
+          "nearby.012.one": 3,
+          "adjacent.012.ties": 10,
+          "adjacent.012.one": 3,
+          "DI_directed.012.ties": 2,
+          "DI_directed.012.one": 1,
+          "nearby.021.ties": 4,
+          "adjacent.021.ties": 4,
+          "nearby.012.exact": 3,
+          "adjacent.012.exact": 3,
+          "DI_directed.012.exact": 1,
+          "nearby.021.exact": 1,
+          "adjacent.021.exact": 1
+        },
+        "series.article.other": {
+          "nearby_pairs": 8,
+          "adjacent_pairs": 8,
+          "nearby.012.ties": 8,
+          "adjacent.012.ties": 8,
+          "nearby.021.ties": 4,
+          "adjacent.021.ties": 4,
+          "nearby.012.exact": 2,
+          "adjacent.012.exact": 2,
+          "nearby.012.one": 2,
+          "adjacent.012.one": 2,
+          "nearby.021.exact": 1,
+          "adjacent.021.exact": 1
+        }
+      },
+      "samples": [
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 131,
+          "i": 70,
+          "j": 71,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "وحاد",
+            "موتحد"
+          ],
+          "forecast": "ويحود",
+          "actual": "متواح",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 138,
+          "i": 28,
+          "j": 29,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "وحادا",
+            "موتحدا"
+          ],
+          "forecast": "ويحودا",
+          "actual": "وحيدا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 389,
+          "i": 9,
+          "j": 10,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "ملاكا",
+            "ممتلكا"
+          ],
+          "forecast": "ميلوكا",
+          "actual": "اللهم",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 389,
+          "i": 14,
+          "j": 15,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "حكاما",
+            "محتكما"
+          ],
+          "forecast": "حيكوما",
+          "actual": "اللهم",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 476,
+          "i": 27,
+          "j": 28,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "قواما",
+            "مقتوما"
+          ],
+          "forecast": "قيووما",
+          "actual": "قويما",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 838,
+          "i": 146,
+          "j": 147,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "جمال",
+            "مجتمل"
+          ],
+          "forecast": "جيمول",
+          "actual": "متجام",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 974,
+          "i": 10,
+          "j": 11,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "نوار",
+            "منتور"
+          ],
+          "forecast": "نيوور",
+          "actual": "متناور",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 974,
+          "i": 126,
+          "j": 127,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "نوار",
+            "منتور"
+          ],
+          "forecast": "نيوور",
+          "actual": "متناور",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 1091,
+          "i": 59,
+          "j": 62,
+          "mode": "article",
+          "order": "SA",
+          "pair": [
+            "المستقدم",
+            "القادم"
+          ],
+          "forecast": "القيدوم",
+          "actual": null,
+          "forward": -1,
+          "matches": [
+            [
+              63,
+              "القيدوم",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 1091,
+          "i": 58,
+          "j": 62,
+          "mode": "article",
+          "order": "SA",
+          "pair": [
+            "المستقدم",
+            "القادم"
+          ],
+          "forecast": "القيدوم",
+          "actual": null,
+          "forward": -1,
+          "matches": [
+            [
+              63,
+              "القيدوم",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 1100,
+          "i": 10,
+          "j": 11,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "قدام",
+            "مقتدم"
+          ],
+          "forecast": "قيدوم",
+          "actual": "متقاد",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 1100,
+          "i": 44,
+          "j": 45,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "قدام",
+            "مقتدم"
+          ],
+          "forecast": "قيدوم",
+          "actual": "متقاد",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 1195,
+          "i": 43,
+          "j": 47,
+          "mode": "article",
+          "order": "AM",
+          "pair": [
+            "القارب",
+            "المقرب"
+          ],
+          "forecast": "القيروب",
+          "actual": null,
+          "forward": -1,
+          "matches": [
+            [
+              44,
+              "القيروب",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 1195,
+          "i": 43,
+          "j": 48,
+          "mode": "article",
+          "order": "AM",
+          "pair": [
+            "القارب",
+            "المقرب"
+          ],
+          "forecast": "القيروب",
+          "actual": null,
+          "forward": -1,
+          "matches": [
+            [
+              44,
+              "القيروب",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "series",
+          "k": "BB00442",
+          "n": 5,
+          "i": 47,
+          "j": 48,
+          "mode": "article",
+          "order": "DI",
+          "pair": [
+            "العلام",
+            "المعتلم"
+          ],
+          "forecast": "العيلوم",
+          "actual": "العتلوم",
+          "forward": 1,
+          "matches": [
+            [
+              49,
+              "العتلوم",
+              1
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00034",
+          "n": 7,
+          "i": 88,
+          "j": 89,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "ملاكا",
+            "ممتلكا"
+          ],
+          "forecast": "ميلوكا",
+          "actual": "مليكا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00034",
+          "n": 7,
+          "i": 119,
+          "j": 120,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "ملاكا",
+            "ممتلكا"
+          ],
+          "forecast": "ميلوكا",
+          "actual": "مليكا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00034",
+          "n": 8,
+          "i": 56,
+          "j": 57,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "ملاكا",
+            "ممتلكا"
+          ],
+          "forecast": "ميلوكا",
+          "actual": "مليكا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00034",
+          "n": 8,
+          "i": 168,
+          "j": 169,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "ملاكا",
+            "ممتلكا"
+          ],
+          "forecast": "ميلوكا",
+          "actual": "مليكا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00034",
+          "n": 9,
+          "i": 112,
+          "j": 113,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "ملاكا",
+            "ممتلكا"
+          ],
+          "forecast": "ميلوكا",
+          "actual": "مليكا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00034",
+          "n": 10,
+          "i": 107,
+          "j": 108,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "ملاكا",
+            "ممتلكا"
+          ],
+          "forecast": "ميلوكا",
+          "actual": "مليكا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BH",
+          "k": "BH00004",
+          "n": 128,
+          "i": 104,
+          "j": 105,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "قدارا",
+            "مقتدرا"
+          ],
+          "forecast": "قيدورا",
+          "actual": "قدير",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BH",
+          "k": "BH00004",
+          "n": 128,
+          "i": 122,
+          "j": 123,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "رفاعا",
+            "مرتفعا"
+          ],
+          "forecast": "ريفوعا",
+          "actual": "رفيع",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BH",
+          "k": "BH11741",
+          "n": 1,
+          "i": 4,
+          "j": 5,
+          "mode": "article",
+          "order": "TD",
+          "pair": [
+            "المتظهر",
+            "الظهار"
+          ],
+          "forecast": "الظيهور",
+          "actual": "الظهور",
+          "forward": 1,
+          "matches": [
+            [
+              6,
+              "الظهور",
+              1
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00066",
+          "n": 5,
+          "i": 15,
+          "j": 16,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "فرادا",
+            "مفتردا"
+          ],
+          "forecast": "فيرودا",
+          "actual": "انني",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00066",
+          "n": 5,
+          "i": 91,
+          "j": 92,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "فرادا",
+            "مفتردا"
+          ],
+          "forecast": "فيرودا",
+          "actual": "فريدا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00066",
+          "n": 6,
+          "i": 71,
+          "j": 72,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "فرادا",
+            "مفتردا"
+          ],
+          "forecast": "فيرودا",
+          "actual": "قل",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00454",
+          "n": 11,
+          "i": 42,
+          "j": 43,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "قدار",
+            "مقتدر"
+          ],
+          "forecast": "قيدور",
+          "actual": "قدير",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00365",
+          "n": 3,
+          "i": 49,
+          "j": 50,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "قدارا",
+            "مقتدرا"
+          ],
+          "forecast": "قيدورا",
+          "actual": "قدير",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00365",
+          "n": 3,
+          "i": 67,
+          "j": 68,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "رفاعا",
+            "مرتفعا"
+          ],
+          "forecast": "ريفوعا",
+          "actual": "رفيع",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "series",
+          "k": "BB00420",
+          "n": 5,
+          "i": 8,
+          "j": 9,
+          "mode": "article",
+          "order": "DI",
+          "pair": [
+            "القهار",
+            "المقتهر"
+          ],
+          "forecast": "القيهور",
+          "actual": "القيهور",
+          "forward": 2,
+          "matches": [
+            [
+              10,
+              "القيهور",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "series",
+          "k": "BB00420",
+          "n": 5,
+          "i": 28,
+          "j": 29,
+          "mode": "article",
+          "order": "TC",
+          "pair": [
+            "المتكبر",
+            "الكبير"
+          ],
+          "forecast": "الكيبور",
+          "actual": "الكيبور",
+          "forward": 2,
+          "matches": [
+            [
+              30,
+              "الكيبور",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00001",
+          "n": 1075,
+          "i": 12,
+          "j": 13,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "حجاب",
+            "محتجب"
+          ],
+          "forecast": "حيجوب",
+          "actual": "مانند",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00294",
+          "n": 6,
+          "i": 23,
+          "j": 27,
+          "mode": "plain",
+          "order": "CM",
+          "pair": [
+            "حسين",
+            "محسن"
+          ],
+          "forecast": "حيسون",
+          "actual": null,
+          "forward": -1,
+          "matches": [
+            [
+              25,
+              "حيسون",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00658",
+          "n": 48,
+          "i": 35,
+          "j": 36,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "قدارا",
+            "مقتدرا"
+          ],
+          "forecast": "قيدورا",
+          "actual": "قدرانا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "series",
+          "k": "BB00448",
+          "n": 6,
+          "i": 8,
+          "j": 9,
+          "mode": "article",
+          "order": "CT",
+          "pair": [
+            "المليك",
+            "المتملك"
+          ],
+          "forecast": "الميلوك",
+          "actual": "المملوك",
+          "forward": 1,
+          "matches": [
+            [
+              10,
+              "المملوك",
+              1
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00193",
+          "n": 1,
+          "i": 18,
+          "j": 19,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "نصارا",
+            "منتصرا"
+          ],
+          "forecast": "نيصورا",
+          "actual": "انا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00193",
+          "n": 10,
+          "i": 15,
+          "j": 16,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "قدارا",
+            "مقتدرا"
+          ],
+          "forecast": "قيدورا",
+          "actual": "قديرا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00107",
+          "n": 8,
+          "i": 33,
+          "j": 34,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "جواد",
+            "مجتود"
+          ],
+          "forecast": "جيوود",
+          "actual": "متجاو",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00185",
+          "n": 11,
+          "i": 21,
+          "j": 22,
+          "mode": "article",
+          "order": "DI",
+          "pair": [
+            "الفطار",
+            "المفتطر"
+          ],
+          "forecast": "الفيطور",
+          "actual": "بابي",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BH",
+          "k": "BH01350",
+          "n": 6,
+          "i": 76,
+          "j": 77,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "حجاب",
+            "محتجب"
+          ],
+          "forecast": "حيجوب",
+          "actual": "ساخته",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00612",
+          "n": 5,
+          "i": 36,
+          "j": 37,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "قدار",
+            "مقتدر"
+          ],
+          "forecast": "قيدور",
+          "actual": "قدير",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 3305,
+          "i": 48,
+          "j": 49,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "قدارا",
+            "مقتدرا"
+          ],
+          "forecast": "قيدورا",
+          "actual": "قديرا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 4145,
+          "i": 6,
+          "j": 7,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "قدار",
+            "مقتدر"
+          ],
+          "forecast": "قيدور",
+          "actual": "قدير",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5023,
+          "i": 42,
+          "j": 43,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "جلال",
+            "مجتلل"
+          ],
+          "forecast": "جيلول",
+          "actual": "جليل",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5024,
+          "i": 21,
+          "j": 22,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "جلال",
+            "مجتلل"
+          ],
+          "forecast": "جيلول",
+          "actual": "جليل",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5024,
+          "i": 45,
+          "j": 46,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "عظام",
+            "معتظم"
+          ],
+          "forecast": "عيظوم",
+          "actual": "عظيم",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5024,
+          "i": 57,
+          "j": 58,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "رحام",
+            "مرتحم"
+          ],
+          "forecast": "ريحوم",
+          "actual": "رحيم",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5025,
+          "i": 10,
+          "j": 11,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "سلاط",
+            "مستلط"
+          ],
+          "forecast": "سيلوط",
+          "actual": "سليط",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5025,
+          "i": 22,
+          "j": 23,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "قدار",
+            "مقتدر"
+          ],
+          "forecast": "قيدور",
+          "actual": "قدير",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5025,
+          "i": 34,
+          "j": 35,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "مناع",
+            "ممتنع"
+          ],
+          "forecast": "مينوع",
+          "actual": "ولله",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5025,
+          "i": 45,
+          "j": 46,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "رفاع",
+            "مرتفع"
+          ],
+          "forecast": "ريفوع",
+          "actual": "رفيع",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5025,
+          "i": 57,
+          "j": 58,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "قهار",
+            "مقتهر"
+          ],
+          "forecast": "قيهور",
+          "actual": "قهير",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5026,
+          "i": 10,
+          "j": 11,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "ظهار",
+            "مظتهر"
+          ],
+          "forecast": "ظيهور",
+          "actual": "ظهير",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5026,
+          "i": 22,
+          "j": 23,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "غلاب",
+            "مغتلب"
+          ],
+          "forecast": "غيلوب",
+          "actual": "غليب",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5026,
+          "i": 34,
+          "j": 35,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "كمال",
+            "مكتمل"
+          ],
+          "forecast": "كيمول",
+          "actual": "كميل",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5026,
+          "i": 46,
+          "j": 47,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "كبار",
+            "مكتبر"
+          ],
+          "forecast": "كيبور",
+          "actual": "كبير",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5026,
+          "i": 57,
+          "j": 58,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "عزاز",
+            "معتزز"
+          ],
+          "forecast": "عيزوز",
+          "actual": "عزيز",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5027,
+          "i": 10,
+          "j": 11,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "علام",
+            "معتلم"
+          ],
+          "forecast": "عيلوم",
+          "actual": "عليم",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5027,
+          "i": 22,
+          "j": 23,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "قدار",
+            "مقتدر"
+          ],
+          "forecast": "قيدور",
+          "actual": "قدير",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5027,
+          "i": 34,
+          "j": 35,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "جبار",
+            "مجتبر"
+          ],
+          "forecast": "جيبور",
+          "actual": "جبير",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5028,
+          "i": 10,
+          "j": 11,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "دلال",
+            "مدتلل"
+          ],
+          "forecast": "ديلول",
+          "actual": "دليل",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5028,
+          "i": 22,
+          "j": 23,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "حباب",
+            "محتبب"
+          ],
+          "forecast": "حيبوب",
+          "actual": "حبيب",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5028,
+          "i": 46,
+          "j": 47,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "فتاح",
+            "مفتتح"
+          ],
+          "forecast": "فيتوح",
+          "actual": "فتيح",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5028,
+          "i": 58,
+          "j": 59,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "نصار",
+            "منتصر"
+          ],
+          "forecast": "نيصور",
+          "actual": "نصير",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5029,
+          "i": 22,
+          "j": 23,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "ملاك",
+            "ممتلك"
+          ],
+          "forecast": "ميلوك",
+          "actual": "مليك",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5029,
+          "i": 34,
+          "j": 35,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "سلاط",
+            "مستلط"
+          ],
+          "forecast": "سيلوط",
+          "actual": "سليط",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5129,
+          "i": 33,
+          "j": 34,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "قدارا",
+            "مقتدرا"
+          ],
+          "forecast": "قيدورا",
+          "actual": "قديرا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5233,
+          "i": 69,
+          "j": 70,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "علاما",
+            "معتلما"
+          ],
+          "forecast": "عيلوما",
+          "actual": "تري",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5233,
+          "i": 73,
+          "j": 74,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "علاما",
+            "معتلما"
+          ],
+          "forecast": "عيلوما",
+          "actual": "ومثل",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5299,
+          "i": 94,
+          "j": 95,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "عظاما",
+            "معتظما"
+          ],
+          "forecast": "عيظوما",
+          "actual": "انني",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5300,
+          "i": 78,
+          "j": 79,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "قواما",
+            "مقتوما"
+          ],
+          "forecast": "قيووما",
+          "actual": "انني",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5300,
+          "i": 94,
+          "j": 95,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "قواما",
+            "مقتوما"
+          ],
+          "forecast": "قيووما",
+          "actual": "انني",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5300,
+          "i": 141,
+          "j": 142,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "كراما",
+            "مكترما"
+          ],
+          "forecast": "كيروما",
+          "actual": "انني",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5301,
+          "i": 63,
+          "j": 64,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "كبارا",
+            "مكتبرا"
+          ],
+          "forecast": "كيبورا",
+          "actual": "انني",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5321,
+          "i": 54,
+          "j": 55,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "جواد",
+            "مجتود"
+          ],
+          "forecast": "جيوود",
+          "actual": "جويد",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "series",
+          "k": "BB00440",
+          "n": 6,
+          "i": 116,
+          "j": 117,
+          "mode": "article",
+          "order": "CT",
+          "pair": [
+            "العزيز",
+            "المتعزز"
+          ],
+          "forecast": "العيزوز",
+          "actual": "العيزوز",
+          "forward": 2,
+          "matches": [
+            [
+              118,
+              "العيزوز",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "series",
+          "k": "BB00339",
+          "n": 5,
+          "i": 60,
+          "j": 61,
+          "mode": "article",
+          "order": "DM",
+          "pair": [
+            "العلام",
+            "المعلم"
+          ],
+          "forecast": "العيلوم",
+          "actual": "العلوم",
+          "forward": 1,
+          "matches": [
+            [
+              62,
+              "العلوم",
+              1
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00604",
+          "n": 3,
+          "i": 69,
+          "j": 70,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "قدارا",
+            "مقتدرا"
+          ],
+          "forecast": "قيدورا",
+          "actual": "قديرا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "AB",
+          "k": "AB00009",
+          "n": 8,
+          "i": 27,
+          "j": 28,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "قدارا",
+            "مقتدرا"
+          ],
+          "forecast": "قيدورا",
+          "actual": "ويكون",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "Labib",
+          "k": "L4",
+          "n": 1,
+          "i": 278,
+          "j": 279,
+          "mode": "article",
+          "order": "CT",
+          "pair": [
+            "العزيز",
+            "المتعزز"
+          ],
+          "forecast": "العيزوز",
+          "actual": "العيزوز",
+          "forward": 2,
+          "matches": [
+            [
+              280,
+              "العيزوز",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "Labib",
+          "k": "L5",
+          "n": 1,
+          "i": 97,
+          "j": 98,
+          "mode": "article",
+          "order": "CT",
+          "pair": [
+            "المليك",
+            "المتملك"
+          ],
+          "forecast": "الميلوك",
+          "actual": "الميلوك",
+          "forward": 2,
+          "matches": [
+            [
+              99,
+              "الميلوك",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "Labib",
+          "k": "L7",
+          "n": 1,
+          "i": 66,
+          "j": 67,
+          "mode": "article",
+          "order": "DI",
+          "pair": [
+            "القهار",
+            "المقتهر"
+          ],
+          "forecast": "القيهور",
+          "actual": "القيهور",
+          "forward": 2,
+          "matches": [
+            [
+              68,
+              "القيهور",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "Labib",
+          "k": "L7",
+          "n": 1,
+          "i": 86,
+          "j": 87,
+          "mode": "article",
+          "order": "TC",
+          "pair": [
+            "المتكبر",
+            "الكبير"
+          ],
+          "forecast": "الكيبور",
+          "actual": "الكيبور",
+          "forward": 2,
+          "matches": [
+            [
+              88,
+              "الكيبور",
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    "allow_waw": {
+      "groups": {
+        "AB.article.any": {
+          "nearby_pairs": 100,
+          "nearby.012.ties": 100,
+          "adjacent_pairs": 23,
+          "adjacent.012.ties": 23
+        },
+        "AB.article.other": {
+          "nearby_pairs": 100,
+          "nearby.012.ties": 100,
+          "adjacent_pairs": 23,
+          "adjacent.012.ties": 23
+        },
+        "AB.ending.DI": {
+          "nearby_pairs": 2,
+          "adjacent_pairs": 1,
+          "DI_directed_pairs": 1,
+          "nearby.012.ties": 2,
+          "adjacent.012.ties": 1,
+          "DI_directed.012.ties": 1
+        },
+        "AB.ending.any": {
+          "nearby_pairs": 17,
+          "adjacent_pairs": 12,
+          "nearby.012.ties": 17,
+          "adjacent.012.ties": 12,
+          "DI_directed_pairs": 1,
+          "DI_directed.012.ties": 1
+        },
+        "AB.ending.other": {
+          "nearby_pairs": 15,
+          "adjacent_pairs": 11,
+          "nearby.012.ties": 15,
+          "adjacent.012.ties": 11
+        },
+        "AB.plain.DI": {
+          "nearby_pairs": 3,
+          "nearby.012.ties": 3
+        },
+        "AB.plain.any": {
+          "nearby_pairs": 184,
+          "nearby.012.ties": 184,
+          "adjacent_pairs": 58,
+          "adjacent.012.ties": 58,
+          "nearby.021.ties": 2,
+          "adjacent.021.ties": 1
+        },
+        "AB.plain.other": {
+          "nearby_pairs": 181,
+          "nearby.012.ties": 181,
+          "adjacent_pairs": 58,
+          "adjacent.012.ties": 58,
+          "nearby.021.ties": 2,
+          "adjacent.021.ties": 1
+        },
+        "BB.article.DI": {
+          "nearby_pairs": 12,
+          "nearby.012.ties": 12,
+          "nearby.021.ties": 1,
+          "adjacent_pairs": 1,
+          "DI_directed_pairs": 1,
+          "adjacent.012.ties": 1,
+          "DI_directed.012.ties": 1
+        },
+        "BB.article.any": {
+          "nearby_pairs": 230,
+          "adjacent_pairs": 94,
+          "nearby.012.ties": 230,
+          "adjacent.012.ties": 94,
+          "nearby.021.ties": 16,
+          "adjacent.021.ties": 4,
+          "nearby.012.exact": 4,
+          "DI_directed_pairs": 1,
+          "DI_directed.012.ties": 1
+        },
+        "BB.article.other": {
+          "nearby_pairs": 218,
+          "adjacent_pairs": 93,
+          "nearby.012.ties": 218,
+          "adjacent.012.ties": 93,
+          "nearby.021.ties": 15,
+          "adjacent.021.ties": 4,
+          "nearby.012.exact": 4
+        },
+        "BB.ending.DI": {
+          "nearby_pairs": 38,
+          "adjacent_pairs": 33,
+          "DI_directed_pairs": 33,
+          "nearby.012.ties": 38,
+          "adjacent.012.ties": 33,
+          "DI_directed.012.ties": 33,
+          "nearby.012.one": 1,
+          "adjacent.012.one": 1,
+          "DI_directed.012.one": 1
+        },
+        "BB.ending.any": {
+          "nearby_pairs": 164,
+          "nearby.012.ties": 164,
+          "adjacent_pairs": 113,
+          "DI_directed_pairs": 33,
+          "adjacent.012.ties": 113,
+          "DI_directed.012.ties": 33,
+          "nearby.021.ties": 4,
+          "adjacent.021.ties": 3,
+          "nearby.012.one": 1,
+          "adjacent.012.one": 1,
+          "DI_directed.012.one": 1
+        },
+        "BB.ending.other": {
+          "nearby_pairs": 126,
+          "nearby.012.ties": 126,
+          "adjacent_pairs": 80,
+          "adjacent.012.ties": 80,
+          "nearby.021.ties": 4,
+          "adjacent.021.ties": 3
+        },
+        "BB.plain.DI": {
+          "nearby_pairs": 39,
+          "adjacent_pairs": 35,
+          "DI_directed_pairs": 35,
+          "nearby.012.ties": 39,
+          "adjacent.012.ties": 35,
+          "DI_directed.012.ties": 35,
+          "nearby.021.ties": 5,
+          "adjacent.021.ties": 5,
+          "DI_directed.021.ties": 5
+        },
+        "BB.plain.any": {
+          "nearby_pairs": 386,
+          "adjacent_pairs": 230,
+          "nearby.012.ties": 386,
+          "adjacent.012.ties": 230,
+          "nearby.021.ties": 31,
+          "adjacent.021.ties": 21,
+          "DI_directed_pairs": 35,
+          "DI_directed.012.ties": 35,
+          "nearby.012.one": 3,
+          "nearby.012.exact": 1,
+          "DI_directed.021.ties": 5
+        },
+        "BB.plain.other": {
+          "nearby_pairs": 347,
+          "adjacent_pairs": 195,
+          "nearby.012.ties": 347,
+          "adjacent.012.ties": 195,
+          "nearby.021.ties": 26,
+          "adjacent.021.ties": 16,
+          "nearby.012.one": 3,
+          "nearby.012.exact": 1
+        },
+        "BH.article.DI": {
+          "nearby_pairs": 1,
+          "adjacent_pairs": 1,
+          "nearby.012.ties": 1,
+          "adjacent.012.ties": 1
+        },
+        "BH.article.any": {
+          "nearby_pairs": 2660,
+          "adjacent_pairs": 1190,
+          "nearby.012.ties": 2660,
+          "adjacent.012.ties": 1190,
+          "nearby.012.one": 2,
+          "adjacent.012.one": 1,
+          "nearby.021.ties": 3,
+          "adjacent.021.ties": 1
+        },
+        "BH.article.other": {
+          "nearby_pairs": 2659,
+          "adjacent_pairs": 1189,
+          "nearby.012.ties": 2659,
+          "adjacent.012.ties": 1189,
+          "nearby.012.one": 2,
+          "adjacent.012.one": 1,
+          "nearby.021.ties": 3,
+          "adjacent.021.ties": 1
+        },
+        "BH.ending.DI": {
+          "nearby_pairs": 2,
+          "adjacent_pairs": 2,
+          "DI_directed_pairs": 2,
+          "nearby.012.ties": 2,
+          "adjacent.012.ties": 2,
+          "DI_directed.012.ties": 2
+        },
+        "BH.ending.any": {
+          "nearby_pairs": 41,
+          "nearby.012.ties": 41,
+          "adjacent_pairs": 15,
+          "DI_directed_pairs": 2,
+          "adjacent.012.ties": 15,
+          "DI_directed.012.ties": 2,
+          "nearby.021.ties": 1,
+          "adjacent.021.ties": 1
+        },
+        "BH.ending.other": {
+          "nearby_pairs": 39,
+          "nearby.012.ties": 39,
+          "adjacent_pairs": 13,
+          "adjacent.012.ties": 13,
+          "nearby.021.ties": 1,
+          "adjacent.021.ties": 1
+        },
+        "BH.plain.DI": {
+          "nearby_pairs": 3,
+          "nearby.012.ties": 3,
+          "adjacent_pairs": 1,
+          "DI_directed_pairs": 1,
+          "adjacent.012.ties": 1,
+          "DI_directed.012.ties": 1
+        },
+        "BH.plain.any": {
+          "nearby_pairs": 612,
+          "nearby.012.ties": 612,
+          "adjacent_pairs": 214,
+          "adjacent.012.ties": 214,
+          "nearby.021.ties": 5,
+          "nearby.012.one": 2,
+          "DI_directed_pairs": 1,
+          "DI_directed.012.ties": 1,
+          "adjacent.021.ties": 1
+        },
+        "BH.plain.other": {
+          "nearby_pairs": 609,
+          "nearby.012.ties": 609,
+          "adjacent_pairs": 213,
+          "adjacent.012.ties": 213,
+          "nearby.021.ties": 5,
+          "nearby.012.one": 2,
+          "adjacent.021.ties": 1
+        },
+        "IT.article.any": {
+          "nearby_pairs": 138,
+          "adjacent_pairs": 100,
+          "nearby.012.ties": 138,
+          "adjacent.012.ties": 100,
+          "nearby.021.ties": 1,
+          "adjacent.021.ties": 1
+        },
+        "IT.article.other": {
+          "nearby_pairs": 138,
+          "adjacent_pairs": 100,
+          "nearby.012.ties": 138,
+          "adjacent.012.ties": 100,
+          "nearby.021.ties": 1,
+          "adjacent.021.ties": 1
+        },
+        "IT.ending.DI": {
+          "nearby_pairs": 1,
+          "adjacent_pairs": 1,
+          "DI_directed_pairs": 1,
+          "nearby.012.ties": 1,
+          "adjacent.012.ties": 1,
+          "DI_directed.012.ties": 1
+        },
+        "IT.ending.any": {
+          "nearby_pairs": 48,
+          "nearby.012.ties": 48,
+          "adjacent_pairs": 43,
+          "adjacent.012.ties": 43,
+          "nearby.021.ties": 1,
+          "adjacent.021.ties": 1,
+          "DI_directed_pairs": 1,
+          "DI_directed.012.ties": 1
+        },
+        "IT.ending.other": {
+          "nearby_pairs": 47,
+          "nearby.012.ties": 47,
+          "adjacent_pairs": 42,
+          "adjacent.012.ties": 42,
+          "nearby.021.ties": 1,
+          "adjacent.021.ties": 1
+        },
+        "IT.plain.any": {
+          "nearby_pairs": 185,
+          "adjacent_pairs": 31,
+          "nearby.012.ties": 185,
+          "adjacent.012.ties": 31,
+          "nearby.021.ties": 4,
+          "adjacent.021.ties": 1
+        },
+        "IT.plain.other": {
+          "nearby_pairs": 185,
+          "adjacent_pairs": 31,
+          "nearby.012.ties": 185,
+          "adjacent.012.ties": 31,
+          "nearby.021.ties": 4,
+          "adjacent.021.ties": 1
+        },
+        "Labib.article.DI": {
+          "nearby_pairs": 1,
+          "adjacent_pairs": 1,
+          "DI_directed_pairs": 1,
+          "nearby.012.ties": 1,
+          "nearby.012.exact": 1,
+          "adjacent.012.ties": 1,
+          "adjacent.012.exact": 1,
+          "DI_directed.012.ties": 1,
+          "DI_directed.012.exact": 1
+        },
+        "Labib.article.any": {
+          "nearby_pairs": 10,
+          "adjacent_pairs": 9,
+          "nearby.012.ties": 10,
+          "adjacent.012.ties": 9,
+          "nearby.021.ties": 5,
+          "adjacent.021.ties": 4,
+          "nearby.012.exact": 4,
+          "adjacent.012.exact": 4,
+          "nearby.021.exact": 1,
+          "adjacent.021.exact": 1,
+          "DI_directed_pairs": 1,
+          "DI_directed.012.ties": 1,
+          "DI_directed.012.exact": 1
+        },
+        "Labib.article.other": {
+          "nearby_pairs": 9,
+          "adjacent_pairs": 8,
+          "nearby.012.ties": 9,
+          "adjacent.012.ties": 8,
+          "nearby.021.ties": 5,
+          "adjacent.021.ties": 4,
+          "nearby.012.exact": 3,
+          "adjacent.012.exact": 3,
+          "nearby.021.exact": 1,
+          "adjacent.021.exact": 1
+        },
+        "series.article.DI": {
+          "nearby_pairs": 2,
+          "adjacent_pairs": 2,
+          "DI_directed_pairs": 2,
+          "nearby.012.ties": 2,
+          "nearby.012.one": 1,
+          "adjacent.012.ties": 2,
+          "adjacent.012.one": 1,
+          "DI_directed.012.ties": 2,
+          "DI_directed.012.one": 1,
+          "nearby.012.exact": 1,
+          "adjacent.012.exact": 1,
+          "DI_directed.012.exact": 1
+        },
+        "series.article.any": {
+          "nearby_pairs": 10,
+          "adjacent_pairs": 10,
+          "DI_directed_pairs": 2,
+          "nearby.012.ties": 10,
+          "nearby.012.one": 3,
+          "adjacent.012.ties": 10,
+          "adjacent.012.one": 3,
+          "DI_directed.012.ties": 2,
+          "DI_directed.012.one": 1,
+          "nearby.021.ties": 4,
+          "adjacent.021.ties": 4,
+          "nearby.012.exact": 3,
+          "adjacent.012.exact": 3,
+          "DI_directed.012.exact": 1,
+          "nearby.021.exact": 1,
+          "adjacent.021.exact": 1
+        },
+        "series.article.other": {
+          "nearby_pairs": 8,
+          "adjacent_pairs": 8,
+          "nearby.012.ties": 8,
+          "adjacent.012.ties": 8,
+          "nearby.021.ties": 4,
+          "adjacent.021.ties": 4,
+          "nearby.012.exact": 2,
+          "adjacent.012.exact": 2,
+          "nearby.012.one": 2,
+          "adjacent.012.one": 2,
+          "nearby.021.exact": 1,
+          "adjacent.021.exact": 1
+        }
+      },
+      "samples": [
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 131,
+          "i": 70,
+          "j": 71,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "وحاد",
+            "موتحد"
+          ],
+          "forecast": "ويحود",
+          "actual": "متواح",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 389,
+          "i": 9,
+          "j": 10,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "ملاكا",
+            "ممتلكا"
+          ],
+          "forecast": "ميلوكا",
+          "actual": "اللهم",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 389,
+          "i": 14,
+          "j": 15,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "حكاما",
+            "محتكما"
+          ],
+          "forecast": "حيكوما",
+          "actual": "اللهم",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 476,
+          "i": 27,
+          "j": 28,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "قواما",
+            "مقتوما"
+          ],
+          "forecast": "قيووما",
+          "actual": "قويما",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 838,
+          "i": 146,
+          "j": 147,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "جمال",
+            "مجتمل"
+          ],
+          "forecast": "جيمول",
+          "actual": "متجام",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 974,
+          "i": 10,
+          "j": 11,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "نوار",
+            "منتور"
+          ],
+          "forecast": "نيوور",
+          "actual": "متناور",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 974,
+          "i": 126,
+          "j": 127,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "نوار",
+            "منتور"
+          ],
+          "forecast": "نيوور",
+          "actual": "متناور",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 1091,
+          "i": 59,
+          "j": 62,
+          "mode": "article",
+          "order": "SA",
+          "pair": [
+            "المستقدم",
+            "القادم"
+          ],
+          "forecast": "القيدوم",
+          "actual": null,
+          "forward": -1,
+          "matches": [
+            [
+              63,
+              "القيدوم",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 1091,
+          "i": 58,
+          "j": 62,
+          "mode": "article",
+          "order": "SA",
+          "pair": [
+            "المستقدم",
+            "القادم"
+          ],
+          "forecast": "القيدوم",
+          "actual": null,
+          "forward": -1,
+          "matches": [
+            [
+              63,
+              "القيدوم",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 1100,
+          "i": 10,
+          "j": 11,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "قدام",
+            "مقتدم"
+          ],
+          "forecast": "قيدوم",
+          "actual": "متقاد",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 1100,
+          "i": 44,
+          "j": 45,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "قدام",
+            "مقتدم"
+          ],
+          "forecast": "قيدوم",
+          "actual": "متقاد",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 1195,
+          "i": 43,
+          "j": 47,
+          "mode": "article",
+          "order": "AM",
+          "pair": [
+            "القارب",
+            "المقرب"
+          ],
+          "forecast": "القيروب",
+          "actual": null,
+          "forward": -1,
+          "matches": [
+            [
+              44,
+              "القيروب",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 1195,
+          "i": 43,
+          "j": 48,
+          "mode": "article",
+          "order": "AM",
+          "pair": [
+            "القارب",
+            "المقرب"
+          ],
+          "forecast": "القيروب",
+          "actual": null,
+          "forward": -1,
+          "matches": [
+            [
+              44,
+              "القيروب",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "series",
+          "k": "BB00442",
+          "n": 5,
+          "i": 47,
+          "j": 48,
+          "mode": "article",
+          "order": "DI",
+          "pair": [
+            "العلام",
+            "المعتلم"
+          ],
+          "forecast": "العيلوم",
+          "actual": "العتلوم",
+          "forward": 1,
+          "matches": [
+            [
+              49,
+              "العتلوم",
+              1
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00034",
+          "n": 7,
+          "i": 88,
+          "j": 89,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "ملاكا",
+            "ممتلكا"
+          ],
+          "forecast": "ميلوكا",
+          "actual": "مليكا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00034",
+          "n": 7,
+          "i": 119,
+          "j": 120,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "ملاكا",
+            "ممتلكا"
+          ],
+          "forecast": "ميلوكا",
+          "actual": "مليكا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00034",
+          "n": 8,
+          "i": 56,
+          "j": 57,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "ملاكا",
+            "ممتلكا"
+          ],
+          "forecast": "ميلوكا",
+          "actual": "مليكا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00034",
+          "n": 8,
+          "i": 168,
+          "j": 169,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "ملاكا",
+            "ممتلكا"
+          ],
+          "forecast": "ميلوكا",
+          "actual": "مليكا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00034",
+          "n": 9,
+          "i": 112,
+          "j": 113,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "ملاكا",
+            "ممتلكا"
+          ],
+          "forecast": "ميلوكا",
+          "actual": "مليكا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00034",
+          "n": 10,
+          "i": 107,
+          "j": 108,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "ملاكا",
+            "ممتلكا"
+          ],
+          "forecast": "ميلوكا",
+          "actual": "مليكا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BH",
+          "k": "BH00004",
+          "n": 128,
+          "i": 104,
+          "j": 105,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "قدارا",
+            "مقتدرا"
+          ],
+          "forecast": "قيدورا",
+          "actual": "قدير",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BH",
+          "k": "BH00004",
+          "n": 128,
+          "i": 122,
+          "j": 123,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "رفاعا",
+            "مرتفعا"
+          ],
+          "forecast": "ريفوعا",
+          "actual": "رفيع",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BH",
+          "k": "BH11741",
+          "n": 1,
+          "i": 4,
+          "j": 5,
+          "mode": "article",
+          "order": "TD",
+          "pair": [
+            "المتظهر",
+            "الظهار"
+          ],
+          "forecast": "الظيهور",
+          "actual": "الظهور",
+          "forward": 1,
+          "matches": [
+            [
+              6,
+              "الظهور",
+              1
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00066",
+          "n": 5,
+          "i": 15,
+          "j": 16,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "فرادا",
+            "مفتردا"
+          ],
+          "forecast": "فيرودا",
+          "actual": "انني",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00066",
+          "n": 5,
+          "i": 91,
+          "j": 92,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "فرادا",
+            "مفتردا"
+          ],
+          "forecast": "فيرودا",
+          "actual": "فريدا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00066",
+          "n": 6,
+          "i": 71,
+          "j": 72,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "فرادا",
+            "مفتردا"
+          ],
+          "forecast": "فيرودا",
+          "actual": "قل",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00454",
+          "n": 11,
+          "i": 42,
+          "j": 43,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "قدار",
+            "مقتدر"
+          ],
+          "forecast": "قيدور",
+          "actual": "قدير",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00365",
+          "n": 3,
+          "i": 49,
+          "j": 50,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "قدارا",
+            "مقتدرا"
+          ],
+          "forecast": "قيدورا",
+          "actual": "قدير",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00365",
+          "n": 3,
+          "i": 67,
+          "j": 68,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "رفاعا",
+            "مرتفعا"
+          ],
+          "forecast": "ريفوعا",
+          "actual": "رفيع",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "series",
+          "k": "BB00420",
+          "n": 5,
+          "i": 8,
+          "j": 9,
+          "mode": "article",
+          "order": "DI",
+          "pair": [
+            "القهار",
+            "المقتهر"
+          ],
+          "forecast": "القيهور",
+          "actual": "القيهور",
+          "forward": 2,
+          "matches": [
+            [
+              10,
+              "القيهور",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "series",
+          "k": "BB00420",
+          "n": 5,
+          "i": 28,
+          "j": 29,
+          "mode": "article",
+          "order": "TC",
+          "pair": [
+            "المتكبر",
+            "الكبير"
+          ],
+          "forecast": "الكيبور",
+          "actual": "الكيبور",
+          "forward": 2,
+          "matches": [
+            [
+              30,
+              "الكيبور",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00001",
+          "n": 1075,
+          "i": 12,
+          "j": 13,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "حجاب",
+            "محتجب"
+          ],
+          "forecast": "حيجوب",
+          "actual": "مانند",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00294",
+          "n": 6,
+          "i": 23,
+          "j": 27,
+          "mode": "plain",
+          "order": "CM",
+          "pair": [
+            "حسين",
+            "محسن"
+          ],
+          "forecast": "حيسون",
+          "actual": null,
+          "forward": -1,
+          "matches": [
+            [
+              25,
+              "حيسون",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00658",
+          "n": 48,
+          "i": 35,
+          "j": 36,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "قدارا",
+            "مقتدرا"
+          ],
+          "forecast": "قيدورا",
+          "actual": "قدرانا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "series",
+          "k": "BB00448",
+          "n": 6,
+          "i": 8,
+          "j": 9,
+          "mode": "article",
+          "order": "CT",
+          "pair": [
+            "المليك",
+            "المتملك"
+          ],
+          "forecast": "الميلوك",
+          "actual": "المملوك",
+          "forward": 1,
+          "matches": [
+            [
+              10,
+              "المملوك",
+              1
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00193",
+          "n": 1,
+          "i": 18,
+          "j": 19,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "نصارا",
+            "منتصرا"
+          ],
+          "forecast": "نيصورا",
+          "actual": "انا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00193",
+          "n": 10,
+          "i": 15,
+          "j": 16,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "قدارا",
+            "مقتدرا"
+          ],
+          "forecast": "قيدورا",
+          "actual": "قديرا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00107",
+          "n": 8,
+          "i": 33,
+          "j": 34,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "جواد",
+            "مجتود"
+          ],
+          "forecast": "جيوود",
+          "actual": "متجاو",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00185",
+          "n": 11,
+          "i": 21,
+          "j": 22,
+          "mode": "article",
+          "order": "DI",
+          "pair": [
+            "الفطار",
+            "المفتطر"
+          ],
+          "forecast": "الفيطور",
+          "actual": "بابي",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BH",
+          "k": "BH01350",
+          "n": 6,
+          "i": 76,
+          "j": 77,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "حجاب",
+            "محتجب"
+          ],
+          "forecast": "حيجوب",
+          "actual": "ساخته",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00612",
+          "n": 5,
+          "i": 36,
+          "j": 37,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "قدار",
+            "مقتدر"
+          ],
+          "forecast": "قيدور",
+          "actual": "قدير",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 3305,
+          "i": 48,
+          "j": 49,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "قدارا",
+            "مقتدرا"
+          ],
+          "forecast": "قيدورا",
+          "actual": "قديرا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 4145,
+          "i": 6,
+          "j": 7,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "قدار",
+            "مقتدر"
+          ],
+          "forecast": "قيدور",
+          "actual": "قدير",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5023,
+          "i": 42,
+          "j": 43,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "جلال",
+            "مجتلل"
+          ],
+          "forecast": "جيلول",
+          "actual": "جليل",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5024,
+          "i": 21,
+          "j": 22,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "جلال",
+            "مجتلل"
+          ],
+          "forecast": "جيلول",
+          "actual": "جليل",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5024,
+          "i": 45,
+          "j": 46,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "عظام",
+            "معتظم"
+          ],
+          "forecast": "عيظوم",
+          "actual": "عظيم",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5024,
+          "i": 57,
+          "j": 58,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "رحام",
+            "مرتحم"
+          ],
+          "forecast": "ريحوم",
+          "actual": "رحيم",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5025,
+          "i": 10,
+          "j": 11,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "سلاط",
+            "مستلط"
+          ],
+          "forecast": "سيلوط",
+          "actual": "سليط",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5025,
+          "i": 22,
+          "j": 23,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "قدار",
+            "مقتدر"
+          ],
+          "forecast": "قيدور",
+          "actual": "قدير",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5025,
+          "i": 34,
+          "j": 35,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "مناع",
+            "ممتنع"
+          ],
+          "forecast": "مينوع",
+          "actual": "ولله",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5025,
+          "i": 45,
+          "j": 46,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "رفاع",
+            "مرتفع"
+          ],
+          "forecast": "ريفوع",
+          "actual": "رفيع",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5025,
+          "i": 57,
+          "j": 58,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "قهار",
+            "مقتهر"
+          ],
+          "forecast": "قيهور",
+          "actual": "قهير",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5026,
+          "i": 10,
+          "j": 11,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "ظهار",
+            "مظتهر"
+          ],
+          "forecast": "ظيهور",
+          "actual": "ظهير",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5026,
+          "i": 22,
+          "j": 23,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "غلاب",
+            "مغتلب"
+          ],
+          "forecast": "غيلوب",
+          "actual": "غليب",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5026,
+          "i": 34,
+          "j": 35,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "كمال",
+            "مكتمل"
+          ],
+          "forecast": "كيمول",
+          "actual": "كميل",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5026,
+          "i": 46,
+          "j": 47,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "كبار",
+            "مكتبر"
+          ],
+          "forecast": "كيبور",
+          "actual": "كبير",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5026,
+          "i": 57,
+          "j": 58,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "عزاز",
+            "معتزز"
+          ],
+          "forecast": "عيزوز",
+          "actual": "عزيز",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5027,
+          "i": 10,
+          "j": 11,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "علام",
+            "معتلم"
+          ],
+          "forecast": "عيلوم",
+          "actual": "عليم",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5027,
+          "i": 22,
+          "j": 23,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "قدار",
+            "مقتدر"
+          ],
+          "forecast": "قيدور",
+          "actual": "قدير",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5027,
+          "i": 34,
+          "j": 35,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "جبار",
+            "مجتبر"
+          ],
+          "forecast": "جيبور",
+          "actual": "جبير",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5028,
+          "i": 10,
+          "j": 11,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "دلال",
+            "مدتلل"
+          ],
+          "forecast": "ديلول",
+          "actual": "دليل",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5028,
+          "i": 22,
+          "j": 23,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "حباب",
+            "محتبب"
+          ],
+          "forecast": "حيبوب",
+          "actual": "حبيب",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5028,
+          "i": 46,
+          "j": 47,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "فتاح",
+            "مفتتح"
+          ],
+          "forecast": "فيتوح",
+          "actual": "فتيح",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5028,
+          "i": 58,
+          "j": 59,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "نصار",
+            "منتصر"
+          ],
+          "forecast": "نيصور",
+          "actual": "نصير",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5029,
+          "i": 22,
+          "j": 23,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "ملاك",
+            "ممتلك"
+          ],
+          "forecast": "ميلوك",
+          "actual": "مليك",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5029,
+          "i": 34,
+          "j": 35,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "سلاط",
+            "مستلط"
+          ],
+          "forecast": "سيلوط",
+          "actual": "سليط",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5046,
+          "i": 47,
+          "j": 48,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "وغياثا",
+            "مغتيثا"
+          ],
+          "forecast": "غييوثا",
+          "actual": "غييثا",
+          "forward": 1,
+          "matches": [
+            [
+              49,
+              "غييثا",
+              1
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5046,
+          "i": 53,
+          "j": 54,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "وغلابا",
+            "مغتلبا"
+          ],
+          "forecast": "غيلوبا",
+          "actual": "غليبا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5046,
+          "i": 56,
+          "j": 57,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "وسلاطا",
+            "مستلطا"
+          ],
+          "forecast": "سيلوطا",
+          "actual": "سليطا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5046,
+          "i": 59,
+          "j": 60,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "ومناعا",
+            "ممتنعا"
+          ],
+          "forecast": "مينوعا",
+          "actual": "منيعا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5046,
+          "i": 62,
+          "j": 63,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "وقهارا",
+            "مقتهرا"
+          ],
+          "forecast": "قيهورا",
+          "actual": "قهيرا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5046,
+          "i": 65,
+          "j": 66,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "وقدارا",
+            "مقتدرا"
+          ],
+          "forecast": "قيدورا",
+          "actual": "قديرا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5129,
+          "i": 33,
+          "j": 34,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "قدارا",
+            "مقتدرا"
+          ],
+          "forecast": "قيدورا",
+          "actual": "قديرا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5233,
+          "i": 69,
+          "j": 70,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "علاما",
+            "معتلما"
+          ],
+          "forecast": "عيلوما",
+          "actual": "تري",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5233,
+          "i": 73,
+          "j": 74,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "علاما",
+            "معتلما"
+          ],
+          "forecast": "عيلوما",
+          "actual": "ومثل",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5299,
+          "i": 94,
+          "j": 95,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "عظاما",
+            "معتظما"
+          ],
+          "forecast": "عيظوما",
+          "actual": "انني",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5300,
+          "i": 78,
+          "j": 79,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "قواما",
+            "مقتوما"
+          ],
+          "forecast": "قيووما",
+          "actual": "انني",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5300,
+          "i": 94,
+          "j": 95,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "قواما",
+            "مقتوما"
+          ],
+          "forecast": "قيووما",
+          "actual": "انني",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5300,
+          "i": 141,
+          "j": 142,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "كراما",
+            "مكترما"
+          ],
+          "forecast": "كيروما",
+          "actual": "انني",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5301,
+          "i": 63,
+          "j": 64,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "كبارا",
+            "مكتبرا"
+          ],
+          "forecast": "كيبورا",
+          "actual": "انني",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5321,
+          "i": 54,
+          "j": 55,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "جواد",
+            "مجتود"
+          ],
+          "forecast": "جيوود",
+          "actual": "جويد",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "series",
+          "k": "BB00440",
+          "n": 6,
+          "i": 116,
+          "j": 117,
+          "mode": "article",
+          "order": "CT",
+          "pair": [
+            "العزيز",
+            "المتعزز"
+          ],
+          "forecast": "العيزوز",
+          "actual": "العيزوز",
+          "forward": 2,
+          "matches": [
+            [
+              118,
+              "العيزوز",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "series",
+          "k": "BB00339",
+          "n": 5,
+          "i": 60,
+          "j": 61,
+          "mode": "article",
+          "order": "DM",
+          "pair": [
+            "العلام",
+            "المعلم"
+          ],
+          "forecast": "العيلوم",
+          "actual": "العلوم",
+          "forward": 1,
+          "matches": [
+            [
+              62,
+              "العلوم",
+              1
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00604",
+          "n": 3,
+          "i": 69,
+          "j": 70,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "قدارا",
+            "مقتدرا"
+          ],
+          "forecast": "قيدورا",
+          "actual": "قديرا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "AB",
+          "k": "AB00009",
+          "n": 8,
+          "i": 27,
+          "j": 28,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "قدارا",
+            "مقتدرا"
+          ],
+          "forecast": "قيدورا",
+          "actual": "ويكون",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "IT",
+          "k": "IT06",
+          "n": 6526,
+          "i": 12,
+          "j": 13,
+          "mode": "ending",
+          "order": "DI",
+          "pair": [
+            "وعمادا",
+            "ومعتمدا"
+          ],
+          "forecast": "عيمودا",
+          "actual": "وذخرا",
+          "forward": 0,
+          "matches": []
+        },
+        {
+          "label": "Labib",
+          "k": "L4",
+          "n": 1,
+          "i": 278,
+          "j": 279,
+          "mode": "article",
+          "order": "CT",
+          "pair": [
+            "العزيز",
+            "المتعزز"
+          ],
+          "forecast": "العيزوز",
+          "actual": "العيزوز",
+          "forward": 2,
+          "matches": [
+            [
+              280,
+              "العيزوز",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "Labib",
+          "k": "L5",
+          "n": 1,
+          "i": 97,
+          "j": 98,
+          "mode": "article",
+          "order": "CT",
+          "pair": [
+            "المليك",
+            "المتملك"
+          ],
+          "forecast": "الميلوك",
+          "actual": "الميلوك",
+          "forward": 2,
+          "matches": [
+            [
+              99,
+              "الميلوك",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "Labib",
+          "k": "L7",
+          "n": 1,
+          "i": 66,
+          "j": 67,
+          "mode": "article",
+          "order": "DI",
+          "pair": [
+            "القهار",
+            "المقتهر"
+          ],
+          "forecast": "القيهور",
+          "actual": "القيهور",
+          "forward": 2,
+          "matches": [
+            [
+              68,
+              "القيهور",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "Labib",
+          "k": "L7",
+          "n": 1,
+          "i": 86,
+          "j": 87,
+          "mode": "article",
+          "order": "TC",
+          "pair": [
+            "المتكبر",
+            "الكبير"
+          ],
+          "forecast": "الكيبور",
+          "actual": "الكيبور",
+          "forward": 2,
+          "matches": [
+            [
+              88,
+              "الكيبور",
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    "sketch": {
+      "groups": {
+        "AB.article.any": {
+          "nearby_pairs": 93,
+          "nearby.012.ties": 93,
+          "adjacent_pairs": 21,
+          "adjacent.012.ties": 21,
+          "nearby.021.ties": 3,
+          "nearby.102.ties": 2,
+          "nearby.120.ties": 2,
+          "nearby.201.ties": 2,
+          "nearby.210.ties": 2
+        },
+        "AB.article.other": {
+          "nearby_pairs": 93,
+          "nearby.012.ties": 93,
+          "adjacent_pairs": 21,
+          "adjacent.012.ties": 21,
+          "nearby.021.ties": 3,
+          "nearby.102.ties": 2,
+          "nearby.120.ties": 2,
+          "nearby.201.ties": 2,
+          "nearby.210.ties": 2
+        },
+        "AB.ending.DI": {
+          "nearby_pairs": 2,
+          "adjacent_pairs": 1,
+          "DI_directed_pairs": 1,
+          "nearby.012.ties": 2,
+          "adjacent.012.ties": 1,
+          "DI_directed.012.ties": 1
+        },
+        "AB.ending.any": {
+          "nearby_pairs": 14,
+          "adjacent_pairs": 10,
+          "nearby.012.ties": 14,
+          "adjacent.012.ties": 10,
+          "nearby.102.ties": 1,
+          "DI_directed_pairs": 1,
+          "DI_directed.012.ties": 1
+        },
+        "AB.ending.other": {
+          "nearby_pairs": 12,
+          "adjacent_pairs": 9,
+          "nearby.012.ties": 12,
+          "adjacent.012.ties": 9,
+          "nearby.102.ties": 1
+        },
+        "AB.plain.DI": {
+          "nearby_pairs": 5,
+          "adjacent_pairs": 1,
+          "nearby.012.ties": 5,
+          "adjacent.012.ties": 1,
+          "nearby.021.ties": 1,
+          "adjacent.021.ties": 1,
+          "nearby.102.ties": 1
+        },
+        "AB.plain.any": {
+          "nearby_pairs": 315,
+          "nearby.012.ties": 315,
+          "nearby.021.ties": 139,
+          "adjacent_pairs": 60,
+          "adjacent.012.ties": 60,
+          "adjacent.021.ties": 14,
+          "nearby.102.ties": 60,
+          "nearby.120.ties": 54,
+          "nearby.201.ties": 54,
+          "nearby.210.ties": 67,
+          "adjacent.102.ties": 13,
+          "adjacent.120.ties": 11,
+          "adjacent.201.ties": 11,
+          "adjacent.210.ties": 14,
+          "nearby.012.one": 11,
+          "nearby.021.one": 11,
+          "nearby.102.one": 10,
+          "nearby.120.one": 12,
+          "nearby.201.one": 10,
+          "nearby.210.one": 10
+        },
+        "AB.plain.other": {
+          "nearby_pairs": 310,
+          "nearby.012.ties": 310,
+          "nearby.021.ties": 138,
+          "adjacent_pairs": 59,
+          "adjacent.012.ties": 59,
+          "adjacent.021.ties": 13,
+          "nearby.102.ties": 59,
+          "nearby.120.ties": 54,
+          "nearby.201.ties": 54,
+          "nearby.210.ties": 67,
+          "adjacent.102.ties": 13,
+          "adjacent.120.ties": 11,
+          "adjacent.201.ties": 11,
+          "adjacent.210.ties": 14,
+          "nearby.012.one": 11,
+          "nearby.021.one": 11,
+          "nearby.102.one": 10,
+          "nearby.120.one": 12,
+          "nearby.201.one": 10,
+          "nearby.210.one": 10
+        },
+        "BB.article.DI": {
+          "nearby_pairs": 14,
+          "nearby.012.ties": 14,
+          "nearby.021.ties": 1,
+          "adjacent_pairs": 2,
+          "DI_directed_pairs": 2,
+          "adjacent.012.ties": 2,
+          "DI_directed.012.ties": 2
+        },
+        "BB.article.any": {
+          "nearby_pairs": 172,
+          "adjacent_pairs": 64,
+          "nearby.012.ties": 172,
+          "adjacent.012.ties": 64,
+          "nearby.021.ties": 16,
+          "adjacent.021.ties": 3,
+          "nearby.201.one": 8,
+          "nearby.012.exact": 4,
+          "nearby.210.ties": 5,
+          "nearby.102.ties": 1,
+          "adjacent.102.ties": 1,
+          "DI_directed_pairs": 1,
+          "DI_directed.012.ties": 1,
+          "nearby.021.one": 1
+        },
+        "BB.article.other": {
+          "nearby_pairs": 160,
+          "adjacent_pairs": 63,
+          "nearby.012.ties": 160,
+          "adjacent.012.ties": 63,
+          "nearby.021.ties": 15,
+          "adjacent.021.ties": 3,
+          "nearby.201.one": 8,
+          "nearby.012.exact": 4,
+          "nearby.210.ties": 5,
+          "nearby.102.ties": 1,
+          "adjacent.102.ties": 1,
+          "nearby.021.one": 1
+        },
+        "BB.ending.DI": {
+          "nearby_pairs": 34,
+          "adjacent_pairs": 28,
+          "DI_directed_pairs": 28,
+          "nearby.012.ties": 34,
+          "adjacent.012.ties": 28,
+          "DI_directed.012.ties": 28
+        },
+        "BB.ending.any": {
+          "nearby_pairs": 136,
+          "adjacent_pairs": 89,
+          "DI_directed_pairs": 27,
+          "nearby.012.ties": 136,
+          "adjacent.012.ties": 89,
+          "DI_directed.012.ties": 27,
+          "nearby.021.ties": 5,
+          "adjacent.021.ties": 4
+        },
+        "BB.ending.other": {
+          "nearby_pairs": 104,
+          "nearby.012.ties": 104,
+          "adjacent_pairs": 62,
+          "adjacent.012.ties": 62,
+          "nearby.021.ties": 5,
+          "adjacent.021.ties": 4
+        },
+        "BB.plain.DI": {
+          "nearby_pairs": 41,
+          "adjacent_pairs": 36,
+          "DI_directed_pairs": 36,
+          "nearby.012.ties": 41,
+          "adjacent.012.ties": 36,
+          "DI_directed.012.ties": 36,
+          "nearby.201.one": 2,
+          "adjacent.201.one": 2,
+          "DI_directed.201.one": 2,
+          "nearby.102.ties": 2,
+          "adjacent.102.ties": 1,
+          "DI_directed.102.ties": 1,
+          "nearby.021.ties": 7,
+          "adjacent.021.ties": 6,
+          "DI_directed.021.ties": 6,
+          "nearby.012.one": 4,
+          "adjacent.012.one": 4,
+          "DI_directed.012.one": 4,
+          "nearby.021.one": 1,
+          "adjacent.021.one": 1,
+          "DI_directed.021.one": 1
+        },
+        "BB.plain.any": {
+          "nearby_pairs": 378,
+          "adjacent_pairs": 216,
+          "nearby.012.ties": 378,
+          "adjacent.012.ties": 216,
+          "nearby.021.ties": 49,
+          "adjacent.021.ties": 29,
+          "DI_directed_pairs": 33,
+          "DI_directed.012.ties": 33,
+          "nearby.210.ties": 11,
+          "adjacent.210.ties": 2,
+          "nearby.012.one": 13,
+          "nearby.210.one": 1,
+          "adjacent.012.one": 7,
+          "nearby.201.one": 2,
+          "adjacent.201.one": 2,
+          "DI_directed.201.one": 2,
+          "nearby.102.ties": 8,
+          "nearby.120.ties": 5,
+          "nearby.201.ties": 5,
+          "adjacent.102.ties": 2,
+          "adjacent.120.ties": 1,
+          "adjacent.201.ties": 1,
+          "DI_directed.102.ties": 1,
+          "nearby.012.exact": 1,
+          "DI_directed.021.ties": 6,
+          "DI_directed.012.one": 4,
+          "nearby.021.one": 1,
+          "adjacent.021.one": 1,
+          "DI_directed.021.one": 1
+        },
+        "BB.plain.other": {
+          "nearby_pairs": 340,
+          "adjacent_pairs": 183,
+          "nearby.012.ties": 340,
+          "adjacent.012.ties": 183,
+          "nearby.021.ties": 42,
+          "adjacent.021.ties": 23,
+          "nearby.210.ties": 11,
+          "adjacent.210.ties": 2,
+          "nearby.012.one": 9,
+          "nearby.210.one": 1,
+          "adjacent.012.one": 3,
+          "nearby.102.ties": 6,
+          "nearby.120.ties": 5,
+          "nearby.201.ties": 5,
+          "adjacent.102.ties": 1,
+          "adjacent.120.ties": 1,
+          "adjacent.201.ties": 1,
+          "nearby.012.exact": 1
+        },
+        "BH.article.DI": {
+          "nearby_pairs": 9,
+          "nearby.012.ties": 9,
+          "adjacent_pairs": 1,
+          "adjacent.012.ties": 1
+        },
+        "BH.article.any": {
+          "nearby_pairs": 2663,
+          "adjacent_pairs": 1190,
+          "nearby.012.ties": 2663,
+          "adjacent.012.ties": 1190,
+          "nearby.021.ties": 46,
+          "nearby.102.ties": 43,
+          "nearby.120.ties": 43,
+          "nearby.201.ties": 43,
+          "nearby.210.ties": 44,
+          "adjacent.021.ties": 11,
+          "adjacent.102.ties": 10,
+          "adjacent.120.ties": 10,
+          "adjacent.201.ties": 10,
+          "adjacent.210.ties": 10,
+          "nearby.012.one": 2,
+          "adjacent.012.one": 1
+        },
+        "BH.article.other": {
+          "nearby_pairs": 2654,
+          "adjacent_pairs": 1189,
+          "nearby.012.ties": 2654,
+          "adjacent.012.ties": 1189,
+          "nearby.021.ties": 46,
+          "nearby.102.ties": 43,
+          "nearby.120.ties": 43,
+          "nearby.201.ties": 43,
+          "nearby.210.ties": 44,
+          "adjacent.021.ties": 11,
+          "adjacent.102.ties": 10,
+          "adjacent.120.ties": 10,
+          "adjacent.201.ties": 10,
+          "adjacent.210.ties": 10,
+          "nearby.012.one": 2,
+          "adjacent.012.one": 1
+        },
+        "BH.ending.DI": {
+          "nearby_pairs": 2,
+          "adjacent_pairs": 2,
+          "DI_directed_pairs": 2,
+          "nearby.012.ties": 2,
+          "adjacent.012.ties": 2,
+          "DI_directed.012.ties": 2
+        },
+        "BH.ending.any": {
+          "nearby_pairs": 24,
+          "nearby.012.ties": 24,
+          "adjacent_pairs": 15,
+          "DI_directed_pairs": 2,
+          "adjacent.012.ties": 15,
+          "DI_directed.012.ties": 2,
+          "nearby.021.ties": 1,
+          "adjacent.021.ties": 1
+        },
+        "BH.ending.other": {
+          "nearby_pairs": 22,
+          "nearby.012.ties": 22,
+          "adjacent_pairs": 13,
+          "adjacent.012.ties": 13,
+          "nearby.021.ties": 1,
+          "adjacent.021.ties": 1
+        },
+        "BH.plain.DI": {
+          "nearby_pairs": 26,
+          "nearby.012.ties": 26,
+          "nearby.102.ties": 3,
+          "adjacent_pairs": 4,
+          "DI_directed_pairs": 3,
+          "adjacent.012.ties": 4,
+          "DI_directed.012.ties": 3,
+          "nearby.012.one": 1,
+          "nearby.021.ties": 4,
+          "nearby.021.one": 1,
+          "adjacent.102.ties": 1,
+          "DI_directed.102.ties": 1
+        },
+        "BH.plain.any": {
+          "nearby_pairs": 703,
+          "nearby.012.ties": 703,
+          "nearby.021.ties": 117,
+          "adjacent_pairs": 203,
+          "adjacent.012.ties": 203,
+          "nearby.102.ties": 77,
+          "nearby.120.ties": 67,
+          "nearby.201.ties": 67,
+          "nearby.210.ties": 69,
+          "adjacent.021.ties": 19,
+          "adjacent.102.ties": 14,
+          "adjacent.120.ties": 12,
+          "adjacent.201.ties": 12,
+          "adjacent.210.ties": 12,
+          "nearby.102.one": 5,
+          "nearby.012.one": 7,
+          "nearby.021.one": 3,
+          "nearby.120.one": 1,
+          "nearby.201.one": 1,
+          "nearby.210.one": 1,
+          "DI_directed_pairs": 3,
+          "DI_directed.012.ties": 3,
+          "DI_directed.102.ties": 1
+        },
+        "BH.plain.other": {
+          "nearby_pairs": 678,
+          "nearby.012.ties": 678,
+          "nearby.021.ties": 113,
+          "adjacent_pairs": 199,
+          "adjacent.012.ties": 199,
+          "nearby.102.ties": 74,
+          "nearby.120.ties": 67,
+          "nearby.201.ties": 67,
+          "nearby.210.ties": 69,
+          "adjacent.021.ties": 19,
+          "adjacent.102.ties": 13,
+          "adjacent.120.ties": 12,
+          "adjacent.201.ties": 12,
+          "adjacent.210.ties": 12,
+          "nearby.102.one": 5,
+          "nearby.012.one": 6,
+          "nearby.021.one": 2,
+          "nearby.120.one": 1,
+          "nearby.201.one": 1,
+          "nearby.210.one": 1
+        },
+        "IT.article.any": {
+          "nearby_pairs": 135,
+          "adjacent_pairs": 94,
+          "nearby.012.ties": 135,
+          "adjacent.012.ties": 94,
+          "nearby.021.ties": 20,
+          "adjacent.021.ties": 12,
+          "nearby.201.one": 3
+        },
+        "IT.article.other": {
+          "nearby_pairs": 135,
+          "adjacent_pairs": 94,
+          "nearby.012.ties": 135,
+          "adjacent.012.ties": 94,
+          "nearby.021.ties": 20,
+          "adjacent.021.ties": 12,
+          "nearby.201.one": 3
+        },
+        "IT.ending.any": {
+          "nearby_pairs": 34,
+          "nearby.012.ties": 34,
+          "adjacent_pairs": 32,
+          "adjacent.012.ties": 32,
+          "nearby.021.ties": 1,
+          "adjacent.021.ties": 1,
+          "nearby.210.ties": 1,
+          "adjacent.210.ties": 1
+        },
+        "IT.ending.other": {
+          "nearby_pairs": 34,
+          "nearby.012.ties": 34,
+          "adjacent_pairs": 32,
+          "adjacent.012.ties": 32,
+          "nearby.021.ties": 1,
+          "adjacent.021.ties": 1,
+          "nearby.210.ties": 1,
+          "adjacent.210.ties": 1
+        },
+        "IT.plain.any": {
+          "nearby_pairs": 215,
+          "adjacent_pairs": 30,
+          "nearby.012.ties": 215,
+          "adjacent.012.ties": 30,
+          "nearby.021.ties": 7,
+          "nearby.210.ties": 1,
+          "nearby.102.ties": 1,
+          "adjacent.021.ties": 1,
+          "nearby.201.one": 5
+        },
+        "IT.plain.other": {
+          "nearby_pairs": 215,
+          "adjacent_pairs": 30,
+          "nearby.012.ties": 215,
+          "adjacent.012.ties": 30,
+          "nearby.021.ties": 7,
+          "nearby.210.ties": 1,
+          "nearby.102.ties": 1,
+          "adjacent.021.ties": 1,
+          "nearby.201.one": 5
+        },
+        "Labib.article.DI": {
+          "nearby_pairs": 4,
+          "adjacent_pairs": 4,
+          "DI_directed_pairs": 4,
+          "nearby.012.ties": 4,
+          "nearby.012.exact": 3,
+          "adjacent.012.ties": 4,
+          "adjacent.012.exact": 3,
+          "DI_directed.012.ties": 4,
+          "DI_directed.012.exact": 3
+        },
+        "Labib.article.any": {
+          "nearby_pairs": 12,
+          "adjacent_pairs": 11,
+          "nearby.012.ties": 12,
+          "adjacent.012.ties": 11,
+          "nearby.021.ties": 5,
+          "adjacent.021.ties": 4,
+          "nearby.012.exact": 6,
+          "adjacent.012.exact": 6,
+          "nearby.021.exact": 1,
+          "adjacent.021.exact": 1,
+          "DI_directed_pairs": 3,
+          "DI_directed.012.ties": 3,
+          "DI_directed.012.exact": 3
+        },
+        "Labib.article.other": {
+          "nearby_pairs": 9,
+          "adjacent_pairs": 8,
+          "nearby.012.ties": 9,
+          "adjacent.012.ties": 8,
+          "nearby.021.ties": 5,
+          "adjacent.021.ties": 4,
+          "nearby.012.exact": 3,
+          "adjacent.012.exact": 3,
+          "nearby.021.exact": 1,
+          "adjacent.021.exact": 1
+        },
+        "series.article.DI": {
+          "nearby_pairs": 2,
+          "adjacent_pairs": 2,
+          "DI_directed_pairs": 2,
+          "nearby.012.ties": 2,
+          "nearby.012.exact": 2,
+          "adjacent.012.ties": 2,
+          "adjacent.012.exact": 2,
+          "DI_directed.012.ties": 2,
+          "DI_directed.012.exact": 2
+        },
+        "series.article.any": {
+          "nearby_pairs": 10,
+          "adjacent_pairs": 10,
+          "DI_directed_pairs": 2,
+          "nearby.012.ties": 10,
+          "nearby.012.exact": 4,
+          "adjacent.012.ties": 10,
+          "adjacent.012.exact": 4,
+          "DI_directed.012.ties": 2,
+          "DI_directed.012.exact": 2,
+          "nearby.021.ties": 4,
+          "adjacent.021.ties": 4,
+          "nearby.012.one": 2,
+          "adjacent.012.one": 2,
+          "nearby.021.exact": 1,
+          "adjacent.021.exact": 1
+        },
+        "series.article.other": {
+          "nearby_pairs": 8,
+          "adjacent_pairs": 8,
+          "nearby.012.ties": 8,
+          "adjacent.012.ties": 8,
+          "nearby.021.ties": 4,
+          "adjacent.021.ties": 4,
+          "nearby.012.exact": 2,
+          "adjacent.012.exact": 2,
+          "nearby.012.one": 2,
+          "adjacent.012.one": 2,
+          "nearby.021.exact": 1,
+          "adjacent.021.exact": 1
+        }
+      },
+      "samples": [
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 1034,
+          "i": 86,
+          "j": 87,
+          "mode": "plain",
+          "order": "AI",
+          "pair": [
+            "كابر",
+            "مكتبر"
+          ],
+          "forecast": "كببور",
+          "actual": "كبير",
+          "forward": 1,
+          "matches": [
+            [
+              88,
+              "كبير",
+              1
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 1035,
+          "i": 4,
+          "j": 5,
+          "mode": "plain",
+          "order": "AI",
+          "pair": [
+            "جابر",
+            "مجتبر"
+          ],
+          "forecast": "جببور",
+          "actual": "جبير",
+          "forward": 1,
+          "matches": [
+            [
+              6,
+              "جبير",
+              1
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 1035,
+          "i": 28,
+          "j": 29,
+          "mode": "plain",
+          "order": "AI",
+          "pair": [
+            "خابر",
+            "مختبر"
+          ],
+          "forecast": "جببور",
+          "actual": "خبير",
+          "forward": 1,
+          "matches": [
+            [
+              30,
+              "خبير",
+              1
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 1091,
+          "i": 59,
+          "j": 62,
+          "mode": "article",
+          "order": "SA",
+          "pair": [
+            "المستقدم",
+            "القادم"
+          ],
+          "forecast": "الفبدوم",
+          "actual": null,
+          "forward": -1,
+          "matches": [
+            [
+              63,
+              "القيدوم",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 1091,
+          "i": 58,
+          "j": 62,
+          "mode": "article",
+          "order": "SA",
+          "pair": [
+            "المستقدم",
+            "القادم"
+          ],
+          "forecast": "الفبدوم",
+          "actual": null,
+          "forward": -1,
+          "matches": [
+            [
+              63,
+              "القيدوم",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 1195,
+          "i": 43,
+          "j": 47,
+          "mode": "article",
+          "order": "AM",
+          "pair": [
+            "القارب",
+            "المقرب"
+          ],
+          "forecast": "الفبروب",
+          "actual": null,
+          "forward": -1,
+          "matches": [
+            [
+              44,
+              "القيروب",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00005",
+          "n": 1195,
+          "i": 43,
+          "j": 48,
+          "mode": "article",
+          "order": "AM",
+          "pair": [
+            "القارب",
+            "المقرب"
+          ],
+          "forecast": "الفبروب",
+          "actual": null,
+          "forward": -1,
+          "matches": [
+            [
+              44,
+              "القيروب",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "series",
+          "k": "BB00442",
+          "n": 5,
+          "i": 47,
+          "j": 48,
+          "mode": "article",
+          "order": "DI",
+          "pair": [
+            "العلام",
+            "المعتلم"
+          ],
+          "forecast": "العبلوم",
+          "actual": "العتلوم",
+          "forward": 2,
+          "matches": [
+            [
+              49,
+              "العتلوم",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "BH",
+          "k": "BH11741",
+          "n": 1,
+          "i": 4,
+          "j": 5,
+          "mode": "article",
+          "order": "TD",
+          "pair": [
+            "المتظهر",
+            "الظهار"
+          ],
+          "forecast": "الطبهور",
+          "actual": "الظهور",
+          "forward": 1,
+          "matches": [
+            [
+              6,
+              "الظهور",
+              1
+            ]
+          ]
+        },
+        {
+          "label": "series",
+          "k": "BB00420",
+          "n": 5,
+          "i": 8,
+          "j": 9,
+          "mode": "article",
+          "order": "DI",
+          "pair": [
+            "القهار",
+            "المقتهر"
+          ],
+          "forecast": "الفبهور",
+          "actual": "القيهور",
+          "forward": 2,
+          "matches": [
+            [
+              10,
+              "القيهور",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "series",
+          "k": "BB00420",
+          "n": 5,
+          "i": 28,
+          "j": 29,
+          "mode": "article",
+          "order": "TC",
+          "pair": [
+            "المتكبر",
+            "الكبير"
+          ],
+          "forecast": "الكببور",
+          "actual": "الكيبور",
+          "forward": 2,
+          "matches": [
+            [
+              30,
+              "الكيبور",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "BH",
+          "k": "BH00885",
+          "n": 7,
+          "i": 96,
+          "j": 99,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "ايات",
+            "مابين"
+          ],
+          "forecast": "اببوب",
+          "actual": null,
+          "forward": -1,
+          "matches": [
+            [
+              97,
+              "اثبات",
+              1
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00294",
+          "n": 6,
+          "i": 23,
+          "j": 27,
+          "mode": "plain",
+          "order": "CM",
+          "pair": [
+            "حسين",
+            "محسن"
+          ],
+          "forecast": "جبسوب",
+          "actual": null,
+          "forward": -1,
+          "matches": [
+            [
+              25,
+              "حيسون",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "series",
+          "k": "BB00448",
+          "n": 6,
+          "i": 8,
+          "j": 9,
+          "mode": "article",
+          "order": "CT",
+          "pair": [
+            "المليك",
+            "المتملك"
+          ],
+          "forecast": "المبلوك",
+          "actual": "المملوك",
+          "forward": 1,
+          "matches": [
+            [
+              10,
+              "المملوك",
+              1
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5026,
+          "i": 46,
+          "j": 47,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "كبار",
+            "مكتبر"
+          ],
+          "forecast": "كببور",
+          "actual": "كبير",
+          "forward": 1,
+          "matches": [
+            [
+              48,
+              "كبير",
+              1
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5027,
+          "i": 34,
+          "j": 35,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "جبار",
+            "مجتبر"
+          ],
+          "forecast": "جببور",
+          "actual": "جبير",
+          "forward": 1,
+          "matches": [
+            [
+              36,
+              "جبير",
+              1
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5028,
+          "i": 22,
+          "j": 23,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "حباب",
+            "محتبب"
+          ],
+          "forecast": "جببوب",
+          "actual": "حبيب",
+          "forward": 1,
+          "matches": [
+            [
+              24,
+              "حبيب",
+              1
+            ]
+          ]
+        },
+        {
+          "label": "BB",
+          "k": "BB00003",
+          "n": 5028,
+          "i": 46,
+          "j": 47,
+          "mode": "plain",
+          "order": "DI",
+          "pair": [
+            "فتاح",
+            "مفتتح"
+          ],
+          "forecast": "فببوج",
+          "actual": "فتيح",
+          "forward": 1,
+          "matches": [
+            [
+              48,
+              "فتيح",
+              1
+            ]
+          ]
+        },
+        {
+          "label": "series",
+          "k": "BB00440",
+          "n": 6,
+          "i": 116,
+          "j": 117,
+          "mode": "article",
+          "order": "CT",
+          "pair": [
+            "العزيز",
+            "المتعزز"
+          ],
+          "forecast": "العبرور",
+          "actual": "العيزوز",
+          "forward": 2,
+          "matches": [
+            [
+              118,
+              "العيزوز",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "series",
+          "k": "BB00339",
+          "n": 5,
+          "i": 60,
+          "j": 61,
+          "mode": "article",
+          "order": "DM",
+          "pair": [
+            "العلام",
+            "المعلم"
+          ],
+          "forecast": "العبلوم",
+          "actual": "العلوم",
+          "forward": 1,
+          "matches": [
+            [
+              62,
+              "العلوم",
+              1
+            ]
+          ]
+        },
+        {
+          "label": "Labib",
+          "k": "L4",
+          "n": 1,
+          "i": 278,
+          "j": 279,
+          "mode": "article",
+          "order": "CT",
+          "pair": [
+            "العزيز",
+            "المتعزز"
+          ],
+          "forecast": "العبرور",
+          "actual": "العيزوز",
+          "forward": 2,
+          "matches": [
+            [
+              280,
+              "العيزوز",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "Labib",
+          "k": "L5",
+          "n": 1,
+          "i": 97,
+          "j": 98,
+          "mode": "article",
+          "order": "CT",
+          "pair": [
+            "المليك",
+            "المتملك"
+          ],
+          "forecast": "المبلوك",
+          "actual": "الميلوك",
+          "forward": 2,
+          "matches": [
+            [
+              99,
+              "الميلوك",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "Labib",
+          "k": "L7",
+          "n": 1,
+          "i": 66,
+          "j": 67,
+          "mode": "article",
+          "order": "DI",
+          "pair": [
+            "القهار",
+            "المقتهر"
+          ],
+          "forecast": "الفبهور",
+          "actual": "القيهور",
+          "forward": 2,
+          "matches": [
+            [
+              68,
+              "القيهور",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "Labib",
+          "k": "L7",
+          "n": 1,
+          "i": 86,
+          "j": 87,
+          "mode": "article",
+          "order": "TC",
+          "pair": [
+            "المتكبر",
+            "الكبير"
+          ],
+          "forecast": "الكببور",
+          "actual": "الكيبور",
+          "forward": 2,
+          "matches": [
+            [
+              88,
+              "الكيبور",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "Labib",
+          "k": "L8",
+          "n": 1,
+          "i": 85,
+          "j": 86,
+          "mode": "article",
+          "order": "DI",
+          "pair": [
+            "العلام",
+            "المعيلم"
+          ],
+          "forecast": "العبلوم",
+          "actual": "العيلوم",
+          "forward": 2,
+          "matches": [
+            [
+              87,
+              "العيلوم",
+              2
+            ]
+          ]
+        },
+        {
+          "label": "Labib",
+          "k": "L16",
+          "n": 1,
+          "i": 140,
+          "j": 141,
+          "mode": "article",
+          "order": "DI",
+          "pair": [
+            "العلام",
+            "المعيلم"
+          ],
+          "forecast": "العبلوم",
+          "actual": "العيلوم",
+          "forward": 2,
+          "matches": [
+            [
+              142,
+              "العيلوم",
+              2
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
