@@ -160,7 +160,7 @@ def score(cache, ordered, proof=None):
                     count[key] += 1
                     count[key + "_correct"] += int(p == answer)
                     count[key + "_baseline"] += int(b == answer)
-            if p == answer or r == 2:
+            if p == answer or label == "new2":
                 examples.append([k, i, j, answer, p == answer, b == answer])
             if proof:
                 print(

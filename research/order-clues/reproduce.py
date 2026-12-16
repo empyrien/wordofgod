@@ -36,10 +36,16 @@ def workflow(folder):
         ("choice", "score", "original.tsv", "choices.json", "choice-scores.json"),
         ("parallel", folder, "original.tsv", "commentary.tsv", "parallel.json"),
         ("frames", "original.tsv", "frames.json"),
+        ("exchange", "original.tsv", "commentary.tsv", "exchange.json"),
+        ("twins", "call", "original.tsv", "unopened.tmp"),
+        ("seal", "unopened.tmp", "twin-calls.json"),
+        ("twins", "score", "original.tsv", "unopened.tmp", "twin-scores.json"),
+        ("twin_contexts", "original.tsv", "twin-contexts.json"),
     ]
 
 
 FROZEN = {
+    "twin-calls.json": "85b303bd7e5bce8b47aa5c0082d27c8d58469ef86395d39b573fb7c3ad7b3bd0",
     "masked.json": "ea4f7ee9f81d96efd565aba7417c92e6303048a9cf3e6c2fb6defc19ed03670b",
     "choices.json": "c684211b19a817a806e63331b203efb1c0fae49253687cfba4a86deb56d8f45b",
 }
@@ -82,7 +88,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "--generate",
         action="store_true",
-        help="Skip comparisons with derived results. Both frozen files must still match.",
+        help="Skip comparisons with derived results. All three frozen files must still match.",
     )
     parser.add_argument("--verbose", action="store_true")
     args = parser.parse_args()
