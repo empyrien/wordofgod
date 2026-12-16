@@ -1,0 +1,4310 @@
+{
+  "training": {
+    "excluded_records": 639,
+    "other_records": 11670,
+    "paragraphs": 65804,
+    "tokens": 3592994,
+    "duplicate": 7686,
+    "overlap": 8,
+    "types": 94163
+  },
+  "eligible": {
+    "BB": 253,
+    "BH": 309,
+    "AB": 167,
+    "IT": 3635
+  },
+  "windows": 612,
+  "results": {
+    "comparison/AB/adjacent": {
+      "n": 52,
+      "word": {
+        "win": 27,
+        "loss": 23,
+        "tie": 2,
+        "credit": 0.5384615384615384,
+        "decisive": 0.54,
+        "tail": 0.3359055168826828,
+        "adjusted": 0.6718110337653656
+      },
+      "edge": {
+        "win": 22,
+        "loss": 21,
+        "tie": 9,
+        "credit": 0.5096153846153846,
+        "decisive": 0.5116279069767442
+      },
+      "direct": {
+        "win": 18,
+        "loss": 2,
+        "tie": 32,
+        "credit": 0.6538461538461539,
+        "decisive": 0.9
+      },
+      "spelling": {
+        "win": 21,
+        "loss": 20,
+        "tie": 11,
+        "credit": 0.5096153846153846,
+        "decisive": 0.5121951219512195
+      }
+    },
+    "comparison/AB/apart": {
+      "n": 15,
+      "word": {
+        "win": 7,
+        "loss": 4,
+        "tie": 4,
+        "credit": 0.6,
+        "decisive": 0.6363636363636364,
+        "tail": 0.2744140625,
+        "adjusted": 0.548828125
+      },
+      "edge": {
+        "win": 5,
+        "loss": 10,
+        "tie": 0,
+        "credit": 0.3333333333333333,
+        "decisive": 0.3333333333333333
+      },
+      "direct": {
+        "win": 1,
+        "loss": 1,
+        "tie": 13,
+        "credit": 0.5,
+        "decisive": 0.5
+      },
+      "spelling": {
+        "win": 6,
+        "loss": 5,
+        "tie": 4,
+        "credit": 0.5333333333333333,
+        "decisive": 0.5454545454545454
+      }
+    },
+    "comparison/AB/full": {
+      "n": 67,
+      "word": {
+        "win": 34,
+        "loss": 27,
+        "tie": 6,
+        "credit": 0.5522388059701493,
+        "decisive": 0.5573770491803278,
+        "tail": 0.2213130024732357,
+        "adjusted": 0.4426260049464714
+      },
+      "edge": {
+        "win": 27,
+        "loss": 31,
+        "tie": 9,
+        "credit": 0.4701492537313433,
+        "decisive": 0.46551724137931033
+      },
+      "direct": {
+        "win": 19,
+        "loss": 3,
+        "tie": 45,
+        "credit": 0.6194029850746269,
+        "decisive": 0.8636363636363636
+      },
+      "spelling": {
+        "win": 27,
+        "loss": 25,
+        "tie": 15,
+        "credit": 0.5149253731343284,
+        "decisive": 0.5192307692307693
+      }
+    },
+    "comparison/AB/keep_first": {
+      "n": 66,
+      "word": {
+        "win": 33,
+        "loss": 27,
+        "tie": 6,
+        "credit": 0.5454545454545454,
+        "decisive": 0.55,
+        "tail": 0.2594790015948259,
+        "adjusted": 0.5189580031896518
+      },
+      "edge": {
+        "win": 27,
+        "loss": 30,
+        "tie": 9,
+        "credit": 0.4772727272727273,
+        "decisive": 0.47368421052631576
+      },
+      "direct": {
+        "win": 19,
+        "loss": 3,
+        "tie": 44,
+        "credit": 0.6212121212121212,
+        "decisive": 0.8636363636363636
+      },
+      "spelling": {
+        "win": 27,
+        "loss": 24,
+        "tie": 15,
+        "credit": 0.5227272727272727,
+        "decisive": 0.5294117647058824
+      }
+    },
+    "comparison/AB/new": {
+      "n": 61,
+      "word": {
+        "win": 30,
+        "loss": 25,
+        "tie": 6,
+        "credit": 0.5409836065573771,
+        "decisive": 0.5454545454545454,
+        "tail": 0.29502666588831783,
+        "adjusted": 0.5900533317766357
+      },
+      "edge": {
+        "win": 24,
+        "loss": 29,
+        "tie": 8,
+        "credit": 0.45901639344262296,
+        "decisive": 0.4528301886792453
+      },
+      "direct": {
+        "win": 13,
+        "loss": 3,
+        "tie": 45,
+        "credit": 0.5819672131147541,
+        "decisive": 0.8125
+      },
+      "spelling": {
+        "win": 24,
+        "loss": 24,
+        "tie": 13,
+        "credit": 0.5,
+        "decisive": 0.5
+      }
+    },
+    "comparison/AB/none": {
+      "n": 38,
+      "word": {
+        "win": 16,
+        "loss": 16,
+        "tie": 6,
+        "credit": 0.5,
+        "decisive": 0.5,
+        "tail": 0.5699749670457095,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 14,
+        "loss": 20,
+        "tie": 4,
+        "credit": 0.42105263157894735,
+        "decisive": 0.4117647058823529
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 38,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 15,
+        "loss": 15,
+        "tie": 8,
+        "credit": 0.5,
+        "decisive": 0.5
+      }
+    },
+    "comparison/AB/none_known_words": {
+      "n": 12,
+      "word": {
+        "win": 4,
+        "loss": 8,
+        "tie": 0,
+        "credit": 0.3333333333333333,
+        "decisive": 0.3333333333333333,
+        "tail": 0.927001953125,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 4,
+        "loss": 8,
+        "tie": 0,
+        "credit": 0.3333333333333333,
+        "decisive": 0.3333333333333333
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 12,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 4,
+        "loss": 3,
+        "tie": 5,
+        "credit": 0.5416666666666666,
+        "decisive": 0.5714285714285714
+      }
+    },
+    "comparison/AB/oov": {
+      "n": 34,
+      "word": {
+        "win": 18,
+        "loss": 10,
+        "tie": 6,
+        "credit": 0.6176470588235294,
+        "decisive": 0.6428571428571429,
+        "tail": 0.09246667101979256,
+        "adjusted": 0.1849333420395851
+      },
+      "edge": {
+        "win": 16,
+        "loss": 13,
+        "tie": 5,
+        "credit": 0.5441176470588235,
+        "decisive": 0.5517241379310345
+      },
+      "direct": {
+        "win": 5,
+        "loss": 2,
+        "tie": 27,
+        "credit": 0.5441176470588235,
+        "decisive": 0.7142857142857143
+      },
+      "spelling": {
+        "win": 15,
+        "loss": 14,
+        "tie": 5,
+        "credit": 0.5147058823529411,
+        "decisive": 0.5172413793103449
+      }
+    },
+    "comparison/AB/overlap": {
+      "n": 1,
+      "word": {
+        "win": 1,
+        "loss": 0,
+        "tie": 0,
+        "credit": 1.0,
+        "decisive": 1.0,
+        "tail": 0.5,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 0,
+        "loss": 1,
+        "tie": 0,
+        "credit": 0.0,
+        "decisive": 0.0
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 1,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 0,
+        "loss": 1,
+        "tie": 0,
+        "credit": 0.0,
+        "decisive": 0.0
+      }
+    },
+    "comparison/IT/adjacent": {
+      "n": 6,
+      "word": {
+        "win": 3,
+        "loss": 0,
+        "tie": 3,
+        "credit": 0.75,
+        "decisive": 1.0,
+        "tail": 0.125,
+        "adjusted": 0.25
+      },
+      "edge": {
+        "win": 3,
+        "loss": 1,
+        "tie": 2,
+        "credit": 0.6666666666666666,
+        "decisive": 0.75
+      },
+      "direct": {
+        "win": 3,
+        "loss": 0,
+        "tie": 3,
+        "credit": 0.75,
+        "decisive": 1.0
+      },
+      "spelling": {
+        "win": 3,
+        "loss": 1,
+        "tie": 2,
+        "credit": 0.6666666666666666,
+        "decisive": 0.75
+      }
+    },
+    "comparison/IT/apart": {
+      "n": 4,
+      "word": {
+        "win": 1,
+        "loss": 3,
+        "tie": 0,
+        "credit": 0.25,
+        "decisive": 0.25,
+        "tail": 0.9375,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 1,
+        "loss": 3,
+        "tie": 0,
+        "credit": 0.25,
+        "decisive": 0.25
+      },
+      "direct": {
+        "win": 1,
+        "loss": 0,
+        "tie": 3,
+        "credit": 0.625,
+        "decisive": 1.0
+      },
+      "spelling": {
+        "win": 1,
+        "loss": 2,
+        "tie": 1,
+        "credit": 0.375,
+        "decisive": 0.3333333333333333
+      }
+    },
+    "comparison/IT/full": {
+      "n": 10,
+      "word": {
+        "win": 4,
+        "loss": 3,
+        "tie": 3,
+        "credit": 0.55,
+        "decisive": 0.5714285714285714,
+        "tail": 0.5,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 4,
+        "loss": 4,
+        "tie": 2,
+        "credit": 0.5,
+        "decisive": 0.5
+      },
+      "direct": {
+        "win": 4,
+        "loss": 0,
+        "tie": 6,
+        "credit": 0.7,
+        "decisive": 1.0
+      },
+      "spelling": {
+        "win": 4,
+        "loss": 3,
+        "tie": 3,
+        "credit": 0.55,
+        "decisive": 0.5714285714285714
+      }
+    },
+    "comparison/IT/keep_first": {
+      "n": 10,
+      "word": {
+        "win": 4,
+        "loss": 3,
+        "tie": 3,
+        "credit": 0.55,
+        "decisive": 0.5714285714285714,
+        "tail": 0.5,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 4,
+        "loss": 4,
+        "tie": 2,
+        "credit": 0.5,
+        "decisive": 0.5
+      },
+      "direct": {
+        "win": 4,
+        "loss": 0,
+        "tie": 6,
+        "credit": 0.7,
+        "decisive": 1.0
+      },
+      "spelling": {
+        "win": 4,
+        "loss": 3,
+        "tie": 3,
+        "credit": 0.55,
+        "decisive": 0.5714285714285714
+      }
+    },
+    "comparison/IT/new": {
+      "n": 8,
+      "word": {
+        "win": 3,
+        "loss": 3,
+        "tie": 2,
+        "credit": 0.5,
+        "decisive": 0.5,
+        "tail": 0.65625,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 3,
+        "loss": 4,
+        "tie": 1,
+        "credit": 0.4375,
+        "decisive": 0.42857142857142855
+      },
+      "direct": {
+        "win": 2,
+        "loss": 0,
+        "tie": 6,
+        "credit": 0.625,
+        "decisive": 1.0
+      },
+      "spelling": {
+        "win": 4,
+        "loss": 3,
+        "tie": 1,
+        "credit": 0.5625,
+        "decisive": 0.5714285714285714
+      }
+    },
+    "comparison/IT/none": {
+      "n": 6,
+      "word": {
+        "win": 2,
+        "loss": 3,
+        "tie": 1,
+        "credit": 0.4166666666666667,
+        "decisive": 0.4,
+        "tail": 0.8125,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 2,
+        "loss": 4,
+        "tie": 0,
+        "credit": 0.3333333333333333,
+        "decisive": 0.3333333333333333
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 6,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 2,
+        "loss": 3,
+        "tie": 1,
+        "credit": 0.4166666666666667,
+        "decisive": 0.4
+      }
+    },
+    "comparison/IT/none_known_words": {
+      "n": 2,
+      "word": {
+        "win": 1,
+        "loss": 1,
+        "tie": 0,
+        "credit": 0.5,
+        "decisive": 0.5,
+        "tail": 0.75,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 1,
+        "loss": 1,
+        "tie": 0,
+        "credit": 0.5,
+        "decisive": 0.5
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 2,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 1,
+        "loss": 1,
+        "tie": 0,
+        "credit": 0.5,
+        "decisive": 0.5
+      }
+    },
+    "comparison/IT/oov": {
+      "n": 6,
+      "word": {
+        "win": 2,
+        "loss": 2,
+        "tie": 2,
+        "credit": 0.5,
+        "decisive": 0.5,
+        "tail": 0.6875,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 2,
+        "loss": 3,
+        "tie": 1,
+        "credit": 0.4166666666666667,
+        "decisive": 0.4
+      },
+      "direct": {
+        "win": 2,
+        "loss": 0,
+        "tie": 4,
+        "credit": 0.6666666666666666,
+        "decisive": 1.0
+      },
+      "spelling": {
+        "win": 3,
+        "loss": 2,
+        "tie": 1,
+        "credit": 0.5833333333333334,
+        "decisive": 0.6
+      }
+    },
+    "comparison/both/adjacent": {
+      "n": 58,
+      "word": {
+        "win": 30,
+        "loss": 23,
+        "tie": 5,
+        "credit": 0.5603448275862069,
+        "decisive": 0.5660377358490566,
+        "tail": 0.20505135818734566,
+        "adjusted": 0.4101027163746913
+      },
+      "edge": {
+        "win": 25,
+        "loss": 22,
+        "tie": 11,
+        "credit": 0.5258620689655172,
+        "decisive": 0.5319148936170213
+      },
+      "direct": {
+        "win": 21,
+        "loss": 2,
+        "tie": 35,
+        "credit": 0.6637931034482759,
+        "decisive": 0.9130434782608695
+      },
+      "spelling": {
+        "win": 24,
+        "loss": 21,
+        "tie": 13,
+        "credit": 0.5258620689655172,
+        "decisive": 0.5333333333333333
+      }
+    },
+    "comparison/both/apart": {
+      "n": 19,
+      "word": {
+        "win": 8,
+        "loss": 7,
+        "tie": 4,
+        "credit": 0.5263157894736842,
+        "decisive": 0.5333333333333333,
+        "tail": 0.5,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 6,
+        "loss": 13,
+        "tie": 0,
+        "credit": 0.3157894736842105,
+        "decisive": 0.3157894736842105
+      },
+      "direct": {
+        "win": 2,
+        "loss": 1,
+        "tie": 16,
+        "credit": 0.5263157894736842,
+        "decisive": 0.6666666666666666
+      },
+      "spelling": {
+        "win": 7,
+        "loss": 7,
+        "tie": 5,
+        "credit": 0.5,
+        "decisive": 0.5
+      }
+    },
+    "comparison/both/full": {
+      "n": 77,
+      "word": {
+        "win": 38,
+        "loss": 30,
+        "tie": 9,
+        "credit": 0.551948051948052,
+        "decisive": 0.5588235294117647,
+        "tail": 0.19806242014851488,
+        "adjusted": 0.39612484029702977
+      },
+      "edge": {
+        "win": 31,
+        "loss": 35,
+        "tie": 11,
+        "credit": 0.474025974025974,
+        "decisive": 0.4696969696969697
+      },
+      "direct": {
+        "win": 23,
+        "loss": 3,
+        "tie": 51,
+        "credit": 0.6298701298701299,
+        "decisive": 0.8846153846153846
+      },
+      "spelling": {
+        "win": 31,
+        "loss": 28,
+        "tie": 18,
+        "credit": 0.5194805194805194,
+        "decisive": 0.5254237288135594
+      }
+    },
+    "comparison/both/keep_first": {
+      "n": 76,
+      "word": {
+        "win": 37,
+        "loss": 30,
+        "tie": 9,
+        "credit": 0.5460526315789473,
+        "decisive": 0.5522388059701493,
+        "tail": 0.2319088089484348,
+        "adjusted": 0.4638176178968696
+      },
+      "edge": {
+        "win": 31,
+        "loss": 34,
+        "tie": 11,
+        "credit": 0.48026315789473684,
+        "decisive": 0.47692307692307695
+      },
+      "direct": {
+        "win": 23,
+        "loss": 3,
+        "tie": 50,
+        "credit": 0.631578947368421,
+        "decisive": 0.8846153846153846
+      },
+      "spelling": {
+        "win": 31,
+        "loss": 27,
+        "tie": 18,
+        "credit": 0.5263157894736842,
+        "decisive": 0.5344827586206896
+      }
+    },
+    "comparison/both/new": {
+      "n": 69,
+      "word": {
+        "win": 33,
+        "loss": 28,
+        "tie": 8,
+        "credit": 0.5362318840579711,
+        "decisive": 0.5409836065573771,
+        "tail": 0.30446035770241436,
+        "adjusted": 0.6089207154048287
+      },
+      "edge": {
+        "win": 27,
+        "loss": 33,
+        "tie": 9,
+        "credit": 0.45652173913043476,
+        "decisive": 0.45
+      },
+      "direct": {
+        "win": 15,
+        "loss": 3,
+        "tie": 51,
+        "credit": 0.5869565217391305,
+        "decisive": 0.8333333333333334
+      },
+      "spelling": {
+        "win": 28,
+        "loss": 27,
+        "tie": 14,
+        "credit": 0.5072463768115942,
+        "decisive": 0.509090909090909
+      }
+    },
+    "comparison/both/none": {
+      "n": 44,
+      "word": {
+        "win": 18,
+        "loss": 19,
+        "tie": 7,
+        "credit": 0.48863636363636365,
+        "decisive": 0.4864864864864865,
+        "tail": 0.6285853206354659,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 16,
+        "loss": 24,
+        "tie": 4,
+        "credit": 0.4090909090909091,
+        "decisive": 0.4
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 44,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 17,
+        "loss": 18,
+        "tie": 9,
+        "credit": 0.48863636363636365,
+        "decisive": 0.4857142857142857
+      }
+    },
+    "comparison/both/none_known_words": {
+      "n": 14,
+      "word": {
+        "win": 5,
+        "loss": 9,
+        "tie": 0,
+        "credit": 0.35714285714285715,
+        "decisive": 0.35714285714285715,
+        "tail": 0.91021728515625,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 5,
+        "loss": 9,
+        "tie": 0,
+        "credit": 0.35714285714285715,
+        "decisive": 0.35714285714285715
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 14,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 5,
+        "loss": 4,
+        "tie": 5,
+        "credit": 0.5357142857142857,
+        "decisive": 0.5555555555555556
+      }
+    },
+    "comparison/both/oov": {
+      "n": 40,
+      "word": {
+        "win": 20,
+        "loss": 12,
+        "tie": 8,
+        "credit": 0.6,
+        "decisive": 0.625,
+        "tail": 0.10766357486136258,
+        "adjusted": 0.21532714972272515
+      },
+      "edge": {
+        "win": 18,
+        "loss": 16,
+        "tie": 6,
+        "credit": 0.525,
+        "decisive": 0.5294117647058824
+      },
+      "direct": {
+        "win": 7,
+        "loss": 2,
+        "tie": 31,
+        "credit": 0.5625,
+        "decisive": 0.7777777777777778
+      },
+      "spelling": {
+        "win": 18,
+        "loss": 16,
+        "tie": 6,
+        "credit": 0.525,
+        "decisive": 0.5294117647058824
+      }
+    },
+    "comparison/both/overlap": {
+      "n": 1,
+      "word": {
+        "win": 1,
+        "loss": 0,
+        "tie": 0,
+        "credit": 1.0,
+        "decisive": 1.0,
+        "tail": 0.5,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 0,
+        "loss": 1,
+        "tie": 0,
+        "credit": 0.0,
+        "decisive": 0.0
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 1,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 0,
+        "loss": 1,
+        "tie": 0,
+        "credit": 0.0,
+        "decisive": 0.0
+      }
+    },
+    "more/BB/adjacent": {
+      "n": 97,
+      "word": {
+        "win": 52,
+        "loss": 30,
+        "tie": 15,
+        "credit": 0.6134020618556701,
+        "decisive": 0.6341463414634146,
+        "tail": 0.009913457922920798,
+        "adjusted": 0.019826915845841595
+      },
+      "edge": {
+        "win": 45,
+        "loss": 30,
+        "tie": 22,
+        "credit": 0.5773195876288659,
+        "decisive": 0.6
+      },
+      "direct": {
+        "win": 20,
+        "loss": 5,
+        "tie": 72,
+        "credit": 0.5773195876288659,
+        "decisive": 0.8
+      },
+      "spelling": {
+        "win": 43,
+        "loss": 30,
+        "tie": 24,
+        "credit": 0.5670103092783505,
+        "decisive": 0.589041095890411
+      }
+    },
+    "more/BB/apart": {
+      "n": 52,
+      "word": {
+        "win": 21,
+        "loss": 18,
+        "tie": 13,
+        "credit": 0.5288461538461539,
+        "decisive": 0.5384615384615384,
+        "tail": 0.37462931238042074,
+        "adjusted": 0.7492586247608415
+      },
+      "edge": {
+        "win": 23,
+        "loss": 16,
+        "tie": 13,
+        "credit": 0.5673076923076923,
+        "decisive": 0.5897435897435898
+      },
+      "direct": {
+        "win": 2,
+        "loss": 2,
+        "tie": 48,
+        "credit": 0.5,
+        "decisive": 0.5
+      },
+      "spelling": {
+        "win": 20,
+        "loss": 19,
+        "tie": 13,
+        "credit": 0.5096153846153846,
+        "decisive": 0.5128205128205128
+      }
+    },
+    "more/BB/full": {
+      "n": 149,
+      "word": {
+        "win": 73,
+        "loss": 48,
+        "tie": 28,
+        "credit": 0.5838926174496645,
+        "decisive": 0.6033057851239669,
+        "tail": 0.01435159958686847,
+        "adjusted": 0.02870319917373694
+      },
+      "edge": {
+        "win": 68,
+        "loss": 46,
+        "tie": 35,
+        "credit": 0.5738255033557047,
+        "decisive": 0.5964912280701754
+      },
+      "direct": {
+        "win": 22,
+        "loss": 7,
+        "tie": 120,
+        "credit": 0.5503355704697986,
+        "decisive": 0.7586206896551724
+      },
+      "spelling": {
+        "win": 63,
+        "loss": 49,
+        "tie": 37,
+        "credit": 0.5469798657718121,
+        "decisive": 0.5625
+      }
+    },
+    "more/BB/keep_first": {
+      "n": 137,
+      "word": {
+        "win": 62,
+        "loss": 47,
+        "tie": 28,
+        "credit": 0.5547445255474452,
+        "decisive": 0.5688073394495413,
+        "tail": 0.089835535397336,
+        "adjusted": 0.179671070794672
+      },
+      "edge": {
+        "win": 60,
+        "loss": 43,
+        "tie": 34,
+        "credit": 0.5620437956204379,
+        "decisive": 0.5825242718446602
+      },
+      "direct": {
+        "win": 19,
+        "loss": 6,
+        "tie": 112,
+        "credit": 0.5474452554744526,
+        "decisive": 0.76
+      },
+      "spelling": {
+        "win": 57,
+        "loss": 44,
+        "tie": 36,
+        "credit": 0.5474452554744526,
+        "decisive": 0.5643564356435643
+      }
+    },
+    "more/BB/new": {
+      "n": 143,
+      "word": {
+        "win": 67,
+        "loss": 48,
+        "tie": 28,
+        "credit": 0.5664335664335665,
+        "decisive": 0.5826086956521739,
+        "tail": 0.046407960491094684,
+        "adjusted": 0.09281592098218937
+      },
+      "edge": {
+        "win": 64,
+        "loss": 45,
+        "tie": 34,
+        "credit": 0.5664335664335665,
+        "decisive": 0.5871559633027523
+      },
+      "direct": {
+        "win": 17,
+        "loss": 7,
+        "tie": 119,
+        "credit": 0.534965034965035,
+        "decisive": 0.7083333333333334
+      },
+      "spelling": {
+        "win": 60,
+        "loss": 48,
+        "tie": 35,
+        "credit": 0.541958041958042,
+        "decisive": 0.5555555555555556
+      }
+    },
+    "more/BB/none": {
+      "n": 112,
+      "word": {
+        "win": 49,
+        "loss": 36,
+        "tie": 27,
+        "credit": 0.5580357142857143,
+        "decisive": 0.5764705882352941,
+        "tail": 0.09638021767077938,
+        "adjusted": 0.19276043534155876
+      },
+      "edge": {
+        "win": 51,
+        "loss": 32,
+        "tie": 29,
+        "credit": 0.5848214285714286,
+        "decisive": 0.6144578313253012
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 112,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 48,
+        "loss": 35,
+        "tie": 29,
+        "credit": 0.5580357142857143,
+        "decisive": 0.5783132530120482
+      }
+    },
+    "more/BB/none_known_words": {
+      "n": 45,
+      "word": {
+        "win": 26,
+        "loss": 18,
+        "tie": 1,
+        "credit": 0.5888888888888889,
+        "decisive": 0.5909090909090909,
+        "tail": 0.14560761827294755,
+        "adjusted": 0.2912152365458951
+      },
+      "edge": {
+        "win": 26,
+        "loss": 11,
+        "tie": 8,
+        "credit": 0.6666666666666666,
+        "decisive": 0.7027027027027027
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 45,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 18,
+        "loss": 15,
+        "tie": 12,
+        "credit": 0.5333333333333333,
+        "decisive": 0.5454545454545454
+      }
+    },
+    "more/BB/oov": {
+      "n": 74,
+      "word": {
+        "win": 27,
+        "loss": 20,
+        "tie": 27,
+        "credit": 0.5472972972972973,
+        "decisive": 0.574468085106383,
+        "tail": 0.19084669883160643,
+        "adjusted": 0.38169339766321286
+      },
+      "edge": {
+        "win": 28,
+        "loss": 25,
+        "tie": 21,
+        "credit": 0.5202702702702703,
+        "decisive": 0.5283018867924528
+      },
+      "direct": {
+        "win": 4,
+        "loss": 0,
+        "tie": 70,
+        "credit": 0.527027027027027,
+        "decisive": 1.0
+      },
+      "spelling": {
+        "win": 33,
+        "loss": 23,
+        "tie": 18,
+        "credit": 0.5675675675675675,
+        "decisive": 0.5892857142857143
+      }
+    },
+    "more/BB/overlap": {
+      "n": 12,
+      "word": {
+        "win": 11,
+        "loss": 1,
+        "tie": 0,
+        "credit": 0.9166666666666666,
+        "decisive": 0.9166666666666666,
+        "tail": 0.003173828125,
+        "adjusted": 0.00634765625
+      },
+      "edge": {
+        "win": 8,
+        "loss": 3,
+        "tie": 1,
+        "credit": 0.7083333333333334,
+        "decisive": 0.7272727272727273
+      },
+      "direct": {
+        "win": 3,
+        "loss": 1,
+        "tie": 8,
+        "credit": 0.5833333333333334,
+        "decisive": 0.75
+      },
+      "spelling": {
+        "win": 6,
+        "loss": 5,
+        "tie": 1,
+        "credit": 0.5416666666666666,
+        "decisive": 0.5454545454545454
+      }
+    },
+    "more/BH/adjacent": {
+      "n": 29,
+      "word": {
+        "win": 18,
+        "loss": 9,
+        "tie": 2,
+        "credit": 0.6551724137931034,
+        "decisive": 0.6666666666666666,
+        "tail": 0.06103906035423279,
+        "adjusted": 0.12207812070846558
+      },
+      "edge": {
+        "win": 14,
+        "loss": 11,
+        "tie": 4,
+        "credit": 0.5517241379310345,
+        "decisive": 0.56
+      },
+      "direct": {
+        "win": 10,
+        "loss": 1,
+        "tie": 18,
+        "credit": 0.6551724137931034,
+        "decisive": 0.9090909090909091
+      },
+      "spelling": {
+        "win": 13,
+        "loss": 10,
+        "tie": 6,
+        "credit": 0.5517241379310345,
+        "decisive": 0.5652173913043478
+      }
+    },
+    "more/BH/apart": {
+      "n": 13,
+      "word": {
+        "win": 5,
+        "loss": 5,
+        "tie": 3,
+        "credit": 0.5,
+        "decisive": 0.5,
+        "tail": 0.623046875,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 3,
+        "loss": 9,
+        "tie": 1,
+        "credit": 0.2692307692307692,
+        "decisive": 0.25
+      },
+      "direct": {
+        "win": 0,
+        "loss": 1,
+        "tie": 12,
+        "credit": 0.46153846153846156,
+        "decisive": 0.0
+      },
+      "spelling": {
+        "win": 4,
+        "loss": 6,
+        "tie": 3,
+        "credit": 0.4230769230769231,
+        "decisive": 0.4
+      }
+    },
+    "more/BH/full": {
+      "n": 42,
+      "word": {
+        "win": 23,
+        "loss": 14,
+        "tie": 5,
+        "credit": 0.6071428571428571,
+        "decisive": 0.6216216216216216,
+        "tail": 0.09387077949941158,
+        "adjusted": 0.18774155899882317
+      },
+      "edge": {
+        "win": 17,
+        "loss": 20,
+        "tie": 5,
+        "credit": 0.4642857142857143,
+        "decisive": 0.4594594594594595
+      },
+      "direct": {
+        "win": 10,
+        "loss": 2,
+        "tie": 30,
+        "credit": 0.5952380952380952,
+        "decisive": 0.8333333333333334
+      },
+      "spelling": {
+        "win": 17,
+        "loss": 16,
+        "tie": 9,
+        "credit": 0.5119047619047619,
+        "decisive": 0.5151515151515151
+      }
+    },
+    "more/BH/keep_first": {
+      "n": 41,
+      "word": {
+        "win": 23,
+        "loss": 13,
+        "tie": 5,
+        "credit": 0.6219512195121951,
+        "decisive": 0.6388888888888888,
+        "tail": 0.06624908198136836,
+        "adjusted": 0.13249816396273673
+      },
+      "edge": {
+        "win": 17,
+        "loss": 19,
+        "tie": 5,
+        "credit": 0.47560975609756095,
+        "decisive": 0.4722222222222222
+      },
+      "direct": {
+        "win": 10,
+        "loss": 2,
+        "tie": 29,
+        "credit": 0.5975609756097561,
+        "decisive": 0.8333333333333334
+      },
+      "spelling": {
+        "win": 16,
+        "loss": 16,
+        "tie": 9,
+        "credit": 0.5,
+        "decisive": 0.5
+      }
+    },
+    "more/BH/new": {
+      "n": 38,
+      "word": {
+        "win": 20,
+        "loss": 13,
+        "tie": 5,
+        "credit": 0.5921052631578947,
+        "decisive": 0.6060606060606061,
+        "tail": 0.1481031842995435,
+        "adjusted": 0.296206368599087
+      },
+      "edge": {
+        "win": 14,
+        "loss": 20,
+        "tie": 4,
+        "credit": 0.42105263157894735,
+        "decisive": 0.4117647058823529
+      },
+      "direct": {
+        "win": 8,
+        "loss": 2,
+        "tie": 28,
+        "credit": 0.5789473684210527,
+        "decisive": 0.8
+      },
+      "spelling": {
+        "win": 15,
+        "loss": 14,
+        "tie": 9,
+        "credit": 0.5131578947368421,
+        "decisive": 0.5172413793103449
+      }
+    },
+    "more/BH/none": {
+      "n": 26,
+      "word": {
+        "win": 13,
+        "loss": 8,
+        "tie": 5,
+        "credit": 0.5961538461538461,
+        "decisive": 0.6190476190476191,
+        "tail": 0.19165515899658203,
+        "adjusted": 0.38331031799316406
+      },
+      "edge": {
+        "win": 10,
+        "loss": 13,
+        "tie": 3,
+        "credit": 0.4423076923076923,
+        "decisive": 0.43478260869565216
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 26,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 8,
+        "loss": 11,
+        "tie": 7,
+        "credit": 0.4423076923076923,
+        "decisive": 0.42105263157894735
+      }
+    },
+    "more/BH/none_known_words": {
+      "n": 14,
+      "word": {
+        "win": 10,
+        "loss": 4,
+        "tie": 0,
+        "credit": 0.7142857142857143,
+        "decisive": 0.7142857142857143,
+        "tail": 0.08978271484375,
+        "adjusted": 0.1795654296875
+      },
+      "edge": {
+        "win": 6,
+        "loss": 6,
+        "tie": 2,
+        "credit": 0.5,
+        "decisive": 0.5
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 14,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 4,
+        "loss": 6,
+        "tie": 4,
+        "credit": 0.42857142857142855,
+        "decisive": 0.4
+      }
+    },
+    "more/BH/oov": {
+      "n": 13,
+      "word": {
+        "win": 4,
+        "loss": 4,
+        "tie": 5,
+        "credit": 0.5,
+        "decisive": 0.5,
+        "tail": 0.63671875,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 5,
+        "loss": 7,
+        "tie": 1,
+        "credit": 0.4230769230769231,
+        "decisive": 0.4166666666666667
+      },
+      "direct": {
+        "win": 1,
+        "loss": 0,
+        "tie": 12,
+        "credit": 0.5384615384615384,
+        "decisive": 1.0
+      },
+      "spelling": {
+        "win": 5,
+        "loss": 5,
+        "tie": 3,
+        "credit": 0.5,
+        "decisive": 0.5
+      }
+    },
+    "more/BH/overlap": {
+      "n": 1,
+      "word": {
+        "win": 0,
+        "loss": 1,
+        "tie": 0,
+        "credit": 0.0,
+        "decisive": 0.0,
+        "tail": 1.0,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 0,
+        "loss": 1,
+        "tie": 0,
+        "credit": 0.0,
+        "decisive": 0.0
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 1,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 1,
+        "loss": 0,
+        "tie": 0,
+        "credit": 1.0,
+        "decisive": 1.0
+      }
+    },
+    "more/both/adjacent": {
+      "n": 126,
+      "word": {
+        "win": 70,
+        "loss": 39,
+        "tie": 17,
+        "credit": 0.623015873015873,
+        "decisive": 0.6422018348623854,
+        "tail": 0.0019270540936906593,
+        "adjusted": 0.0038541081873813185
+      },
+      "edge": {
+        "win": 59,
+        "loss": 41,
+        "tie": 26,
+        "credit": 0.5714285714285714,
+        "decisive": 0.59
+      },
+      "direct": {
+        "win": 30,
+        "loss": 6,
+        "tie": 90,
+        "credit": 0.5952380952380952,
+        "decisive": 0.8333333333333334
+      },
+      "spelling": {
+        "win": 56,
+        "loss": 40,
+        "tie": 30,
+        "credit": 0.5634920634920635,
+        "decisive": 0.5833333333333334
+      }
+    },
+    "more/both/apart": {
+      "n": 65,
+      "word": {
+        "win": 26,
+        "loss": 23,
+        "tie": 16,
+        "credit": 0.5230769230769231,
+        "decisive": 0.5306122448979592,
+        "tail": 0.38772482734078295,
+        "adjusted": 0.7754496546815659
+      },
+      "edge": {
+        "win": 26,
+        "loss": 25,
+        "tie": 14,
+        "credit": 0.5076923076923077,
+        "decisive": 0.5098039215686274
+      },
+      "direct": {
+        "win": 2,
+        "loss": 3,
+        "tie": 60,
+        "credit": 0.49230769230769234,
+        "decisive": 0.4
+      },
+      "spelling": {
+        "win": 24,
+        "loss": 25,
+        "tie": 16,
+        "credit": 0.49230769230769234,
+        "decisive": 0.4897959183673469
+      }
+    },
+    "more/both/full": {
+      "n": 191,
+      "word": {
+        "win": 96,
+        "loss": 62,
+        "tie": 33,
+        "credit": 0.5890052356020943,
+        "decisive": 0.6075949367088608,
+        "tail": 0.004223958648107543,
+        "adjusted": 0.008447917296215086
+      },
+      "edge": {
+        "win": 85,
+        "loss": 66,
+        "tie": 40,
+        "credit": 0.5497382198952879,
+        "decisive": 0.5629139072847682
+      },
+      "direct": {
+        "win": 32,
+        "loss": 9,
+        "tie": 150,
+        "credit": 0.5602094240837696,
+        "decisive": 0.7804878048780488
+      },
+      "spelling": {
+        "win": 80,
+        "loss": 65,
+        "tie": 46,
+        "credit": 0.5392670157068062,
+        "decisive": 0.5517241379310345
+      }
+    },
+    "more/both/keep_first": {
+      "n": 178,
+      "word": {
+        "win": 85,
+        "loss": 60,
+        "tie": 33,
+        "credit": 0.5702247191011236,
+        "decisive": 0.5862068965517241,
+        "tail": 0.022938534255041436,
+        "adjusted": 0.04587706851008287
+      },
+      "edge": {
+        "win": 77,
+        "loss": 62,
+        "tie": 39,
+        "credit": 0.5421348314606742,
+        "decisive": 0.5539568345323741
+      },
+      "direct": {
+        "win": 29,
+        "loss": 8,
+        "tie": 141,
+        "credit": 0.5589887640449438,
+        "decisive": 0.7837837837837838
+      },
+      "spelling": {
+        "win": 73,
+        "loss": 60,
+        "tie": 45,
+        "credit": 0.5365168539325843,
+        "decisive": 0.5488721804511278
+      }
+    },
+    "more/both/new": {
+      "n": 181,
+      "word": {
+        "win": 87,
+        "loss": 61,
+        "tie": 33,
+        "credit": 0.5718232044198895,
+        "decisive": 0.5878378378378378,
+        "tail": 0.019759191298270112,
+        "adjusted": 0.039518382596540225
+      },
+      "edge": {
+        "win": 78,
+        "loss": 65,
+        "tie": 38,
+        "credit": 0.5359116022099447,
+        "decisive": 0.5454545454545454
+      },
+      "direct": {
+        "win": 25,
+        "loss": 9,
+        "tie": 147,
+        "credit": 0.5441988950276243,
+        "decisive": 0.7352941176470589
+      },
+      "spelling": {
+        "win": 75,
+        "loss": 62,
+        "tie": 44,
+        "credit": 0.5359116022099447,
+        "decisive": 0.5474452554744526
+      }
+    },
+    "more/both/none": {
+      "n": 138,
+      "word": {
+        "win": 62,
+        "loss": 44,
+        "tie": 32,
+        "credit": 0.5652173913043478,
+        "decisive": 0.5849056603773585,
+        "tail": 0.04912125221121901,
+        "adjusted": 0.09824250442243802
+      },
+      "edge": {
+        "win": 61,
+        "loss": 45,
+        "tie": 32,
+        "credit": 0.5579710144927537,
+        "decisive": 0.5754716981132075
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 138,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 56,
+        "loss": 46,
+        "tie": 36,
+        "credit": 0.5362318840579711,
+        "decisive": 0.5490196078431373
+      }
+    },
+    "more/both/none_known_words": {
+      "n": 59,
+      "word": {
+        "win": 36,
+        "loss": 22,
+        "tie": 1,
+        "credit": 0.6186440677966102,
+        "decisive": 0.6206896551724138,
+        "tail": 0.043474449864955494,
+        "adjusted": 0.08694889972991099
+      },
+      "edge": {
+        "win": 32,
+        "loss": 17,
+        "tie": 10,
+        "credit": 0.6271186440677966,
+        "decisive": 0.6530612244897959
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 59,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 22,
+        "loss": 21,
+        "tie": 16,
+        "credit": 0.5084745762711864,
+        "decisive": 0.5116279069767442
+      }
+    },
+    "more/both/oov": {
+      "n": 87,
+      "word": {
+        "win": 31,
+        "loss": 24,
+        "tie": 32,
+        "credit": 0.5402298850574713,
+        "decisive": 0.5636363636363636,
+        "tail": 0.20937709413450778,
+        "adjusted": 0.41875418826901556
+      },
+      "edge": {
+        "win": 33,
+        "loss": 32,
+        "tie": 22,
+        "credit": 0.5057471264367817,
+        "decisive": 0.5076923076923077
+      },
+      "direct": {
+        "win": 5,
+        "loss": 0,
+        "tie": 82,
+        "credit": 0.5287356321839081,
+        "decisive": 1.0
+      },
+      "spelling": {
+        "win": 38,
+        "loss": 28,
+        "tie": 21,
+        "credit": 0.5574712643678161,
+        "decisive": 0.5757575757575758
+      }
+    },
+    "more/both/overlap": {
+      "n": 13,
+      "word": {
+        "win": 11,
+        "loss": 2,
+        "tie": 0,
+        "credit": 0.8461538461538461,
+        "decisive": 0.8461538461538461,
+        "tail": 0.01123046875,
+        "adjusted": 0.0224609375
+      },
+      "edge": {
+        "win": 8,
+        "loss": 4,
+        "tie": 1,
+        "credit": 0.6538461538461539,
+        "decisive": 0.6666666666666666
+      },
+      "direct": {
+        "win": 3,
+        "loss": 1,
+        "tie": 9,
+        "credit": 0.5769230769230769,
+        "decisive": 0.75
+      },
+      "spelling": {
+        "win": 7,
+        "loss": 5,
+        "tie": 1,
+        "credit": 0.5769230769230769,
+        "decisive": 0.5833333333333334
+      }
+    },
+    "prior_ties/BB/adjacent": {
+      "n": 57,
+      "word": {
+        "win": 24,
+        "loss": 21,
+        "tie": 12,
+        "credit": 0.5263157894736842,
+        "decisive": 0.5333333333333333,
+        "tail": 0.3829959121223965,
+        "adjusted": 0.765991824244793
+      },
+      "edge": {
+        "win": 24,
+        "loss": 19,
+        "tie": 14,
+        "credit": 0.543859649122807,
+        "decisive": 0.5581395348837209
+      },
+      "direct": {
+        "win": 0,
+        "loss": 1,
+        "tie": 56,
+        "credit": 0.49122807017543857,
+        "decisive": 0.0
+      },
+      "spelling": {
+        "win": 25,
+        "loss": 18,
+        "tie": 14,
+        "credit": 0.5614035087719298,
+        "decisive": 0.5813953488372093
+      }
+    },
+    "prior_ties/BB/apart": {
+      "n": 52,
+      "word": {
+        "win": 21,
+        "loss": 18,
+        "tie": 13,
+        "credit": 0.5288461538461539,
+        "decisive": 0.5384615384615384,
+        "tail": 0.37462931238042074,
+        "adjusted": 0.7492586247608415
+      },
+      "edge": {
+        "win": 23,
+        "loss": 16,
+        "tie": 13,
+        "credit": 0.5673076923076923,
+        "decisive": 0.5897435897435898
+      },
+      "direct": {
+        "win": 2,
+        "loss": 2,
+        "tie": 48,
+        "credit": 0.5,
+        "decisive": 0.5
+      },
+      "spelling": {
+        "win": 20,
+        "loss": 19,
+        "tie": 13,
+        "credit": 0.5096153846153846,
+        "decisive": 0.5128205128205128
+      }
+    },
+    "prior_ties/BB/full": {
+      "n": 109,
+      "word": {
+        "win": 45,
+        "loss": 39,
+        "tie": 25,
+        "credit": 0.5275229357798165,
+        "decisive": 0.5357142857142857,
+        "tail": 0.2928233973606123,
+        "adjusted": 0.5856467947212246
+      },
+      "edge": {
+        "win": 47,
+        "loss": 35,
+        "tie": 27,
+        "credit": 0.555045871559633,
+        "decisive": 0.573170731707317
+      },
+      "direct": {
+        "win": 2,
+        "loss": 3,
+        "tie": 104,
+        "credit": 0.4954128440366973,
+        "decisive": 0.4
+      },
+      "spelling": {
+        "win": 45,
+        "loss": 37,
+        "tie": 27,
+        "credit": 0.536697247706422,
+        "decisive": 0.5487804878048781
+      }
+    },
+    "prior_ties/BB/keep_first": {
+      "n": 107,
+      "word": {
+        "win": 43,
+        "loss": 39,
+        "tie": 25,
+        "credit": 0.5186915887850467,
+        "decisive": 0.524390243902439,
+        "tail": 0.3703264206728914,
+        "adjusted": 0.7406528413457828
+      },
+      "edge": {
+        "win": 45,
+        "loss": 35,
+        "tie": 27,
+        "credit": 0.5467289719626168,
+        "decisive": 0.5625
+      },
+      "direct": {
+        "win": 2,
+        "loss": 3,
+        "tie": 102,
+        "credit": 0.4953271028037383,
+        "decisive": 0.4
+      },
+      "spelling": {
+        "win": 44,
+        "loss": 36,
+        "tie": 27,
+        "credit": 0.5373831775700935,
+        "decisive": 0.55
+      }
+    },
+    "prior_ties/BB/new": {
+      "n": 108,
+      "word": {
+        "win": 44,
+        "loss": 39,
+        "tie": 25,
+        "credit": 0.5231481481481481,
+        "decisive": 0.5301204819277109,
+        "tail": 0.3304418238806074,
+        "adjusted": 0.6608836477612148
+      },
+      "edge": {
+        "win": 46,
+        "loss": 35,
+        "tie": 27,
+        "credit": 0.5509259259259259,
+        "decisive": 0.5679012345679012
+      },
+      "direct": {
+        "win": 2,
+        "loss": 3,
+        "tie": 103,
+        "credit": 0.49537037037037035,
+        "decisive": 0.4
+      },
+      "spelling": {
+        "win": 45,
+        "loss": 37,
+        "tie": 26,
+        "credit": 0.5370370370370371,
+        "decisive": 0.5487804878048781
+      }
+    },
+    "prior_ties/BB/none": {
+      "n": 96,
+      "word": {
+        "win": 39,
+        "loss": 32,
+        "tie": 25,
+        "credit": 0.5364583333333334,
+        "decisive": 0.5492957746478874,
+        "tail": 0.23834389671713774,
+        "adjusted": 0.4766877934342755
+      },
+      "edge": {
+        "win": 43,
+        "loss": 27,
+        "tie": 26,
+        "credit": 0.5833333333333334,
+        "decisive": 0.6142857142857143
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 96,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 42,
+        "loss": 30,
+        "tie": 24,
+        "credit": 0.5625,
+        "decisive": 0.5833333333333334
+      }
+    },
+    "prior_ties/BB/none_known_words": {
+      "n": 39,
+      "word": {
+        "win": 22,
+        "loss": 16,
+        "tie": 1,
+        "credit": 0.5769230769230769,
+        "decisive": 0.5789473684210527,
+        "tail": 0.2088460954182665,
+        "adjusted": 0.417692190836533
+      },
+      "edge": {
+        "win": 24,
+        "loss": 8,
+        "tie": 7,
+        "credit": 0.7051282051282052,
+        "decisive": 0.75
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 39,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 15,
+        "loss": 14,
+        "tie": 10,
+        "credit": 0.5128205128205128,
+        "decisive": 0.5172413793103449
+      }
+    },
+    "prior_ties/BB/oov": {
+      "n": 60,
+      "word": {
+        "win": 19,
+        "loss": 17,
+        "tie": 24,
+        "credit": 0.5166666666666667,
+        "decisive": 0.5277777777777778,
+        "tail": 0.4339697002142202,
+        "adjusted": 0.8679394004284404
+      },
+      "edge": {
+        "win": 20,
+        "loss": 21,
+        "tie": 19,
+        "credit": 0.49166666666666664,
+        "decisive": 0.4878048780487805
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 60,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 28,
+        "loss": 17,
+        "tie": 15,
+        "credit": 0.5916666666666667,
+        "decisive": 0.6222222222222222
+      }
+    },
+    "prior_ties/BB/overlap": {
+      "n": 2,
+      "word": {
+        "win": 2,
+        "loss": 0,
+        "tie": 0,
+        "credit": 1.0,
+        "decisive": 1.0,
+        "tail": 0.25,
+        "adjusted": 0.5
+      },
+      "edge": {
+        "win": 2,
+        "loss": 0,
+        "tie": 0,
+        "credit": 1.0,
+        "decisive": 1.0
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 2,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 1,
+        "loss": 1,
+        "tie": 0,
+        "credit": 0.5,
+        "decisive": 0.5
+      }
+    },
+    "prior_ties/BH/adjacent": {
+      "n": 15,
+      "word": {
+        "win": 10,
+        "loss": 3,
+        "tie": 2,
+        "credit": 0.7333333333333333,
+        "decisive": 0.7692307692307693,
+        "tail": 0.046142578125,
+        "adjusted": 0.09228515625
+      },
+      "edge": {
+        "win": 7,
+        "loss": 6,
+        "tie": 2,
+        "credit": 0.5333333333333333,
+        "decisive": 0.5384615384615384
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 15,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 5,
+        "loss": 6,
+        "tie": 4,
+        "credit": 0.4666666666666667,
+        "decisive": 0.45454545454545453
+      }
+    },
+    "prior_ties/BH/apart": {
+      "n": 13,
+      "word": {
+        "win": 5,
+        "loss": 5,
+        "tie": 3,
+        "credit": 0.5,
+        "decisive": 0.5,
+        "tail": 0.623046875,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 3,
+        "loss": 9,
+        "tie": 1,
+        "credit": 0.2692307692307692,
+        "decisive": 0.25
+      },
+      "direct": {
+        "win": 0,
+        "loss": 1,
+        "tie": 12,
+        "credit": 0.46153846153846156,
+        "decisive": 0.0
+      },
+      "spelling": {
+        "win": 4,
+        "loss": 6,
+        "tie": 3,
+        "credit": 0.4230769230769231,
+        "decisive": 0.4
+      }
+    },
+    "prior_ties/BH/full": {
+      "n": 28,
+      "word": {
+        "win": 15,
+        "loss": 8,
+        "tie": 5,
+        "credit": 0.625,
+        "decisive": 0.6521739130434783,
+        "tail": 0.10501980781555176,
+        "adjusted": 0.21003961563110352
+      },
+      "edge": {
+        "win": 10,
+        "loss": 15,
+        "tie": 3,
+        "credit": 0.4107142857142857,
+        "decisive": 0.4
+      },
+      "direct": {
+        "win": 0,
+        "loss": 1,
+        "tie": 27,
+        "credit": 0.48214285714285715,
+        "decisive": 0.0
+      },
+      "spelling": {
+        "win": 9,
+        "loss": 12,
+        "tie": 7,
+        "credit": 0.44642857142857145,
+        "decisive": 0.42857142857142855
+      }
+    },
+    "prior_ties/BH/keep_first": {
+      "n": 28,
+      "word": {
+        "win": 15,
+        "loss": 8,
+        "tie": 5,
+        "credit": 0.625,
+        "decisive": 0.6521739130434783,
+        "tail": 0.10501980781555176,
+        "adjusted": 0.21003961563110352
+      },
+      "edge": {
+        "win": 10,
+        "loss": 15,
+        "tie": 3,
+        "credit": 0.4107142857142857,
+        "decisive": 0.4
+      },
+      "direct": {
+        "win": 0,
+        "loss": 1,
+        "tie": 27,
+        "credit": 0.48214285714285715,
+        "decisive": 0.0
+      },
+      "spelling": {
+        "win": 9,
+        "loss": 12,
+        "tie": 7,
+        "credit": 0.44642857142857145,
+        "decisive": 0.42857142857142855
+      }
+    },
+    "prior_ties/BH/new": {
+      "n": 26,
+      "word": {
+        "win": 14,
+        "loss": 7,
+        "tie": 5,
+        "credit": 0.6346153846153846,
+        "decisive": 0.6666666666666666,
+        "tail": 0.09462356567382812,
+        "adjusted": 0.18924713134765625
+      },
+      "edge": {
+        "win": 9,
+        "loss": 15,
+        "tie": 2,
+        "credit": 0.38461538461538464,
+        "decisive": 0.375
+      },
+      "direct": {
+        "win": 0,
+        "loss": 1,
+        "tie": 25,
+        "credit": 0.4807692307692308,
+        "decisive": 0.0
+      },
+      "spelling": {
+        "win": 8,
+        "loss": 11,
+        "tie": 7,
+        "credit": 0.4423076923076923,
+        "decisive": 0.42105263157894735
+      }
+    },
+    "prior_ties/BH/none": {
+      "n": 23,
+      "word": {
+        "win": 12,
+        "loss": 6,
+        "tie": 5,
+        "credit": 0.6304347826086957,
+        "decisive": 0.6666666666666666,
+        "tail": 0.1189422607421875,
+        "adjusted": 0.237884521484375
+      },
+      "edge": {
+        "win": 9,
+        "loss": 12,
+        "tie": 2,
+        "credit": 0.43478260869565216,
+        "decisive": 0.42857142857142855
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 23,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 7,
+        "loss": 9,
+        "tie": 7,
+        "credit": 0.45652173913043476,
+        "decisive": 0.4375
+      }
+    },
+    "prior_ties/BH/none_known_words": {
+      "n": 12,
+      "word": {
+        "win": 9,
+        "loss": 3,
+        "tie": 0,
+        "credit": 0.75,
+        "decisive": 0.75,
+        "tail": 0.072998046875,
+        "adjusted": 0.14599609375
+      },
+      "edge": {
+        "win": 5,
+        "loss": 5,
+        "tie": 2,
+        "credit": 0.5,
+        "decisive": 0.5
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 12,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 3,
+        "loss": 5,
+        "tie": 4,
+        "credit": 0.4166666666666667,
+        "decisive": 0.375
+      }
+    },
+    "prior_ties/BH/oov": {
+      "n": 11,
+      "word": {
+        "win": 3,
+        "loss": 3,
+        "tie": 5,
+        "credit": 0.5,
+        "decisive": 0.5,
+        "tail": 0.65625,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 4,
+        "loss": 7,
+        "tie": 0,
+        "credit": 0.36363636363636365,
+        "decisive": 0.36363636363636365
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 11,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 4,
+        "loss": 4,
+        "tie": 3,
+        "credit": 0.5,
+        "decisive": 0.5
+      }
+    },
+    "prior_ties/both/adjacent": {
+      "n": 72,
+      "word": {
+        "win": 34,
+        "loss": 24,
+        "tie": 14,
+        "credit": 0.5694444444444444,
+        "decisive": 0.5862068965517241,
+        "tail": 0.11852355738135975,
+        "adjusted": 0.2370471147627195
+      },
+      "edge": {
+        "win": 31,
+        "loss": 25,
+        "tie": 16,
+        "credit": 0.5416666666666666,
+        "decisive": 0.5535714285714286
+      },
+      "direct": {
+        "win": 0,
+        "loss": 1,
+        "tie": 71,
+        "credit": 0.4930555555555556,
+        "decisive": 0.0
+      },
+      "spelling": {
+        "win": 30,
+        "loss": 24,
+        "tie": 18,
+        "credit": 0.5416666666666666,
+        "decisive": 0.5555555555555556
+      }
+    },
+    "prior_ties/both/apart": {
+      "n": 65,
+      "word": {
+        "win": 26,
+        "loss": 23,
+        "tie": 16,
+        "credit": 0.5230769230769231,
+        "decisive": 0.5306122448979592,
+        "tail": 0.38772482734078295,
+        "adjusted": 0.7754496546815659
+      },
+      "edge": {
+        "win": 26,
+        "loss": 25,
+        "tie": 14,
+        "credit": 0.5076923076923077,
+        "decisive": 0.5098039215686274
+      },
+      "direct": {
+        "win": 2,
+        "loss": 3,
+        "tie": 60,
+        "credit": 0.49230769230769234,
+        "decisive": 0.4
+      },
+      "spelling": {
+        "win": 24,
+        "loss": 25,
+        "tie": 16,
+        "credit": 0.49230769230769234,
+        "decisive": 0.4897959183673469
+      }
+    },
+    "prior_ties/both/full": {
+      "n": 137,
+      "word": {
+        "win": 60,
+        "loss": 47,
+        "tie": 30,
+        "credit": 0.5474452554744526,
+        "decisive": 0.5607476635514018,
+        "tail": 0.122945657306342,
+        "adjusted": 0.245891314612684
+      },
+      "edge": {
+        "win": 57,
+        "loss": 50,
+        "tie": 30,
+        "credit": 0.5255474452554745,
+        "decisive": 0.5327102803738317
+      },
+      "direct": {
+        "win": 2,
+        "loss": 4,
+        "tie": 131,
+        "credit": 0.4927007299270073,
+        "decisive": 0.3333333333333333
+      },
+      "spelling": {
+        "win": 54,
+        "loss": 49,
+        "tie": 34,
+        "credit": 0.5182481751824818,
+        "decisive": 0.5242718446601942
+      }
+    },
+    "prior_ties/both/keep_first": {
+      "n": 135,
+      "word": {
+        "win": 58,
+        "loss": 47,
+        "tie": 30,
+        "credit": 0.5407407407407407,
+        "decisive": 0.5523809523809524,
+        "tail": 0.16456856308306944,
+        "adjusted": 0.3291371261661389
+      },
+      "edge": {
+        "win": 55,
+        "loss": 50,
+        "tie": 30,
+        "credit": 0.5185185185185185,
+        "decisive": 0.5238095238095238
+      },
+      "direct": {
+        "win": 2,
+        "loss": 4,
+        "tie": 129,
+        "credit": 0.4925925925925926,
+        "decisive": 0.3333333333333333
+      },
+      "spelling": {
+        "win": 53,
+        "loss": 48,
+        "tie": 34,
+        "credit": 0.5185185185185185,
+        "decisive": 0.5247524752475248
+      }
+    },
+    "prior_ties/both/new": {
+      "n": 134,
+      "word": {
+        "win": 58,
+        "loss": 46,
+        "tie": 30,
+        "credit": 0.5447761194029851,
+        "decisive": 0.5576923076923077,
+        "tail": 0.14034516451708962,
+        "adjusted": 0.28069032903417923
+      },
+      "edge": {
+        "win": 55,
+        "loss": 50,
+        "tie": 29,
+        "credit": 0.5186567164179104,
+        "decisive": 0.5238095238095238
+      },
+      "direct": {
+        "win": 2,
+        "loss": 4,
+        "tie": 128,
+        "credit": 0.4925373134328358,
+        "decisive": 0.3333333333333333
+      },
+      "spelling": {
+        "win": 53,
+        "loss": 48,
+        "tie": 33,
+        "credit": 0.5186567164179104,
+        "decisive": 0.5247524752475248
+      }
+    },
+    "prior_ties/both/none": {
+      "n": 119,
+      "word": {
+        "win": 51,
+        "loss": 38,
+        "tie": 30,
+        "credit": 0.5546218487394958,
+        "decisive": 0.5730337078651685,
+        "tail": 0.10155840936824778,
+        "adjusted": 0.20311681873649556
+      },
+      "edge": {
+        "win": 52,
+        "loss": 39,
+        "tie": 28,
+        "credit": 0.5546218487394958,
+        "decisive": 0.5714285714285714
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 119,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 49,
+        "loss": 39,
+        "tie": 31,
+        "credit": 0.542016806722689,
+        "decisive": 0.5568181818181818
+      }
+    },
+    "prior_ties/both/none_known_words": {
+      "n": 51,
+      "word": {
+        "win": 31,
+        "loss": 19,
+        "tie": 1,
+        "credit": 0.6176470588235294,
+        "decisive": 0.62,
+        "tail": 0.05946022627971814,
+        "adjusted": 0.11892045255943628
+      },
+      "edge": {
+        "win": 29,
+        "loss": 13,
+        "tie": 9,
+        "credit": 0.6568627450980392,
+        "decisive": 0.6904761904761905
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 51,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 18,
+        "loss": 19,
+        "tie": 14,
+        "credit": 0.49019607843137253,
+        "decisive": 0.4864864864864865
+      }
+    },
+    "prior_ties/both/oov": {
+      "n": 71,
+      "word": {
+        "win": 22,
+        "loss": 20,
+        "tie": 29,
+        "credit": 0.5140845070422535,
+        "decisive": 0.5238095238095238,
+        "tail": 0.43880716437615774,
+        "adjusted": 0.8776143287523155
+      },
+      "edge": {
+        "win": 24,
+        "loss": 28,
+        "tie": 19,
+        "credit": 0.47183098591549294,
+        "decisive": 0.46153846153846156
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 71,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 32,
+        "loss": 21,
+        "tie": 18,
+        "credit": 0.5774647887323944,
+        "decisive": 0.6037735849056604
+      }
+    },
+    "prior_ties/both/overlap": {
+      "n": 2,
+      "word": {
+        "win": 2,
+        "loss": 0,
+        "tie": 0,
+        "credit": 1.0,
+        "decisive": 1.0,
+        "tail": 0.25,
+        "adjusted": 0.5
+      },
+      "edge": {
+        "win": 2,
+        "loss": 0,
+        "tie": 0,
+        "credit": 1.0,
+        "decisive": 1.0
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 2,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 1,
+        "loss": 1,
+        "tie": 0,
+        "credit": 0.5,
+        "decisive": 0.5
+      }
+    },
+    "seen/BB/adjacent": {
+      "n": 6,
+      "word": {
+        "win": 3,
+        "loss": 1,
+        "tie": 2,
+        "credit": 0.6666666666666666,
+        "decisive": 0.75,
+        "tail": 0.3125,
+        "adjusted": 0.625
+      },
+      "edge": {
+        "win": 4,
+        "loss": 1,
+        "tie": 1,
+        "credit": 0.75,
+        "decisive": 0.8
+      },
+      "direct": {
+        "win": 1,
+        "loss": 0,
+        "tie": 5,
+        "credit": 0.5833333333333334,
+        "decisive": 1.0
+      },
+      "spelling": {
+        "win": 4,
+        "loss": 1,
+        "tie": 1,
+        "credit": 0.75,
+        "decisive": 0.8
+      }
+    },
+    "seen/BB/apart": {
+      "n": 6,
+      "word": {
+        "win": 3,
+        "loss": 3,
+        "tie": 0,
+        "credit": 0.5,
+        "decisive": 0.5,
+        "tail": 0.65625,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 2,
+        "loss": 4,
+        "tie": 0,
+        "credit": 0.3333333333333333,
+        "decisive": 0.3333333333333333
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 6,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 2,
+        "loss": 1,
+        "tie": 3,
+        "credit": 0.5833333333333334,
+        "decisive": 0.6666666666666666
+      }
+    },
+    "seen/BB/full": {
+      "n": 12,
+      "word": {
+        "win": 6,
+        "loss": 4,
+        "tie": 2,
+        "credit": 0.5833333333333334,
+        "decisive": 0.6,
+        "tail": 0.376953125,
+        "adjusted": 0.75390625
+      },
+      "edge": {
+        "win": 6,
+        "loss": 5,
+        "tie": 1,
+        "credit": 0.5416666666666666,
+        "decisive": 0.5454545454545454
+      },
+      "direct": {
+        "win": 1,
+        "loss": 0,
+        "tie": 11,
+        "credit": 0.5416666666666666,
+        "decisive": 1.0
+      },
+      "spelling": {
+        "win": 6,
+        "loss": 2,
+        "tie": 4,
+        "credit": 0.6666666666666666,
+        "decisive": 0.75
+      }
+    },
+    "seen/BB/keep_first": {
+      "n": 12,
+      "word": {
+        "win": 6,
+        "loss": 4,
+        "tie": 2,
+        "credit": 0.5833333333333334,
+        "decisive": 0.6,
+        "tail": 0.376953125,
+        "adjusted": 0.75390625
+      },
+      "edge": {
+        "win": 6,
+        "loss": 5,
+        "tie": 1,
+        "credit": 0.5416666666666666,
+        "decisive": 0.5454545454545454
+      },
+      "direct": {
+        "win": 1,
+        "loss": 0,
+        "tie": 11,
+        "credit": 0.5416666666666666,
+        "decisive": 1.0
+      },
+      "spelling": {
+        "win": 6,
+        "loss": 2,
+        "tie": 4,
+        "credit": 0.6666666666666666,
+        "decisive": 0.75
+      }
+    },
+    "seen/BB/new": {
+      "n": 12,
+      "word": {
+        "win": 6,
+        "loss": 4,
+        "tie": 2,
+        "credit": 0.5833333333333334,
+        "decisive": 0.6,
+        "tail": 0.376953125,
+        "adjusted": 0.75390625
+      },
+      "edge": {
+        "win": 6,
+        "loss": 5,
+        "tie": 1,
+        "credit": 0.5416666666666666,
+        "decisive": 0.5454545454545454
+      },
+      "direct": {
+        "win": 1,
+        "loss": 0,
+        "tie": 11,
+        "credit": 0.5416666666666666,
+        "decisive": 1.0
+      },
+      "spelling": {
+        "win": 6,
+        "loss": 2,
+        "tie": 4,
+        "credit": 0.6666666666666666,
+        "decisive": 0.75
+      }
+    },
+    "seen/BB/none": {
+      "n": 11,
+      "word": {
+        "win": 5,
+        "loss": 4,
+        "tie": 2,
+        "credit": 0.5454545454545454,
+        "decisive": 0.5555555555555556,
+        "tail": 0.5,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 5,
+        "loss": 5,
+        "tie": 1,
+        "credit": 0.5,
+        "decisive": 0.5
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 11,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 5,
+        "loss": 2,
+        "tie": 4,
+        "credit": 0.6363636363636364,
+        "decisive": 0.7142857142857143
+      }
+    },
+    "seen/BB/none_known_words": {
+      "n": 4,
+      "word": {
+        "win": 3,
+        "loss": 1,
+        "tie": 0,
+        "credit": 0.75,
+        "decisive": 0.75,
+        "tail": 0.3125,
+        "adjusted": 0.625
+      },
+      "edge": {
+        "win": 2,
+        "loss": 2,
+        "tie": 0,
+        "credit": 0.5,
+        "decisive": 0.5
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 4,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 2,
+        "loss": 2,
+        "tie": 0,
+        "credit": 0.5,
+        "decisive": 0.5
+      }
+    },
+    "seen/BB/oov": {
+      "n": 7,
+      "word": {
+        "win": 2,
+        "loss": 3,
+        "tie": 2,
+        "credit": 0.42857142857142855,
+        "decisive": 0.4,
+        "tail": 0.8125,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 3,
+        "loss": 3,
+        "tie": 1,
+        "credit": 0.5,
+        "decisive": 0.5
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 7,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 3,
+        "loss": 0,
+        "tie": 4,
+        "credit": 0.7142857142857143,
+        "decisive": 1.0
+      }
+    },
+    "seen/BH/adjacent": {
+      "n": 10,
+      "word": {
+        "win": 8,
+        "loss": 2,
+        "tie": 0,
+        "credit": 0.8,
+        "decisive": 0.8,
+        "tail": 0.0546875,
+        "adjusted": 0.109375
+      },
+      "edge": {
+        "win": 5,
+        "loss": 4,
+        "tie": 1,
+        "credit": 0.55,
+        "decisive": 0.5555555555555556
+      },
+      "direct": {
+        "win": 4,
+        "loss": 1,
+        "tie": 5,
+        "credit": 0.65,
+        "decisive": 0.8
+      },
+      "spelling": {
+        "win": 3,
+        "loss": 5,
+        "tie": 2,
+        "credit": 0.4,
+        "decisive": 0.375
+      }
+    },
+    "seen/BH/apart": {
+      "n": 2,
+      "word": {
+        "win": 1,
+        "loss": 1,
+        "tie": 0,
+        "credit": 0.5,
+        "decisive": 0.5,
+        "tail": 0.75,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 2,
+        "loss": 0,
+        "tie": 0,
+        "credit": 1.0,
+        "decisive": 1.0
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 2,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 1,
+        "loss": 0,
+        "tie": 1,
+        "credit": 0.75,
+        "decisive": 1.0
+      }
+    },
+    "seen/BH/full": {
+      "n": 12,
+      "word": {
+        "win": 9,
+        "loss": 3,
+        "tie": 0,
+        "credit": 0.75,
+        "decisive": 0.75,
+        "tail": 0.072998046875,
+        "adjusted": 0.14599609375
+      },
+      "edge": {
+        "win": 7,
+        "loss": 4,
+        "tie": 1,
+        "credit": 0.625,
+        "decisive": 0.6363636363636364
+      },
+      "direct": {
+        "win": 4,
+        "loss": 1,
+        "tie": 7,
+        "credit": 0.625,
+        "decisive": 0.8
+      },
+      "spelling": {
+        "win": 4,
+        "loss": 5,
+        "tie": 3,
+        "credit": 0.4583333333333333,
+        "decisive": 0.4444444444444444
+      }
+    },
+    "seen/BH/keep_first": {
+      "n": 12,
+      "word": {
+        "win": 9,
+        "loss": 3,
+        "tie": 0,
+        "credit": 0.75,
+        "decisive": 0.75,
+        "tail": 0.072998046875,
+        "adjusted": 0.14599609375
+      },
+      "edge": {
+        "win": 7,
+        "loss": 4,
+        "tie": 1,
+        "credit": 0.625,
+        "decisive": 0.6363636363636364
+      },
+      "direct": {
+        "win": 4,
+        "loss": 1,
+        "tie": 7,
+        "credit": 0.625,
+        "decisive": 0.8
+      },
+      "spelling": {
+        "win": 4,
+        "loss": 5,
+        "tie": 3,
+        "credit": 0.4583333333333333,
+        "decisive": 0.4444444444444444
+      }
+    },
+    "seen/BH/new": {
+      "n": 9,
+      "word": {
+        "win": 7,
+        "loss": 2,
+        "tie": 0,
+        "credit": 0.7777777777777778,
+        "decisive": 0.7777777777777778,
+        "tail": 0.08984375,
+        "adjusted": 0.1796875
+      },
+      "edge": {
+        "win": 6,
+        "loss": 3,
+        "tie": 0,
+        "credit": 0.6666666666666666,
+        "decisive": 0.6666666666666666
+      },
+      "direct": {
+        "win": 1,
+        "loss": 1,
+        "tie": 7,
+        "credit": 0.5,
+        "decisive": 0.5
+      },
+      "spelling": {
+        "win": 2,
+        "loss": 5,
+        "tie": 2,
+        "credit": 0.3333333333333333,
+        "decisive": 0.2857142857142857
+      }
+    },
+    "seen/BH/none": {
+      "n": 7,
+      "word": {
+        "win": 5,
+        "loss": 2,
+        "tie": 0,
+        "credit": 0.7142857142857143,
+        "decisive": 0.7142857142857143,
+        "tail": 0.2265625,
+        "adjusted": 0.453125
+      },
+      "edge": {
+        "win": 5,
+        "loss": 2,
+        "tie": 0,
+        "credit": 0.7142857142857143,
+        "decisive": 0.7142857142857143
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 7,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 2,
+        "loss": 3,
+        "tie": 2,
+        "credit": 0.42857142857142855,
+        "decisive": 0.4
+      }
+    },
+    "seen/BH/none_known_words": {
+      "n": 5,
+      "word": {
+        "win": 4,
+        "loss": 1,
+        "tie": 0,
+        "credit": 0.8,
+        "decisive": 0.8,
+        "tail": 0.1875,
+        "adjusted": 0.375
+      },
+      "edge": {
+        "win": 4,
+        "loss": 1,
+        "tie": 0,
+        "credit": 0.8,
+        "decisive": 0.8
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 5,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 1,
+        "loss": 3,
+        "tie": 1,
+        "credit": 0.3,
+        "decisive": 0.25
+      }
+    },
+    "seen/BH/oov": {
+      "n": 2,
+      "word": {
+        "win": 1,
+        "loss": 1,
+        "tie": 0,
+        "credit": 0.5,
+        "decisive": 0.5,
+        "tail": 0.75,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 1,
+        "loss": 1,
+        "tie": 0,
+        "credit": 0.5,
+        "decisive": 0.5
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 2,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 1,
+        "loss": 0,
+        "tie": 1,
+        "credit": 0.75,
+        "decisive": 1.0
+      }
+    },
+    "seen/both/adjacent": {
+      "n": 16,
+      "word": {
+        "win": 11,
+        "loss": 3,
+        "tie": 2,
+        "credit": 0.75,
+        "decisive": 0.7857142857142857,
+        "tail": 0.0286865234375,
+        "adjusted": 0.057373046875
+      },
+      "edge": {
+        "win": 9,
+        "loss": 5,
+        "tie": 2,
+        "credit": 0.625,
+        "decisive": 0.6428571428571429
+      },
+      "direct": {
+        "win": 5,
+        "loss": 1,
+        "tie": 10,
+        "credit": 0.625,
+        "decisive": 0.8333333333333334
+      },
+      "spelling": {
+        "win": 7,
+        "loss": 6,
+        "tie": 3,
+        "credit": 0.53125,
+        "decisive": 0.5384615384615384
+      }
+    },
+    "seen/both/apart": {
+      "n": 8,
+      "word": {
+        "win": 4,
+        "loss": 4,
+        "tie": 0,
+        "credit": 0.5,
+        "decisive": 0.5,
+        "tail": 0.63671875,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 4,
+        "loss": 4,
+        "tie": 0,
+        "credit": 0.5,
+        "decisive": 0.5
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 8,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 3,
+        "loss": 1,
+        "tie": 4,
+        "credit": 0.625,
+        "decisive": 0.75
+      }
+    },
+    "seen/both/full": {
+      "n": 24,
+      "word": {
+        "win": 15,
+        "loss": 7,
+        "tie": 2,
+        "credit": 0.6666666666666666,
+        "decisive": 0.6818181818181818,
+        "tail": 0.06690025329589844,
+        "adjusted": 0.13380050659179688
+      },
+      "edge": {
+        "win": 13,
+        "loss": 9,
+        "tie": 2,
+        "credit": 0.5833333333333334,
+        "decisive": 0.5909090909090909
+      },
+      "direct": {
+        "win": 5,
+        "loss": 1,
+        "tie": 18,
+        "credit": 0.5833333333333334,
+        "decisive": 0.8333333333333334
+      },
+      "spelling": {
+        "win": 10,
+        "loss": 7,
+        "tie": 7,
+        "credit": 0.5625,
+        "decisive": 0.5882352941176471
+      }
+    },
+    "seen/both/keep_first": {
+      "n": 24,
+      "word": {
+        "win": 15,
+        "loss": 7,
+        "tie": 2,
+        "credit": 0.6666666666666666,
+        "decisive": 0.6818181818181818,
+        "tail": 0.06690025329589844,
+        "adjusted": 0.13380050659179688
+      },
+      "edge": {
+        "win": 13,
+        "loss": 9,
+        "tie": 2,
+        "credit": 0.5833333333333334,
+        "decisive": 0.5909090909090909
+      },
+      "direct": {
+        "win": 5,
+        "loss": 1,
+        "tie": 18,
+        "credit": 0.5833333333333334,
+        "decisive": 0.8333333333333334
+      },
+      "spelling": {
+        "win": 10,
+        "loss": 7,
+        "tie": 7,
+        "credit": 0.5625,
+        "decisive": 0.5882352941176471
+      }
+    },
+    "seen/both/new": {
+      "n": 21,
+      "word": {
+        "win": 13,
+        "loss": 6,
+        "tie": 2,
+        "credit": 0.6666666666666666,
+        "decisive": 0.6842105263157895,
+        "tail": 0.08353424072265625,
+        "adjusted": 0.1670684814453125
+      },
+      "edge": {
+        "win": 12,
+        "loss": 8,
+        "tie": 1,
+        "credit": 0.5952380952380952,
+        "decisive": 0.6
+      },
+      "direct": {
+        "win": 2,
+        "loss": 1,
+        "tie": 18,
+        "credit": 0.5238095238095238,
+        "decisive": 0.6666666666666666
+      },
+      "spelling": {
+        "win": 8,
+        "loss": 7,
+        "tie": 6,
+        "credit": 0.5238095238095238,
+        "decisive": 0.5333333333333333
+      }
+    },
+    "seen/both/none": {
+      "n": 18,
+      "word": {
+        "win": 10,
+        "loss": 6,
+        "tie": 2,
+        "credit": 0.6111111111111112,
+        "decisive": 0.625,
+        "tail": 0.2272491455078125,
+        "adjusted": 0.454498291015625
+      },
+      "edge": {
+        "win": 10,
+        "loss": 7,
+        "tie": 1,
+        "credit": 0.5833333333333334,
+        "decisive": 0.5882352941176471
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 18,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 7,
+        "loss": 5,
+        "tie": 6,
+        "credit": 0.5555555555555556,
+        "decisive": 0.5833333333333334
+      }
+    },
+    "seen/both/none_known_words": {
+      "n": 9,
+      "word": {
+        "win": 7,
+        "loss": 2,
+        "tie": 0,
+        "credit": 0.7777777777777778,
+        "decisive": 0.7777777777777778,
+        "tail": 0.08984375,
+        "adjusted": 0.1796875
+      },
+      "edge": {
+        "win": 6,
+        "loss": 3,
+        "tie": 0,
+        "credit": 0.6666666666666666,
+        "decisive": 0.6666666666666666
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 9,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 3,
+        "loss": 5,
+        "tie": 1,
+        "credit": 0.3888888888888889,
+        "decisive": 0.375
+      }
+    },
+    "seen/both/oov": {
+      "n": 9,
+      "word": {
+        "win": 3,
+        "loss": 4,
+        "tie": 2,
+        "credit": 0.4444444444444444,
+        "decisive": 0.42857142857142855,
+        "tail": 0.7734375,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 4,
+        "loss": 4,
+        "tie": 1,
+        "credit": 0.5,
+        "decisive": 0.5
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 9,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 4,
+        "loss": 0,
+        "tie": 5,
+        "credit": 0.7222222222222222,
+        "decisive": 1.0
+      }
+    },
+    "three/BB/adjacent": {
+      "n": 72,
+      "word": {
+        "win": 48,
+        "loss": 22,
+        "tie": 2,
+        "credit": 0.6805555555555556,
+        "decisive": 0.6857142857142857,
+        "tail": 0.001273782449126979,
+        "adjusted": 0.002547564898253958
+      },
+      "edge": {
+        "win": 44,
+        "loss": 19,
+        "tie": 9,
+        "credit": 0.6736111111111112,
+        "decisive": 0.6984126984126984
+      },
+      "direct": {
+        "win": 29,
+        "loss": 8,
+        "tie": 35,
+        "credit": 0.6458333333333334,
+        "decisive": 0.7837837837837838
+      },
+      "spelling": {
+        "win": 33,
+        "loss": 30,
+        "tie": 9,
+        "credit": 0.5208333333333334,
+        "decisive": 0.5238095238095238
+      }
+    },
+    "three/BB/apart": {
+      "n": 28,
+      "word": {
+        "win": 11,
+        "loss": 11,
+        "tie": 6,
+        "credit": 0.5,
+        "decisive": 0.5,
+        "tail": 0.5840940475463867,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 17,
+        "loss": 9,
+        "tie": 2,
+        "credit": 0.6428571428571429,
+        "decisive": 0.6538461538461539
+      },
+      "direct": {
+        "win": 2,
+        "loss": 2,
+        "tie": 24,
+        "credit": 0.5,
+        "decisive": 0.5
+      },
+      "spelling": {
+        "win": 11,
+        "loss": 12,
+        "tie": 5,
+        "credit": 0.48214285714285715,
+        "decisive": 0.4782608695652174
+      }
+    },
+    "three/BB/full": {
+      "n": 100,
+      "word": {
+        "win": 59,
+        "loss": 33,
+        "tie": 8,
+        "credit": 0.63,
+        "decisive": 0.6413043478260869,
+        "tail": 0.004390465403487611,
+        "adjusted": 0.008780930806975222
+      },
+      "edge": {
+        "win": 61,
+        "loss": 28,
+        "tie": 11,
+        "credit": 0.665,
+        "decisive": 0.6853932584269663
+      },
+      "direct": {
+        "win": 31,
+        "loss": 10,
+        "tie": 59,
+        "credit": 0.605,
+        "decisive": 0.7560975609756098
+      },
+      "spelling": {
+        "win": 44,
+        "loss": 42,
+        "tie": 14,
+        "credit": 0.51,
+        "decisive": 0.5116279069767442
+      }
+    },
+    "three/BB/keep_first": {
+      "n": 98,
+      "word": {
+        "win": 58,
+        "loss": 32,
+        "tie": 8,
+        "credit": 0.6326530612244898,
+        "decisive": 0.6444444444444445,
+        "tail": 0.004022964066612549,
+        "adjusted": 0.008045928133225098
+      },
+      "edge": {
+        "win": 60,
+        "loss": 28,
+        "tie": 10,
+        "credit": 0.6632653061224489,
+        "decisive": 0.6818181818181818
+      },
+      "direct": {
+        "win": 30,
+        "loss": 10,
+        "tie": 58,
+        "credit": 0.6020408163265306,
+        "decisive": 0.75
+      },
+      "spelling": {
+        "win": 43,
+        "loss": 42,
+        "tie": 13,
+        "credit": 0.5051020408163265,
+        "decisive": 0.5058823529411764
+      }
+    },
+    "three/BB/new": {
+      "n": 88,
+      "word": {
+        "win": 48,
+        "loss": 32,
+        "tie": 8,
+        "credit": 0.5909090909090909,
+        "decisive": 0.6,
+        "tail": 0.046455941110273104,
+        "adjusted": 0.09291188222054621
+      },
+      "edge": {
+        "win": 51,
+        "loss": 26,
+        "tie": 11,
+        "credit": 0.6420454545454546,
+        "decisive": 0.6623376623376623
+      },
+      "direct": {
+        "win": 20,
+        "loss": 10,
+        "tie": 58,
+        "credit": 0.5568181818181818,
+        "decisive": 0.6666666666666666
+      },
+      "spelling": {
+        "win": 37,
+        "loss": 38,
+        "tie": 13,
+        "credit": 0.4943181818181818,
+        "decisive": 0.49333333333333335
+      }
+    },
+    "three/BB/none": {
+      "n": 45,
+      "word": {
+        "win": 20,
+        "loss": 17,
+        "tie": 8,
+        "credit": 0.5333333333333333,
+        "decisive": 0.5405405405405406,
+        "tail": 0.3714146793645341,
+        "adjusted": 0.7428293587290682
+      },
+      "edge": {
+        "win": 22,
+        "loss": 16,
+        "tie": 7,
+        "credit": 0.5666666666666667,
+        "decisive": 0.5789473684210527
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 45,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 21,
+        "loss": 16,
+        "tie": 8,
+        "credit": 0.5555555555555556,
+        "decisive": 0.5675675675675675
+      }
+    },
+    "three/BB/none_known_words": {
+      "n": 27,
+      "word": {
+        "win": 15,
+        "loss": 12,
+        "tie": 0,
+        "credit": 0.5555555555555556,
+        "decisive": 0.5555555555555556,
+        "tail": 0.3505540192127228,
+        "adjusted": 0.7011080384254456
+      },
+      "edge": {
+        "win": 14,
+        "loss": 8,
+        "tie": 5,
+        "credit": 0.6111111111111112,
+        "decisive": 0.6363636363636364
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 27,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 10,
+        "loss": 10,
+        "tie": 7,
+        "credit": 0.5,
+        "decisive": 0.5
+      }
+    },
+    "three/BB/oov": {
+      "n": 26,
+      "word": {
+        "win": 10,
+        "loss": 8,
+        "tie": 8,
+        "credit": 0.5384615384615384,
+        "decisive": 0.5555555555555556,
+        "tail": 0.40726470947265625,
+        "adjusted": 0.8145294189453125
+      },
+      "edge": {
+        "win": 13,
+        "loss": 9,
+        "tie": 4,
+        "credit": 0.5769230769230769,
+        "decisive": 0.5909090909090909
+      },
+      "direct": {
+        "win": 4,
+        "loss": 3,
+        "tie": 19,
+        "credit": 0.5192307692307693,
+        "decisive": 0.5714285714285714
+      },
+      "spelling": {
+        "win": 13,
+        "loss": 10,
+        "tie": 3,
+        "credit": 0.5576923076923077,
+        "decisive": 0.5652173913043478
+      }
+    },
+    "three/BB/overlap": {
+      "n": 2,
+      "word": {
+        "win": 1,
+        "loss": 1,
+        "tie": 0,
+        "credit": 0.5,
+        "decisive": 0.5,
+        "tail": 0.75,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 1,
+        "loss": 0,
+        "tie": 1,
+        "credit": 0.75,
+        "decisive": 1.0
+      },
+      "direct": {
+        "win": 1,
+        "loss": 0,
+        "tie": 1,
+        "credit": 0.75,
+        "decisive": 1.0
+      },
+      "spelling": {
+        "win": 1,
+        "loss": 0,
+        "tie": 1,
+        "credit": 0.75,
+        "decisive": 1.0
+      }
+    },
+    "three/BH/adjacent": {
+      "n": 193,
+      "word": {
+        "win": 133,
+        "loss": 58,
+        "tie": 2,
+        "credit": 0.694300518134715,
+        "decisive": 0.6963350785340314,
+        "tail": 2.932087484675547e-08,
+        "adjusted": 5.864174969351094e-08
+      },
+      "edge": {
+        "win": 112,
+        "loss": 65,
+        "tie": 16,
+        "credit": 0.6217616580310881,
+        "decisive": 0.632768361581921
+      },
+      "direct": {
+        "win": 86,
+        "loss": 21,
+        "tie": 86,
+        "credit": 0.6683937823834197,
+        "decisive": 0.8037383177570093
+      },
+      "spelling": {
+        "win": 85,
+        "loss": 79,
+        "tie": 29,
+        "credit": 0.5155440414507773,
+        "decisive": 0.5182926829268293
+      }
+    },
+    "three/BH/apart": {
+      "n": 27,
+      "word": {
+        "win": 15,
+        "loss": 11,
+        "tie": 1,
+        "credit": 0.5740740740740741,
+        "decisive": 0.5769230769230769,
+        "tail": 0.2785985469818115,
+        "adjusted": 0.557197093963623
+      },
+      "edge": {
+        "win": 11,
+        "loss": 12,
+        "tie": 4,
+        "credit": 0.48148148148148145,
+        "decisive": 0.4782608695652174
+      },
+      "direct": {
+        "win": 6,
+        "loss": 5,
+        "tie": 16,
+        "credit": 0.5185185185185185,
+        "decisive": 0.5454545454545454
+      },
+      "spelling": {
+        "win": 13,
+        "loss": 8,
+        "tie": 6,
+        "credit": 0.5925925925925926,
+        "decisive": 0.6190476190476191
+      }
+    },
+    "three/BH/full": {
+      "n": 220,
+      "word": {
+        "win": 148,
+        "loss": 69,
+        "tie": 3,
+        "credit": 0.6795454545454546,
+        "decisive": 0.6820276497695853,
+        "tail": 4.332304105352687e-08,
+        "adjusted": 8.664608210705374e-08
+      },
+      "edge": {
+        "win": 123,
+        "loss": 77,
+        "tie": 20,
+        "credit": 0.6045454545454545,
+        "decisive": 0.615
+      },
+      "direct": {
+        "win": 92,
+        "loss": 26,
+        "tie": 102,
+        "credit": 0.65,
+        "decisive": 0.7796610169491526
+      },
+      "spelling": {
+        "win": 98,
+        "loss": 87,
+        "tie": 35,
+        "credit": 0.525,
+        "decisive": 0.5297297297297298
+      }
+    },
+    "three/BH/keep_first": {
+      "n": 219,
+      "word": {
+        "win": 148,
+        "loss": 68,
+        "tie": 3,
+        "credit": 0.682648401826484,
+        "decisive": 0.6851851851851852,
+        "tail": 2.7227102842807112e-08,
+        "adjusted": 5.4454205685614224e-08
+      },
+      "edge": {
+        "win": 123,
+        "loss": 77,
+        "tie": 19,
+        "credit": 0.6050228310502284,
+        "decisive": 0.615
+      },
+      "direct": {
+        "win": 92,
+        "loss": 25,
+        "tie": 102,
+        "credit": 0.6529680365296804,
+        "decisive": 0.7863247863247863
+      },
+      "spelling": {
+        "win": 97,
+        "loss": 87,
+        "tie": 35,
+        "credit": 0.5228310502283106,
+        "decisive": 0.5271739130434783
+      }
+    },
+    "three/BH/new": {
+      "n": 168,
+      "word": {
+        "win": 108,
+        "loss": 57,
+        "tie": 3,
+        "credit": 0.6517857142857143,
+        "decisive": 0.6545454545454545,
+        "tail": 4.4039628752898904e-05,
+        "adjusted": 8.807925750579781e-05
+      },
+      "edge": {
+        "win": 89,
+        "loss": 64,
+        "tie": 15,
+        "credit": 0.5744047619047619,
+        "decisive": 0.5816993464052288
+      },
+      "direct": {
+        "win": 52,
+        "loss": 26,
+        "tie": 90,
+        "credit": 0.5773809523809523,
+        "decisive": 0.6666666666666666
+      },
+      "spelling": {
+        "win": 72,
+        "loss": 66,
+        "tie": 30,
+        "credit": 0.5178571428571429,
+        "decisive": 0.5217391304347826
+      }
+    },
+    "three/BH/none": {
+      "n": 61,
+      "word": {
+        "win": 35,
+        "loss": 23,
+        "tie": 3,
+        "credit": 0.5983606557377049,
+        "decisive": 0.603448275862069,
+        "tail": 0.07400290038010299,
+        "adjusted": 0.14800580076020597
+      },
+      "edge": {
+        "win": 28,
+        "loss": 27,
+        "tie": 6,
+        "credit": 0.5081967213114754,
+        "decisive": 0.509090909090909
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 61,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 20,
+        "loss": 23,
+        "tie": 18,
+        "credit": 0.47540983606557374,
+        "decisive": 0.46511627906976744
+      }
+    },
+    "three/BH/none_known_words": {
+      "n": 49,
+      "word": {
+        "win": 32,
+        "loss": 17,
+        "tie": 0,
+        "credit": 0.6530612244897959,
+        "decisive": 0.6530612244897959,
+        "tail": 0.022192080493574906,
+        "adjusted": 0.04438416098714981
+      },
+      "edge": {
+        "win": 25,
+        "loss": 20,
+        "tie": 4,
+        "credit": 0.5510204081632653,
+        "decisive": 0.5555555555555556
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 49,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 15,
+        "loss": 19,
+        "tie": 15,
+        "credit": 0.45918367346938777,
+        "decisive": 0.4411764705882353
+      }
+    },
+    "three/BH/oov": {
+      "n": 17,
+      "word": {
+        "win": 6,
+        "loss": 8,
+        "tie": 3,
+        "credit": 0.4411764705882353,
+        "decisive": 0.42857142857142855,
+        "tail": 0.78802490234375,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 6,
+        "loss": 9,
+        "tie": 2,
+        "credit": 0.4117647058823529,
+        "decisive": 0.4
+      },
+      "direct": {
+        "win": 1,
+        "loss": 4,
+        "tie": 12,
+        "credit": 0.4117647058823529,
+        "decisive": 0.2
+      },
+      "spelling": {
+        "win": 8,
+        "loss": 5,
+        "tie": 4,
+        "credit": 0.5882352941176471,
+        "decisive": 0.6153846153846154
+      }
+    },
+    "three/BH/overlap": {
+      "n": 1,
+      "word": {
+        "win": 0,
+        "loss": 1,
+        "tie": 0,
+        "credit": 0.0,
+        "decisive": 0.0,
+        "tail": 1.0,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 0,
+        "loss": 0,
+        "tie": 1,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "direct": {
+        "win": 0,
+        "loss": 1,
+        "tie": 0,
+        "credit": 0.0,
+        "decisive": 0.0
+      },
+      "spelling": {
+        "win": 1,
+        "loss": 0,
+        "tie": 0,
+        "credit": 1.0,
+        "decisive": 1.0
+      }
+    },
+    "three/both/adjacent": {
+      "n": 265,
+      "word": {
+        "win": 181,
+        "loss": 80,
+        "tie": 4,
+        "credit": 0.690566037735849,
+        "decisive": 0.6934865900383141,
+        "tail": 1.8307128498449774e-10,
+        "adjusted": 3.6614256996899547e-10
+      },
+      "edge": {
+        "win": 156,
+        "loss": 84,
+        "tie": 25,
+        "credit": 0.6358490566037736,
+        "decisive": 0.65
+      },
+      "direct": {
+        "win": 115,
+        "loss": 29,
+        "tie": 121,
+        "credit": 0.6622641509433962,
+        "decisive": 0.7986111111111112
+      },
+      "spelling": {
+        "win": 118,
+        "loss": 109,
+        "tie": 38,
+        "credit": 0.5169811320754717,
+        "decisive": 0.5198237885462555
+      }
+    },
+    "three/both/apart": {
+      "n": 55,
+      "word": {
+        "win": 26,
+        "loss": 22,
+        "tie": 7,
+        "credit": 0.5363636363636364,
+        "decisive": 0.5416666666666666,
+        "tail": 0.3327329060383093,
+        "adjusted": 0.6654658120766186
+      },
+      "edge": {
+        "win": 28,
+        "loss": 21,
+        "tie": 6,
+        "credit": 0.5636363636363636,
+        "decisive": 0.5714285714285714
+      },
+      "direct": {
+        "win": 8,
+        "loss": 7,
+        "tie": 40,
+        "credit": 0.509090909090909,
+        "decisive": 0.5333333333333333
+      },
+      "spelling": {
+        "win": 24,
+        "loss": 20,
+        "tie": 11,
+        "credit": 0.5363636363636364,
+        "decisive": 0.5454545454545454
+      }
+    },
+    "three/both/full": {
+      "n": 320,
+      "word": {
+        "win": 207,
+        "loss": 102,
+        "tie": 11,
+        "credit": 0.6640625,
+        "decisive": 0.6699029126213593,
+        "tail": 1.1649079500944647e-09,
+        "adjusted": 2.3298159001889294e-09
+      },
+      "edge": {
+        "win": 184,
+        "loss": 105,
+        "tie": 31,
+        "credit": 0.6234375,
+        "decisive": 0.6366782006920415
+      },
+      "direct": {
+        "win": 123,
+        "loss": 36,
+        "tie": 161,
+        "credit": 0.6359375,
+        "decisive": 0.7735849056603774
+      },
+      "spelling": {
+        "win": 142,
+        "loss": 129,
+        "tie": 49,
+        "credit": 0.5203125,
+        "decisive": 0.5239852398523985
+      }
+    },
+    "three/both/keep_first": {
+      "n": 317,
+      "word": {
+        "win": 206,
+        "loss": 100,
+        "tie": 11,
+        "credit": 0.667192429022082,
+        "decisive": 0.673202614379085,
+        "tail": 6.709330613797832e-10,
+        "adjusted": 1.3418661227595665e-09
+      },
+      "edge": {
+        "win": 183,
+        "loss": 105,
+        "tie": 29,
+        "credit": 0.6230283911671924,
+        "decisive": 0.6354166666666666
+      },
+      "direct": {
+        "win": 122,
+        "loss": 35,
+        "tie": 160,
+        "credit": 0.637223974763407,
+        "decisive": 0.7770700636942676
+      },
+      "spelling": {
+        "win": 140,
+        "loss": 129,
+        "tie": 48,
+        "credit": 0.5173501577287066,
+        "decisive": 0.5204460966542751
+      }
+    },
+    "three/both/new": {
+      "n": 256,
+      "word": {
+        "win": 156,
+        "loss": 89,
+        "tie": 11,
+        "credit": 0.630859375,
+        "decisive": 0.636734693877551,
+        "tail": 1.1111163294817856e-05,
+        "adjusted": 2.222232658963571e-05
+      },
+      "edge": {
+        "win": 140,
+        "loss": 90,
+        "tie": 26,
+        "credit": 0.59765625,
+        "decisive": 0.6086956521739131
+      },
+      "direct": {
+        "win": 72,
+        "loss": 36,
+        "tie": 148,
+        "credit": 0.5703125,
+        "decisive": 0.6666666666666666
+      },
+      "spelling": {
+        "win": 109,
+        "loss": 104,
+        "tie": 43,
+        "credit": 0.509765625,
+        "decisive": 0.5117370892018779
+      }
+    },
+    "three/both/none": {
+      "n": 106,
+      "word": {
+        "win": 55,
+        "loss": 40,
+        "tie": 11,
+        "credit": 0.5707547169811321,
+        "decisive": 0.5789473684210527,
+        "tail": 0.0752590319451148,
+        "adjusted": 0.1505180638902296
+      },
+      "edge": {
+        "win": 50,
+        "loss": 43,
+        "tie": 13,
+        "credit": 0.5330188679245284,
+        "decisive": 0.5376344086021505
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 106,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 41,
+        "loss": 39,
+        "tie": 26,
+        "credit": 0.5094339622641509,
+        "decisive": 0.5125
+      }
+    },
+    "three/both/none_known_words": {
+      "n": 76,
+      "word": {
+        "win": 47,
+        "loss": 29,
+        "tie": 0,
+        "credit": 0.618421052631579,
+        "decisive": 0.618421052631579,
+        "tail": 0.025226205123608816,
+        "adjusted": 0.05045241024721763
+      },
+      "edge": {
+        "win": 39,
+        "loss": 28,
+        "tie": 9,
+        "credit": 0.5723684210526315,
+        "decisive": 0.582089552238806
+      },
+      "direct": {
+        "win": 0,
+        "loss": 0,
+        "tie": 76,
+        "credit": 0.5,
+        "decisive": null
+      },
+      "spelling": {
+        "win": 25,
+        "loss": 29,
+        "tie": 22,
+        "credit": 0.47368421052631576,
+        "decisive": 0.46296296296296297
+      }
+    },
+    "three/both/oov": {
+      "n": 43,
+      "word": {
+        "win": 16,
+        "loss": 16,
+        "tie": 11,
+        "credit": 0.5,
+        "decisive": 0.5,
+        "tail": 0.5699749670457095,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 19,
+        "loss": 18,
+        "tie": 6,
+        "credit": 0.5116279069767442,
+        "decisive": 0.5135135135135135
+      },
+      "direct": {
+        "win": 5,
+        "loss": 7,
+        "tie": 31,
+        "credit": 0.47674418604651164,
+        "decisive": 0.4166666666666667
+      },
+      "spelling": {
+        "win": 21,
+        "loss": 15,
+        "tie": 7,
+        "credit": 0.5697674418604651,
+        "decisive": 0.5833333333333334
+      }
+    },
+    "three/both/overlap": {
+      "n": 3,
+      "word": {
+        "win": 1,
+        "loss": 2,
+        "tie": 0,
+        "credit": 0.3333333333333333,
+        "decisive": 0.3333333333333333,
+        "tail": 0.875,
+        "adjusted": 1
+      },
+      "edge": {
+        "win": 1,
+        "loss": 0,
+        "tie": 2,
+        "credit": 0.6666666666666666,
+        "decisive": 1.0
+      },
+      "direct": {
+        "win": 1,
+        "loss": 1,
+        "tie": 1,
+        "credit": 0.5,
+        "decisive": 0.5
+      },
+      "spelling": {
+        "win": 2,
+        "loss": 0,
+        "tie": 1,
+        "credit": 0.8333333333333334,
+        "decisive": 1.0
+      }
+    }
+  }
+}
