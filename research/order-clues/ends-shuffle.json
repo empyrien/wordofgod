@@ -1,0 +1,900 @@
+{
+  "seed": 4471563,
+  "reps": 999,
+  "order": [
+    "123",
+    "132",
+    "213",
+    "231",
+    "312",
+    "321"
+  ],
+  "info": {
+    "coverage": {
+      "BB_all_positions": 6899,
+      "BB_possible": 268,
+      "BH_all_positions": 64451,
+      "BH_possible": 828,
+      "AB_all_positions": 32064,
+      "AB_possible": 858,
+      "IT_all_positions": 3413,
+      "IT_possible": 254
+    },
+    "slots": 35155,
+    "books": 1198,
+    "strata": 2659,
+    "forms": 540,
+    "target_roots": [
+      40,
+      90,
+      1
+    ]
+  },
+  "sha256": "db8233b04a85533582bb74d7e094d5fa7df88cde7abe0c24e60849b24ca42948",
+  "results": {
+    "plain/BB-BB": {
+      "row": [
+        2,
+        1,
+        20,
+        20,
+        0,
+        0,
+        60,
+        20
+      ],
+      "any_double": {
+        "observed": 2,
+        "minimum": 0,
+        "maximum": 2,
+        "mean": 0.137137,
+        "ge": 11,
+        "tail": 0.012
+      },
+      "reversed": {
+        "observed": 1,
+        "minimum": 0,
+        "maximum": 2,
+        "mean": 0.027027,
+        "ge": 26,
+        "tail": 0.027
+      },
+      "reverse_vote_60": {
+        "observed": 20,
+        "minimum": 0,
+        "maximum": 120,
+        "mean": 1.501502,
+        "ge": 26,
+        "tail": 0.027
+      }
+    },
+    "plain/BB-BH": {
+      "row": [
+        3,
+        1,
+        20,
+        80,
+        0,
+        60,
+        0,
+        20
+      ],
+      "any_double": {
+        "observed": 3,
+        "minimum": 0,
+        "maximum": 3,
+        "mean": 0.242242,
+        "ge": 2,
+        "tail": 0.003
+      },
+      "reversed": {
+        "observed": 1,
+        "minimum": 0,
+        "maximum": 2,
+        "mean": 0.033033,
+        "ge": 32,
+        "tail": 0.033
+      },
+      "reverse_vote_60": {
+        "observed": 20,
+        "minimum": 0,
+        "maximum": 120,
+        "mean": 1.861862,
+        "ge": 32,
+        "tail": 0.033
+      }
+    },
+    "plain/BB-AB": {
+      "row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "any_double": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 2,
+        "mean": 0.165165,
+        "ge": 999,
+        "tail": 1.0
+      },
+      "reversed": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 1,
+        "mean": 0.031031,
+        "ge": 999,
+        "tail": 1.0
+      },
+      "reverse_vote_60": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 60,
+        "mean": 1.711712,
+        "ge": 999,
+        "tail": 1.0
+      }
+    },
+    "plain/BB-IT": {
+      "row": [
+        2,
+        0,
+        30,
+        30,
+        60,
+        0,
+        0,
+        0
+      ],
+      "any_double": {
+        "observed": 2,
+        "minimum": 0,
+        "maximum": 1,
+        "mean": 0.052052,
+        "ge": 0,
+        "tail": 0.001
+      },
+      "reversed": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 1,
+        "mean": 0.004004,
+        "ge": 999,
+        "tail": 1.0
+      },
+      "reverse_vote_60": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 60,
+        "mean": 0.24024,
+        "ge": 999,
+        "tail": 1.0
+      }
+    },
+    "plain/BH-BH": {
+      "row": [
+        9,
+        1,
+        120,
+        60,
+        120,
+        120,
+        60,
+        60
+      ],
+      "any_double": {
+        "observed": 9,
+        "minimum": 0,
+        "maximum": 7,
+        "mean": 1.935936,
+        "ge": 0,
+        "tail": 0.001
+      },
+      "reversed": {
+        "observed": 1,
+        "minimum": 0,
+        "maximum": 4,
+        "mean": 0.335335,
+        "ge": 290,
+        "tail": 0.291
+      },
+      "reverse_vote_60": {
+        "observed": 60,
+        "minimum": 0,
+        "maximum": 240,
+        "mean": 19.489489,
+        "ge": 274,
+        "tail": 0.275
+      }
+    },
+    "plain/BH-AB": {
+      "row": [
+        1,
+        0,
+        60,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "any_double": {
+        "observed": 1,
+        "minimum": 0,
+        "maximum": 5,
+        "mean": 0.860861,
+        "ge": 573,
+        "tail": 0.574
+      },
+      "reversed": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 2,
+        "mean": 0.152152,
+        "ge": 999,
+        "tail": 1.0
+      },
+      "reverse_vote_60": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 120,
+        "mean": 8.738739,
+        "ge": 999,
+        "tail": 1.0
+      }
+    },
+    "plain/BH-IT": {
+      "row": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        60,
+        0,
+        0
+      ],
+      "any_double": {
+        "observed": 1,
+        "minimum": 0,
+        "maximum": 1,
+        "mean": 0.065065,
+        "ge": 65,
+        "tail": 0.066
+      },
+      "reversed": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 1,
+        "mean": 0.016016,
+        "ge": 999,
+        "tail": 1.0
+      },
+      "reverse_vote_60": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 60,
+        "mean": 0.930931,
+        "ge": 999,
+        "tail": 1.0
+      }
+    },
+    "plain/AB-AB": {
+      "row": [
+        4,
+        2,
+        60,
+        45,
+        30,
+        15,
+        15,
+        75
+      ],
+      "any_double": {
+        "observed": 4,
+        "minimum": 1,
+        "maximum": 8,
+        "mean": 2.890891,
+        "ge": 301,
+        "tail": 0.302
+      },
+      "reversed": {
+        "observed": 2,
+        "minimum": 0,
+        "maximum": 5,
+        "mean": 0.798799,
+        "ge": 163,
+        "tail": 0.164
+      },
+      "reverse_vote_60": {
+        "observed": 75,
+        "minimum": 0,
+        "maximum": 240,
+        "mean": 30.038038,
+        "ge": 135,
+        "tail": 0.136
+      }
+    },
+    "plain/AB-IT": {
+      "row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "any_double": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 2,
+        "mean": 0.037037,
+        "ge": 999,
+        "tail": 1.0
+      },
+      "reversed": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 1,
+        "mean": 0.009009,
+        "ge": 999,
+        "tail": 1.0
+      },
+      "reverse_vote_60": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 60,
+        "mean": 0.540541,
+        "ge": 999,
+        "tail": 1.0
+      }
+    },
+    "plain/IT-IT": {
+      "row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "any_double": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 1,
+        "mean": 0.018018,
+        "ge": 999,
+        "tail": 1.0
+      },
+      "reversed": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 1,
+        "mean": 0.002002,
+        "ge": 999,
+        "tail": 1.0
+      },
+      "reverse_vote_60": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 60,
+        "mean": 0.12012,
+        "ge": 999,
+        "tail": 1.0
+      }
+    },
+    "plain/both": {
+      "row": [
+        12,
+        2,
+        80,
+        140,
+        120,
+        180,
+        120,
+        80
+      ],
+      "any_double": {
+        "observed": 12,
+        "minimum": 0,
+        "maximum": 8,
+        "mean": 2.305305,
+        "ge": 0,
+        "tail": 0.001
+      },
+      "reversed": {
+        "observed": 2,
+        "minimum": 0,
+        "maximum": 4,
+        "mean": 0.395395,
+        "ge": 59,
+        "tail": 0.06
+      },
+      "reverse_vote_60": {
+        "observed": 80,
+        "minimum": 0,
+        "maximum": 240,
+        "mean": 22.692693,
+        "ge": 59,
+        "tail": 0.06
+      }
+    },
+    "plain/all": {
+      "row": [
+        17,
+        4,
+        160,
+        205,
+        210,
+        195,
+        95,
+        155
+      ],
+      "any_double": {
+        "observed": 17,
+        "minimum": 1,
+        "maximum": 19,
+        "mean": 6.343343,
+        "ge": 1,
+        "tail": 0.002
+      },
+      "reversed": {
+        "observed": 4,
+        "minimum": 0,
+        "maximum": 5,
+        "mean": 1.408408,
+        "ge": 43,
+        "tail": 0.044
+      },
+      "reverse_vote_60": {
+        "observed": 155,
+        "minimum": 0,
+        "maximum": 270,
+        "mean": 64.502503,
+        "ge": 57,
+        "tail": 0.058
+      }
+    },
+    "waw/BB-BB": {
+      "row": [
+        2,
+        1,
+        20,
+        20,
+        0,
+        0,
+        60,
+        20
+      ],
+      "any_double": {
+        "observed": 2,
+        "minimum": 0,
+        "maximum": 2,
+        "mean": 0.165165,
+        "ge": 15,
+        "tail": 0.016
+      },
+      "reversed": {
+        "observed": 1,
+        "minimum": 0,
+        "maximum": 2,
+        "mean": 0.031031,
+        "ge": 30,
+        "tail": 0.031
+      },
+      "reverse_vote_60": {
+        "observed": 20,
+        "minimum": 0,
+        "maximum": 120,
+        "mean": 1.741742,
+        "ge": 30,
+        "tail": 0.031
+      }
+    },
+    "waw/BB-BH": {
+      "row": [
+        5,
+        1,
+        10,
+        70,
+        70,
+        70,
+        70,
+        10
+      ],
+      "any_double": {
+        "observed": 5,
+        "minimum": 0,
+        "maximum": 5,
+        "mean": 0.884885,
+        "ge": 1,
+        "tail": 0.002
+      },
+      "reversed": {
+        "observed": 1,
+        "minimum": 0,
+        "maximum": 2,
+        "mean": 0.165165,
+        "ge": 156,
+        "tail": 0.157
+      },
+      "reverse_vote_60": {
+        "observed": 10,
+        "minimum": 0,
+        "maximum": 120,
+        "mean": 8.34034,
+        "ge": 156,
+        "tail": 0.157
+      }
+    },
+    "waw/BB-AB": {
+      "row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "any_double": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 4,
+        "mean": 0.483483,
+        "ge": 999,
+        "tail": 1.0
+      },
+      "reversed": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 2,
+        "mean": 0.097097,
+        "ge": 999,
+        "tail": 1.0
+      },
+      "reverse_vote_60": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 120,
+        "mean": 5.35035,
+        "ge": 999,
+        "tail": 1.0
+      }
+    },
+    "waw/BB-IT": {
+      "row": [
+        2,
+        0,
+        30,
+        30,
+        60,
+        0,
+        0,
+        0
+      ],
+      "any_double": {
+        "observed": 2,
+        "minimum": 0,
+        "maximum": 1,
+        "mean": 0.061061,
+        "ge": 0,
+        "tail": 0.001
+      },
+      "reversed": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 1,
+        "mean": 0.006006,
+        "ge": 999,
+        "tail": 1.0
+      },
+      "reverse_vote_60": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 60,
+        "mean": 0.36036,
+        "ge": 999,
+        "tail": 1.0
+      }
+    },
+    "waw/BH-BH": {
+      "row": [
+        13,
+        2,
+        230,
+        80,
+        150,
+        180,
+        60,
+        80
+      ],
+      "any_double": {
+        "observed": 13,
+        "minimum": 0,
+        "maximum": 11,
+        "mean": 3.916917,
+        "ge": 0,
+        "tail": 0.001
+      },
+      "reversed": {
+        "observed": 2,
+        "minimum": 0,
+        "maximum": 5,
+        "mean": 0.676677,
+        "ge": 142,
+        "tail": 0.143
+      },
+      "reverse_vote_60": {
+        "observed": 80,
+        "minimum": 0,
+        "maximum": 300,
+        "mean": 37.892893,
+        "ge": 140,
+        "tail": 0.141
+      }
+    },
+    "waw/BH-AB": {
+      "row": [
+        2,
+        0,
+        60,
+        0,
+        0,
+        60,
+        0,
+        0
+      ],
+      "any_double": {
+        "observed": 2,
+        "minimum": 0,
+        "maximum": 7,
+        "mean": 1.710711,
+        "ge": 509,
+        "tail": 0.51
+      },
+      "reversed": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 3,
+        "mean": 0.295295,
+        "ge": 999,
+        "tail": 1.0
+      },
+      "reverse_vote_60": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 180,
+        "mean": 17.012012,
+        "ge": 999,
+        "tail": 1.0
+      }
+    },
+    "waw/BH-IT": {
+      "row": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        60,
+        0,
+        0
+      ],
+      "any_double": {
+        "observed": 1,
+        "minimum": 0,
+        "maximum": 2,
+        "mean": 0.09009,
+        "ge": 89,
+        "tail": 0.09
+      },
+      "reversed": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 1,
+        "mean": 0.017017,
+        "ge": 999,
+        "tail": 1.0
+      },
+      "reverse_vote_60": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 60,
+        "mean": 0.990991,
+        "ge": 999,
+        "tail": 1.0
+      }
+    },
+    "waw/AB-AB": {
+      "row": [
+        6,
+        3,
+        60,
+        105,
+        30,
+        15,
+        15,
+        135
+      ],
+      "any_double": {
+        "observed": 6,
+        "minimum": 1,
+        "maximum": 12,
+        "mean": 4.844845,
+        "ge": 329,
+        "tail": 0.33
+      },
+      "reversed": {
+        "observed": 3,
+        "minimum": 0,
+        "maximum": 5,
+        "mean": 1.101101,
+        "ge": 86,
+        "tail": 0.087
+      },
+      "reverse_vote_60": {
+        "observed": 135,
+        "minimum": 0,
+        "maximum": 240,
+        "mean": 45.653654,
+        "ge": 65,
+        "tail": 0.066
+      }
+    },
+    "waw/AB-IT": {
+      "row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "any_double": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 2,
+        "mean": 0.067067,
+        "ge": 999,
+        "tail": 1.0
+      },
+      "reversed": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 1,
+        "mean": 0.016016,
+        "ge": 999,
+        "tail": 1.0
+      },
+      "reverse_vote_60": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 60,
+        "mean": 0.930931,
+        "ge": 999,
+        "tail": 1.0
+      }
+    },
+    "waw/IT-IT": {
+      "row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "any_double": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 1,
+        "mean": 0.02002,
+        "ge": 999,
+        "tail": 1.0
+      },
+      "reversed": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 1,
+        "mean": 0.003003,
+        "ge": 999,
+        "tail": 1.0
+      },
+      "reverse_vote_60": {
+        "observed": 0,
+        "minimum": 0,
+        "maximum": 60,
+        "mean": 0.18018,
+        "ge": 999,
+        "tail": 1.0
+      }
+    },
+    "waw/both": {
+      "row": [
+        17,
+        3,
+        210,
+        150,
+        160,
+        250,
+        160,
+        90
+      ],
+      "any_double": {
+        "observed": 17,
+        "minimum": 0,
+        "maximum": 12,
+        "mean": 4.90991,
+        "ge": 0,
+        "tail": 0.001
+      },
+      "reversed": {
+        "observed": 3,
+        "minimum": 0,
+        "maximum": 5,
+        "mean": 0.871872,
+        "ge": 55,
+        "tail": 0.056
+      },
+      "reverse_vote_60": {
+        "observed": 90,
+        "minimum": 0,
+        "maximum": 300,
+        "mean": 47.452452,
+        "ge": 209,
+        "tail": 0.21
+      }
+    },
+    "waw/all": {
+      "row": [
+        24,
+        6,
+        280,
+        265,
+        235,
+        280,
+        160,
+        220
+      ],
+      "any_double": {
+        "observed": 24,
+        "minimum": 4,
+        "maximum": 23,
+        "mean": 11.852853,
+        "ge": 0,
+        "tail": 0.001
+      },
+      "reversed": {
+        "observed": 6,
+        "minimum": 0,
+        "maximum": 9,
+        "mean": 2.395395,
+        "ge": 18,
+        "tail": 0.019
+      },
+      "reverse_vote_60": {
+        "observed": 220,
+        "minimum": 0,
+        "maximum": 480,
+        "mean": 114.404404,
+        "ge": 96,
+        "tail": 0.097
+      }
+    }
+  }
+}
