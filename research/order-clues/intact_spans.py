@@ -3,6 +3,8 @@ All saved positions 1-based, ends inclusive. Internal spans are half-open.
 """
 
 from bisect import bisect_left, bisect_right
+from read_streams import family
+from verbs import rows
 from collections import Counter, defaultdict
 from hashlib import sha256
 from itertools import combinations, groupby
@@ -30,14 +32,11 @@ def load(name):
     return json.loads(gzip.decompress(Path(__file__).with_name(name).read_bytes()))
 
 
-from read_streams import family
-from verbs import rows
-
 STRANDS = ("BB", "BH", "AB", "IT")
 REQUIRE = {2: 2, 1: 4}
 
 
-def cuts(words, paragraph_starts, w):
+def cuts(words, paragraph_starts, w, by_frame=False):
     # Pack identical, disjoint flanking strings in either direction.
     k = 2 * w
     hits = defaultdict(list)
@@ -65,7 +64,8 @@ def cuts(words, paragraph_starts, w):
     # Positions falling on the left and right of a full gapped example can
     # be packed independently. No intact position can touch the gapped example.
     if not packed:
-        return [], 0
+        return ({} if by_frame else []), 0
+    groups = defaultdict(list)
     out = []
     count = 0
     for lo, hi in zip(paragraph_starts, paragraph_starts[1:]):
@@ -79,9 +79,11 @@ def cuts(words, paragraph_starts, w):
                 n = bisect_right(front, a - w - k) + len(back) - bisect_left(back, b + w)
                 if n >= need:
                     count += 1
+                    if by_frame:
+                        out = groups[tag]
                     if not out or a > out[-1][1]:
                         out.append((a, b))
-    return out, count
+    return (dict(groups) if by_frame else out), count
 
 
 def direct(words, ps, w):
