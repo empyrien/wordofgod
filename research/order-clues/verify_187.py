@@ -50,9 +50,15 @@ WEIGHTS = dict(
 WEIGHTS.update({"ء": 1, "ة": 5, "ئ": 10, "ؤ": 6, "ى": 10})
 
 
-def letters(t):
+def letters(t, double=False):
     t = unicodedata.normalize("NFKC", t).translate(str.maketrans("أإٱآکی", "ااااكي"))
-    return "".join(ch for ch in t if ch in WEIGHTS or ch.isspace()).split()
+    keep = []
+    for ch in t:
+        if ch in WEIGHTS or ch.isspace():
+            keep.append(ch)
+        elif double and ch == "\u0651" and keep and keep[-1] in WEIGHTS:
+            keep.append(keep[-1])
+    return "".join(keep).split()
 
 
 def total(t, alif):
@@ -63,14 +69,14 @@ def ind(x, alif):
     return total(x[:2], alif), total(x, alif)
 
 
-def read_text(path, version):
+def read_text(path, version, double=False):
     lines = [s for s in Path(path).read_text(encoding="utf8").splitlines() if s[:1].isdigit()]
     assert (
         sha256("\n".join(lines).encode()).hexdigest() == EXPECTED[version] and len(lines) == 6236
     )
     for line in lines:
         c, n, text = line.split("|")
-        yield (int(c), int(n)), letters(text)
+        yield (int(c), int(n)), letters(text, double)
 
 
 def collect(data, trim, alif, remove):
@@ -118,6 +124,31 @@ def audit(data, trim=False, alif=False, remove=False):
     )
 
 
+def unguided(data, trim=False, alif=False):
+    """Receive no opening words, verses or target values. Explicit nested loops."""
+    bank = collect(data, trim, alif, False)
+    lines = {t: ind(t, alif) for t in bank if len(t) == 4}
+    count = shared = numeric = 0
+    both = []
+    echo = []
+    for a, (p, m) in lines.items():
+        for b, (_, n) in lines.items():
+            if a == b:
+                continue
+            count += 1
+            match = n - m == 2 * p
+            numeric += match
+            if a[2] == b[2]:
+                shared += 1
+                if match:
+                    both.append((bank[a], bank[b]))
+                if a[2] == "و" + b[0]:
+                    echo.append((bank[a], bank[b]))
+    return dict(
+        n=len(lines), ordered=count, shared=shared, arithmetic=numeric, both=both, verbal=echo
+    )
+
+
 def run(simple, uthmani):
     for phrase in [
         "بمیزان وحساب على قدر معلوم رزقی معین",
@@ -129,6 +160,21 @@ def run(simple, uthmani):
         assert ind(words, True) == (187, 1265)
     for version, path in enumerate((simple, uthmani)):
         data = list(read_text(path, version))
+        for opt in ({}, {"trim": True}, {"alif": True}):
+            r = unguided(data, **opt)
+            print("No input words", version, opt, r)
+            if not opt.get("alif"):
+                assert r["both"] == r["verbal"] == [([(3, 173)], [(8, 40)])]
+                if version == 0 and not opt:
+                    assert [r[k] for k in ["n", "ordered", "shared", "arithmetic"]] == [
+                        556,
+                        308580,
+                        2134,
+                        88,
+                    ]
+        if version == 1:
+            doubled = list(read_text(path, version, double=True))
+            print("Double shadda for width and value", unguided(doubled))
         for option in ({}, {"trim": True}, {"alif": True}, {"remove": True}):
             out = audit(data, **option)
             print(["Simple", "Uthmani"][version], option, out)
