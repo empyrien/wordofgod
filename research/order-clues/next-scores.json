@@ -1,0 +1,302 @@
+{
+  "lock": "e942777a11b138fb5eff5f78a1ef3e6f0d488f8d7015ebf79cf27c3e08bfff31",
+  "n_consecutive": 36,
+  "corpora": {
+    "BB": {
+      "halves": 182,
+      "unique_pairs": 6,
+      "non_consecutive": 5,
+      "by_label": {
+        "all": {
+          "distinct": 32996,
+          "first": 5917,
+          "second": 5744,
+          "both_anywhere": 968,
+          "both_in_a_record": 158,
+          "forward": 0,
+          "survives": 0,
+          "across": 0,
+          "reverse": 0
+        },
+        "following": {
+          "distinct": 51,
+          "first": 11,
+          "second": 10,
+          "both_anywhere": 1,
+          "both_in_a_record": 0,
+          "forward": 0,
+          "survives": 0,
+          "across": 0,
+          "reverse": 0
+        },
+        "broad": {
+          "distinct": 182,
+          "first": 25,
+          "second": 27,
+          "both_anywhere": 3,
+          "both_in_a_record": 0,
+          "forward": 0,
+          "survives": 0,
+          "across": 0,
+          "reverse": 0
+        },
+        "hisab": {
+          "distinct": 12,
+          "first": 2,
+          "second": 2,
+          "both_anywhere": 1,
+          "both_in_a_record": 0,
+          "forward": 0,
+          "survives": 0,
+          "across": 0,
+          "reverse": 0
+        },
+        "mizan": {
+          "distinct": 1,
+          "first": 0,
+          "second": 0,
+          "both_anywhere": 0,
+          "both_in_a_record": 0,
+          "forward": 0,
+          "survives": 0,
+          "across": 0,
+          "reverse": 0
+        },
+        "grammar": {
+          "distinct": 2,
+          "first": 0,
+          "second": 0,
+          "both_anywhere": 0,
+          "both_in_a_record": 0,
+          "forward": 0,
+          "survives": 0,
+          "across": 0,
+          "reverse": 0
+        }
+      },
+      "matched": []
+    },
+    "BH": {
+      "halves": 90,
+      "unique_pairs": 1,
+      "non_consecutive": 1,
+      "by_label": {
+        "all": {
+          "distinct": 32996,
+          "first": 2958,
+          "second": 2231,
+          "both_anywhere": 219,
+          "both_in_a_record": 22,
+          "forward": 0,
+          "survives": 0,
+          "across": 0,
+          "reverse": 0
+        },
+        "following": {
+          "distinct": 51,
+          "first": 4,
+          "second": 4,
+          "both_anywhere": 0,
+          "both_in_a_record": 0,
+          "forward": 0,
+          "survives": 0,
+          "across": 0,
+          "reverse": 0
+        },
+        "broad": {
+          "distinct": 182,
+          "first": 17,
+          "second": 15,
+          "both_anywhere": 5,
+          "both_in_a_record": 0,
+          "forward": 0,
+          "survives": 0,
+          "across": 0,
+          "reverse": 0
+        },
+        "hisab": {
+          "distinct": 12,
+          "first": 0,
+          "second": 0,
+          "both_anywhere": 0,
+          "both_in_a_record": 0,
+          "forward": 0,
+          "survives": 0,
+          "across": 0,
+          "reverse": 0
+        },
+        "mizan": {
+          "distinct": 1,
+          "first": 0,
+          "second": 0,
+          "both_anywhere": 0,
+          "both_in_a_record": 0,
+          "forward": 0,
+          "survives": 0,
+          "across": 0,
+          "reverse": 0
+        },
+        "grammar": {
+          "distinct": 2,
+          "first": 1,
+          "second": 0,
+          "both_anywhere": 0,
+          "both_in_a_record": 0,
+          "forward": 0,
+          "survives": 0,
+          "across": 0,
+          "reverse": 0
+        }
+      },
+      "matched": []
+    },
+    "AB": {
+      "halves": 70,
+      "unique_pairs": 1,
+      "non_consecutive": 1,
+      "by_label": {
+        "all": {
+          "distinct": 32996,
+          "first": 2051,
+          "second": 1903,
+          "both_anywhere": 130,
+          "both_in_a_record": 4,
+          "forward": 0,
+          "survives": 0,
+          "across": 0,
+          "reverse": 0
+        },
+        "following": {
+          "distinct": 51,
+          "first": 4,
+          "second": 4,
+          "both_anywhere": 0,
+          "both_in_a_record": 0,
+          "forward": 0,
+          "survives": 0,
+          "across": 0,
+          "reverse": 0
+        },
+        "broad": {
+          "distinct": 182,
+          "first": 19,
+          "second": 9,
+          "both_anywhere": 0,
+          "both_in_a_record": 0,
+          "forward": 0,
+          "survives": 0,
+          "across": 0,
+          "reverse": 0
+        },
+        "hisab": {
+          "distinct": 12,
+          "first": 0,
+          "second": 0,
+          "both_anywhere": 0,
+          "both_in_a_record": 0,
+          "forward": 0,
+          "survives": 0,
+          "across": 0,
+          "reverse": 0
+        },
+        "mizan": {
+          "distinct": 1,
+          "first": 0,
+          "second": 0,
+          "both_anywhere": 0,
+          "both_in_a_record": 0,
+          "forward": 0,
+          "survives": 0,
+          "across": 0,
+          "reverse": 0
+        },
+        "grammar": {
+          "distinct": 2,
+          "first": 1,
+          "second": 0,
+          "both_anywhere": 0,
+          "both_in_a_record": 0,
+          "forward": 0,
+          "survives": 0,
+          "across": 0,
+          "reverse": 0
+        }
+      },
+      "matched": []
+    },
+    "JA": {
+      "halves": 40,
+      "unique_pairs": 0,
+      "non_consecutive": 0,
+      "by_label": {
+        "all": {
+          "distinct": 32996,
+          "first": 1186,
+          "second": 1214,
+          "both_anywhere": 57,
+          "both_in_a_record": 57,
+          "forward": 0,
+          "survives": 0,
+          "across": 0,
+          "reverse": 0
+        },
+        "following": {
+          "distinct": 51,
+          "first": 3,
+          "second": 1,
+          "both_anywhere": 0,
+          "both_in_a_record": 0,
+          "forward": 0,
+          "survives": 0,
+          "across": 0,
+          "reverse": 0
+        },
+        "broad": {
+          "distinct": 182,
+          "first": 6,
+          "second": 8,
+          "both_anywhere": 0,
+          "both_in_a_record": 0,
+          "forward": 0,
+          "survives": 0,
+          "across": 0,
+          "reverse": 0
+        },
+        "hisab": {
+          "distinct": 12,
+          "first": 0,
+          "second": 0,
+          "both_anywhere": 0,
+          "both_in_a_record": 0,
+          "forward": 0,
+          "survives": 0,
+          "across": 0,
+          "reverse": 0
+        },
+        "mizan": {
+          "distinct": 1,
+          "first": 0,
+          "second": 0,
+          "both_anywhere": 0,
+          "both_in_a_record": 0,
+          "forward": 0,
+          "survives": 0,
+          "across": 0,
+          "reverse": 0
+        },
+        "grammar": {
+          "distinct": 2,
+          "first": 0,
+          "second": 0,
+          "both_anywhere": 0,
+          "both_in_a_record": 0,
+          "forward": 0,
+          "survives": 0,
+          "across": 0,
+          "reverse": 0
+        }
+      },
+      "matched": []
+    }
+  }
+}
