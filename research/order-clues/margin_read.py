@@ -73,7 +73,7 @@ def historical(cache):
     return sets
 
 
-def candidates(cache):
+def candidates(cache, include_others=False):
     counts = Counter()
     best = {}
     for k, n, t in read(cache):
@@ -107,9 +107,10 @@ def candidates(cache):
     selected = sum([groups[side][:12] for side in ("BB", "BH")], [])
     rest = sorted(x for v in groups.values() for x in v[12:])
     selected += rest[: max(0, 24 - len(selected))]
-    return sorted(selected), dict(
-        eligible=counts, families={k: len(v) for k, v in groups.items()}
-    )
+    totals = dict(eligible=counts, families={k: len(v) for k, v in groups.items()})
+    if include_others:
+        return sorted(selected), totals, rest[max(0, 24 - len(selected)) :]
+    return sorted(selected), totals
 
 
 def more(cache, exclude):

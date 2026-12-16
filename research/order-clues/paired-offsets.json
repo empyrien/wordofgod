@@ -1,0 +1,264 @@
+{
+  "known": [
+    "BB00003",
+    "BH02622"
+  ],
+  "counts": {
+    "bare/after/BB": {
+      "triples": 185,
+      "steps": 944,
+      "offset": 1,
+      "forecasts": 1,
+      "exact_families": 0,
+      "exact_held": 0,
+      "offset_families": 1,
+      "offset_held": 0,
+      "letter_families": 0,
+      "letter_held": 0,
+      "forecasts_families": 1,
+      "forecasts_held": 0
+    },
+    "bare/before/BB": {
+      "triples": 185,
+      "steps": 944
+    },
+    "you/after/BB": {
+      "triples": 283,
+      "steps": 1505
+    },
+    "you/before/BB": {
+      "triples": 283,
+      "steps": 1505
+    },
+    "bare/after/BH": {
+      "triples": 713,
+      "steps": 5360
+    },
+    "bare/before/BH": {
+      "triples": 713,
+      "steps": 5323
+    },
+    "you/after/BH": {
+      "triples": 836,
+      "steps": 6094,
+      "exact": 1,
+      "exact_families": 1,
+      "exact_held": 0,
+      "offset_families": 0,
+      "offset_held": 0,
+      "letter_families": 0,
+      "letter_held": 0,
+      "forecasts_families": 0,
+      "forecasts_held": 0
+    },
+    "you/before/BH": {
+      "triples": 836,
+      "steps": 6040
+    },
+    "bare/after/AB": {
+      "triples": 758,
+      "steps": 2682
+    },
+    "bare/before/AB": {
+      "triples": 758,
+      "steps": 2753
+    },
+    "you/after/AB": {
+      "triples": 860,
+      "steps": 3099
+    },
+    "you/before/AB": {
+      "triples": 860,
+      "steps": 3147
+    },
+    "bare/after/IT": {
+      "triples": 216,
+      "steps": 1123
+    },
+    "bare/before/IT": {
+      "triples": 216,
+      "steps": 1123
+    },
+    "you/after/IT": {
+      "triples": 249,
+      "steps": 1197
+    },
+    "you/before/IT": {
+      "triples": 249,
+      "steps": 1197
+    }
+  },
+  "hits": {
+    "you/after/BH": [
+      {
+        "pin": "BH02622",
+        "family": "BH02622",
+        "mode": "you",
+        "core": [
+          "حبب",
+          "قصد",
+          "عبد"
+        ],
+        "gap": 3,
+        "flags": "add",
+        "at": [
+          152,
+          155,
+          158
+        ],
+        "local": [
+          [
+            3,
+            59
+          ],
+          [
+            3,
+            62
+          ],
+          [
+            3,
+            65
+          ]
+        ],
+        "words": [
+          "المحبوب",
+          "والمقصود",
+          "والمعبود"
+        ],
+        "match": {
+          "kind": "exact",
+          "at": [
+            154,
+            157,
+            160
+          ],
+          "local": [
+            [
+              3,
+              61
+            ],
+            [
+              3,
+              64
+            ],
+            [
+              3,
+              67
+            ]
+          ],
+          "words": [
+            "يحبك",
+            "يقصدك",
+            "يعبدك"
+          ],
+          "diff": [
+            2,
+            2,
+            2
+          ],
+          "common": 2,
+          "odd": null,
+          "proposal": []
+        }
+      }
+    ],
+    "bare/after/BB": [
+      {
+        "pin": "BB00003",
+        "family": "BB00003",
+        "mode": "bare",
+        "core": [
+          "عرف",
+          "حبب",
+          "قصد"
+        ],
+        "gap": 15,
+        "flags": "bbb",
+        "at": [
+          236088,
+          236103,
+          236118
+        ],
+        "local": [
+          [
+            4197,
+            3
+          ],
+          [
+            4197,
+            18
+          ],
+          [
+            4197,
+            33
+          ]
+        ],
+        "words": [
+          "معروف",
+          "محبوب",
+          "مقصود"
+        ],
+        "match": {
+          "kind": "offset",
+          "at": [
+            236093,
+            236108,
+            236122
+          ],
+          "local": [
+            [
+              4197,
+              8
+            ],
+            [
+              4197,
+              23
+            ],
+            [
+              4197,
+              37
+            ]
+          ],
+          "words": [
+            "يعرف",
+            "يحب",
+            "يقصد"
+          ],
+          "diff": [
+            5,
+            5,
+            4
+          ],
+          "common": 5,
+          "odd": 3,
+          "proposal": [
+            {
+              "operation": "missing",
+              "token": "عند",
+              "within_gap": 1
+            }
+          ],
+          "intervening": [
+            [
+              "عند",
+              "كل",
+              "شييء",
+              "ولا"
+            ],
+            [
+              "عند",
+              "كل",
+              "شييء",
+              "ولا"
+            ],
+            [
+              "كل",
+              "شييء",
+              "ولا"
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}
