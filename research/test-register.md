@@ -2101,3 +2101,71 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **Two of 178 exact, two reversed.** The ordinary continuation baseline matched 16. The automatic rule missed all five of its overlapping cases.
 - **Statistical significance** · Descriptive comparison. The two successful phrases already occur in training texts.
 - **Previously known?** Phrases previously attested. The first forecast failed. Identical lead-ins produced opposing orders for nearness and holiness.
+
+## Changed words, two texts and forty-two verses in the commentary on Joseph
+
+### [How much of the commentary on Joseph repeats the Qur’án word for word?](changed-word-reading/README.md)
+
+- **1,873 runs covering 11.4% of the words.** Of the runs of four or more equal words, 1,683 match the Qur’án exactly, 171 differ in one word and 19 in two. They hold 11,178 of 97,999 words.
+- **Statistical significance** · Descriptive census. All 111 chapters of INBA 3 were aligned with all 6,236 verses under a spelling rule fixed on 57 chapters.
+- **Previously known?** Practice known; full concordance compiled here. Lawson describes the commentary’s reworking of the Qur’án. The earlier chapter map used only anchors unique to one verse.
+
+### [Do the Báb’s single changed words, read in manuscript order, form a statement in 54 unread chapters?](changed-word-reading/README.md)
+
+- **28 words, no more connected than shuffles.** Three of 27 neighbouring pairs stand side by side somewhere in the Qur’án or the commentary. Shuffled orders average 4.0. Three model readers did not pick the true order from five unlabelled lists.
+- **Statistical significance** · p = .86 against a threshold of .01 fixed in advance. 9,999 shuffles. All 99 one-word changes gave 29 of 98 pairs against a mean of 30.2, p = .71.
+- **Previously known?** Rule proposed in Frontier 5. The rule, spelling and scores were fixed on 57 chapters before the other 54 were aligned. A test with people who read Arabic remains open.
+
+### [Does Bahá’u’lláh reuse any of the 55 Qur’ánic phrases that the commentary on Joseph changes by one word?](changed-word-reading/README.md)
+
+- **None of 55 in 11,661 texts.** His texts contain four of the Qur’ánic originals and no changed phrase. The Báb’s Kitáb al-Rúḥ repeats one changed phrase, so the search does find reuse.
+- **Statistical significance** · Exact five-word search. The 10,908 texts of ‘Abdu’l-Bahá also contain none of the 55. The second text has the same changed word at 54 of the 55 places.
+- **Previously known?** Extends the six-parallel test. The earlier test covered six parallels and 875 entries.
+
+### [Where do Bahá’u’lláh’s writings repeat the commentary on Joseph word for word?](changed-word-reading/README.md)
+
+- **24 long runs in ten texts, from eight chapters.** Runs of ten or more words with a non-Qur’ánic word form come from chapters 4, 24, 28, 29, 54, 57, 58 and 93. The Lawḥ-i-Sarráj holds seven runs and the Kitáb-i-Badí‘ four.
+- **Statistical significance** · Descriptive census. 158 runs of seven or more non-Qur’ánic words stand in 111 of 11,661 texts. Most of the short ones are formulas of praise.
+- **Previously known?** Links from chapters 4, 28, 57 and 58 partly listed before. The text-families comparison had found exact stretches of 21 words or more. The passages from chapters 24, 29, 30, 54 and 93 are added here.
+
+### [Which verse do the two Tablets catalogued as commentaries on a verse of the Qayyúmu’l-Asmá’ explain?](changed-word-reading/README.md)
+
+- **Chapter 4, typed verses 37 and 38, in both.** Paragraph 2 of BH00135 shares runs of 21, 27 and 28 words with those verses in INBA 3. AB00017 quotes the same verses phrase by phrase.
+- **Statistical significance** · Longest runs shared with any chapter. No other chapter shares seven consecutive words with BH00135.
+- **Previously known?** BH00135 already matched to the second text; chapter reference and AB00017 added here. The catalogue lists both Tablets without the chapter. The match rests on one typed transcription.
+
+### [Do two texts of the commentary on Joseph have the same changed Qur’ánic words?](changed-word-reading/README.md)
+
+- **Same word at 54 of 55 places.** The other place differs from the Qur’án in both texts. INBA 3 also has the Qur’án’s plain wording at 55 runs where the second text differs by a word or more.
+- **Statistical significance** · Descriptive collation. In all, 93.5% of the words of INBA 3 stand at the same place in the second text.
+- **Previously known?** Differences at single places and large doublings known. The second text is BB00002, whose base manuscript is not stated.
+
+### [Does the typed transcription of INBA 3 have what the scribe wrote where two texts disagree?](changed-word-reading/README.md)
+
+- **As typed at 45 of 56 places.** At three places the typist restored the Qur’án’s wording where the scribe wrote a changed word. Four groups of detached letters also need correcting.
+- **Statistical significance** · Two blind model readers per place. The two readers chose the same answer at 55 of 56 places. The places were chosen for disagreement, so this is not an error rate.
+- **Previously known?** Chapter 4 differences known. Adding the corrections leaves the 28 held-out words and their score unchanged.
+
+### [Do Bahá’u’lláh’s and ‘Abdu’l-Bahá’s quotations of the commentary on Joseph follow INBA 3 or another text?](changed-word-reading/README.md)
+
+- **Second text agrees at 11 of 16 differences.** Thirty quoting passages were collated. Twenty have no difference from INBA 3. Photographs confirm the typed wording of INBA 3 at 14 of the 16 places.
+- **Statistical significance** · Few and dependent places; no test. The second text agrees with INBA 3 at four places and with neither at one.
+- **Previously known?** First difference noted in chapter 4. Princeton 41 and the Bayanic scan have not been read at these places.
+
+### [Do the chapter openings divisible by 171 survive a second text and a check of the photographs?](changed-word-reading/README.md)
+
+- **Three strings in each.** The strings are المق, الميص and المعرا in every version. In the second text chapter 17 drops out.
+- **Statistical significance** · p = .052 to .057 for strings with alif–lām–mīm and a suffix. Among all distinct strings, 3 of 52, 3 of 56 and 3 of 53, p = .012 to .015. The versions share most of their letters.
+- **Previously known?** Repeats an earlier count. Only the 24 openings on which the two texts differ were read in the photographs.
+
+### [Do the manuscript’s verse marks give each chapter of the commentary on Joseph its stated forty-two verses?](forty-two-verses/README.md)
+
+- **Two of six sampled chapters.** Chapters 12, 29, 30, 32, 67 and 70 have 42, 44, 42, 33, 46 and 41 marked units. One mark in chapter 30 is probably a vowel sign, which would leave 41.
+- **Statistical significance** · All six were required. In the typed transcription 26 of 111 chapters have forty-two units. Every heading states forty-two.
+- **Previously known?** Heading known; chapter 1 count tried before. The marks may omit verses, so this does not show that the stated number is wrong.
+
+### [How closely do the typed verse marks follow the marks in the manuscript?](forty-two-verses/README.md)
+
+- **339 of 352 places.** All 13 differences are typed marks that a second reader also did not find in the ink. Seven are inside the text, three follow the invocation and three close a chapter.
+- **Statistical significance** · 96.3% agreement. The two readers agreed at 36 of 36 control places.
+- **Previously known?** Single places compared before. Two model readers. No person has checked the readings.

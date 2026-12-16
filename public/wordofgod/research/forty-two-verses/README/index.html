@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/forty-two-verses/README/">
+<meta name="description" content="Count the verse marks of the Báb’s commentary on Joseph in the typed transcription and in photographs of the manuscript.">
+<title>Does each chapter of the commentary on Joseph have forty-two verses? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Does each chapter of the commentary on Joseph have forty-two verses?</h1>
+<p>Every chapter of the Báb’s commentary on the Sura of Joseph, the <em>Qayyúmu’l-Asmá’</em>, opens with a heading that gives its name and says that it has forty-two verses («اثنتان واربعون آية»). This study counts the verse marks to see whether they give that number. It counts them first in the typed transcription of the manuscript INBA 3, in all 111 chapters, and then in photographs of the manuscript itself, in six chapters chosen before any was read.</p>
+<p><strong>Result.</strong> The verse marks do not give forty-two verses to every chapter. In the manuscript, two of the six sampled chapters (12 and 30) have forty-two marked units, and the count for chapter 30 is doubtful. The others have 33, 41, 44 and 46. The <a href="../protocol/">protocol</a> took the stated number to be exact in this manuscript only if all six gave forty-two.</p>
+<ul>
+<li>All 111 typed headings state forty-two verses.</li>
+<li>The typed transcription marks forty-two units in 26 of the 111 chapters, and between 36 and 46 in the rest. Its marks total 4,598, against 4,662 for 111 chapters of forty-two.</li>
+<li>In the two sampled chapters where the manuscript’s marks do give forty-two, the count is made of the invocation, one verse of the Sura of Joseph, the detached letters and 39 rhymed verses.</li>
+<li>The typed marks are close to the manuscript’s. A first reader who could not see them agreed with them at 339 of 352 numbered places in the six chapters (96.3%). A second reader looked at the 13 places where they differed and settled all 13 against the typed transcription. The two readers gave the same answer at 36 of 36 control places.</li>
+</ul>
+<h2>The headings</h2>
+<p>The <a href="../census.py">census</a> finds the words for forty-two verses in all 111 typed headings. The readers of the manuscript copied each heading they met. In the manuscript the invocation stands inside the heading line, between the chapter’s name and the number.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Chapter</th>
+<th>Heading as the first reader copied it</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>سورة الملك وهي بسم الله الرحمن الرحيم اثنتان واربعون آية</td>
+</tr>
+<tr>
+<td>12</td>
+<td>سورة العاشوراء بسم الله الرحمن الرحيم اثنتان واربعون آية</td>
+</tr>
+<tr>
+<td>29</td>
+<td>سورة الحورية بسم الله الرحمن الرحيم اثنتان واربعون</td>
+</tr>
+<tr>
+<td>30</td>
+<td>سورة التبليغ وهي بسم الله الرحمن الرحيم اثنتان واربعون</td>
+</tr>
+<tr>
+<td>32</td>
+<td>سورة الحي بسم الله الرحمن الرحيم اثنتان واربعون آية</td>
+</tr>
+<tr>
+<td>67</td>
+<td>سورة الانشاء بسم الله الرحمن الرحيم ه اثنتان واربعون آية</td>
+</tr>
+<tr>
+<td>70</td>
+<td>سورة القسط اثنتان واربعون ايه</td>
+</tr>
+</tbody></table></div>
+<h2>The typed verse marks</h2>
+<p>The typed transcription puts an asterisk at each verse end. A unit is a stretch of text closed by an asterisk, and text left after a chapter’s last asterisk counts as one more. <a href="../typed-counts.csv"><code>typed-counts.csv</code></a> gives the count for every chapter. The protocol’s figure of 25 chapters with forty-two counts bare asterisks. Chapter 2 has 43 asterisks, one of them before its first word, and so 42 units.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Units in the chapter</th>
+<th>36</th>
+<th>38</th>
+<th>39</th>
+<th>40</th>
+<th>41</th>
+<th>42</th>
+<th>43</th>
+<th>44</th>
+<th>45</th>
+<th>46</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Chapters</td>
+<td>2</td>
+<td>2</td>
+<td>9</td>
+<td>17</td>
+<td>27</td>
+<td>26</td>
+<td>19</td>
+<td>4</td>
+<td>3</td>
+<td>2</td>
+</tr>
+</tbody></table></div>
+<p>In 106 chapters the transcription sets a group of detached letters apart as a unit of its own, after the invocation and the verse of the Sura of Joseph. 25 of them have exactly 39 units after the letters, and 24 of those have forty-two in all. Chapters 52 and 74 reach forty-two without separate letters. The five chapters without them are 1, 52, 64, 67 and 74.</p>
+<h2>Six chapters in the manuscript</h2>
+<p>Chapters 12, 29, 30 and 70 were drawn at random. Chapters 32 and 67 were added because the transcription gives them the fewest and the most marks outside the last chapter. <a href="../kit.py"><code>kit.py</code></a> numbers every place in a chapter where a verse could end: after each word with the accusative ending <em>-an</em>, after each typed asterisk and at the chapter’s end. The <a href="../kits/ch012.txt">kits</a> do not show which places the transcription marks. One language-model reader per chapter looked at enlarged photographs of the pages and recorded for every numbered place whether the scribe’s divider mark follows it. The <a href="../reader-instructions/">instructions</a> told readers to decide from the ink and not to total their marks. Chapter 1, which the author had read beforehand, was given to a further reader as a calibration.</p>
+<p>A <a href="../second-reader-instructions/">second reader</a> then looked at every place in a chapter where the first reader and the transcription differed, mixed with six control places where they agreed. The second reader saw neither the first reading nor the typed marks. A disputed place was settled as the second reader recorded it.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Chapter</th>
+<th>Places read</th>
+<th>First reader agrees with the typed marks</th>
+<th>Units by the typed marks</th>
+<th>Units in the manuscript</th>
+<th>Rhymed verses after the letters</th>
+<th>Forty-two</th>
+<th>Thirty-nine</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>12</td>
+<td>57</td>
+<td>55</td>
+<td>42</td>
+<td>42</td>
+<td>39</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>29</td>
+<td>59</td>
+<td>57</td>
+<td>45</td>
+<td>44</td>
+<td>41</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>30</td>
+<td>52</td>
+<td>49</td>
+<td>42</td>
+<td>42</td>
+<td>39</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>32</td>
+<td>68</td>
+<td>65</td>
+<td>36</td>
+<td>33</td>
+<td>31</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>67</td>
+<td>59</td>
+<td>58</td>
+<td>46</td>
+<td>46</td>
+<td>44</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>70</td>
+<td>57</td>
+<td>55</td>
+<td>41</td>
+<td>41</td>
+<td>38</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>1 (calibration)</td>
+<td>53</td>
+<td>49</td>
+<td>40</td>
+<td>40</td>
+<td>39</td>
+<td>no</td>
+<td>yes</td>
+</tr>
+</tbody></table></div>
+<p>The counts above follow the rule fixed in advance. Two of them rest on a doubtful mark.</p>
+<ul>
+<li><strong>Chapter 30.</strong> One of its forty-two marks stands above the first word of the next heading, «سُورة العزّ», which shares a line with the chapter’s last words. Both readers recorded it and both doubted it. The author compared it afterwards with other headings. The scribe writes the same looped vowel sign over «سُورة» in at least four of them (PDF images 32, 38, 45 and 78), so this mark is probably that vowel sign. Without it the chapter has 41 units and 38 rhymed verses, and chapter 12 is the only sampled chapter with forty-two.</li>
+<li><strong>Chapter 70.</strong> A small ring above «المشركون» at a line end could be a vowel sign. Without it the chapter has 40 units.</li>
+</ul>
+<p>Chapter 32 has the lowest count in the manuscript as well as in the transcription. Its verse of the Sura of Joseph runs into the detached letters without a mark, and two other typed marks are not in the ink.</p>
+<p>The result concerns the marks. It does not show that the heading is wrong. A scribe can leave marks out, and the heading may count by another rule, or repeat a number that belongs to the Sura’s plan and not to this copy. The pattern of one invocation, one verse of Joseph, one group of letters and 39 rhymed verses is the commonest way in which a typed chapter reaches forty-two, but it describes fewer than a quarter of the chapters.</p>
+<h2>Where the manuscript and the typed marks differ</h2>
+<p><code>D</code> is a divider mark and <code>N</code> is none. <a href="../places.csv"><code>places.csv</code></a> has every numbered place.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Chapter</th>
+<th>Place</th>
+<th>Word</th>
+<th>Typed</th>
+<th>First reader</th>
+<th>Second reader</th>
+<th>Settled</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>1</td>
+<td>الرّحيم</td>
+<td>D</td>
+<td>N</td>
+<td>N</td>
+<td>N</td>
+</tr>
+<tr>
+<td>1</td>
+<td>3</td>
+<td>وَهّاجاً</td>
+<td>N</td>
+<td>D</td>
+<td>D</td>
+<td>D</td>
+</tr>
+<tr>
+<td>1</td>
+<td>50</td>
+<td>لن</td>
+<td>D</td>
+<td>N</td>
+<td>N</td>
+<td>N</td>
+</tr>
+<tr>
+<td>1</td>
+<td>53</td>
+<td>عليماً</td>
+<td>N</td>
+<td>D</td>
+<td>D</td>
+<td>D</td>
+</tr>
+<tr>
+<td>12</td>
+<td>1</td>
+<td>الرَّحِيمِ</td>
+<td>D</td>
+<td>N</td>
+<td>N</td>
+<td>N</td>
+</tr>
+<tr>
+<td>12</td>
+<td>57</td>
+<td>قمطيراً</td>
+<td>D</td>
+<td>N</td>
+<td>N</td>
+<td>N</td>
+</tr>
+<tr>
+<td>29</td>
+<td>1</td>
+<td>الرَّحِيمِ</td>
+<td>D</td>
+<td>N</td>
+<td>N</td>
+<td>N</td>
+</tr>
+<tr>
+<td>29</td>
+<td>53</td>
+<td>إِناثاً</td>
+<td>D</td>
+<td>N</td>
+<td>N</td>
+<td>N</td>
+</tr>
+<tr>
+<td>30</td>
+<td>1</td>
+<td>الرَّحِيمِ</td>
+<td>D</td>
+<td>N</td>
+<td>N</td>
+<td>N</td>
+</tr>
+<tr>
+<td>30</td>
+<td>5</td>
+<td>تبديلاً</td>
+<td>D</td>
+<td>N</td>
+<td>N</td>
+<td>N</td>
+</tr>
+<tr>
+<td>30</td>
+<td>51</td>
+<td>بعيداً</td>
+<td>D</td>
+<td>N</td>
+<td>N</td>
+<td>N</td>
+</tr>
+<tr>
+<td>32</td>
+<td>5</td>
+<td>كَرِيمٌ</td>
+<td>D</td>
+<td>N</td>
+<td>N</td>
+<td>N</td>
+</tr>
+<tr>
+<td>32</td>
+<td>18</td>
+<td>مكتوباً</td>
+<td>D</td>
+<td>N</td>
+<td>N</td>
+<td>N</td>
+</tr>
+<tr>
+<td>32</td>
+<td>41</td>
+<td>مقضيّاً</td>
+<td>D</td>
+<td>N</td>
+<td>N</td>
+<td>N</td>
+</tr>
+<tr>
+<td>67</td>
+<td>59</td>
+<td>شهيداً</td>
+<td>D</td>
+<td>N</td>
+<td>N</td>
+<td>N</td>
+</tr>
+<tr>
+<td>70</td>
+<td>6</td>
+<td>عليماً</td>
+<td>D</td>
+<td>N</td>
+<td>N</td>
+<td>N</td>
+</tr>
+<tr>
+<td>70</td>
+<td>57</td>
+<td>عليماً</td>
+<td>D</td>
+<td>N</td>
+<td>N</td>
+<td>N</td>
+</tr>
+</tbody></table></div>
+<p>In the six sampled chapters every one of the 13 differences is a typed mark that the readers did not find in the ink. Three follow the invocation and three stand at the end of a chapter, where the next heading begins. The other seven are inside the text. The readers also found three marks at places the kits do not number: two in chapter 30 and one in chapter 70, two of them doubtful as described above.</p>
+<p>The typed marks can therefore be used for the general shape of a chapter. A test that depends on an exact verse number should check the photographs.</p>
+<h2>Earlier work</h2>
+<p>The <a href="../../manuscript-screening/">manuscript screening</a> tried to count the verses of chapter 1 by comparing INBA 3 with the Bayanic scan, and stopped because too few marks could be matched. It asked for the divider rule, controls and exclusions to be recorded before any count. This study does that for one manuscript. The <a href="../../text-families/order/">page concordance</a> had already established the order of the images in the facsimile.</p>
+<h2>Limits</h2>
+<ul>
+<li>The readers were language models reading photographs of one manuscript. Claude Fable 5.2 read chapters 1, 12, 29, 32 and 67 twice and chapter 30 once. Claude Opus 5.5 read chapter 70 twice and was the second reader for chapter 30. A person who reads Arabic manuscripts has not checked them.</li>
+<li>The control places show that two readers agree. They do not show that both are right. Readers of the same family of models may share a mistake.</li>
+<li>The second reader saw only the disputed places and the controls. A mark that the first reader and the transcription both missed would not be found, unless it stood at a numbered place.</li>
+<li>Six chapters cannot give the count for all 111, and two of the six were chosen because their typed counts were extreme.</li>
+<li>The detached letters and the verse of Joseph were counted as units because the scribe usually marks them. A count that leaves them out would give other totals.</li>
+</ul>
+<h2>Rerun</h2>
+<p>The scripts need Python 3.9 or later and no packages. <code>inba3.txt</code> is the <code>textutil</code> export of the Afnan Library’s typed transcription, and <code>inba3-facsimile.pdf</code> is its facsimile. The protocol gives the SHA-256 of both. <a href="../crop_pages.sh"><code>crop_pages.sh</code></a> and <a href="../render.swift"><code>render.swift</code></a> make the enlarged page images on macOS.</p>
+<pre><code class="language-sh">python3 census.py inba3.txt typed-counts.csv typed-summary.json
+python3 count.py inba3.txt readings.json second-readings.json places.csv results.json
+</code></pre>
+<p><a href="../readings.json"><code>readings.json</code></a> and <a href="../second-readings.json"><code>second-readings.json</code></a> hold the readers’ answers as they gave them, and <a href="../results.json"><code>results.json</code></a> holds the counts. Those two answer files are the evidence. The scripts only tabulate them.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>
