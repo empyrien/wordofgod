@@ -1,18 +1,18 @@
 # Which methods have been tested?
 
-The register covers 396 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 400 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Numerical word positions and shared openings | 2 | 10 | 3 | 1 | 0 | 3 |
+| Numerical word positions and shared openings | 2 | 11 | 3 | 1 | 0 | 3 |
 | Recovering words and word order from abjad values | 6 | 20 | 4 | 0 | 0 | 14 |
 | Letter skips, paragraph endings and repeating keys | 4 | 15 | 1 | 0 | 0 | 11 |
 | Square grids imposed on prose | 0 | 3 | 0 | 0 | 0 | 1 |
 | Manuscript diagrams, marks and spacing | 15 | 1 | 11 | 5 | 0 | 17 |
-| Abjad totals, divisibility and periodicity | 2 | 9 | 3 | 2 | 0 | 10 |
+| Abjad totals, divisibility and periodicity | 2 | 11 | 3 | 2 | 0 | 10 |
 | Name forms, letter changes and order | 9 | 13 | 10 | 4 | 0 | 18 |
 | Calendar order and groups of nineteen | 2 | 5 | 2 | 0 | 0 | 2 |
-| Quotation, vocabulary and passage retrieval | 22 | 23 | 12 | 0 | 0 | 42 |
+| Quotation, vocabulary and passage retrieval | 22 | 23 | 12 | 0 | 0 | 43 |
 | Initials and personal identifications | 1 | 0 | 5 | 1 | 0 | 5 |
 | Author-stated numbers, names and units | 6 | 2 | 6 | 1 | 0 | 11 |
 | Abjad tables as model weights | 1 | 2 | 0 | 0 | 0 | 3 |
@@ -57,6 +57,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **No reliable support.** [Does selecting the start and divisor predict a later stretch of the same work?](word-steps/README.md) No corrected advantage in 80 BH and 68 BB interiors. After choosing among 76 paths the program advanced beyond every candidate prefix before scoring the next 13 selections. Gap reshuffling with family correction. BH p = .0118 and BB p = .2240 with threshold .00179.
 
 - **No reliable support.** [Do more references give exact instructions to look up a word relative to a Qurʾānic phrase?](index-table/results.md) No new exact instruction in the narrow screen. A marker and a nearby book name occur with temporal expressions and common formulas. Descriptive search across 12,312 documents. None of eight strict cases in uncorrected text. The damaged control returns only after restoration.
+
+- **No reliable support.** [Do the joint words convey a thought across the immediate next paragraph?](https://github.com/empyrien/wordofgod/blob/5ac20c1548fe29a888205ddca56b1f2f401d835e/research/order-clues/crossing.md) Zero of seven ranked and zero of 45 remaining readings cleared the common-span check. Read the last four joint positions followed by the next four. Five of seven and ten of twelve genuine openings passed the length check. One of 52 scrambled items passed. Masked comparison. Two AI readings per item had to share six consecutive connected words with at least three from each side. Seven alternative-key leaders also failed.
 
 - **Inconclusive.** [Does a shared opening address predict the first word that follows?](opening-pointers/README.md) One of five predicted words matched. The Báb’s most frequent next words supplied predictions for two addresses in Bahá’u’lláh’s Additional Tablets. The only match was a common particle.
 
@@ -369,6 +371,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **No reliable support.** [Do more context-matched alternatives preserve value than under shuffled letter weights?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/alternatives.md) 30 of 17,403 BB and 5 of 1,337 BH after removing the known change. Each remaining letter difference votes once. The Báb and Bahá’u’lláh share two of those changes. Adjusted upper tails .1809 and .0762. 9,999 draws per control. Use the larger full or decade-blocked tail and Holm over BB and BH. Neither passes .05.
 
 - **No reliable support.** [Does the adjusted value of the next two words agree with another named letter?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/added-words.md) One of 3,470 sites, the motivating example. The raw value supplied no exact site. More flexible placement finds other values. Within-stream upper tail .56073. Within-book label reassignment leaves the motivating example invariant.
+
+- **No reliable support.** [Do running abjad multiples of 19 select branching words unusually often in Bahá’u’lláh’s Writings?](https://github.com/empyrien/wordofgod/blob/5ac20c1548fe29a888205ddca56b1f2f401d835e/research/order-clues/crossing.md) 30,633 joint positions against a reference of 30,472.58. The two rules independently marked the ends of running sums and words after a predecessor with several successors. Each numbered paragraph began a new sum. Upper-tail p = .397. 396 of 999 letter permutations equalled or exceeded the excess over the within-paragraph reference. All 64,238 eligible paragraphs were included.
+
+- **No reliable support.** [Does counting the high hamza restore agreement or continuation in omitted Persian material?](https://github.com/empyrien/wordofgod/blob/5ac20c1548fe29a888205ddca56b1f2f401d835e/research/order-clues/crossing.md) 11,001 overlaps against 10,994.49 expected and no shared six-word span in 22 readings. The 11,483 recovered paragraphs were tested separately. Three ranked readings and 19 additional cases failed. Five of six ordinary openings passed. Upper-tail p = .534. 533 of 999 shuffled alphabets matched or exceeded the excess for the standard values extended by U+0674 counted as one.
 
 - **Inconclusive.** [The Báb’s chapter openings divisible by 171](headers-review.md) Arithmetic confirmed in one witness. Six manuscript occurrences reduce to three distinct letter strings. All begin with alif–lām–mīm.
 
@@ -739,6 +745,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Can indirect evidence recover pairings when all four direct links are masked?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/unseen-joins.md) 59 wins to 33 losses and 148 to 69. Eight and three ties respectively. Half credit gives 63 and 68 percent.
 
 - **Observed.** [Do plausible rearrangements pass the same fragment threshold as ordinary excerpts?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/two-streams.md) Seven of eight original passages passed, zero of eight fixed swaps and four of eight high-scoring alternatives. Each alternative was chosen from 22 remaining chunk orders. The numerical threshold did not require identical meanings.
+
+- **Observed.** [How sensitive is the three-word peacock image to spelling and clause order?](https://github.com/empyrien/wordofgod/blob/5ac20c1548fe29a888205ddca56b1f2f401d835e/research/order-clues/crossing.md) One fewer wāw removes both the peacock and sorrow from the numerical selection. The Princeton page appears to have the shorter spelling. The extracted image did not continue into a shared reading. The same ending slots appeared in 1,008 of 4,796 eligible clause shuffles.
 
 ## Initials and personal identifications
 

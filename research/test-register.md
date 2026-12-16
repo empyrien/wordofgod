@@ -2465,3 +2465,31 @@ These tests distinguish readable proposals, ordinary literary patterns and recov
 - **All three inspected BB00427 copies favor the short form.** The long form occurs in the other prayer BB00250. This cell is outside the leading path.
 - **Statistical significance** · Collation on a selected variant. 67 of 68 inventory examples have the expected ending. That frequency cannot correct a manuscript.
 - **Previously known?** Related agreement tests predate this screen. The Princeton ending remains somewhat uncertain.
+
+## Independent word selections and the next paragraph
+
+A position had to satisfy both rules before its word could be read. None of the 74 readings across a paragraph break sustained the required shared fragment. The result applies to this particular numerical and structural rule.
+
+### [Do running abjad multiples of 19 select branching words unusually often in Bahá’u’lláh’s Writings?](https://github.com/empyrien/wordofgod/blob/5ac20c1548fe29a888205ddca56b1f2f401d835e/research/order-clues/crossing.md)
+
+- **30,633 joint positions against a reference of 30,472.58.** The two rules independently marked the ends of running sums and words after a predecessor with several successors. Each numbered paragraph began a new sum.
+- **Statistical significance** · Upper-tail p = .397. 396 of 999 letter permutations equalled or exceeded the excess over the within-paragraph reference. All 64,238 eligible paragraphs were included.
+- **Previously known?** New test of a familiar number. The arithmetic operation is a research choice. The same corpus informed earlier work.
+
+### [Do the joint words convey a thought across the immediate next paragraph?](https://github.com/empyrien/wordofgod/blob/5ac20c1548fe29a888205ddca56b1f2f401d835e/research/order-clues/crossing.md)
+
+- **Zero of seven ranked and zero of 45 remaining readings cleared the common-span check.** Read the last four joint positions followed by the next four. Five of seven and ten of twelve genuine openings passed the length check. One of 52 scrambled items passed.
+- **Statistical significance** · Masked comparison. Two AI readings per item had to share six consecutive connected words with at least three from each side. Seven alternative-key leaders also failed.
+- **Previously known?** Prespecified reading with descriptive extension. The extension covered the remaining pairs, including mixed-language ones. Same-model readers and a previously studied corpus limit the inference.
+
+### [Does counting the high hamza restore agreement or continuation in omitted Persian material?](https://github.com/empyrien/wordofgod/blob/5ac20c1548fe29a888205ddca56b1f2f401d835e/research/order-clues/crossing.md)
+
+- **11,001 overlaps against 10,994.49 expected and no shared six-word span in 22 readings.** The 11,483 recovered paragraphs were tested separately. Three ranked readings and 19 additional cases failed. Five of six ordinary openings passed.
+- **Statistical significance** · Upper-tail p = .534. 533 of 999 shuffled alphabets matched or exceeded the excess for the standard values extended by U+0674 counted as one.
+- **Previously known?** Coverage follow-up. The original alphabet omitted a common Persian character. Only pairs with both paragraphs in the recovered set were added.
+
+### [How sensitive is the three-word peacock image to spelling and clause order?](https://github.com/empyrien/wordofgod/blob/5ac20c1548fe29a888205ddca56b1f2f401d835e/research/order-clues/crossing.md)
+
+- **One fewer wāw removes both the peacock and sorrow from the numerical selection.** The Princeton page appears to have the shorter spelling. The extracted image did not continue into a shared reading. The same ending slots appeared in 1,008 of 4,796 eligible clause shuffles.
+- **Statistical significance** · Descriptive after inspection. Three exact triples in 10,000 shuffles. Both the target and the comparison arose after seeing the words. Their frequency cannot establish intent.
+- **Previously known?** Earlier spelling note in this project. The one-letter change is an isolated sensitivity test. The manuscript still needs an unambiguous independent transcription.
