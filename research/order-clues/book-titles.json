@@ -1,0 +1,3629 @@
+{
+  "detail": "Each group starts with an explicit inventory heading. Body and counts exclude the heading, ending before the next or at end of file. Potentially defective numbering, gaps and embedded texts are retained. Named groups and their words are local inventory units, not a reconstruction of 361 sections. Term counts use regular expressions on the standardized spelling of kull shay. Pairs map Quran chapter to the inventory paragraph of a heading.",
+  "analytical_scope": {
+    "first": 2,
+    "last": 5377,
+    "headings": 176,
+    "named": 162,
+    "labels": 160,
+    "titles_repeated": {
+      "ارشد": 2,
+      "اشهد": 2
+    },
+    "chapter_ids_repeated": [
+      [
+        17,
+        1,
+        2
+      ]
+    ],
+    "words": 303484,
+    "four": 287894,
+    "named_words": 300376,
+    "one_heading": [
+      1040
+    ]
+  },
+  "pairs": {
+    "literal": [
+      [
+        6,
+        4606
+      ],
+      [
+        7,
+        4190
+      ],
+      [
+        35,
+        3498
+      ],
+      [
+        40,
+        918
+      ],
+      [
+        48,
+        1078
+      ],
+      [
+        110,
+        646
+      ],
+      [
+        112,
+        1040
+      ],
+      [
+        113,
+        3882
+      ]
+    ],
+    "manual": [
+      [
+        1,
+        1078
+      ],
+      [
+        6,
+        4606
+      ],
+      [
+        7,
+        4190
+      ],
+      [
+        9,
+        4987
+      ],
+      [
+        23,
+        2470
+      ],
+      [
+        25,
+        1773
+      ],
+      [
+        35,
+        3498
+      ],
+      [
+        40,
+        918
+      ],
+      [
+        48,
+        1078
+      ],
+      [
+        55,
+        194
+      ],
+      [
+        62,
+        1885
+      ],
+      [
+        69,
+        859
+      ],
+      [
+        77,
+        3653
+      ],
+      [
+        82,
+        3498
+      ],
+      [
+        98,
+        2572
+      ],
+      [
+        110,
+        646
+      ],
+      [
+        112,
+        1040
+      ],
+      [
+        113,
+        3882
+      ]
+    ],
+    "uncertain": [
+      [
+        107,
+        1555
+      ]
+    ]
+  },
+  "by_term": {
+    "letters_khls": [
+      2,
+      194,
+      278,
+      334,
+      370,
+      418,
+      575,
+      613,
+      683,
+      763,
+      803,
+      833,
+      890,
+      918,
+      983,
+      1015,
+      1040,
+      1142,
+      1170,
+      1202,
+      1238,
+      1268,
+      1338,
+      1370,
+      1444,
+      1485,
+      1522,
+      1555,
+      1665,
+      1702,
+      1773,
+      1808,
+      1960,
+      1999,
+      2030,
+      2068,
+      2101,
+      2126,
+      2152,
+      2286,
+      2318,
+      2416,
+      2444,
+      2501,
+      2548,
+      2627,
+      2740,
+      2770,
+      2798,
+      2913,
+      2951,
+      3137,
+      3321,
+      3384,
+      3438,
+      3767,
+      3798,
+      3882,
+      3913,
+      3945,
+      4061,
+      4094,
+      4121,
+      4140,
+      4157,
+      4252,
+      4286,
+      4477,
+      4514,
+      4576,
+      4670,
+      4781,
+      4810,
+      4848,
+      4913,
+      4930,
+      4987,
+      5047,
+      5102,
+      5154,
+      5181,
+      5356
+    ],
+    "all_khls": [
+      2,
+      194,
+      278,
+      334,
+      370,
+      418,
+      575,
+      613,
+      683,
+      763,
+      803,
+      833,
+      890,
+      918,
+      983,
+      1015,
+      1040,
+      1142,
+      1170,
+      1202,
+      1238,
+      1268,
+      1338,
+      1370,
+      1444,
+      1485,
+      1522,
+      1555,
+      1665,
+      1702,
+      1773,
+      1808,
+      1960,
+      1999,
+      2030,
+      2068,
+      2101,
+      2126,
+      2152,
+      2286,
+      2318,
+      2416,
+      2444,
+      2501,
+      2548,
+      2627,
+      2740,
+      2770,
+      2798,
+      2913,
+      2951,
+      3137,
+      3321,
+      3384,
+      3438,
+      3767,
+      3798,
+      3882,
+      3913,
+      3945,
+      4061,
+      4094,
+      4121,
+      4140,
+      4157,
+      4252,
+      4286,
+      4477,
+      4514,
+      4576,
+      4670,
+      4781,
+      4810,
+      4848,
+      4913,
+      4930,
+      4987,
+      5047,
+      5102,
+      5154,
+      5181,
+      5356
+    ],
+    "ikhlas": [
+      1040,
+      1338
+    ],
+    "samad": [
+      2,
+      81,
+      128,
+      162,
+      194,
+      236,
+      278,
+      334,
+      370,
+      418,
+      504,
+      538,
+      575,
+      613,
+      646,
+      683,
+      719,
+      763,
+      859,
+      1040,
+      1202,
+      1268,
+      1300,
+      1338,
+      1370,
+      1407,
+      1444,
+      1485,
+      1522,
+      1555,
+      1702,
+      1736,
+      1848,
+      1885,
+      1921,
+      1999,
+      2030,
+      2068,
+      2187,
+      2220,
+      2253,
+      2318,
+      2357,
+      2385,
+      2416,
+      2470,
+      2501,
+      2598,
+      2627,
+      2705,
+      2740,
+      2770,
+      2822,
+      2858,
+      2913,
+      2951,
+      2982,
+      3064,
+      3101,
+      3137,
+      3228,
+      3259,
+      3321,
+      3356,
+      3384,
+      3438,
+      3498,
+      3594,
+      3624,
+      3741,
+      3767,
+      3798,
+      3851,
+      3945,
+      3974,
+      4029,
+      4061,
+      4094,
+      4157,
+      4286,
+      4317,
+      4346,
+      4380,
+      4411,
+      4447,
+      4514,
+      4545,
+      4576,
+      4606,
+      4640,
+      4670,
+      4698,
+      4810,
+      4848,
+      4884,
+      4930,
+      4987,
+      5016,
+      5181,
+      5205,
+      5302
+    ],
+    "al_akhlas": [
+      1040
+    ],
+    "tawhid": [
+      2,
+      278,
+      334,
+      370,
+      468,
+      538,
+      575,
+      613,
+      719,
+      949,
+      983,
+      1015,
+      1040,
+      1107,
+      1338,
+      1370,
+      1407,
+      1444,
+      1485,
+      1522,
+      1702,
+      1999,
+      2101,
+      2253,
+      2385,
+      2501,
+      2598,
+      2770,
+      2913,
+      2982,
+      3228,
+      3321,
+      3384,
+      3851,
+      4380,
+      4447,
+      4576,
+      4698,
+      4810,
+      4959,
+      4987,
+      5302
+    ],
+    "remaining": [
+      1040
+    ],
+    "thereafter": [
+      81,
+      128,
+      468,
+      538,
+      575,
+      613,
+      646,
+      683,
+      719,
+      763,
+      859,
+      1040,
+      1268,
+      1300,
+      1444,
+      1921,
+      1999,
+      2030,
+      2068,
+      2152,
+      2187,
+      2253,
+      2286,
+      2318,
+      2685,
+      3064,
+      3101,
+      3356,
+      3767,
+      3913,
+      3974,
+      4029,
+      4411,
+      4606,
+      4640,
+      4670,
+      4698,
+      4810,
+      4930,
+      4959,
+      4987,
+      5016,
+      5181
+    ],
+    "before": [
+      81,
+      128,
+      194,
+      468,
+      538,
+      575,
+      613,
+      646,
+      683,
+      719,
+      763,
+      859,
+      1202,
+      1268,
+      1300,
+      1407,
+      1921,
+      1999,
+      2030,
+      2152,
+      2187,
+      2253,
+      2286,
+      2318,
+      2470,
+      2685,
+      2798,
+      2913,
+      3064,
+      3101,
+      3321,
+      3356,
+      3384,
+      3767,
+      3913,
+      3974,
+      4029,
+      4094,
+      4346,
+      4411,
+      4606,
+      4640,
+      4670,
+      4698,
+      4810,
+      4930,
+      4959,
+      4987,
+      5016,
+      5181
+    ],
+    "quote": [],
+    "first_verse": [],
+    "last_verse": [],
+    "full_q": [],
+    "name_formula": [
+      1040
+    ]
+  },
+  "headings": [
+    {
+      "start": 2,
+      "end": 80,
+      "unit": 2,
+      "chapter": 10,
+      "name": "ارشد",
+      "paragraphs": 78,
+      "words": 5578,
+      "four": 5344,
+      "counts": {
+        "letters_khls": 2,
+        "all_khls": 2,
+        "tawhid": 3,
+        "samad": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 81,
+      "end": 127,
+      "unit": 2,
+      "chapter": 11,
+      "name": "اكرم",
+      "paragraphs": 46,
+      "words": 3090,
+      "four": 2952,
+      "counts": {
+        "before": 2,
+        "samad": 2,
+        "thereafter": 1
+      },
+      "site": {
+        "before": [
+          92,
+          106
+        ],
+        "thereafter": [
+          106
+        ]
+      }
+    },
+    {
+      "start": 128,
+      "end": 161,
+      "unit": 2,
+      "chapter": 12,
+      "name": "اجود",
+      "paragraphs": 33,
+      "words": 1779,
+      "four": 1680,
+      "counts": {
+        "samad": 1,
+        "thereafter": 2,
+        "before": 1
+      },
+      "site": {
+        "thereafter": [
+          142
+        ],
+        "before": [
+          142
+        ]
+      }
+    },
+    {
+      "start": 162,
+      "end": 193,
+      "unit": 2,
+      "chapter": 13,
+      "name": "ارقب",
+      "paragraphs": 31,
+      "words": 1861,
+      "four": 1770,
+      "counts": {
+        "samad": 2
+      },
+      "site": {}
+    },
+    {
+      "start": 194,
+      "end": 235,
+      "unit": 2,
+      "chapter": 14,
+      "name": "ارحم",
+      "paragraphs": 41,
+      "words": 2477,
+      "four": 2354,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1,
+        "samad": 2,
+        "before": 1
+      },
+      "site": {
+        "before": [
+          212
+        ]
+      }
+    },
+    {
+      "start": 236,
+      "end": 277,
+      "unit": 2,
+      "chapter": 15,
+      "name": "اوهب",
+      "paragraphs": 41,
+      "words": 2467,
+      "four": 2344,
+      "counts": {
+        "samad": 2
+      },
+      "site": {}
+    },
+    {
+      "start": 278,
+      "end": 333,
+      "unit": 2,
+      "chapter": 16,
+      "name": "ابطن",
+      "paragraphs": 55,
+      "words": 3488,
+      "four": 3323,
+      "counts": {
+        "samad": 1,
+        "letters_khls": 2,
+        "all_khls": 2,
+        "tawhid": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 334,
+      "end": 369,
+      "unit": 2,
+      "chapter": 17,
+      "name": "اظهر",
+      "paragraphs": 35,
+      "words": 2001,
+      "four": 1896,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1,
+        "tawhid": 1,
+        "samad": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 370,
+      "end": 417,
+      "unit": 2,
+      "chapter": 18,
+      "name": "اقهر",
+      "paragraphs": 47,
+      "words": 3233,
+      "four": 3092,
+      "counts": {
+        "samad": 1,
+        "letters_khls": 1,
+        "all_khls": 1,
+        "tawhid": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 418,
+      "end": 467,
+      "unit": 2,
+      "chapter": 19,
+      "name": "اشهد",
+      "paragraphs": 49,
+      "words": 3054,
+      "four": 2907,
+      "counts": {
+        "samad": 1,
+        "letters_khls": 2,
+        "all_khls": 2
+      },
+      "site": {}
+    },
+    {
+      "start": 468,
+      "end": 503,
+      "unit": 3,
+      "chapter": 1,
+      "name": "ابطش",
+      "paragraphs": 35,
+      "words": 1921,
+      "four": 1816,
+      "counts": {
+        "thereafter": 1,
+        "before": 1,
+        "tawhid": 1
+      },
+      "site": {
+        "thereafter": [
+          483
+        ],
+        "before": [
+          483
+        ]
+      }
+    },
+    {
+      "start": 504,
+      "end": 537,
+      "unit": 3,
+      "chapter": 2,
+      "name": "اسمع",
+      "paragraphs": 33,
+      "words": 1709,
+      "four": 1610,
+      "counts": {
+        "samad": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 538,
+      "end": 574,
+      "unit": 3,
+      "chapter": 3,
+      "name": "ابدع",
+      "paragraphs": 36,
+      "words": 2119,
+      "four": 2011,
+      "counts": {
+        "thereafter": 1,
+        "before": 1,
+        "tawhid": 1,
+        "samad": 4
+      },
+      "site": {
+        "thereafter": [
+          555
+        ],
+        "before": [
+          555
+        ]
+      }
+    },
+    {
+      "start": 575,
+      "end": 612,
+      "unit": 3,
+      "chapter": 4,
+      "name": "ابصر",
+      "paragraphs": 37,
+      "words": 2029,
+      "four": 1918,
+      "counts": {
+        "samad": 4,
+        "thereafter": 1,
+        "before": 2,
+        "tawhid": 2,
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {
+        "thereafter": [
+          590
+        ],
+        "before": [
+          590,
+          597
+        ]
+      }
+    },
+    {
+      "start": 613,
+      "end": 645,
+      "unit": 3,
+      "chapter": 5,
+      "name": "انظر",
+      "paragraphs": 32,
+      "words": 1801,
+      "four": 1705,
+      "counts": {
+        "thereafter": 1,
+        "before": 1,
+        "samad": 7,
+        "tawhid": 1,
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {
+        "thereafter": [
+          625
+        ],
+        "before": [
+          625
+        ]
+      }
+    },
+    {
+      "start": 646,
+      "end": 682,
+      "unit": 3,
+      "chapter": 6,
+      "name": "انصر",
+      "paragraphs": 36,
+      "words": 2007,
+      "four": 1899,
+      "counts": {
+        "samad": 2,
+        "thereafter": 1,
+        "before": 1
+      },
+      "site": {
+        "thereafter": [
+          663
+        ],
+        "before": [
+          663
+        ]
+      }
+    },
+    {
+      "start": 683,
+      "end": 718,
+      "unit": 3,
+      "chapter": 7,
+      "name": "اوتر",
+      "paragraphs": 35,
+      "words": 1913,
+      "four": 1809,
+      "counts": {
+        "samad": 6,
+        "thereafter": 2,
+        "before": 1,
+        "letters_khls": 2,
+        "all_khls": 2
+      },
+      "site": {
+        "thereafter": [
+          698,
+          714
+        ],
+        "before": [
+          698
+        ]
+      }
+    },
+    {
+      "start": 719,
+      "end": 762,
+      "unit": 3,
+      "chapter": 8,
+      "name": "الطف",
+      "paragraphs": 43,
+      "words": 2588,
+      "four": 2459,
+      "counts": {
+        "samad": 2,
+        "thereafter": 1,
+        "before": 1,
+        "tawhid": 1
+      },
+      "site": {
+        "thereafter": [
+          747
+        ],
+        "before": [
+          747
+        ]
+      }
+    },
+    {
+      "start": 763,
+      "end": 802,
+      "unit": 3,
+      "chapter": 9,
+      "name": "اخير",
+      "paragraphs": 39,
+      "words": 2240,
+      "four": 2123,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1,
+        "samad": 3,
+        "thereafter": 2,
+        "before": 2
+      },
+      "site": {
+        "thereafter": [
+          788,
+          795
+        ],
+        "before": [
+          788,
+          795
+        ]
+      }
+    },
+    {
+      "start": 803,
+      "end": 832,
+      "unit": 3,
+      "chapter": 11,
+      "name": "احلم",
+      "paragraphs": 29,
+      "words": 1786,
+      "four": 1699,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 833,
+      "end": 858,
+      "unit": 3,
+      "chapter": 13,
+      "name": "اريب",
+      "paragraphs": 25,
+      "words": 1736,
+      "four": 1661,
+      "counts": {
+        "letters_khls": 2,
+        "all_khls": 2
+      },
+      "site": {}
+    },
+    {
+      "start": 859,
+      "end": 889,
+      "unit": 3,
+      "chapter": 14,
+      "name": "احق",
+      "paragraphs": 30,
+      "words": 1713,
+      "four": 1623,
+      "counts": {
+        "thereafter": 1,
+        "before": 1,
+        "samad": 1
+      },
+      "site": {
+        "thereafter": [
+          872
+        ],
+        "before": [
+          872
+        ]
+      }
+    },
+    {
+      "start": 890,
+      "end": 917,
+      "unit": 3,
+      "chapter": 15,
+      "name": "اولي",
+      "paragraphs": 27,
+      "words": 1814,
+      "four": 1733,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 918,
+      "end": 948,
+      "unit": 3,
+      "chapter": 16,
+      "name": "اغفر",
+      "paragraphs": 30,
+      "words": 2303,
+      "four": 2213,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 949,
+      "end": 982,
+      "unit": 3,
+      "chapter": 17,
+      "name": "اعطي",
+      "paragraphs": 33,
+      "words": 2354,
+      "four": 2255,
+      "counts": {
+        "tawhid": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 983,
+      "end": 1014,
+      "unit": 3,
+      "chapter": 18,
+      "name": "اقبل",
+      "paragraphs": 31,
+      "words": 1915,
+      "four": 1822,
+      "counts": {
+        "letters_khls": 4,
+        "all_khls": 4,
+        "tawhid": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 1015,
+      "end": 1039,
+      "unit": 3,
+      "chapter": 19,
+      "name": "ادفع",
+      "paragraphs": 24,
+      "words": 1797,
+      "four": 1725,
+      "counts": {
+        "letters_khls": 3,
+        "all_khls": 3,
+        "tawhid": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 1040,
+      "end": 1077,
+      "unit": 4,
+      "chapter": 1,
+      "name": "اخلص",
+      "paragraphs": 37,
+      "words": 2207,
+      "four": 2096,
+      "counts": {
+        "letters_khls": 36,
+        "all_khls": 40,
+        "al_akhlas": 12,
+        "name_formula": 4,
+        "ikhlas": 1,
+        "samad": 1,
+        "remaining": 1,
+        "thereafter": 1,
+        "tawhid": 1
+      },
+      "site": {
+        "letters_khls": [
+          1042,
+          1043,
+          1045,
+          1046,
+          1053,
+          1062,
+          1070,
+          1071,
+          1072,
+          1073,
+          1076,
+          1077
+        ],
+        "all_khls": [
+          1042,
+          1043,
+          1045,
+          1046,
+          1053,
+          1062,
+          1070,
+          1071,
+          1072,
+          1073,
+          1075,
+          1076,
+          1077
+        ],
+        "al_akhlas": [
+          1042,
+          1043,
+          1053,
+          1062,
+          1070,
+          1071
+        ],
+        "name_formula": [
+          1042,
+          1053,
+          1062,
+          1070
+        ],
+        "ikhlas": [
+          1043
+        ],
+        "samad": [
+          1064
+        ],
+        "remaining": [
+          1064
+        ],
+        "thereafter": [
+          1064
+        ],
+        "tawhid": [
+          1077
+        ]
+      }
+    },
+    {
+      "start": 1078,
+      "end": 1106,
+      "unit": 4,
+      "chapter": 2,
+      "name": "افتح",
+      "paragraphs": 28,
+      "words": 1984,
+      "four": 1900,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 1107,
+      "end": 1141,
+      "unit": 4,
+      "chapter": 3,
+      "name": "ارزق",
+      "paragraphs": 34,
+      "words": 2110,
+      "four": 2008,
+      "counts": {
+        "tawhid": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 1142,
+      "end": 1169,
+      "unit": 4,
+      "chapter": 5,
+      "name": "اورث",
+      "paragraphs": 27,
+      "words": 1619,
+      "four": 1538,
+      "counts": {
+        "letters_khls": 2,
+        "all_khls": 2
+      },
+      "site": {}
+    },
+    {
+      "start": 1170,
+      "end": 1201,
+      "unit": 4,
+      "chapter": 6,
+      "name": "اذكر",
+      "paragraphs": 31,
+      "words": 2106,
+      "four": 2013,
+      "counts": {
+        "letters_khls": 2,
+        "all_khls": 2
+      },
+      "site": {}
+    },
+    {
+      "start": 1202,
+      "end": 1237,
+      "unit": 4,
+      "chapter": 7,
+      "name": "احسن",
+      "paragraphs": 35,
+      "words": 2121,
+      "four": 2017,
+      "counts": {
+        "letters_khls": 11,
+        "all_khls": 11,
+        "samad": 4,
+        "before": 1
+      },
+      "site": {
+        "before": [
+          1221
+        ]
+      }
+    },
+    {
+      "start": 1238,
+      "end": 1267,
+      "unit": 4,
+      "chapter": 8,
+      "name": "انزل",
+      "paragraphs": 29,
+      "words": 2109,
+      "four": 2022,
+      "counts": {
+        "letters_khls": 2,
+        "all_khls": 2
+      },
+      "site": {}
+    },
+    {
+      "start": 1268,
+      "end": 1299,
+      "unit": 4,
+      "chapter": 9,
+      "name": "ايسر",
+      "paragraphs": 31,
+      "words": 1792,
+      "four": 1699,
+      "counts": {
+        "samad": 3,
+        "thereafter": 1,
+        "before": 1,
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {
+        "thereafter": [
+          1285
+        ],
+        "before": [
+          1285
+        ]
+      }
+    },
+    {
+      "start": 1300,
+      "end": 1337,
+      "unit": 4,
+      "chapter": 10,
+      "name": "اسرع",
+      "paragraphs": 37,
+      "words": 2154,
+      "four": 2043,
+      "counts": {
+        "samad": 1,
+        "thereafter": 1,
+        "before": 1
+      },
+      "site": {
+        "thereafter": [
+          1322
+        ],
+        "before": [
+          1322
+        ]
+      }
+    },
+    {
+      "start": 1338,
+      "end": 1369,
+      "unit": 4,
+      "chapter": 11,
+      "name": "اسدد",
+      "paragraphs": 31,
+      "words": 1980,
+      "four": 1889,
+      "counts": {
+        "samad": 2,
+        "tawhid": 1,
+        "letters_khls": 2,
+        "all_khls": 3,
+        "ikhlas": 1
+      },
+      "site": {
+        "ikhlas": [
+          1365
+        ]
+      }
+    },
+    {
+      "start": 1370,
+      "end": 1406,
+      "unit": 4,
+      "chapter": 12,
+      "name": "احنن",
+      "paragraphs": 36,
+      "words": 2204,
+      "four": 2096,
+      "counts": {
+        "samad": 3,
+        "letters_khls": 1,
+        "all_khls": 1,
+        "tawhid": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 1407,
+      "end": 1443,
+      "unit": 4,
+      "chapter": 14,
+      "name": "ابره",
+      "paragraphs": 36,
+      "words": 2114,
+      "four": 2006,
+      "counts": {
+        "samad": 1,
+        "before": 1,
+        "tawhid": 1
+      },
+      "site": {
+        "before": [
+          1438
+        ]
+      }
+    },
+    {
+      "start": 1444,
+      "end": 1484,
+      "unit": 4,
+      "chapter": 15,
+      "name": "ادين",
+      "paragraphs": 40,
+      "words": 2278,
+      "four": 2158,
+      "counts": {
+        "letters_khls": 4,
+        "all_khls": 4,
+        "thereafter": 1,
+        "samad": 3,
+        "tawhid": 1
+      },
+      "site": {
+        "thereafter": [
+          1467
+        ]
+      }
+    },
+    {
+      "start": 1485,
+      "end": 1521,
+      "unit": 4,
+      "chapter": 16,
+      "name": "ارضي",
+      "paragraphs": 36,
+      "words": 2107,
+      "four": 1999,
+      "counts": {
+        "letters_khls": 2,
+        "all_khls": 2,
+        "samad": 1,
+        "tawhid": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 1522,
+      "end": 1554,
+      "unit": 4,
+      "chapter": 17,
+      "name": "اسبح",
+      "paragraphs": 32,
+      "words": 1878,
+      "four": 1782,
+      "counts": {
+        "samad": 1,
+        "letters_khls": 1,
+        "all_khls": 1,
+        "tawhid": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 1555,
+      "end": 1664,
+      "unit": 4,
+      "chapter": 18,
+      "name": "اعون",
+      "paragraphs": 109,
+      "words": 1962,
+      "four": 1635,
+      "counts": {
+        "letters_khls": 2,
+        "all_khls": 2,
+        "samad": 2
+      },
+      "site": {}
+    },
+    {
+      "start": 1665,
+      "end": 1701,
+      "unit": 4,
+      "chapter": 19,
+      "name": "اجزل",
+      "paragraphs": 36,
+      "words": 2108,
+      "four": 2000,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 1702,
+      "end": 1735,
+      "unit": 5,
+      "chapter": 1,
+      "name": "افخر",
+      "paragraphs": 33,
+      "words": 1844,
+      "four": 1745,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1,
+        "samad": 1,
+        "tawhid": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 1736,
+      "end": 1772,
+      "unit": 5,
+      "chapter": 2,
+      "name": "اوفي",
+      "paragraphs": 36,
+      "words": 2027,
+      "four": 1919,
+      "counts": {
+        "samad": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 1773,
+      "end": 1807,
+      "unit": 5,
+      "chapter": 4,
+      "name": "افرق",
+      "paragraphs": 34,
+      "words": 2323,
+      "four": 2221,
+      "counts": {
+        "letters_khls": 3,
+        "all_khls": 3
+      },
+      "site": {}
+    },
+    {
+      "start": 1808,
+      "end": 1847,
+      "unit": 5,
+      "chapter": 5,
+      "name": "اقضي",
+      "paragraphs": 39,
+      "words": 2373,
+      "four": 2256,
+      "counts": {
+        "letters_khls": 2,
+        "all_khls": 2
+      },
+      "site": {}
+    },
+    {
+      "start": 1848,
+      "end": 1884,
+      "unit": 5,
+      "chapter": 6,
+      "name": "انفع",
+      "paragraphs": 36,
+      "words": 1904,
+      "four": 1796,
+      "counts": {
+        "samad": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 1885,
+      "end": 1920,
+      "unit": 5,
+      "chapter": 7,
+      "name": "اجمع",
+      "paragraphs": 35,
+      "words": 2008,
+      "four": 1903,
+      "counts": {
+        "samad": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 1921,
+      "end": 1959,
+      "unit": 5,
+      "chapter": 8,
+      "name": "اشفي",
+      "paragraphs": 38,
+      "words": 2226,
+      "four": 2112,
+      "counts": {
+        "before": 2,
+        "thereafter": 1,
+        "samad": 1
+      },
+      "site": {
+        "before": [
+          1929,
+          1942
+        ],
+        "thereafter": [
+          1942
+        ]
+      }
+    },
+    {
+      "start": 1960,
+      "end": 1998,
+      "unit": 5,
+      "chapter": 9,
+      "name": "اشفع",
+      "paragraphs": 38,
+      "words": 2162,
+      "four": 2048,
+      "counts": {
+        "letters_khls": 3,
+        "all_khls": 4
+      },
+      "site": {}
+    },
+    {
+      "start": 1999,
+      "end": 2029,
+      "unit": 5,
+      "chapter": 10,
+      "name": "افرج",
+      "paragraphs": 30,
+      "words": 1600,
+      "four": 1510,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1,
+        "samad": 1,
+        "tawhid": 11,
+        "thereafter": 1,
+        "before": 1
+      },
+      "site": {
+        "thereafter": [
+          2020
+        ],
+        "before": [
+          2020
+        ]
+      }
+    },
+    {
+      "start": 2030,
+      "end": 2067,
+      "unit": 5,
+      "chapter": 11,
+      "name": "ارجي",
+      "paragraphs": 37,
+      "words": 1914,
+      "four": 1803,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1,
+        "thereafter": 1,
+        "before": 1,
+        "samad": 1
+      },
+      "site": {
+        "thereafter": [
+          2050
+        ],
+        "before": [
+          2050
+        ]
+      }
+    },
+    {
+      "start": 2068,
+      "end": 2100,
+      "unit": 5,
+      "chapter": 12,
+      "name": "اصحب",
+      "paragraphs": 32,
+      "words": 1774,
+      "four": 1678,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1,
+        "thereafter": 1,
+        "samad": 1
+      },
+      "site": {
+        "thereafter": [
+          2087
+        ]
+      }
+    },
+    {
+      "start": 2101,
+      "end": 2125,
+      "unit": 5,
+      "chapter": 13,
+      "name": "ابهج",
+      "paragraphs": 24,
+      "words": 1742,
+      "four": 1670,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1,
+        "tawhid": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 2126,
+      "end": 2151,
+      "unit": 5,
+      "chapter": 14,
+      "name": "ادلل",
+      "paragraphs": 25,
+      "words": 1681,
+      "four": 1606,
+      "counts": {
+        "letters_khls": 2,
+        "all_khls": 2
+      },
+      "site": {}
+    },
+    {
+      "start": 2152,
+      "end": 2186,
+      "unit": 5,
+      "chapter": 15,
+      "name": "اغني",
+      "paragraphs": 34,
+      "words": 1790,
+      "four": 1688,
+      "counts": {
+        "letters_khls": 2,
+        "all_khls": 2,
+        "thereafter": 1,
+        "before": 1
+      },
+      "site": {
+        "thereafter": [
+          2171
+        ],
+        "before": [
+          2171
+        ]
+      }
+    },
+    {
+      "start": 2187,
+      "end": 2219,
+      "unit": 5,
+      "chapter": 16,
+      "name": "اهدي",
+      "paragraphs": 32,
+      "words": 1695,
+      "four": 1599,
+      "counts": {
+        "thereafter": 1,
+        "before": 1,
+        "samad": 1
+      },
+      "site": {
+        "thereafter": [
+          2205
+        ],
+        "before": [
+          2205
+        ]
+      }
+    },
+    {
+      "start": 2220,
+      "end": 2252,
+      "unit": 5,
+      "chapter": 17,
+      "name": "اقلب",
+      "paragraphs": 32,
+      "words": 1738,
+      "four": 1642,
+      "counts": {
+        "samad": 4
+      },
+      "site": {}
+    },
+    {
+      "start": 2253,
+      "end": 2285,
+      "unit": 5,
+      "chapter": 18,
+      "name": "اطلب",
+      "paragraphs": 32,
+      "words": 1679,
+      "four": 1583,
+      "counts": {
+        "samad": 3,
+        "thereafter": 1,
+        "before": 1,
+        "tawhid": 1
+      },
+      "site": {
+        "thereafter": [
+          2273
+        ],
+        "before": [
+          2273
+        ]
+      }
+    },
+    {
+      "start": 2286,
+      "end": 2317,
+      "unit": 5,
+      "chapter": 19,
+      "name": "انفس",
+      "paragraphs": 31,
+      "words": 1674,
+      "four": 1581,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1,
+        "thereafter": 1,
+        "before": 1
+      },
+      "site": {
+        "thereafter": [
+          2307
+        ],
+        "before": [
+          2307
+        ]
+      }
+    },
+    {
+      "start": 2318,
+      "end": 2356,
+      "unit": 6,
+      "chapter": 1,
+      "name": "اكفل",
+      "paragraphs": 38,
+      "words": 2241,
+      "four": 2127,
+      "counts": {
+        "samad": 1,
+        "thereafter": 1,
+        "before": 1,
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {
+        "thereafter": [
+          2336
+        ],
+        "before": [
+          2336
+        ]
+      }
+    },
+    {
+      "start": 2357,
+      "end": 2384,
+      "unit": 6,
+      "chapter": 2,
+      "name": "اديل",
+      "paragraphs": 27,
+      "words": 1375,
+      "four": 1294,
+      "counts": {
+        "samad": 3
+      },
+      "site": {}
+    },
+    {
+      "start": 2385,
+      "end": 2415,
+      "unit": 6,
+      "chapter": 3,
+      "name": "اطرز",
+      "paragraphs": 30,
+      "words": 1539,
+      "four": 1449,
+      "counts": {
+        "samad": 1,
+        "tawhid": 2
+      },
+      "site": {}
+    },
+    {
+      "start": 2416,
+      "end": 2443,
+      "unit": 6,
+      "chapter": 4,
+      "name": "انبل",
+      "paragraphs": 27,
+      "words": 1568,
+      "four": 1487,
+      "counts": {
+        "samad": 3,
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 2444,
+      "end": 2469,
+      "unit": 6,
+      "chapter": 5,
+      "name": "اصرخ",
+      "paragraphs": 25,
+      "words": 1788,
+      "four": 1713,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 2470,
+      "end": 2500,
+      "unit": 6,
+      "chapter": 6,
+      "name": "اءمن",
+      "paragraphs": 30,
+      "words": 1552,
+      "four": 1462,
+      "counts": {
+        "samad": 2,
+        "before": 1
+      },
+      "site": {
+        "before": [
+          2489
+        ]
+      }
+    },
+    {
+      "start": 2501,
+      "end": 2533,
+      "unit": 6,
+      "chapter": 7,
+      "name": "ارئف",
+      "paragraphs": 32,
+      "words": 1679,
+      "four": 1584,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1,
+        "samad": 1,
+        "tawhid": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 2534,
+      "end": 2547,
+      "unit": 6,
+      "chapter": 8,
+      "name": "اعطف",
+      "paragraphs": 13,
+      "words": 818,
+      "four": 779,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 2548,
+      "end": 2571,
+      "unit": 6,
+      "chapter": 9,
+      "name": "اكون",
+      "paragraphs": 23,
+      "words": 1588,
+      "four": 1520,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 2572,
+      "end": 2597,
+      "unit": 6,
+      "chapter": 10,
+      "name": "ابين",
+      "paragraphs": 25,
+      "words": 1574,
+      "four": 1500,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 2598,
+      "end": 2626,
+      "unit": 6,
+      "chapter": 11,
+      "name": "القن",
+      "paragraphs": 28,
+      "words": 1491,
+      "four": 1407,
+      "counts": {
+        "samad": 2,
+        "tawhid": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 2627,
+      "end": 2656,
+      "unit": 6,
+      "chapter": 12,
+      "name": "اهون",
+      "paragraphs": 29,
+      "words": 1632,
+      "four": 1545,
+      "counts": {
+        "samad": 3,
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 2657,
+      "end": 2684,
+      "unit": 6,
+      "chapter": 13,
+      "name": "اثني",
+      "paragraphs": 27,
+      "words": 1578,
+      "four": 1497,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 2685,
+      "end": 2704,
+      "unit": 6,
+      "chapter": 14,
+      "name": "اذين",
+      "paragraphs": 19,
+      "words": 1221,
+      "four": 1164,
+      "counts": {
+        "thereafter": 1,
+        "before": 1
+      },
+      "site": {
+        "thereafter": [
+          2695
+        ],
+        "before": [
+          2695
+        ]
+      }
+    },
+    {
+      "start": 2705,
+      "end": 2739,
+      "unit": 6,
+      "chapter": 15,
+      "name": "اعلن",
+      "paragraphs": 34,
+      "words": 1814,
+      "four": 1712,
+      "counts": {
+        "samad": 2
+      },
+      "site": {}
+    },
+    {
+      "start": 2740,
+      "end": 2769,
+      "unit": 6,
+      "chapter": 16,
+      "name": "اسرر",
+      "paragraphs": 29,
+      "words": 1713,
+      "four": 1626,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1,
+        "samad": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 2770,
+      "end": 2797,
+      "unit": 6,
+      "chapter": 17,
+      "name": "اقسم",
+      "paragraphs": 27,
+      "words": 1575,
+      "four": 1495,
+      "counts": {
+        "samad": 1,
+        "letters_khls": 1,
+        "all_khls": 1,
+        "tawhid": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 2798,
+      "end": 2821,
+      "unit": 6,
+      "chapter": 18,
+      "name": "ابرر",
+      "paragraphs": 23,
+      "words": 1580,
+      "four": 1511,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1,
+        "before": 1
+      },
+      "site": {
+        "before": [
+          2817
+        ]
+      }
+    },
+    {
+      "start": 2822,
+      "end": 2857,
+      "unit": 8,
+      "chapter": 1,
+      "name": "ارشد",
+      "paragraphs": 35,
+      "words": 1949,
+      "four": 1844,
+      "counts": {
+        "samad": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 2858,
+      "end": 2886,
+      "unit": 8,
+      "chapter": 2,
+      "name": "ارصد",
+      "paragraphs": 28,
+      "words": 1676,
+      "four": 1592,
+      "counts": {
+        "samad": 2
+      },
+      "site": {}
+    },
+    {
+      "start": 2887,
+      "end": 2912,
+      "unit": 8,
+      "chapter": 3,
+      "name": "اعمد",
+      "paragraphs": 25,
+      "words": 1763,
+      "four": 1688,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 2913,
+      "end": 2950,
+      "unit": 8,
+      "chapter": 4,
+      "name": "اشهد",
+      "paragraphs": 37,
+      "words": 2115,
+      "four": 2004,
+      "counts": {
+        "before": 1,
+        "samad": 1,
+        "tawhid": 1,
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {
+        "before": [
+          2928
+        ]
+      }
+    },
+    {
+      "start": 2951,
+      "end": 2981,
+      "unit": 8,
+      "chapter": 5,
+      "name": "ابشر",
+      "paragraphs": 30,
+      "words": 1649,
+      "four": 1559,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1,
+        "samad": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 2982,
+      "end": 3017,
+      "unit": 8,
+      "chapter": 6,
+      "name": "انذر",
+      "paragraphs": 35,
+      "words": 1838,
+      "four": 1733,
+      "counts": {
+        "samad": 1,
+        "tawhid": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 3018,
+      "end": 3063,
+      "unit": 8,
+      "chapter": 7,
+      "name": "اذخر",
+      "paragraphs": 45,
+      "words": 1950,
+      "four": 1815,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 3064,
+      "end": 3100,
+      "unit": 8,
+      "chapter": 8,
+      "name": "اكنز",
+      "paragraphs": 36,
+      "words": 1705,
+      "four": 1597,
+      "counts": {
+        "samad": 2,
+        "before": 2,
+        "thereafter": 1
+      },
+      "site": {
+        "before": [
+          3086,
+          3089
+        ],
+        "thereafter": [
+          3089
+        ]
+      }
+    },
+    {
+      "start": 3101,
+      "end": 3136,
+      "unit": 8,
+      "chapter": 9,
+      "name": "اعظم",
+      "paragraphs": 35,
+      "words": 1828,
+      "four": 1723,
+      "counts": {
+        "samad": 1,
+        "thereafter": 1,
+        "before": 1
+      },
+      "site": {
+        "thereafter": [
+          3124
+        ],
+        "before": [
+          3124
+        ]
+      }
+    },
+    {
+      "start": 3137,
+      "end": 3176,
+      "unit": 8,
+      "chapter": 10,
+      "name": "اقصم",
+      "paragraphs": 39,
+      "words": 1930,
+      "four": 1813,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1,
+        "samad": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 3177,
+      "end": 3198,
+      "unit": 8,
+      "chapter": 11,
+      "name": "اسلم",
+      "paragraphs": 21,
+      "words": 1632,
+      "four": 1569,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 3199,
+      "end": 3227,
+      "unit": 8,
+      "chapter": 12,
+      "name": "احفظ",
+      "paragraphs": 28,
+      "words": 1480,
+      "four": 1396,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 3228,
+      "end": 3258,
+      "unit": 8,
+      "chapter": 13,
+      "name": "اشكر",
+      "paragraphs": 30,
+      "words": 1859,
+      "four": 1769,
+      "counts": {
+        "tawhid": 1,
+        "samad": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 3259,
+      "end": 3291,
+      "unit": 8,
+      "chapter": 14,
+      "name": "اضرر",
+      "paragraphs": 32,
+      "words": 1620,
+      "four": 1524,
+      "counts": {
+        "samad": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 3292,
+      "end": 3320,
+      "unit": 8,
+      "chapter": 15,
+      "name": "اخذ",
+      "paragraphs": 28,
+      "words": 1522,
+      "four": 1438,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 3321,
+      "end": 3355,
+      "unit": 8,
+      "chapter": 16,
+      "name": "ابعد",
+      "paragraphs": 34,
+      "words": 1780,
+      "four": 1678,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1,
+        "samad": 1,
+        "before": 1,
+        "tawhid": 2
+      },
+      "site": {
+        "before": [
+          3339
+        ]
+      }
+    },
+    {
+      "start": 3356,
+      "end": 3383,
+      "unit": 8,
+      "chapter": 17,
+      "name": "اشرف",
+      "paragraphs": 27,
+      "words": 1509,
+      "four": 1428,
+      "counts": {
+        "samad": 1,
+        "thereafter": 1,
+        "before": 1
+      },
+      "site": {
+        "thereafter": [
+          3376
+        ],
+        "before": [
+          3376
+        ]
+      }
+    },
+    {
+      "start": 3384,
+      "end": 3415,
+      "unit": 8,
+      "chapter": 18,
+      "name": "اكفي",
+      "paragraphs": 31,
+      "words": 1738,
+      "four": 1645,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1,
+        "before": 1,
+        "samad": 1,
+        "tawhid": 1
+      },
+      "site": {
+        "before": [
+          3400
+        ]
+      }
+    },
+    {
+      "start": 3416,
+      "end": 3437,
+      "unit": 8,
+      "chapter": 19,
+      "name": "ادعي",
+      "paragraphs": 21,
+      "words": 1682,
+      "four": 1619,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 3438,
+      "end": 3468,
+      "unit": 9,
+      "chapter": 1,
+      "name": "ارهب",
+      "paragraphs": 30,
+      "words": 1435,
+      "four": 1345,
+      "counts": {
+        "samad": 1,
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 3469,
+      "end": 3497,
+      "unit": 9,
+      "chapter": 2,
+      "name": "اقصد",
+      "paragraphs": 28,
+      "words": 1566,
+      "four": 1482,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 3498,
+      "end": 3527,
+      "unit": 9,
+      "chapter": 3,
+      "name": "افطر",
+      "paragraphs": 29,
+      "words": 1535,
+      "four": 1448,
+      "counts": {
+        "samad": 2
+      },
+      "site": {}
+    },
+    {
+      "start": 3528,
+      "end": 3558,
+      "unit": 9,
+      "chapter": 4,
+      "name": "اسخر",
+      "paragraphs": 30,
+      "words": 1519,
+      "four": 1429,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 3559,
+      "end": 3593,
+      "unit": 9,
+      "chapter": 5,
+      "name": "احسب",
+      "paragraphs": 34,
+      "words": 1676,
+      "four": 1574,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 3594,
+      "end": 3623,
+      "unit": 9,
+      "chapter": 6,
+      "name": "اجبر",
+      "paragraphs": 29,
+      "words": 1430,
+      "four": 1343,
+      "counts": {
+        "samad": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 3624,
+      "end": 3652,
+      "unit": 9,
+      "chapter": 7,
+      "name": "امهل",
+      "paragraphs": 28,
+      "words": 1440,
+      "four": 1356,
+      "counts": {
+        "samad": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 3653,
+      "end": 3677,
+      "unit": 9,
+      "chapter": 8,
+      "name": "ارسل",
+      "paragraphs": 24,
+      "words": 1345,
+      "four": 1273,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 3678,
+      "end": 3708,
+      "unit": 9,
+      "chapter": 9,
+      "name": "ارئي",
+      "paragraphs": 30,
+      "words": 1655,
+      "four": 1565,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 3709,
+      "end": 3740,
+      "unit": 9,
+      "chapter": 10,
+      "name": "اموت",
+      "paragraphs": 31,
+      "words": 1519,
+      "four": 1426,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 3741,
+      "end": 3766,
+      "unit": 9,
+      "chapter": 11,
+      "name": "اودد",
+      "paragraphs": 25,
+      "words": 1578,
+      "four": 1503,
+      "counts": {
+        "samad": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 3767,
+      "end": 3797,
+      "unit": 9,
+      "chapter": 12,
+      "name": "اشفق",
+      "paragraphs": 30,
+      "words": 1875,
+      "four": 1785,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1,
+        "thereafter": 1,
+        "before": 1,
+        "samad": 2
+      },
+      "site": {
+        "thereafter": [
+          3783
+        ],
+        "before": [
+          3783
+        ]
+      }
+    },
+    {
+      "start": 3798,
+      "end": 3826,
+      "unit": 9,
+      "chapter": 13,
+      "name": "ارفق",
+      "paragraphs": 28,
+      "words": 1622,
+      "four": 1538,
+      "counts": {
+        "letters_khls": 2,
+        "all_khls": 2,
+        "samad": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 3827,
+      "end": 3850,
+      "unit": 9,
+      "chapter": 14,
+      "name": "اكلئي",
+      "paragraphs": 23,
+      "words": 1655,
+      "four": 1586,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 3851,
+      "end": 3881,
+      "unit": 9,
+      "chapter": 15,
+      "name": "ارعئي",
+      "paragraphs": 30,
+      "words": 1994,
+      "four": 1904,
+      "counts": {
+        "samad": 1,
+        "tawhid": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 3882,
+      "end": 3912,
+      "unit": 9,
+      "chapter": 16,
+      "name": "افلق",
+      "paragraphs": 30,
+      "words": 2040,
+      "four": 1950,
+      "counts": {
+        "letters_khls": 3,
+        "all_khls": 5
+      },
+      "site": {}
+    },
+    {
+      "start": 3913,
+      "end": 3944,
+      "unit": 9,
+      "chapter": 18,
+      "name": "افتق",
+      "paragraphs": 31,
+      "words": 1956,
+      "four": 1863,
+      "counts": {
+        "letters_khls": 3,
+        "all_khls": 3,
+        "thereafter": 1,
+        "before": 1
+      },
+      "site": {
+        "thereafter": [
+          3936
+        ],
+        "before": [
+          3936
+        ]
+      }
+    },
+    {
+      "start": 3945,
+      "end": 3973,
+      "unit": 9,
+      "chapter": 19,
+      "name": "اسبق",
+      "paragraphs": 28,
+      "words": 1658,
+      "four": 1574,
+      "counts": {
+        "samad": 2,
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 3974,
+      "end": 4009,
+      "unit": 10,
+      "chapter": 1,
+      "name": "اسمق",
+      "paragraphs": 35,
+      "words": 1653,
+      "four": 1548,
+      "counts": {
+        "thereafter": 2,
+        "before": 1,
+        "samad": 1
+      },
+      "site": {
+        "thereafter": [
+          3999
+        ],
+        "before": [
+          3999
+        ]
+      }
+    },
+    {
+      "start": 4010,
+      "end": 4028,
+      "unit": 10,
+      "chapter": 2,
+      "name": "ارتح",
+      "paragraphs": 18,
+      "words": 1527,
+      "four": 1473,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 4029,
+      "end": 4060,
+      "unit": 10,
+      "chapter": 3,
+      "name": "اسوي",
+      "paragraphs": 31,
+      "words": 1614,
+      "four": 1521,
+      "counts": {
+        "samad": 2,
+        "thereafter": 1,
+        "before": 1
+      },
+      "site": {
+        "thereafter": [
+          4050
+        ],
+        "before": [
+          4050
+        ]
+      }
+    },
+    {
+      "start": 4061,
+      "end": 4093,
+      "unit": 10,
+      "chapter": 4,
+      "name": "اسف",
+      "paragraphs": 32,
+      "words": 1846,
+      "four": 1750,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1,
+        "samad": 2
+      },
+      "site": {}
+    },
+    {
+      "start": 4094,
+      "end": 4120,
+      "unit": 10,
+      "chapter": 5,
+      "name": "انقم",
+      "paragraphs": 26,
+      "words": 1566,
+      "four": 1488,
+      "counts": {
+        "samad": 1,
+        "before": 1,
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {
+        "before": [
+          4111
+        ]
+      }
+    },
+    {
+      "start": 4121,
+      "end": 4139,
+      "unit": 10,
+      "chapter": 6,
+      "name": "احيط",
+      "paragraphs": 18,
+      "words": 1493,
+      "four": 1439,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 4140,
+      "end": 4156,
+      "unit": 10,
+      "chapter": 7,
+      "name": "امقت",
+      "paragraphs": 16,
+      "words": 1472,
+      "four": 1424,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 4157,
+      "end": 4189,
+      "unit": 10,
+      "chapter": 8,
+      "name": "الهم",
+      "paragraphs": 32,
+      "words": 1553,
+      "four": 1457,
+      "counts": {
+        "samad": 1,
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 4190,
+      "end": 4220,
+      "unit": 10,
+      "chapter": 9,
+      "name": "اعرف",
+      "paragraphs": 30,
+      "words": 1642,
+      "four": 1552,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 4221,
+      "end": 4251,
+      "unit": 10,
+      "chapter": 10,
+      "name": "اوصف",
+      "paragraphs": 30,
+      "words": 1553,
+      "four": 1463,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 4252,
+      "end": 4285,
+      "unit": 10,
+      "chapter": 11,
+      "name": "انعت",
+      "paragraphs": 33,
+      "words": 1717,
+      "four": 1618,
+      "counts": {
+        "letters_khls": 2,
+        "all_khls": 2
+      },
+      "site": {}
+    },
+    {
+      "start": 4286,
+      "end": 4316,
+      "unit": 10,
+      "chapter": 12,
+      "name": "ازرع",
+      "paragraphs": 30,
+      "words": 1540,
+      "four": 1450,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1,
+        "samad": 2
+      },
+      "site": {}
+    },
+    {
+      "start": 4317,
+      "end": 4345,
+      "unit": 10,
+      "chapter": 13,
+      "name": "ازرء",
+      "paragraphs": 28,
+      "words": 1580,
+      "four": 1496,
+      "counts": {
+        "samad": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 4346,
+      "end": 4379,
+      "unit": 10,
+      "chapter": 14,
+      "name": "ازل",
+      "paragraphs": 33,
+      "words": 1665,
+      "four": 1566,
+      "counts": {
+        "before": 1,
+        "samad": 3
+      },
+      "site": {
+        "before": [
+          4360
+        ]
+      }
+    },
+    {
+      "start": 4380,
+      "end": 4410,
+      "unit": 10,
+      "chapter": 15,
+      "name": "اكبر",
+      "paragraphs": 30,
+      "words": 1727,
+      "four": 1637,
+      "counts": {
+        "samad": 1,
+        "tawhid": 2
+      },
+      "site": {}
+    },
+    {
+      "start": 4411,
+      "end": 4446,
+      "unit": 10,
+      "chapter": 16,
+      "name": "ابذخ",
+      "paragraphs": 35,
+      "words": 1683,
+      "four": 1578,
+      "counts": {
+        "samad": 2,
+        "thereafter": 1,
+        "before": 2
+      },
+      "site": {
+        "thereafter": [
+          4431
+        ],
+        "before": [
+          4431
+        ]
+      }
+    },
+    {
+      "start": 4447,
+      "end": 4476,
+      "unit": 10,
+      "chapter": 17,
+      "name": "اضمن",
+      "paragraphs": 29,
+      "words": 1629,
+      "four": 1542,
+      "counts": {
+        "samad": 1,
+        "tawhid": 2
+      },
+      "site": {}
+    },
+    {
+      "start": 4477,
+      "end": 4513,
+      "unit": 10,
+      "chapter": 18,
+      "name": "امر",
+      "paragraphs": 36,
+      "words": 3438,
+      "four": 3330,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 4514,
+      "end": 4544,
+      "unit": 10,
+      "chapter": 19,
+      "name": "انهي",
+      "paragraphs": 30,
+      "words": 1680,
+      "four": 1590,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1,
+        "samad": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 4545,
+      "end": 4575,
+      "unit": 11,
+      "chapter": 1,
+      "name": "اقسط",
+      "paragraphs": 30,
+      "words": 1615,
+      "four": 1525,
+      "counts": {
+        "samad": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 4576,
+      "end": 4605,
+      "unit": 11,
+      "chapter": 2,
+      "name": "اسرح",
+      "paragraphs": 29,
+      "words": 1595,
+      "four": 1508,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1,
+        "samad": 1,
+        "tawhid": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 4606,
+      "end": 4639,
+      "unit": 11,
+      "chapter": 3,
+      "name": "انعم",
+      "paragraphs": 33,
+      "words": 1946,
+      "four": 1847,
+      "counts": {
+        "thereafter": 2,
+        "before": 1,
+        "samad": 2
+      },
+      "site": {
+        "thereafter": [
+          4621
+        ],
+        "before": [
+          4621
+        ]
+      }
+    },
+    {
+      "start": 4640,
+      "end": 4669,
+      "unit": 11,
+      "chapter": 4,
+      "name": "اقني",
+      "paragraphs": 29,
+      "words": 1601,
+      "four": 1514,
+      "counts": {
+        "samad": 2,
+        "thereafter": 2,
+        "before": 1
+      },
+      "site": {
+        "thereafter": [
+          4657
+        ],
+        "before": [
+          4657
+        ]
+      }
+    },
+    {
+      "start": 4670,
+      "end": 4697,
+      "unit": 11,
+      "chapter": 5,
+      "name": "انجي",
+      "paragraphs": 27,
+      "words": 1710,
+      "four": 1629,
+      "counts": {
+        "samad": 1,
+        "thereafter": 1,
+        "before": 1,
+        "letters_khls": 2,
+        "all_khls": 2
+      },
+      "site": {
+        "thereafter": [
+          4687
+        ],
+        "before": [
+          4687
+        ]
+      }
+    },
+    {
+      "start": 4698,
+      "end": 4733,
+      "unit": 11,
+      "chapter": 6,
+      "name": "اسبب",
+      "paragraphs": 35,
+      "words": 1804,
+      "four": 1699,
+      "counts": {
+        "samad": 1,
+        "thereafter": 1,
+        "before": 1,
+        "tawhid": 1
+      },
+      "site": {
+        "thereafter": [
+          4721
+        ],
+        "before": [
+          4721
+        ]
+      }
+    },
+    {
+      "start": 4734,
+      "end": 4780,
+      "unit": 11,
+      "chapter": 8,
+      "name": "اعقب",
+      "paragraphs": 46,
+      "words": 2269,
+      "four": 2131,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 4781,
+      "end": 4809,
+      "unit": 11,
+      "chapter": 9,
+      "name": "ارتب",
+      "paragraphs": 28,
+      "words": 1834,
+      "four": 1750,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 4810,
+      "end": 4847,
+      "unit": 11,
+      "chapter": 10,
+      "name": "انظم",
+      "paragraphs": 37,
+      "words": 1983,
+      "four": 1872,
+      "counts": {
+        "letters_khls": 2,
+        "all_khls": 2,
+        "samad": 2,
+        "thereafter": 2,
+        "before": 1,
+        "tawhid": 1
+      },
+      "site": {
+        "thereafter": [
+          4830
+        ],
+        "before": [
+          4830
+        ]
+      }
+    },
+    {
+      "start": 4848,
+      "end": 4883,
+      "unit": 11,
+      "chapter": 11,
+      "name": "اكتب",
+      "paragraphs": 35,
+      "words": 1752,
+      "four": 1647,
+      "counts": {
+        "samad": 1,
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 4884,
+      "end": 4912,
+      "unit": 11,
+      "chapter": 12,
+      "name": "اذهب",
+      "paragraphs": 28,
+      "words": 1546,
+      "four": 1462,
+      "counts": {
+        "samad": 2
+      },
+      "site": {}
+    },
+    {
+      "start": 4913,
+      "end": 4929,
+      "unit": 11,
+      "chapter": 13,
+      "name": "امدد",
+      "paragraphs": 16,
+      "words": 1459,
+      "four": 1411,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 4930,
+      "end": 4958,
+      "unit": 11,
+      "chapter": 14,
+      "name": "اظلل",
+      "paragraphs": 28,
+      "words": 1284,
+      "four": 1200,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1,
+        "samad": 2,
+        "thereafter": 1,
+        "before": 1
+      },
+      "site": {
+        "thereafter": [
+          4949
+        ],
+        "before": [
+          4949
+        ]
+      }
+    },
+    {
+      "start": 4959,
+      "end": 4986,
+      "unit": 11,
+      "chapter": 15,
+      "name": "ابني",
+      "paragraphs": 27,
+      "words": 1320,
+      "four": 1239,
+      "counts": {
+        "tawhid": 3,
+        "thereafter": 1,
+        "before": 1
+      },
+      "site": {
+        "thereafter": [
+          4974
+        ],
+        "before": [
+          4974
+        ]
+      }
+    },
+    {
+      "start": 4987,
+      "end": 5015,
+      "unit": 11,
+      "chapter": 16,
+      "name": "اتوب",
+      "paragraphs": 28,
+      "words": 1526,
+      "four": 1442,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1,
+        "samad": 2,
+        "thereafter": 1,
+        "before": 1,
+        "tawhid": 1
+      },
+      "site": {
+        "thereafter": [
+          5002
+        ],
+        "before": [
+          5002
+        ]
+      }
+    },
+    {
+      "start": 5016,
+      "end": 5046,
+      "unit": 15,
+      "chapter": 13,
+      "name": "اغيث",
+      "paragraphs": 30,
+      "words": 1648,
+      "four": 1558,
+      "counts": {
+        "samad": 3,
+        "thereafter": 2,
+        "before": 1
+      },
+      "site": {
+        "thereafter": [
+          5036
+        ],
+        "before": [
+          5036
+        ]
+      }
+    },
+    {
+      "start": 5047,
+      "end": 5073,
+      "unit": 16,
+      "chapter": 7,
+      "name": "اهزء",
+      "paragraphs": 26,
+      "words": 1808,
+      "four": 1730,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 5074,
+      "end": 5079,
+      "unit": 16,
+      "chapter": 13,
+      "name": "",
+      "paragraphs": 5,
+      "words": 345,
+      "four": 330,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 5080,
+      "end": 5083,
+      "unit": 16,
+      "chapter": 14,
+      "name": "",
+      "paragraphs": 3,
+      "words": 165,
+      "four": 156,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 5084,
+      "end": 5087,
+      "unit": 16,
+      "chapter": 15,
+      "name": "",
+      "paragraphs": 3,
+      "words": 198,
+      "four": 189,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 5088,
+      "end": 5091,
+      "unit": 16,
+      "chapter": 17,
+      "name": "",
+      "paragraphs": 3,
+      "words": 111,
+      "four": 102,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 5092,
+      "end": 5095,
+      "unit": 16,
+      "chapter": 18,
+      "name": "",
+      "paragraphs": 3,
+      "words": 129,
+      "four": 120,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 5096,
+      "end": 5101,
+      "unit": 16,
+      "chapter": 19,
+      "name": "",
+      "paragraphs": 5,
+      "words": 250,
+      "four": 235,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 5102,
+      "end": 5106,
+      "unit": 17,
+      "chapter": 1,
+      "name": "",
+      "paragraphs": 4,
+      "words": 167,
+      "four": 155,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 5107,
+      "end": 5113,
+      "unit": 17,
+      "chapter": 1,
+      "name": "",
+      "paragraphs": 6,
+      "words": 232,
+      "four": 214,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 5114,
+      "end": 5125,
+      "unit": 17,
+      "chapter": 4,
+      "name": "",
+      "paragraphs": 11,
+      "words": 555,
+      "four": 522,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 5126,
+      "end": 5130,
+      "unit": 17,
+      "chapter": 11,
+      "name": "",
+      "paragraphs": 4,
+      "words": 192,
+      "four": 180,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 5131,
+      "end": 5137,
+      "unit": 17,
+      "chapter": 15,
+      "name": "",
+      "paragraphs": 6,
+      "words": 305,
+      "four": 287,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 5138,
+      "end": 5139,
+      "unit": 17,
+      "chapter": 16,
+      "name": "",
+      "paragraphs": 1,
+      "words": 42,
+      "four": 39,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 5140,
+      "end": 5148,
+      "unit": 18,
+      "chapter": 3,
+      "name": "",
+      "paragraphs": 8,
+      "words": 268,
+      "four": 244,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 5149,
+      "end": 5153,
+      "unit": 18,
+      "chapter": 13,
+      "name": "",
+      "paragraphs": 4,
+      "words": 149,
+      "four": 137,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 5154,
+      "end": 5180,
+      "unit": 18,
+      "chapter": 17,
+      "name": "ابرء",
+      "paragraphs": 26,
+      "words": 1915,
+      "four": 1837,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 5181,
+      "end": 5204,
+      "unit": 19,
+      "chapter": 7,
+      "name": "اءثر",
+      "paragraphs": 23,
+      "words": 1489,
+      "four": 1420,
+      "counts": {
+        "letters_khls": 1,
+        "all_khls": 1,
+        "samad": 1,
+        "thereafter": 2,
+        "before": 1
+      },
+      "site": {
+        "thereafter": [
+          5194
+        ],
+        "before": [
+          5194
+        ]
+      }
+    },
+    {
+      "start": 5205,
+      "end": 5239,
+      "unit": 19,
+      "chapter": 8,
+      "name": "اتقن",
+      "paragraphs": 34,
+      "words": 2207,
+      "four": 2105,
+      "counts": {
+        "samad": 1
+      },
+      "site": {}
+    },
+    {
+      "start": 5240,
+      "end": 5263,
+      "unit": 19,
+      "chapter": 12,
+      "name": "احتم",
+      "paragraphs": 23,
+      "words": 1538,
+      "four": 1469,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 5264,
+      "end": 5287,
+      "unit": 19,
+      "chapter": 13,
+      "name": "انمني",
+      "paragraphs": 23,
+      "words": 2207,
+      "four": 2138,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 5288,
+      "end": 5301,
+      "unit": 19,
+      "chapter": 14,
+      "name": "احوز",
+      "paragraphs": 13,
+      "words": 1136,
+      "four": 1097,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 5302,
+      "end": 5325,
+      "unit": 19,
+      "chapter": 15,
+      "name": "افرش",
+      "paragraphs": 23,
+      "words": 1927,
+      "four": 1858,
+      "counts": {
+        "tawhid": 1,
+        "samad": 2
+      },
+      "site": {}
+    },
+    {
+      "start": 5326,
+      "end": 5355,
+      "unit": 19,
+      "chapter": 17,
+      "name": "افيئي",
+      "paragraphs": 29,
+      "words": 2274,
+      "four": 2187,
+      "counts": {},
+      "site": {}
+    },
+    {
+      "start": 5356,
+      "end": 5377,
+      "unit": 19,
+      "chapter": 18,
+      "name": "ابير",
+      "paragraphs": 21,
+      "words": 1596,
+      "four": 1533,
+      "counts": {
+        "letters_khls": 2,
+        "all_khls": 2
+      },
+      "site": {}
+    }
+  ]
+}
