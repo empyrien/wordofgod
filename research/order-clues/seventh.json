@@ -1,0 +1,5715 @@
+{
+  "note": "Distinct spelling types, no frequency weighting. Pairs unordered with repetition. Score of 24 labels positions even when words repeat. A 14-set is a selection of 14 different Eastern letters. No probability claim.",
+  "goals": [
+    19,
+    28,
+    31,
+    49,
+    66,
+    95,
+    99,
+    110,
+    111,
+    114,
+    120,
+    139,
+    202,
+    313,
+    361,
+    662,
+    693,
+    1000,
+    1002,
+    1111,
+    2041
+  ],
+  "phrase": {
+    "letters": "المصركهيعطسحقن",
+    "sum": 693,
+    "prefix": "صراطعليحق",
+    "prefix_value": 518,
+    "missing_value": 175,
+    "variants": {
+      "نمسكه": {
+        "n": 14,
+        "distinct": 14,
+        "total": 693,
+        "missing": "",
+        "extra": "",
+        "exact_set": true
+      },
+      "منسكه": {
+        "n": 14,
+        "distinct": 14,
+        "total": 693,
+        "missing": "",
+        "extra": "",
+        "exact_set": true
+      },
+      "تمسكه": {
+        "n": 14,
+        "distinct": 14,
+        "total": 1043,
+        "missing": "ن",
+        "extra": "ت",
+        "exact_set": false
+      },
+      "انفسكم": {
+        "n": 15,
+        "distinct": 14,
+        "total": 769,
+        "missing": "ه",
+        "extra": "ف",
+        "exact_set": false
+      },
+      "نمسك": {
+        "n": 13,
+        "distinct": 13,
+        "total": 688,
+        "missing": "ه",
+        "extra": "",
+        "exact_set": false
+      },
+      "نسكه": {
+        "n": 13,
+        "distinct": 13,
+        "total": 653,
+        "missing": "م",
+        "extra": "",
+        "exact_set": false
+      }
+    },
+    "letters_left": 19,
+    "distinct_five_sets": 2,
+    "five_sets": [
+      "بجمنف",
+      "هكمنس"
+    ],
+    "orders_per_set": 120,
+    "subset_count": 40116600,
+    "totals": 5516,
+    "min": 195,
+    "max": 5800,
+    "at_693": 269,
+    "at_most_693": 48909,
+    "every_named_total": {
+      "19": 0,
+      "28": 0,
+      "31": 0,
+      "49": 0,
+      "66": 0,
+      "95": 0,
+      "99": 0,
+      "110": 0,
+      "111": 0,
+      "114": 0,
+      "120": 0,
+      "139": 0,
+      "202": 0,
+      "313": 12,
+      "361": 30,
+      "662": 268,
+      "693": 269,
+      "1000": 976,
+      "1002": 980,
+      "1111": 1293,
+      "2041": 10141
+    },
+    "at_693_with_one_letter_replaced": 0
+  },
+  "factorizations": [
+    [
+      1,
+      4851
+    ],
+    [
+      3,
+      1617
+    ],
+    [
+      7,
+      693
+    ],
+    [
+      9,
+      539
+    ],
+    [
+      11,
+      441
+    ],
+    [
+      21,
+      231
+    ],
+    [
+      33,
+      147
+    ],
+    [
+      49,
+      99
+    ],
+    [
+      63,
+      77
+    ]
+  ],
+  "banks": {
+    "hadti": {
+      "types": 99,
+      "values": 93,
+      "unord_pairs_with_repeat": 4950,
+      "pairs_4851": 2,
+      "factor_values": [
+        [
+          49,
+          99,
+          1,
+          2,
+          2
+        ]
+      ],
+      "attested": [
+        "القابض",
+        "الحي",
+        "المميت",
+        "المحيي",
+        "الحق",
+        "المتكبر"
+      ],
+      "candidates_if_49_known": 2,
+      "candidates_if_99_known": 1,
+      "candidates_for_last_word_total": 0,
+      "any_14_set": 496,
+      "pair_and_set_count": 3827913,
+      "letter_total_with_word": 5,
+      "fixed_goals": 2,
+      "value_19": 0,
+      "value_28": 0,
+      "value_31": 0,
+      "value_49": 1,
+      "value_66": 1,
+      "value_95": 0,
+      "value_99": 2,
+      "value_110": 0,
+      "value_111": 1,
+      "value_114": 0,
+      "value_120": 0,
+      "value_139": 1,
+      "value_202": 0,
+      "value_313": 0,
+      "value_361": 0,
+      "value_662": 0,
+      "value_693": 1,
+      "value_1000": 0,
+      "value_1002": 0,
+      "value_1111": 0,
+      "value_2041": 0
+    },
+    "hadib": {
+      "types": 100,
+      "values": 93,
+      "unord_pairs_with_repeat": 5050,
+      "pairs_4851": 1,
+      "factor_values": [
+        [
+          49,
+          99,
+          1,
+          1,
+          1
+        ]
+      ],
+      "attested": [
+        "القابض",
+        "الحي",
+        "المميت",
+        "المحيي",
+        "الحق",
+        "المتكبر"
+      ],
+      "candidates_if_49_known": 1,
+      "candidates_if_99_known": 1,
+      "candidates_for_last_word_total": 0,
+      "any_14_set": 549,
+      "pair_and_set_count": 4449375,
+      "letter_total_with_word": 3,
+      "fixed_goals": 1,
+      "value_19": 0,
+      "value_28": 0,
+      "value_31": 0,
+      "value_49": 1,
+      "value_66": 1,
+      "value_95": 0,
+      "value_99": 1,
+      "value_110": 0,
+      "value_111": 0,
+      "value_114": 1,
+      "value_120": 0,
+      "value_139": 1,
+      "value_202": 1,
+      "value_313": 0,
+      "value_361": 0,
+      "value_662": 0,
+      "value_693": 1,
+      "value_1000": 0,
+      "value_1002": 0,
+      "value_1111": 0,
+      "value_2041": 0
+    },
+    "circle": {
+      "types": 14,
+      "values": 13,
+      "unord_pairs_with_repeat": 105,
+      "pairs_4851": 0,
+      "factor_values": [],
+      "attested": [
+        "الحي",
+        "المتكبر"
+      ],
+      "candidates_if_49_known": 0,
+      "candidates_if_99_known": 1,
+      "candidates_for_last_word_total": 0,
+      "any_14_set": 34,
+      "pair_and_set_count": 184853,
+      "value_19": 0,
+      "value_28": 0,
+      "value_31": 0,
+      "value_49": 1,
+      "value_66": 1,
+      "value_95": 0,
+      "value_99": 0,
+      "value_110": 0,
+      "value_111": 0,
+      "value_114": 0,
+      "value_120": 0,
+      "value_139": 0,
+      "value_202": 0,
+      "value_313": 0,
+      "value_361": 0,
+      "value_662": 0,
+      "value_693": 1,
+      "value_1000": 0,
+      "value_1002": 0,
+      "value_1111": 0,
+      "value_2041": 0
+    },
+    "ch59": {
+      "types": 18,
+      "values": 18,
+      "unord_pairs_with_repeat": 171,
+      "pairs_4851": 0,
+      "factor_values": [],
+      "attested": [
+        "المتكبر"
+      ],
+      "candidates_if_49_known": 0,
+      "candidates_if_99_known": 0,
+      "candidates_for_last_word_total": 0,
+      "any_14_set": 21,
+      "pair_and_set_count": 72827,
+      "fixed_goals": 1,
+      "value_19": 0,
+      "value_28": 0,
+      "value_31": 0,
+      "value_49": 0,
+      "value_66": 1,
+      "value_95": 0,
+      "value_99": 0,
+      "value_110": 0,
+      "value_111": 0,
+      "value_114": 0,
+      "value_120": 0,
+      "value_139": 0,
+      "value_202": 0,
+      "value_313": 0,
+      "value_361": 0,
+      "value_662": 0,
+      "value_693": 1,
+      "value_1000": 0,
+      "value_1002": 0,
+      "value_1111": 0,
+      "value_2041": 0
+    },
+    "adjacent_six": {
+      "types": 6,
+      "values": 6,
+      "unord_pairs_with_repeat": 21,
+      "pairs_4851": 1,
+      "factor_values": [
+        [
+          49,
+          99,
+          1,
+          1,
+          1
+        ]
+      ],
+      "attested": [
+        "الحي"
+      ],
+      "candidates_if_49_known": 1,
+      "candidates_if_99_known": 1,
+      "candidates_for_last_word_total": 0,
+      "any_14_set": 7,
+      "pair_and_set_count": 23586,
+      "fixed_goals": 1,
+      "value_19": 0,
+      "value_28": 0,
+      "value_31": 0,
+      "value_49": 1,
+      "value_66": 0,
+      "value_95": 0,
+      "value_99": 1,
+      "value_110": 0,
+      "value_111": 0,
+      "value_114": 0,
+      "value_120": 0,
+      "value_139": 0,
+      "value_202": 0,
+      "value_313": 0,
+      "value_361": 0,
+      "value_662": 0,
+      "value_693": 0,
+      "value_1000": 0,
+      "value_1002": 0,
+      "value_1111": 0,
+      "value_2041": 0
+    },
+    "observed": {
+      "types": 6,
+      "values": 6,
+      "unord_pairs_with_repeat": 21,
+      "pairs_4851": 1,
+      "factor_values": [
+        [
+          49,
+          99,
+          1,
+          1,
+          1
+        ]
+      ],
+      "attested": [
+        "القابض",
+        "الحي",
+        "المميت",
+        "المحيي",
+        "المحي",
+        "الحق"
+      ],
+      "candidates_if_49_known": 1,
+      "candidates_if_99_known": 1,
+      "candidates_for_last_word_total": 0,
+      "any_14_set": 5,
+      "pair_and_set_count": 15577,
+      "fixed_goals": 1,
+      "value_19": 0,
+      "value_28": 0,
+      "value_31": 0,
+      "value_49": 1,
+      "value_66": 0,
+      "value_95": 0,
+      "value_99": 1,
+      "value_110": 0,
+      "value_111": 0,
+      "value_114": 0,
+      "value_120": 0,
+      "value_139": 1,
+      "value_202": 0,
+      "value_313": 0,
+      "value_361": 0,
+      "value_662": 0,
+      "value_693": 0,
+      "value_1000": 0,
+      "value_1002": 0,
+      "value_1111": 0,
+      "value_2041": 0
+    },
+    "361_opening": {
+      "types": 355,
+      "values": 250,
+      "unord_pairs_with_repeat": 63190,
+      "pairs_4851": 12,
+      "factor_values": [
+        [
+          21,
+          231,
+          1,
+          2,
+          2
+        ],
+        [
+          49,
+          99,
+          1,
+          1,
+          1
+        ],
+        [
+          63,
+          77,
+          3,
+          3,
+          9
+        ]
+      ],
+      "attested": [],
+      "candidates_if_49_known": 1,
+      "candidates_if_99_known": 1,
+      "candidates_for_last_word_total": 0,
+      "any_14_set": 8353,
+      "pair_and_set_count": 51872448,
+      "fixed_goals": 95,
+      "letter_total_with_word": 412,
+      "value_19": 2,
+      "value_28": 1,
+      "value_31": 0,
+      "value_49": 1,
+      "value_66": 2,
+      "value_95": 0,
+      "value_99": 1,
+      "value_110": 2,
+      "value_111": 6,
+      "value_114": 1,
+      "value_120": 1,
+      "value_139": 1,
+      "value_202": 0,
+      "value_313": 0,
+      "value_361": 0,
+      "value_662": 0,
+      "value_693": 0,
+      "value_1000": 0,
+      "value_1002": 0,
+      "value_1111": 0,
+      "value_2041": 0
+    },
+    "361_opening_al": {
+      "types": 355,
+      "values": 250,
+      "unord_pairs_with_repeat": 63190,
+      "pairs_4851": 2,
+      "factor_values": [
+        [
+          49,
+          99,
+          1,
+          2,
+          2
+        ]
+      ],
+      "attested": [],
+      "candidates_if_49_known": 2,
+      "candidates_if_99_known": 1,
+      "candidates_for_last_word_total": 0,
+      "any_14_set": 4333,
+      "pair_and_set_count": 32724756,
+      "letter_total_with_word": 97,
+      "fixed_goals": 7,
+      "value_19": 0,
+      "value_28": 0,
+      "value_31": 0,
+      "value_49": 1,
+      "value_66": 2,
+      "value_95": 1,
+      "value_99": 2,
+      "value_110": 1,
+      "value_111": 0,
+      "value_114": 1,
+      "value_120": 0,
+      "value_139": 1,
+      "value_202": 2,
+      "value_313": 0,
+      "value_361": 0,
+      "value_662": 1,
+      "value_693": 0,
+      "value_1000": 0,
+      "value_1002": 1,
+      "value_1111": 0,
+      "value_2041": 0
+    },
+    "361_noun": {
+      "types": 357,
+      "values": 265,
+      "unord_pairs_with_repeat": 63903,
+      "pairs_4851": 0,
+      "factor_values": [],
+      "attested": [],
+      "candidates_if_49_known": 0,
+      "candidates_if_99_known": 0,
+      "candidates_for_last_word_total": 0,
+      "any_14_set": 7472,
+      "pair_and_set_count": 52035432,
+      "fixed_goals": 47,
+      "letter_total_with_word": 681,
+      "value_19": 0,
+      "value_28": 0,
+      "value_31": 0,
+      "value_49": 0,
+      "value_66": 1,
+      "value_95": 0,
+      "value_99": 0,
+      "value_110": 1,
+      "value_111": 2,
+      "value_114": 2,
+      "value_120": 0,
+      "value_139": 0,
+      "value_202": 1,
+      "value_313": 0,
+      "value_361": 0,
+      "value_662": 0,
+      "value_693": 0,
+      "value_1000": 0,
+      "value_1002": 1,
+      "value_1111": 1,
+      "value_2041": 0
+    },
+    "361_noun_al": {
+      "types": 357,
+      "values": 265,
+      "unord_pairs_with_repeat": 63903,
+      "pairs_4851": 8,
+      "factor_values": [
+        [
+          49,
+          99,
+          4,
+          2,
+          8
+        ]
+      ],
+      "attested": [
+        "الحي",
+        "الحق"
+      ],
+      "candidates_if_49_known": 2,
+      "candidates_if_99_known": 4,
+      "candidates_for_last_word_total": 0,
+      "any_14_set": 7006,
+      "pair_and_set_count": 52916288,
+      "letter_total_with_word": 140,
+      "fixed_goals": 15,
+      "value_19": 0,
+      "value_28": 0,
+      "value_31": 0,
+      "value_49": 4,
+      "value_66": 0,
+      "value_95": 3,
+      "value_99": 2,
+      "value_110": 1,
+      "value_111": 2,
+      "value_114": 1,
+      "value_120": 1,
+      "value_139": 2,
+      "value_202": 1,
+      "value_313": 0,
+      "value_361": 0,
+      "value_662": 0,
+      "value_693": 0,
+      "value_1000": 0,
+      "value_1002": 0,
+      "value_1111": 1,
+      "value_2041": 0
+    },
+    "361_closing_1": {
+      "types": 355,
+      "values": 250,
+      "unord_pairs_with_repeat": 63190,
+      "pairs_4851": 4,
+      "factor_values": [
+        [
+          49,
+          99,
+          1,
+          1,
+          1
+        ],
+        [
+          63,
+          77,
+          1,
+          3,
+          3
+        ]
+      ],
+      "attested": [],
+      "candidates_if_49_known": 1,
+      "candidates_if_99_known": 1,
+      "candidates_for_last_word_total": 0,
+      "any_14_set": 7660,
+      "pair_and_set_count": 48424988,
+      "fixed_goals": 65,
+      "letter_total_with_word": 229,
+      "value_19": 1,
+      "value_28": 1,
+      "value_31": 0,
+      "value_49": 1,
+      "value_66": 1,
+      "value_95": 0,
+      "value_99": 1,
+      "value_110": 1,
+      "value_111": 2,
+      "value_114": 1,
+      "value_120": 1,
+      "value_139": 1,
+      "value_202": 0,
+      "value_313": 0,
+      "value_361": 0,
+      "value_662": 0,
+      "value_693": 0,
+      "value_1000": 0,
+      "value_1002": 1,
+      "value_1111": 0,
+      "value_2041": 0
+    },
+    "361_closing_1_al": {
+      "types": 355,
+      "values": 250,
+      "unord_pairs_with_repeat": 63190,
+      "pairs_4851": 0,
+      "factor_values": [],
+      "attested": [],
+      "candidates_if_49_known": 2,
+      "candidates_if_99_known": 0,
+      "candidates_for_last_word_total": 0,
+      "any_14_set": 4851,
+      "pair_and_set_count": 37819413,
+      "letter_total_with_word": 100,
+      "fixed_goals": 4,
+      "value_19": 0,
+      "value_28": 0,
+      "value_31": 0,
+      "value_49": 0,
+      "value_66": 1,
+      "value_95": 1,
+      "value_99": 2,
+      "value_110": 1,
+      "value_111": 0,
+      "value_114": 1,
+      "value_120": 0,
+      "value_139": 3,
+      "value_202": 1,
+      "value_313": 1,
+      "value_361": 0,
+      "value_662": 1,
+      "value_693": 0,
+      "value_1000": 0,
+      "value_1002": 1,
+      "value_1111": 0,
+      "value_2041": 0
+    },
+    "361_closing_2": {
+      "types": 355,
+      "values": 243,
+      "unord_pairs_with_repeat": 63190,
+      "pairs_4851": 17,
+      "factor_values": [
+        [
+          21,
+          231,
+          2,
+          2,
+          4
+        ],
+        [
+          49,
+          99,
+          1,
+          1,
+          1
+        ],
+        [
+          63,
+          77,
+          3,
+          4,
+          12
+        ]
+      ],
+      "attested": [],
+      "candidates_if_49_known": 1,
+      "candidates_if_99_known": 1,
+      "candidates_for_last_word_total": 0,
+      "any_14_set": 8424,
+      "pair_and_set_count": 54326772,
+      "fixed_goals": 87,
+      "letter_total_with_word": 407,
+      "value_19": 2,
+      "value_28": 1,
+      "value_31": 0,
+      "value_49": 1,
+      "value_66": 2,
+      "value_95": 0,
+      "value_99": 1,
+      "value_110": 1,
+      "value_111": 6,
+      "value_114": 1,
+      "value_120": 1,
+      "value_139": 1,
+      "value_202": 0,
+      "value_313": 0,
+      "value_361": 0,
+      "value_662": 0,
+      "value_693": 0,
+      "value_1000": 0,
+      "value_1002": 0,
+      "value_1111": 0,
+      "value_2041": 0
+    },
+    "361_closing_2_al": {
+      "types": 355,
+      "values": 243,
+      "unord_pairs_with_repeat": 63190,
+      "pairs_4851": 1,
+      "factor_values": [
+        [
+          49,
+          99,
+          1,
+          1,
+          1
+        ]
+      ],
+      "attested": [
+        "القابض"
+      ],
+      "candidates_if_49_known": 1,
+      "candidates_if_99_known": 1,
+      "candidates_for_last_word_total": 0,
+      "any_14_set": 3971,
+      "pair_and_set_count": 30218962,
+      "letter_total_with_word": 99,
+      "fixed_goals": 3,
+      "value_19": 0,
+      "value_28": 0,
+      "value_31": 0,
+      "value_49": 1,
+      "value_66": 0,
+      "value_95": 2,
+      "value_99": 1,
+      "value_110": 1,
+      "value_111": 0,
+      "value_114": 1,
+      "value_120": 0,
+      "value_139": 1,
+      "value_202": 2,
+      "value_313": 0,
+      "value_361": 0,
+      "value_662": 1,
+      "value_693": 0,
+      "value_1000": 0,
+      "value_1002": 1,
+      "value_1111": 0,
+      "value_2041": 0
+    },
+    "361_closing_3": {
+      "types": 355,
+      "values": 250,
+      "unord_pairs_with_repeat": 63190,
+      "pairs_4851": 0,
+      "factor_values": [],
+      "attested": [],
+      "candidates_if_49_known": 0,
+      "candidates_if_99_known": 1,
+      "candidates_for_last_word_total": 0,
+      "any_14_set": 8046,
+      "pair_and_set_count": 58192481,
+      "letter_total_with_word": 582,
+      "fixed_goals": 26,
+      "value_19": 0,
+      "value_28": 2,
+      "value_31": 2,
+      "value_49": 1,
+      "value_66": 1,
+      "value_95": 0,
+      "value_99": 0,
+      "value_110": 4,
+      "value_111": 0,
+      "value_114": 1,
+      "value_120": 3,
+      "value_139": 0,
+      "value_202": 0,
+      "value_313": 0,
+      "value_361": 0,
+      "value_662": 0,
+      "value_693": 0,
+      "value_1000": 1,
+      "value_1002": 0,
+      "value_1111": 0,
+      "value_2041": 0
+    },
+    "361_closing_3_al": {
+      "types": 355,
+      "values": 250,
+      "unord_pairs_with_repeat": 63190,
+      "pairs_4851": 2,
+      "factor_values": [
+        [
+          63,
+          77,
+          1,
+          2,
+          2
+        ]
+      ],
+      "attested": [
+        "المحي"
+      ],
+      "candidates_if_49_known": 0,
+      "candidates_if_99_known": 0,
+      "candidates_for_last_word_total": 1,
+      "any_14_set": 6246,
+      "pair_and_set_count": 53086256,
+      "letter_total_with_word": 41,
+      "fixed_goals": 5,
+      "value_19": 0,
+      "value_28": 0,
+      "value_31": 0,
+      "value_49": 0,
+      "value_66": 1,
+      "value_95": 0,
+      "value_99": 0,
+      "value_110": 0,
+      "value_111": 3,
+      "value_114": 1,
+      "value_120": 1,
+      "value_139": 0,
+      "value_202": 0,
+      "value_313": 0,
+      "value_361": 1,
+      "value_662": 0,
+      "value_693": 0,
+      "value_1000": 0,
+      "value_1002": 0,
+      "value_1111": 1,
+      "value_2041": 0
+    },
+    "361_union": {
+      "types": 1704,
+      "values": 535,
+      "unord_pairs_with_repeat": 1452660,
+      "pairs_4851": 154,
+      "factor_values": [
+        [
+          11,
+          441,
+          6,
+          1,
+          6
+        ],
+        [
+          21,
+          231,
+          4,
+          6,
+          24
+        ],
+        [
+          49,
+          99,
+          4,
+          3,
+          12
+        ],
+        [
+          63,
+          77,
+          8,
+          14,
+          112
+        ]
+      ],
+      "attested": [],
+      "candidates_if_49_known": 3,
+      "candidates_if_99_known": 4,
+      "candidates_for_last_word_total": 0,
+      "any_14_set": 182178,
+      "pair_and_set_count": 1205377670,
+      "fixed_goals": 1340,
+      "letter_total_with_word": 23167,
+      "value_19": 5,
+      "value_28": 5,
+      "value_31": 2,
+      "value_49": 4,
+      "value_66": 7,
+      "value_95": 0,
+      "value_99": 3,
+      "value_110": 9,
+      "value_111": 16,
+      "value_114": 6,
+      "value_120": 6,
+      "value_139": 3,
+      "value_202": 1,
+      "value_313": 0,
+      "value_361": 0,
+      "value_662": 0,
+      "value_693": 0,
+      "value_1000": 1,
+      "value_1002": 2,
+      "value_1111": 1,
+      "value_2041": 0
+    },
+    "361_union_al": {
+      "types": 1704,
+      "values": 535,
+      "unord_pairs_with_repeat": 1452660,
+      "pairs_4851": 38,
+      "factor_values": [
+        [
+          49,
+          99,
+          6,
+          6,
+          36
+        ],
+        [
+          63,
+          77,
+          1,
+          2,
+          2
+        ]
+      ],
+      "attested": [
+        "القابض",
+        "الحي",
+        "المحي",
+        "الحق"
+      ],
+      "candidates_if_49_known": 6,
+      "candidates_if_99_known": 6,
+      "candidates_for_last_word_total": 1,
+      "any_14_set": 119745,
+      "pair_and_set_count": 930500279,
+      "letter_total_with_word": 4646,
+      "fixed_goals": 137,
+      "value_19": 0,
+      "value_28": 0,
+      "value_31": 0,
+      "value_49": 6,
+      "value_66": 4,
+      "value_95": 7,
+      "value_99": 6,
+      "value_110": 4,
+      "value_111": 5,
+      "value_114": 5,
+      "value_120": 2,
+      "value_139": 7,
+      "value_202": 6,
+      "value_313": 1,
+      "value_361": 1,
+      "value_662": 3,
+      "value_693": 0,
+      "value_1000": 0,
+      "value_1002": 3,
+      "value_1111": 2,
+      "value_2041": 0
+    },
+    "361_either": {
+      "types": 3408,
+      "values": 760,
+      "unord_pairs_with_repeat": 5808936,
+      "pairs_4851": 299,
+      "factor_values": [
+        [
+          9,
+          539,
+          1,
+          1,
+          1
+        ],
+        [
+          11,
+          441,
+          6,
+          2,
+          12
+        ],
+        [
+          21,
+          231,
+          4,
+          13,
+          52
+        ],
+        [
+          49,
+          99,
+          10,
+          9,
+          90
+        ],
+        [
+          63,
+          77,
+          9,
+          16,
+          144
+        ]
+      ],
+      "attested": [
+        "القابض",
+        "الحي",
+        "المحي",
+        "الحق"
+      ],
+      "candidates_if_49_known": 9,
+      "candidates_if_99_known": 10,
+      "candidates_for_last_word_total": 1,
+      "any_14_set": 609204,
+      "pair_and_set_count": 4340693245,
+      "fixed_goals": 2568,
+      "letter_total_with_word": 81366,
+      "value_19": 5,
+      "value_28": 5,
+      "value_31": 2,
+      "value_49": 10,
+      "value_66": 11,
+      "value_95": 7,
+      "value_99": 9,
+      "value_110": 13,
+      "value_111": 21,
+      "value_114": 11,
+      "value_120": 8,
+      "value_139": 10,
+      "value_202": 7,
+      "value_313": 1,
+      "value_361": 1,
+      "value_662": 3,
+      "value_693": 0,
+      "value_1000": 1,
+      "value_1002": 5,
+      "value_1111": 3,
+      "value_2041": 0
+    },
+    "BB": {
+      "types": 91230,
+      "values": 2116,
+      "unord_pairs_with_repeat": 4161502065,
+      "pairs_4851": 69429,
+      "factor_values": [
+        [
+          3,
+          1617,
+          4,
+          5,
+          20
+        ],
+        [
+          7,
+          693,
+          23,
+          38,
+          874
+        ],
+        [
+          9,
+          539,
+          26,
+          76,
+          1976
+        ],
+        [
+          11,
+          441,
+          44,
+          71,
+          3124
+        ],
+        [
+          21,
+          231,
+          86,
+          128,
+          11008
+        ],
+        [
+          33,
+          147,
+          59,
+          216,
+          12744
+        ],
+        [
+          49,
+          99,
+          115,
+          133,
+          15295
+        ],
+        [
+          63,
+          77,
+          134,
+          182,
+          24388
+        ]
+      ],
+      "attested": [
+        "القابض",
+        "الحي",
+        "المميت",
+        "المحيي",
+        "المحي",
+        "الحق",
+        "المتكبر",
+        "نمسكه",
+        "منسكه",
+        "تمسكه",
+        "انفسكم"
+      ],
+      "candidates_if_49_known": 133,
+      "candidates_if_99_known": 115,
+      "candidates_for_last_word_total": 113,
+      "any_14_set": 235112591,
+      "pair_and_set_count": 1772601677482,
+      "fixed_goals": 522490,
+      "letter_total_with_word": 89499636,
+      "value_19": 83,
+      "value_28": 61,
+      "value_31": 54,
+      "value_49": 115,
+      "value_66": 133,
+      "value_95": 132,
+      "value_99": 133,
+      "value_110": 203,
+      "value_111": 242,
+      "value_114": 192,
+      "value_120": 166,
+      "value_139": 131,
+      "value_202": 135,
+      "value_313": 87,
+      "value_361": 97,
+      "value_662": 56,
+      "value_693": 38,
+      "value_1000": 46,
+      "value_1002": 45,
+      "value_1111": 45,
+      "value_2041": 4
+    },
+    "BB_al": {
+      "types": 11086,
+      "values": 1429,
+      "unord_pairs_with_repeat": 61455241,
+      "pairs_4851": 514,
+      "factor_values": [
+        [
+          33,
+          147,
+          1,
+          38,
+          38
+        ],
+        [
+          49,
+          99,
+          14,
+          28,
+          392
+        ],
+        [
+          63,
+          77,
+          4,
+          21,
+          84
+        ]
+      ],
+      "attested": [
+        "القابض",
+        "الحي",
+        "المميت",
+        "المحيي",
+        "المحي",
+        "الحق",
+        "المتكبر"
+      ],
+      "candidates_if_49_known": 28,
+      "candidates_if_99_known": 14,
+      "candidates_for_last_word_total": 13,
+      "any_14_set": 3635356,
+      "pair_and_set_count": 29991730851,
+      "letter_total_with_word": 575746,
+      "fixed_goals": 3348,
+      "value_19": 0,
+      "value_28": 0,
+      "value_31": 0,
+      "value_49": 14,
+      "value_66": 10,
+      "value_95": 20,
+      "value_99": 28,
+      "value_110": 29,
+      "value_111": 28,
+      "value_114": 24,
+      "value_120": 7,
+      "value_139": 23,
+      "value_202": 37,
+      "value_313": 12,
+      "value_361": 12,
+      "value_662": 8,
+      "value_693": 7,
+      "value_1000": 0,
+      "value_1002": 22,
+      "value_1111": 3,
+      "value_2041": 2
+    },
+    "BB_after": {
+      "types": 42,
+      "values": 42,
+      "unord_pairs_with_repeat": 903,
+      "pairs_4851": 1,
+      "factor_values": [
+        [
+          49,
+          99,
+          1,
+          1,
+          1
+        ]
+      ],
+      "attested": [
+        "القابض",
+        "الحي",
+        "المميت",
+        "المحيي",
+        "المحي",
+        "الحق"
+      ],
+      "candidates_if_49_known": 1,
+      "candidates_if_99_known": 1,
+      "candidates_for_last_word_total": 0,
+      "any_14_set": 98,
+      "pair_and_set_count": 585745,
+      "letter_total_with_word": 2,
+      "fixed_goals": 1,
+      "value_19": 0,
+      "value_28": 0,
+      "value_31": 0,
+      "value_49": 1,
+      "value_66": 0,
+      "value_95": 0,
+      "value_99": 1,
+      "value_110": 0,
+      "value_111": 0,
+      "value_114": 0,
+      "value_120": 0,
+      "value_139": 1,
+      "value_202": 0,
+      "value_313": 0,
+      "value_361": 0,
+      "value_662": 0,
+      "value_693": 0,
+      "value_1000": 0,
+      "value_1002": 0,
+      "value_1111": 0,
+      "value_2041": 0
+    },
+    "BH": {
+      "types": 91294,
+      "values": 2054,
+      "unord_pairs_with_repeat": 4167342865,
+      "pairs_4851": 72106,
+      "factor_values": [
+        [
+          3,
+          1617,
+          4,
+          6,
+          24
+        ],
+        [
+          7,
+          693,
+          18,
+          24,
+          432
+        ],
+        [
+          9,
+          539,
+          27,
+          59,
+          1593
+        ],
+        [
+          11,
+          441,
+          41,
+          80,
+          3280
+        ],
+        [
+          21,
+          231,
+          80,
+          142,
+          11360
+        ],
+        [
+          33,
+          147,
+          61,
+          198,
+          12078
+        ],
+        [
+          49,
+          99,
+          107,
+          155,
+          16585
+        ],
+        [
+          63,
+          77,
+          147,
+          182,
+          26754
+        ]
+      ],
+      "attested": [
+        "القابض",
+        "الحي",
+        "المميت",
+        "المحيي",
+        "الحق",
+        "المتكبر",
+        "تمسكه",
+        "انفسكم"
+      ],
+      "candidates_if_49_known": 155,
+      "candidates_if_99_known": 107,
+      "candidates_for_last_word_total": 99,
+      "any_14_set": 241918612,
+      "pair_and_set_count": 1826573106472,
+      "fixed_goals": 512630,
+      "letter_total_with_word": 85094937,
+      "value_19": 78,
+      "value_28": 73,
+      "value_31": 65,
+      "value_49": 107,
+      "value_66": 149,
+      "value_95": 168,
+      "value_99": 155,
+      "value_110": 214,
+      "value_111": 206,
+      "value_114": 177,
+      "value_120": 185,
+      "value_139": 120,
+      "value_202": 127,
+      "value_313": 98,
+      "value_361": 98,
+      "value_662": 70,
+      "value_693": 24,
+      "value_1000": 37,
+      "value_1002": 41,
+      "value_1111": 58,
+      "value_2041": 2
+    },
+    "BH_al": {
+      "types": 6207,
+      "values": 1195,
+      "unord_pairs_with_repeat": 19266528,
+      "pairs_4851": 180,
+      "factor_values": [
+        [
+          33,
+          147,
+          2,
+          33,
+          66
+        ],
+        [
+          49,
+          99,
+          6,
+          17,
+          102
+        ],
+        [
+          63,
+          77,
+          1,
+          12,
+          12
+        ]
+      ],
+      "attested": [
+        "القابض",
+        "الحي",
+        "المميت",
+        "المحيي",
+        "الحق",
+        "المتكبر"
+      ],
+      "candidates_if_49_known": 17,
+      "candidates_if_99_known": 6,
+      "candidates_for_last_word_total": 6,
+      "any_14_set": 1339812,
+      "pair_and_set_count": 11080107079,
+      "letter_total_with_word": 149952,
+      "fixed_goals": 1149,
+      "value_19": 0,
+      "value_28": 0,
+      "value_31": 0,
+      "value_49": 6,
+      "value_66": 9,
+      "value_95": 14,
+      "value_99": 17,
+      "value_110": 20,
+      "value_111": 17,
+      "value_114": 13,
+      "value_120": 6,
+      "value_139": 10,
+      "value_202": 24,
+      "value_313": 5,
+      "value_361": 6,
+      "value_662": 9,
+      "value_693": 3,
+      "value_1000": 0,
+      "value_1002": 12,
+      "value_1111": 4,
+      "value_2041": 1
+    },
+    "BH_after": {
+      "types": 32,
+      "values": 32,
+      "unord_pairs_with_repeat": 528,
+      "pairs_4851": 0,
+      "factor_values": [],
+      "attested": [],
+      "candidates_if_49_known": 0,
+      "candidates_if_99_known": 1,
+      "candidates_for_last_word_total": 0,
+      "any_14_set": 93,
+      "pair_and_set_count": 410487,
+      "value_19": 0,
+      "value_28": 0,
+      "value_31": 0,
+      "value_49": 1,
+      "value_66": 0,
+      "value_95": 0,
+      "value_99": 0,
+      "value_110": 0,
+      "value_111": 0,
+      "value_114": 0,
+      "value_120": 0,
+      "value_139": 0,
+      "value_202": 0,
+      "value_313": 0,
+      "value_361": 0,
+      "value_662": 0,
+      "value_693": 0,
+      "value_1000": 0,
+      "value_1002": 0,
+      "value_1111": 0,
+      "value_2041": 0
+    },
+    "all": {
+      "types": 149651,
+      "values": 2209,
+      "unord_pairs_with_repeat": 11197785726,
+      "pairs_4851": 170639,
+      "factor_values": [
+        [
+          3,
+          1617,
+          4,
+          9,
+          36
+        ],
+        [
+          7,
+          693,
+          24,
+          56,
+          1344
+        ],
+        [
+          9,
+          539,
+          33,
+          110,
+          3630
+        ],
+        [
+          11,
+          441,
+          58,
+          125,
+          7250
+        ],
+        [
+          21,
+          231,
+          129,
+          219,
+          28251
+        ],
+        [
+          33,
+          147,
+          95,
+          319,
+          30305
+        ],
+        [
+          49,
+          99,
+          160,
+          233,
+          37280
+        ],
+        [
+          63,
+          77,
+          221,
+          283,
+          62543
+        ]
+      ],
+      "attested": [
+        "القابض",
+        "الحي",
+        "المميت",
+        "المحيي",
+        "المحي",
+        "الحق",
+        "المتكبر",
+        "نمسكه",
+        "منسكه",
+        "تمسكه",
+        "انفسكم"
+      ],
+      "candidates_if_49_known": 233,
+      "candidates_if_99_known": 160,
+      "candidates_for_last_word_total": 166,
+      "any_14_set": 594994291,
+      "pair_and_set_count": 4524952344969,
+      "fixed_goals": 1170258,
+      "letter_total_with_word": 227351147,
+      "value_19": 111,
+      "value_28": 111,
+      "value_31": 89,
+      "value_49": 160,
+      "value_66": 217,
+      "value_95": 230,
+      "value_99": 233,
+      "value_110": 342,
+      "value_111": 342,
+      "value_114": 301,
+      "value_120": 283,
+      "value_139": 206,
+      "value_202": 202,
+      "value_313": 151,
+      "value_361": 150,
+      "value_662": 107,
+      "value_693": 56,
+      "value_1000": 67,
+      "value_1002": 68,
+      "value_1111": 81,
+      "value_2041": 5
+    },
+    "all_al": {
+      "types": 13597,
+      "values": 1490,
+      "unord_pairs_with_repeat": 92446003,
+      "pairs_4851": 776,
+      "factor_values": [
+        [
+          33,
+          147,
+          2,
+          57,
+          114
+        ],
+        [
+          49,
+          99,
+          15,
+          38,
+          570
+        ],
+        [
+          63,
+          77,
+          4,
+          23,
+          92
+        ]
+      ],
+      "attested": [
+        "القابض",
+        "الحي",
+        "المميت",
+        "المحيي",
+        "المحي",
+        "الحق",
+        "المتكبر"
+      ],
+      "candidates_if_49_known": 38,
+      "candidates_if_99_known": 15,
+      "candidates_for_last_word_total": 14,
+      "any_14_set": 5422228,
+      "pair_and_set_count": 44957203039,
+      "letter_total_with_word": 879927,
+      "fixed_goals": 4766,
+      "value_19": 0,
+      "value_28": 0,
+      "value_31": 0,
+      "value_49": 15,
+      "value_66": 14,
+      "value_95": 26,
+      "value_99": 38,
+      "value_110": 42,
+      "value_111": 36,
+      "value_114": 28,
+      "value_120": 12,
+      "value_139": 27,
+      "value_202": 46,
+      "value_313": 12,
+      "value_361": 15,
+      "value_662": 15,
+      "value_693": 8,
+      "value_1000": 0,
+      "value_1002": 25,
+      "value_1111": 5,
+      "value_2041": 2
+    },
+    "five_books_al": {
+      "types": 2564,
+      "values": 855,
+      "unord_pairs_with_repeat": 3288330,
+      "pairs_4851": 36,
+      "factor_values": [
+        [
+          33,
+          147,
+          1,
+          12,
+          12
+        ],
+        [
+          49,
+          99,
+          3,
+          8,
+          24
+        ]
+      ],
+      "attested": [
+        "القابض",
+        "الحي",
+        "المميت",
+        "المحيي",
+        "المحي",
+        "الحق",
+        "المتكبر"
+      ],
+      "candidates_if_49_known": 8,
+      "candidates_if_99_known": 3,
+      "candidates_for_last_word_total": 4,
+      "any_14_set": 254353,
+      "pair_and_set_count": 2092051812,
+      "letter_total_with_word": 18045,
+      "fixed_goals": 249,
+      "value_19": 0,
+      "value_28": 0,
+      "value_31": 0,
+      "value_49": 3,
+      "value_66": 4,
+      "value_95": 8,
+      "value_99": 8,
+      "value_110": 4,
+      "value_111": 8,
+      "value_114": 7,
+      "value_120": 1,
+      "value_139": 3,
+      "value_202": 8,
+      "value_313": 1,
+      "value_361": 2,
+      "value_662": 1,
+      "value_693": 2,
+      "value_1000": 0,
+      "value_1002": 4,
+      "value_1111": 2,
+      "value_2041": 0
+    }
+  },
+  "quartets": {
+    "القابض الحي المحيي المميت": {
+      "numbers": [
+        934,
+        49,
+        99,
+        521
+      ],
+      "order_counts": {
+        "486614_4851": 4,
+        "92466_25529": 4,
+        "45766_51579": 4,
+        "25529_92466": 4,
+        "4851_486614": 4,
+        "51579_45766": 4
+      },
+      "first_pair": [
+        486614,
+        4851
+      ],
+      "score_of_24": {
+        "exact_goals": {
+          "outer": 4,
+          "inner": 4,
+          "either": 8,
+          "both": 0
+        },
+        "exact_target": {
+          "outer": 4,
+          "inner": 4,
+          "either": 8,
+          "both": 0
+        },
+        "exact_any14": {
+          "outer": 8,
+          "inner": 8,
+          "either": 16,
+          "both": 0
+        },
+        "exact_word": {
+          "outer": 4,
+          "inner": 4,
+          "either": 8,
+          "both": 0
+        },
+        "minus_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "minus_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "minus_any14": {
+          "outer": 4,
+          "inner": 4,
+          "either": 8,
+          "both": 0
+        },
+        "minus_word": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_any14": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_word": {
+          "outer": 12,
+          "inner": 12,
+          "either": 24,
+          "both": 0
+        },
+        "pos_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "pos_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "pos_any14": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "pos_word": {
+          "outer": 24,
+          "inner": 24,
+          "either": 24,
+          "both": 24
+        }
+      },
+      "products": {
+        "4851": {
+          "product": 4851,
+          "minus7": 4844,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 693,
+          "exact": true,
+          "exact_seven_matches": 269,
+          "using_any_divisor": [
+            [
+              1,
+              4851,
+              1506
+            ],
+            [
+              3,
+              1617,
+              5133
+            ],
+            [
+              7,
+              693,
+              269
+            ],
+            [
+              9,
+              539,
+              119
+            ],
+            [
+              11,
+              441,
+              71
+            ]
+          ],
+          "divisors_for_693": 7,
+          "other_divisions_with_fixed_goals": [
+            [
+              7,
+              693
+            ],
+            [
+              49,
+              99
+            ],
+            [
+              99,
+              49
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": true
+        },
+        "25529": {
+          "product": 25529,
+          "minus7": 25522,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 3647,
+          "exact": true,
+          "exact_seven_matches": 14204,
+          "using_any_divisor": [
+            [
+              7,
+              3647,
+              14204
+            ],
+            [
+              49,
+              521,
+              103
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              521,
+              49
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": false
+        },
+        "45766": {
+          "product": 45766,
+          "minus7": 45759,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 6538,
+          "exact": true,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              14,
+              3269,
+              18208
+            ],
+            [
+              49,
+              934,
+              786
+            ],
+            [
+              98,
+              467,
+              88
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              934,
+              49
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": false
+        },
+        "51579": {
+          "product": 51579,
+          "minus7": 51572,
+          "remainder": 3,
+          "positive_remainder": 3,
+          "quotient": 7368,
+          "exact": false,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              9,
+              5731,
+              1
+            ],
+            [
+              11,
+              4689,
+              2502
+            ],
+            [
+              33,
+              1563,
+              4498
+            ],
+            [
+              99,
+              521,
+              103
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              521,
+              99
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": true,
+          "exact_is_word": false
+        },
+        "92466": {
+          "product": 92466,
+          "minus7": 92459,
+          "remainder": 3,
+          "positive_remainder": 3,
+          "quotient": 13209,
+          "exact": false,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              18,
+              5137,
+              616
+            ],
+            [
+              22,
+              4203,
+              7052
+            ],
+            [
+              33,
+              2802,
+              18024
+            ],
+            [
+              66,
+              1401,
+              3170
+            ],
+            [
+              99,
+              934,
+              786
+            ],
+            [
+              198,
+              467,
+              88
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              934,
+              99
+            ],
+            [
+              1401,
+              66
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": true,
+          "exact_is_word": false
+        },
+        "486614": {
+          "product": 486614,
+          "minus7": 486607,
+          "remainder": 2,
+          "positive_remainder": 2,
+          "quotient": 69516,
+          "exact": false,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              467,
+              1042,
+              1103
+            ],
+            [
+              521,
+              934,
+              786
+            ],
+            [
+              934,
+              521,
+              103
+            ],
+            [
+              1042,
+              467,
+              88
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": true,
+          "exact_is_word": false
+        }
+      }
+    },
+    "قابض حي محيي مميت": {
+      "numbers": [
+        903,
+        18,
+        68,
+        490
+      ],
+      "order_counts": {
+        "442470_1224": 4,
+        "61404_8820": 4,
+        "16254_33320": 4,
+        "8820_61404": 4,
+        "1224_442470": 4,
+        "33320_16254": 4
+      },
+      "first_pair": [
+        442470,
+        1224
+      ],
+      "score_of_24": {
+        "exact_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "exact_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "exact_any14": {
+          "outer": 12,
+          "inner": 12,
+          "either": 16,
+          "both": 8
+        },
+        "exact_word": {
+          "outer": 4,
+          "inner": 4,
+          "either": 8,
+          "both": 0
+        },
+        "minus_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "minus_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "minus_any14": {
+          "outer": 4,
+          "inner": 4,
+          "either": 8,
+          "both": 0
+        },
+        "minus_word": {
+          "outer": 4,
+          "inner": 4,
+          "either": 8,
+          "both": 0
+        },
+        "rem_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_any14": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_word": {
+          "outer": 4,
+          "inner": 4,
+          "either": 8,
+          "both": 0
+        },
+        "pos_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "pos_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "pos_any14": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "pos_word": {
+          "outer": 24,
+          "inner": 24,
+          "either": 24,
+          "both": 24
+        }
+      },
+      "products": {
+        "1224": {
+          "product": 1224,
+          "minus7": 1217,
+          "remainder": 6,
+          "positive_remainder": 6,
+          "quotient": 174,
+          "exact": false,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              1,
+              1224,
+              2026
+            ],
+            [
+              2,
+              612,
+              219
+            ],
+            [
+              3,
+              408,
+              70
+            ],
+            [
+              4,
+              306,
+              9
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [],
+          "subtract7_is_word": true,
+          "repeated_remainder_word": true,
+          "exact_is_word": false
+        },
+        "8820": {
+          "product": 8820,
+          "minus7": 8813,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 1260,
+          "exact": true,
+          "exact_seven_matches": 2321,
+          "using_any_divisor": [
+            [
+              2,
+              4410,
+              4720
+            ],
+            [
+              3,
+              2940,
+              18875
+            ],
+            [
+              4,
+              2205,
+              12490
+            ],
+            [
+              5,
+              1764,
+              6597
+            ],
+            [
+              6,
+              1470,
+              3652
+            ],
+            [
+              7,
+              1260,
+              2321
+            ],
+            [
+              9,
+              980,
+              924
+            ],
+            [
+              10,
+              882,
+              695
+            ],
+            [
+              12,
+              735,
+              310
+            ],
+            [
+              14,
+              630,
+              241
+            ],
+            [
+              15,
+              588,
+              192
+            ],
+            [
+              18,
+              490,
+              100
+            ],
+            [
+              20,
+              441,
+              71
+            ],
+            [
+              21,
+              420,
+              69
+            ],
+            [
+              28,
+              315,
+              24
+            ],
+            [
+              30,
+              294,
+              5
+            ],
+            [
+              35,
+              252,
+              1
+            ],
+            [
+              36,
+              245,
+              7
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              180,
+              49
+            ],
+            [
+              315,
+              28
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": true
+        },
+        "16254": {
+          "product": 16254,
+          "minus7": 16247,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 2322,
+          "exact": true,
+          "exact_seven_matches": 13763,
+          "using_any_divisor": [
+            [
+              3,
+              5418,
+              157
+            ],
+            [
+              6,
+              2709,
+              18160
+            ],
+            [
+              7,
+              2322,
+              13763
+            ],
+            [
+              9,
+              1806,
+              7053
+            ],
+            [
+              14,
+              1161,
+              1617
+            ],
+            [
+              18,
+              903,
+              745
+            ],
+            [
+              21,
+              774,
+              377
+            ],
+            [
+              27,
+              602,
+              213
+            ],
+            [
+              42,
+              387,
+              48
+            ],
+            [
+              43,
+              378,
+              45
+            ],
+            [
+              54,
+              301,
+              6
+            ],
+            [
+              63,
+              258,
+              1
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": false
+        },
+        "33320": {
+          "product": 33320,
+          "minus7": 33313,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 4760,
+          "exact": true,
+          "exact_seven_matches": 2153,
+          "using_any_divisor": [
+            [
+              7,
+              4760,
+              2153
+            ],
+            [
+              8,
+              4165,
+              7597
+            ],
+            [
+              10,
+              3332,
+              17433
+            ],
+            [
+              14,
+              2380,
+              14582
+            ],
+            [
+              17,
+              1960,
+              9026
+            ],
+            [
+              20,
+              1666,
+              5458
+            ],
+            [
+              28,
+              1190,
+              1751
+            ],
+            [
+              34,
+              980,
+              924
+            ],
+            [
+              35,
+              952,
+              815
+            ],
+            [
+              40,
+              833,
+              523
+            ],
+            [
+              49,
+              680,
+              280
+            ],
+            [
+              56,
+              595,
+              191
+            ],
+            [
+              68,
+              490,
+              100
+            ],
+            [
+              70,
+              476,
+              96
+            ],
+            [
+              85,
+              392,
+              60
+            ],
+            [
+              98,
+              340,
+              24
+            ],
+            [
+              119,
+              280,
+              3
+            ],
+            [
+              136,
+              245,
+              7
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              680,
+              49
+            ],
+            [
+              1190,
+              28
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": false
+        },
+        "61404": {
+          "product": 61404,
+          "minus7": 61397,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 8772,
+          "exact": true,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              12,
+              5117,
+              672
+            ],
+            [
+              14,
+              4386,
+              4878
+            ],
+            [
+              17,
+              3612,
+              14507
+            ],
+            [
+              21,
+              2924,
+              19035
+            ],
+            [
+              28,
+              2193,
+              12510
+            ],
+            [
+              34,
+              1806,
+              7053
+            ],
+            [
+              42,
+              1462,
+              3653
+            ],
+            [
+              43,
+              1428,
+              3293
+            ],
+            [
+              51,
+              1204,
+              1891
+            ],
+            [
+              68,
+              903,
+              745
+            ],
+            [
+              84,
+              731,
+              298
+            ],
+            [
+              86,
+              714,
+              285
+            ],
+            [
+              102,
+              602,
+              213
+            ],
+            [
+              119,
+              516,
+              106
+            ],
+            [
+              129,
+              476,
+              96
+            ],
+            [
+              172,
+              357,
+              28
+            ],
+            [
+              204,
+              301,
+              6
+            ],
+            [
+              238,
+              258,
+              1
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              2193,
+              28
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": false
+        },
+        "442470": {
+          "product": 442470,
+          "minus7": 442463,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 63210,
+          "exact": true,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              86,
+              5145,
+              584
+            ],
+            [
+              98,
+              4515,
+              3865
+            ],
+            [
+              105,
+              4214,
+              6998
+            ],
+            [
+              129,
+              3430,
+              16790
+            ],
+            [
+              147,
+              3010,
+              19286
+            ],
+            [
+              210,
+              2107,
+              11104
+            ],
+            [
+              215,
+              2058,
+              10409
+            ],
+            [
+              245,
+              1806,
+              7053
+            ],
+            [
+              258,
+              1715,
+              6339
+            ],
+            [
+              294,
+              1505,
+              4004
+            ],
+            [
+              301,
+              1470,
+              3652
+            ],
+            [
+              343,
+              1290,
+              2426
+            ],
+            [
+              430,
+              1029,
+              1013
+            ],
+            [
+              490,
+              903,
+              745
+            ],
+            [
+              602,
+              735,
+              310
+            ],
+            [
+              645,
+              686,
+              292
+            ],
+            [
+              686,
+              645,
+              265
+            ],
+            [
+              735,
+              602,
+              213
+            ],
+            [
+              903,
+              490,
+              100
+            ],
+            [
+              1029,
+              430,
+              78
+            ],
+            [
+              1290,
+              343,
+              23
+            ],
+            [
+              1470,
+              301,
+              6
+            ],
+            [
+              1505,
+              294,
+              5
+            ],
+            [
+              1715,
+              258,
+              1
+            ],
+            [
+              1806,
+              245,
+              7
+            ],
+            [
+              2058,
+              215,
+              2
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              9030,
+              49
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": false
+        }
+      }
+    },
+    "القابض الحي المحي المميت": {
+      "numbers": [
+        934,
+        49,
+        89,
+        521
+      ],
+      "order_counts": {
+        "486614_4361": 4,
+        "83126_25529": 4,
+        "45766_46369": 4,
+        "25529_83126": 4,
+        "4361_486614": 4,
+        "46369_45766": 4
+      },
+      "first_pair": [
+        486614,
+        4361
+      ],
+      "score_of_24": {
+        "exact_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "exact_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "exact_any14": {
+          "outer": 8,
+          "inner": 8,
+          "either": 16,
+          "both": 0
+        },
+        "exact_word": {
+          "outer": 4,
+          "inner": 4,
+          "either": 8,
+          "both": 0
+        },
+        "minus_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "minus_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "minus_any14": {
+          "outer": 4,
+          "inner": 4,
+          "either": 8,
+          "both": 0
+        },
+        "minus_word": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_any14": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_word": {
+          "outer": 12,
+          "inner": 12,
+          "either": 24,
+          "both": 0
+        },
+        "pos_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "pos_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "pos_any14": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "pos_word": {
+          "outer": 24,
+          "inner": 24,
+          "either": 24,
+          "both": 24
+        }
+      },
+      "products": {
+        "4361": {
+          "product": 4361,
+          "minus7": 4354,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 623,
+          "exact": true,
+          "exact_seven_matches": 229,
+          "using_any_divisor": [
+            [
+              1,
+              4361,
+              5273
+            ],
+            [
+              7,
+              623,
+              229
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              89,
+              49
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": true
+        },
+        "25529": {
+          "product": 25529,
+          "minus7": 25522,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 3647,
+          "exact": true,
+          "exact_seven_matches": 14204,
+          "using_any_divisor": [
+            [
+              7,
+              3647,
+              14204
+            ],
+            [
+              49,
+              521,
+              103
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              521,
+              49
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": false
+        },
+        "45766": {
+          "product": 45766,
+          "minus7": 45759,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 6538,
+          "exact": true,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              14,
+              3269,
+              18208
+            ],
+            [
+              49,
+              934,
+              786
+            ],
+            [
+              98,
+              467,
+              88
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              934,
+              49
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": false
+        },
+        "46369": {
+          "product": 46369,
+          "minus7": 46362,
+          "remainder": 1,
+          "positive_remainder": 1,
+          "quotient": 6624,
+          "exact": false,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              89,
+              521,
+              103
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": true,
+          "exact_is_word": false
+        },
+        "83126": {
+          "product": 83126,
+          "minus7": 83119,
+          "remainder": 1,
+          "positive_remainder": 1,
+          "quotient": 11875,
+          "exact": false,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              89,
+              934,
+              786
+            ],
+            [
+              178,
+              467,
+              88
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": true,
+          "exact_is_word": false
+        },
+        "486614": {
+          "product": 486614,
+          "minus7": 486607,
+          "remainder": 2,
+          "positive_remainder": 2,
+          "quotient": 69516,
+          "exact": false,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              467,
+              1042,
+              1103
+            ],
+            [
+              521,
+              934,
+              786
+            ],
+            [
+              934,
+              521,
+              103
+            ],
+            [
+              1042,
+              467,
+              88
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": true,
+          "exact_is_word": false
+        }
+      }
+    },
+    "قابض حي محي مميت": {
+      "numbers": [
+        903,
+        18,
+        58,
+        490
+      ],
+      "order_counts": {
+        "442470_1044": 4,
+        "52374_8820": 4,
+        "16254_28420": 4,
+        "8820_52374": 4,
+        "1044_442470": 4,
+        "28420_16254": 4
+      },
+      "first_pair": [
+        442470,
+        1044
+      ],
+      "score_of_24": {
+        "exact_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "exact_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "exact_any14": {
+          "outer": 12,
+          "inner": 12,
+          "either": 16,
+          "both": 8
+        },
+        "exact_word": {
+          "outer": 4,
+          "inner": 4,
+          "either": 8,
+          "both": 0
+        },
+        "minus_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "minus_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "minus_any14": {
+          "outer": 4,
+          "inner": 4,
+          "either": 8,
+          "both": 0
+        },
+        "minus_word": {
+          "outer": 4,
+          "inner": 4,
+          "either": 8,
+          "both": 0
+        },
+        "rem_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_any14": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_word": {
+          "outer": 4,
+          "inner": 4,
+          "either": 8,
+          "both": 0
+        },
+        "pos_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "pos_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "pos_any14": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "pos_word": {
+          "outer": 24,
+          "inner": 24,
+          "either": 24,
+          "both": 24
+        }
+      },
+      "products": {
+        "1044": {
+          "product": 1044,
+          "minus7": 1037,
+          "remainder": 1,
+          "positive_remainder": 1,
+          "quotient": 149,
+          "exact": false,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              1,
+              1044,
+              1101
+            ],
+            [
+              2,
+              522,
+              113
+            ],
+            [
+              3,
+              348,
+              29
+            ],
+            [
+              4,
+              261,
+              1
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [],
+          "subtract7_is_word": true,
+          "repeated_remainder_word": true,
+          "exact_is_word": false
+        },
+        "8820": {
+          "product": 8820,
+          "minus7": 8813,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 1260,
+          "exact": true,
+          "exact_seven_matches": 2321,
+          "using_any_divisor": [
+            [
+              2,
+              4410,
+              4720
+            ],
+            [
+              3,
+              2940,
+              18875
+            ],
+            [
+              4,
+              2205,
+              12490
+            ],
+            [
+              5,
+              1764,
+              6597
+            ],
+            [
+              6,
+              1470,
+              3652
+            ],
+            [
+              7,
+              1260,
+              2321
+            ],
+            [
+              9,
+              980,
+              924
+            ],
+            [
+              10,
+              882,
+              695
+            ],
+            [
+              12,
+              735,
+              310
+            ],
+            [
+              14,
+              630,
+              241
+            ],
+            [
+              15,
+              588,
+              192
+            ],
+            [
+              18,
+              490,
+              100
+            ],
+            [
+              20,
+              441,
+              71
+            ],
+            [
+              21,
+              420,
+              69
+            ],
+            [
+              28,
+              315,
+              24
+            ],
+            [
+              30,
+              294,
+              5
+            ],
+            [
+              35,
+              252,
+              1
+            ],
+            [
+              36,
+              245,
+              7
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              180,
+              49
+            ],
+            [
+              315,
+              28
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": true
+        },
+        "16254": {
+          "product": 16254,
+          "minus7": 16247,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 2322,
+          "exact": true,
+          "exact_seven_matches": 13763,
+          "using_any_divisor": [
+            [
+              3,
+              5418,
+              157
+            ],
+            [
+              6,
+              2709,
+              18160
+            ],
+            [
+              7,
+              2322,
+              13763
+            ],
+            [
+              9,
+              1806,
+              7053
+            ],
+            [
+              14,
+              1161,
+              1617
+            ],
+            [
+              18,
+              903,
+              745
+            ],
+            [
+              21,
+              774,
+              377
+            ],
+            [
+              27,
+              602,
+              213
+            ],
+            [
+              42,
+              387,
+              48
+            ],
+            [
+              43,
+              378,
+              45
+            ],
+            [
+              54,
+              301,
+              6
+            ],
+            [
+              63,
+              258,
+              1
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": false
+        },
+        "28420": {
+          "product": 28420,
+          "minus7": 28413,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 4060,
+          "exact": true,
+          "exact_seven_matches": 9021,
+          "using_any_divisor": [
+            [
+              5,
+              5684,
+              11
+            ],
+            [
+              7,
+              4060,
+              9021
+            ],
+            [
+              10,
+              2842,
+              18252
+            ],
+            [
+              14,
+              2030,
+              10161
+            ],
+            [
+              20,
+              1421,
+              3328
+            ],
+            [
+              28,
+              1015,
+              991
+            ],
+            [
+              29,
+              980,
+              924
+            ],
+            [
+              35,
+              812,
+              473
+            ],
+            [
+              49,
+              580,
+              176
+            ],
+            [
+              58,
+              490,
+              100
+            ],
+            [
+              70,
+              406,
+              68
+            ],
+            [
+              98,
+              290,
+              5
+            ],
+            [
+              116,
+              245,
+              7
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              580,
+              49
+            ],
+            [
+              1015,
+              28
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": false
+        },
+        "52374": {
+          "product": 52374,
+          "minus7": 52367,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 7482,
+          "exact": true,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              14,
+              3741,
+              13225
+            ],
+            [
+              21,
+              2494,
+              15990
+            ],
+            [
+              29,
+              1806,
+              7053
+            ],
+            [
+              42,
+              1247,
+              2154
+            ],
+            [
+              43,
+              1218,
+              1996
+            ],
+            [
+              58,
+              903,
+              745
+            ],
+            [
+              86,
+              609,
+              213
+            ],
+            [
+              87,
+              602,
+              213
+            ],
+            [
+              129,
+              406,
+              68
+            ],
+            [
+              174,
+              301,
+              6
+            ],
+            [
+              203,
+              258,
+              1
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": false
+        },
+        "442470": {
+          "product": 442470,
+          "minus7": 442463,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 63210,
+          "exact": true,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              86,
+              5145,
+              584
+            ],
+            [
+              98,
+              4515,
+              3865
+            ],
+            [
+              105,
+              4214,
+              6998
+            ],
+            [
+              129,
+              3430,
+              16790
+            ],
+            [
+              147,
+              3010,
+              19286
+            ],
+            [
+              210,
+              2107,
+              11104
+            ],
+            [
+              215,
+              2058,
+              10409
+            ],
+            [
+              245,
+              1806,
+              7053
+            ],
+            [
+              258,
+              1715,
+              6339
+            ],
+            [
+              294,
+              1505,
+              4004
+            ],
+            [
+              301,
+              1470,
+              3652
+            ],
+            [
+              343,
+              1290,
+              2426
+            ],
+            [
+              430,
+              1029,
+              1013
+            ],
+            [
+              490,
+              903,
+              745
+            ],
+            [
+              602,
+              735,
+              310
+            ],
+            [
+              645,
+              686,
+              292
+            ],
+            [
+              686,
+              645,
+              265
+            ],
+            [
+              735,
+              602,
+              213
+            ],
+            [
+              903,
+              490,
+              100
+            ],
+            [
+              1029,
+              430,
+              78
+            ],
+            [
+              1290,
+              343,
+              23
+            ],
+            [
+              1470,
+              301,
+              6
+            ],
+            [
+              1505,
+              294,
+              5
+            ],
+            [
+              1715,
+              258,
+              1
+            ],
+            [
+              1806,
+              245,
+              7
+            ],
+            [
+              2058,
+              215,
+              2
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              9030,
+              49
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": false
+        }
+      }
+    },
+    "القابض الحي الحق المميت": {
+      "numbers": [
+        934,
+        49,
+        139,
+        521
+      ],
+      "order_counts": {
+        "486614_6811": 4,
+        "129826_25529": 4,
+        "45766_72419": 4,
+        "25529_129826": 4,
+        "6811_486614": 4,
+        "72419_45766": 4
+      },
+      "first_pair": [
+        486614,
+        6811
+      ],
+      "score_of_24": {
+        "exact_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "exact_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "exact_any14": {
+          "outer": 8,
+          "inner": 8,
+          "either": 16,
+          "both": 0
+        },
+        "exact_word": {
+          "outer": 4,
+          "inner": 4,
+          "either": 8,
+          "both": 0
+        },
+        "minus_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "minus_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "minus_any14": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "minus_word": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_any14": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_word": {
+          "outer": 12,
+          "inner": 12,
+          "either": 24,
+          "both": 0
+        },
+        "pos_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "pos_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "pos_any14": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "pos_word": {
+          "outer": 24,
+          "inner": 24,
+          "either": 24,
+          "both": 24
+        }
+      },
+      "products": {
+        "6811": {
+          "product": 6811,
+          "minus7": 6804,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 973,
+          "exact": true,
+          "exact_seven_matches": 852,
+          "using_any_divisor": [
+            [
+              7,
+              973,
+              852
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              49,
+              139
+            ],
+            [
+              139,
+              49
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": true
+        },
+        "25529": {
+          "product": 25529,
+          "minus7": 25522,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 3647,
+          "exact": true,
+          "exact_seven_matches": 14204,
+          "using_any_divisor": [
+            [
+              7,
+              3647,
+              14204
+            ],
+            [
+              49,
+              521,
+              103
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              521,
+              49
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": false
+        },
+        "45766": {
+          "product": 45766,
+          "minus7": 45759,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 6538,
+          "exact": true,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              14,
+              3269,
+              18208
+            ],
+            [
+              49,
+              934,
+              786
+            ],
+            [
+              98,
+              467,
+              88
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              934,
+              49
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": false
+        },
+        "72419": {
+          "product": 72419,
+          "minus7": 72412,
+          "remainder": 4,
+          "positive_remainder": 4,
+          "quotient": 10345,
+          "exact": false,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              139,
+              521,
+              103
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              521,
+              139
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": true,
+          "exact_is_word": false
+        },
+        "129826": {
+          "product": 129826,
+          "minus7": 129819,
+          "remainder": 4,
+          "positive_remainder": 4,
+          "quotient": 18546,
+          "exact": false,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              139,
+              934,
+              786
+            ],
+            [
+              278,
+              467,
+              88
+            ],
+            [
+              467,
+              278,
+              3
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              934,
+              139
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": true,
+          "exact_is_word": false
+        },
+        "486614": {
+          "product": 486614,
+          "minus7": 486607,
+          "remainder": 2,
+          "positive_remainder": 2,
+          "quotient": 69516,
+          "exact": false,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              467,
+              1042,
+              1103
+            ],
+            [
+              521,
+              934,
+              786
+            ],
+            [
+              934,
+              521,
+              103
+            ],
+            [
+              1042,
+              467,
+              88
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": true,
+          "exact_is_word": false
+        }
+      }
+    },
+    "قابض حي حق مميت": {
+      "numbers": [
+        903,
+        18,
+        108,
+        490
+      ],
+      "order_counts": {
+        "442470_1944": 4,
+        "97524_8820": 4,
+        "16254_52920": 4,
+        "8820_97524": 4,
+        "1944_442470": 4,
+        "52920_16254": 4
+      },
+      "first_pair": [
+        442470,
+        1944
+      ],
+      "score_of_24": {
+        "exact_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "exact_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "exact_any14": {
+          "outer": 8,
+          "inner": 8,
+          "either": 16,
+          "both": 0
+        },
+        "exact_word": {
+          "outer": 4,
+          "inner": 4,
+          "either": 8,
+          "both": 0
+        },
+        "minus_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "minus_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "minus_any14": {
+          "outer": 4,
+          "inner": 4,
+          "either": 8,
+          "both": 0
+        },
+        "minus_word": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_any14": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_word": {
+          "outer": 4,
+          "inner": 4,
+          "either": 8,
+          "both": 0
+        },
+        "pos_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "pos_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "pos_any14": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "pos_word": {
+          "outer": 24,
+          "inner": 24,
+          "either": 24,
+          "both": 24
+        }
+      },
+      "products": {
+        "1944": {
+          "product": 1944,
+          "minus7": 1937,
+          "remainder": 5,
+          "positive_remainder": 5,
+          "quotient": 277,
+          "exact": false,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              1,
+              1944,
+              8604
+            ],
+            [
+              2,
+              972,
+              865
+            ],
+            [
+              3,
+              648,
+              256
+            ],
+            [
+              4,
+              486,
+              100
+            ],
+            [
+              6,
+              324,
+              14
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": true,
+          "exact_is_word": false
+        },
+        "8820": {
+          "product": 8820,
+          "minus7": 8813,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 1260,
+          "exact": true,
+          "exact_seven_matches": 2321,
+          "using_any_divisor": [
+            [
+              2,
+              4410,
+              4720
+            ],
+            [
+              3,
+              2940,
+              18875
+            ],
+            [
+              4,
+              2205,
+              12490
+            ],
+            [
+              5,
+              1764,
+              6597
+            ],
+            [
+              6,
+              1470,
+              3652
+            ],
+            [
+              7,
+              1260,
+              2321
+            ],
+            [
+              9,
+              980,
+              924
+            ],
+            [
+              10,
+              882,
+              695
+            ],
+            [
+              12,
+              735,
+              310
+            ],
+            [
+              14,
+              630,
+              241
+            ],
+            [
+              15,
+              588,
+              192
+            ],
+            [
+              18,
+              490,
+              100
+            ],
+            [
+              20,
+              441,
+              71
+            ],
+            [
+              21,
+              420,
+              69
+            ],
+            [
+              28,
+              315,
+              24
+            ],
+            [
+              30,
+              294,
+              5
+            ],
+            [
+              35,
+              252,
+              1
+            ],
+            [
+              36,
+              245,
+              7
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              180,
+              49
+            ],
+            [
+              315,
+              28
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": true
+        },
+        "16254": {
+          "product": 16254,
+          "minus7": 16247,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 2322,
+          "exact": true,
+          "exact_seven_matches": 13763,
+          "using_any_divisor": [
+            [
+              3,
+              5418,
+              157
+            ],
+            [
+              6,
+              2709,
+              18160
+            ],
+            [
+              7,
+              2322,
+              13763
+            ],
+            [
+              9,
+              1806,
+              7053
+            ],
+            [
+              14,
+              1161,
+              1617
+            ],
+            [
+              18,
+              903,
+              745
+            ],
+            [
+              21,
+              774,
+              377
+            ],
+            [
+              27,
+              602,
+              213
+            ],
+            [
+              42,
+              387,
+              48
+            ],
+            [
+              43,
+              378,
+              45
+            ],
+            [
+              54,
+              301,
+              6
+            ],
+            [
+              63,
+              258,
+              1
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": false
+        },
+        "52920": {
+          "product": 52920,
+          "minus7": 52913,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 7560,
+          "exact": true,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              10,
+              5292,
+              289
+            ],
+            [
+              12,
+              4410,
+              4720
+            ],
+            [
+              14,
+              3780,
+              12960
+            ],
+            [
+              15,
+              3528,
+              15803
+            ],
+            [
+              18,
+              2940,
+              18875
+            ],
+            [
+              20,
+              2646,
+              17341
+            ],
+            [
+              21,
+              2520,
+              16202
+            ],
+            [
+              24,
+              2205,
+              12490
+            ],
+            [
+              27,
+              1960,
+              9026
+            ],
+            [
+              28,
+              1890,
+              8261
+            ],
+            [
+              30,
+              1764,
+              6597
+            ],
+            [
+              35,
+              1512,
+              3983
+            ],
+            [
+              36,
+              1470,
+              3652
+            ],
+            [
+              40,
+              1323,
+              2640
+            ],
+            [
+              42,
+              1260,
+              2321
+            ],
+            [
+              45,
+              1176,
+              1692
+            ],
+            [
+              49,
+              1080,
+              1246
+            ],
+            [
+              54,
+              980,
+              924
+            ],
+            [
+              56,
+              945,
+              838
+            ],
+            [
+              60,
+              882,
+              695
+            ],
+            [
+              63,
+              840,
+              575
+            ],
+            [
+              70,
+              756,
+              341
+            ],
+            [
+              72,
+              735,
+              310
+            ],
+            [
+              84,
+              630,
+              241
+            ],
+            [
+              90,
+              588,
+              192
+            ],
+            [
+              98,
+              540,
+              131
+            ],
+            [
+              105,
+              504,
+              103
+            ],
+            [
+              108,
+              490,
+              100
+            ],
+            [
+              120,
+              441,
+              71
+            ],
+            [
+              126,
+              420,
+              69
+            ],
+            [
+              135,
+              392,
+              60
+            ],
+            [
+              140,
+              378,
+              45
+            ],
+            [
+              147,
+              360,
+              34
+            ],
+            [
+              168,
+              315,
+              24
+            ],
+            [
+              180,
+              294,
+              5
+            ],
+            [
+              189,
+              280,
+              3
+            ],
+            [
+              196,
+              270,
+              2
+            ],
+            [
+              210,
+              252,
+              1
+            ],
+            [
+              216,
+              245,
+              7
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              441,
+              120
+            ],
+            [
+              1080,
+              49
+            ],
+            [
+              1890,
+              28
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": false
+        },
+        "97524": {
+          "product": 97524,
+          "minus7": 97517,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 13932,
+          "exact": true,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              18,
+              5418,
+              157
+            ],
+            [
+              21,
+              4644,
+              2732
+            ],
+            [
+              27,
+              3612,
+              14507
+            ],
+            [
+              28,
+              3483,
+              16248
+            ],
+            [
+              36,
+              2709,
+              18160
+            ],
+            [
+              42,
+              2322,
+              13763
+            ],
+            [
+              43,
+              2268,
+              13284
+            ],
+            [
+              54,
+              1806,
+              7053
+            ],
+            [
+              63,
+              1548,
+              4243
+            ],
+            [
+              81,
+              1204,
+              1891
+            ],
+            [
+              84,
+              1161,
+              1617
+            ],
+            [
+              86,
+              1134,
+              1439
+            ],
+            [
+              108,
+              903,
+              745
+            ],
+            [
+              126,
+              774,
+              377
+            ],
+            [
+              129,
+              756,
+              341
+            ],
+            [
+              162,
+              602,
+              213
+            ],
+            [
+              172,
+              567,
+              164
+            ],
+            [
+              189,
+              516,
+              106
+            ],
+            [
+              252,
+              387,
+              48
+            ],
+            [
+              258,
+              378,
+              45
+            ],
+            [
+              301,
+              324,
+              14
+            ],
+            [
+              324,
+              301,
+              6
+            ],
+            [
+              378,
+              258,
+              1
+            ],
+            [
+              387,
+              252,
+              1
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              3483,
+              28
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": false
+        },
+        "442470": {
+          "product": 442470,
+          "minus7": 442463,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 63210,
+          "exact": true,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              86,
+              5145,
+              584
+            ],
+            [
+              98,
+              4515,
+              3865
+            ],
+            [
+              105,
+              4214,
+              6998
+            ],
+            [
+              129,
+              3430,
+              16790
+            ],
+            [
+              147,
+              3010,
+              19286
+            ],
+            [
+              210,
+              2107,
+              11104
+            ],
+            [
+              215,
+              2058,
+              10409
+            ],
+            [
+              245,
+              1806,
+              7053
+            ],
+            [
+              258,
+              1715,
+              6339
+            ],
+            [
+              294,
+              1505,
+              4004
+            ],
+            [
+              301,
+              1470,
+              3652
+            ],
+            [
+              343,
+              1290,
+              2426
+            ],
+            [
+              430,
+              1029,
+              1013
+            ],
+            [
+              490,
+              903,
+              745
+            ],
+            [
+              602,
+              735,
+              310
+            ],
+            [
+              645,
+              686,
+              292
+            ],
+            [
+              686,
+              645,
+              265
+            ],
+            [
+              735,
+              602,
+              213
+            ],
+            [
+              903,
+              490,
+              100
+            ],
+            [
+              1029,
+              430,
+              78
+            ],
+            [
+              1290,
+              343,
+              23
+            ],
+            [
+              1470,
+              301,
+              6
+            ],
+            [
+              1505,
+              294,
+              5
+            ],
+            [
+              1715,
+              258,
+              1
+            ],
+            [
+              1806,
+              245,
+              7
+            ],
+            [
+              2058,
+              215,
+              2
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              9030,
+              49
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": false
+        }
+      }
+    },
+    "القابض الحي الحي المميت": {
+      "numbers": [
+        934,
+        49,
+        49,
+        521
+      ],
+      "order_counts": {
+        "486614_2401": 4,
+        "45766_25529": 8,
+        "25529_45766": 8,
+        "2401_486614": 4
+      },
+      "first_pair": [
+        486614,
+        2401
+      ],
+      "score_of_24": {
+        "exact_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "exact_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "exact_any14": {
+          "outer": 12,
+          "inner": 12,
+          "either": 24,
+          "both": 0
+        },
+        "exact_word": {
+          "outer": 4,
+          "inner": 4,
+          "either": 8,
+          "both": 0
+        },
+        "minus_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "minus_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "minus_any14": {
+          "outer": 4,
+          "inner": 4,
+          "either": 8,
+          "both": 0
+        },
+        "minus_word": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_any14": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_word": {
+          "outer": 4,
+          "inner": 4,
+          "either": 8,
+          "both": 0
+        },
+        "pos_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "pos_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "pos_any14": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "pos_word": {
+          "outer": 24,
+          "inner": 24,
+          "either": 24,
+          "both": 24
+        }
+      },
+      "products": {
+        "2401": {
+          "product": 2401,
+          "minus7": 2394,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 343,
+          "exact": true,
+          "exact_seven_matches": 23,
+          "using_any_divisor": [
+            [
+              1,
+              2401,
+              14640
+            ],
+            [
+              7,
+              343,
+              23
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              49,
+              49
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": true
+        },
+        "25529": {
+          "product": 25529,
+          "minus7": 25522,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 3647,
+          "exact": true,
+          "exact_seven_matches": 14204,
+          "using_any_divisor": [
+            [
+              7,
+              3647,
+              14204
+            ],
+            [
+              49,
+              521,
+              103
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              521,
+              49
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": false
+        },
+        "45766": {
+          "product": 45766,
+          "minus7": 45759,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 6538,
+          "exact": true,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              14,
+              3269,
+              18208
+            ],
+            [
+              49,
+              934,
+              786
+            ],
+            [
+              98,
+              467,
+              88
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              934,
+              49
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": false
+        },
+        "486614": {
+          "product": 486614,
+          "minus7": 486607,
+          "remainder": 2,
+          "positive_remainder": 2,
+          "quotient": 69516,
+          "exact": false,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              467,
+              1042,
+              1103
+            ],
+            [
+              521,
+              934,
+              786
+            ],
+            [
+              934,
+              521,
+              103
+            ],
+            [
+              1042,
+              467,
+              88
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": true,
+          "exact_is_word": false
+        }
+      }
+    },
+    "قابض حي حي مميت": {
+      "numbers": [
+        903,
+        18,
+        18,
+        490
+      ],
+      "order_counts": {
+        "442470_324": 4,
+        "16254_8820": 8,
+        "8820_16254": 8,
+        "324_442470": 4
+      },
+      "first_pair": [
+        442470,
+        324
+      ],
+      "score_of_24": {
+        "exact_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "exact_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "exact_any14": {
+          "outer": 16,
+          "inner": 16,
+          "either": 16,
+          "both": 16
+        },
+        "exact_word": {
+          "outer": 8,
+          "inner": 8,
+          "either": 16,
+          "both": 0
+        },
+        "minus_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "minus_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "minus_any14": {
+          "outer": 4,
+          "inner": 4,
+          "either": 8,
+          "both": 0
+        },
+        "minus_word": {
+          "outer": 4,
+          "inner": 4,
+          "either": 8,
+          "both": 0
+        },
+        "rem_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_any14": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "rem_word": {
+          "outer": 4,
+          "inner": 4,
+          "either": 8,
+          "both": 0
+        },
+        "pos_goals": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "pos_target": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "pos_any14": {
+          "outer": 0,
+          "inner": 0,
+          "either": 0,
+          "both": 0
+        },
+        "pos_word": {
+          "outer": 24,
+          "inner": 24,
+          "either": 24,
+          "both": 24
+        }
+      },
+      "products": {
+        "324": {
+          "product": 324,
+          "minus7": 317,
+          "remainder": 2,
+          "positive_remainder": 2,
+          "quotient": 46,
+          "exact": false,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              1,
+              324,
+              14
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [],
+          "subtract7_is_word": true,
+          "repeated_remainder_word": true,
+          "exact_is_word": false
+        },
+        "8820": {
+          "product": 8820,
+          "minus7": 8813,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 1260,
+          "exact": true,
+          "exact_seven_matches": 2321,
+          "using_any_divisor": [
+            [
+              2,
+              4410,
+              4720
+            ],
+            [
+              3,
+              2940,
+              18875
+            ],
+            [
+              4,
+              2205,
+              12490
+            ],
+            [
+              5,
+              1764,
+              6597
+            ],
+            [
+              6,
+              1470,
+              3652
+            ],
+            [
+              7,
+              1260,
+              2321
+            ],
+            [
+              9,
+              980,
+              924
+            ],
+            [
+              10,
+              882,
+              695
+            ],
+            [
+              12,
+              735,
+              310
+            ],
+            [
+              14,
+              630,
+              241
+            ],
+            [
+              15,
+              588,
+              192
+            ],
+            [
+              18,
+              490,
+              100
+            ],
+            [
+              20,
+              441,
+              71
+            ],
+            [
+              21,
+              420,
+              69
+            ],
+            [
+              28,
+              315,
+              24
+            ],
+            [
+              30,
+              294,
+              5
+            ],
+            [
+              35,
+              252,
+              1
+            ],
+            [
+              36,
+              245,
+              7
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              180,
+              49
+            ],
+            [
+              315,
+              28
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": true
+        },
+        "16254": {
+          "product": 16254,
+          "minus7": 16247,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 2322,
+          "exact": true,
+          "exact_seven_matches": 13763,
+          "using_any_divisor": [
+            [
+              3,
+              5418,
+              157
+            ],
+            [
+              6,
+              2709,
+              18160
+            ],
+            [
+              7,
+              2322,
+              13763
+            ],
+            [
+              9,
+              1806,
+              7053
+            ],
+            [
+              14,
+              1161,
+              1617
+            ],
+            [
+              18,
+              903,
+              745
+            ],
+            [
+              21,
+              774,
+              377
+            ],
+            [
+              27,
+              602,
+              213
+            ],
+            [
+              42,
+              387,
+              48
+            ],
+            [
+              43,
+              378,
+              45
+            ],
+            [
+              54,
+              301,
+              6
+            ],
+            [
+              63,
+              258,
+              1
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": false
+        },
+        "442470": {
+          "product": 442470,
+          "minus7": 442463,
+          "remainder": 0,
+          "positive_remainder": 7,
+          "quotient": 63210,
+          "exact": true,
+          "exact_seven_matches": 0,
+          "using_any_divisor": [
+            [
+              86,
+              5145,
+              584
+            ],
+            [
+              98,
+              4515,
+              3865
+            ],
+            [
+              105,
+              4214,
+              6998
+            ],
+            [
+              129,
+              3430,
+              16790
+            ],
+            [
+              147,
+              3010,
+              19286
+            ],
+            [
+              210,
+              2107,
+              11104
+            ],
+            [
+              215,
+              2058,
+              10409
+            ],
+            [
+              245,
+              1806,
+              7053
+            ],
+            [
+              258,
+              1715,
+              6339
+            ],
+            [
+              294,
+              1505,
+              4004
+            ],
+            [
+              301,
+              1470,
+              3652
+            ],
+            [
+              343,
+              1290,
+              2426
+            ],
+            [
+              430,
+              1029,
+              1013
+            ],
+            [
+              490,
+              903,
+              745
+            ],
+            [
+              602,
+              735,
+              310
+            ],
+            [
+              645,
+              686,
+              292
+            ],
+            [
+              686,
+              645,
+              265
+            ],
+            [
+              735,
+              602,
+              213
+            ],
+            [
+              903,
+              490,
+              100
+            ],
+            [
+              1029,
+              430,
+              78
+            ],
+            [
+              1290,
+              343,
+              23
+            ],
+            [
+              1470,
+              301,
+              6
+            ],
+            [
+              1505,
+              294,
+              5
+            ],
+            [
+              1715,
+              258,
+              1
+            ],
+            [
+              1806,
+              245,
+              7
+            ],
+            [
+              2058,
+              215,
+              2
+            ]
+          ],
+          "divisors_for_693": null,
+          "other_divisions_with_fixed_goals": [
+            [
+              9030,
+              49
+            ]
+          ],
+          "subtract7_is_word": false,
+          "repeated_remainder_word": false,
+          "exact_is_word": false
+        }
+      }
+    }
+  }
+}
