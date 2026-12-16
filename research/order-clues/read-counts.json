@@ -1,0 +1,110 @@
+{
+  "mode": "explore",
+  "sha256": "99fdc9aa44a1361e67e72813034441a0f3d5aa6e27f5f8b0ac2a892cdbf09814",
+  "counts": {
+    "between": {
+      "windows": 11005,
+      "few_distinct": 9507,
+      "ar": 1208,
+      "-": 270,
+      "fa": 20
+    },
+    "after": {
+      "windows": 16021,
+      "ar": 4279,
+      "few_distinct": 10905,
+      "-": 595,
+      "fa": 242
+    },
+    "three": {
+      "windows": 5437,
+      "ar": 1611,
+      "few_distinct": 3343,
+      "fa": 239,
+      "-": 244
+    }
+  },
+  "units": {
+    "after/-": {
+      "works": 62,
+      "families": 59,
+      "windows": 595,
+      "top_work": [
+        "BB00001",
+        69
+      ]
+    },
+    "after/ar": {
+      "works": 188,
+      "families": 181,
+      "windows": 4279,
+      "top_work": [
+        "BB00002",
+        1641
+      ]
+    },
+    "after/fa": {
+      "works": 36,
+      "families": 35,
+      "windows": 242,
+      "top_work": [
+        "BB00001",
+        96
+      ]
+    },
+    "between/-": {
+      "works": 18,
+      "families": 17,
+      "windows": 270,
+      "top_work": [
+        "BB00078",
+        57
+      ]
+    },
+    "between/ar": {
+      "works": 77,
+      "families": 75,
+      "windows": 1208,
+      "top_work": [
+        "BB00668",
+        124
+      ]
+    },
+    "between/fa": {
+      "works": 5,
+      "families": 5,
+      "windows": 20,
+      "top_work": [
+        "BB00411",
+        10
+      ]
+    },
+    "three/-": {
+      "works": 86,
+      "families": 83,
+      "windows": 244,
+      "top_work": [
+        "BB00001",
+        44
+      ]
+    },
+    "three/ar": {
+      "works": 228,
+      "families": 220,
+      "windows": 1611,
+      "top_work": [
+        "BB00002",
+        637
+      ]
+    },
+    "three/fa": {
+      "works": 88,
+      "families": 85,
+      "windows": 239,
+      "top_work": [
+        "BB00001",
+        64
+      ]
+    }
+  }
+}
