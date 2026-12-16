@@ -1,5 +1,5 @@
 """Recompute common spans and the simple filter before interpreting the glosses."""
-from collections import Counter
+
 from hashlib import sha256
 from pathlib import Path
 import json
@@ -7,18 +7,18 @@ import sys
 
 from number_lookup import write
 
-READERS = (('north', 'south'), ('east', 'west'))
+READERS = (("north", "south"), ("east", "west"))
 
 
 def votes(folder):
     for sheet, readers in enumerate(READERS):
         for reader in readers:
-            lines = (folder / (reader+'.tsv')).read_text().splitlines()
+            lines = (folder / (reader + ".tsv")).read_text().splitlines()
             for line in lines:
-                key, kind, lo, hi, gloss = line.split('\t', 4)
-                assert kind in ['L', 'N', 'F', 'P']
+                key, kind, lo, hi, gloss = line.split("\t", 4)
+                assert kind in ["L", "N", "F", "P"]
                 a, b = int(lo), int(hi)
-                if kind in ['L', 'N']:
+                if kind in ["L", "N"]:
                     assert a == b == 0
                 else:
                     assert 1 <= a <= b <= 8
@@ -41,27 +41,31 @@ def evaluate(labels, ratings):
     result = {}
     for key, label in labels.items():
         row = ratings[key]
-        assert set(row) == set(READERS[label['sheet']])
-        group = str(label['remainder']) + '-' + label['role']
-        result.setdefault(group, {})[key] = dict(span=overlap(row), passes_length=gate(row))
+        assert set(row) == set(READERS[label["sheet"]])
+        group = str(label["remainder"]) + "-" + label["role"]
+        result.setdefault(group, {})[key] = dict(
+            span=overlap(row), passes_length=gate(row)
+        )
     return result
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     folder = Path(sys.argv[1])
-    packet = json.loads((folder / 'crossing-packets.json').read_text())
-    labels = packet['labels']
+    packet = json.loads((folder / "crossing-packets.json").read_text())
+    labels = packet["labels"]
     if len(sys.argv) > 2:
         ratings = {}
         raw = Path(sys.argv[2])
-        for i, h in enumerate(packet['hashes']):
-            assert sha256((raw / f'blind-{i}.tsv').read_bytes()).hexdigest() == h
+        for i, h in enumerate(packet["hashes"]):
+            assert sha256((raw / f"blind-{i}.tsv").read_bytes()).hexdigest() == h
         for key, sheet, reader, value in votes(raw):
-            assert labels[key]['sheet'] == sheet
+            assert labels[key]["sheet"] == sheet
             row = ratings.setdefault(key, {})
             assert reader not in row
             row[reader] = value
-        write(ratings, folder / 'crossing-votes.json')
-    ratings = json.loads((folder / 'crossing-votes.json').read_text())
+        write(ratings, folder / "crossing-votes.json")
+    ratings = json.loads((folder / "crossing-votes.json").read_text())
     for group, outcomes in evaluate(labels, ratings).items():
-        print(group, len(outcomes), [k for k,v in outcomes.items() if v['passes_length']])
+        print(
+            group, len(outcomes), [k for k, v in outcomes.items() if v["passes_length"]]
+        )

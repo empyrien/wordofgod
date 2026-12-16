@@ -2,6 +2,8 @@
 
 16 December 2026 · Original Arabic and Persian · [Full instructions to reproduce](reproduction.md)
 
+**Can two independent rules select a continuous thought?** [A blind test across 74 paragraph boundaries in Bahá’u’lláh’s Writings](crossing.md) · [All comparisons](crossing-summary.json) · [Replay the test](crossing.md#reproduce-the-study)
+
 **Current findings.** [A manuscript recovery, a numerical question and a test for unknown prose](checkpoint.md) · [Five titles in the Book of Names](four-ranks.md) · [Masked readings](two-streams.md) · [Reproduce the comparisons](orders-reproduce.md)
 
 **Earlier open readings.** [Can we read an unexpected passage without supplying its words?](reading.md) Two blinded readings of an Arabic fragment agree on its meaning. A stricter comparison shows how easily the source grammar can produce comparable language. The separate trial located the eight ordered names of Qur’án 59:23 inside a longer prayer. [Standing protocol](../../READING.md) · [Repeat the tests](reading-reproduce.md)
