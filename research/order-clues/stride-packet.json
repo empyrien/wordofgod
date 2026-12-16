@@ -1,0 +1,39 @@
+{
+  "note": "No labels, document names, positions, anticipated translations or scores supplied. The real examples and new controls are selected without regard to rank. IDs are stable for repeat attempts.",
+  "pages": [
+    {
+      "n": 38,
+      "sha256": "667ab081dfd55b67f99f12b6aeb7e79fd2a6627e69af78a09884b64d6db65dfb",
+      "types": {
+        "primary": 12,
+        "uninterrupted": 4,
+        "other_raw": 6,
+        "authored": 4,
+        "eight": 3,
+        "six": 3,
+        "paired": 3,
+        "drift": 3
+      }
+    },
+    {
+      "n": 42,
+      "sha256": "3597bb53e813d6a984e8667a1e5c6f7cca5d337f2c33fda9f826cb96dfd153db",
+      "types": {
+        "next": 16,
+        "function_fixed": 18,
+        "uninterrupted": 4,
+        "authored": 4
+      }
+    },
+    {
+      "n": 44,
+      "sha256": "11eaa2e7841a1440c2d579355a7594d1ebbaa6c5f034b2c9d97c1f0d190cd6e1",
+      "types": {
+        "uninterrupted": 4,
+        "permuted": 18,
+        "authored": 4,
+        "neighbor": 18
+      }
+    }
+  ]
+}
