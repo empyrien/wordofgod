@@ -1,0 +1,53 @@
+# Can we read what the rule produces?
+
+**When looking for previously unknown language, leave the words and the subject open.** Fix how to read, then ask whether the result makes sense in Arabic or Persian. A recognizable sentence can be a discovery even if no one anticipated a single word. A correct guess about a familiar formula can be useful even if it reveals no new text. Keep those two results separate.
+
+## What to record before reading
+
+1. **Where and why.** Cite the source passage, author, language, edition or manuscript and revision. Explain why the source suggests this operation. Mark any interpretive choice. Identify material already examined and reserve a different passage or text family for confirmation.
+2. **The rule.** Specify units, spelling, direction, boundaries, start, stop and treatment of repetitions, gaps and ties. Provide an example on unrelated material. If there is a choice of routes, count every route tried.
+3. **What would convince us.** Say how much of the output has to make sense, how to handle fragments and how to test continuation. Fix which comparisons matter, how candidates reach readers, and what would count against the method. Leave the translation blank.
+
+## Read the result on its own terms
+
+Save the uninterrupted original-script output and all source positions. If it is long, supply a way to reproduce all of it. Keep the words in the delivered order. A fragment may begin or end mid-sentence. A reader can mark a missing subject at the boundary and still explain a verb and its object. Require an account of the words **inside** the fragment, especially the transitions between distant source locations. Record unparsed words and incompatible interpretations. A phrase that works only after a change belongs in a separate experiment.
+
+For example, an investigator might take the word that varies inside each occurrence of a refrain. Six related nouns could result simply because the refrain calls for nouns. If the six words form a clause, which words are grammatically connected? Does it express a definite thought? Does the relation continue into the next six without a change of rule?
+
+| Reading | What to report |
+|---|---|
+| No connected reading | Isolated words and why the joins fail |
+| List or familiar expression | The shared subject, stock phrase or repetitions that explain the impression |
+| Connected fragment | A literal rendering, the grammatical connections, both open edges and any ambiguity |
+| Coherent passage | What it says, how its parts connect, and whether the same reading continues beyond the first unit |
+
+These are descriptions of linguistic evidence. A meaningful list, an ordinary invocation and a strikingly original clause may all be grammatical. Record familiarity and novelty separately.
+
+## Give alternatives an equal chance
+
+* **Order.** Mix in other orders of the same words. Preserve repeated words. Include close alternatives such as a swapped pair or a reversed run when appropriate. Compare the same scoring rule in every case.
+* **Ordinary composition.** Apply the whole method to comparable material. Keep language, genre, parallel grammar, refrain, rhyme, spacing and repeated formulae as close as the question requires. Include intact words from nearby positions. If a path depends on its last word, recompute the path in each control.
+* **Sensitivity.** Hide genuine fragments and known prose among the comparisons. Include fragments that cross unfamiliar joins. If readers or a program miss those, the test may be too weak for the proposed text.
+* **Search size.** Give the comparison the same opportunities to choose a passage, route, spelling or best window as the search. Record the denominator, ties, null results and any adjustment for multiple attempts. A high language score can suggest a reading for review. It cannot establish its meaning.
+
+Present candidates and comparisons together in random order without showing their sources, keys, expected subjects or scores. Ask readers familiar with the register to work separately before discussion. Have each give a literal reading, explain the joins, mark unresolved words and say if they recognize a quotation. Agreement on a topic alone is weak. Look for agreement on the relationships between words and on what was asserted. Keep disagreements and plausible alternatives. Distinguish machine screening, separate AI readings and independent human judgment.
+
+## Follow a lead
+
+1. If a result is close, preserve the original score and check another edition, manuscript or parallel. Record the actual spelling there. Show how each attested form changes the output, applying the same treatment to controls. Keep conjectural repairs separate.
+2. Check both the exact output and close parallels in the source, other versions, ordinary prayers, quotations and relevant scholarship. Mark how much came from intact spans and which connections are new. Count related copies as one underlying example.
+3. Apply the rule without revision to a reserved continuation or another work. Ask whether intelligibility persists and whether separate readers still recover the same meaning. The continuation is allowed to say something unexpected.
+4. Record readability, comparison results, source overlap, historical evidence and replication separately in the [experiment register](research/test-register.md). Use the [decipherment criteria](research/decipherment.md) for stronger claims. Linguistic coherence alone leaves deliberate encoding, origin, novelty, interpretation and religious authority open.
+
+## A record other investigators can use
+
+| Field | Entry |
+|---|---|
+| Source and motivation | Passage, edition, revision, exposures and justification |
+| Frozen rule | Link to plan, all variants, boundaries, exclusions, unit of inference |
+| Output | Full stream or reproducible file, coordinates, uncertain characters, unchanged order |
+| Blind assessment | Shuffled packet, reader type, readings before unmasking, disagreements |
+| Comparisons | Positive examples, same-word permutations, matched alternatives, trial counts and results |
+| Follow-up | Nearest attested reading, ordinary sources, unused continuation, replication and limits |
+
+For a test of known wording, record the expected answer and the misses separately. For documentary studies that produce no candidate text, simply say what was verified. See the [fragment experiment](research/fragments/README.md) and [word-step controls](research/word-steps/README.md) for examples of how plausible results can arise.

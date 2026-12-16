@@ -20,6 +20,6 @@ body:
     id: observed
     attributes:
       label: Expected and observed outcomes
-      description: Include uncertainty, exclusions, changed assumptions, and links to shareable data or code.
+      description: For an unknown reading, give the original sequence, independent readings and comparison results. Describe what the rule did on fresh material. Include variants, uncertainty, exclusions and links to shareable code or data.
     validations:
       required: true
