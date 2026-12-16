@@ -1,0 +1,2565 @@
+{
+  "note": "Exploratory grammatical alternatives. All six row permutations and two times two slot choices within each of three rows. A and C are the two plain nouns, B and D have an initial conjunction. One-based coordinates. Contiguous reuse counts include cross-paragraph spans. Starts are paragraph starts. Ties included.",
+  "estimates": {
+    "uniform": {
+      "n": 4,
+      "ge": 1,
+      "eq": 1,
+      "min": 17567041,
+      "max": 29124097,
+      "score": 29124097
+    },
+    "same_order": {
+      "n": 64,
+      "ge": 22,
+      "eq": 2,
+      "min": 15463947,
+      "max": 37660150,
+      "score": 29124097
+    },
+    "other_rows": {
+      "n": 6,
+      "ge": 6,
+      "eq": 6,
+      "min": 29124097,
+      "max": 29124097,
+      "score": 29124097
+    },
+    "all": {
+      "n": 384,
+      "ge": 156,
+      "eq": 12,
+      "min": 15463947,
+      "max": 42000000,
+      "score": 29124097
+    }
+  },
+  "distinct": 384,
+  "types": {
+    "AB": {
+      "n": 9,
+      "hash": "c6a1d8a9b0afb23b07e1293c75555c9842353b8f8cfc59386ce576151e532de9",
+      "sum_micro": 25660150,
+      "mean_bits": 3.20751875,
+      "supported": 6,
+      "seen_pairs": 5
+    },
+    "AD": {
+      "n": 9,
+      "hash": "8df5a24c8a16428a1e221cc1d82cc5bc12050ee6e0b99d15701fa6729ac0aa5a",
+      "sum_micro": 29124097,
+      "mean_bits": 3.640512125,
+      "supported": 8,
+      "seen_pairs": 6
+    },
+    "CB": {
+      "n": 9,
+      "hash": "2fa390df7ec7b008efe0cbdfe441df7db4faabb2679b3d5f0faf1b54f0f73f37",
+      "sum_micro": 17567041,
+      "mean_bits": 2.195880125,
+      "supported": 4,
+      "seen_pairs": 4
+    },
+    "CD": {
+      "n": 9,
+      "hash": "cbba5229ac36078bae2711338202c6635db68675b0ec2f0c17e272d03e50f304",
+      "sum_micro": 28789243,
+      "mean_bits": 3.598655375,
+      "supported": 6,
+      "seen_pairs": 7
+    }
+  },
+  "context": [
+    {
+      "first": 1222,
+      "length": 5,
+      "coordinates": [
+        1222,
+        1226,
+        1224
+      ],
+      "reading": [
+        "القوة",
+        "والارتفاع",
+        "ولك"
+      ],
+      "within5": [
+        "القوة",
+        "والحول",
+        "ولك",
+        "العظمة",
+        "والارتفاع"
+      ]
+    },
+    {
+      "first": 1229,
+      "length": 5,
+      "coordinates": [
+        1229,
+        1233,
+        1231
+      ],
+      "reading": [
+        "السلطنة",
+        "والانقطاع",
+        "ولك"
+      ],
+      "within5": [
+        "السلطنة",
+        "والامتناع",
+        "ولك",
+        "الرهبة",
+        "والانقطاع"
+      ]
+    },
+    {
+      "first": 1236,
+      "length": 5,
+      "coordinates": [
+        1236,
+        1240,
+        1238
+      ],
+      "reading": [
+        "البهجة",
+        "والجلال",
+        "ولك"
+      ],
+      "within5": [
+        "البهجة",
+        "والابتهاج",
+        "ولك",
+        "الهيبة",
+        "والجلال"
+      ]
+    },
+    {
+      "first": 1243,
+      "length": 8,
+      "coordinates": [],
+      "reading": [],
+      "within5": null
+    }
+  ],
+  "controls": {
+    "n": 9,
+    "sha256": "d66e93f2a914c2cc2052bf742f501d909cd7792606b523f8e64f6c1388cdc52a"
+  },
+  "literary": {
+    "pieces": {
+      "AB": [
+        {
+          "where": 1,
+          "n": 2,
+          "occurrences": 1,
+          "works": 1,
+          "families": 1,
+          "starts": 0,
+          "sources": {
+            "self": 1
+          },
+          "examples": [
+            [
+              "self",
+              "BB00024",
+              18,
+              54,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 2,
+          "n": 2,
+          "occurrences": 1,
+          "works": 1,
+          "families": 1,
+          "starts": 0,
+          "sources": {
+            "self": 1
+          },
+          "examples": [
+            [
+              "self",
+              "BB00024",
+              18,
+              55,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 3,
+          "n": 2,
+          "occurrences": 193,
+          "works": 32,
+          "families": 32,
+          "starts": 0,
+          "sources": {
+            "self": 1,
+            "explore_BB": 18,
+            "train_BB": 171,
+            "parallel": 2,
+            "train_AB": 1
+          },
+          "examples": [
+            [
+              "self",
+              "BB00024",
+              16,
+              124,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00188",
+              2,
+              26,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00188",
+              2,
+              74,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00218",
+              3,
+              31,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00252",
+              2,
+              31,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00181",
+              32,
+              37,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 4,
+          "n": 2,
+          "occurrences": 1,
+          "works": 1,
+          "families": 1,
+          "starts": 0,
+          "sources": {
+            "self": 1
+          },
+          "examples": [
+            [
+              "self",
+              "BB00024",
+              18,
+              61,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 5,
+          "n": 2,
+          "occurrences": 113,
+          "works": 27,
+          "families": 25,
+          "starts": 0,
+          "sources": {
+            "train_BB": 96,
+            "self": 2,
+            "explore_BB": 14,
+            "parallel": 1
+          },
+          "examples": [
+            [
+              "train_BB",
+              "BB00005",
+              498,
+              51,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00005",
+              611,
+              61,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00005",
+              869,
+              55,
+              0
+            ],
+            [
+              "self",
+              "BB00024",
+              16,
+              114,
+              0
+            ],
+            [
+              "self",
+              "BB00024",
+              18,
+              62,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00188",
+              2,
+              31,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 6,
+          "n": 2,
+          "occurrences": 92,
+          "works": 22,
+          "families": 22,
+          "starts": 0,
+          "sources": {
+            "self": 1,
+            "explore_BB": 11,
+            "train_BB": 79,
+            "parallel": 1
+          },
+          "examples": [
+            [
+              "self",
+              "BB00024",
+              16,
+              118,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00188",
+              2,
+              35,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00218",
+              3,
+              67,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00252",
+              2,
+              61,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00304",
+              3,
+              70,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00199",
+              4,
+              45,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 7,
+          "n": 2,
+          "occurrences": 122,
+          "works": 27,
+          "families": 27,
+          "starts": 0,
+          "sources": {
+            "self": 2,
+            "explore_BB": 15,
+            "train_BB": 104,
+            "train_BH": 1
+          },
+          "examples": [
+            [
+              "self",
+              "BB00024",
+              16,
+              119,
+              0
+            ],
+            [
+              "self",
+              "BB00024",
+              18,
+              68,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00188",
+              2,
+              36,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00218",
+              3,
+              68,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00252",
+              2,
+              62,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00304",
+              3,
+              71,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 8,
+          "n": 2,
+          "occurrences": 97,
+          "works": 25,
+          "families": 23,
+          "starts": 0,
+          "sources": {
+            "train_BB": 82,
+            "self": 2,
+            "explore_BB": 13
+          },
+          "examples": [
+            [
+              "train_BB",
+              "BB00005",
+              498,
+              57,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00005",
+              611,
+              73,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00005",
+              869,
+              61,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00005",
+              1306,
+              59,
+              0
+            ],
+            [
+              "self",
+              "BB00024",
+              16,
+              120,
+              0
+            ],
+            [
+              "self",
+              "BB00024",
+              18,
+              69,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 1,
+          "n": 3,
+          "occurrences": 1,
+          "works": 1,
+          "families": 1,
+          "starts": 0,
+          "sources": {
+            "self": 1
+          },
+          "examples": [
+            [
+              "self",
+              "BB00024",
+              18,
+              54,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 4,
+          "n": 3,
+          "occurrences": 1,
+          "works": 1,
+          "families": 1,
+          "starts": 0,
+          "sources": {
+            "self": 1
+          },
+          "examples": [
+            [
+              "self",
+              "BB00024",
+              18,
+              61,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 5,
+          "n": 3,
+          "occurrences": 5,
+          "works": 3,
+          "families": 3,
+          "starts": 0,
+          "sources": {
+            "explore_BB": 2,
+            "train_BB": 3
+          },
+          "examples": [
+            [
+              "explore_BB",
+              "BB00259",
+              3,
+              54,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00003",
+              661,
+              3,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00003",
+              697,
+              67,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00003",
+              1541,
+              6,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00680",
+              2,
+              67,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 6,
+          "n": 3,
+          "occurrences": 86,
+          "works": 21,
+          "families": 21,
+          "starts": 0,
+          "sources": {
+            "self": 1,
+            "explore_BB": 11,
+            "train_BB": 74
+          },
+          "examples": [
+            [
+              "self",
+              "BB00024",
+              16,
+              118,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00188",
+              2,
+              35,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00218",
+              3,
+              67,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00252",
+              2,
+              61,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00304",
+              3,
+              70,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00199",
+              4,
+              45,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 7,
+          "n": 3,
+          "occurrences": 86,
+          "works": 21,
+          "families": 21,
+          "starts": 0,
+          "sources": {
+            "self": 2,
+            "explore_BB": 11,
+            "train_BB": 73
+          },
+          "examples": [
+            [
+              "self",
+              "BB00024",
+              16,
+              119,
+              0
+            ],
+            [
+              "self",
+              "BB00024",
+              18,
+              68,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00188",
+              2,
+              36,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00218",
+              3,
+              68,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00252",
+              2,
+              62,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00304",
+              3,
+              71,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 5,
+          "n": 4,
+          "occurrences": 5,
+          "works": 3,
+          "families": 3,
+          "starts": 0,
+          "sources": {
+            "explore_BB": 2,
+            "train_BB": 3
+          },
+          "examples": [
+            [
+              "explore_BB",
+              "BB00259",
+              3,
+              54,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00003",
+              661,
+              3,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00003",
+              697,
+              67,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00003",
+              1541,
+              6,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00680",
+              2,
+              67,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 6,
+          "n": 4,
+          "occurrences": 85,
+          "works": 21,
+          "families": 21,
+          "starts": 0,
+          "sources": {
+            "self": 1,
+            "explore_BB": 11,
+            "train_BB": 73
+          },
+          "examples": [
+            [
+              "self",
+              "BB00024",
+              16,
+              118,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00188",
+              2,
+              35,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00218",
+              3,
+              67,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00252",
+              2,
+              61,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00304",
+              3,
+              70,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00199",
+              4,
+              45,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 5,
+          "n": 5,
+          "occurrences": 5,
+          "works": 3,
+          "families": 3,
+          "starts": 0,
+          "sources": {
+            "explore_BB": 2,
+            "train_BB": 3
+          },
+          "examples": [
+            [
+              "explore_BB",
+              "BB00259",
+              3,
+              54,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00003",
+              661,
+              3,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00003",
+              697,
+              67,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00003",
+              1541,
+              6,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00680",
+              2,
+              67,
+              0
+            ]
+          ]
+        }
+      ],
+      "AD": [
+        {
+          "where": 1,
+          "n": 2,
+          "occurrences": 117,
+          "works": 21,
+          "families": 21,
+          "starts": 0,
+          "sources": {
+            "explore_BB": 12,
+            "train_BB": 104,
+            "parallel": 1
+          },
+          "examples": [
+            [
+              "explore_BB",
+              "BB00218",
+              3,
+              65,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00304",
+              3,
+              68,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00199",
+              4,
+              43,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00282",
+              2,
+              60,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00213",
+              2,
+              122,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00231",
+              4,
+              62,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 2,
+          "n": 2,
+          "occurrences": 110,
+          "works": 25,
+          "families": 23,
+          "starts": 0,
+          "sources": {
+            "train_BB": 95,
+            "self": 1,
+            "explore_BB": 13,
+            "parallel": 1
+          },
+          "examples": [
+            [
+              "train_BB",
+              "BB00005",
+              498,
+              54,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00005",
+              611,
+              64,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00005",
+              869,
+              58,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00005",
+              1306,
+              56,
+              0
+            ],
+            [
+              "self",
+              "BB00024",
+              16,
+              117,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00188",
+              2,
+              34,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 3,
+          "n": 2,
+          "occurrences": 193,
+          "works": 32,
+          "families": 32,
+          "starts": 0,
+          "sources": {
+            "self": 1,
+            "explore_BB": 18,
+            "train_BB": 171,
+            "parallel": 2,
+            "train_AB": 1
+          },
+          "examples": [
+            [
+              "self",
+              "BB00024",
+              16,
+              124,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00188",
+              2,
+              26,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00188",
+              2,
+              74,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00218",
+              3,
+              31,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00252",
+              2,
+              31,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00181",
+              32,
+              37,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 4,
+          "n": 2,
+          "occurrences": 0,
+          "works": 0,
+          "families": 0,
+          "starts": 0,
+          "sources": {},
+          "examples": []
+        },
+        {
+          "where": 5,
+          "n": 2,
+          "occurrences": 27,
+          "works": 12,
+          "families": 12,
+          "starts": 0,
+          "sources": {
+            "explore_BB": 4,
+            "train_BB": 22,
+            "parallel": 1
+          },
+          "examples": [
+            [
+              "explore_BB",
+              "BB00188",
+              2,
+              40,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00218",
+              3,
+              72,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00304",
+              3,
+              75,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00199",
+              4,
+              50,
+              0
+            ],
+            [
+              "parallel",
+              "BB00272",
+              3,
+              78,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00191",
+              3,
+              72,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 6,
+          "n": 2,
+          "occurrences": 92,
+          "works": 22,
+          "families": 22,
+          "starts": 0,
+          "sources": {
+            "self": 1,
+            "explore_BB": 11,
+            "train_BB": 79,
+            "parallel": 1
+          },
+          "examples": [
+            [
+              "self",
+              "BB00024",
+              16,
+              118,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00188",
+              2,
+              35,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00218",
+              3,
+              67,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00252",
+              2,
+              61,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00304",
+              3,
+              70,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00199",
+              4,
+              45,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 7,
+          "n": 2,
+          "occurrences": 0,
+          "works": 0,
+          "families": 0,
+          "starts": 0,
+          "sources": {},
+          "examples": []
+        },
+        {
+          "where": 8,
+          "n": 2,
+          "occurrences": 112,
+          "works": 25,
+          "families": 23,
+          "starts": 0,
+          "sources": {
+            "train_BB": 98,
+            "explore_BB": 12,
+            "parallel": 1,
+            "train_AB": 1
+          },
+          "examples": [
+            [
+              "train_BB",
+              "BB00005",
+              498,
+              18,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00005",
+              611,
+              37,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00005",
+              869,
+              28,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00005",
+              1306,
+              38,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00188",
+              2,
+              49,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00218",
+              3,
+              36,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 1,
+          "n": 3,
+          "occurrences": 85,
+          "works": 16,
+          "families": 16,
+          "starts": 0,
+          "sources": {
+            "explore_BB": 8,
+            "train_BB": 76,
+            "parallel": 1
+          },
+          "examples": [
+            [
+              "explore_BB",
+              "BB00218",
+              3,
+              65,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00304",
+              3,
+              68,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00199",
+              4,
+              43,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00282",
+              2,
+              60,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00231",
+              4,
+              62,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00264",
+              2,
+              53,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 2,
+          "n": 3,
+          "occurrences": 6,
+          "works": 1,
+          "families": 1,
+          "starts": 0,
+          "sources": {
+            "train_BB": 6
+          },
+          "examples": [
+            [
+              "train_BB",
+              "BB00003",
+              3001,
+              70,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00003",
+              3511,
+              72,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00003",
+              3999,
+              66,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00003",
+              4046,
+              70,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00003",
+              4592,
+              57,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00003",
+              4717,
+              67,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 5,
+          "n": 3,
+          "occurrences": 1,
+          "works": 1,
+          "families": 1,
+          "starts": 0,
+          "sources": {
+            "train_BB": 1
+          },
+          "examples": [
+            [
+              "train_BB",
+              "BB00139",
+              5,
+              72,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 1,
+          "n": 4,
+          "occurrences": 5,
+          "works": 1,
+          "families": 1,
+          "starts": 0,
+          "sources": {
+            "train_BB": 5
+          },
+          "examples": [
+            [
+              "train_BB",
+              "BB00003",
+              3001,
+              69,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00003",
+              3511,
+              71,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00003",
+              4046,
+              69,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00003",
+              4592,
+              56,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00003",
+              4717,
+              66,
+              0
+            ]
+          ]
+        }
+      ],
+      "CB": [
+        {
+          "where": 1,
+          "n": 2,
+          "occurrences": 0,
+          "works": 0,
+          "families": 0,
+          "starts": 0,
+          "sources": {},
+          "examples": []
+        },
+        {
+          "where": 2,
+          "n": 2,
+          "occurrences": 1,
+          "works": 1,
+          "families": 1,
+          "starts": 0,
+          "sources": {
+            "self": 1
+          },
+          "examples": [
+            [
+              "self",
+              "BB00024",
+              18,
+              55,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 3,
+          "n": 2,
+          "occurrences": 2,
+          "works": 2,
+          "families": 2,
+          "starts": 0,
+          "sources": {
+            "self": 1,
+            "train_BB": 1
+          },
+          "examples": [
+            [
+              "self",
+              "BB00024",
+              18,
+              63,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00051",
+              46,
+              20,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 4,
+          "n": 2,
+          "occurrences": 0,
+          "works": 0,
+          "families": 0,
+          "starts": 0,
+          "sources": {},
+          "examples": []
+        },
+        {
+          "where": 5,
+          "n": 2,
+          "occurrences": 113,
+          "works": 27,
+          "families": 25,
+          "starts": 0,
+          "sources": {
+            "train_BB": 96,
+            "self": 2,
+            "explore_BB": 14,
+            "parallel": 1
+          },
+          "examples": [
+            [
+              "train_BB",
+              "BB00005",
+              498,
+              51,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00005",
+              611,
+              61,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00005",
+              869,
+              55,
+              0
+            ],
+            [
+              "self",
+              "BB00024",
+              16,
+              114,
+              0
+            ],
+            [
+              "self",
+              "BB00024",
+              18,
+              62,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00188",
+              2,
+              31,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 6,
+          "n": 2,
+          "occurrences": 6,
+          "works": 5,
+          "families": 5,
+          "starts": 0,
+          "sources": {
+            "self": 1,
+            "explore_BB": 2,
+            "train_BB": 3
+          },
+          "examples": [
+            [
+              "self",
+              "BB00024",
+              18,
+              70,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00188",
+              2,
+              62,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00206",
+              2,
+              67,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00055",
+              7,
+              14,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00003",
+              871,
+              64,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00003",
+              2727,
+              51,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 7,
+          "n": 2,
+          "occurrences": 0,
+          "works": 0,
+          "families": 0,
+          "starts": 0,
+          "sources": {},
+          "examples": []
+        },
+        {
+          "where": 8,
+          "n": 2,
+          "occurrences": 97,
+          "works": 25,
+          "families": 23,
+          "starts": 0,
+          "sources": {
+            "train_BB": 82,
+            "self": 2,
+            "explore_BB": 13
+          },
+          "examples": [
+            [
+              "train_BB",
+              "BB00005",
+              498,
+              57,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00005",
+              611,
+              73,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00005",
+              869,
+              61,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00005",
+              1306,
+              59,
+              0
+            ],
+            [
+              "self",
+              "BB00024",
+              16,
+              120,
+              0
+            ],
+            [
+              "self",
+              "BB00024",
+              18,
+              69,
+              0
+            ]
+          ]
+        }
+      ],
+      "CD": [
+        {
+          "where": 1,
+          "n": 2,
+          "occurrences": 6,
+          "works": 4,
+          "families": 4,
+          "starts": 0,
+          "sources": {
+            "self": 2,
+            "explore_BB": 1,
+            "train_BB": 2,
+            "explore_BH": 1
+          },
+          "examples": [
+            [
+              "self",
+              "BB00024",
+              18,
+              57,
+              0
+            ],
+            [
+              "self",
+              "BB00024",
+              28,
+              13,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00082",
+              17,
+              25,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00003",
+              2970,
+              49,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00003",
+              4409,
+              15,
+              0
+            ],
+            [
+              "explore_BH",
+              "BH07454",
+              2,
+              18,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 2,
+          "n": 2,
+          "occurrences": 110,
+          "works": 25,
+          "families": 23,
+          "starts": 0,
+          "sources": {
+            "train_BB": 95,
+            "self": 1,
+            "explore_BB": 13,
+            "parallel": 1
+          },
+          "examples": [
+            [
+              "train_BB",
+              "BB00005",
+              498,
+              54,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00005",
+              611,
+              64,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00005",
+              869,
+              58,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00005",
+              1306,
+              56,
+              0
+            ],
+            [
+              "self",
+              "BB00024",
+              16,
+              117,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00188",
+              2,
+              34,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 3,
+          "n": 2,
+          "occurrences": 2,
+          "works": 2,
+          "families": 2,
+          "starts": 0,
+          "sources": {
+            "self": 1,
+            "train_BB": 1
+          },
+          "examples": [
+            [
+              "self",
+              "BB00024",
+              18,
+              63,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00051",
+              46,
+              20,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 4,
+          "n": 2,
+          "occurrences": 3,
+          "works": 3,
+          "families": 3,
+          "starts": 0,
+          "sources": {
+            "self": 1,
+            "explore_BB": 1,
+            "train_BB": 1
+          },
+          "examples": [
+            [
+              "self",
+              "BB00024",
+              18,
+              64,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00147",
+              5,
+              41,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00051",
+              46,
+              21,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 5,
+          "n": 2,
+          "occurrences": 27,
+          "works": 12,
+          "families": 12,
+          "starts": 0,
+          "sources": {
+            "explore_BB": 4,
+            "train_BB": 22,
+            "parallel": 1
+          },
+          "examples": [
+            [
+              "explore_BB",
+              "BB00188",
+              2,
+              40,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00218",
+              3,
+              72,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00304",
+              3,
+              75,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00199",
+              4,
+              50,
+              0
+            ],
+            [
+              "parallel",
+              "BB00272",
+              3,
+              78,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00191",
+              3,
+              72,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 6,
+          "n": 2,
+          "occurrences": 6,
+          "works": 5,
+          "families": 5,
+          "starts": 0,
+          "sources": {
+            "self": 1,
+            "explore_BB": 2,
+            "train_BB": 3
+          },
+          "examples": [
+            [
+              "self",
+              "BB00024",
+              18,
+              70,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00188",
+              2,
+              62,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00206",
+              2,
+              67,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00055",
+              7,
+              14,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00003",
+              871,
+              64,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00003",
+              2727,
+              51,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 7,
+          "n": 2,
+          "occurrences": 1,
+          "works": 1,
+          "families": 1,
+          "starts": 0,
+          "sources": {
+            "self": 1
+          },
+          "examples": [
+            [
+              "self",
+              "BB00024",
+              18,
+              71,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 8,
+          "n": 2,
+          "occurrences": 112,
+          "works": 25,
+          "families": 23,
+          "starts": 0,
+          "sources": {
+            "train_BB": 98,
+            "explore_BB": 12,
+            "parallel": 1,
+            "train_AB": 1
+          },
+          "examples": [
+            [
+              "train_BB",
+              "BB00005",
+              498,
+              18,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00005",
+              611,
+              37,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00005",
+              869,
+              28,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00005",
+              1306,
+              38,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00188",
+              2,
+              49,
+              0
+            ],
+            [
+              "explore_BB",
+              "BB00218",
+              3,
+              36,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 1,
+          "n": 3,
+          "occurrences": 1,
+          "works": 1,
+          "families": 1,
+          "starts": 0,
+          "sources": {
+            "train_BB": 1
+          },
+          "examples": [
+            [
+              "train_BB",
+              "BB00003",
+              2970,
+              49,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 3,
+          "n": 3,
+          "occurrences": 2,
+          "works": 2,
+          "families": 2,
+          "starts": 0,
+          "sources": {
+            "self": 1,
+            "train_BB": 1
+          },
+          "examples": [
+            [
+              "self",
+              "BB00024",
+              18,
+              63,
+              0
+            ],
+            [
+              "train_BB",
+              "BB00051",
+              46,
+              20,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 4,
+          "n": 3,
+          "occurrences": 1,
+          "works": 1,
+          "families": 1,
+          "starts": 0,
+          "sources": {
+            "train_BB": 1
+          },
+          "examples": [
+            [
+              "train_BB",
+              "BB00051",
+              46,
+              21,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 6,
+          "n": 3,
+          "occurrences": 1,
+          "works": 1,
+          "families": 1,
+          "starts": 0,
+          "sources": {
+            "self": 1
+          },
+          "examples": [
+            [
+              "self",
+              "BB00024",
+              18,
+              70,
+              0
+            ]
+          ]
+        },
+        {
+          "where": 3,
+          "n": 4,
+          "occurrences": 1,
+          "works": 1,
+          "families": 1,
+          "starts": 0,
+          "sources": {
+            "train_BB": 1
+          },
+          "examples": [
+            [
+              "train_BB",
+              "BB00051",
+              46,
+              20,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "max_seen": {
+      "5": 70,
+      "4": 141,
+      "3": 146,
+      "6": 18,
+      "7": 4,
+      "8": 2,
+      "2": 3
+    },
+    "distinct_targets": 2100,
+    "runs": {
+      "BB_any": {
+        "4": 68,
+        "3": 113,
+        "6": 17,
+        "7": 9,
+        "17": 7,
+        "5": 33,
+        "9": 7,
+        "12": 4,
+        "10": 2,
+        "13": 15,
+        "20": 4,
+        "36": 2,
+        "18": 2,
+        "8": 8,
+        "37": 1,
+        "16": 3,
+        "15": 1,
+        "30": 4,
+        "29": 1,
+        "14": 1
+      },
+      "BB_distinct": {
+        "3": 40,
+        "7": 2,
+        "4": 26,
+        "36": 1,
+        "8": 2,
+        "5": 4,
+        "37": 1,
+        "16": 1,
+        "15": 1,
+        "6": 1,
+        "14": 1
+      },
+      "BB_ya_dha": {
+        "3": 1
+      },
+      "BB_shell": {
+        "3": 1
+      },
+      "BH_any": {
+        "3": 10
+      },
+      "BH_distinct": {
+        "3": 8
+      }
+    },
+    "longest": {
+      "BB_any": {
+        "pin": "BB00005",
+        "paragraph": 590,
+        "first": 37474,
+        "n": 37
+      },
+      "BB_distinct": {
+        "pin": "BB00005",
+        "paragraph": 590,
+        "first": 37474,
+        "n": 37
+      },
+      "BB_ya_dha": {
+        "pin": "BB00024",
+        "paragraph": 18,
+        "first": 1220,
+        "n": 3
+      },
+      "BB_shell": {
+        "pin": "BB00024",
+        "paragraph": 18,
+        "first": 1220,
+        "n": 3
+      },
+      "BH_any": {
+        "pin": "BH01452",
+        "paragraph": 2,
+        "first": 69,
+        "n": 3
+      },
+      "BH_distinct": {
+        "pin": "BH01452",
+        "paragraph": 2,
+        "first": 69,
+        "n": 3
+      }
+    },
+    "ya_dha": [
+      {
+        "pin": "BB00024",
+        "coordinates": [
+          1220,
+          1227,
+          1234,
+          1241
+        ],
+        "central": [
+          "ولك",
+          "ولك",
+          "ولك"
+        ]
+      }
+    ]
+  },
+  "names": {
+    "positions": [
+      28524,
+      28531,
+      28538,
+      28545,
+      28552,
+      28559,
+      28566,
+      28573,
+      28580,
+      28587,
+      28594,
+      28601,
+      28608,
+      28615,
+      28622,
+      28629
+    ],
+    "words": [
+      "الله",
+      "الرحمن",
+      "الرحيم",
+      "الملك",
+      "القدوس",
+      "السلام",
+      "المؤمن",
+      "المهيمن",
+      "العزيز",
+      "الجبار",
+      "المتكبر",
+      "السبحان",
+      "العلام",
+      "الخالق",
+      "البارئ",
+      "المصور"
+    ],
+    "at": [
+      [
+        321,
+        134
+      ],
+      [
+        321,
+        141
+      ],
+      [
+        321,
+        148
+      ],
+      [
+        321,
+        155
+      ],
+      [
+        321,
+        162
+      ],
+      [
+        321,
+        169
+      ],
+      [
+        321,
+        176
+      ],
+      [
+        321,
+        183
+      ],
+      [
+        321,
+        190
+      ],
+      [
+        321,
+        197
+      ],
+      [
+        321,
+        204
+      ],
+      [
+        321,
+        211
+      ],
+      [
+        321,
+        218
+      ],
+      [
+        321,
+        225
+      ],
+      [
+        321,
+        232
+      ],
+      [
+        321,
+        239
+      ]
+    ],
+    "frame": [
+      "وحدك",
+      "لا",
+      "اله",
+      "الا",
+      "انت",
+      "وانت"
+    ],
+    "reference_59_23": [
+      "الملك",
+      "القدوس",
+      "السلام",
+      "المؤمن",
+      "المهيمن",
+      "العزيز",
+      "الجبار",
+      "المتكبر"
+    ],
+    "lists": {
+      "hadti": {
+        "source": "https://sunnah.com/tirmidhi:3507",
+        "positions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          null,
+          null,
+          12,
+          13,
+          14
+        ]
+      },
+      "hadib": {
+        "source": "https://sunnah.com/ibnmajah:3861",
+        "positions": [
+          1,
+          19,
+          20,
+          11,
+          null,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          null,
+          null,
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    "literal": [
+      {
+        "n": 8,
+        "groups": {
+          "train_BB": 6,
+          "repeat_BB": 1,
+          "explore_BB": 1
+        },
+        "here": [
+          [
+            "BB00004",
+            177,
+            30
+          ],
+          [
+            "BB00004",
+            305,
+            8
+          ],
+          [
+            "BB00004",
+            374,
+            8
+          ],
+          [
+            "BB00004",
+            383,
+            52
+          ],
+          [
+            "BB00004",
+            421,
+            14
+          ],
+          [
+            "BB00441",
+            8,
+            39
+          ]
+        ]
+      },
+      {
+        "n": 7,
+        "groups": {
+          "train_BB": 6,
+          "repeat_BB": 1,
+          "explore_BB": 1
+        },
+        "here": [
+          [
+            "BB00004",
+            177,
+            30
+          ],
+          [
+            "BB00004",
+            305,
+            8
+          ],
+          [
+            "BB00004",
+            374,
+            8
+          ],
+          [
+            "BB00004",
+            383,
+            52
+          ],
+          [
+            "BB00004",
+            421,
+            14
+          ],
+          [
+            "BB00441",
+            8,
+            39
+          ]
+        ]
+      },
+      {
+        "n": 7,
+        "groups": {
+          "train_BB": 6,
+          "repeat_BB": 1,
+          "explore_BB": 1
+        },
+        "here": [
+          [
+            "BB00004",
+            177,
+            31
+          ],
+          [
+            "BB00004",
+            305,
+            9
+          ],
+          [
+            "BB00004",
+            374,
+            9
+          ],
+          [
+            "BB00004",
+            383,
+            53
+          ],
+          [
+            "BB00004",
+            421,
+            15
+          ],
+          [
+            "BB00441",
+            8,
+            40
+          ]
+        ]
+      },
+      {
+        "n": 11,
+        "groups": {},
+        "here": []
+      },
+      {
+        "n": 16,
+        "groups": {},
+        "here": []
+      }
+    ],
+    "all_training_pair_counts": [
+      12,
+      7,
+      7,
+      9,
+      190,
+      71,
+      8
+    ]
+  }
+}
