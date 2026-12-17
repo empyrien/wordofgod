@@ -1,5 +1,7 @@
 # Fourteen stages of alif
 
+[Four places as coordinates](cube.md) · An ordered check of 75 entries and three consecutive words in a Tablet of Bahá’u’lláh.
+
 **Later comparison.** [Bahá’u’lláh’s explanation](../constraints/commentary.md) specifies the numerical limit for the eleven lines and gives the meaning of the nineteen stages. The [follow-up on actual numeral substitutions](../constraints/README.md) tests how much additional context contributes.
 
 **The Báb gives two counts that the same construction explains.** Start with the four decimal places 1, 10, 100 and 1,000. Write every sum in which each place appears once or is absent. Leave out the empty sum. There are fifteen numbers, with 32 ones between them. The Báb says to exclude the first in His account of fourteen stages. Remove the single 1. The other numbers contain **31 ones and 17 zeros**. The Báb gives both counts in a reply about those stages.
