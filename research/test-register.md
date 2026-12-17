@@ -2787,3 +2787,37 @@ Seven frozen numerical readings, a masked continuation and a retrospective 361-w
 - **Four paths fit, none had the word available later.** 25 source occurrences in 23 other records yielded 36 unequal-spelling equal-value links.
 - **Statistical significance** · Very limited coverage. Identical titles yielded 0 in 1,296 paths. Different values yielded 6 in 30,861 without the same four-word phrase.
 - **Previously known?** Wider exploratory link. A relaxed rule cannot establish or disprove replication under the original rule.
+
+## Do the Báb’s four decimal places give a rule for moving between word values?
+
+The numeric table, its modern geometric representation and the consecutive and relaxed readings are scored separately.
+
+### [Can four independent choices reproduce the ordered numerals in all nine rows?](https://github.com/empyrien/wordofgod/blob/1b62012b787cfffe26ab7d8d4d9e5e970f2a05c2/research/fourteen/cube.md)
+
+- **75 of 75 terms in Ocean of Lights.** Counting nonempty subsets of 1, 10, 100 and 1,000 and scaling each row up to 2,041 gives the displayed order.
+- **Statistical significance** · Descriptive mathematical or textual comparison. Three printed totals differ. The inventory has six exact rows, a repeated 1,001 and absent 220 and 505.
+- **Previously known?** Earlier project work on digit totals and the fourteen stages. The binary counter is a modern reconstruction of known decimal terms.
+
+### [What pairs survive removing 0 and 1 from the four-place cube?](https://github.com/empyrien/wordofgod/blob/1b62012b787cfffe26ab7d8d4d9e5e970f2a05c2/research/fourteen/cube.md)
+
+- **Only the units flip pairs every remaining vertex.** That switch gives seven pairs. The other three individual switches give six each.
+- **Statistical significance** · Descriptive mathematical or textual comparison. Of 384 symmetries, 12 preserve the fourteen and none maps the first seven onto the second seven. The two sets have seven and nine internal edges.
+- **Previously known?** Consecutive pairs were used as addresses in an earlier study.. Algebraic consequences of this representation, without an inference of intent.
+
+### [Can four successive digits-table entries occur as four adjacent word values?](https://github.com/empyrien/wordofgod/blob/1b62012b787cfffe26ab7d8d4d9e5e970f2a05c2/research/fourteen/cube.md)
+
+- **No match in 5,679,204 four-word windows.** Two BB triples and three BH triples. No fourth consecutive term with the displayed order or any of the 23 other axis orders.
+- **Statistical significance** · Exploratory, no significance claim. 642 BB and 11,657 BH records after the family exclusions. Positive synthetic tests recovered all imposed sequences.
+- **Previously known?** A new test using the known nine-row order. Each word had to be present within the paragraph with no gaps. The comparisons also failed, limiting sensitivity.
+
+### [Does فاذكر regularly join a word to the same spelling with final yāʾ?](https://github.com/empyrien/wordofgod/blob/1b62012b787cfffe26ab7d8d4d9e5e970f2a05c2/research/fourteen/cube.md)
+
+- **One case among 56 eligible imperatives.** BH02691 ¶6 gives 1000, 1001 and 1010. The added yāʾ contributes ten directly.
+- **Statistical significance** · Exploratory, no significance claim. Only that example among 129 valued suffix triples has a middle value one higher than the first.
+- **Previously known?** Question selected after seeing the phrase. ALIB folder 18, PDF 211 supports the words. The suffix explains one numerical relation.
+
+### [Does allowing the fourth term later in the paragraph extend a triple?](https://github.com/empyrien/wordofgod/blob/1b62012b787cfffe26ab7d8d4d9e5e970f2a05c2/research/fourteen/cube.md)
+
+- **Two later completions in five cases.** BB00166 reaches 110 at word 55. BH02691 reaches 1,011 at word 19, with 11 intervening words.
+- **Statistical significance** · Exploratory, no significance claim. Four alternative switch orders also give later BH completions. Only BH02691 covers this particular square among 104,311 paragraphs.
+- **Previously known?** The gap and square were selected after the BH passage was seen.. Joining waw removes the fourth corner and counting shadda changes two values. The consecutive test remains negative.

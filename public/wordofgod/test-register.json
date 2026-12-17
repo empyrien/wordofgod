@@ -5840,5 +5840,71 @@
         "evidence": "https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md"
       }
     ]
+  },
+  {
+    "title": "Do the Báb’s four decimal places give a rule for moving between word values?",
+    "note": "The numeric table, its modern geometric representation and the consecutive and relaxed readings are scored separately.",
+    "rows": [
+      {
+        "method": "stated-numbers",
+        "assessment": "observed",
+        "test": "Can four independent choices reproduce the ordered numerals in all nine rows?",
+        "outcome": "75 of 75 terms in Ocean of Lights",
+        "observation": "Counting nonempty subsets of 1, 10, 100 and 1,000 and scaling each row up to 2,041 gives the displayed order.",
+        "significance": "Descriptive mathematical or textual comparison",
+        "statistic": "Three printed totals differ. The inventory has six exact rows, a repeated 1,001 and absent 220 and 505.",
+        "prior": "Earlier project work on digit totals and the fourteen stages",
+        "attribution": "The binary counter is a modern reconstruction of known decimal terms.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/1b62012b787cfffe26ab7d8d4d9e5e970f2a05c2/research/fourteen/cube.md"
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "observed",
+        "test": "What pairs survive removing 0 and 1 from the four-place cube?",
+        "outcome": "Only the units flip pairs every remaining vertex",
+        "observation": "That switch gives seven pairs. The other three individual switches give six each.",
+        "significance": "Descriptive mathematical or textual comparison",
+        "statistic": "Of 384 symmetries, 12 preserve the fourteen and none maps the first seven onto the second seven. The two sets have seven and nine internal edges.",
+        "prior": "Consecutive pairs were used as addresses in an earlier study.",
+        "attribution": "Algebraic consequences of this representation, without an inference of intent.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/1b62012b787cfffe26ab7d8d4d9e5e970f2a05c2/research/fourteen/cube.md"
+      },
+      {
+        "method": "word-values",
+        "assessment": "no-support",
+        "test": "Can four successive digits-table entries occur as four adjacent word values?",
+        "outcome": "No match in 5,679,204 four-word windows",
+        "observation": "Two BB triples and three BH triples. No fourth consecutive term with the displayed order or any of the 23 other axis orders.",
+        "significance": "Exploratory, no significance claim",
+        "statistic": "642 BB and 11,657 BH records after the family exclusions. Positive synthetic tests recovered all imposed sequences.",
+        "prior": "A new test using the known nine-row order",
+        "attribution": "Each word had to be present within the paragraph with no gaps. The comparisons also failed, limiting sensitivity.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/1b62012b787cfffe26ab7d8d4d9e5e970f2a05c2/research/fourteen/cube.md"
+      },
+      {
+        "method": "word-values",
+        "assessment": "inconclusive",
+        "test": "Does فاذكر regularly join a word to the same spelling with final yāʾ?",
+        "outcome": "One case among 56 eligible imperatives",
+        "observation": "BH02691 ¶6 gives 1000, 1001 and 1010. The added yāʾ contributes ten directly.",
+        "significance": "Exploratory, no significance claim",
+        "statistic": "Only that example among 129 valued suffix triples has a middle value one higher than the first.",
+        "prior": "Question selected after seeing the phrase",
+        "attribution": "ALIB folder 18, PDF 211 supports the words. The suffix explains one numerical relation.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/1b62012b787cfffe26ab7d8d4d9e5e970f2a05c2/research/fourteen/cube.md"
+      },
+      {
+        "method": "word-values",
+        "assessment": "inconclusive",
+        "test": "Does allowing the fourth term later in the paragraph extend a triple?",
+        "outcome": "Two later completions in five cases",
+        "observation": "BB00166 reaches 110 at word 55. BH02691 reaches 1,011 at word 19, with 11 intervening words.",
+        "significance": "Exploratory, no significance claim",
+        "statistic": "Four alternative switch orders also give later BH completions. Only BH02691 covers this particular square among 104,311 paragraphs.",
+        "prior": "The gap and square were selected after the BH passage was seen.",
+        "attribution": "Joining waw removes the fourth corner and counting shadda changes two values. The consecutive test remains negative.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/1b62012b787cfffe26ab7d8d4d9e5e970f2a05c2/research/fourteen/cube.md"
+      }
+    ]
   }
 ]
