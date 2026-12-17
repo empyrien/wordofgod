@@ -2493,3 +2493,97 @@ A position had to satisfy both rules before its word could be read. None of the 
 - **One fewer wāw removes both the peacock and sorrow from the numerical selection.** The Princeton page appears to have the shorter spelling. The extracted image did not continue into a shared reading. The same ending slots appeared in 1,008 of 4,796 eligible clause shuffles.
 - **Statistical significance** · Descriptive after inspection. Three exact triples in 10,000 shuffles. Both the target and the comparison arose after seeing the words. Their frequency cannot establish intent.
 - **Previously known?** Earlier spelling note in this project. The one-letter change is an isolated sensitivity test. The manuscript still needs an unambiguous independent transcription.
+
+## Recurring expressions, two-sided sums and the factor of 17
+
+The reading test left the content open. Later numerical observations were checked separately against additional word pairs, editions and earlier Arabic texts.
+
+### [Can recurring phrases and a two-sided sum modulo 19 independently locate the same words?](https://github.com/empyrien/wordofgod/blob/444fb0459b7c89b0b669975084666a64fb2e6011/research/order-clues/refrain-evidence.md)
+
+- **Neither half of the Bahá’u’lláh sample showed excess agreement.** The two halves gave 2,359 and 2,185 joint marks in 5,197 and 4,720 intervals across 1,205 works.
+- **Statistical significance** · Upper tails .358 and .796. 999 shuffled letter keys per half. Both needed .05. The target word never contributes to its own sum.
+- **Previously known?** New variant of the paragraph test. The sermon that motivated the design was set aside.
+
+### [Does the new position rule recover the peacock passage without paragraph numbers?](https://github.com/empyrien/wordofgod/blob/444fb0459b7c89b0b669975084666a64fb2e6011/research/order-clues/refrain-evidence.md)
+
+- **No joint marks in 25 intervals.** BH00181 contains 23 regular four-word bodies and two longer ones between occurrences of الا ان.
+- **Statistical significance** · Exploratory comparison. 33 structural marks, 18 numerical marks and zero overlaps, p = .832.
+- **Previously known?** Motivating sermon. Its prior spelling problem suggested excluding the target word from the equation.
+
+### [Is there stronger two-sided agreement for the Báb or ‘Abdu’l-Bahá?](https://github.com/empyrien/wordofgod/blob/444fb0459b7c89b0b669975084666a64fb2e6011/research/order-clues/refrain-evidence.md)
+
+- **Neither comparator showed an excess.** The Báb had 16,222 overlaps across 396 works. ‘Abdu’l-Bahá had 895 across 447.
+- **Statistical significance** · Upper tails .742 and .642. The same test and the same 999 letter assignments were used for each comparison.
+- **Previously known?** Parallel applications. These collections cannot provide independent replications for Bahá’u’lláh.
+
+### [Will the selected original words carry a thought across the midpoint of a work?](https://github.com/empyrien/wordofgod/blob/444fb0459b7c89b0b669975084666a64fb2e6011/research/order-clues/refrain-evidence.md)
+
+- **No common six-word continuation in 24 sampled sequences.** Two masked AI readings per sequence. The two extraction controls also scored zero. The longest agreed joint fragment occupied the final four words.
+- **Statistical significance** · Sensitivity below the planned floor. 11 of 24 ordinary passages passed the break requirement. At least 12 were required. There were 103 eligible works.
+- **Previously known?** Open reading protocol. Six AI sessions, three sheets. No subject, interpretation or exact wording supplied.
+
+### [Is an exact balance on either side of a changing word unusual across the full search?](https://github.com/empyrien/wordofgod/blob/444fb0459b7c89b0b669975084666a64fb2e6011/research/order-clues/refrain-evidence.md)
+
+- **One of 86,816 positions in Bahá’u’lláh’s two sets.** BH00154 word 1,125 lies between sums of 1,172. Three BB positions and one AB position also balance exactly at other totals.
+- **Statistical significance** · Search-wide p = .258. 257 of 999 shuffled keys gave at least one exact balance. Requiring unequal word counts gave .238.
+- **Previously known?** Literal equality tracked from the outset. The particular prayer and total were identified afterwards.
+
+### [Do other copies preserve the 1,172 balance around the gift?](https://github.com/empyrien/wordofgod/blob/444fb0459b7c89b0b669975084666a64fb2e6011/research/order-clues/refrain-evidence.md)
+
+- **The wording is recognizable but the arithmetic is unstable.** The printed hamza seat gives 1,163 at right. A possible demonstrative variant in INBA 49 gives 1,168 at left.
+- **Statistical significance** · Witness comparison. INBA 38, 48, 49 and 92 and the printed compilation were checked. Unclear marks receive no exact credit.
+- **Previously known?** Prayer for the first day of the Fast. The printed form and uncertain manuscript reading are separate one-change comparisons.
+
+### [Does the prayer itself repeat the construction around the gift?](https://github.com/empyrien/wordofgod/blob/444fb0459b7c89b0b669975084666a64fb2e6011/research/order-clues/refrain.md)
+
+- **Yes, in a passage about calamity.** Only BH00154 repeats this three-word frame among 33 BH occurrences. The later flanks total 76,880 and 11,654. The first changing noun goes from 89 to 178 and the second from 125 to 253.
+- **Statistical significance** · Descriptive after inspection. The doubling depends on keeping the article. No other BH representative has both exact first nouns.
+- **Previously known?** Parallel wording in BH00154 paragraphs 12 and 23. The arithmetic was noticed in this project. Historical priority is open.
+
+### [Do other five-word frames with two changing nouns double the first value?](https://github.com/empyrien/wordofgod/blob/444fb0459b7c89b0b669975084666a64fb2e6011/research/order-clues/refrain-evidence.md)
+
+- **No forward doubling among seven comparisons.** Two BH pairs, four BB pairs and one AB pair meet the close rule outside the motivating family.
+- **Statistical significance** · Very low coverage. All three tails equal 1. The motivating pair was excluded.
+- **Previously known?** First application of the close rule. The very small sample limits what this can rule out.
+
+### [Does a fixed neighbor on either side predict doubled values across works?](https://github.com/empyrien/wordofgod/blob/444fb0459b7c89b0b669975084666a64fb2e6011/research/order-clues/refrain-evidence.md)
+
+- **Three forward works in Bahá’u’lláh against 3.39 expected.** 9,916 BH comparisons in 1,990 works. The Báb had 25 positive works among 382 and ‘Abdu’l-Bahá had two among 351.
+- **Statistical significance** · Upper tails .408, .011 and .158. The Báb comparison gives .066 after adjustment for six author and frame combinations.
+- **Previously known?** Three-word extension of the prayer observation. The strongest comparator prompted ordering and vocabulary checks.
+
+### [Does the Báb favor the smaller word before its double?](https://github.com/empyrien/wordofgod/blob/444fb0459b7c89b0b669975084666a64fb2e6011/research/order-clues/refrain-evidence.md)
+
+- **The directional difference was inconclusive.** 25 works forward and 18 reversed. Fourteen were forward-only and seven reverse-only.
+- **Statistical significance** · One-sided exact tail .0946. 9,999 keys preserving the prefix and magnitude bands gave .142 for the difference and .0378 for forward coverage alone.
+- **Previously known?** Follow-up on the Báb comparison. The same lexical pairs were examined in reverse order.
+
+### [Do doubled pairs persist in excess when actual vocabulary and letter values are kept?](https://github.com/empyrien/wordofgod/blob/444fb0459b7c89b0b669975084666a64fb2e6011/research/order-clues/refrain-evidence.md)
+
+- **The Báb had 115 distinct doubling pairs against 129.16 expected.** Bahá’u’lláh had three against 9.16 and ‘Abdu’l-Bahá seven against 6.44. No trial had as few as three in the BH set, a lower tail noticed afterwards.
+- **Statistical significance** · No support in the planned upper tail. 1,999 within-work relabelings matched length and partner-count bands. Forward coverage for the Báb gave .2435.
+- **Previously known?** Vocabulary check after restricted keys gave .0184 for the Báb. The comparison fixes the pairing structure without preserving grammar.
+
+### [What do the three distinct BH doubling pairs have in common?](https://github.com/empyrien/wordofgod/blob/444fb0459b7c89b0b669975084666a64fb2e6011/research/order-clues/refrain.md)
+
+- **Their smaller values are 51, 68 and 136.** They share the factor 17 and two pairs share 136. One ratio runs backwards. A second occurrence of the divine titles counts only once.
+- **Statistical significance** · Descriptive after selection. 2,274 of 49,999 restricted keys gave some linked triple with divisor at least 17. This does not account for the choice of pattern.
+- **Previously known?** Found during the doubling audit. The first written prefix is lexical in one word. Expanding the madda changes the last value to 273. Priority and intent are open.
+
+### [Does the factor of 17 persist in new pairs when both neighbors move out one word?](https://github.com/empyrien/wordofgod/blob/444fb0459b7c89b0b669975084666a64fb2e6011/research/order-clues/refrain-evidence.md)
+
+- **No qualifying pair in 2,744 new comparisons of distinct words.** The one new doubling was 66 and 132. It occurs in both BH00006 and BH00545.
+- **Statistical significance** · Upper tail 1, low coverage. 8,186 of 9,999 restricted keys also gave zero qualifying pairs. Two in different works were required.
+- **Previously known?** Fixed after the original three pairs were seen. This changes the frame while keeping the same representative texts.
+
+### [Does the factor transfer with immediate neighbors held fixed in additional editions?](https://github.com/empyrien/wordofgod/blob/444fb0459b7c89b0b669975084666a64fb2e6011/research/order-clues/refrain-evidence.md)
+
+- **Zero doublings in 543 additional distinct pairs.** 876 Reference Library texts and 244 related inventory records. The Library recovers the known titles at BH00722 positions 357 and 535.
+- **Statistical significance** · Upper tail 1, low coverage. 9,591 of 9,999 restricted keys also scored zero. Both prior BH pair sets were excluded.
+- **Previously known?** Unchanged frame follow-up. Records can overlap. A second copy of a known pair cannot count as a new pair.
+
+### [Can a doubled pair divisible by 17 occur in earlier Arabic devotional works?](https://github.com/empyrien/wordofgod/blob/444fb0459b7c89b0b669975084666a64fb2e6011/research/order-clues/refrain-evidence.md)
+
+- **One pair of transmitters in two books.** The ten OpenITI works yielded 38,772 distinct pairs and 62 doublings. Al-A‘mash and al-Mas‘údí give 442 and 221 in IT08 and IT09.
+- **Statistical significance** · Descriptive comparison only. The same two names count once. The books differ in length and genre.
+- **Previously known?** Previously published Arabic texts, new comparison here. This illustrates the single-pair criterion. It does not reproduce the linked triple.
