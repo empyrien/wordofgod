@@ -97,3 +97,17 @@ python3 -B replay.py /path/to/PI_browser/data/collection
 The driver builds both local caches, verifies the checksums and the earlier AB-only model, reconstructs the masked sheets and nine data files, reuses the archived judgments and independently checks every emitted word and stop. Run [test_machine.py](test_machine.py) with the two local TSVs and two existing output folders to retain the measurements and private sheets. For any PIN, load its words with states.records(original)[pin] and print states.words(w, states.follow(w)). One-based positions count from the first joined word of the work. No English entered the extraction or the scoring.
 
 The [ordered list of suras](https://en.wikipedia.org/wiki/Muqatta%CA%BFat) treats [42:1–2](https://quran.com/42/1-2) as one opening. The preliminary diagnostic trace placed عسق one sura early. The corrected trace adds ق on the 23rd marked sura. The fourteen-letter input, seven openings, all selected words and scores are unchanged. The blind continuation used five extra records as masking material, retained separately. The source images, judgments and proposed readings require human review. No correction was made to the PI words.
+
+### Trace the memory by hand or in Python
+
+[trace.py](trace.py) prints each group, the letters it contributed, the increment and the running total. It also follows a whole Tablet locally, showing which word supplied each new letter. The caller chooses the instruction. There is no automatic interpretation of Arabic verbs as commands.
+
+~~~sh
+python3 -B trace.py letters المص المر
+python3 -B trace.py groups الم الم المص الر الر الر المر
+python3 -B trace.py all الم الم المص الر الر الر المر
+python3 -B trace.py shift ا ي ق غ
+python3 -B trace.py tablet /path/to/original.tsv BH01037
+~~~
+
+The letter mode remembers individual normalized characters, the group mode remembers complete strings, and the all mode remembers only a total. A decimal shift returns null where the alphabet supplies no letter. For the Tablet mode generate the [original cache](../order-clues/reproduction.md) first. Only the Tablet mode needs a corpus.
