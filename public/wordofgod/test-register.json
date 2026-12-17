@@ -5444,5 +5444,215 @@
         "evidence": "https://github.com/empyrien/wordofgod/blob/444fb0459b7c89b0b669975084666a64fb2e6011/research/order-clues/refrain-evidence.md"
       }
     ]
+  },
+  {
+    "title": "Do equal-value divine attributes link the next words of different Tablets?",
+    "note": "The title links are visible textual parallels. A next-word benchmark, a blinded search for unfamiliar language and a follow-up on the apparent reversal have separate outcomes.",
+    "rows": [
+      {
+        "method": "name-forms",
+        "assessment": "observed",
+        "test": "Do different BH records put equal-value titles in the same expression?",
+        "outcome": "19 distinct pairs in 4,487 possible substitutions",
+        "observation": "16,202 candidate title runs in 7,123 records yielded 5,895 cross-record matches. The two familiar titles worth 172 account for 5,684.",
+        "significance": "Descriptive count",
+        "statistic": "Eight pairs rearrange the same letter values. Nineteen was not a target. The 191-form list is a proxy for divine titles.",
+        "prior": "Earlier project work on the rhyme at 172",
+        "attribution": "The new count uses one representative per text family. A change of inventory ID does not establish independent composition.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge.md"
+      },
+      {
+        "method": "letter-sums",
+        "assessment": "no-support",
+        "test": "Is equality in matched title positions more frequent than expected under both controls?",
+        "outcome": "Only the reassigned-title test passed",
+        "observation": "19 against 15.22 expected from shuffled letter values and 12.79 from titles reassigned by length and frequency.",
+        "significance": "Upper tails .134 and .020",
+        "statistic": "9,999 trials per null. Omitting the known pair gave .2033 and .045. Six pairs occurred within both halves. Both controls were required.",
+        "prior": "New conditional comparisons",
+        "attribution": "The alphabet control preserves equalities forced by rearranging letters.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md"
+      },
+      {
+        "method": "word-values",
+        "assessment": "observed",
+        "test": "Can preceding structure resolve ties among equal-value title locations?",
+        "outcome": "103 additional unique destinations after using the preceding words",
+        "observation": "With a word available on both sides, 122 of 522 source slots initially had one destination. Longest matching context raised this to 225.",
+        "significance": "Uniqueness conditional on the rule",
+        "statistic": "Without the availability requirement 250 of 602 were unique. Requiring sixteen further words gave 211 of 501.",
+        "prior": "Capacity screening preceded the scores",
+        "attribution": "A unique location need not supply the right word.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md"
+      },
+      {
+        "method": "word-values",
+        "assessment": "no-support",
+        "test": "Does the equal-value link recover the next visible word better than ordinary alternatives?",
+        "outcome": "10 of 221, against 16 and 23",
+        "observation": "The comparators used preceding context with a different value and the modal continuation with a different title. First calls per work scored 8, 14 and 21 of 205.",
+        "significance": "Paired upper tails .962 and .999 on first calls",
+        "statistic": "The known-pair exclusion gave 4, 9 and 16 of 120. The 225 calls reused 60 destinations.",
+        "prior": "Separate known-text benchmark",
+        "attribution": "An unknown message was assessed independently of agreement with the source.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "test": "How long do the ten correct visible continuations last?",
+        "outcome": "One familiar formula reaches four words",
+        "observation": "Seven stop after one word. Two are reciprocal instances of the same two-word agreement. BH03636 and BH00679 share لا اله الا هو, then change titles.",
+        "significance": "Selected case audit",
+        "statistic": "Five distinct destinations account for all ten. The first words were limited to ان and لا.",
+        "prior": "Observed after scoring",
+        "attribution": "A shared expression already in both works cannot establish new text.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md"
+      },
+      {
+        "method": "word-pointers",
+        "assessment": "not-testable",
+        "test": "Can the next title run sustain a walk across eight different destinations?",
+        "outcome": "All 225 starts stopped after one word",
+        "observation": "The next run was unavailable in 83 cases. The remaining 142 had no unique outgoing step.",
+        "significance": "Insufficient path length",
+        "statistic": "No eight-word route. No tie was broken by inspecting the output.",
+        "prior": "Initial cross-Tablet walk",
+        "attribution": "The stopping condition concerns this exact traversal only.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md"
+      },
+      {
+        "method": "word-pointers",
+        "assessment": "not-testable",
+        "test": "Does skipping to the next usable title run support a longer walk?",
+        "outcome": "One two-word walk and 224 single words",
+        "observation": "BH04327 to BH00130 to BH00125 gave من ان.",
+        "significance": "Below eight-word minimum",
+        "statistic": "No return to an earlier work was allowed.",
+        "prior": "Alternative specified before reading",
+        "attribution": "No passage long enough for masked judgment.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md"
+      },
+      {
+        "method": "word-values",
+        "assessment": "no-support",
+        "test": "Can alternating offsets after the two title strings give an intelligible fragment?",
+        "outcome": "One span of seven words with uncertain meaning, tied in length by a scrambled control",
+        "observation": "The common span screen gave 1 of 24 linked, 1 of 24 reordered, 0 of 24 different-value and 22 of 24 ordinary.",
+        "significance": "Paired span tails .75 and .50",
+        "statistic": "Eight masked AI sessions. The two readings of linked item 20 differed over what was asserted.",
+        "prior": "An additional order imposed for the trial",
+        "attribution": "The 24 triples use 72 distinct records. Shared model limitations remain.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge.md"
+      },
+      {
+        "method": "word-values",
+        "assessment": "no-support",
+        "test": "Does the ambiguous Persian reading continue through the next eight positions?",
+        "outcome": "Only positions 8 and 9 were shared at the break",
+        "observation": "The fragment from BH03219 and BH00042 reduced to وكل مقصود. The first readers had differed on the initial seven words.",
+        "significance": "Follow-up after inspection",
+        "statistic": "Zero of six in each extracted group covered 5–12. Six of six intact controls passed. Two fresh masked AI sessions.",
+        "prior": "Selected continuation and reordered control",
+        "attribution": "No spelling was substituted to rescue the sequence.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md"
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "observed",
+        "test": "Do the equalities survive counting written double consonants and checking other editions?",
+        "outcome": "Four of 19 pairs retained equality somewhere with marked consonants counted twice",
+        "observation": "The pinned Additional Tablets reproduced three pairs in matching frames. An example at 142 led to two different continuations. The Persian candidate at 91 breaks under marked doubling.",
+        "significance": "Witness and convention sensitivity",
+        "statistic": "All 5,895 original location pairs were checked for marked shadda. A transcription can omit the mark.",
+        "prior": "Known sensitivity of the 172 pair",
+        "attribution": "The second edition can reproduce the spelling of a pair without establishing an independent composition.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md"
+      },
+      {
+        "method": "letter-sums",
+        "assessment": "observed",
+        "test": "Does the long expression with three possible titles at 172 force that value?",
+        "outcome": "Only six of 27 endings have that total",
+        "observation": "The five shared words take fourteen different final titles. The three at 172 become 172, 202 and 222 when marked consonants are doubled.",
+        "significance": "One triple among 585 eligible frames",
+        "statistic": "Descriptive upper tails .3207 for any triple and .0791 for the longest frame under 9,999 restricted keys.",
+        "prior": "The long case was noticed after inspection",
+        "attribution": "Two official readings and INBA 41 p. 196 support the wording.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "not-testable",
+        "test": "Can successive exact matches in a fixed pair of Tablets order eight words?",
+        "outcome": "Maximum two usable steps",
+        "observation": "5,491 pairs. None had two different substitutions under the full frame. All ten two-step cases used the familiar 172 pair.",
+        "significance": "No route reached eight",
+        "statistic": "396 work pairs had multiple matches before availability and order constraints.",
+        "prior": "Follow-up on the short walks",
+        "attribution": "Work pairs can contain several instances of one recurring expression.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "not-testable",
+        "test": "Does retaining just the pronoun, run length and title position permit an eight-step route?",
+        "outcome": "The longest path still had two steps",
+        "observation": "32,110 work pairs. Thirty-nine had two different substitutions and 18 allowed them in increasing order with successors.",
+        "significance": "No route reached eight",
+        "statistic": "The 33,434 edges gave 32 pairs with maximum length two, two of those with ties.",
+        "prior": "Weaker alignment rule",
+        "attribution": "No route was selected on the basis of language.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md"
+      },
+      {
+        "method": "name-forms",
+        "assessment": "observed",
+        "test": "Do two Tablets reverse the same two equal-value names when the address switches?",
+        "outcome": "BH00102 and BH01124 exchange العلّام and المنّان",
+        "observation": "The He and Thou expressions exchange endings in the inventory at paragraphs 6 and 12 against 5 and 12.",
+        "significance": "Selected observation",
+        "statistic": "The two records have no seven-word overlap under the study tokenizer. The British Library copies remain unverified.",
+        "prior": "The 172 equality and some rhyme cues were known",
+        "attribution": "No claim of priority or intention.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge.md"
+      },
+      {
+        "method": "name-forms",
+        "assessment": "inconclusive",
+        "test": "Can the first title predict the other title after a change between He and Thou?",
+        "outcome": "Zero switches predicted correctly in three forward cases and one in five reverse cases",
+        "observation": "After omitting all 41 maximum-path records the results were 0 of 3 and 1 of 4. Every actual ending counted.",
+        "significance": "Below the ten-work threshold",
+        "statistic": "One-sided tails after the larger exclusion were 1 and .5 before six-test correction.",
+        "prior": "Follow-up on a selected reversal",
+        "attribution": "The full title runs had already been indexed.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md"
+      },
+      {
+        "method": "name-forms",
+        "assessment": "not-testable",
+        "test": "Do the emphatic pronouns supply other title switches?",
+        "outcome": "No eligible work in either direction",
+        "observation": "The specified لهو and لانت expressions with the same two intervening titles had no eligible source and target.",
+        "significance": "Zero coverage",
+        "statistic": "Both exclusion sets were checked.",
+        "prior": "Companion to the plain pronoun test",
+        "attribution": "Neither direction supplied the required ten works.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md"
+      },
+      {
+        "method": "name-forms",
+        "assessment": "inconclusive",
+        "test": "Will a different sequence of intervening titles allow the same reversal to predict an ending?",
+        "outcome": "One of seven and zero of five",
+        "observation": "Removing all maximum-path works gave 1 of 4 and 0 of 4. A target outside the list remained a miss.",
+        "significance": "Insufficient independent coverage",
+        "statistic": "After the larger exclusion, tails were .5 and 1 before adjustment.",
+        "prior": "Additional fixed comparison",
+        "attribution": "The rule accepted only the earliest eligible source and target per direction in a work.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md"
+      }
+    ]
   }
 ]

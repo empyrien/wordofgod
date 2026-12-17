@@ -2587,3 +2587,109 @@ The reading test left the content open. Later numerical observations were checke
 - **One pair of transmitters in two books.** The ten OpenITI works yielded 38,772 distinct pairs and 62 doublings. Al-A‘mash and al-Mas‘údí give 442 and 221 in IT08 and IT09.
 - **Statistical significance** · Descriptive comparison only. The same two names count once. The books differ in length and genre.
 - **Previously known?** Previously published Arabic texts, new comparison here. This illustrates the single-pair criterion. It does not reproduce the linked triple.
+
+## Do equal-value divine attributes link the next words of different Tablets?
+
+The title links are visible textual parallels. A next-word benchmark, a blinded search for unfamiliar language and a follow-up on the apparent reversal have separate outcomes.
+
+### [Do different BH records put equal-value titles in the same expression?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge.md)
+
+- **19 distinct pairs in 4,487 possible substitutions.** 16,202 candidate title runs in 7,123 records yielded 5,895 cross-record matches. The two familiar titles worth 172 account for 5,684.
+- **Statistical significance** · Descriptive count. Eight pairs rearrange the same letter values. Nineteen was not a target. The 191-form list is a proxy for divine titles.
+- **Previously known?** Earlier project work on the rhyme at 172. The new count uses one representative per text family. A change of inventory ID does not establish independent composition.
+
+### [Is equality in matched title positions more frequent than expected under both controls?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md)
+
+- **Only the reassigned-title test passed.** 19 against 15.22 expected from shuffled letter values and 12.79 from titles reassigned by length and frequency.
+- **Statistical significance** · Upper tails .134 and .020. 9,999 trials per null. Omitting the known pair gave .2033 and .045. Six pairs occurred within both halves. Both controls were required.
+- **Previously known?** New conditional comparisons. The alphabet control preserves equalities forced by rearranging letters.
+
+### [Can preceding structure resolve ties among equal-value title locations?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md)
+
+- **103 additional unique destinations after using the preceding words.** With a word available on both sides, 122 of 522 source slots initially had one destination. Longest matching context raised this to 225.
+- **Statistical significance** · Uniqueness conditional on the rule. Without the availability requirement 250 of 602 were unique. Requiring sixteen further words gave 211 of 501.
+- **Previously known?** Capacity screening preceded the scores. A unique location need not supply the right word.
+
+### [Does the equal-value link recover the next visible word better than ordinary alternatives?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md)
+
+- **10 of 221, against 16 and 23.** The comparators used preceding context with a different value and the modal continuation with a different title. First calls per work scored 8, 14 and 21 of 205.
+- **Statistical significance** · Paired upper tails .962 and .999 on first calls. The known-pair exclusion gave 4, 9 and 16 of 120. The 225 calls reused 60 destinations.
+- **Previously known?** Separate known-text benchmark. An unknown message was assessed independently of agreement with the source.
+
+### [How long do the ten correct visible continuations last?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md)
+
+- **One familiar formula reaches four words.** Seven stop after one word. Two are reciprocal instances of the same two-word agreement. BH03636 and BH00679 share لا اله الا هو, then change titles.
+- **Statistical significance** · Selected case audit. Five distinct destinations account for all ten. The first words were limited to ان and لا.
+- **Previously known?** Observed after scoring. A shared expression already in both works cannot establish new text.
+
+### [Can the next title run sustain a walk across eight different destinations?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md)
+
+- **All 225 starts stopped after one word.** The next run was unavailable in 83 cases. The remaining 142 had no unique outgoing step.
+- **Statistical significance** · Insufficient path length. No eight-word route. No tie was broken by inspecting the output.
+- **Previously known?** Initial cross-Tablet walk. The stopping condition concerns this exact traversal only.
+
+### [Does skipping to the next usable title run support a longer walk?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md)
+
+- **One two-word walk and 224 single words.** BH04327 to BH00130 to BH00125 gave من ان.
+- **Statistical significance** · Below eight-word minimum. No return to an earlier work was allowed.
+- **Previously known?** Alternative specified before reading. No passage long enough for masked judgment.
+
+### [Can alternating offsets after the two title strings give an intelligible fragment?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge.md)
+
+- **One span of seven words with uncertain meaning, tied in length by a scrambled control.** The common span screen gave 1 of 24 linked, 1 of 24 reordered, 0 of 24 different-value and 22 of 24 ordinary.
+- **Statistical significance** · Paired span tails .75 and .50. Eight masked AI sessions. The two readings of linked item 20 differed over what was asserted.
+- **Previously known?** An additional order imposed for the trial. The 24 triples use 72 distinct records. Shared model limitations remain.
+
+### [Does the ambiguous Persian reading continue through the next eight positions?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md)
+
+- **Only positions 8 and 9 were shared at the break.** The fragment from BH03219 and BH00042 reduced to وكل مقصود. The first readers had differed on the initial seven words.
+- **Statistical significance** · Follow-up after inspection. Zero of six in each extracted group covered 5–12. Six of six intact controls passed. Two fresh masked AI sessions.
+- **Previously known?** Selected continuation and reordered control. No spelling was substituted to rescue the sequence.
+
+### [Do the equalities survive counting written double consonants and checking other editions?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md)
+
+- **Four of 19 pairs retained equality somewhere with marked consonants counted twice.** The pinned Additional Tablets reproduced three pairs in matching frames. An example at 142 led to two different continuations. The Persian candidate at 91 breaks under marked doubling.
+- **Statistical significance** · Witness and convention sensitivity. All 5,895 original location pairs were checked for marked shadda. A transcription can omit the mark.
+- **Previously known?** Known sensitivity of the 172 pair. The second edition can reproduce the spelling of a pair without establishing an independent composition.
+
+### [Does the long expression with three possible titles at 172 force that value?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md)
+
+- **Only six of 27 endings have that total.** The five shared words take fourteen different final titles. The three at 172 become 172, 202 and 222 when marked consonants are doubled.
+- **Statistical significance** · One triple among 585 eligible frames. Descriptive upper tails .3207 for any triple and .0791 for the longest frame under 9,999 restricted keys.
+- **Previously known?** The long case was noticed after inspection. Two official readings and INBA 41 p. 196 support the wording.
+
+### [Can successive exact matches in a fixed pair of Tablets order eight words?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md)
+
+- **Maximum two usable steps.** 5,491 pairs. None had two different substitutions under the full frame. All ten two-step cases used the familiar 172 pair.
+- **Statistical significance** · No route reached eight. 396 work pairs had multiple matches before availability and order constraints.
+- **Previously known?** Follow-up on the short walks. Work pairs can contain several instances of one recurring expression.
+
+### [Does retaining just the pronoun, run length and title position permit an eight-step route?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md)
+
+- **The longest path still had two steps.** 32,110 work pairs. Thirty-nine had two different substitutions and 18 allowed them in increasing order with successors.
+- **Statistical significance** · No route reached eight. The 33,434 edges gave 32 pairs with maximum length two, two of those with ties.
+- **Previously known?** Weaker alignment rule. No route was selected on the basis of language.
+
+### [Do two Tablets reverse the same two equal-value names when the address switches?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge.md)
+
+- **BH00102 and BH01124 exchange العلّام and المنّان.** The He and Thou expressions exchange endings in the inventory at paragraphs 6 and 12 against 5 and 12.
+- **Statistical significance** · Selected observation. The two records have no seven-word overlap under the study tokenizer. The British Library copies remain unverified.
+- **Previously known?** The 172 equality and some rhyme cues were known. No claim of priority or intention.
+
+### [Can the first title predict the other title after a change between He and Thou?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md)
+
+- **Zero switches predicted correctly in three forward cases and one in five reverse cases.** After omitting all 41 maximum-path records the results were 0 of 3 and 1 of 4. Every actual ending counted.
+- **Statistical significance** · Below the ten-work threshold. One-sided tails after the larger exclusion were 1 and .5 before six-test correction.
+- **Previously known?** Follow-up on a selected reversal. The full title runs had already been indexed.
+
+### [Do the emphatic pronouns supply other title switches?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md)
+
+- **No eligible work in either direction.** The specified لهو and لانت expressions with the same two intervening titles had no eligible source and target.
+- **Statistical significance** · Zero coverage. Both exclusion sets were checked.
+- **Previously known?** Companion to the plain pronoun test. Neither direction supplied the required ten works.
+
+### [Will a different sequence of intervening titles allow the same reversal to predict an ending?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md)
+
+- **One of seven and zero of five.** Removing all maximum-path works gave 1 of 4 and 0 of 4. A target outside the list remained a miss.
+- **Statistical significance** · Insufficient independent coverage. After the larger exclusion, tails were .5 and 1 before adjustment.
+- **Previously known?** Additional fixed comparison. The rule accepted only the earliest eligible source and target per direction in a work.
