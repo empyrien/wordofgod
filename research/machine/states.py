@@ -46,8 +46,8 @@ def fold(k):
 
 def numbers():
     # Standard sequence of initials in 29 surahs. Include repeats.
-    initials = "الم الم المص الر الر الر المر الر الر كهيعص طه طسم طس طسم الم الم الم الم يس ص حم حمعسق حم حم حم حم حم ق ن".split()
-    assert len(initials) == 29
+    initials = "الم الم المص الر الر الر المر الر الر كهيعص طه طسم طس طسم الم الم الم الم يس ص حم حم حمعسق حم حم حم حم ق ن".split()
+    assert len(initials) == 29 and initials[22] == "حمعسق"
     raw = "".join(initials)
     seen = ""
     trace = []
@@ -85,6 +85,7 @@ def numbers():
         return Counter(str(ab[c])[0] for c in s)
 
     return dict(
+        openings=initials,
         raw=raw,
         raw_value=val(raw),
         raw_length=len(raw),
