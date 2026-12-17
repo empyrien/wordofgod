@@ -1,6 +1,6 @@
 # Fourteen stages of alif
 
-[Four places as coordinates](cube.md) · An ordered check of 75 entries and three consecutive words in a Tablet of Bahá’u’lláh.
+[Four places as coordinates](https://github.com/empyrien/wordofgod/blob/1b62012b787cfffe26ab7d8d4d9e5e970f2a05c2/research/fourteen/cube.md) · An ordered check of 75 entries and three consecutive words in a Tablet of Bahá’u’lláh.
 
 **Later comparison.** [Bahá’u’lláh’s explanation](../constraints/commentary.md) specifies the numerical limit for the eleven lines and gives the meaning of the nineteen stages. The [follow-up on actual numeral substitutions](../constraints/README.md) tests how much additional context contributes.
 
