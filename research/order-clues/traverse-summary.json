@@ -1,0 +1,570 @@
+{
+  "rules": {
+    "residue": {
+      "stops": {
+        "complete": 97,
+        "destination_end": 117,
+        "zero": 36
+      },
+      "lengths": {
+        "16": 97,
+        "0": 63,
+        "6": 20,
+        "5": 15,
+        "1": 17,
+        "3": 21,
+        "4": 8,
+        "2": 3,
+        "9": 4,
+        "8": 1,
+        "7": 1
+      },
+      "eight": 102,
+      "sixteen": 97,
+      "positions_eight": 13,
+      "records_eight": 13,
+      "records_sixteen": 10,
+      "phase": {
+        "n": 11,
+        "sum": {
+          "observed": -516144,
+          "mean": -557309.9433943394,
+          "at_least": 3379,
+          "p": 0.338
+        },
+        "peak": {
+          "observed": 4434,
+          "mean": -6471.303730373037,
+          "at_least": 3095,
+          "p": 0.3096
+        }
+      },
+      "control": {
+        "n": 13,
+        "controls": 12,
+        "wins": 8,
+        "losses": 5,
+        "p": 0.29052734375,
+        "intact_better": 13
+      }
+    },
+    "units": {
+      "stops": {
+        "complete": 166,
+        "destination_end": 43,
+        "source_end": 41
+      },
+      "lengths": {
+        "16": 166,
+        "12": 3,
+        "6": 6,
+        "7": 4,
+        "3": 2,
+        "0": 39,
+        "9": 5,
+        "8": 5,
+        "14": 2,
+        "5": 6,
+        "10": 2,
+        "13": 3,
+        "4": 2,
+        "11": 2,
+        "2": 2,
+        "1": 1
+      },
+      "eight": 188,
+      "sixteen": 166,
+      "positions_eight": 187,
+      "records_eight": 51,
+      "records_sixteen": 46,
+      "phase": {
+        "n": 50,
+        "sum": {
+          "observed": -1581111,
+          "mean": -1459675.8497849784,
+          "at_least": 7057,
+          "p": 0.7058
+        },
+        "peak": {
+          "observed": 42434,
+          "mean": 67386.301330133,
+          "at_least": 7985,
+          "p": 0.7986
+        }
+      },
+      "instructions": {
+        "n": 51,
+        "sum": {
+          "observed": -1589208,
+          "mean": -1471246.7507507508,
+          "at_least": 686,
+          "p": 0.687
+        },
+        "peak": {
+          "observed": 42434,
+          "mean": 69035.82082082082,
+          "at_least": 873,
+          "p": 0.874
+        }
+      },
+      "control": {
+        "n": 48,
+        "controls": 39,
+        "wins": 20,
+        "losses": 28,
+        "p": 0.9032936735690313,
+        "intact_better": 42
+      }
+    },
+    "nineteen": {
+      "stops": {
+        "complete": 156,
+        "destination_end": 54,
+        "source_end": 40
+      },
+      "lengths": {
+        "16": 156,
+        "6": 4,
+        "11": 2,
+        "3": 8,
+        "1": 5,
+        "0": 40,
+        "7": 5,
+        "2": 6,
+        "14": 4,
+        "4": 6,
+        "12": 2,
+        "9": 2,
+        "8": 1,
+        "5": 5,
+        "10": 2,
+        "13": 2
+      },
+      "eight": 171,
+      "sixteen": 156,
+      "positions_eight": 171,
+      "records_eight": 46,
+      "records_sixteen": 39,
+      "phase": {
+        "n": 46,
+        "sum": {
+          "observed": -1889327,
+          "mean": -1950793.2284228422,
+          "at_least": 3899,
+          "p": 0.39
+        },
+        "peak": {
+          "observed": 28101,
+          "mean": 31296.068306830683,
+          "at_least": 5338,
+          "p": 0.5339
+        }
+      },
+      "instructions": {
+        "n": 46,
+        "sum": {
+          "observed": -1889327,
+          "mean": -2103489.5415415415,
+          "at_least": 157,
+          "p": 0.158
+        },
+        "peak": {
+          "observed": 28101,
+          "mean": 24159.185185185186,
+          "at_least": 379,
+          "p": 0.38
+        }
+      },
+      "control": {
+        "n": 43,
+        "controls": 35,
+        "wins": 19,
+        "losses": 24,
+        "p": 0.8198111735321163,
+        "intact_better": 39
+      }
+    },
+    "length": {
+      "stops": {
+        "complete": 168,
+        "destination_end": 41,
+        "source_end": 41
+      },
+      "lengths": {
+        "16": 168,
+        "9": 10,
+        "8": 7,
+        "2": 1,
+        "0": 39,
+        "14": 5,
+        "10": 2,
+        "12": 2,
+        "7": 6,
+        "3": 3,
+        "15": 2,
+        "4": 3,
+        "13": 1,
+        "11": 1
+      },
+      "eight": 198,
+      "sixteen": 168,
+      "positions_eight": 198,
+      "records_eight": 52,
+      "records_sixteen": 48,
+      "phase": {
+        "n": 50,
+        "sum": {
+          "observed": -2729675,
+          "mean": -2406569.876787679,
+          "at_least": 9104,
+          "p": 0.9105
+        },
+        "peak": {
+          "observed": 12323,
+          "mean": 22347.008700870087,
+          "at_least": 7338,
+          "p": 0.7339
+        }
+      },
+      "instructions": {
+        "n": 52,
+        "sum": {
+          "observed": -2813795,
+          "mean": -2518877.118118118,
+          "at_least": 906,
+          "p": 0.907
+        },
+        "peak": {
+          "observed": 12323,
+          "mean": 19182.975975975976,
+          "at_least": 604,
+          "p": 0.605
+        }
+      },
+      "control": {
+        "n": 49,
+        "controls": 39,
+        "wins": 18,
+        "losses": 31,
+        "p": 0.9778079195064251,
+        "intact_better": 45
+      }
+    },
+    "unreduced": {
+      "stops": {
+        "destination_end": 218,
+        "source_end": 32
+      },
+      "lengths": {
+        "5": 14,
+        "0": 85,
+        "2": 13,
+        "4": 18,
+        "3": 14,
+        "6": 13,
+        "1": 55,
+        "11": 5,
+        "10": 6,
+        "13": 3,
+        "8": 4,
+        "14": 1,
+        "9": 7,
+        "7": 12
+      },
+      "eight": 26,
+      "sixteen": 0,
+      "positions_eight": 26,
+      "records_eight": 11,
+      "records_sixteen": 0,
+      "phase": {
+        "n": 11,
+        "sum": {
+          "observed": -580027,
+          "mean": -511892.77647764777,
+          "at_least": 7601,
+          "p": 0.7602
+        },
+        "peak": {
+          "observed": 787,
+          "mean": -78.6992699269927,
+          "at_least": 5141,
+          "p": 0.5142
+        }
+      },
+      "instructions": {
+        "n": 11,
+        "sum": {
+          "observed": -580027,
+          "mean": -509719.3913913914,
+          "at_least": 771,
+          "p": 0.772
+        },
+        "peak": {
+          "observed": 787,
+          "mean": -6176.336336336336,
+          "at_least": 284,
+          "p": 0.285
+        }
+      },
+      "control": {
+        "n": 11,
+        "controls": 11,
+        "wins": 5,
+        "losses": 6,
+        "p": 0.7255859375,
+        "intact_better": 11
+      }
+    },
+    "title": {
+      "stops": {
+        "destination_end": 245,
+        "complete": 5
+      },
+      "lengths": {
+        "11": 59,
+        "0": 81,
+        "4": 23,
+        "2": 4,
+        "3": 23,
+        "1": 18,
+        "6": 30,
+        "5": 4,
+        "16": 5,
+        "12": 2,
+        "9": 1
+      },
+      "eight": 67,
+      "sixteen": 5,
+      "positions_eight": 8,
+      "records_eight": 8,
+      "records_sixteen": 4,
+      "phase": {
+        "n": 8,
+        "sum": {
+          "observed": -396874,
+          "mean": -405713.0632063206,
+          "at_least": 4519,
+          "p": 0.452
+        },
+        "peak": {
+          "observed": -27373,
+          "mean": -8944.608360836084,
+          "at_least": 7548,
+          "p": 0.7549
+        }
+      },
+      "control": {
+        "n": 8,
+        "controls": 8,
+        "wins": 2,
+        "losses": 6,
+        "p": 0.96484375,
+        "intact_better": 8
+      }
+    },
+    "double": {
+      "stops": {
+        "complete": 78,
+        "destination_end": 28,
+        "outside_pair": 144
+      },
+      "lengths": {
+        "16": 78,
+        "3": 6,
+        "0": 154,
+        "11": 1,
+        "8": 3,
+        "14": 1,
+        "6": 3,
+        "7": 4
+      },
+      "eight": 83,
+      "sixteen": 78,
+      "positions_eight": 16,
+      "records_eight": 16,
+      "records_sixteen": 12,
+      "phase": {
+        "n": 14,
+        "sum": {
+          "observed": -691869,
+          "mean": -632358.8769876987,
+          "at_least": 7099,
+          "p": 0.71
+        },
+        "peak": {
+          "observed": -13988,
+          "mean": 3221.837783778378,
+          "at_least": 8725,
+          "p": 0.8726
+        }
+      },
+      "control": {
+        "n": 14,
+        "controls": 11,
+        "wins": 8,
+        "losses": 6,
+        "p": 0.395263671875,
+        "intact_better": 14
+      }
+    }
+  },
+  "sample": [
+    [
+      "residue",
+      0,
+      "hash"
+    ],
+    [
+      "residue",
+      7,
+      "hash"
+    ],
+    [
+      "residue",
+      174,
+      "score"
+    ],
+    [
+      "residue",
+      63,
+      "score"
+    ],
+    [
+      "units",
+      0,
+      "hash"
+    ],
+    [
+      "units",
+      1,
+      "hash"
+    ],
+    [
+      "units",
+      183,
+      "score"
+    ],
+    [
+      "units",
+      76,
+      "score"
+    ],
+    [
+      "nineteen",
+      0,
+      "hash"
+    ],
+    [
+      "nineteen",
+      2,
+      "hash"
+    ],
+    [
+      "nineteen",
+      133,
+      "score"
+    ],
+    [
+      "nineteen",
+      19,
+      "score"
+    ],
+    [
+      "length",
+      0,
+      "hash"
+    ],
+    [
+      "length",
+      1,
+      "hash"
+    ],
+    [
+      "length",
+      43,
+      "score"
+    ],
+    [
+      "length",
+      65,
+      "score"
+    ],
+    [
+      "unreduced",
+      25,
+      "hash"
+    ],
+    [
+      "unreduced",
+      61,
+      "hash"
+    ],
+    [
+      "unreduced",
+      63,
+      "score"
+    ],
+    [
+      "unreduced",
+      228,
+      "score"
+    ],
+    [
+      "title",
+      0,
+      "hash"
+    ],
+    [
+      "title",
+      7,
+      "hash"
+    ],
+    [
+      "title",
+      136,
+      "score"
+    ],
+    [
+      "title",
+      148,
+      "score"
+    ],
+    [
+      "double",
+      0,
+      "hash"
+    ],
+    [
+      "double",
+      5,
+      "hash"
+    ],
+    [
+      "double",
+      63,
+      "score"
+    ],
+    [
+      "double",
+      158,
+      "score"
+    ]
+  ],
+  "model": {
+    "n": 184250,
+    "true_positive": 116345,
+    "false_positive": 29988,
+    "zero_real": 6,
+    "zero_foil": 3,
+    "greater": 146630,
+    "tie": 1207,
+    "means": [
+      1.111133,
+      -0.7938756
+    ],
+    "medians": [
+      0.4309,
+      -0.555
+    ]
+  }
+}
