@@ -1,0 +1,723 @@
+{
+  "bracket": {
+    "all": {
+      "total": 1401,
+      "eligible": {
+        "occurrences": {
+          "n": 1400,
+          "ordinary": 1292,
+          "middle": 90,
+          "small": 78,
+          "different": 105,
+          "double": 502
+        },
+        "combinations": {
+          "n": 37,
+          "ordinary": 15,
+          "middle": 2,
+          "small": 2,
+          "different": 8,
+          "double": 10
+        }
+      },
+      "shadda": {
+        "occurrences": {
+          "n": 869,
+          "ordinary": 790,
+          "middle": 0,
+          "small": 0,
+          "different": 1,
+          "double": 0
+        },
+        "combinations": {
+          "n": 8,
+          "ordinary": 5,
+          "middle": 0,
+          "small": 0,
+          "different": 1,
+          "double": 0
+        }
+      },
+      "repeated": {
+        "occurrences": {
+          "n": 1281,
+          "ordinary": 1187,
+          "middle": 0,
+          "small": 1,
+          "different": 0,
+          "double": 398
+        },
+        "combinations": {
+          "n": 19,
+          "ordinary": 7,
+          "middle": 0,
+          "small": 1,
+          "different": 0,
+          "double": 3
+        }
+      }
+    },
+    "representatives": {
+      "total": 1393,
+      "eligible": {
+        "occurrences": {
+          "n": 1392,
+          "ordinary": 1285,
+          "middle": 89,
+          "small": 77,
+          "different": 104,
+          "double": 499
+        },
+        "combinations": {
+          "n": 36,
+          "ordinary": 15,
+          "middle": 2,
+          "small": 2,
+          "different": 8,
+          "double": 10
+        }
+      },
+      "shadda": {
+        "occurrences": {
+          "n": 865,
+          "ordinary": 786,
+          "middle": 0,
+          "small": 0,
+          "different": 1,
+          "double": 0
+        },
+        "combinations": {
+          "n": 8,
+          "ordinary": 5,
+          "middle": 0,
+          "small": 0,
+          "different": 1,
+          "double": 0
+        }
+      },
+      "repeated": {
+        "occurrences": {
+          "n": 1274,
+          "ordinary": 1181,
+          "middle": 0,
+          "small": 1,
+          "different": 0,
+          "double": 396
+        },
+        "combinations": {
+          "n": 18,
+          "ordinary": 7,
+          "middle": 0,
+          "small": 1,
+          "different": 0,
+          "double": 3
+        }
+      }
+    },
+    "less_names": {
+      "total": 123,
+      "eligible": {
+        "occurrences": {
+          "n": 122,
+          "ordinary": 105,
+          "middle": 89,
+          "small": 77,
+          "different": 104,
+          "double": 104
+        },
+        "combinations": {
+          "n": 22,
+          "ordinary": 9,
+          "middle": 2,
+          "small": 2,
+          "different": 8,
+          "double": 8
+        }
+      },
+      "shadda": {
+        "occurrences": {
+          "n": 2,
+          "ordinary": 1,
+          "middle": 0,
+          "small": 0,
+          "different": 1,
+          "double": 0
+        },
+        "combinations": {
+          "n": 2,
+          "ordinary": 1,
+          "middle": 0,
+          "small": 0,
+          "different": 1,
+          "double": 0
+        }
+      },
+      "repeated": {
+        "occurrences": {
+          "n": 4,
+          "ordinary": 1,
+          "middle": 0,
+          "small": 1,
+          "different": 0,
+          "double": 1
+        },
+        "combinations": {
+          "n": 4,
+          "ordinary": 1,
+          "middle": 0,
+          "small": 1,
+          "different": 0,
+          "double": 1
+        }
+      }
+    },
+    "less_totals": {
+      "total": 135,
+      "eligible": {
+        "occurrences": {
+          "n": 134,
+          "ordinary": 37,
+          "middle": 13,
+          "small": 1,
+          "different": 28,
+          "double": 28
+        },
+        "combinations": {
+          "n": 28,
+          "ordinary": 10,
+          "middle": 1,
+          "small": 1,
+          "different": 7,
+          "double": 7
+        }
+      },
+      "shadda": {
+        "occurrences": {
+          "n": 88,
+          "ordinary": 9,
+          "middle": 0,
+          "small": 0,
+          "different": 1,
+          "double": 0
+        },
+        "combinations": {
+          "n": 6,
+          "ordinary": 3,
+          "middle": 0,
+          "small": 0,
+          "different": 1,
+          "double": 0
+        }
+      },
+      "repeated": {
+        "occurrences": {
+          "n": 95,
+          "ordinary": 9,
+          "middle": 0,
+          "small": 1,
+          "different": 0,
+          "double": 1
+        },
+        "combinations": {
+          "n": 12,
+          "ordinary": 3,
+          "middle": 0,
+          "small": 1,
+          "different": 0,
+          "double": 1
+        }
+      }
+    },
+    "ineligible": {
+      "": 1
+    }
+  },
+  "external": {
+    "all": {
+      "total": 15,
+      "eligible": {
+        "occurrences": {
+          "n": 15,
+          "ordinary": 7,
+          "middle": 7,
+          "small": 0,
+          "different": 7,
+          "double": 3
+        },
+        "combinations": {
+          "n": 11,
+          "ordinary": 5,
+          "middle": 5,
+          "small": 0,
+          "different": 5,
+          "double": 2
+        }
+      },
+      "shadda": {
+        "occurrences": {
+          "n": 4,
+          "ordinary": 4,
+          "middle": 4,
+          "small": 0,
+          "different": 4,
+          "double": 0
+        },
+        "combinations": {
+          "n": 3,
+          "ordinary": 3,
+          "middle": 3,
+          "small": 0,
+          "different": 3,
+          "double": 0
+        }
+      },
+      "repeated": {
+        "occurrences": {
+          "n": 1,
+          "ordinary": 0,
+          "middle": 0,
+          "small": 0,
+          "different": 0,
+          "double": 0
+        },
+        "combinations": {
+          "n": 1,
+          "ordinary": 0,
+          "middle": 0,
+          "small": 0,
+          "different": 0,
+          "double": 0
+        }
+      }
+    },
+    "representatives": {
+      "total": 15,
+      "eligible": {
+        "occurrences": {
+          "n": 15,
+          "ordinary": 7,
+          "middle": 7,
+          "small": 0,
+          "different": 7,
+          "double": 3
+        },
+        "combinations": {
+          "n": 11,
+          "ordinary": 5,
+          "middle": 5,
+          "small": 0,
+          "different": 5,
+          "double": 2
+        }
+      },
+      "shadda": {
+        "occurrences": {
+          "n": 4,
+          "ordinary": 4,
+          "middle": 4,
+          "small": 0,
+          "different": 4,
+          "double": 0
+        },
+        "combinations": {
+          "n": 3,
+          "ordinary": 3,
+          "middle": 3,
+          "small": 0,
+          "different": 3,
+          "double": 0
+        }
+      },
+      "repeated": {
+        "occurrences": {
+          "n": 1,
+          "ordinary": 0,
+          "middle": 0,
+          "small": 0,
+          "different": 0,
+          "double": 0
+        },
+        "combinations": {
+          "n": 1,
+          "ordinary": 0,
+          "middle": 0,
+          "small": 0,
+          "different": 0,
+          "double": 0
+        }
+      }
+    },
+    "less_names": {
+      "total": 15,
+      "eligible": {
+        "occurrences": {
+          "n": 15,
+          "ordinary": 7,
+          "middle": 7,
+          "small": 0,
+          "different": 7,
+          "double": 3
+        },
+        "combinations": {
+          "n": 11,
+          "ordinary": 5,
+          "middle": 5,
+          "small": 0,
+          "different": 5,
+          "double": 2
+        }
+      },
+      "shadda": {
+        "occurrences": {
+          "n": 4,
+          "ordinary": 4,
+          "middle": 4,
+          "small": 0,
+          "different": 4,
+          "double": 0
+        },
+        "combinations": {
+          "n": 3,
+          "ordinary": 3,
+          "middle": 3,
+          "small": 0,
+          "different": 3,
+          "double": 0
+        }
+      },
+      "repeated": {
+        "occurrences": {
+          "n": 1,
+          "ordinary": 0,
+          "middle": 0,
+          "small": 0,
+          "different": 0,
+          "double": 0
+        },
+        "combinations": {
+          "n": 1,
+          "ordinary": 0,
+          "middle": 0,
+          "small": 0,
+          "different": 0,
+          "double": 0
+        }
+      }
+    },
+    "less_totals": {
+      "total": 9,
+      "eligible": {
+        "occurrences": {
+          "n": 9,
+          "ordinary": 7,
+          "middle": 7,
+          "small": 0,
+          "different": 7,
+          "double": 3
+        },
+        "combinations": {
+          "n": 7,
+          "ordinary": 5,
+          "middle": 5,
+          "small": 0,
+          "different": 5,
+          "double": 2
+        }
+      },
+      "shadda": {
+        "occurrences": {
+          "n": 4,
+          "ordinary": 4,
+          "middle": 4,
+          "small": 0,
+          "different": 4,
+          "double": 0
+        },
+        "combinations": {
+          "n": 3,
+          "ordinary": 3,
+          "middle": 3,
+          "small": 0,
+          "different": 3,
+          "double": 0
+        }
+      },
+      "repeated": {
+        "occurrences": {
+          "n": 0,
+          "ordinary": 0,
+          "middle": 0,
+          "small": 0,
+          "different": 0,
+          "double": 0
+        },
+        "combinations": {
+          "n": 0,
+          "ordinary": 0,
+          "middle": 0,
+          "small": 0,
+          "different": 0,
+          "double": 0
+        }
+      }
+    },
+    "ineligible": {}
+  },
+  "external_locations": [
+    [
+      "BH00044",
+      39,
+      1,
+      "واحد",
+      [
+        19
+      ],
+      19,
+      [
+        19,
+        19,
+        1,
+        19,
+        19
+      ]
+    ],
+    [
+      "BH00177",
+      9,
+      1,
+      "تسع",
+      [
+        9
+      ],
+      9,
+      [
+        530,
+        17,
+        8,
+        530,
+        530
+      ]
+    ],
+    [
+      "BH01286",
+      7,
+      1,
+      "حبّ",
+      [
+        10
+      ],
+      10,
+      [
+        10,
+        10,
+        1,
+        10,
+        12
+      ]
+    ],
+    [
+      "BH01989",
+      25,
+      1,
+      "دو",
+      [
+        2
+      ],
+      2,
+      [
+        10,
+        10,
+        1,
+        10,
+        10
+      ]
+    ],
+    [
+      "BH01291",
+      9,
+      1,
+      "وهّاب",
+      [
+        14
+      ],
+      14,
+      [
+        14,
+        14,
+        5,
+        14,
+        19
+      ]
+    ],
+    [
+      "BH00197",
+      19,
+      1,
+      "الاعظم",
+      [
+        9
+      ],
+      9,
+      [
+        1042,
+        25,
+        7,
+        1041,
+        1042
+      ]
+    ],
+    [
+      "BH00983",
+      4,
+      1,
+      "بهّاج",
+      [
+        11
+      ],
+      11,
+      [
+        11,
+        11,
+        2,
+        11,
+        16
+      ]
+    ],
+    [
+      "BH01393",
+      4,
+      1,
+      "نوزده",
+      [
+        19
+      ],
+      19,
+      [
+        72,
+        27,
+        9,
+        72,
+        72
+      ]
+    ],
+    [
+      "BH01944",
+      9,
+      1,
+      "وهّاب",
+      [
+        14
+      ],
+      14,
+      [
+        14,
+        14,
+        5,
+        14,
+        19
+      ]
+    ],
+    [
+      "BH00040",
+      43,
+      1,
+      "هو",
+      [
+        11
+      ],
+      11,
+      [
+        11,
+        11,
+        2,
+        11,
+        11
+      ]
+    ],
+    [
+      "BH00089",
+      34,
+      1,
+      "واحد",
+      [
+        19
+      ],
+      19,
+      [
+        19,
+        19,
+        1,
+        19,
+        19
+      ]
+    ],
+    [
+      "BH00158",
+      57,
+      1,
+      "اعظم",
+      [
+        9
+      ],
+      9,
+      [
+        1011,
+        21,
+        3,
+        1011,
+        1011
+      ]
+    ],
+    [
+      "BH00175",
+      25,
+      1,
+      "اعظم",
+      [
+        9
+      ],
+      9,
+      [
+        1011,
+        21,
+        3,
+        1011,
+        1011
+      ]
+    ],
+    [
+      "BH00129",
+      5,
+      1,
+      "نه",
+      [
+        9
+      ],
+      9,
+      [
+        55,
+        10,
+        1,
+        55,
+        55
+      ]
+    ],
+    [
+      "BH00083",
+      52,
+      1,
+      "اعظم",
+      [
+        9
+      ],
+      9,
+      [
+        1011,
+        21,
+        3,
+        1011,
+        1011
+      ]
+    ]
+  ]
+}
