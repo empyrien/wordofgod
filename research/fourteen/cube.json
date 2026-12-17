@@ -1,0 +1,593 @@
+{
+  "pi": "c6ce6b98de1e26023a5470980303ed132289d5c9",
+  "ocean": "https://oceanoflights.org/bab-japa-11-16-fa/",
+  "ceiling": 2041,
+  "versions": {
+    "ocean": {
+      "raw_numerals_sha256": "51c4395042574a66253c52e3111e43e9bf071b66faf0b1373a0ca6d23e7d4e19",
+      "ordered_rows": 9,
+      "terms": 75,
+      "rows": [
+        {
+          "digit": 1,
+          "terms": [
+            1,
+            10,
+            11,
+            100,
+            101,
+            110,
+            111,
+            1000,
+            1001,
+            1010,
+            1011,
+            1100,
+            1101,
+            1110,
+            1111
+          ],
+          "expected_count": 15,
+          "exact_order": true,
+          "missing": [],
+          "extra": [],
+          "printed_total": 23,
+          "sum_as_seen": 32,
+          "sum_from_rule": 32
+        },
+        {
+          "digit": 2,
+          "terms": [
+            2,
+            20,
+            22,
+            200,
+            202,
+            220,
+            222,
+            2000,
+            2002,
+            2020,
+            2022
+          ],
+          "expected_count": 11,
+          "exact_order": true,
+          "missing": [],
+          "extra": [],
+          "printed_total": 40,
+          "sum_as_seen": 40,
+          "sum_from_rule": 40
+        },
+        {
+          "digit": 3,
+          "terms": [
+            3,
+            30,
+            33,
+            300,
+            303,
+            330,
+            333
+          ],
+          "expected_count": 7,
+          "exact_order": true,
+          "missing": [],
+          "extra": [],
+          "printed_total": 26,
+          "sum_as_seen": 36,
+          "sum_from_rule": 36
+        },
+        {
+          "digit": 4,
+          "terms": [
+            4,
+            40,
+            44,
+            400,
+            404,
+            440,
+            444
+          ],
+          "expected_count": 7,
+          "exact_order": true,
+          "missing": [],
+          "extra": [],
+          "printed_total": 48,
+          "sum_as_seen": 48,
+          "sum_from_rule": 48
+        },
+        {
+          "digit": 5,
+          "terms": [
+            5,
+            50,
+            55,
+            500,
+            505,
+            550,
+            555
+          ],
+          "expected_count": 7,
+          "exact_order": true,
+          "missing": [],
+          "extra": [],
+          "printed_total": 60,
+          "sum_as_seen": 60,
+          "sum_from_rule": 60
+        },
+        {
+          "digit": 6,
+          "terms": [
+            6,
+            60,
+            66,
+            600,
+            606,
+            660,
+            666
+          ],
+          "expected_count": 7,
+          "exact_order": true,
+          "missing": [],
+          "extra": [],
+          "printed_total": 73,
+          "sum_as_seen": 72,
+          "sum_from_rule": 72
+        },
+        {
+          "digit": 7,
+          "terms": [
+            7,
+            70,
+            77,
+            700,
+            707,
+            770,
+            777
+          ],
+          "expected_count": 7,
+          "exact_order": true,
+          "missing": [],
+          "extra": [],
+          "printed_total": 84,
+          "sum_as_seen": 84,
+          "sum_from_rule": 84
+        },
+        {
+          "digit": 8,
+          "terms": [
+            8,
+            80,
+            88,
+            800,
+            808,
+            880,
+            888
+          ],
+          "expected_count": 7,
+          "exact_order": true,
+          "missing": [],
+          "extra": [],
+          "printed_total": 96,
+          "sum_as_seen": 96,
+          "sum_from_rule": 96
+        },
+        {
+          "digit": 9,
+          "terms": [
+            9,
+            90,
+            99,
+            900,
+            909,
+            990,
+            999
+          ],
+          "expected_count": 7,
+          "exact_order": true,
+          "missing": [],
+          "extra": [],
+          "printed_total": 108,
+          "sum_as_seen": 108,
+          "sum_from_rule": 108
+        }
+      ]
+    },
+    "inventory": {
+      "raw_numerals_sha256": "02cebf4a770daa47e404c53e9209c1a61eddd6b7b0a46cde8ff5644da1bdd070",
+      "ordered_rows": 6,
+      "terms": 74,
+      "rows": [
+        {
+          "digit": 1,
+          "terms": [
+            1,
+            10,
+            11,
+            100,
+            101,
+            110,
+            111,
+            1001,
+            1000,
+            1001,
+            1010,
+            1011,
+            1100,
+            1101,
+            1110,
+            1111
+          ],
+          "expected_count": 15,
+          "exact_order": false,
+          "missing": [],
+          "extra": [
+            1001
+          ],
+          "printed_total": 32,
+          "sum_as_seen": 34,
+          "sum_from_rule": 32
+        },
+        {
+          "digit": 2,
+          "terms": [
+            2,
+            20,
+            22,
+            200,
+            202,
+            222,
+            2000,
+            2002,
+            2020,
+            2022
+          ],
+          "expected_count": 11,
+          "exact_order": false,
+          "missing": [
+            220
+          ],
+          "extra": [],
+          "printed_total": 40,
+          "sum_as_seen": 36,
+          "sum_from_rule": 40
+        },
+        {
+          "digit": 3,
+          "terms": [
+            3,
+            30,
+            33,
+            300,
+            303,
+            330,
+            333
+          ],
+          "expected_count": 7,
+          "exact_order": true,
+          "missing": [],
+          "extra": [],
+          "printed_total": 36,
+          "sum_as_seen": 36,
+          "sum_from_rule": 36
+        },
+        {
+          "digit": 4,
+          "terms": [
+            4,
+            40,
+            44,
+            400,
+            404,
+            440,
+            444
+          ],
+          "expected_count": 7,
+          "exact_order": true,
+          "missing": [],
+          "extra": [],
+          "printed_total": 48,
+          "sum_as_seen": 48,
+          "sum_from_rule": 48
+        },
+        {
+          "digit": 5,
+          "terms": [
+            5,
+            50,
+            55,
+            500,
+            550,
+            555
+          ],
+          "expected_count": 7,
+          "exact_order": false,
+          "missing": [
+            505
+          ],
+          "extra": [],
+          "printed_total": 60,
+          "sum_as_seen": 50,
+          "sum_from_rule": 60
+        },
+        {
+          "digit": 6,
+          "terms": [
+            6,
+            60,
+            66,
+            600,
+            606,
+            660,
+            666
+          ],
+          "expected_count": 7,
+          "exact_order": true,
+          "missing": [],
+          "extra": [],
+          "printed_total": 73,
+          "sum_as_seen": 72,
+          "sum_from_rule": 72
+        },
+        {
+          "digit": 7,
+          "terms": [
+            7,
+            70,
+            77,
+            700,
+            707,
+            770,
+            777
+          ],
+          "expected_count": 7,
+          "exact_order": true,
+          "missing": [],
+          "extra": [],
+          "printed_total": 84,
+          "sum_as_seen": 84,
+          "sum_from_rule": 84
+        },
+        {
+          "digit": 8,
+          "terms": [
+            8,
+            80,
+            88,
+            800,
+            808,
+            880,
+            888
+          ],
+          "expected_count": 7,
+          "exact_order": true,
+          "missing": [],
+          "extra": [],
+          "printed_total": 96,
+          "sum_as_seen": 96,
+          "sum_from_rule": 96
+        },
+        {
+          "digit": 9,
+          "terms": [
+            9,
+            90,
+            99,
+            900,
+            909,
+            990,
+            999
+          ],
+          "expected_count": 7,
+          "exact_order": true,
+          "missing": [],
+          "extra": [],
+          "printed_total": 108,
+          "sum_as_seen": 108,
+          "sum_from_rule": 108
+        }
+      ]
+    }
+  },
+  "geometry": {
+    "pairs": {
+      "1": [
+        [
+          10,
+          11
+        ],
+        [
+          100,
+          101
+        ],
+        [
+          110,
+          111
+        ],
+        [
+          1000,
+          1001
+        ],
+        [
+          1010,
+          1011
+        ],
+        [
+          1100,
+          1101
+        ],
+        [
+          1110,
+          1111
+        ]
+      ],
+      "10": [
+        [
+          100,
+          110
+        ],
+        [
+          101,
+          111
+        ],
+        [
+          1000,
+          1010
+        ],
+        [
+          1001,
+          1011
+        ],
+        [
+          1100,
+          1110
+        ],
+        [
+          1101,
+          1111
+        ]
+      ],
+      "100": [
+        [
+          10,
+          110
+        ],
+        [
+          11,
+          111
+        ],
+        [
+          1000,
+          1100
+        ],
+        [
+          1001,
+          1101
+        ],
+        [
+          1010,
+          1110
+        ],
+        [
+          1011,
+          1111
+        ]
+      ],
+      "1000": [
+        [
+          10,
+          1010
+        ],
+        [
+          11,
+          1011
+        ],
+        [
+          100,
+          1100
+        ],
+        [
+          101,
+          1101
+        ],
+        [
+          110,
+          1110
+        ],
+        [
+          111,
+          1111
+        ]
+      ]
+    },
+    "nonzero_translations": [
+      1
+    ],
+    "symmetries": 384,
+    "preserve_fourteen": 12,
+    "send_first_to_last": 0,
+    "first_edges": [
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        110
+      ],
+      [
+        11,
+        111
+      ],
+      [
+        100,
+        101
+      ],
+      [
+        100,
+        110
+      ],
+      [
+        101,
+        111
+      ],
+      [
+        110,
+        111
+      ]
+    ],
+    "last_edges": [
+      [
+        1001,
+        1011
+      ],
+      [
+        1001,
+        1101
+      ],
+      [
+        1010,
+        1011
+      ],
+      [
+        1010,
+        1110
+      ],
+      [
+        1011,
+        1111
+      ],
+      [
+        1100,
+        1101
+      ],
+      [
+        1100,
+        1110
+      ],
+      [
+        1101,
+        1111
+      ],
+      [
+        1110,
+        1111
+      ]
+    ],
+    "carry_changes": [
+      1,
+      3,
+      1,
+      2,
+      1,
+      4,
+      1,
+      2,
+      1,
+      3,
+      1,
+      2,
+      1
+    ]
+  }
+}
