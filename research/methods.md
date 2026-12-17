@@ -1,18 +1,18 @@
 # Which methods have been tested?
 
-The register covers 432 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 447 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Numerical word positions and shared openings | 2 | 14 | 3 | 3 | 0 | 3 |
-| Recovering words and word order from abjad values | 6 | 23 | 5 | 0 | 0 | 15 |
+| Numerical word positions and shared openings | 2 | 24 | 3 | 3 | 0 | 3 |
+| Recovering words and word order from abjad values | 6 | 23 | 6 | 0 | 0 | 16 |
 | Letter skips, paragraph endings and repeating keys | 4 | 15 | 1 | 0 | 0 | 11 |
 | Square grids imposed on prose | 0 | 3 | 0 | 0 | 0 | 1 |
 | Manuscript diagrams, marks and spacing | 15 | 1 | 12 | 5 | 0 | 18 |
 | Abjad totals, divisibility and periodicity | 2 | 17 | 4 | 2 | 0 | 12 |
 | Name forms, letter changes and order | 9 | 14 | 12 | 5 | 0 | 20 |
 | Calendar order and groups of nineteen | 2 | 5 | 2 | 0 | 0 | 2 |
-| Quotation, vocabulary and passage retrieval | 22 | 23 | 12 | 2 | 0 | 46 |
+| Quotation, vocabulary and passage retrieval | 22 | 23 | 14 | 3 | 0 | 46 |
 | Initials and personal identifications | 1 | 0 | 5 | 1 | 0 | 5 |
 | Author-stated numbers, names and units | 6 | 2 | 6 | 1 | 0 | 11 |
 | Abjad tables as model weights | 1 | 2 | 0 | 0 | 0 | 3 |
@@ -65,6 +65,26 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **No reliable support.** [Does the new position rule recover the peacock passage without paragraph numbers?](https://github.com/empyrien/wordofgod/blob/444fb0459b7c89b0b669975084666a64fb2e6011/research/order-clues/refrain-evidence.md) No joint marks in 25 intervals. BH00181 contains 23 regular four-word bodies and two longer ones between occurrences of الا ان. Exploratory comparison. 33 structural marks, 18 numerical marks and zero overlaps, p = .832.
 
 - **No reliable support.** [Is there stronger two-sided agreement for the Báb or ‘Abdu’l-Bahá?](https://github.com/empyrien/wordofgod/blob/444fb0459b7c89b0b669975084666a64fb2e6011/research/order-clues/refrain-evidence.md) Neither comparator showed an excess. The Báb had 16,222 overlaps across 396 works. ‘Abdu’l-Bahá had 895 across 447. Upper tails .742 and .642. The same test and the same 999 letter assignments were used for each comparison.
+
+- **No reliable support.** [Do cross-Tablet jumps using the residue after cancelling common letter values recover connected language?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md) 102 eight-word attempts, 13 distinct paths. Of 250 original addresses, 97 reached sixteen words. Against another title value there were 8 wins and 5 losses, one-sided tail 0.2905. No planned comparison reached .05/29. Shift tails for total and peak were 0.338 and 0.3096 across 11 records.
+
+- **No reliable support.** [Do cross-Tablet jumps using the last digit of successive source word values, with ten for zero recover connected language?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md) 188 eight-word attempts, 187 distinct paths. Of 250 original addresses, 166 reached sixteen words. Against another title value there were 20 wins and 28 losses, one-sided tail 0.9033. No planned comparison reached .05/29. Shift tails for total and peak were 0.7058 and 0.7986 across 50 records. Instruction order tails were 0.687 and 0.874.
+
+- **No reliable support.** [Do cross-Tablet jumps using positive remainders from 1 to 19 of successive source values recover connected language?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md) 171 eight-word attempts, 171 distinct paths. Of 250 original addresses, 156 reached sixteen words. Against another title value there were 19 wins and 24 losses, one-sided tail 0.8198. No planned comparison reached .05/29. Shift tails for total and peak were 0.39 and 0.5339 across 46 records. Instruction order tails were 0.158 and 0.38.
+
+- **No reliable support.** [Do cross-Tablet jumps using the written lengths of successive source words recover connected language?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md) 198 eight-word attempts, 198 distinct paths. Of 250 original addresses, 168 reached sixteen words. Against another title value there were 18 wins and 31 losses, one-sided tail 0.9778. No planned comparison reached .05/29. Shift tails for total and peak were 0.9105 and 0.7339 across 50 records. Instruction order tails were 0.907 and 0.605.
+
+- **No reliable support.** [Do cross-Tablet jumps using the full values of successive source words recover connected language?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md) 26 eight-word attempts, 26 distinct paths. Of 250 original addresses, 0 reached sixteen words. Against another title value there were 5 wins and 6 losses, one-sided tail 0.7256. No planned comparison reached .05/29. Shift tails for total and peak were 0.7602 and 0.5142 across 11 records. Instruction order tails were 0.772 and 0.285.
+
+- **No reliable support.** [Do cross-Tablet jumps using the full shared title value repeated recover connected language?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md) 67 eight-word attempts, 8 distinct paths. Of 250 original addresses, 5 reached sixteen words. Against another title value there were 2 wins and 6 losses, one-sided tail 0.9648. No planned comparison reached .05/29. Shift tails for total and peak were 0.452 and 0.7549 across 8 records.
+
+- **No reliable support.** [Do cross-Tablet jumps using the difference of 20 from the two doubled forms at 172 recover connected language?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md) 83 eight-word attempts, 16 distinct paths. Of 250 original addresses, 78 reached sixteen words. Against another title value there were 8 wins and 6 losses, one-sided tail 0.3953. No planned comparison reached .05/29. Shift tails for total and peak were 0.71 and 0.8726 across 14 records.
+
+- **No reliable support.** [Do masked readers agree on connected six-word spans across seven distance rules?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md) 0 of 28 selected extractions. Spans reached six for 1 reordered case, 0 other-title controls and 20 intact excerpts. Descriptive, half selected for score. Two readings per masked item, 112 items. Both five-word linked overlaps came from hash selection.
+
+- **No reliable support.** [Can even one sustained 16-word path beat an equally wide search?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md) 516 distinct complete paths in 48 records. 504 had room for 19 more positions. Compare the best minimum score across three overlapping windows. Exploratory upper tail .5796. 5,795 of 9,999 searches matched or beat the maximum, sharing shifts within each destination.
+
+- **No reliable support.** [Do the new readings continue across words 5 to 12?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md) 0 of 11 full readings, 8 of 11 intact controls. No reordered control passed. Two abbreviated five-word leads also stopped short, and both abbreviated intact controls passed. Descriptive masked follow-up. One Arabic span extended through word 9. A Persian span reaching 9 inherited five consecutive words.
 
 - **Inconclusive.** [Does a shared opening address predict the first word that follows?](opening-pointers/README.md) One of five predicted words matched. The Báb’s most frequent next words supplied predictions for two addresses in Bahá’u’lláh’s Additional Tablets. The only match was a common particle.
 
@@ -156,6 +176,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Inconclusive.** [Will the selected original words carry a thought across the midpoint of a work?](https://github.com/empyrien/wordofgod/blob/444fb0459b7c89b0b669975084666a64fb2e6011/research/order-clues/refrain-evidence.md) No common six-word continuation in 24 sampled sequences. Two masked AI readings per sequence. The two extraction controls also scored zero. The longest agreed joint fragment occupied the final four words.
 
+- **Inconclusive.** [Does the exact 361 return specify order or survive word division?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md) Endpoint survives splitting the expression. Single jump and ordering do not.. Leaving standalone waw separate lands 119 words early. Splitting كل شيء into 50 and 311 still reaches the first part after both steps.
+
 - **Observed.** [Can four unknown words and their order be recovered from scrambled abjad values?](word-bags/README.md) 15 of 19 passages recovered blind from the complete volume. With the source pages withheld the decoder recovered two. An independently scored scenario supplied the true first word and resolved all 19 in the complete volume.
 
 - **Observed.** [Can a supplied numerical value and a common ending identify a missing name in the Long Healing Prayer?](fourteen/transfer.md) Seven correct unique names and one spelling mismatch in 37 lines. With either constraint alone no unique correct answer was recovered. The two constraints together left 25 ambiguities and four empty sets.
@@ -185,6 +207,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Can identical length, totals and all thirteen surrounding words leave an ambiguity?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/alternatives.md) Two attested names fit a 41-letter span of value 3962. BH00029 takes محمد. BH04148 and BH03456 take نبيل. The two latter letters share 101 initial tokens after removing paragraph breaks.
 
 - **Observed.** [Can preceding structure resolve ties among equal-value title locations?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) 103 additional unique destinations after using the preceding words. With a word available on both sides, 122 of 522 source slots initially had one destination. Longest matching context raised this to 225.
+
+- **Observed.** [Can a full-value source jump land on its own word?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse.md) The eighth jump lands on كلشيء after 361 words. BH00130 ¶38 supplies a cumulative 1,326 after BH00125 ¶17, landing in ¶33. Both contexts share four words.
 
 ## Letter skips, paragraph endings and repeating keys
 
@@ -716,9 +740,15 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Inconclusive.** [Does less than a moment in BH05909 specifically confirm the seven-letter extraction?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/letters.md) The phrase is outside the window and occurs in 26 other BH records. It follows the signal by 75 intervening tokens. Five of 7,418 comparably sized BH records also have the expression.
 
+- **Inconclusive.** [Are returns inside shared four-word phrases unusually common?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md) Three hits in 13,513 comparable steps. Upper tails for at least one were .42625 for shifts and .4471 for instruction shuffles. For three they were .028875 and .0287.
+
+- **Inconclusive.** [Does the return transfer using only the last title as the address?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md) Four paths fit, none had the word available later. 25 source occurrences in 23 other records yielded 36 unequal-spelling equal-value links.
+
 - **Could not test.** [Can successive exact matches in a fixed pair of Tablets order eight words?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) Maximum two usable steps. 5,491 pairs. None had two different substitutions under the full frame. All ten two-step cases used the familiar 172 pair.
 
 - **Could not test.** [Does retaining just the pronoun, run length and title position permit an eight-step route?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) The longest path still had two steps. 32,110 work pairs. Thirty-nine had two different substitutions and 18 allowed them in increasing order with successors.
+
+- **Could not test.** [Is there another full-value كلشيء return among tied leaders?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md) No further eligible source. 4,745 paths and 9,121 steps excluding both motivating records. A common لا formula returned once.
 
 - **Observed.** [Can original questions locate the Arabic Aqdas paragraphs linked by the editors?](aqdas-question-links/README.md) 20 of 65 eligible holdout questions ranked a linked paragraph first. Among 190 Arabic paragraphs, 40 of 65 also placed a linked paragraph in the top five. English supplied editorial reference labels only.
 

@@ -2693,3 +2693,97 @@ The title links are visible textual parallels. A next-word benchmark, a blinded 
 - **One of seven and zero of five.** Removing all maximum-path works gave 1 of 4 and 0 of 4. A target outside the list remained a miss.
 - **Statistical significance** · Insufficient independent coverage. After the larger exclusion, tails were .5 and 1 before adjustment.
 - **Previously known?** Additional fixed comparison. The rule accepted only the earliest eligible source and target per direction in a work.
+
+## Can one Tablet specify the distances to read in another?
+
+Seven frozen numerical readings, a masked continuation and a retrospective 361-word return. The precise count depends on word division.
+
+### [Do cross-Tablet jumps using the residue after cancelling common letter values recover connected language?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md)
+
+- **102 eight-word attempts, 13 distinct paths.** Of 250 original addresses, 97 reached sixteen words. Against another title value there were 8 wins and 5 losses, one-sided tail 0.2905.
+- **Statistical significance** · No planned comparison reached .05/29. Shift tails for total and peak were 0.338 and 0.3096 across 11 records.
+- **Previously known?** Seven distances fixed after the earlier cross-Tablet study. The same source determines every step from the end of the matched run. Paths share texts and may overlap.
+
+### [Do cross-Tablet jumps using the last digit of successive source word values, with ten for zero recover connected language?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md)
+
+- **188 eight-word attempts, 187 distinct paths.** Of 250 original addresses, 166 reached sixteen words. Against another title value there were 20 wins and 28 losses, one-sided tail 0.9033.
+- **Statistical significance** · No planned comparison reached .05/29. Shift tails for total and peak were 0.7058 and 0.7986 across 50 records. Instruction order tails were 0.687 and 0.874.
+- **Previously known?** Seven distances fixed after the earlier cross-Tablet study. The same source determines every step from the end of the matched run. Paths share texts and may overlap.
+
+### [Do cross-Tablet jumps using positive remainders from 1 to 19 of successive source values recover connected language?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md)
+
+- **171 eight-word attempts, 171 distinct paths.** Of 250 original addresses, 156 reached sixteen words. Against another title value there were 19 wins and 24 losses, one-sided tail 0.8198.
+- **Statistical significance** · No planned comparison reached .05/29. Shift tails for total and peak were 0.39 and 0.5339 across 46 records. Instruction order tails were 0.158 and 0.38.
+- **Previously known?** Seven distances fixed after the earlier cross-Tablet study. The same source determines every step from the end of the matched run. Paths share texts and may overlap.
+
+### [Do cross-Tablet jumps using the written lengths of successive source words recover connected language?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md)
+
+- **198 eight-word attempts, 198 distinct paths.** Of 250 original addresses, 168 reached sixteen words. Against another title value there were 18 wins and 31 losses, one-sided tail 0.9778.
+- **Statistical significance** · No planned comparison reached .05/29. Shift tails for total and peak were 0.9105 and 0.7339 across 50 records. Instruction order tails were 0.907 and 0.605.
+- **Previously known?** Seven distances fixed after the earlier cross-Tablet study. The same source determines every step from the end of the matched run. Paths share texts and may overlap.
+
+### [Do cross-Tablet jumps using the full values of successive source words recover connected language?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md)
+
+- **26 eight-word attempts, 26 distinct paths.** Of 250 original addresses, 0 reached sixteen words. Against another title value there were 5 wins and 6 losses, one-sided tail 0.7256.
+- **Statistical significance** · No planned comparison reached .05/29. Shift tails for total and peak were 0.7602 and 0.5142 across 11 records. Instruction order tails were 0.772 and 0.285.
+- **Previously known?** Seven distances fixed after the earlier cross-Tablet study. The same source determines every step from the end of the matched run. Paths share texts and may overlap.
+
+### [Do cross-Tablet jumps using the full shared title value repeated recover connected language?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md)
+
+- **67 eight-word attempts, 8 distinct paths.** Of 250 original addresses, 5 reached sixteen words. Against another title value there were 2 wins and 6 losses, one-sided tail 0.9648.
+- **Statistical significance** · No planned comparison reached .05/29. Shift tails for total and peak were 0.452 and 0.7549 across 8 records.
+- **Previously known?** Seven distances fixed after the earlier cross-Tablet study. The same source determines every step from the end of the matched run. Paths share texts and may overlap.
+
+### [Do cross-Tablet jumps using the difference of 20 from the two doubled forms at 172 recover connected language?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md)
+
+- **83 eight-word attempts, 16 distinct paths.** Of 250 original addresses, 78 reached sixteen words. Against another title value there were 8 wins and 6 losses, one-sided tail 0.3953.
+- **Statistical significance** · No planned comparison reached .05/29. Shift tails for total and peak were 0.71 and 0.8726 across 14 records.
+- **Previously known?** Seven distances fixed after the earlier cross-Tablet study. The same source determines every step from the end of the matched run. Paths share texts and may overlap.
+
+### [Do masked readers agree on connected six-word spans across seven distance rules?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md)
+
+- **0 of 28 selected extractions.** Spans reached six for 1 reordered case, 0 other-title controls and 20 intact excerpts.
+- **Statistical significance** · Descriptive, half selected for score. Two readings per masked item, 112 items. Both five-word linked overlaps came from hash selection.
+- **Previously known?** First blocks selected before review. Separate AI sessions shared a model. Span length alone cannot settle meaning.
+
+### [Can even one sustained 16-word path beat an equally wide search?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md)
+
+- **516 distinct complete paths in 48 records.** 504 had room for 19 more positions. Compare the best minimum score across three overlapping windows.
+- **Statistical significance** · Exploratory upper tail .5796. 5,795 of 9,999 searches matched or beat the maximum, sharing shifts within each destination.
+- **Previously known?** Added before continuation scoring. This search used continuation scores to select extra readings.
+
+### [Do the new readings continue across words 5 to 12?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md)
+
+- **0 of 11 full readings, 8 of 11 intact controls.** No reordered control passed. Two abbreviated five-word leads also stopped short, and both abbreviated intact controls passed.
+- **Statistical significance** · Descriptive masked follow-up. One Arabic span extended through word 9. A Persian span reaching 9 inherited five consecutive words.
+- **Previously known?** Follow-up to the seven distance rules. Six fresh AI sessions read three sheets. Four additional complete examples were chosen on all 16 words.
+
+### [Can a full-value source jump land on its own word?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse.md)
+
+- **The eighth jump lands on كلشيء after 361 words.** BH00130 ¶38 supplies a cumulative 1,326 after BH00125 ¶17, landing in ¶33. Both contexts share four words.
+- **Statistical significance** · Observed after unmasking. Only one of 602 possible source slots had the joined word in its first 16 instructions. The next jump leaves the phrase.
+- **Previously known?** A new observation within a fixed extraction. The original wording is visible in INBA 34 p. 80 and INBA 28 pp. 453 and 460. The count uses a digital transcription.
+
+### [Are returns inside shared four-word phrases unusually common?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md)
+
+- **Three hits in 13,513 comparable steps.** Upper tails for at least one were .42625 for shifts and .4471 for instruction shuffles. For three they were .028875 and .0287.
+- **Statistical significance** · Retrospective and sensitive to first steps. Removing first instructions gives .12925 and .1192. Two hits share a destination.
+- **Previously known?** Prompted by the 361 observation. The feature, count and follow-ups were selected after examining outputs. No confirmatory inference.
+
+### [Does the exact 361 return specify order or survive word division?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md)
+
+- **Endpoint survives splitting the expression. Single jump and ordering do not..** Leaving standalone waw separate lands 119 words early. Splitting كل شيء into 50 and 311 still reaches the first part after both steps.
+- **Statistical significance** · Conditional arithmetic. 30,240 of 39,916,800 orders place that jump on that word. All 5,040 orders of the first seven preserve the endpoint.
+- **Previously known?** Spacing in the Ocean of Lights text prompted a witness comparison. This is conditional on a selected target and known instructions. No complete independent recount of manuscript spacing.
+
+### [Is there another full-value كلشيء return among tied leaders?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md)
+
+- **No further eligible source.** 4,745 paths and 9,121 steps excluding both motivating records. A common لا formula returned once.
+- **Statistical significance** · No test of this word. The subset disjoint from the original study gave 4,446 steps and the same formula.
+- **Previously known?** Transfer after the initial observation. No other source had the required word in its first 16 instructions.
+
+### [Does the return transfer using only the last title as the address?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md)
+
+- **Four paths fit, none had the word available later.** 25 source occurrences in 23 other records yielded 36 unequal-spelling equal-value links.
+- **Statistical significance** · Very limited coverage. Identical titles yielded 0 in 1,296 paths. Different values yielded 6 in 30,861 without the same four-word phrase.
+- **Previously known?** Wider exploratory link. A relaxed rule cannot establish or disprove replication under the original rule.
