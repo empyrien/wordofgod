@@ -2,6 +2,8 @@
 
 17 December 2026 · Original Arabic and Persian · [Full instructions to reproduce](reproduction.md)
 
+**Can one Tablet give distances to read in another?** [A jump of 361 returns to the same word](traverse.md) · [What the readers heard and what failed to repeat](traverse-evidence.md)
+
 **Can equal-valued divine titles connect two Tablets?** [Two titles reverse places, and a blind Persian reading meets its continuation](bridge.md) · [Evidence and replay](bridge-evidence.md)
 
 **Can the text supply its own boundaries?** [The balance around “and the gift”, three pairs linked by 17 and a blinded test of continuity](refrain.md) · [Evidence and replay](refrain-evidence.md)
