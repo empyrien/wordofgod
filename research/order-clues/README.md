@@ -1,6 +1,8 @@
 # When two names have the same number, which word comes next?
 
-16 December 2026 · Original Arabic and Persian · [Full instructions to reproduce](reproduction.md)
+17 December 2026 · Original Arabic and Persian · [Full instructions to reproduce](reproduction.md)
+
+**Can the text supply its own boundaries?** [The balance around “and the gift”, three pairs linked by 17 and a blinded test of continuity](refrain.md) · [Evidence and replay](refrain-evidence.md)
 
 **Can two independent rules select a continuous thought?** [A blind test across 74 paragraph boundaries in Bahá’u’lláh’s Writings](crossing.md) · [All comparisons](crossing-summary.json) · [Replay the test](crossing.md#reproduce-the-study)
 
