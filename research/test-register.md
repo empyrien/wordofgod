@@ -2821,3 +2821,49 @@ The numeric table, its modern geometric representation and the consecutive and r
 - **Two later completions in five cases.** BB00166 reaches 110 at word 55. BH02691 reaches 1,011 at word 19, with 11 intervening words.
 - **Statistical significance** · Exploratory, no significance claim. Four alternative switch orders also give later BH completions. Only BH02691 covers this particular square among 104,311 paragraphs.
 - **Previously known?** The gap and square were selected after the BH passage was seen.. Joining waw removes the fourth corner and counting shadda changes two values. The consecutive test remains negative.
+
+## What changes when a reader remembers which letters have appeared?
+
+The evidence for a counting rule is recorded separately from the proposal to select words with it.
+
+### [Does moving through decimal places recover the named letters in a second explanation?](https://github.com/empyrien/wordofgod/blob/b0277254ee3971366d3ad9aca6f671964167b679/research/machine/README.md)
+
+- **One known explanation and no further matching paragraph.** Only BH00020 paragraph 46 gave the three ordered cues in the 11,414 representative records. Its four letters fit the successive values.
+- **Statistical significance** · Descriptive mathematical or textual comparison. The search included the specified variant prefixes. The known commentary on the eleven lines also agrees with the base sum of 662.
+- **Previously known?** The four letters and the eleven lines were known before the search.. This checks a reading of explicit symbols. Other wording may escape the search.
+
+### [What happens if only first appearances count in the seven openings and the quoted pair?](https://github.com/empyrien/wordofgod/blob/b0277254ee3971366d3ad9aca6f671964167b679/research/machine/README.md)
+
+- **The same five letters give 361 in both.** The seven groups in BB00045 paragraph 34 give 1,267 with all repeats, 734 without repeated groups and 361 without repeated letters. The two headings in the tradition cited in BH00020 give 432 or 361.
+- **Statistical significance** · Descriptive mathematical or textual comparison. Three of 91 different pairs yield 361, all from one of 75 unions. The same cumulative value holds from sura 10 through 15.
+- **Previously known?** The chronological calculation and the instruction for the whole set were known. This use of the instruction is retrospective.. The two calculations are dependent. No instruction to apply the operation here or claim of priority has been established.
+
+### [Do the paired openings receive an explicit explanation as all things?](https://github.com/empyrien/wordofgod/blob/b0277254ee3971366d3ad9aca6f671964167b679/research/machine/README.md)
+
+- **Two nearby mentions in separate records and no explicit equation.** BB00045 paragraph 26 discusses enumeration and BH00151 paragraph 33 uses two conventional expressions after a quotation from Shaykh Aḥmad. The other two BH windows and the seven-group window lack the expression.
+- **Statistical significance** · Exploratory, no significance claim. The formulas in the BH response occur in 24 and 911 paragraphs. The PI spelling with an extra yāʾ in BB gives 371 if taken literally.
+- **Previously known?** The BH00151 answer was already seen. The two passages in INBA 98 were checked visually.. Nearby language can motivate a question. A source linking the specific operation to this tradition is still needed.
+
+### [How often do the fourteen distinct letters worth 693 cover every digit group?](https://github.com/empyrien/wordofgod/blob/b0277254ee3971366d3ad9aca6f671964167b679/research/machine/README.md)
+
+- **122 of 269 possible sets.** All nine rows are represented in the fourteen disconnected letters. This also holds for many other subsets with the same total.
+- **Statistical significance** · Descriptive mathematical or textual comparison. Exact enumeration over all 28 Eastern abjad letters found 24 sets covering seven rows and 123 covering eight.
+- **Previously known?** Coverage noticed before enumeration.. The original letters are supplied by the source. The total alone cannot single them out.
+
+### [Does waiting for every letter in a digit group before emitting a word improve the resulting language?](https://github.com/empyrien/wordofgod/blob/b0277254ee3971366d3ad9aca6f671964167b679/research/machine/README.md)
+
+- **No advantage meeting the fixed threshold in either split.** Out of 11,414 records, 6,649 finished a cycle and 3,130 finished two. On 1,455 paired works the first-cycle totals ranked 103 and 123 out of 200 against alternative partitions.
+- **Statistical significance** · Exploratory, no significance claim. Two sets of 199 alternative programs each. First-cycle totals ranked 38 and 76 against orders. No sum or peak reached the required top five. Memory beat the any-letter rule in 635 works.
+- **Previously known?** The reading was fixed before extraction. Individual operations come from earlier studies.. These specific digit groups, word selection and reset are proposed operations. Retest if a source prescribes a different transition or boundary.
+
+### [Did a continuous reading survive the nine-stage restart?](https://github.com/empyrien/wordofgod/blob/b0277254ee3971366d3ad9aca6f671964167b679/research/machine/README.md)
+
+- **One initial agreement and no continuation.** Two masked model readings shared at least six words in one of twelve outputs, zero for each alternative and eleven intact controls. Four of the eight words in the Persian fragment were consecutive at source.
+- **Statistical significance** · Exploratory, no significance claim. The separate bridge readings marked positions 1 to 3 and 6 to 9, with no overlap. Five additional cases masked the one eligible continuation.
+- **Previously known?** Four cases were selected by hash and eight by score. No target words or subject were specified.. Related AI models supplied the readings. The text of BH01037 was checked against printed item 506.
+
+### [Are the steps of five at the start of BH01037 exceptional?](https://github.com/empyrien/wordofgod/blob/b0277254ee3971366d3ad9aca6f671964167b679/research/machine/README.md)
+
+- **One instance and comparable alternative programs.** Positions 15, 20, 25 and 30 form an initial progression. Splitting the printed Persian prefix changes the last two indices by one without changing the selected words.
+- **Statistical significance** · Exploratory, no significance claim. At least one case in 70 of 199 row orders and 44 of 199 regroupings. The proposed rule gave thirteen initial equal-step runs allowing other steps, and 45 allowing any four consecutive outputs of cycle one.
+- **Previously known?** The spacing was noticed after reading the candidate.. No evidence for a separate count by fives. The numerical spacing is sensitive to word division.

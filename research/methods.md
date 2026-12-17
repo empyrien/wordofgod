@@ -1,20 +1,20 @@
 # Which methods have been tested?
 
-The register covers 452 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 459 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Numerical word positions and shared openings | 2 | 24 | 3 | 3 | 0 | 3 |
+| Numerical word positions and shared openings | 2 | 25 | 4 | 3 | 0 | 3 |
 | Recovering words and word order from abjad values | 6 | 24 | 8 | 0 | 0 | 16 |
-| Letter skips, paragraph endings and repeating keys | 4 | 15 | 1 | 0 | 0 | 11 |
+| Letter skips, paragraph endings and repeating keys | 4 | 16 | 1 | 0 | 0 | 11 |
 | Square grids imposed on prose | 0 | 3 | 0 | 0 | 0 | 1 |
 | Manuscript diagrams, marks and spacing | 15 | 1 | 12 | 5 | 0 | 18 |
-| Abjad totals, divisibility and periodicity | 2 | 17 | 4 | 2 | 0 | 12 |
+| Abjad totals, divisibility and periodicity | 2 | 17 | 4 | 2 | 0 | 14 |
 | Name forms, letter changes and order | 9 | 14 | 12 | 5 | 0 | 20 |
 | Calendar order and groups of nineteen | 2 | 5 | 2 | 0 | 0 | 2 |
 | Quotation, vocabulary and passage retrieval | 22 | 23 | 14 | 3 | 0 | 46 |
 | Initials and personal identifications | 1 | 0 | 5 | 1 | 0 | 5 |
-| Author-stated numbers, names and units | 6 | 2 | 6 | 1 | 0 | 13 |
+| Author-stated numbers, names and units | 6 | 2 | 7 | 1 | 0 | 14 |
 | Abjad tables as model weights | 1 | 2 | 0 | 0 | 0 | 3 |
 | Transfer of original features into English | 1 | 3 | 0 | 0 | 1 | 1 |
 | Dots, roots, doubled letters and changes of alphabet | 0 | 3 | 1 | 0 | 4 | 1 |
@@ -86,11 +86,15 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Do the new readings continue across words 5 to 12?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md) 0 of 11 full readings, 8 of 11 intact controls. No reordered control passed. Two abbreviated five-word leads also stopped short, and both abbreviated intact controls passed. Descriptive masked follow-up. One Arabic span extended through word 9. A Persian span reaching 9 inherited five consecutive words.
 
+- **No reliable support.** [Did a continuous reading survive the nine-stage restart?](https://github.com/empyrien/wordofgod/blob/b0277254ee3971366d3ad9aca6f671964167b679/research/machine/README.md) One initial agreement and no continuation. Two masked model readings shared at least six words in one of twelve outputs, zero for each alternative and eleven intact controls. Four of the eight words in the Persian fragment were consecutive at source. Exploratory, no significance claim. The separate bridge readings marked positions 1 to 3 and 6 to 9, with no overlap. Five additional cases masked the one eligible continuation.
+
 - **Inconclusive.** [Does a shared opening address predict the first word that follows?](opening-pointers/README.md) One of five predicted words matched. The Báb’s most frequent next words supplied predictions for two addresses in Bahá’u’lláh’s Additional Tablets. The only match was a common particle.
 
 - **Inconclusive.** [Does the number eleven address a particular gate of the Book of Names?](one-and-he/stages.md) Ten available eleventh headings. The instruction about the prayer comes under IX.19. The parallel promise comes under III.11. XV.11 is absent from the available headings.
 
 - **Inconclusive.** [Does a direction in the Báb’s index give a name by the next Qurʾānic word?](index-table/README.md) A real direction with a disputed answer. Princeton and Berlin support “after” and Naṣr. The prediction Fatḥ fits part of one genealogy. Published sources disagree about the person.
+
+- **Inconclusive.** [Are the steps of five at the start of BH01037 exceptional?](https://github.com/empyrien/wordofgod/blob/b0277254ee3971366d3ad9aca6f671964167b679/research/machine/README.md) One instance and comparable alternative programs. Positions 15, 20, 25 and 30 form an initial progression. Splitting the printed Persian prefix changes the last two indices by one without changing the selected words.
 
 - **Could not test.** [Does a letter stand for the position of a different letter inside a named word?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/checks.md) No second strict opportunity after BB00204. Only removing the article makes ج as 3 select ر in ثمر. In eleven broader cases six were out of range, three unscored and two misses.
 
@@ -257,6 +261,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **No reliable support.** [Do ordered pairs cycle systematically through all combinations?](reordered-sets/README.md) One complete circuit after ثم بما. Twelve edges in BB00003 connect four initials. 1.666 circuits expected in discovery under within-stream shuffles. 49,362,824 starts. The reserve had no eligible starts for this marker.
 
 - **No reliable support.** [Does choosing the alphabet for each prayer restore the entire missing attribute?](second-alphabet/README.md) 2 of 8 confirmed, tied by a single alphabet. Seven readings support the initial and one is disputed. Neither predicate matched. Six and a lead over all controls required. Immediate neighbors gave one and abjad alone gave zero.
+
+- **No reliable support.** [Does waiting for every letter in a digit group before emitting a word improve the resulting language?](https://github.com/empyrien/wordofgod/blob/b0277254ee3971366d3ad9aca6f671964167b679/research/machine/README.md) No advantage meeting the fixed threshold in either split. Out of 11,414 records, 6,649 finished a cycle and 3,130 finished two. On 1,455 paired works the first-cycle totals ranked 103 and 123 out of 200 against alternative partitions. Exploratory, no significance claim. Two sets of 199 alternative programs each. First-cycle totals ranked 38 and 76 against orders. No sum or peak reached the required top five. Memory beat the any-letter rule in 635 works.
 
 - **Inconclusive.** [Do the same three positions in the two seven-letter names give absence and Ḥín?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/letters.md) Only 1, 7, 4 gives both outputs among the 210 ordered choices. Either target alone has two orders. Three seven-letter name pairs yield حين, and deleting س from حسين does too.
 
@@ -477,6 +483,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [What do the three distinct BH doubling pairs have in common?](https://github.com/empyrien/wordofgod/blob/444fb0459b7c89b0b669975084666a64fb2e6011/research/order-clues/refrain.md) Their smaller values are 51, 68 and 136. They share the factor 17 and two pairs share 136. One ratio runs backwards. A second occurrence of the divine titles counts only once.
 
 - **Observed.** [Does the long expression with three possible titles at 172 force that value?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) Only six of 27 endings have that total. The five shared words take fourteen different final titles. The three at 172 become 172, 202 and 222 when marked consonants are doubled.
+
+- **Observed.** [What happens if only first appearances count in the seven openings and the quoted pair?](https://github.com/empyrien/wordofgod/blob/b0277254ee3971366d3ad9aca6f671964167b679/research/machine/README.md) The same five letters give 361 in both. The seven groups in BB00045 paragraph 34 give 1,267 with all repeats, 734 without repeated groups and 361 without repeated letters. The two headings in the tradition cited in BH00020 give 432 or 361.
+
+- **Observed.** [How often do the fourteen distinct letters worth 693 cover every digit group?](https://github.com/empyrien/wordofgod/blob/b0277254ee3971366d3ad9aca6f671964167b679/research/machine/README.md) 122 of 269 possible sets. All nine rows are represented in the fourteen disconnected letters. This also holds for many other subsets with the same total.
 
 ## Name forms, letter changes and order
 
@@ -908,6 +918,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Inconclusive.** [Is the first of two numerals in BB00022 ¶12 equal to 111?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/checks.md) The two witnesses appear to differ by one. INBA 53 supports 111 then 11 and INBA 14 appears to read 110 then 11.
 
+- **Inconclusive.** [Do the paired openings receive an explicit explanation as all things?](https://github.com/empyrien/wordofgod/blob/b0277254ee3971366d3ad9aca6f671964167b679/research/machine/README.md) Two nearby mentions in separate records and no explicit equation. BB00045 paragraph 26 discusses enumeration and BH00151 paragraph 33 uses two conventional expressions after a quotation from Shaykh Aḥmad. The other two BH windows and the seven-group window lack the expression.
+
 - **Could not test.** [Does the continuation of the prayer on alif give a point total of 17?](fourteen/README.md) No explicit point total to score. The passage names fourteen stages and 31 alifs. Counting implied dots cannot verify a prediction of an explicit number.
 
 - **Observed.** [Can the Báb’s number instructions recover a name and a recitation count?](value-pointers/README.md) Mustagháth and 700 recovered. Persian Bayán VII.10 gives the arithmetic for Mustagháth, and VIII.14 gives 700 through the named letter dhál.
@@ -935,6 +947,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Can four independent choices reproduce the ordered numerals in all nine rows?](https://github.com/empyrien/wordofgod/blob/1b62012b787cfffe26ab7d8d4d9e5e970f2a05c2/research/fourteen/cube.md) 75 of 75 terms in Ocean of Lights. Counting nonempty subsets of 1, 10, 100 and 1,000 and scaling each row up to 2,041 gives the displayed order.
 
 - **Observed.** [What pairs survive removing 0 and 1 from the four-place cube?](https://github.com/empyrien/wordofgod/blob/1b62012b787cfffe26ab7d8d4d9e5e970f2a05c2/research/fourteen/cube.md) Only the units flip pairs every remaining vertex. That switch gives seven pairs. The other three individual switches give six each.
+
+- **Observed.** [Does moving through decimal places recover the named letters in a second explanation?](https://github.com/empyrien/wordofgod/blob/b0277254ee3971366d3ad9aca6f671964167b679/research/machine/README.md) One known explanation and no further matching paragraph. Only BH00020 paragraph 46 gave the three ordered cues in the 11,414 representative records. Its four letters fit the successive values.
 
 ## Abjad tables as model weights
 
