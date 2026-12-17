@@ -94,7 +94,6 @@ def go(original, other, out, root):
     text = records(original)
     controls = panel()
     print(len(text), controls[1], flush=True)
-    tests = {}
     rows = {}
     included = []
     pairs = []

@@ -18,16 +18,16 @@ def marks(root, out, tag, prefix):
             reads = (root / file).read_text().splitlines()
             ids = set()
             for line in reads:
-                ident, t, l, r, gloss = line.split("\t")
+                ident, t, begin, r, gloss = line.split("\t")
                 assert ident in z["codes"] and ident not in ids
                 ids.add(ident)
                 k, role = z["codes"][ident]
-                l, r = int(l), int(r)
-                assert (t in ("P", "F") and 1 <= l <= r <= 9) or (
-                    t in ("L", "N") and l == r == 0
+                begin, r = int(begin), int(r)
+                assert (t in ("P", "F") and 1 <= begin <= r <= 9) or (
+                    t in ("L", "N") and begin == r == 0
                 ), line
                 q = result.setdefault(k, {}).setdefault(role, dict(id=ident, votes=[]))
-                q["votes"].append([t, l, r, gloss])
+                q["votes"].append([t, begin, r, gloss])
                 if a == "b":
                     left = max(v[1] for v in q["votes"])
                     right = min(v[2] for v in q["votes"])

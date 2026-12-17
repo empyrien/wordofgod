@@ -13,7 +13,8 @@ from bisect import bisect_right
 HERE = Path(__file__).resolve().parent
 PRIOR = HERE.parent / "order-clues"
 sys.path.insert(0, str(PRIOR))
-from refrain import alpha, ab, val, family, read, HASHES
+from refrain import alpha, ab, val, family, read, HASHES  # noqa: E402
+from bridge import records as records  # noqa: E402
 
 LETTERS = "المصركهيعطسحقن"
 KEY = tuple(
