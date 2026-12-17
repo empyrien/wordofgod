@@ -2867,3 +2867,73 @@ The evidence for a counting rule is recorded separately from the proposal to sel
 - **One instance and comparable alternative programs.** Positions 15, 20, 25 and 30 form an initial progression. Splitting the printed Persian prefix changes the last two indices by one without changing the selected words.
 - **Statistical significance** · Exploratory, no significance claim. At least one case in 70 of 199 row orders and 44 of 199 regroupings. The proposed rule gave thirteen initial equal-step runs allowing other steps, and 45 allowing any four consecutive outputs of cycle one.
 - **Previously known?** The spacing was noticed after reading the candidate.. No evidence for a separate count by fives. The numerical spacing is sensitive to word division.
+
+## Which instructions change how all things are counted?
+
+Local counting instructions, a correction to the earlier report, and two tests of transfer. Transcription conventions are distinguished from authorial instructions.
+
+### [What does the quoted commentator omit to obtain 103?](https://github.com/empyrien/wordofgod/blob/6f3a564863952a18deecd2cf95714c30adc8243e/research/machine/switches.md)
+
+- **Distinct opening groups give 103 short name letters. Distinct letters give 37..** The tradition in BB00045 paragraph 21 explicitly excludes repetition. The next four letters do not distinguish the units.
+- **Statistical significance** · Descriptive mathematical or textual comparison. Across 29 groups the full short count is 213. Keeping fourteen opening types once gives 103 or 114 depending on spelling.
+- **Previously known?** The 103 is already reported by the compiler of Biḥār as quoted by the Báb.. The Báb contests the explanation. The calculation does not settle how to read the two openings.
+
+### [Does a middle count uniquely select the five opening letters worth 361?](https://github.com/empyrien/wordofgod/blob/6f3a564863952a18deecd2cf95714c30adc8243e/research/machine/switches.md)
+
+- **Five of seven qualifying sets from the fourteen also yield 19.** The conventional spelling of all things gives 361, 10 and 1. The opening set gives 361, 19 and 1.
+- **Statistical significance** · Descriptive mathematical or textual comparison. Of the 39 five-letter sets worth 361 from the full alphabet, 25 give a middle value of 19. The final 1 is forced.
+- **Previously known?** The three methods come from BB00075 and previous work on the commentary on unity.. The numerical relation is descriptive. There is no explicit instruction to apply this method to the pair.
+
+### [Does the same five-letter set surface in whole words in the BH texts?](https://github.com/empyrien/wordofgod/blob/6f3a564863952a18deecd2cf95714c30adc8243e/research/machine/switches.md)
+
+- **Two exact sets in geographical expressions.** Both instances spell المصر. Neither supplies a numerical instruction.
+- **Statistical significance** · Descriptive mathematical or textual comparison. 843 five-letter sequences worth 361 across 697 representatives. Of these 745 give the middle value 19.
+- **Previously known?** The proposed set had already been identified in the study of openings.. The distributions depend on word frequencies and boundaries.
+
+### [Does the Báb specify when seven letters of affirmation count as eight?](https://github.com/empyrien/wordofgod/blob/6f3a564863952a18deecd2cf95714c30adc8243e/research/machine/switches.md)
+
+- **Two lists of eight with a doubling explanation.** The instruction follows the eightfold invocation in BB00078. BB00304 has a list of eight attributes. The Persian Bayán gives seven in the ordinary count.
+- **Statistical significance** · Descriptive mathematical or textual comparison. Eight beginnings across witnesses. The printed edition and PI retain all eight full pairs. One online text lacks a second predicate.
+- **Previously known?** The numerical explanation is in the Báb’s texts.. These are calibration passages. A locally specified lām is counted twice.
+
+### [Does a numerical gloss on the letters of affirmation test the same change in BH?](https://github.com/empyrien/wordofgod/blob/6f3a564863952a18deecd2cf95714c30adc8243e/research/machine/switches.md)
+
+- **Four mentions, none with a local count.** Ten paragraphs have one complete paired predicate. None gave a longer run under the fixed syntax.
+- **Statistical significance** · Exploratory, no significance claim. No eligible contrast within one paragraph on either side of the four mentions.
+- **Previously known?** The cue and format were derived from the Báb’s examples.. This leaves other expressions and unrepresented sources open.
+
+### [Does the distinction between numerical unity and the One without number recur in BH?](https://github.com/empyrien/wordofgod/blob/6f3a564863952a18deecd2cf95714c30adc8243e/research/machine/switches.md)
+
+- **Both no-number hits occur in one commentary, with nineteen units explicitly named nearby.** BH00132 paragraphs 12, 13 and 27 distinguish the Point and the count. Two other Library documents give a unit of nineteen.
+- **Statistical significance** · Descriptive mathematical or textual comparison. Two paragraphs in 75,727 under the stated patterns. Zero further qualifying local unit equations near 2,978 outside occurrences in the supplement.
+- **Previously known?** The calendar arithmetic and commentary are known. The first study of the eleven lines had already examined this work.. One commentary, with additional usages of the unit. The calculation of the number of units is an interpretation of the text.
+
+### [Does the frame in X except Y signal a change from middle to large?](https://github.com/empyrien/wordofgod/blob/6f3a564863952a18deecd2cf95714c30adc8243e/research/machine/switches.md)
+
+- **No matches across 196 different BH pairs.** The only match in 323 BB pairs was the model example. Keeping articles gives zero in both samples.
+- **Statistical significance** · Exploratory, no significance claim. 9,999 right-side permutations within length. One-sided ranks .3671 in BB and 1 in BH against .025.
+- **Previously known?** BB00016 paragraph 15 supplied the example. The operation was inferred.. The result applies to this four-token frame and treatment of the article.
+
+### [Does return before all things signal a subsequent One within nineteen words?](https://github.com/empyrien/wordofgod/blob/6f3a564863952a18deecd2cf95714c30adc8243e/research/machine/switches.md)
+
+- **No informative matched works in BH.** There were zero hits out of fourteen marked windows and nineteen out of 1,121 unmarked windows. BH00132 paragraph 13 lacks space before the anchor.
+- **Statistical significance** · Exploratory, no significance claim. Eight paired records all tied. The BB sign test had one win and one loss in twelve records, p = .75.
+- **Previously known?** The proposed cue was inspired by BB00003 paragraph 2594.. The prespecified test lacks power. A direct statement in a short context is recorded separately.
+
+### [Should every marked shadda add a second letter to a numerical name?](https://github.com/empyrien/wordofgod/blob/6f3a564863952a18deecd2cf95714c30adc8243e/research/machine/switches.md)
+
+- **Four local constraints in BH00132 agree with written letters once.** The extra consonant changes 361 to 391, 11 to 16, 662 to 664 and 108 to 208.
+- **Statistical significance** · Descriptive mathematical or textual comparison. The six-expression follow-up returned seventeen candidates outside BH00132. Sixteen involved bracketed readings and one was a dispatch.
+- **Previously known?** The commentary was previously examined. The raw marks were inspected before this supplementary comparison.. These examples test the scope of a rule. Marks in transcriptions can differ from manuscript evidence.
+
+### [How well do five counts recover numbers from bracketed readings?](https://github.com/empyrien/wordofgod/blob/6f3a564863952a18deecd2cf95714c30adc8243e/research/machine/switches.md)
+
+- **Ordinary sums agree in 786 of 865 marked expressions, expanding the shadda in zero.** Only eight distinct marked spelling and target combinations remain. Counting each different letter once matched zero of 1,274 examples with written repeats.
+- **Statistical significance** · Descriptive mathematical or textual comparison. Written count matched five of eight marked combinations. Without forms containing Allah or Muhammad, just two marked examples remain.
+- **Previously known?** The earlier masked gloss project studied this material. Readings may be editorial.. A test of notation, with no assumption that repeated forms are independent or authorial.
+
+### [Do names followed by numerals outside brackets distinguish doubling from ordinary counting?](https://github.com/empyrien/wordofgod/blob/6f3a564863952a18deecd2cf95714c30adc8243e/research/machine/switches.md)
+
+- **All four marked examples agree with the written count. Three names are distinct..** Printed وهّاب appears beside 14. Doubling the marked consonant gives 19. The printed حب lacks the mark found in PI.
+- **Statistical significance** · Descriptive mathematical or textual comparison. 7 of 15 literal sums matched overall. Four ordinary quantity words and four titles missed. On the marked subset the ordinary, middle and distinct-letter results tie.
+- **Previously known?** The supplementary search followed the dispatch with بهّاج and the parallel with هو.. These records include secretarial language. Some figures appear above the line. They are not independent evidence of authorship.
