@@ -65,7 +65,10 @@ def test(folder, cache):
         if i == 19:
             names = names[:10] + ["".join(names[10:])]
         assert len(raw) == len(names) == (5 if i == 10 else 11)
-        printed = raw[:5][::-1] + raw[5:][::-1]
+        # After the tenth block, PI's first five digits follow word order.
+        # The lower six are still reversed. See between.md for the audit.
+        upper = raw[:5][::-1] if i <= 10 else raw[:5]
+        printed = upper + raw[5:][::-1]
         pi.append(
             dict(
                 figure=i,
