@@ -91,4 +91,4 @@ The [inventory transcription](https://portlandiator.github.io/PI_browser/?id=BB0
 
 [Previous ordering study](README.md) · [The Báb’s seven stages](stages.md) · [The nineteen temples](../constraints/commentary.md) · [Research index](../README.md)
 
-**Later manuscript comparison.** [Two more images and a numerical check](../alignments/question.md) make الايقغية a possible reading in one hand. The readers did not agree. The tests of letter order failed to reproduce the example, and the transcription remains unsettled.
+**Later manuscript comparison.** [Two more images and a numerical check](https://github.com/empyrien/wordofgod/blob/d8103797a1fc5923e8a86581302fe62c45f2a383/research/alignments/question.md) make الايقغية a possible reading in one hand. The readers did not agree. The tests of letter order failed to reproduce the example, and the transcription remains unsettled.
