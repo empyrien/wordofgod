@@ -1,0 +1,3000 @@
+{
+  "availability": {
+    "INBA15": {
+      "used": 173,
+      "overlap": 32,
+      "no_name": 2,
+      "missing_or_partial": 7,
+      "reuse": 1
+    },
+    "INBA18": {
+      "overlap": 30,
+      "used": 203,
+      "missing_or_partial": 4,
+      "no_name": 5,
+      "reuse": 2
+    },
+    "INBA19": {
+      "overlap": 53,
+      "used": 232,
+      "duplicate": 1,
+      "no_name": 8,
+      "missing_or_partial": 20,
+      "reuse": 3,
+      "ambiguous": 1
+    },
+    "INBA23": {
+      "used": 206,
+      "overlap": 64,
+      "reuse": 12,
+      "no_name": 7,
+      "missing_or_partial": 1,
+      "ambiguous": 1
+    },
+    "INBA26": {
+      "reuse": 176,
+      "overlap": 32,
+      "missing_or_partial": 7
+    },
+    "INBA27": {
+      "used": 114,
+      "overlap": 26,
+      "missing_or_partial": 1,
+      "reuse": 4,
+      "no_name": 6
+    },
+    "INBA28": {
+      "used": 80,
+      "overlap": 23,
+      "reuse": 6,
+      "no_name": 2
+    },
+    "INBA32": {
+      "overlap": 44,
+      "reuse": 195,
+      "missing_or_partial": 20,
+      "used": 2
+    },
+    "INBA35": {
+      "used": 70,
+      "overlap": 30,
+      "no_name": 8,
+      "reuse": 5,
+      "missing_or_partial": 3
+    },
+    "INBA36": {
+      "overlap": 37,
+      "used": 157,
+      "reuse": 7,
+      "no_name": 21,
+      "missing_or_partial": 2
+    },
+    "INBA38": {
+      "used": 46,
+      "overlap": 23,
+      "no_name": 29,
+      "reuse": 45,
+      "missing_or_partial": 10,
+      "ambiguous": 1
+    },
+    "INBA41": {
+      "used": 161,
+      "overlap": 22,
+      "missing_or_partial": 47,
+      "reuse": 7,
+      "no_name": 2
+    },
+    "INBA44": {
+      "used": 88,
+      "overlap": 36,
+      "missing_or_partial": 5,
+      "reuse": 2
+    },
+    "INBA48": {
+      "reuse": 7,
+      "used": 51,
+      "overlap": 62,
+      "missing_or_partial": 1,
+      "ambiguous": 1
+    },
+    "INBA49": {
+      "overlap": 79,
+      "reuse": 48,
+      "used": 38,
+      "missing_or_partial": 6
+    },
+    "INBA51": {
+      "used": 469,
+      "missing_or_partial": 15,
+      "overlap": 99,
+      "reuse": 37,
+      "no_name": 5,
+      "ambiguous": 5
+    },
+    "INBA71": {
+      "used": 110,
+      "overlap": 28,
+      "reuse": 125,
+      "ambiguous": 1
+    },
+    "INBA84": {
+      "overlap": 28,
+      "used": 96,
+      "reuse": 156,
+      "no_name": 3,
+      "missing_or_partial": 7
+    },
+    "INBA92": {
+      "overlap": 112,
+      "used": 80,
+      "no_name": 3,
+      "reuse": 70,
+      "missing_or_partial": 25,
+      "ambiguous": 3
+    }
+  },
+  "read": {
+    "all": [
+      {
+        "direction": -1,
+        "route": [
+          "BH05661",
+          "BH06806",
+          "BH08617",
+          "BH09126",
+          "BH11412",
+          "BH03958"
+        ],
+        "prefix": 6,
+        "address": [
+          [
+            "BH05661",
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            "BH06806",
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            "BH08617",
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            "BH09126",
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            "BH11412",
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            "BH03958",
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "pattern": [
+          false,
+          true,
+          false
+        ]
+      },
+      {
+        "direction": -1,
+        "route": [
+          "BH00578",
+          "BH01814",
+          "BH01672",
+          "BH03133",
+          "BH05500",
+          "BH06309"
+        ],
+        "prefix": 6,
+        "address": [
+          [
+            "BH00578",
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            "BH01814",
+            1,
+            2,
+            2,
+            2
+          ],
+          [
+            "BH01672",
+            2,
+            48,
+            54,
+            54
+          ],
+          [
+            "BH03133",
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            "BH05500",
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            "BH06309",
+            1,
+            2,
+            2,
+            2
+          ]
+        ],
+        "pattern": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "direction": -1,
+        "route": [
+          "BH02369",
+          "BH03280",
+          "BH08420",
+          "BH08011",
+          "BH07384",
+          "BH10370"
+        ],
+        "prefix": 6,
+        "address": [
+          [
+            "BH02369",
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            "BH03280",
+            1,
+            4,
+            4,
+            4
+          ],
+          [
+            "BH08420",
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            "BH08011",
+            2,
+            60,
+            66,
+            66
+          ],
+          [
+            "BH07384",
+            3,
+            30,
+            33,
+            33
+          ],
+          [
+            "BH10370",
+            2,
+            64,
+            72,
+            72
+          ]
+        ],
+        "pattern": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "direction": -1,
+        "route": [
+          "BH05004",
+          "BH09360",
+          "BH08505",
+          "BH04365",
+          "BH04819",
+          "BH06490"
+        ],
+        "prefix": 6,
+        "address": [
+          [
+            "BH05004",
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            "BH09360",
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            "BH08505",
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            "BH04365",
+            2,
+            5,
+            5,
+            5
+          ],
+          [
+            "BH04819",
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            "BH06490",
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "pattern": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "direction": -1,
+        "route": [
+          "BH03608",
+          "BH01426",
+          "BH01672",
+          "BH03133",
+          "BH05500",
+          "BH06309"
+        ],
+        "prefix": 6,
+        "address": [
+          [
+            "BH03608",
+            1,
+            2,
+            2,
+            2
+          ],
+          [
+            "BH01426",
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            "BH01672",
+            2,
+            48,
+            54,
+            54
+          ],
+          [
+            "BH03133",
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            "BH05500",
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            "BH06309",
+            1,
+            2,
+            2,
+            2
+          ]
+        ],
+        "pattern": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "direction": 1,
+        "route": [
+          "BH05661",
+          "BH06806",
+          "BH08617",
+          "BH09126",
+          "BH11412",
+          "BH03958"
+        ],
+        "prefix": 6,
+        "address": [
+          [
+            "BH05661",
+            1,
+            3,
+            3,
+            3
+          ],
+          [
+            "BH06806",
+            1,
+            3,
+            3,
+            3
+          ],
+          [
+            "BH08617",
+            1,
+            3,
+            3,
+            3
+          ],
+          [
+            "BH09126",
+            1,
+            3,
+            3,
+            3
+          ],
+          [
+            "BH11412",
+            1,
+            3,
+            3,
+            3
+          ],
+          [
+            "BH03958",
+            1,
+            3,
+            3,
+            3
+          ]
+        ],
+        "pattern": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "direction": 1,
+        "route": [
+          "BH00578",
+          "BH01814",
+          "BH01672",
+          "BH03133",
+          "BH05500",
+          "BH06309"
+        ],
+        "prefix": 6,
+        "address": [
+          [
+            "BH00578",
+            2,
+            4,
+            4,
+            4
+          ],
+          [
+            "BH01814",
+            1,
+            4,
+            4,
+            4
+          ],
+          [
+            "BH01672",
+            2,
+            50,
+            56,
+            57
+          ],
+          [
+            "BH03133",
+            1,
+            3,
+            3,
+            4
+          ],
+          [
+            "BH05500",
+            1,
+            3,
+            3,
+            3
+          ],
+          [
+            "BH06309",
+            1,
+            4,
+            4,
+            4
+          ]
+        ],
+        "pattern": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "direction": 1,
+        "route": [
+          "BH05004",
+          "BH09360",
+          "BH08505",
+          "BH04365",
+          "BH04819",
+          "BH06490"
+        ],
+        "prefix": 6,
+        "address": [
+          [
+            "BH05004",
+            1,
+            3,
+            3,
+            3
+          ],
+          [
+            "BH09360",
+            1,
+            3,
+            3,
+            3
+          ],
+          [
+            "BH08505",
+            1,
+            3,
+            3,
+            3
+          ],
+          [
+            "BH04365",
+            2,
+            7,
+            7,
+            7
+          ],
+          [
+            "BH04819",
+            1,
+            3,
+            3,
+            3
+          ],
+          [
+            "BH06490",
+            1,
+            3,
+            3,
+            3
+          ]
+        ],
+        "pattern": [
+          false,
+          false,
+          false
+        ]
+      },
+      {
+        "direction": 1,
+        "route": [
+          "BH01883",
+          "BH00189",
+          "BH00477",
+          "BH00283",
+          "BH00028",
+          "BH00098"
+        ],
+        "prefix": 6,
+        "address": [
+          [
+            "BH01883",
+            1,
+            2,
+            2,
+            2
+          ],
+          [
+            "BH00189",
+            1,
+            4,
+            4,
+            4
+          ],
+          [
+            "BH00477",
+            1,
+            3,
+            3,
+            3
+          ],
+          [
+            "BH00283",
+            1,
+            4,
+            4,
+            4
+          ],
+          [
+            "BH00028",
+            1,
+            4,
+            4,
+            4
+          ],
+          [
+            "BH00098",
+            1,
+            3,
+            3,
+            3
+          ]
+        ],
+        "pattern": [
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "cases": {
+      "-1": [
+        "15815d8796f5eba288e9fe6ef0024eaddc469771f29089ead607016bfffce8f2",
+        "6332b536c7d715d82b6ed3fa25c0d93d2ff9e21635ff21ca04d27dde3153eca6",
+        "b55f8c04a3c18909c86556816db57086b6d2dfc37946673c684a82694a876e4d"
+      ],
+      "1": [
+        "15815d8796f5eba288e9fe6ef0024eaddc469771f29089ead607016bfffce8f2",
+        "6332b536c7d715d82b6ed3fa25c0d93d2ff9e21635ff21ca04d27dde3153eca6",
+        "cf4c5cab5dd4c883a6382ca6eb9e5a742771097b9918dc256c2a905a08f3e186"
+      ]
+    },
+    "blind": {
+      "count": 24,
+      "sheets": {
+        "1": {
+          "sha": "73cd566d6094d4c2099cb7e02db2e7f897be3583b58a3b6b037f3714fcbceb15",
+          "order": [
+            "068794",
+            "CC78A6",
+            "B4AE74",
+            "986A01",
+            "1DF5C3",
+            "8AE91D",
+            "302705",
+            "4BC3D2",
+            "607741",
+            "C79B9E",
+            "8FD928",
+            "8392FD",
+            "5079E0",
+            "4E21F4",
+            "8FC9C7",
+            "26F12B",
+            "26C981",
+            "3EE737",
+            "A95AB3",
+            "25A90A",
+            "3A860D",
+            "1F3B00",
+            "2BD25F",
+            "A67608"
+          ]
+        },
+        "2": {
+          "sha": "3061be8330997db5adb12f9fe80c141d7f12e40aa8d6d0a7db60ee2f034f68d3",
+          "order": [
+            "1F3B00",
+            "8FC9C7",
+            "8AE91D",
+            "26C981",
+            "5079E0",
+            "4BC3D2",
+            "B4AE74",
+            "A95AB3",
+            "C79B9E",
+            "25A90A",
+            "1DF5C3",
+            "068794",
+            "3EE737",
+            "8FD928",
+            "A67608",
+            "8392FD",
+            "2BD25F",
+            "986A01",
+            "607741",
+            "4E21F4",
+            "3A860D",
+            "CC78A6",
+            "302705",
+            "26F12B"
+          ]
+        }
+      },
+      "commitment": "5a2056f6a2326811293e25defa18f057d20f4246a8558e5dea3055077f813b8e"
+    }
+  },
+  "neighbors": {
+    "counts": {
+      "INBA15": {
+        "literal": {
+          "works": 173,
+          "has_next": 131,
+          "unique": 139,
+          "ambiguous": 34,
+          "longest": 7,
+          "next": 0,
+          "either": 1
+        },
+        "number": {
+          "works": 173,
+          "has_next": 131,
+          "unique": 145,
+          "ambiguous": 28,
+          "longest": 5,
+          "next": 0,
+          "either": 0
+        }
+      },
+      "INBA18": {
+        "literal": {
+          "works": 203,
+          "has_next": 154,
+          "unique": 168,
+          "ambiguous": 35,
+          "longest": 6,
+          "next": 1,
+          "either": 2
+        },
+        "number": {
+          "works": 203,
+          "has_next": 154,
+          "unique": 169,
+          "ambiguous": 34,
+          "longest": 6,
+          "next": 1,
+          "either": 2
+        }
+      },
+      "INBA19": {
+        "literal": {
+          "works": 232,
+          "has_next": 180,
+          "unique": 193,
+          "ambiguous": 39,
+          "longest": 5,
+          "next": 1,
+          "either": 1
+        },
+        "number": {
+          "works": 232,
+          "has_next": 180,
+          "unique": 198,
+          "ambiguous": 34,
+          "longest": 6,
+          "next": 1,
+          "either": 1
+        }
+      },
+      "INBA23": {
+        "literal": {
+          "works": 206,
+          "has_next": 156,
+          "unique": 177,
+          "ambiguous": 29,
+          "longest": 5,
+          "next": 0,
+          "either": 4
+        },
+        "number": {
+          "works": 206,
+          "has_next": 156,
+          "unique": 181,
+          "ambiguous": 25,
+          "longest": 5,
+          "next": 0,
+          "either": 4
+        }
+      },
+      "INBA27": {
+        "literal": {
+          "works": 114,
+          "has_next": 76,
+          "unique": 98,
+          "ambiguous": 15,
+          "longest": 6,
+          "next": 1,
+          "either": 2
+        },
+        "number": {
+          "works": 114,
+          "has_next": 76,
+          "unique": 95,
+          "ambiguous": 18,
+          "longest": 5,
+          "next": 1,
+          "either": 2
+        }
+      },
+      "INBA28": {
+        "literal": {
+          "works": 80,
+          "has_next": 51,
+          "unique": 72,
+          "ambiguous": 8,
+          "longest": 5,
+          "next": 0,
+          "either": 0
+        },
+        "number": {
+          "works": 80,
+          "has_next": 51,
+          "unique": 74,
+          "ambiguous": 6,
+          "longest": 5,
+          "next": 0,
+          "either": 0
+        }
+      },
+      "INBA32": {
+        "literal": {
+          "works": 2,
+          "has_next": 1,
+          "unique": 2,
+          "ambiguous": 0,
+          "longest": 2,
+          "next": 1,
+          "either": 2
+        },
+        "number": {
+          "works": 2,
+          "has_next": 1,
+          "unique": 2,
+          "ambiguous": 0,
+          "longest": 2,
+          "next": 1,
+          "either": 2
+        }
+      },
+      "INBA35": {
+        "literal": {
+          "works": 70,
+          "has_next": 49,
+          "unique": 66,
+          "ambiguous": 4,
+          "longest": 5,
+          "next": 3,
+          "either": 5
+        },
+        "number": {
+          "works": 70,
+          "has_next": 49,
+          "unique": 65,
+          "ambiguous": 5,
+          "longest": 5,
+          "next": 2,
+          "either": 4
+        }
+      },
+      "INBA36": {
+        "literal": {
+          "works": 157,
+          "has_next": 121,
+          "unique": 92,
+          "ambiguous": 65,
+          "longest": 4,
+          "next": 0,
+          "either": 0
+        },
+        "number": {
+          "works": 157,
+          "has_next": 121,
+          "unique": 94,
+          "ambiguous": 63,
+          "longest": 5,
+          "next": 0,
+          "either": 0
+        }
+      },
+      "INBA38": {
+        "literal": {
+          "works": 46,
+          "has_next": 25,
+          "unique": 37,
+          "ambiguous": 7,
+          "longest": 4,
+          "next": 1,
+          "either": 2
+        },
+        "number": {
+          "works": 46,
+          "has_next": 25,
+          "unique": 40,
+          "ambiguous": 6,
+          "longest": 4,
+          "next": 1,
+          "either": 2
+        }
+      },
+      "INBA41": {
+        "literal": {
+          "works": 161,
+          "has_next": 115,
+          "unique": 145,
+          "ambiguous": 16,
+          "longest": 7,
+          "next": 1,
+          "either": 3
+        },
+        "number": {
+          "works": 161,
+          "has_next": 115,
+          "unique": 145,
+          "ambiguous": 16,
+          "longest": 5,
+          "next": 1,
+          "either": 3
+        }
+      },
+      "INBA44": {
+        "literal": {
+          "works": 88,
+          "has_next": 56,
+          "unique": 74,
+          "ambiguous": 14,
+          "longest": 5,
+          "next": 0,
+          "either": 1
+        },
+        "number": {
+          "works": 88,
+          "has_next": 56,
+          "unique": 74,
+          "ambiguous": 14,
+          "longest": 5,
+          "next": 0,
+          "either": 1
+        }
+      },
+      "INBA48": {
+        "literal": {
+          "works": 51,
+          "has_next": 19,
+          "unique": 40,
+          "ambiguous": 11,
+          "longest": 5,
+          "next": 0,
+          "either": 0
+        },
+        "number": {
+          "works": 51,
+          "has_next": 19,
+          "unique": 39,
+          "ambiguous": 12,
+          "longest": 5,
+          "next": 0,
+          "either": 0
+        }
+      },
+      "INBA49": {
+        "literal": {
+          "works": 38,
+          "has_next": 19,
+          "unique": 35,
+          "ambiguous": 3,
+          "longest": 4,
+          "next": 3,
+          "either": 4
+        },
+        "number": {
+          "works": 38,
+          "has_next": 19,
+          "unique": 33,
+          "ambiguous": 5,
+          "longest": 4,
+          "next": 3,
+          "either": 5
+        }
+      },
+      "INBA51": {
+        "literal": {
+          "works": 469,
+          "has_next": 358,
+          "unique": 379,
+          "ambiguous": 90,
+          "longest": 7,
+          "next": 1,
+          "either": 1
+        },
+        "number": {
+          "works": 469,
+          "has_next": 358,
+          "unique": 374,
+          "ambiguous": 95,
+          "longest": 6,
+          "next": 1,
+          "either": 1
+        }
+      },
+      "INBA71": {
+        "literal": {
+          "works": 110,
+          "has_next": 90,
+          "unique": 75,
+          "ambiguous": 34,
+          "longest": 5,
+          "next": 1,
+          "either": 2
+        },
+        "number": {
+          "works": 110,
+          "has_next": 90,
+          "unique": 75,
+          "ambiguous": 35,
+          "longest": 5,
+          "next": 1,
+          "either": 2
+        }
+      },
+      "INBA84": {
+        "literal": {
+          "works": 96,
+          "has_next": 77,
+          "unique": 81,
+          "ambiguous": 15,
+          "longest": 6,
+          "next": 0,
+          "either": 0
+        },
+        "number": {
+          "works": 96,
+          "has_next": 77,
+          "unique": 81,
+          "ambiguous": 15,
+          "longest": 6,
+          "next": 0,
+          "either": 0
+        }
+      },
+      "INBA92": {
+        "literal": {
+          "works": 80,
+          "has_next": 37,
+          "unique": 56,
+          "ambiguous": 24,
+          "longest": 4,
+          "next": 3,
+          "either": 3
+        },
+        "number": {
+          "works": 80,
+          "has_next": 37,
+          "unique": 56,
+          "ambiguous": 24,
+          "longest": 4,
+          "next": 2,
+          "either": 2
+        }
+      }
+    },
+    "extra": [
+      [
+        "INBA49",
+        "BH05847",
+        "BH04044",
+        -1,
+        5,
+        6,
+        [
+          [
+            "المهيمن",
+            "الاقدم",
+            176,
+            false
+          ]
+        ]
+      ]
+    ],
+    "walks": [
+      [
+        "BH05661",
+        "BH06806",
+        "BH08617",
+        "BH09126",
+        "BH11412",
+        "BH03958"
+      ],
+      [
+        "BH00578",
+        "BH01814",
+        "BH01672",
+        "BH03133",
+        "BH05500",
+        "BH06309"
+      ],
+      [
+        "BH02369",
+        "BH03280",
+        "BH08420",
+        "BH08011",
+        "BH07384",
+        "BH10370"
+      ],
+      [
+        "BH05004",
+        "BH09360",
+        "BH08505",
+        "BH04365",
+        "BH04819",
+        "BH06490"
+      ],
+      [
+        "BH01883",
+        "BH00189",
+        "BH00477",
+        "BH00283",
+        "BH00028",
+        "BH00098"
+      ],
+      [
+        "BH03608",
+        "BH01426",
+        "BH01672",
+        "BH03133",
+        "BH05500",
+        "BH06309"
+      ]
+    ]
+  },
+  "scores": {
+    "four": {
+      "eligible": 1694,
+      "n": 2376,
+      "movable": 2148,
+      "spelling": 366.15669153762013,
+      "expected_spelling": 335.6118395076003,
+      "extra": 9.285546960069222,
+      "expected_extra": 9.148420457506827,
+      "extra_pairs": 85,
+      "extra_names": 90,
+      "books": {
+        "INBA15": {
+          "n": 173,
+          "eligible": 130,
+          "language": {
+            "ar": 98,
+            "-": 57,
+            "fa": 18
+          },
+          "strata": {
+            "-": {
+              "n": 16,
+              "spell": 0.19244510163896966,
+              "extra": -0.00707245450704639
+            },
+            "ar": {
+              "n": 59,
+              "spell": 1.3619549099939965,
+              "extra": -0.3453153336180597
+            },
+            "fa": {
+              "n": 2,
+              "spell": -0.09506172839506172,
+              "extra": 0.0
+            }
+          },
+          "movable": 160,
+          "spelling": 28.791654727811917,
+          "expected_spelling": 27.36359223341137,
+          "extra": 0.4169926591326185,
+          "expected_extra": 1.002008247973457,
+          "extra_pairs": 5,
+          "extra_names": 6
+        },
+        "INBA18": {
+          "n": 203,
+          "eligible": 154,
+          "language": {
+            "ar": 106,
+            "-": 71,
+            "fa": 26
+          },
+          "strata": {
+            "-": {
+              "n": 18,
+              "spell": 0.04501794929440578,
+              "extra": -0.004447404447404447
+            },
+            "ar": {
+              "n": 46,
+              "spell": 2.162425638286973,
+              "extra": -0.12246193425671681
+            },
+            "fa": {
+              "n": 5,
+              "spell": 0.847392290249433,
+              "extra": 0.0
+            }
+          },
+          "movable": 185,
+          "spelling": 32.548161772399524,
+          "expected_spelling": 28.47791068952992,
+          "extra": 0.9670995670995671,
+          "expected_extra": 0.5103416044756555,
+          "extra_pairs": 7,
+          "extra_names": 7
+        },
+        "INBA19": {
+          "n": 232,
+          "eligible": 180,
+          "language": {
+            "ar": 132,
+            "-": 77,
+            "fa": 23
+          },
+          "strata": {
+            "-": {
+              "n": 23,
+              "spell": -0.2929794668838001,
+              "extra": 0.2761799823117439
+            },
+            "ar": {
+              "n": 69,
+              "spell": 1.0232740236768076,
+              "extra": 0.321955138776906
+            },
+            "fa": {
+              "n": 3,
+              "spell": -0.24534762622997916,
+              "extra": 0.0
+            }
+          },
+          "movable": 216,
+          "spelling": 37.492691413474596,
+          "expected_spelling": 35.48444477880103,
+          "extra": 1.6567256273138624,
+          "expected_extra": 1.20992475491706,
+          "extra_pairs": 18,
+          "extra_names": 18
+        },
+        "INBA23": {
+          "n": 206,
+          "eligible": 152,
+          "language": {
+            "-": 60,
+            "ar": 123,
+            "fa": 23
+          },
+          "strata": {
+            "-": {
+              "n": 16,
+              "spell": 0.3801650559417714,
+              "extra": 0.011110413088869231
+            },
+            "ar": {
+              "n": 58,
+              "spell": 1.1207658453934313,
+              "extra": 0.24335893157507363
+            },
+            "fa": {
+              "n": 5,
+              "spell": -0.44645743145743144,
+              "extra": 0.0
+            }
+          },
+          "movable": 185,
+          "spelling": 32.03468552483975,
+          "expected_spelling": 28.693875255328386,
+          "extra": 0.7460656844389514,
+          "expected_extra": 0.6574494840305047,
+          "extra_pairs": 7,
+          "extra_names": 7
+        },
+        "INBA27": {
+          "n": 114,
+          "eligible": 75,
+          "language": {
+            "-": 44,
+            "fa": 21,
+            "ar": 49
+          },
+          "strata": {
+            "-": {
+              "n": 8,
+              "spell": 0.02931652744780887,
+              "extra": 0.11307816360423278
+            },
+            "ar": {
+              "n": 22,
+              "spell": 0.2841104533717013,
+              "extra": 0.06576804534356748
+            },
+            "fa": {
+              "n": 1,
+              "spell": 0.0,
+              "extra": 0.0
+            }
+          },
+          "movable": 98,
+          "spelling": 12.912860091820633,
+          "expected_spelling": 13.334109104545952,
+          "extra": 0.5846677760021088,
+          "expected_extra": 0.41233099065445,
+          "extra_pairs": 6,
+          "extra_names": 7
+        },
+        "INBA28": {
+          "n": 80,
+          "eligible": 51,
+          "language": {
+            "-": 47,
+            "fa": 8,
+            "ar": 25
+          },
+          "strata": {
+            "-": {
+              "n": 17,
+              "spell": 0.12343669322633916,
+              "extra": 0.0872327808696361
+            },
+            "ar": {
+              "n": 12,
+              "spell": -0.35188916101796164,
+              "extra": -0.03113148355129827
+            },
+            "fa": {
+              "n": 2,
+              "spell": 0.11973684210526314,
+              "extra": 0.0
+            }
+          },
+          "movable": 69,
+          "spelling": 10.705096813571355,
+          "expected_spelling": 10.937081905393752,
+          "extra": 0.5334902718133998,
+          "expected_extra": 0.5486930363578164,
+          "extra_pairs": 7,
+          "extra_names": 7
+        },
+        "INBA32": {
+          "n": 2,
+          "eligible": 0,
+          "language": {
+            "-": 1,
+            "fa": 1
+          },
+          "strata": {
+            "-": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            },
+            "fa": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            }
+          },
+          "movable": 0,
+          "spelling": 0.0,
+          "expected_spelling": 0.0,
+          "extra": 0.0,
+          "expected_extra": 0.0,
+          "extra_pairs": 0,
+          "extra_names": 0
+        },
+        "INBA35": {
+          "n": 70,
+          "eligible": 46,
+          "language": {
+            "ar": 24,
+            "-": 23,
+            "fa": 23
+          },
+          "strata": {
+            "-": {
+              "n": 10,
+              "spell": -0.015124050175101766,
+              "extra": 0.0
+            },
+            "ar": {
+              "n": 10,
+              "spell": -0.18082113471472994,
+              "extra": 0.006661807431161657
+            },
+            "fa": {
+              "n": 9,
+              "spell": 0.4315151515151515,
+              "extra": -0.05333333333333334
+            }
+          },
+          "movable": 57,
+          "spelling": 10.132994124874156,
+          "expected_spelling": 9.15464672108312,
+          "extra": 0.14829931972789115,
+          "expected_extra": 0.22502912068833789,
+          "extra_pairs": 2,
+          "extra_names": 3
+        },
+        "INBA36": {
+          "n": 157,
+          "eligible": 118,
+          "language": {
+            "ar": 113,
+            "-": 21,
+            "fa": 23
+          },
+          "strata": {
+            "-": {
+              "n": 3,
+              "spell": 0.04502801120448183,
+              "extra": 0.35882352941176476
+            },
+            "ar": {
+              "n": 82,
+              "spell": -0.22806168532272275,
+              "extra": -0.02416587215843656
+            },
+            "fa": {
+              "n": 6,
+              "spell": 0.9333333333333335,
+              "extra": 0.0
+            }
+          },
+          "movable": 131,
+          "spelling": 32.78368091264824,
+          "expected_spelling": 30.26611972029493,
+          "extra": 1.7185107230604606,
+          "expected_extra": 1.1561706058945607,
+          "extra_pairs": 9,
+          "extra_names": 10
+        },
+        "INBA38": {
+          "n": 46,
+          "eligible": 24,
+          "language": {
+            "fa": 21,
+            "ar": 8,
+            "-": 17
+          },
+          "strata": {
+            "-": {
+              "n": 5,
+              "spell": 0.6444444444444445,
+              "extra": 0.0
+            },
+            "ar": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            },
+            "fa": {
+              "n": 6,
+              "spell": -0.35978835978835977,
+              "extra": 0.0
+            }
+          },
+          "movable": 31,
+          "spelling": 3.1132112332112327,
+          "expected_spelling": 2.7946497018197447,
+          "extra": 0.07407407407407407,
+          "expected_extra": 0.11836932840769157,
+          "extra_pairs": 1,
+          "extra_names": 1
+        },
+        "INBA41": {
+          "n": 161,
+          "eligible": 115,
+          "language": {
+            "ar": 93,
+            "-": 53,
+            "fa": 15
+          },
+          "strata": {
+            "-": {
+              "n": 15,
+              "spell": -0.11803153533717572,
+              "extra": -0.05720144436559836
+            },
+            "ar": {
+              "n": 50,
+              "spell": 2.6128079872106786,
+              "extra": -0.12237266508898001
+            },
+            "fa": {
+              "n": 1,
+              "spell": 0.169047619047619,
+              "extra": 0.0
+            }
+          },
+          "movable": 155,
+          "spelling": 26.382348340695184,
+          "expected_spelling": 23.040564458883697,
+          "extra": 0.3072552447552448,
+          "expected_extra": 0.40876427648132263,
+          "extra_pairs": 3,
+          "extra_names": 3
+        },
+        "INBA44": {
+          "n": 88,
+          "eligible": 55,
+          "language": {
+            "ar": 66,
+            "-": 17,
+            "fa": 5
+          },
+          "strata": {
+            "-": {
+              "n": 3,
+              "spell": -0.014073236681861057,
+              "extra": -0.005128205128205128
+            },
+            "ar": {
+              "n": 40,
+              "spell": 0.13796487614357988,
+              "extra": -0.030253404238356506
+            },
+            "fa": {
+              "n": 1,
+              "spell": 0.0,
+              "extra": 0.0
+            }
+          },
+          "movable": 78,
+          "spelling": 11.069128165276759,
+          "expected_spelling": 10.542702662701231,
+          "extra": 0.09523809523809523,
+          "expected_extra": 0.1489869218195367,
+          "extra_pairs": 1,
+          "extra_names": 1
+        },
+        "INBA48": {
+          "n": 51,
+          "eligible": 18,
+          "language": {
+            "ar": 48,
+            "-": 3
+          },
+          "strata": {
+            "-": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            },
+            "ar": {
+              "n": 16,
+              "spell": 1.0881731711155231,
+              "extra": 0.006235241816842867
+            }
+          },
+          "movable": 42,
+          "spelling": 5.937092147618463,
+          "expected_spelling": 4.774702452286416,
+          "extra": 0.09523809523809523,
+          "expected_extra": 0.08900285342125236,
+          "extra_pairs": 1,
+          "extra_names": 1
+        },
+        "INBA49": {
+          "n": 38,
+          "eligible": 19,
+          "language": {
+            "ar": 37,
+            "-": 1
+          },
+          "strata": {
+            "-": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            },
+            "ar": {
+              "n": 19,
+              "spell": 0.42627042792508907,
+              "extra": -0.010784084858836975
+            }
+          },
+          "movable": 31,
+          "spelling": 4.89305288744648,
+          "expected_spelling": 4.466782459521391,
+          "extra": 0.07407407407407407,
+          "expected_extra": 0.08485815893291104,
+          "extra_pairs": 1,
+          "extra_names": 1
+        },
+        "INBA51": {
+          "n": 469,
+          "eligible": 357,
+          "language": {
+            "ar": 271,
+            "fa": 48,
+            "-": 150
+          },
+          "strata": {
+            "-": {
+              "n": 36,
+              "spell": -0.0012611571096731167,
+              "extra": 0.05835979401037749
+            },
+            "ar": {
+              "n": 114,
+              "spell": 2.9774205087651517,
+              "extra": -0.17585114632852977
+            },
+            "fa": {
+              "n": 4,
+              "spell": -0.22460317460317464,
+              "extra": 0.0
+            }
+          },
+          "movable": 457,
+          "spelling": 67.52624203020068,
+          "expected_spelling": 61.88060474410287,
+          "extra": 1.2918825026023169,
+          "expected_extra": 1.5000298142975854,
+          "extra_pairs": 13,
+          "extra_names": 13
+        },
+        "INBA71": {
+          "n": 110,
+          "eligible": 89,
+          "language": {
+            "ar": 97,
+            "-": 9,
+            "fa": 4
+          },
+          "strata": {
+            "-": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            },
+            "ar": {
+              "n": 72,
+              "spell": 2.168303312890003,
+              "extra": -0.055053078707850464
+            },
+            "fa": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            }
+          },
+          "movable": 98,
+          "spelling": 24.97980454358163,
+          "expected_spelling": 23.182519326320566,
+          "extra": 0.40202020202020206,
+          "expected_extra": 0.5292512906880174,
+          "extra_pairs": 3,
+          "extra_names": 3
+        },
+        "INBA84": {
+          "n": 96,
+          "eligible": 74,
+          "language": {
+            "ar": 55,
+            "-": 34,
+            "fa": 7
+          },
+          "strata": {
+            "-": {
+              "n": 9,
+              "spell": -0.5607888421406872,
+              "extra": -0.015873015873015872
+            },
+            "ar": {
+              "n": 24,
+              "spell": 0.3296195938302021,
+              "extra": 0.0510239519903644
+            },
+            "fa": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            }
+          },
+          "movable": 79,
+          "spelling": 12.481825635988377,
+          "expected_spelling": 12.17966123558002,
+          "extra": 0.17391304347826086,
+          "expected_extra": 0.20059307260187315,
+          "extra_pairs": 1,
+          "extra_names": 2
+        },
+        "INBA92": {
+          "n": 80,
+          "eligible": 37,
+          "language": {
+            "ar": 79,
+            "-": 1
+          },
+          "strata": {
+            "-": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            },
+            "ar": {
+              "n": 35,
+              "spell": 3.5628605427367033,
+              "extra": -0.2513788006266998
+            }
+          },
+          "movable": 76,
+          "spelling": 12.372161172161173,
+          "expected_spelling": 9.037872057995898,
+          "extra": 0.0,
+          "expected_extra": 0.34661689586479505,
+          "extra_pairs": 0,
+          "extra_names": 0
+        }
+      },
+      "tests": {
+        "spelling": {
+          "observed": 366.1566915376201,
+          "null": 335.58253973095503,
+          "sd": 5.053369020816111,
+          "p": 0.0001,
+          "ties": 0
+        },
+        "numeric": {
+          "observed": 0.1371265025623954,
+          "null": -0.07687216410625818,
+          "sd": 0.8936744065295998,
+          "p": 0.4407,
+          "ties": 0
+        }
+      }
+    },
+    "one": {
+      "eligible": 1425,
+      "n": 2376,
+      "movable": 2148,
+      "spelling": 298.35934017478104,
+      "expected_spelling": 270.9486982723646,
+      "extra": 7.048626674836345,
+      "expected_extra": 7.642364851964621,
+      "extra_pairs": 58,
+      "extra_names": 60,
+      "books": {
+        "INBA15": {
+          "n": 173,
+          "eligible": 107,
+          "language": {
+            "ar": 98,
+            "-": 57,
+            "fa": 18
+          },
+          "strata": {
+            "-": {
+              "n": 10,
+              "spell": 0.3249469146266306,
+              "extra": -0.0413491804163259
+            },
+            "ar": {
+              "n": 55,
+              "spell": 1.1940338228750802,
+              "extra": -0.3256918088757385
+            },
+            "fa": {
+              "n": 2,
+              "spell": -0.09506172839506172,
+              "extra": 0.0
+            }
+          },
+          "movable": 160,
+          "spelling": 23.134612815149573,
+          "expected_spelling": 21.801016124529767,
+          "extra": 0.252789046653144,
+          "expected_extra": 0.7988003923418353,
+          "extra_pairs": 3,
+          "extra_names": 3
+        },
+        "INBA18": {
+          "n": 203,
+          "eligible": 122,
+          "language": {
+            "ar": 106,
+            "-": 71,
+            "fa": 26
+          },
+          "strata": {
+            "-": {
+              "n": 7,
+              "spell": -0.22384133666505673,
+              "extra": 0.0
+            },
+            "ar": {
+              "n": 35,
+              "spell": 1.5325191868316543,
+              "extra": -0.14662851651222045
+            },
+            "fa": {
+              "n": 5,
+              "spell": 0.847392290249433,
+              "extra": 0.0
+            }
+          },
+          "movable": 185,
+          "spelling": 23.143295994595725,
+          "expected_spelling": 20.04763232927103,
+          "extra": 0.8956709956709957,
+          "expected_extra": 0.4338222460550596,
+          "extra_pairs": 6,
+          "extra_names": 6
+        },
+        "INBA19": {
+          "n": 232,
+          "eligible": 159,
+          "language": {
+            "ar": 132,
+            "-": 77,
+            "fa": 23
+          },
+          "strata": {
+            "-": {
+              "n": 16,
+              "spell": -0.4898317696649855,
+              "extra": 0.10826901249002441
+            },
+            "ar": {
+              "n": 66,
+              "spell": 0.6082505486172107,
+              "extra": 0.3595557364522998
+            },
+            "fa": {
+              "n": 3,
+              "spell": -0.24534762622997916,
+              "extra": 0.0
+            }
+          },
+          "movable": 216,
+          "spelling": 30.897260373394918,
+          "expected_spelling": 29.966677537569716,
+          "extra": 1.2196969696969697,
+          "expected_extra": 0.9649962496742592,
+          "extra_pairs": 12,
+          "extra_names": 12
+        },
+        "INBA23": {
+          "n": 206,
+          "eligible": 143,
+          "language": {
+            "-": 60,
+            "ar": 123,
+            "fa": 23
+          },
+          "strata": {
+            "-": {
+              "n": 16,
+              "spell": 0.3801650559417714,
+              "extra": 0.011110413088869231
+            },
+            "ar": {
+              "n": 54,
+              "spell": 0.9225084972112025,
+              "extra": 0.1355164145559657
+            },
+            "fa": {
+              "n": 5,
+              "spell": -0.44645743145743144,
+              "extra": 0.0
+            }
+          },
+          "movable": 185,
+          "spelling": 29.941587248846737,
+          "expected_spelling": 26.86006008020398,
+          "extra": 0.6210656844389513,
+          "expected_extra": 0.6250041203114065,
+          "extra_pairs": 6,
+          "extra_names": 6
+        },
+        "INBA27": {
+          "n": 114,
+          "eligible": 60,
+          "language": {
+            "-": 44,
+            "fa": 21,
+            "ar": 49
+          },
+          "strata": {
+            "-": {
+              "n": 4,
+              "spell": -0.15207166297039448,
+              "extra": 0.0
+            },
+            "ar": {
+              "n": 20,
+              "spell": 0.4217369619494008,
+              "extra": 0.07713168170720383
+            },
+            "fa": {
+              "n": 1,
+              "spell": 0.0,
+              "extra": 0.0
+            }
+          },
+          "movable": 98,
+          "spelling": 9.14227876571336,
+          "expected_spelling": 9.285947429653204,
+          "extra": 0.4446677760021088,
+          "expected_extra": 0.3446458228504238,
+          "extra_pairs": 4,
+          "extra_names": 5
+        },
+        "INBA28": {
+          "n": 80,
+          "eligible": 30,
+          "language": {
+            "-": 47,
+            "fa": 8,
+            "ar": 25
+          },
+          "strata": {
+            "-": {
+              "n": 5,
+              "spell": 0.4491602239830905,
+              "extra": -0.04113019621876304
+            },
+            "ar": {
+              "n": 11,
+              "spell": -0.29051096851255026,
+              "extra": -0.0724604156376116
+            },
+            "fa": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            }
+          },
+          "movable": 69,
+          "spelling": 5.478497223450784,
+          "expected_spelling": 5.354820766408317,
+          "extra": 0.1111111111111111,
+          "expected_extra": 0.39537052284013957,
+          "extra_pairs": 1,
+          "extra_names": 1
+        },
+        "INBA32": {
+          "n": 2,
+          "eligible": 0,
+          "language": {
+            "-": 1,
+            "fa": 1
+          },
+          "strata": {
+            "-": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            },
+            "fa": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            }
+          },
+          "movable": 0,
+          "spelling": 0.0,
+          "expected_spelling": 0.0,
+          "extra": 0.0,
+          "expected_extra": 0.0,
+          "extra_pairs": 0,
+          "extra_names": 0
+        },
+        "INBA35": {
+          "n": 70,
+          "eligible": 39,
+          "language": {
+            "ar": 24,
+            "-": 23,
+            "fa": 23
+          },
+          "strata": {
+            "-": {
+              "n": 7,
+              "spell": -0.12475168394441977,
+              "extra": 0.0
+            },
+            "ar": {
+              "n": 7,
+              "spell": -0.00574099810090456,
+              "extra": -0.03363527194947567
+            },
+            "fa": {
+              "n": 8,
+              "spell": 0.6133333333333333,
+              "extra": -0.05333333333333334
+            }
+          },
+          "movable": 57,
+          "spelling": 8.289300175867112,
+          "expected_spelling": 7.0636820874133885,
+          "extra": 0.06666666666666667,
+          "expected_extra": 0.18369354700775073,
+          "extra_pairs": 1,
+          "extra_names": 1
+        },
+        "INBA36": {
+          "n": 157,
+          "eligible": 94,
+          "language": {
+            "ar": 113,
+            "-": 21,
+            "fa": 23
+          },
+          "strata": {
+            "-": {
+              "n": 3,
+              "spell": 0.04502801120448183,
+              "extra": 0.35882352941176476
+            },
+            "ar": {
+              "n": 62,
+              "spell": 0.14584871320305137,
+              "extra": -0.017556189612602385
+            },
+            "fa": {
+              "n": 5,
+              "spell": 0.9333333333333335,
+              "extra": 0.0
+            }
+          },
+          "movable": 131,
+          "spelling": 26.401382334630416,
+          "expected_spelling": 23.458244280844163,
+          "extra": 1.3837789661319073,
+          "expected_extra": 0.9398301279031647,
+          "extra_pairs": 6,
+          "extra_names": 6
+        },
+        "INBA38": {
+          "n": 46,
+          "eligible": 13,
+          "language": {
+            "fa": 21,
+            "ar": 8,
+            "-": 17
+          },
+          "strata": {
+            "-": {
+              "n": 4,
+              "spell": 0.3111111111111111,
+              "extra": 0.0
+            },
+            "ar": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            },
+            "fa": {
+              "n": 3,
+              "spell": -0.1111111111111111,
+              "extra": 0.0
+            }
+          },
+          "movable": 31,
+          "spelling": 1.5222222222222221,
+          "expected_spelling": 1.2416056166056166,
+          "extra": 0.07407407407407407,
+          "expected_extra": 0.018518518518518517,
+          "extra_pairs": 1,
+          "extra_names": 1
+        },
+        "INBA41": {
+          "n": 161,
+          "eligible": 77,
+          "language": {
+            "ar": 93,
+            "-": 53,
+            "fa": 15
+          },
+          "strata": {
+            "-": {
+              "n": 7,
+              "spell": -0.35311300772794724,
+              "extra": -0.03538461538461539
+            },
+            "ar": {
+              "n": 39,
+              "spell": 1.9149420261241366,
+              "extra": -0.14593992465744784
+            },
+            "fa": {
+              "n": 1,
+              "spell": 0.169047619047619,
+              "extra": 0.0
+            }
+          },
+          "movable": 155,
+          "spelling": 16.679428279579597,
+          "expected_spelling": 13.898735940286336,
+          "extra": 0.24475524475524477,
+          "expected_extra": 0.3288550554655611,
+          "extra_pairs": 2,
+          "extra_names": 2
+        },
+        "INBA44": {
+          "n": 88,
+          "eligible": 52,
+          "language": {
+            "ar": 66,
+            "-": 17,
+            "fa": 5
+          },
+          "strata": {
+            "-": {
+              "n": 2,
+              "spell": -0.02262024522886963,
+              "extra": -0.005128205128205128
+            },
+            "ar": {
+              "n": 39,
+              "spell": 0.3655642490593889,
+              "extra": -0.022006617381321196
+            },
+            "fa": {
+              "n": 1,
+              "spell": 0.0,
+              "extra": 0.0
+            }
+          },
+          "movable": 78,
+          "spelling": 10.32181633731977,
+          "expected_spelling": 9.830347176894342,
+          "extra": 0.09523809523809523,
+          "expected_extra": 0.14074013496250143,
+          "extra_pairs": 1,
+          "extra_names": 1
+        },
+        "INBA48": {
+          "n": 51,
+          "eligible": 16,
+          "language": {
+            "ar": 48,
+            "-": 3
+          },
+          "strata": {
+            "-": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            },
+            "ar": {
+              "n": 14,
+              "spell": 1.166811269408155,
+              "extra": -0.07163530033941357
+            }
+          },
+          "movable": 42,
+          "spelling": 5.497531708058024,
+          "expected_spelling": 4.2565039144333445,
+          "extra": 0.0,
+          "expected_extra": 0.07163530033941357,
+          "extra_pairs": 0,
+          "extra_names": 0
+        },
+        "INBA49": {
+          "n": 38,
+          "eligible": 13,
+          "language": {
+            "ar": 37,
+            "-": 1
+          },
+          "strata": {
+            "-": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            },
+            "ar": {
+              "n": 13,
+              "spell": 0.16932534599099025,
+              "extra": -0.004611245352664136
+            }
+          },
+          "movable": 31,
+          "spelling": 3.1821138265074187,
+          "expected_spelling": 3.012788480516429,
+          "extra": 0.07407407407407407,
+          "expected_extra": 0.0786853194267382,
+          "extra_pairs": 1,
+          "extra_names": 1
+        },
+        "INBA51": {
+          "n": 469,
+          "eligible": 321,
+          "language": {
+            "ar": 271,
+            "fa": 48,
+            "-": 150
+          },
+          "strata": {
+            "-": {
+              "n": 31,
+              "spell": 0.19476480354851117,
+              "extra": -0.05305414162375497
+            },
+            "ar": {
+              "n": 103,
+              "spell": 2.3912532530063286,
+              "extra": -0.10506675513997721
+            },
+            "fa": {
+              "n": 4,
+              "spell": -0.22460317460317464,
+              "extra": 0.0
+            }
+          },
+          "movable": 457,
+          "spelling": 60.04788729638,
+          "expected_spelling": 54.5708931936213,
+          "extra": 1.1002158359356502,
+          "expected_extra": 1.3182656005936717,
+          "extra_pairs": 11,
+          "extra_names": 11
+        },
+        "INBA71": {
+          "n": 110,
+          "eligible": 75,
+          "language": {
+            "ar": 97,
+            "-": 9,
+            "fa": 4
+          },
+          "strata": {
+            "-": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            },
+            "ar": {
+              "n": 62,
+              "spell": 2.21507805501283,
+              "extra": -0.10506822020184962
+            },
+            "fa": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            }
+          },
+          "movable": 98,
+          "spelling": 22.27137686015395,
+          "expected_spelling": 20.43155016750332,
+          "extra": 0.2909090909090909,
+          "expected_extra": 0.46815532107090535,
+          "extra_pairs": 2,
+          "extra_names": 2
+        },
+        "INBA84": {
+          "n": 96,
+          "eligible": 72,
+          "language": {
+            "ar": 55,
+            "-": 34,
+            "fa": 7
+          },
+          "strata": {
+            "-": {
+              "n": 9,
+              "spell": -0.5607888421406872,
+              "extra": -0.015873015873015872
+            },
+            "ar": {
+              "n": 24,
+              "spell": 0.3296195938302021,
+              "extra": 0.0510239519903644
+            },
+            "fa": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            }
+          },
+          "movable": 79,
+          "spelling": 11.969920874083616,
+          "expected_spelling": 11.863999789825407,
+          "extra": 0.17391304347826086,
+          "expected_extra": 0.20059307260187315,
+          "extra_pairs": 1,
+          "extra_names": 2
+        },
+        "INBA92": {
+          "n": 80,
+          "eligible": 32,
+          "language": {
+            "ar": 79,
+            "-": 1
+          },
+          "strata": {
+            "-": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            },
+            "ar": {
+              "n": 30,
+              "spell": 2.6632059106143577,
+              "extra": -0.23551540476330393
+            }
+          },
+          "movable": 76,
+          "spelling": 10.43882783882784,
+          "expected_spelling": 8.00419335678491,
+          "extra": 0.0,
+          "expected_extra": 0.3307535000013992,
+          "extra_pairs": 0,
+          "extra_names": 0
+        }
+      },
+      "tests": {
+        "spelling": {
+          "observed": 298.3593401747809,
+          "null": 270.916908375356,
+          "sd": 4.781443670584678,
+          "p": 0.0001,
+          "ties": 0
+        },
+        "numeric": {
+          "observed": -0.5937381771282764,
+          "null": -0.24642830516023176,
+          "sd": 0.8013138578391564,
+          "p": 0.7102,
+          "ties": 0
+        }
+      }
+    },
+    "exact": {
+      "eligible": 1532,
+      "n": 2376,
+      "movable": 1617,
+      "spelling": 326.9339737935291,
+      "expected_spelling": 301.02354335535586,
+      "extra": 7.598751243698631,
+      "expected_extra": 7.899471792375137,
+      "extra_pairs": 68,
+      "extra_names": 71,
+      "books": {
+        "INBA15": {
+          "n": 173,
+          "eligible": 116,
+          "language": {
+            "ar": 98,
+            "-": 57,
+            "fa": 18
+          },
+          "strata": {
+            "-": {
+              "n": 13,
+              "spell": -0.4179364323327171,
+              "extra": 0.019078144078144073
+            },
+            "ar": {
+              "n": 54,
+              "spell": 1.2108210188036077,
+              "extra": -0.30647603525618605
+            },
+            "fa": {
+              "n": 2,
+              "spell": 0.07407407407407407,
+              "extra": 0.0
+            }
+          },
+          "movable": 115,
+          "spelling": 24.202693274195287,
+          "expected_spelling": 23.457716333684672,
+          "extra": 0.34802714189123923,
+          "expected_extra": 0.8287067791010274,
+          "extra_pairs": 4,
+          "extra_names": 4
+        },
+        "INBA18": {
+          "n": 203,
+          "eligible": 140,
+          "language": {
+            "ar": 106,
+            "-": 71,
+            "fa": 26
+          },
+          "strata": {
+            "-": {
+              "n": 16,
+              "spell": 0.3619183285849954,
+              "extra": 0.0
+            },
+            "ar": {
+              "n": 40,
+              "spell": 1.5436489544210252,
+              "extra": -0.13891436106606386
+            },
+            "fa": {
+              "n": 5,
+              "spell": 0.725,
+              "extra": 0.0
+            }
+          },
+          "movable": 131,
+          "spelling": 28.795412983787017,
+          "expected_spelling": 24.90258893968788,
+          "extra": 0.8956709956709957,
+          "expected_extra": 0.4691233225825314,
+          "extra_pairs": 6,
+          "extra_names": 6
+        },
+        "INBA19": {
+          "n": 232,
+          "eligible": 166,
+          "language": {
+            "ar": 132,
+            "-": 77,
+            "fa": 23
+          },
+          "strata": {
+            "-": {
+              "n": 19,
+              "spell": -0.415339018201337,
+              "extra": 0.22285963499731615
+            },
+            "ar": {
+              "n": 68,
+              "spell": 0.6560401434952243,
+              "extra": 0.2331121678147396
+            },
+            "fa": {
+              "n": 2,
+              "spell": -0.26666666666666666,
+              "extra": 0.0
+            }
+          },
+          "movable": 154,
+          "spelling": 33.452247778765525,
+          "expected_spelling": 32.507602585772624,
+          "extra": 1.5049533799533799,
+          "expected_extra": 1.0961880326320934,
+          "extra_pairs": 15,
+          "extra_names": 15
+        },
+        "INBA23": {
+          "n": 206,
+          "eligible": 141,
+          "language": {
+            "-": 60,
+            "ar": 123,
+            "fa": 23
+          },
+          "strata": {
+            "-": {
+              "n": 13,
+              "spell": 0.4541231979235075,
+              "extra": -0.07361111111111111
+            },
+            "ar": {
+              "n": 56,
+              "spell": 1.167969392110541,
+              "extra": 0.22340230360092694
+            },
+            "fa": {
+              "n": 5,
+              "spell": -0.3055555555555555,
+              "extra": 0.0
+            }
+          },
+          "movable": 148,
+          "spelling": 29.80595105869294,
+          "expected_spelling": 27.081264365294306,
+          "extra": 0.6591091626998209,
+          "expected_extra": 0.7496826251995374,
+          "extra_pairs": 6,
+          "extra_names": 6
+        },
+        "INBA27": {
+          "n": 114,
+          "eligible": 58,
+          "language": {
+            "-": 44,
+            "fa": 21,
+            "ar": 49
+          },
+          "strata": {
+            "-": {
+              "n": 4,
+              "spell": -0.09059829059829058,
+              "extra": 0.02
+            },
+            "ar": {
+              "n": 19,
+              "spell": 0.2640939693261676,
+              "extra": 0.07658730158730159
+            },
+            "fa": {
+              "n": 1,
+              "spell": 0.0,
+              "extra": 0.0
+            }
+          },
+          "movable": 56,
+          "spelling": 9.160256396133738,
+          "expected_spelling": 9.440246814641958,
+          "extra": 0.3207881773399015,
+          "expected_extra": 0.23605999747379056,
+          "extra_pairs": 3,
+          "extra_names": 4
+        },
+        "INBA28": {
+          "n": 80,
+          "eligible": 36,
+          "language": {
+            "-": 47,
+            "fa": 8,
+            "ar": 25
+          },
+          "strata": {
+            "-": {
+              "n": 15,
+              "spell": 0.17539207697988618,
+              "extra": 0.05797101449275363
+            },
+            "ar": {
+              "n": 6,
+              "spell": 0.015277777777777835,
+              "extra": 0.05555555555555555
+            },
+            "fa": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            }
+          },
+          "movable": 35,
+          "spelling": 7.564575880383157,
+          "expected_spelling": 7.059672370286525,
+          "extra": 0.2889767237593325,
+          "expected_extra": 0.26059189369147295,
+          "extra_pairs": 3,
+          "extra_names": 3
+        },
+        "INBA32": {
+          "n": 2,
+          "eligible": 0,
+          "language": {
+            "-": 1,
+            "fa": 1
+          },
+          "strata": {
+            "-": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            },
+            "fa": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            }
+          },
+          "movable": 0,
+          "spelling": 0.0,
+          "expected_spelling": 0.0,
+          "extra": 0.0,
+          "expected_extra": 0.0,
+          "extra_pairs": 0,
+          "extra_names": 0
+        },
+        "INBA35": {
+          "n": 70,
+          "eligible": 30,
+          "language": {
+            "ar": 24,
+            "-": 23,
+            "fa": 23
+          },
+          "strata": {
+            "-": {
+              "n": 6,
+              "spell": 0.32215821812596007,
+              "extra": 0.0
+            },
+            "ar": {
+              "n": 4,
+              "spell": 0.15401069518716579,
+              "extra": 0.03333333333333333
+            },
+            "fa": {
+              "n": 7,
+              "spell": 0.35151515151515156,
+              "extra": -0.2
+            }
+          },
+          "movable": 30,
+          "spelling": 6.879313602273754,
+          "expected_spelling": 5.62554516430228,
+          "extra": 0.06666666666666667,
+          "expected_extra": 0.23333333333333334,
+          "extra_pairs": 1,
+          "extra_names": 1
+        },
+        "INBA36": {
+          "n": 157,
+          "eligible": 108,
+          "language": {
+            "ar": 113,
+            "-": 21,
+            "fa": 23
+          },
+          "strata": {
+            "-": {
+              "n": 2,
+              "spell": 0.06666666666666665,
+              "extra": 0.1333333333333334
+            },
+            "ar": {
+              "n": 79,
+              "spell": -1.4012794573036282,
+              "extra": -0.02797365808878656
+            },
+            "fa": {
+              "n": 4,
+              "spell": 0.6333333333333332,
+              "extra": 0.0
+            }
+          },
+          "movable": 104,
+          "spelling": 29.87736115397554,
+          "expected_spelling": 29.30492823935251,
+          "extra": 1.2008636642369312,
+          "expected_extra": 0.8992401079458946,
+          "extra_pairs": 7,
+          "extra_names": 8
+        },
+        "INBA38": {
+          "n": 46,
+          "eligible": 20,
+          "language": {
+            "fa": 21,
+            "ar": 8,
+            "-": 17
+          },
+          "strata": {
+            "-": {
+              "n": 5,
+              "spell": 0.6444444444444445,
+              "extra": 0.0
+            },
+            "ar": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            },
+            "fa": {
+              "n": 6,
+              "spell": 0.0,
+              "extra": 0.0
+            }
+          },
+          "movable": 21,
+          "spelling": 2.5555555555555554,
+          "expected_spelling": 1.723611111111111,
+          "extra": 0.07407407407407407,
+          "expected_extra": 0.09953703703703703,
+          "extra_pairs": 1,
+          "extra_names": 1
+        },
+        "INBA41": {
+          "n": 161,
+          "eligible": 99,
+          "language": {
+            "ar": 93,
+            "-": 53,
+            "fa": 15
+          },
+          "strata": {
+            "-": {
+              "n": 11,
+              "spell": 0.15215247209570176,
+              "extra": 0.0
+            },
+            "ar": {
+              "n": 50,
+              "spell": 2.0721451041160805,
+              "extra": -0.07889608332269091
+            },
+            "fa": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            }
+          },
+          "movable": 99,
+          "spelling": 21.842277767011165,
+          "expected_spelling": 19.604603189049328,
+          "extra": 0.3072552447552448,
+          "expected_extra": 0.3051506960568955,
+          "extra_pairs": 3,
+          "extra_names": 3
+        },
+        "INBA44": {
+          "n": 88,
+          "eligible": 52,
+          "language": {
+            "ar": 66,
+            "-": 17,
+            "fa": 5
+          },
+          "strata": {
+            "-": {
+              "n": 2,
+              "spell": 0.08333333333333333,
+              "extra": 0.0
+            },
+            "ar": {
+              "n": 40,
+              "spell": 0.08346731133474572,
+              "extra": -0.06958803553176954
+            },
+            "fa": {
+              "n": 1,
+              "spell": 0.0,
+              "extra": 0.0
+            }
+          },
+          "movable": 59,
+          "spelling": 10.221816337319769,
+          "expected_spelling": 9.846208503109208,
+          "extra": 0.09523809523809523,
+          "expected_extra": 0.187048352992087,
+          "extra_pairs": 1,
+          "extra_names": 1
+        },
+        "INBA48": {
+          "n": 51,
+          "eligible": 15,
+          "language": {
+            "ar": 48,
+            "-": 3
+          },
+          "strata": {
+            "-": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            },
+            "ar": {
+              "n": 14,
+              "spell": 0.7956118832434622,
+              "extra": -0.06926406926406926
+            }
+          },
+          "movable": 28,
+          "spelling": 5.3070555175818335,
+          "expected_spelling": 4.511443634338372,
+          "extra": 0.09523809523809523,
+          "expected_extra": 0.16450216450216448,
+          "extra_pairs": 1,
+          "extra_names": 1
+        },
+        "INBA49": {
+          "n": 38,
+          "eligible": 17,
+          "language": {
+            "ar": 37,
+            "-": 1
+          },
+          "strata": {
+            "-": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            },
+            "ar": {
+              "n": 17,
+              "spell": 0.507007807007807,
+              "extra": 0.037037037037037035
+            }
+          },
+          "movable": 20,
+          "spelling": 4.282526571657006,
+          "expected_spelling": 3.775518764649199,
+          "extra": 0.07407407407407407,
+          "expected_extra": 0.037037037037037035,
+          "extra_pairs": 1,
+          "extra_names": 1
+        },
+        "INBA51": {
+          "n": 469,
+          "eligible": 349,
+          "language": {
+            "ar": 271,
+            "fa": 48,
+            "-": 150
+          },
+          "strata": {
+            "-": {
+              "n": 34,
+              "spell": -0.17559336696141323,
+              "extra": 0.07051612515322192
+            },
+            "ar": {
+              "n": 114,
+              "spell": 3.0175432114145,
+              "extra": -0.10011207887750327
+            },
+            "fa": {
+              "n": 3,
+              "spell": -0.10714285714285714,
+              "extra": 0.0
+            }
+          },
+          "movable": 410,
+          "spelling": 66.03935410331276,
+          "expected_spelling": 60.98810321081406,
+          "extra": 1.2918825026023169,
+          "expected_extra": 1.2683892182580112,
+          "extra_pairs": 13,
+          "extra_names": 13
+        },
+        "INBA71": {
+          "n": 110,
+          "eligible": 85,
+          "language": {
+            "ar": 97,
+            "-": 9,
+            "fa": 4
+          },
+          "strata": {
+            "-": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            },
+            "ar": {
+              "n": 69,
+              "spell": 2.856684018762269,
+              "extra": -0.11820346320346317
+            },
+            "fa": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            }
+          },
+          "movable": 84,
+          "spelling": 24.151233115010204,
+          "expected_spelling": 21.815077179276017,
+          "extra": 0.20202020202020202,
+          "expected_extra": 0.39482683982683975,
+          "extra_pairs": 2,
+          "extra_names": 2
+        },
+        "INBA84": {
+          "n": 96,
+          "eligible": 66,
+          "language": {
+            "ar": 55,
+            "-": 34,
+            "fa": 7
+          },
+          "strata": {
+            "-": {
+              "n": 9,
+              "spell": -0.2993638927142763,
+              "extra": 0.0
+            },
+            "ar": {
+              "n": 22,
+              "spell": 0.443263149364408,
+              "extra": -0.05499836547891468
+            },
+            "fa": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            }
+          },
+          "movable": 64,
+          "spelling": 11.724181525712687,
+          "expected_spelling": 10.531125302448157,
+          "extra": 0.17391304347826086,
+          "expected_extra": 0.2557145278655576,
+          "extra_pairs": 1,
+          "extra_names": 2
+        },
+        "INBA92": {
+          "n": 80,
+          "eligible": 34,
+          "language": {
+            "ar": 79,
+            "-": 1
+          },
+          "strata": {
+            "-": {
+              "n": 0,
+              "spell": 0.0,
+              "extra": 0.0
+            },
+            "ar": {
+              "n": 32,
+              "spell": 2.4000640008140013,
+              "extra": -0.27148268398268394
+            }
+          },
+          "movable": 59,
+          "spelling": 11.072161172161174,
+          "expected_spelling": 8.848287647537648,
+          "extra": 0.0,
+          "expected_extra": 0.4143398268398268,
+          "extra_pairs": 0,
+          "extra_names": 0
+        }
+      },
+      "tests": {
+        "spelling": {
+          "observed": 326.933973793529,
+          "null": 301.0365542417234,
+          "sd": 4.534097945874633,
+          "p": 0.0001,
+          "ties": 0
+        },
+        "numeric": {
+          "observed": -0.300720548676507,
+          "null": -0.10739508351344569,
+          "sd": 0.782280461584783,
+          "p": 0.6566,
+          "ties": 0
+        }
+      }
+    },
+    "holm": {
+      "spelling": 0.0002,
+      "numeric": 0.4407
+    }
+  }
+}
