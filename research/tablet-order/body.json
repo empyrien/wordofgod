@@ -1,0 +1,872 @@
+{
+  "19-32": {
+    "summary": {
+      "words": {
+        "counts": {
+          "read_pi": 2081,
+          "exact_pi": 1,
+          "near_pi": 3,
+          "read_second": 323,
+          "exact_second": 0,
+          "near_second": 0,
+          "read_first": 451,
+          "exact_first": 0,
+          "near_first": 1,
+          "all": 261,
+          "editions_match": 29,
+          "editions_exact": 0,
+          "all_match": 9,
+          "all_exact": 0
+        },
+        "close": [
+          {
+            "pin": [
+              "BH06779",
+              "BH09853",
+              "العزيز",
+              1,
+              2,
+              1,
+              2,
+              125,
+              2,
+              2
+            ],
+            "distances": [
+              126,
+              null,
+              null
+            ],
+            "locators": [
+              null,
+              null
+            ]
+          },
+          {
+            "pin": [
+              "BH00777",
+              "BH04548",
+              "الامر",
+              12,
+              16,
+              3,
+              23,
+              272,
+              733,
+              74
+            ],
+            "distances": [
+              272,
+              267,
+              null
+            ],
+            "locators": [
+              [
+                9165,
+                9438
+              ],
+              null
+            ]
+          },
+          {
+            "pin": [
+              "BH07642",
+              "BH02472",
+              "البهاء",
+              4,
+              17,
+              1,
+              17,
+              40,
+              96,
+              17
+            ],
+            "distances": [
+              39,
+              38,
+              null
+            ],
+            "locators": [
+              [
+                10220,
+                10260
+              ],
+              null
+            ]
+          },
+          {
+            "pin": [
+              "BH06270",
+              "BH04271",
+              "العالم",
+              1,
+              9,
+              2,
+              25,
+              172,
+              9,
+              30
+            ],
+            "distances": [
+              171,
+              167,
+              null
+            ],
+            "locators": [
+              [
+                23144,
+                23317
+              ],
+              null
+            ]
+          },
+          {
+            "pin": [
+              "BH06270",
+              "BH04271",
+              "العزيز",
+              5,
+              26,
+              4,
+              24,
+              125,
+              149,
+              121
+            ],
+            "distances": [
+              122,
+              124,
+              null
+            ],
+            "locators": [
+              [
+                23280,
+                23410
+              ],
+              null
+            ]
+          }
+        ]
+      },
+      "letters": {
+        "counts": {
+          "read_pi": 2081,
+          "exact_pi": 0,
+          "near_pi": 0,
+          "read_second": 323,
+          "exact_second": 0,
+          "near_second": 0,
+          "read_first": 451,
+          "exact_first": 0,
+          "near_first": 0,
+          "all": 261,
+          "editions_match": 24,
+          "editions_exact": 0,
+          "all_match": 12,
+          "all_exact": 0
+        },
+        "close": []
+      }
+    },
+    "no_heading": {
+      "stats": {
+        "assessed": 1887,
+        "changed": 1677,
+        "removed": 194,
+        "words": 1
+      },
+      "hits": [
+        [
+          [
+            "BH00777",
+            "BH04548",
+            "الامر",
+            12,
+            16,
+            3,
+            23,
+            272,
+            733,
+            74
+          ],
+          [
+            272,
+            1107
+          ],
+          [
+            272,
+            1107
+          ],
+          "words"
+        ]
+      ]
+    },
+    "no_formula": {
+      "stats": {
+        "assessed": 1885,
+        "changed": 1689,
+        "removed": 196
+      },
+      "hits": []
+    }
+  },
+  "36-71": {
+    "summary": {
+      "words": {
+        "counts": {
+          "read_pi": 1009,
+          "exact_pi": 0,
+          "near_pi": 2,
+          "read_first": 135,
+          "exact_first": 0,
+          "near_first": 0,
+          "read_second": 15,
+          "exact_second": 0,
+          "near_second": 0,
+          "all": 8,
+          "editions_match": 0,
+          "editions_exact": 0,
+          "all_match": 0,
+          "all_exact": 0
+        },
+        "close": [
+          {
+            "pin": [
+              "BH02378",
+              "BH02439",
+              "القيوم",
+              3,
+              50,
+              1,
+              30,
+              187,
+              166,
+              30
+            ],
+            "distances": [
+              188,
+              null,
+              null
+            ],
+            "locators": [
+              null,
+              null
+            ]
+          },
+          {
+            "pin": [
+              "BH02281",
+              "BH01483",
+              "العزيز",
+              5,
+              34,
+              2,
+              8,
+              125,
+              248,
+              14
+            ],
+            "distances": [
+              124,
+              null,
+              null
+            ],
+            "locators": [
+              null,
+              null
+            ]
+          }
+        ]
+      },
+      "letters": {
+        "counts": {
+          "read_pi": 1009,
+          "exact_pi": 0,
+          "near_pi": 1,
+          "read_first": 135,
+          "exact_first": 0,
+          "near_first": 0,
+          "read_second": 15,
+          "exact_second": 0,
+          "near_second": 0,
+          "all": 8,
+          "editions_match": 0,
+          "editions_exact": 0,
+          "all_match": 0,
+          "all_exact": 0
+        },
+        "close": [
+          {
+            "pin": [
+              "BH01816",
+              "BH02438",
+              "القيوم",
+              6,
+              61,
+              2,
+              14,
+              187,
+              427,
+              48
+            ],
+            "distances": [
+              188,
+              null,
+              null
+            ],
+            "locators": [
+              null,
+              null
+            ]
+          }
+        ]
+      }
+    },
+    "no_heading": {
+      "stats": {
+        "assessed": 770,
+        "changed": 405,
+        "removed": 239
+      },
+      "hits": []
+    },
+    "no_formula": {
+      "stats": {
+        "assessed": 770,
+        "changed": 405,
+        "removed": 239
+      },
+      "hits": []
+    }
+  },
+  "15-26": {
+    "summary": {
+      "words": {
+        "counts": {
+          "read_pi": 4429,
+          "exact_pi": 1,
+          "near_pi": 4,
+          "read_first": 447,
+          "exact_first": 2,
+          "near_first": 1,
+          "read_second": 478,
+          "exact_second": 1,
+          "near_second": 3,
+          "all": 350,
+          "editions_match": 72,
+          "editions_exact": 1,
+          "all_match": 37,
+          "all_exact": 0
+        },
+        "close": [
+          {
+            "pin": [
+              "BH06031",
+              "BH06143",
+              "العزيز",
+              4,
+              36,
+              4,
+              39,
+              125,
+              144,
+              124
+            ],
+            "distances": [
+              125,
+              125,
+              124
+            ],
+            "locators": [
+              [
+                51457,
+                51588
+              ],
+              [
+                50098,
+                50228
+              ]
+            ]
+          },
+          {
+            "pin": [
+              "BH05416",
+              "BH11169",
+              "العليم",
+              1,
+              3,
+              2,
+              37,
+              181,
+              3,
+              40
+            ],
+            "distances": [
+              184,
+              183,
+              180
+            ],
+            "locators": [
+              [
+                52192,
+                52540
+              ],
+              [
+                50824,
+                51163
+              ]
+            ]
+          },
+          {
+            "pin": [
+              "BH04976",
+              "BH07366",
+              "العزيز",
+              3,
+              99,
+              4,
+              39,
+              125,
+              169,
+              123
+            ],
+            "distances": [
+              124,
+              123,
+              124
+            ],
+            "locators": [
+              [
+                59594,
+                59719
+              ],
+              [
+                58119,
+                58245
+              ]
+            ]
+          },
+          {
+            "pin": [
+              "BH05066",
+              "BH06733",
+              "الاعلي",
+              3,
+              5,
+              2,
+              21,
+              142,
+              51,
+              25
+            ],
+            "distances": [
+              136,
+              143,
+              145
+            ],
+            "locators": [
+              [
+                59776,
+                59921
+              ],
+              [
+                58303,
+                58448
+              ]
+            ]
+          },
+          {
+            "pin": [
+              "BH08334",
+              "BH00177",
+              "العزيز",
+              3,
+              43,
+              2,
+              65,
+              125,
+              50,
+              71
+            ],
+            "distances": [
+              124,
+              125,
+              125
+            ],
+            "locators": [
+              [
+                87,
+                228
+              ],
+              [
+                89,
+                230
+              ]
+            ]
+          },
+          {
+            "pin": [
+              "BH00247",
+              "BH00758",
+              "الكريم",
+              36,
+              33,
+              6,
+              42,
+              301,
+              2180,
+              214
+            ],
+            "distances": [
+              302,
+              null,
+              null
+            ],
+            "locators": [
+              null,
+              null
+            ]
+          },
+          {
+            "pin": [
+              "BH07779",
+              "BH06495",
+              "العالم",
+              2,
+              21,
+              2,
+              44,
+              172,
+              23,
+              82
+            ],
+            "distances": [
+              171,
+              167,
+              null
+            ],
+            "locators": [
+              [
+                70032,
+                70206
+              ],
+              null
+            ]
+          }
+        ]
+      },
+      "letters": {
+        "counts": {
+          "read_pi": 4429,
+          "exact_pi": 0,
+          "near_pi": 0,
+          "read_first": 447,
+          "exact_first": 0,
+          "near_first": 0,
+          "read_second": 478,
+          "exact_second": 0,
+          "near_second": 0,
+          "all": 350,
+          "editions_match": 58,
+          "editions_exact": 0,
+          "all_match": 37,
+          "all_exact": 0
+        },
+        "close": []
+      }
+    },
+    "no_heading": {
+      "stats": {
+        "assessed": 4234,
+        "words": 2,
+        "changed": 4083,
+        "removed": 195
+      },
+      "hits": [
+        [
+          [
+            "BH06031",
+            "BH06143",
+            "العزيز",
+            4,
+            36,
+            4,
+            39,
+            125,
+            144,
+            124
+          ],
+          [
+            125,
+            492
+          ],
+          [
+            125,
+            492
+          ],
+          "words"
+        ],
+        [
+          [
+            "BH07525",
+            "BH01285",
+            "الكريم",
+            2,
+            9,
+            5,
+            35,
+            301,
+            12,
+            203
+          ],
+          [
+            306,
+            1267
+          ],
+          [
+            301,
+            1248
+          ],
+          "words"
+        ]
+      ]
+    },
+    "no_formula": {
+      "stats": {
+        "assessed": 4234,
+        "words": 2,
+        "changed": 4083,
+        "removed": 195
+      },
+      "hits": [
+        [
+          [
+            "BH06031",
+            "BH06143",
+            "العزيز",
+            4,
+            36,
+            4,
+            39,
+            125,
+            144,
+            124
+          ],
+          [
+            125,
+            492
+          ],
+          [
+            125,
+            492
+          ],
+          "words"
+        ],
+        [
+          [
+            "BH07525",
+            "BH01285",
+            "الكريم",
+            2,
+            9,
+            5,
+            35,
+            301,
+            12,
+            203
+          ],
+          [
+            306,
+            1267
+          ],
+          [
+            301,
+            1248
+          ],
+          "words"
+        ]
+      ]
+    }
+  },
+  "49-92": {
+    "summary": {
+      "words": {
+        "counts": {
+          "read_pi": 17,
+          "exact_pi": 0,
+          "near_pi": 1,
+          "read_first": 17,
+          "exact_first": 0,
+          "near_first": 0,
+          "read_second": 17,
+          "exact_second": 0,
+          "near_second": 1,
+          "all": 17,
+          "editions_match": 2,
+          "editions_exact": 0,
+          "all_match": 1,
+          "all_exact": 0
+        },
+        "close": [
+          {
+            "pin": [
+              "BH10623",
+              "BH08255",
+              "الحكيم",
+              2,
+              55,
+              3,
+              26,
+              109,
+              59,
+              104
+            ],
+            "distances": [
+              108,
+              105,
+              108
+            ],
+            "locators": [
+              [
+                11415,
+                11520
+              ],
+              [
+                47819,
+                47927
+              ]
+            ]
+          }
+        ]
+      },
+      "letters": {
+        "counts": {
+          "read_pi": 17,
+          "exact_pi": 0,
+          "near_pi": 0,
+          "read_first": 17,
+          "exact_first": 0,
+          "near_first": 0,
+          "read_second": 17,
+          "exact_second": 0,
+          "near_second": 0,
+          "all": 17,
+          "editions_match": 1,
+          "editions_exact": 0,
+          "all_match": 1,
+          "all_exact": 0
+        },
+        "close": []
+      }
+    },
+    "no_heading": {
+      "stats": {
+        "assessed": 11,
+        "changed": 1,
+        "removed": 6
+      },
+      "hits": []
+    },
+    "no_formula": {
+      "stats": {
+        "assessed": 11,
+        "changed": 1,
+        "removed": 6
+      },
+      "hits": []
+    }
+  },
+  "follow": [
+    {
+      "pair": [
+        "BH02613",
+        "BH01007"
+      ],
+      "spelling": "BH03067",
+      "number": "BH03067",
+      "words": {
+        "next": "BH10975",
+        "evidence": []
+      },
+      "letters": {
+        "next": null,
+        "evidence": []
+      }
+    },
+    {
+      "pair": [
+        "BH01007",
+        "BH00777"
+      ],
+      "spelling": "BH03352",
+      "number": "BH03352",
+      "words": {
+        "next": null,
+        "evidence": []
+      },
+      "letters": {
+        "next": null,
+        "evidence": []
+      }
+    },
+    {
+      "pair": [
+        "BH00777",
+        "BH04548"
+      ],
+      "spelling": "BH04548",
+      "number": "BH04548",
+      "words": {
+        "next": "BH04548",
+        "evidence": [
+          [
+            "الامر",
+            12,
+            16,
+            3,
+            23,
+            199,
+            73,
+            272
+          ]
+        ]
+      },
+      "letters": {
+        "next": null,
+        "evidence": []
+      }
+    },
+    {
+      "pair": [
+        "BH04548",
+        "BH09852"
+      ],
+      "spelling": null,
+      "number": null,
+      "words": {
+        "next": null,
+        "evidence": []
+      },
+      "letters": {
+        "next": "BH03278",
+        "evidence": []
+      }
+    },
+    {
+      "pair": [
+        "BH09852",
+        "BH11035"
+      ],
+      "spelling": "BH06779",
+      "number": "BH06779",
+      "words": {
+        "next": null,
+        "evidence": []
+      },
+      "letters": {
+        "next": null,
+        "evidence": []
+      }
+    }
+  ]
+}
