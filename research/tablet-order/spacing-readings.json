@@ -1,0 +1,334 @@
+{
+  "results": {
+    "ordered": {
+      "total": 1,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "shuffled": {
+      "total": 1,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "neighbor": {
+      "total": 1,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "prose": {
+      "total": 1,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 1,
+      "minimum_2_each_side": 1
+    }
+  },
+  "items": {
+    "ADB999": {
+      "batch": "spacing",
+      "case": "words/before/all/BH07509",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH07509",
+          3,
+          81,
+          86,
+          86,
+          "في"
+        ],
+        [
+          "BH01880",
+          2,
+          40,
+          47,
+          47,
+          "المناد"
+        ],
+        [
+          "BH01204",
+          2,
+          53,
+          57,
+          57,
+          "علي"
+        ],
+        [
+          "BH00737",
+          3,
+          116,
+          122,
+          122,
+          "هذا"
+        ],
+        [
+          "BH04054",
+          2,
+          58,
+          60,
+          60,
+          "الله"
+        ],
+        [
+          "BH00493",
+          1,
+          3,
+          3,
+          3,
+          "المهيمن"
+        ]
+      ],
+      "text": "في المناد علي هذا الله المهيمن",
+      "judgments": [
+        [
+          3,
+          4,
+          6,
+          "“This is God, the Overseer,” with the demonstrative as subject and the familiar epithet modifying “God.” The opening “in the al-munād” has an unresolved noun. The next word could be ʿAlī or represent “upon,” in which case “upon this” becomes possible. The secure clause starts after the middle."
+        ],
+        [
+          3,
+          4,
+          6,
+          "“This is God, the Guardian.” The demonstrative can serve as subject and the divine name as predicate with its familiar epithet. The same words can form the open noun phrase “this God, the Guardian.” The preceding “in” and possible “caller” and “ʿAlī/upon me” remain unresolved, with no secure link across 3–4."
+        ]
+      ],
+      "overlap": [
+        4,
+        6
+      ]
+    },
+    "B88B0D": {
+      "batch": "spacing",
+      "case": "words/before/all/BH07509",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH01204",
+          2,
+          53,
+          57,
+          57,
+          "علي"
+        ],
+        [
+          "BH07509",
+          3,
+          81,
+          86,
+          86,
+          "في"
+        ],
+        [
+          "BH04054",
+          2,
+          58,
+          60,
+          60,
+          "الله"
+        ],
+        [
+          "BH01880",
+          2,
+          40,
+          47,
+          47,
+          "المناد"
+        ],
+        [
+          "BH00493",
+          1,
+          3,
+          3,
+          3,
+          "المهيمن"
+        ],
+        [
+          "BH00737",
+          3,
+          116,
+          122,
+          122,
+          "هذا"
+        ]
+      ],
+      "text": "علي في الله المناد المهيمن هذا",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "“ʿAlī is in God,” with the prepositional phrase as predicate. “The Overseer” is a familiar divine epithet and might qualify “God,” but the intervening al-munād has an unresolved reading. The final “this” has no clear attachment. The secure clause stops at the middle boundary."
+        ],
+        [
+          2,
+          1,
+          3,
+          "“ʿAlī is in/for God” is possible with ʿAlī as topic and the familiar devotional phrase “in/for God” as its predicate. The first word could also mean “upon me.” The spelling of the next word leaves “caller” versus “one called” uncertain. “The Guardian” and “this” do not securely extend the span across 3–4."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "2119A8": {
+      "batch": "spacing",
+      "case": "words/before/all/BH07509",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH07509",
+          3,
+          80,
+          85,
+          85,
+          "من"
+        ],
+        [
+          "BH01880",
+          2,
+          39,
+          45,
+          46,
+          "ونادي"
+        ],
+        [
+          "BH01204",
+          2,
+          52,
+          56,
+          56,
+          "قام"
+        ],
+        [
+          "BH00737",
+          3,
+          115,
+          121,
+          121,
+          "علي"
+        ],
+        [
+          "BH04054",
+          2,
+          57,
+          59,
+          59,
+          "كنز"
+        ],
+        [
+          "BH00493",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ]
+      ],
+      "text": "من ونادي قام علي كنز الله",
+      "judgments": [
+        [
+          3,
+          3,
+          6,
+          "“ʿAlī rose, the treasure of God,” with “treasure of God” in apposition to ʿAlī. If ʿalī represents ʿalā, “he stood over or tended God's treasure” is also possible, using the ordinary qāma ʿalā construction. Initial “from/who” and “and my club/and call out” have no clear connection. The clause runs through the middle."
+        ],
+        [
+          3,
+          3,
+          6,
+          "“ʿAlī, God's treasure, arose.” The verb precedes its subject, and “God's treasure” is a construct phrase in apposition. “From/who” and “and [he] called” have no secure attachment to this clause. The clause carries across 3–4 from verb to subject."
+        ]
+      ],
+      "overlap": [
+        3,
+        6
+      ]
+    },
+    "0EAFC2": {
+      "batch": "spacing",
+      "case": "words/before/all/BH07509",
+      "role": "prose",
+      "loci": [
+        [
+          "BH07509",
+          3,
+          78,
+          83,
+          83,
+          "السكر"
+        ],
+        [
+          "BH07509",
+          3,
+          79,
+          84,
+          84,
+          "كل"
+        ],
+        [
+          "BH07509",
+          3,
+          80,
+          85,
+          85,
+          "من"
+        ],
+        [
+          "BH07509",
+          3,
+          81,
+          86,
+          86,
+          "في"
+        ],
+        [
+          "BH07509",
+          3,
+          82,
+          87,
+          87,
+          "الملك"
+        ],
+        [
+          "BH07509",
+          3,
+          83,
+          88,
+          88,
+          "جميعا"
+        ]
+      ],
+      "text": "السكر كل من في الملك جميعا",
+      "judgments": [
+        [
+          2,
+          2,
+          6,
+          "“Everyone who is in the realm, all together,” with kull governing relative man and “in the realm” supplying the relative predicate. “Realm” can also be “dominion.” This ordinary inclusive phrase crosses the middle and leaves the larger sentence open. Initial “the sugar” or “the intoxication” has no clear grammatical attachment."
+        ],
+        [
+          2,
+          2,
+          6,
+          "“Everyone who is in the kingdom, all together.” “Who is in the kingdom” modifies “everyone,” with “all together” qualifying the group. “Kingdom” can also be read as “dominion” or “the king,” depending on vocalization. The first word, “sugar” or “intoxication,” remains unattached. The relative phrase continues across 3–4."
+        ]
+      ],
+      "overlap": [
+        2,
+        6
+      ]
+    }
+  }
+}

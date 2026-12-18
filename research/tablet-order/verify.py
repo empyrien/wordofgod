@@ -114,6 +114,9 @@ def replay(original, folder, commentary, xhtml, temp, resume=False):
     run("witnesses", *pair)
     run("recover", *pair, temp)
     readers(temp, "recover", ["recover"])
+    run("spacing", *pair, temp)
+    run("spacing_read", *pair, commentary, temp)
+    readers(temp, "spacing", ["spacing"])
     compare(temp)
 
 
