@@ -93,7 +93,8 @@ def replay(volumes, original, related, collection, quran, legacy, scans, images=
         step("hand", quran, out)
         step("fifteen", original, related, out)
         step("two_scales", original, related, collection, out)
-
+        step("remainder", original, related, out)
+        step("witr", original, related, collection, out)
 
         files = {p.name for p in PUBLISHED.iterdir() if not p.name.startswith(".")}
         built = {
