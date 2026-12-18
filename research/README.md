@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+[Repeated names across Tablets](tablet-order/README.md) · [Two six-work paths](tablet-order/paths.md) · [Manuscript sequences](tablet-order/witnesses.md) · [Equal invocations](tablet-order/arithmetic.md) · [Reproduction](tablet-order/reproduction.md)
+
 [The two ring passages](products/README.md) · [Five gates](products/five.md) · [Manuscript readings](products/readings.md) · [Thirteen shared passages](products/route.md) · [The lists about an ant](products/earlier.md) · [Reproduction](products/results.md)
 
 [Sixteen introductions in one letter](weekday/README.md) · [When “I” and “He” change places](weekday/voices.md) · [Seven days and a name](weekday/days.md) · [The letter sermon](weekday/letters-results.md) · [Reproduction](weekday/results.md)

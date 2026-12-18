@@ -1,5 +1,7 @@
 # When does a letter count twice?
 
+**Across Tablets.** [Do repeated names identify the next work?](../tablet-order/README.md) A test of the Báb’s ordering rule and alternative readings in Arabic and Persian.
+
 17 December 2026 · [Fixed plan](https://github.com/empyrien/wordofgod/blob/f003630c4bcb8808b3c303fcf51224f2e8f38a20/research/machine/plan.md) · [Supplementary checks](checks-plan.md) · [Measurements](screen.json) · [Source audit](audit.json)
 
 **Reassembling the nineteen figures.** [Covering every figure number](inverse.md) leaves two best orders. The opening name distinguishes them. The reverse calculation explains why the stated limit matters.

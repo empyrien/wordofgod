@@ -131,6 +131,8 @@ def replay(original, folder, commentary, xhtml, temp, resume=False, editions=Non
     run("placement", *three)
     run("tablet_openings", *three)
     run("opening_audit", *three)
+    run("trace_paths", *three)
+    run("boundary_witness", *three)
     compare(temp, editions)
 
 
