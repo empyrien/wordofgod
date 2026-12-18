@@ -1,0 +1,7110 @@
+{
+  "results": {
+    "written": {
+      "total": 12,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "length": {
+      "total": 12,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "alternate": {
+      "total": 12,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 1
+    },
+    "reverse": {
+      "total": 12,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "shuffle": {
+      "total": 12,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "intact": {
+      "total": 12,
+      "full1": 12,
+      "full2": 9,
+      "full_both": 9,
+      "one_short_both": 0,
+      "minimum_2_each_side": 12
+    }
+  },
+  "items": {
+    "200F3D": {
+      "batch": "sentences",
+      "case": "B-inside-first",
+      "role": "written",
+      "loci": [
+        [
+          "CB02.92.2",
+          "785204390",
+          1,
+          "ك"
+        ],
+        [
+          "CB02.20.3",
+          "260613829",
+          1,
+          "نهنگ"
+        ],
+        [
+          "CB02.80.3",
+          "215506730",
+          1,
+          "وان"
+        ],
+        [
+          "CB02.77.5",
+          "934535144",
+          1,
+          "اگر"
+        ],
+        [
+          "CB02.10.5",
+          "350004923",
+          1,
+          "گفت"
+        ],
+        [
+          "CB02.73.2",
+          "256193158",
+          1,
+          "از"
+        ],
+        [
+          "CB02.25.5",
+          "613997204",
+          1,
+          "طبيبان"
+        ],
+        [
+          "CB02.77.3",
+          "934535144",
+          1,
+          "اين"
+        ],
+        [
+          "CB02.65.3",
+          "805080559",
+          1,
+          "گاهي"
+        ],
+        [
+          "CB02.25.4",
+          "613997204",
+          1,
+          "بيك"
+        ],
+        [
+          "CB02.88.3",
+          "417588153",
+          1,
+          "اگر"
+        ],
+        [
+          "CB02.32.2",
+          "128605214",
+          1,
+          "بيش"
+        ]
+      ],
+      "text": "ك نهنگ وان اگر گفت از طبيبان اين گاهي بيك اگر بيش",
+      "judgments": [
+        [
+          2,
+          3,
+          7,
+          "And that one, if he spoke of the physicians. The demonstrative provides the topic and of the physicians can follow spoke as its topic in Persian. The condition is left open and the later sometimes, to one, if, more gives no clear result."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Persian ‘whale,’ ‘and that,’ ‘if [he] said,’ ‘from physicians,’ and ‘sometimes’ are recognizable. The demonstrative after ‘physicians’ has no coherent attachment and the repeated conditional is unfinished."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "59CD0A": {
+      "batch": "sentences",
+      "case": "A-across-last",
+      "role": "length",
+      "loci": [
+        [
+          "DR42.11.2",
+          "563878860",
+          8,
+          "العظيم"
+        ],
+        [
+          "DR06.16.2",
+          "854677866",
+          8,
+          "تنظرون"
+        ],
+        [
+          "DR07.1.2",
+          "444793738",
+          11,
+          "منيع"
+        ],
+        [
+          "DR07.11.2",
+          "596950328",
+          11,
+          "حكيم"
+        ],
+        [
+          "DR07.12.2",
+          "596950320",
+          11,
+          "منيع"
+        ],
+        [
+          "DR10.17.2",
+          "110978411",
+          9,
+          "رفيع"
+        ],
+        [
+          "DR12.18.1",
+          "877847463",
+          9,
+          "عجاب"
+        ],
+        [
+          "DR16.18.2",
+          "446778906",
+          11,
+          "كلها"
+        ],
+        [
+          "DR22.10.2",
+          "172276857",
+          8,
+          "وانتصارك"
+        ],
+        [
+          "DR27.14.2",
+          "818625869",
+          9,
+          "عظيم"
+        ],
+        [
+          "DR27.30.1",
+          "629400281",
+          8,
+          "العالين"
+        ],
+        [
+          "DR31.13.1",
+          "573286664",
+          10,
+          "شو"
+        ]
+      ],
+      "text": "العظيم تنظرون منيع حكيم منيع رفيع عجاب كلها وانتصارك عظيم العالين شو",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "The Great, you look, then inaccessible, wise, lofty, wondrous, all of it, and your victory, great, the exalted, become. One can hear titles and epithets, but the pronouns, verb and trailing switch to Persian leave the relations uncertain."
+        ],
+        [
+          2,
+          9,
+          10,
+          "‘And your victory is great.’ Arabic nominal subject and predicative adjective form a clause. The preceding epithets and following العالين and شو, possibly Persian ‘become,’ have no clear attachment."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "D4A5D0": {
+      "batch": "sentences",
+      "case": "B-across-middle",
+      "role": "alternate",
+      "loci": [
+        [
+          "CB02.92.3",
+          "785204390",
+          5,
+          "سواه"
+        ],
+        [
+          "CB02.25.3",
+          "613997204",
+          6,
+          "گشته"
+        ],
+        [
+          "CB02.10.3",
+          "350004923",
+          4,
+          "گفت"
+        ],
+        [
+          "CB07.16.2",
+          "134420752",
+          4,
+          "متصاعد"
+        ],
+        [
+          "CB02.65.3",
+          "805080559",
+          6,
+          "ميشود"
+        ],
+        [
+          "CB02.66.2",
+          "683839606",
+          3,
+          "مخلوقات"
+        ],
+        [
+          "CB03.6.6",
+          "861833346",
+          5,
+          "نشود"
+        ],
+        [
+          "CB02.45.4",
+          "017249727",
+          4,
+          "مردود"
+        ],
+        [
+          "CB06.7.2",
+          "352878529",
+          3,
+          "معشوق"
+        ],
+        [
+          "CB03.4.5",
+          "861833342",
+          4,
+          "گويند"
+        ],
+        [
+          "CB02.10.5",
+          "350004923",
+          5,
+          "طلبش"
+        ],
+        [
+          "CB02.19.2",
+          "759071731",
+          4,
+          "بيند"
+        ]
+      ],
+      "text": "سواه گشته گفت متصاعد ميشود مخلوقات نشود مردود معشوق گويند طلبش بيند",
+      "judgments": [
+        [
+          2,
+          9,
+          12,
+          "The beloved, they say, sees his or her seeking. They say is parenthetical, the beloved is the subject of sees, and the suffixed seeking is its object. The previous string ends in a detached negative and rejected."
+        ],
+        [
+          2,
+          3,
+          5,
+          "‘[He] said, “[It] rises.”’ The Persian speech verb takes the following unmarked direct speech with a participial predicate and auxiliary. سواه can mean ‘other than him,’ but the preceding ‘become’ and following ‘creatures’ have no stable attachment."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "E99D85": {
+      "batch": "sentences",
+      "case": "B-inside-first",
+      "role": "reverse",
+      "loci": [
+        [
+          "CB02.32.2",
+          "128605214",
+          1,
+          "بيش"
+        ],
+        [
+          "CB02.88.3",
+          "417588153",
+          1,
+          "اگر"
+        ],
+        [
+          "CB02.25.4",
+          "613997204",
+          1,
+          "بيك"
+        ],
+        [
+          "CB02.65.3",
+          "805080559",
+          1,
+          "گاهي"
+        ],
+        [
+          "CB02.77.3",
+          "934535144",
+          1,
+          "اين"
+        ],
+        [
+          "CB02.25.5",
+          "613997204",
+          1,
+          "طبيبان"
+        ],
+        [
+          "CB02.73.2",
+          "256193158",
+          1,
+          "از"
+        ],
+        [
+          "CB02.10.5",
+          "350004923",
+          1,
+          "گفت"
+        ],
+        [
+          "CB02.77.5",
+          "934535144",
+          1,
+          "اگر"
+        ],
+        [
+          "CB02.80.3",
+          "215506730",
+          1,
+          "وان"
+        ],
+        [
+          "CB02.20.3",
+          "260613829",
+          1,
+          "نهنگ"
+        ],
+        [
+          "CB02.92.2",
+          "785204390",
+          1,
+          "ك"
+        ]
+      ],
+      "text": "بيش اگر بيك گاهي اين طبيبان از گفت اگر وان نهنگ ك",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "More, if, to one, sometimes, these physicians, from, said, if, and that, whale, that. These physicians is clear but there is no recoverable conditional or identified speaker and speech."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘If,’ ‘sometimes,’ ‘these physicians,’ and ‘said’ can be recognized. ‘These physicians from said’ lacks a complement after از, and the subsequent conditional does not repair it."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "4245ED": {
+      "batch": "sentences",
+      "case": "B-across-last",
+      "role": "alternate",
+      "loci": [
+        [
+          "CB02.38.2",
+          "019226835",
+          5,
+          "زمان"
+        ],
+        [
+          "CB02.7.4",
+          "045038022",
+          10,
+          "نكند"
+        ],
+        [
+          "CB02.92.3",
+          "785204390",
+          9,
+          "هواه"
+        ],
+        [
+          "CB02.25.3",
+          "613997204",
+          12,
+          "شده"
+        ],
+        [
+          "CB02.10.3",
+          "350004923",
+          7,
+          "ميجويم"
+        ],
+        [
+          "CB07.16.2",
+          "134420752",
+          7,
+          "متنازل"
+        ],
+        [
+          "CB02.65.3",
+          "805080559",
+          11,
+          "بيزار"
+        ],
+        [
+          "CB02.66.2",
+          "683839606",
+          5,
+          "است"
+        ],
+        [
+          "CB03.6.6",
+          "861833346",
+          10,
+          "نگردد"
+        ],
+        [
+          "CB02.45.4",
+          "017249727",
+          8,
+          "اثباته"
+        ],
+        [
+          "CB06.7.2",
+          "352878529",
+          6,
+          "جداست"
+        ],
+        [
+          "CB03.4.5",
+          "861833342",
+          8,
+          "سرايند"
+        ]
+      ],
+      "text": "زمان نكند هواه شده ميجويم متنازل بيزار است نگردد اثباته جداست سرايند",
+      "judgments": [
+        [
+          2,
+          6,
+          8,
+          "The one descending is weary or averse. Descending supplies the subject and weary is the predicate. The next does not become needs its own complement and the preceding string mixes unrelated verbs."
+        ],
+        [
+          2,
+          6,
+          8,
+          "‘The one who descends/condescends is disgusted.’ متنازل can be a substantivized participle serving as subject of the adjective and copula. ‘Your desire,’ ‘I seek,’ and ‘its affirmation’ lack clear roles in that thought."
+        ]
+      ],
+      "overlap": [
+        6,
+        8
+      ]
+    },
+    "3B97A0": {
+      "batch": "sentences",
+      "case": "A-inside-first",
+      "role": "reverse",
+      "loci": [
+        [
+          "DR31.11.1",
+          "519725060",
+          1,
+          "اي"
+        ],
+        [
+          "DR31.6.3",
+          "333786570",
+          1,
+          "قسم"
+        ],
+        [
+          "DR31.15.2",
+          "573286668",
+          1,
+          "غلام"
+        ],
+        [
+          "DR31.14.1",
+          "573286666",
+          1,
+          "اي"
+        ],
+        [
+          "DR31.13.2",
+          "573286664",
+          1,
+          "وجود"
+        ],
+        [
+          "DR31.2.1",
+          "333786572",
+          1,
+          "شئونات"
+        ],
+        [
+          "DR31.10.2",
+          "519725068",
+          1,
+          "دلرا"
+        ],
+        [
+          "DR31.5.3",
+          "333786578",
+          1,
+          "بلي"
+        ],
+        [
+          "DR31.14.3",
+          "573286666",
+          1,
+          "بلي"
+        ],
+        [
+          "DR31.1.1",
+          "967473900",
+          1,
+          "اي"
+        ],
+        [
+          "DR31.17.1",
+          "625161622",
+          1,
+          "باري"
+        ],
+        [
+          "DR31.3.2",
+          "333786574",
+          1,
+          "بقسمي"
+        ]
+      ],
+      "text": "اي قسم غلام اي وجود شئونات دلرا بلي بلي اي باري بقسمي",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Oath and servant in vocatives, existence and its aspects with uncertain order, the heart as a marked object, yes yes, O Creator, by my oath. No verb to take the object or content for the oath."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘O oath of the servant’ and ‘yes, yes’ are recognizable. The repeated vocatives and object-marked ‘heart’ do not form a proposition."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "97C75F": {
+      "batch": "sentences",
+      "case": "A-across-last",
+      "role": "written",
+      "loci": [
+        [
+          "DR33.3.1",
+          "120783452",
+          14,
+          "الله"
+        ],
+        [
+          "DR27.20.1",
+          "141104951",
+          6,
+          "الكونين"
+        ],
+        [
+          "DR16.12.5",
+          "814722094",
+          9,
+          "المخزون"
+        ],
+        [
+          "DR32.1.2",
+          "625161626",
+          5,
+          "نيفزوديم"
+        ],
+        [
+          "DR16.17.8",
+          "446778904",
+          8,
+          "اية"
+        ],
+        [
+          "DR30.2.1",
+          "921662643",
+          10,
+          "نيارميدم"
+        ],
+        [
+          "DR12.17.1",
+          "877847461",
+          10,
+          "عجاب"
+        ],
+        [
+          "DR16.17.7",
+          "446778904",
+          6,
+          "معكم"
+        ],
+        [
+          "DR12.20.1",
+          "877847467",
+          9,
+          "عجاب"
+        ],
+        [
+          "DR12.28.1",
+          "626295693",
+          11,
+          "عجاب"
+        ],
+        [
+          "DR34.4.1",
+          "785837230",
+          12,
+          "الاولين"
+        ],
+        [
+          "DR22.10.3",
+          "172276857",
+          8,
+          "وانعامك"
+        ]
+      ],
+      "text": "الله الكونين المخزون نيفزوديم اية نيارميدم عجاب معكم عجاب عجاب الاولين وانعامك",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "God, the two worlds, the stored, we did not add, a sign, I did not rest, wondrous, with you, wondrous twice, the ancients, and Your favor. The Persian verbs have no securely attached complements in the Arabic strings."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘God,’ ‘the two worlds,’ ‘stored up,’ and Persian ‘we did not add’ have no stable structure together. ‘Wonder with you’ recurs amid unconnected exclamatives."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "3AC879": {
+      "batch": "sentences",
+      "case": "B-across-last",
+      "role": "length",
+      "loci": [
+        [
+          "CB02.78.1",
+          "999179781",
+          8,
+          "فخري"
+        ],
+        [
+          "CB03.4.9",
+          "861833342",
+          8,
+          "نمايند"
+        ],
+        [
+          "CB07.16.2",
+          "134420752",
+          7,
+          "متنازل"
+        ],
+        [
+          "CB02.10.5",
+          "350004923",
+          10,
+          "بجويم"
+        ],
+        [
+          "CB02.20.3",
+          "260613829",
+          9,
+          "بشكرد"
+        ],
+        [
+          "CB02.25.3",
+          "613997204",
+          12,
+          "شده"
+        ],
+        [
+          "CB02.77.4",
+          "934535144",
+          8,
+          "كافورا"
+        ],
+        [
+          "CB07.16.1",
+          "134420752",
+          7,
+          "بيشمار"
+        ],
+        [
+          "CB02.51.1",
+          "623888580",
+          9,
+          "كن"
+        ],
+        [
+          "CB02.77.3",
+          "934535144",
+          10,
+          "شود"
+        ],
+        [
+          "CB02.92.2",
+          "785204390",
+          11,
+          "مولاك"
+        ],
+        [
+          "CB06.9.1",
+          "771334803",
+          8,
+          "ميمانند"
+        ]
+      ],
+      "text": "فخري نمايند متنازل بجويم بشكرد شده كافورا بيشمار كن شود مولاك ميمانند",
+      "judgments": [
+        [
+          2,
+          1,
+          2,
+          "They display some pride, or make it a source of pride. The noun is the complement of display or make. The ensuing descending, may I seek, altered and became cannot be assigned roles in this thought."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘May they boast,’ ‘descending,’ ‘let me seek,’ and کافورا possibly ‘camphor’ are recognizable. The chain of unlinked predicates and the uncertain بشكرد does not connect them."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "BAC2A8": {
+      "batch": "sentences",
+      "case": "A-across-first",
+      "role": "shuffle",
+      "loci": [
+        [
+          "DR38.9.1",
+          "368656192",
+          1,
+          "قل"
+        ],
+        [
+          "DR29.6.2",
+          "438953415",
+          1,
+          "من"
+        ],
+        [
+          "DR29.1.1",
+          "390629235",
+          1,
+          "اتي"
+        ],
+        [
+          "DR30.3.1",
+          "921662645",
+          1,
+          "ومع"
+        ],
+        [
+          "DR13.3.1",
+          "798259075",
+          1,
+          "اي"
+        ],
+        [
+          "DR28.5.7",
+          "265004645",
+          1,
+          "ان"
+        ],
+        [
+          "DR22.7.2",
+          "172276851",
+          1,
+          "لم"
+        ],
+        [
+          "DR39.1.2",
+          "739844522",
+          1,
+          "تالله"
+        ],
+        [
+          "DR26.17.1",
+          "782547912",
+          1,
+          "يا"
+        ],
+        [
+          "DR38.4.4",
+          "104048012",
+          1,
+          "اياكم"
+        ],
+        [
+          "DR27.33.2",
+          "629400287",
+          1,
+          "فيا"
+        ],
+        [
+          "DR15.11.1",
+          "170840094",
+          1,
+          "هذا"
+        ]
+      ],
+      "text": "قل من اتي ومع اي ان لم تالله يا اياكم فيا هذا",
+      "judgments": [
+        [
+          2,
+          1,
+          3,
+          "Say who came. The imperative can take the interrogative as its content, or who may mean whoever in the address. The following and with begins a construction that breaks into unlinked particles."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘Say,’ ‘who came/whoever came,’ ‘with,’ and ‘by God’ are recognizable. ومع lacks a clear complement and ان لم has no verb, so these openings do not carry through."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "B10F3E": {
+      "batch": "sentences",
+      "case": "B-across-first",
+      "role": "reverse",
+      "loci": [
+        [
+          "CB02.84.2",
+          "151252436",
+          1,
+          "احوال"
+        ],
+        [
+          "CB02.19.5",
+          "759071731",
+          1,
+          "پس"
+        ],
+        [
+          "CB02.83.4",
+          "035444136",
+          1,
+          "بلي"
+        ],
+        [
+          "CB03.8.2",
+          "861833340",
+          1,
+          "معلوم"
+        ],
+        [
+          "CB07.44.2",
+          "895350705",
+          1,
+          "ذكر"
+        ],
+        [
+          "CB02.80.5",
+          "215506730",
+          1,
+          "فصول"
+        ],
+        [
+          "TU05.10.1",
+          "941744418",
+          1,
+          "اي"
+        ],
+        [
+          "CB02.54.1",
+          "457351665",
+          1,
+          "والا"
+        ],
+        [
+          "CB02.22.1",
+          "950613829",
+          1,
+          "پس"
+        ],
+        [
+          "CB02.27.1",
+          "012800758",
+          1,
+          "ديد"
+        ],
+        [
+          "CB02.53.2",
+          "426380911",
+          1,
+          "ولكن"
+        ],
+        [
+          "CB02.92.5",
+          "785204390",
+          1,
+          "ش"
+        ]
+      ],
+      "text": "احوال پس بلي معلوم ذكر فصول اي والا پس ديد ولكن ش",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Conditions, then yes, known, mention of sections, O, otherwise, then saw, but, stray letter. Isolated narrative cues have no stable object or clause to link to."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘Conditions,’ ‘then,’ ‘yes,’ and ‘known’ do not establish a clause. ‘Chapters’ followed by اي and ‘otherwise’ has no clear grammatical continuation."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "772077": {
+      "batch": "sentences",
+      "case": "B-across-middle",
+      "role": "written",
+      "loci": [
+        [
+          "CB04.6.1",
+          "537447617",
+          5,
+          "لجة"
+        ],
+        [
+          "CB02.25.4",
+          "613997204",
+          5,
+          "جان"
+        ],
+        [
+          "CB07.16.1",
+          "134420752",
+          4,
+          "بسيار"
+        ],
+        [
+          "CB02.88.3",
+          "417588153",
+          3,
+          "يافت"
+        ],
+        [
+          "CB02.32.2",
+          "128605214",
+          4,
+          "گفتن"
+        ],
+        [
+          "CB02.18.2",
+          "593435725",
+          4,
+          "بيني"
+        ],
+        [
+          "CB02.19.2",
+          "759071731",
+          4,
+          "بيند"
+        ],
+        [
+          "CB02.25.3",
+          "613997204",
+          6,
+          "گشته"
+        ],
+        [
+          "CB07.25.1",
+          "696714040",
+          5,
+          "البته"
+        ],
+        [
+          "CB02.77.1",
+          "934535144",
+          5,
+          "است"
+        ],
+        [
+          "CB02.50.1",
+          "263444419",
+          2,
+          "بسيار"
+        ],
+        [
+          "CB02.20.4",
+          "260613829",
+          5,
+          "قلبش"
+        ]
+      ],
+      "text": "لجة جان بسيار يافت گفتن بيني بيند گشته البته است بسيار قلبش",
+      "judgments": [
+        [
+          2,
+          2,
+          4,
+          "[He] found much life. The Persian verb can take life quantified by much, with no overt object marker. The preceding abyss without a linker and the following speaking do not join naturally."
+        ],
+        [
+          2,
+          2,
+          4,
+          "‘[He] found much life/spirit.’ Persian noun and quantity precede the verb. لجة ‘deep’ could introduce an ezafe noun phrase but does not establish a clear relation to this clause. ‘To say’ onward breaks it."
+        ]
+      ],
+      "overlap": [
+        2,
+        4
+      ]
+    },
+    "8885AF": {
+      "batch": "sentences",
+      "case": "B-inside-middle",
+      "role": "alternate",
+      "loci": [
+        [
+          "CB02.53.1",
+          "426380911",
+          18,
+          "اظهار"
+        ],
+        [
+          "CB02.42.2",
+          "693196574",
+          17,
+          "واز"
+        ],
+        [
+          "CB02.81.2",
+          "215534530",
+          26,
+          "گلشن"
+        ],
+        [
+          "CB02.38.1",
+          "019226835",
+          24,
+          "معاني"
+        ],
+        [
+          "CB02.91.2",
+          "655410229",
+          15,
+          "ان"
+        ],
+        [
+          "CB02.36.3",
+          "781698392",
+          18,
+          "سلطان"
+        ],
+        [
+          "CB02.28.2",
+          "940109561",
+          15,
+          "وصال"
+        ],
+        [
+          "CB02.89.1",
+          "148183775",
+          20,
+          "در"
+        ],
+        [
+          "CB02.3.2",
+          "236453020",
+          18,
+          "مقام"
+        ],
+        [
+          "CB02.7.3",
+          "045038022",
+          18,
+          "لنهدينهم"
+        ],
+        [
+          "CB02.24.1",
+          "247147122",
+          15,
+          "هر"
+        ],
+        [
+          "CB02.9.4",
+          "023119229",
+          19,
+          "دو"
+        ]
+      ],
+      "text": "اظهار واز گلشن معاني ان سلطان وصال در مقام لنهدينهم هر دو",
+      "judgments": [
+        [
+          2,
+          2,
+          11,
+          "And from the rose garden of meanings, that sovereign of union, at the station of We shall surely guide them. Tentatively an opening with a source, a subject, and a setting for a verb outside the fragment. The initial manifestation and trailing both have no clear role in it."
+        ],
+        [
+          2,
+          2,
+          10,
+          "And from the garden of the meanings of that sovereign of union, at the station of ‘We shall surely guide them.’ Persian prepositions and ezafe link the image to the quoted Arabic station. The initial ‘expression’ and trailing ‘both’ have no clear attachment."
+        ]
+      ],
+      "overlap": [
+        2,
+        10
+      ]
+    },
+    "41C4A0": {
+      "batch": "sentences",
+      "case": "A-inside-last",
+      "role": "shuffle",
+      "loci": [
+        [
+          "DR03.2.2",
+          "520073533",
+          11,
+          "خلقك"
+        ],
+        [
+          "DR03.11.2",
+          "555471581",
+          10,
+          "العالمين"
+        ],
+        [
+          "DR03.8.1",
+          "257029825",
+          15,
+          "لديك"
+        ],
+        [
+          "DR03.1.2",
+          "520073531",
+          19,
+          "بيانك"
+        ],
+        [
+          "DR03.9.5",
+          "257029827",
+          12,
+          "الحكيم"
+        ],
+        [
+          "DR03.11.1",
+          "555471581",
+          24,
+          "ايامك"
+        ],
+        [
+          "DR03.8.4",
+          "257029825",
+          14,
+          "امرك"
+        ],
+        [
+          "DR03.7.3",
+          "257029823",
+          18,
+          "سبيلك"
+        ],
+        [
+          "DR03.10.2",
+          "257029829",
+          11,
+          "الكريم"
+        ],
+        [
+          "DR03.1.1",
+          "520073531",
+          21,
+          "الممكنات"
+        ],
+        [
+          "DR03.6.3",
+          "257029821",
+          12,
+          "واقتدارك"
+        ],
+        [
+          "DR03.7.2",
+          "257029823",
+          13,
+          "حكمتك"
+        ]
+      ],
+      "text": "خلقك العالمين لديك بيانك الحكيم ايامك امرك سبيلك الكريم الممكنات واقتدارك حكمتك",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Your creation, the worlds, with You, Your expression, the Wise, Your days, Your command, Your path, the noble, contingent things, Your power, Your wisdom. Appositions are possible locally, but no distinct act or predication emerges."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘Your creation,’ ‘the worlds,’ ‘with you,’ ‘your exposition,’ and ‘the wise’ could form small noun phrases under multiple vocalizations. No one parse secures a specific thought through the chain of possessives."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "944CAC": {
+      "batch": "sentences",
+      "case": "A-across-middle",
+      "role": "length",
+      "loci": [
+        [
+          "DR04.2.2",
+          "555471587",
+          7,
+          "عما"
+        ],
+        [
+          "DR03.7.2",
+          "257029823",
+          7,
+          "ايامك"
+        ],
+        [
+          "DR38.10.1",
+          "368656194",
+          7,
+          "البيان"
+        ],
+        [
+          "DR34.4.5",
+          "785837230",
+          6,
+          "احدا"
+        ],
+        [
+          "DR32.2.4",
+          "625161628",
+          7,
+          "خير"
+        ],
+        [
+          "DR31.6.1",
+          "333786570",
+          7,
+          "عباد"
+        ],
+        [
+          "DR31.2.2",
+          "333786572",
+          7,
+          "وهيچ"
+        ],
+        [
+          "DR30.2.2",
+          "921662643",
+          5,
+          "بهديه"
+        ],
+        [
+          "DR27.16.1",
+          "931616713",
+          6,
+          "غنت"
+        ],
+        [
+          "DR27.10.1",
+          "818625861",
+          7,
+          "كالشمس"
+        ],
+        [
+          "DR27.8.2",
+          "384988707",
+          7,
+          "بشري"
+        ],
+        [
+          "DR26.9.1",
+          "290979056",
+          8,
+          "بما"
+        ]
+      ],
+      "text": "عما ايامك البيان احدا خير عباد وهيچ بهديه غنت كالشمس بشري بما",
+      "judgments": [
+        [
+          2,
+          8,
+          10,
+          "As a gift she sang like the sun. The first phrase can mark how the singing was offered and the last provides a simile, though the comparison is unusual. The preceding and nothing and final good news of what do not join securely."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘From what,’ ‘your days,’ ‘the exposition,’ and ‘anyone’ are recognizable. ‘She sang like the sun’ is locally possible but the neighboring prepositions and nouns give no clear subject or larger connection."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "C67FB3": {
+      "batch": "sentences",
+      "case": "B-inside-last",
+      "role": "written",
+      "loci": [
+        [
+          "TU02.54.1",
+          "845151628",
+          94,
+          "شود"
+        ],
+        [
+          "TU02.46.1",
+          "941073562",
+          130,
+          "والواحه"
+        ],
+        [
+          "TU02.29.1",
+          "443150908",
+          97,
+          "الهي"
+        ],
+        [
+          "TU02.23.1",
+          "351105936",
+          118,
+          "بوده"
+        ],
+        [
+          "TU02.5.1",
+          "272226449",
+          129,
+          "الحكيم"
+        ],
+        [
+          "TU02.27.1",
+          "443150904",
+          129,
+          "انتهي"
+        ],
+        [
+          "TU02.2.1",
+          "272226443",
+          128,
+          "ميدهند"
+        ],
+        [
+          "TU02.53.1",
+          "845151626",
+          121,
+          "راجعون"
+        ],
+        [
+          "TU02.16.1",
+          "686303362",
+          160,
+          "ومذهبهم"
+        ],
+        [
+          "TU02.41.1",
+          "715430532",
+          111,
+          "نشده"
+        ],
+        [
+          "TU02.31.1",
+          "916849112",
+          148,
+          "بوده"
+        ],
+        [
+          "TU02.6.1",
+          "996872902",
+          159,
+          "است"
+        ]
+      ],
+      "text": "شود والواحه الهي بوده الحكيم انتهي ميدهند راجعون ومذهبهم نشده بوده است",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "May become, and His tablets, divine, been, the Wise, ended, they give, returners, and their sect, has not become, has been. The final perfect is recognizable but no surrounding noun has a stable role in it."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘May it become,’ ‘and his tablets,’ ‘divine,’ and the quotation-end marker appear among Arabic adjectives and Persian verbs. ‘Has not been’ at the end lacks a readable predicate here."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "EC7581": {
+      "batch": "sentences",
+      "case": "A-across-first",
+      "role": "reverse",
+      "loci": [
+        [
+          "DR30.3.1",
+          "921662645",
+          1,
+          "ومع"
+        ],
+        [
+          "DR15.11.1",
+          "170840094",
+          1,
+          "هذا"
+        ],
+        [
+          "DR28.5.7",
+          "265004645",
+          1,
+          "ان"
+        ],
+        [
+          "DR22.7.2",
+          "172276851",
+          1,
+          "لم"
+        ],
+        [
+          "DR29.1.1",
+          "390629235",
+          1,
+          "اتي"
+        ],
+        [
+          "DR38.4.4",
+          "104048012",
+          1,
+          "اياكم"
+        ],
+        [
+          "DR29.6.2",
+          "438953415",
+          1,
+          "من"
+        ],
+        [
+          "DR26.17.1",
+          "782547912",
+          1,
+          "يا"
+        ],
+        [
+          "DR38.9.1",
+          "368656192",
+          1,
+          "قل"
+        ],
+        [
+          "DR27.33.2",
+          "629400287",
+          1,
+          "فيا"
+        ],
+        [
+          "DR13.3.1",
+          "798259075",
+          1,
+          "اي"
+        ],
+        [
+          "DR39.1.2",
+          "739844522",
+          1,
+          "تالله"
+        ]
+      ],
+      "text": "ومع هذا ان لم اتي اياكم من يا قل فيا اي تالله",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "In spite of this, if, not, I come, you, from or who, O, say, and O, which, by God. The beginning is recognizable but the verb as written does not give the expected jussive after lam and the ending shifts among stranded calls."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘Despite this, if I do not come …’ is a possible opening with uncertain اتي, but اياكم does not supply the expected destination as written. من يا and the following addresses do not form a grammatical continuation."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "6C6D03": {
+      "batch": "sentences",
+      "case": "A-across-last",
+      "role": "intact",
+      "loci": [
+        [
+          "DR33.3.1",
+          "120783452",
+          1,
+          "واشهد"
+        ],
+        [
+          "DR33.3.1",
+          "120783452",
+          2,
+          "بان"
+        ],
+        [
+          "DR33.3.1",
+          "120783452",
+          3,
+          "من"
+        ],
+        [
+          "DR33.3.1",
+          "120783452",
+          4,
+          "عرفك"
+        ],
+        [
+          "DR33.3.1",
+          "120783452",
+          5,
+          "فقد"
+        ],
+        [
+          "DR33.3.1",
+          "120783452",
+          6,
+          "عرف"
+        ],
+        [
+          "DR33.3.1",
+          "120783452",
+          7,
+          "الله"
+        ],
+        [
+          "DR33.3.1",
+          "120783452",
+          8,
+          "ومن"
+        ],
+        [
+          "DR33.3.1",
+          "120783452",
+          9,
+          "فاز"
+        ],
+        [
+          "DR33.3.1",
+          "120783452",
+          10,
+          "بلقائك"
+        ],
+        [
+          "DR33.3.1",
+          "120783452",
+          11,
+          "فقد"
+        ],
+        [
+          "DR33.3.1",
+          "120783452",
+          12,
+          "فاز"
+        ]
+      ],
+      "text": "واشهد بان من عرفك فقد عرف الله ومن فاز بلقائك فقد فاز",
+      "judgments": [
+        [
+          3,
+          1,
+          12,
+          "And I testify that whoever knows You has known God, and whoever attains Your presence has attained [what follows or simply has succeeded]. The second half begins with the first consequence's object, God, and coordinates a second conditional whose consequence uses the same pattern."
+        ],
+        [
+          3,
+          1,
+          12,
+          "‘And I testify that whoever knows You has known God, and whoever attains meeting You has attained …’ The first conditional completes after the midpoint, and the coordinated second conditional repeats the same relation with attainment of meeting. The second consequence is open at the edge."
+        ]
+      ],
+      "overlap": [
+        1,
+        12
+      ]
+    },
+    "F071D9": {
+      "batch": "sentences",
+      "case": "B-across-first",
+      "role": "written",
+      "loci": [
+        [
+          "CB02.92.5",
+          "785204390",
+          1,
+          "ش"
+        ],
+        [
+          "CB02.53.2",
+          "426380911",
+          1,
+          "ولكن"
+        ],
+        [
+          "CB02.27.1",
+          "012800758",
+          1,
+          "ديد"
+        ],
+        [
+          "CB02.22.1",
+          "950613829",
+          1,
+          "پس"
+        ],
+        [
+          "CB02.54.1",
+          "457351665",
+          1,
+          "والا"
+        ],
+        [
+          "TU05.10.1",
+          "941744418",
+          1,
+          "اي"
+        ],
+        [
+          "CB02.80.5",
+          "215506730",
+          1,
+          "فصول"
+        ],
+        [
+          "CB07.44.2",
+          "895350705",
+          1,
+          "ذكر"
+        ],
+        [
+          "CB03.8.2",
+          "861833340",
+          1,
+          "معلوم"
+        ],
+        [
+          "CB02.83.4",
+          "035444136",
+          1,
+          "بلي"
+        ],
+        [
+          "CB02.19.5",
+          "759071731",
+          1,
+          "پس"
+        ],
+        [
+          "CB02.84.2",
+          "151252436",
+          1,
+          "احوال"
+        ]
+      ],
+      "text": "ش ولكن ديد پس والا اي فصول ذكر معلوم بلي پس احوال",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "A stray letter, but saw, then otherwise, O, sections, mention, known, yes, then conditions. The incomplete but saw and other short phrases do not establish a specific thought."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Persian ‘but [he] saw’ and ‘indeed, then’ are recognizable, but the standalone ش and the succession of ‘then,’ ‘otherwise,’ and address prevent a connected thought."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "2803B4": {
+      "batch": "sentences",
+      "case": "B-inside-middle",
+      "role": "intact",
+      "loci": [
+        [
+          "CB06.10.1",
+          "771334805",
+          1,
+          "وبعضي"
+        ],
+        [
+          "CB06.10.1",
+          "771334805",
+          2,
+          "ديگر"
+        ],
+        [
+          "CB06.10.1",
+          "771334805",
+          3,
+          "بعنايت"
+        ],
+        [
+          "CB06.10.1",
+          "771334805",
+          4,
+          "محبوب"
+        ],
+        [
+          "CB06.10.1",
+          "771334805",
+          5,
+          "ازلي"
+        ],
+        [
+          "CB06.10.1",
+          "771334805",
+          6,
+          "اين"
+        ],
+        [
+          "CB06.10.1",
+          "771334805",
+          7,
+          "حجبات"
+        ],
+        [
+          "CB06.10.1",
+          "771334805",
+          8,
+          "را"
+        ],
+        [
+          "CB06.10.1",
+          "771334805",
+          9,
+          "بنار"
+        ],
+        [
+          "CB06.10.1",
+          "771334805",
+          10,
+          "حب"
+        ],
+        [
+          "CB06.10.1",
+          "771334805",
+          11,
+          "سوختند"
+        ],
+        [
+          "CB06.10.1",
+          "771334805",
+          12,
+          "وقدم"
+        ]
+      ],
+      "text": "وبعضي ديگر بعنايت محبوب ازلي اين حجبات را بنار حب سوختند وقدم",
+      "judgments": [
+        [
+          3,
+          1,
+          12,
+          "And some others, by the favor of the eternal Beloved, burned these veils in the fire of love, and [a] step [follows]. The first half supplies the agents and means for the second half, which gives the marked object, fire, and verb. The last and step starts a continuation."
+        ],
+        [
+          3,
+          1,
+          12,
+          "‘And some others, by the favor of the eternal Beloved, burned these veils in the fire of love, and a step …’ The first half sets up the agents and their means. The second supplies the marked object, the fire phrase, and the finite verb before an unfinished coordination."
+        ]
+      ],
+      "overlap": [
+        1,
+        12
+      ]
+    },
+    "44CB3D": {
+      "batch": "sentences",
+      "case": "A-inside-middle",
+      "role": "written",
+      "loci": [
+        [
+          "DR27.26.2",
+          "663308203",
+          5,
+          "الخلد"
+        ],
+        [
+          "DR27.32.2",
+          "629400285",
+          5,
+          "الخلد"
+        ],
+        [
+          "DR27.39.1",
+          "814192169",
+          10,
+          "بينقاب"
+        ],
+        [
+          "DR27.26.1",
+          "663308203",
+          5,
+          "عن"
+        ],
+        [
+          "DR27.11.2",
+          "818625863",
+          6,
+          "هذا"
+        ],
+        [
+          "DR27.10.2",
+          "818625861",
+          5,
+          "الخلد"
+        ],
+        [
+          "DR27.19.1",
+          "931616719",
+          6,
+          "جمالها"
+        ],
+        [
+          "DR27.27.2",
+          "663308205",
+          5,
+          "الخلد"
+        ],
+        [
+          "DR27.38.1",
+          "814192167",
+          10,
+          "قرب"
+        ],
+        [
+          "DR27.22.1",
+          "141104955",
+          6,
+          "الخضيب"
+        ],
+        [
+          "DR27.6.2",
+          "384988703",
+          7,
+          "بشري"
+        ],
+        [
+          "DR27.35.1",
+          "814192161",
+          8,
+          "الي"
+        ]
+      ],
+      "text": "الخلد الخلد بينقاب عن هذا الخلد جمالها الخلد قرب الخضيب بشري الي",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Eternity or paradise repeats around a veil, this, her beauty, nearness, the dyed one, and good news. Local noun phrases lack a clear relation to one another."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘Eternity/paradise’ repeats and بينقاب could mean ‘with a veil.’ ‘From this’ is a short phrase but the words around it and final الي do not connect to a proposition."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "8D05AA": {
+      "batch": "sentences",
+      "case": "B-inside-middle",
+      "role": "written",
+      "loci": [
+        [
+          "CB06.10.2",
+          "771334805",
+          16,
+          "را"
+        ],
+        [
+          "CB06.11.2",
+          "771334807",
+          12,
+          "بغايت"
+        ],
+        [
+          "CB06.4.1",
+          "622557659",
+          20,
+          "الله"
+        ],
+        [
+          "CB06.2.3",
+          "622557655",
+          12,
+          "عن"
+        ],
+        [
+          "CB06.4.2",
+          "622557659",
+          11,
+          "ذكر"
+        ],
+        [
+          "CB06.5.1",
+          "352878523",
+          16,
+          "الحقيقه"
+        ],
+        [
+          "CB06.2.1",
+          "622557655",
+          12,
+          "افئدة"
+        ],
+        [
+          "CB06.9.3",
+          "771334803",
+          14,
+          "وظهور"
+        ],
+        [
+          "CB06.5.3",
+          "352878523",
+          7,
+          "نمايد"
+        ],
+        [
+          "CB06.3.1",
+          "622557657",
+          13,
+          "نار"
+        ],
+        [
+          "CB06.10.1",
+          "771334805",
+          8,
+          "را"
+        ],
+        [
+          "CB06.7.3",
+          "352878529",
+          10,
+          "كل"
+        ]
+      ],
+      "text": "را بغايت الله عن ذكر الحقيقه افئدة وظهور نمايد نار را كل",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Object marker, exceedingly, God, from, mention, reality, hearts, and appearance, makes, fire, object marker, all. The local verb and noun phrases do not align with the Persian object markers or Arabic preposition."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘Concerning mention of the truth,’ ‘hearts,’ and ‘and it appears’ are recognizable. ظهور نمايد can be read as ‘appears,’ but then ‘the fire’ marked by را has no verb to govern it."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "F43A67": {
+      "batch": "sentences",
+      "case": "B-inside-last",
+      "role": "intact",
+      "loci": [
+        [
+          "TU02.54.1",
+          "845151628",
+          1,
+          "سؤال"
+        ],
+        [
+          "TU02.54.1",
+          "845151628",
+          2,
+          "اخر"
+        ],
+        [
+          "TU02.54.1",
+          "845151628",
+          3,
+          "ايشان"
+        ],
+        [
+          "TU02.54.1",
+          "845151628",
+          4,
+          "الواح"
+        ],
+        [
+          "TU02.54.1",
+          "845151628",
+          5,
+          "منزله"
+        ],
+        [
+          "TU02.54.1",
+          "845151628",
+          6,
+          "انچه"
+        ],
+        [
+          "TU02.54.1",
+          "845151628",
+          7,
+          "زيارت"
+        ],
+        [
+          "TU02.54.1",
+          "845151628",
+          8,
+          "شده"
+        ],
+        [
+          "TU02.54.1",
+          "845151628",
+          9,
+          "اغلب"
+        ],
+        [
+          "TU02.54.1",
+          "845151628",
+          10,
+          "بلسان"
+        ],
+        [
+          "TU02.54.1",
+          "845151628",
+          11,
+          "عربي"
+        ],
+        [
+          "TU02.54.1",
+          "845151628",
+          12,
+          "بوده"
+        ]
+      ],
+      "text": "سؤال اخر ايشان الواح منزله انچه زيارت شده اغلب بلسان عربي بوده",
+      "judgments": [
+        [
+          3,
+          1,
+          12,
+          "Their final question: of the revealed tablets, those that have been read have mostly been in the Arabic language. The second half completes the relative restriction opened after tablets and gives the predicate of what was read."
+        ],
+        [
+          3,
+          1,
+          12,
+          "‘Their last question. Of the revealed tablets, whatever has been perused has mostly been in Arabic.’ The initial noun phrase serves as a heading. The past passive of perusing at the midpoint establishes the subject described by the later copula."
+        ]
+      ],
+      "overlap": [
+        1,
+        12
+      ]
+    },
+    "F5EEEF": {
+      "batch": "sentences",
+      "case": "A-across-last",
+      "role": "shuffle",
+      "loci": [
+        [
+          "DR32.1.2",
+          "625161626",
+          5,
+          "نيفزوديم"
+        ],
+        [
+          "DR16.12.5",
+          "814722094",
+          9,
+          "المخزون"
+        ],
+        [
+          "DR27.20.1",
+          "141104951",
+          6,
+          "الكونين"
+        ],
+        [
+          "DR12.28.1",
+          "626295693",
+          11,
+          "عجاب"
+        ],
+        [
+          "DR30.2.1",
+          "921662643",
+          10,
+          "نيارميدم"
+        ],
+        [
+          "DR16.17.8",
+          "446778904",
+          8,
+          "اية"
+        ],
+        [
+          "DR12.20.1",
+          "877847467",
+          9,
+          "عجاب"
+        ],
+        [
+          "DR33.3.1",
+          "120783452",
+          14,
+          "الله"
+        ],
+        [
+          "DR22.10.3",
+          "172276857",
+          8,
+          "وانعامك"
+        ],
+        [
+          "DR34.4.1",
+          "785837230",
+          12,
+          "الاولين"
+        ],
+        [
+          "DR12.17.1",
+          "877847461",
+          10,
+          "عجاب"
+        ],
+        [
+          "DR16.17.7",
+          "446778904",
+          6,
+          "معكم"
+        ]
+      ],
+      "text": "نيفزوديم المخزون الكونين عجاب نيارميدم اية عجاب الله وانعامك الاولين عجاب معكم",
+      "judgments": [
+        [
+          0,
+          0,
+          0,
+          "We did not add, the hidden, the two worlds, wonders, I did not rest, a sign, wondrous, God, Your favor, the ancients, wondrous, with you. No clear verb-complement or modifying links across the mixed string."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘I did not rest,’ ‘a verse/sign,’ ‘wonder,’ and ‘God’ are recognizable. Neither those labels nor ‘your favor’ has a stable connection to the surrounding clauses."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "74040B": {
+      "batch": "sentences",
+      "case": "A-inside-first",
+      "role": "alternate",
+      "loci": [
+        [
+          "DR10.1.3",
+          "443392519",
+          1,
+          "سر"
+        ],
+        [
+          "DR10.17.1",
+          "110978411",
+          1,
+          "ونادي"
+        ],
+        [
+          "DR10.21.2",
+          "110978419",
+          1,
+          "حينئذ"
+        ],
+        [
+          "DR10.3.2",
+          "471637143",
+          1,
+          "انتم"
+        ],
+        [
+          "DR10.30.2",
+          "462759477",
+          1,
+          "وتوقف"
+        ],
+        [
+          "DR10.21.1",
+          "110978419",
+          1,
+          "فلما"
+        ],
+        [
+          "DR10.28.2",
+          "462759473",
+          1,
+          "ووصاهم"
+        ],
+        [
+          "DR10.33.1",
+          "157800623",
+          1,
+          "فلما"
+        ],
+        [
+          "DR10.21.3",
+          "110978419",
+          1,
+          "فنفخ"
+        ],
+        [
+          "DR10.6.1",
+          "471637149",
+          1,
+          "ومن"
+        ],
+        [
+          "DR10.11.1",
+          "606564599",
+          1,
+          "وفيه"
+        ],
+        [
+          "DR10.9.1",
+          "606564595",
+          1,
+          "وفيه"
+        ]
+      ],
+      "text": "سر ونادي حينئذ انتم وتوقف فلما ووصاهم فلما فنفخ ومن وفيه وفيه",
+      "judgments": [
+        [
+          2,
+          2,
+          5,
+          "And he called out then, You [plural], and stopped. You is the beginning of his call before the next narrative verb. The when that follows does not find a clear continuation through the later repetitions."
+        ],
+        [
+          2,
+          2,
+          4,
+          "‘And then he called, “You …”’ Arabic verb, time adverb, and quoted pronoun can connect up to the interrupted call. The following ‘and he stopped, so when, and he instructed them, so when’ leaves the temporal subordinator unresolved twice."
+        ]
+      ],
+      "overlap": [
+        2,
+        4
+      ]
+    },
+    "D2A078": {
+      "batch": "sentences",
+      "case": "B-across-first",
+      "role": "length",
+      "loci": [
+        [
+          "CB02.75.2",
+          "295637952",
+          1,
+          "لن"
+        ],
+        [
+          "CB02.32.2",
+          "128605214",
+          1,
+          "بيش"
+        ],
+        [
+          "CB03.6.4",
+          "861833346",
+          1,
+          "واين"
+        ],
+        [
+          "CB07.40.2",
+          "189428894",
+          1,
+          "اينست"
+        ],
+        [
+          "CB03.4.4",
+          "861833342",
+          1,
+          "مست"
+        ],
+        [
+          "CB06.10.5",
+          "771334805",
+          1,
+          "بر"
+        ],
+        [
+          "CB03.8.1",
+          "861833340",
+          1,
+          "ديگر"
+        ],
+        [
+          "CB07.4.1",
+          "434805764",
+          1,
+          "وديگر"
+        ],
+        [
+          "CB02.10.3",
+          "350004923",
+          1,
+          "گفتند"
+        ],
+        [
+          "CB02.19.1",
+          "759071731",
+          1,
+          "عشق"
+        ],
+        [
+          "CB02.19.2",
+          "759071731",
+          1,
+          "حيوة"
+        ],
+        [
+          "CB05.3.1",
+          "502612925",
+          1,
+          "بايد"
+        ]
+      ],
+      "text": "لن بيش واين اينست مست بر ديگر وديگر گفتند عشق حيوة بايد",
+      "judgments": [
+        [
+          2,
+          7,
+          12,
+          "Another and another said that love of life is needed. This reads love and life as a Persian genitive construction with an unwritten linker, and needed as the predicate of the report. The preceding is this, drunk, upon has no clear attachment."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘This is it,’ ‘drunk,’ and ‘they said’ are recognizable. Arabic لن has no subjunctive verb and the final sequence with ‘love,’ ‘life,’ and ‘must’ has no stable reading in the supplied order."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "819D72": {
+      "batch": "sentences",
+      "case": "A-across-middle",
+      "role": "written",
+      "loci": [
+        [
+          "DR07.13.1",
+          "105765392",
+          11,
+          "وفيها"
+        ],
+        [
+          "DR28.5.6",
+          "265004645",
+          9,
+          "يشهد"
+        ],
+        [
+          "DR41.1.2",
+          "230832475",
+          10,
+          "اووا"
+        ],
+        [
+          "DR10.8.1",
+          "606564593",
+          7,
+          "الله"
+        ],
+        [
+          "DR34.5.1",
+          "497694342",
+          8,
+          "الي"
+        ],
+        [
+          "DR28.5.1",
+          "265004645",
+          9,
+          "هذا"
+        ],
+        [
+          "DR44.9.1",
+          "262328272",
+          12,
+          "والايقان"
+        ],
+        [
+          "DR22.9.12",
+          "172276855",
+          9,
+          "نسمات"
+        ],
+        [
+          "DR14.6.3",
+          "778754721",
+          8,
+          "والسماء"
+        ],
+        [
+          "DR27.41.1",
+          "433131003",
+          10,
+          "يمين"
+        ],
+        [
+          "DR23.5.3",
+          "649287935",
+          9,
+          "من"
+        ],
+        [
+          "DR16.14.4",
+          "814722098",
+          8,
+          "انزل"
+        ]
+      ],
+      "text": "وفيها يشهد اووا الله الي هذا والايقان نسمات والسماء يمين من انزل",
+      "judgments": [
+        [
+          0,
+          0,
+          0,
+          "And in it, he witnesses, an unclear form, God, to, this, and certainty, breezes, and heaven, right hand, from, sent down. The loose pronouns and prepositions cannot connect either verb coherently to both sides."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘And in it he bears witness’ is a short formula. اووا could be ‘they sought refuge’ or an imperative but does not link ‘God to this’ to the remaining nouns."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "853CF5": {
+      "batch": "sentences",
+      "case": "A-inside-middle",
+      "role": "alternate",
+      "loci": [
+        [
+          "DR27.37.2",
+          "814192165",
+          6,
+          "وجوهر"
+        ],
+        [
+          "DR27.12.1",
+          "818625865",
+          5,
+          "الغرفات"
+        ],
+        [
+          "DR27.26.1",
+          "663308203",
+          5,
+          "عن"
+        ],
+        [
+          "DR27.40.2",
+          "433131001",
+          7,
+          "يهدي"
+        ],
+        [
+          "DR27.6.2",
+          "384988703",
+          7,
+          "بشري"
+        ],
+        [
+          "DR27.9.2",
+          "384988709",
+          7,
+          "بشري"
+        ],
+        [
+          "DR27.8.2",
+          "384988707",
+          7,
+          "بشري"
+        ],
+        [
+          "DR27.35.1",
+          "814192161",
+          8,
+          "الي"
+        ],
+        [
+          "DR27.16.1",
+          "931616713",
+          6,
+          "غنت"
+        ],
+        [
+          "DR27.17.1",
+          "931616715",
+          6,
+          "شعر"
+        ],
+        [
+          "DR27.38.1",
+          "814192167",
+          10,
+          "قرب"
+        ],
+        [
+          "DR27.18.1",
+          "931616717",
+          8,
+          "العالمين"
+        ]
+      ],
+      "text": "وجوهر الغرفات عن يهدي بشري بشري بشري الي غنت شعر قرب العالمين",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "The essence of chambers, from, he guides, good news repeated, to, she sang, verse, nearness, the worlds. He guides and she sang sit between formulaic nouns and unattached prepositions. The proposed song or destination is unclear."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘And the essence of the chambers,’ ‘guides,’ and three readings of ‘glad tidings’ are recognizable. عن يهدي and الي غنت place prepositions before finite verbs, with no clear linking construction."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "831454": {
+      "batch": "sentences",
+      "case": "A-across-middle",
+      "role": "alternate",
+      "loci": [
+        [
+          "DR15.2.2",
+          "778754726",
+          13,
+          "به"
+        ],
+        [
+          "DR31.3.2",
+          "333786574",
+          8,
+          "گريستند"
+        ],
+        [
+          "DR06.1.2",
+          "501063916",
+          14,
+          "باسم"
+        ],
+        [
+          "DR35.8.1",
+          "921562170",
+          12,
+          "الله"
+        ],
+        [
+          "DR18.1.1",
+          "217732056",
+          13,
+          "علي"
+        ],
+        [
+          "DR29.13.4",
+          "234678659",
+          12,
+          "الاعمي"
+        ],
+        [
+          "DR29.3.2",
+          "390629239",
+          9,
+          "الاعظم"
+        ],
+        [
+          "DR32.2.2",
+          "625161628",
+          14,
+          "باشند"
+        ],
+        [
+          "DR23.3.2",
+          "649287931",
+          17,
+          "ملا"
+        ],
+        [
+          "DR23.8.1",
+          "582576481",
+          11,
+          "القدس"
+        ],
+        [
+          "DR16.4.4",
+          "298709288",
+          9,
+          "هذا"
+        ],
+        [
+          "DR45.1.1",
+          "340085452",
+          12,
+          "واستبرك"
+        ]
+      ],
+      "text": "به گريستند باسم الله علي الاعمي الاعظم باشند ملا القدس هذا واستبرك",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "They wept follows a stranded Persian preposition. In the name of God and the remaining titles are recognizable, but they do not supply its complement or a clear clause for they be."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘In the name of God’ is a formula. The prior به and ‘they wept’ do not connect to its position, and الاعمي appears literally to mean ‘the blind one,’ with no reliable syntax through the following Persian verb."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "98CF2B": {
+      "batch": "sentences",
+      "case": "A-inside-middle",
+      "role": "reverse",
+      "loci": [
+        [
+          "DR27.35.1",
+          "814192161",
+          8,
+          "الي"
+        ],
+        [
+          "DR27.6.2",
+          "384988703",
+          7,
+          "بشري"
+        ],
+        [
+          "DR27.22.1",
+          "141104955",
+          6,
+          "الخضيب"
+        ],
+        [
+          "DR27.38.1",
+          "814192167",
+          10,
+          "قرب"
+        ],
+        [
+          "DR27.27.2",
+          "663308205",
+          5,
+          "الخلد"
+        ],
+        [
+          "DR27.19.1",
+          "931616719",
+          6,
+          "جمالها"
+        ],
+        [
+          "DR27.10.2",
+          "818625861",
+          5,
+          "الخلد"
+        ],
+        [
+          "DR27.11.2",
+          "818625863",
+          6,
+          "هذا"
+        ],
+        [
+          "DR27.26.1",
+          "663308203",
+          5,
+          "عن"
+        ],
+        [
+          "DR27.39.1",
+          "814192169",
+          10,
+          "بينقاب"
+        ],
+        [
+          "DR27.32.2",
+          "629400285",
+          5,
+          "الخلد"
+        ],
+        [
+          "DR27.26.2",
+          "663308203",
+          5,
+          "الخلد"
+        ]
+      ],
+      "text": "الي بشري الخضيب قرب الخلد جمالها الخلد هذا عن بينقاب الخلد الخلد",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "To, good news, the dyed one, nearness to eternity, her beauty, eternity, this, from, by a veil, eternity, eternity. Some genitives fit, with no clear structure for the opening to or the final prepositions."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘Near eternity/paradise’ is a stock locative. بشري could be ‘glad tidings’ or ‘my good news’ and بينقاب could be ‘with a veil,’ but ‘this, from’ and repeated ‘eternity’ give no stable clause."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "8B09D5": {
+      "batch": "sentences",
+      "case": "B-across-last",
+      "role": "shuffle",
+      "loci": [
+        [
+          "CB03.6.6",
+          "861833346",
+          10,
+          "نگردد"
+        ],
+        [
+          "CB02.92.2",
+          "785204390",
+          11,
+          "مولاك"
+        ],
+        [
+          "CB07.4.1",
+          "434805764",
+          5,
+          "امرت"
+        ],
+        [
+          "CB04.3.1",
+          "537447611",
+          12,
+          "وفؤادك"
+        ],
+        [
+          "CB05.4.1",
+          "502612927",
+          13,
+          "نيايد"
+        ],
+        [
+          "CB02.19.1",
+          "759071731",
+          6,
+          "نخواهد"
+        ],
+        [
+          "CB07.3.1",
+          "656880323",
+          6,
+          "برگشتي"
+        ],
+        [
+          "CB02.77.5",
+          "934535144",
+          9,
+          "گردد"
+        ],
+        [
+          "CB02.20.3",
+          "260613829",
+          9,
+          "بشكرد"
+        ],
+        [
+          "CB02.45.4",
+          "017249727",
+          8,
+          "اثباته"
+        ],
+        [
+          "CB02.92.4",
+          "785204390",
+          10,
+          "الخلق"
+        ],
+        [
+          "CB02.80.3",
+          "215506730",
+          11,
+          "معلوم"
+        ]
+      ],
+      "text": "نگردد مولاك امرت وفؤادك نيايد نخواهد برگشتي گردد بشكرد اثباته الخلق معلوم",
+      "judgments": [
+        [
+          2,
+          5,
+          8,
+          "May a return fail to come or to occur. Reads the two negative verbs with the postposed return and takes occurs as the complement of the second. The neighboring Arabic nouns and commands break the connection."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘May it not become,’ ‘your lord,’ ‘your affair,’ ‘your heart,’ and ‘may it not come’ are recognizable. No stable punctuation or grammar links all of them to a clear predication. بشكرد is uncertain."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "789B56": {
+      "batch": "sentences",
+      "case": "A-inside-first",
+      "role": "shuffle",
+      "loci": [
+        [
+          "DR31.10.2",
+          "519725068",
+          1,
+          "دلرا"
+        ],
+        [
+          "DR31.6.3",
+          "333786570",
+          1,
+          "قسم"
+        ],
+        [
+          "DR31.17.1",
+          "625161622",
+          1,
+          "باري"
+        ],
+        [
+          "DR31.2.1",
+          "333786572",
+          1,
+          "شئونات"
+        ],
+        [
+          "DR31.3.2",
+          "333786574",
+          1,
+          "بقسمي"
+        ],
+        [
+          "DR31.15.2",
+          "573286668",
+          1,
+          "غلام"
+        ],
+        [
+          "DR31.13.2",
+          "573286664",
+          1,
+          "وجود"
+        ],
+        [
+          "DR31.11.1",
+          "519725060",
+          1,
+          "اي"
+        ],
+        [
+          "DR31.14.1",
+          "573286666",
+          1,
+          "اي"
+        ],
+        [
+          "DR31.14.3",
+          "573286666",
+          1,
+          "بلي"
+        ],
+        [
+          "DR31.5.3",
+          "333786578",
+          1,
+          "بلي"
+        ],
+        [
+          "DR31.1.1",
+          "967473900",
+          1,
+          "اي"
+        ]
+      ],
+      "text": "دلرا قسم باري شئونات بقسمي غلام وجود اي اي بلي بلي اي",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "The heart as object, oath, the Creator, aspects, by my oath, servant, existence, O O, yes yes, O. Calls and oath language leave the heart ungoverned."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘The heart’ marked as object, ‘anyway,’ ‘aspects,’ and ‘yes, yes’ are recognizable. The repeated addresses have no stable addressee or clause around them."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "CFD71D": {
+      "batch": "sentences",
+      "case": "A-inside-first",
+      "role": "intact",
+      "loci": [
+        [
+          "DR31.3.1",
+          "333786574",
+          1,
+          "اي"
+        ],
+        [
+          "DR31.3.1",
+          "333786574",
+          2,
+          "مريم"
+        ],
+        [
+          "DR31.3.1",
+          "333786574",
+          3,
+          "از"
+        ],
+        [
+          "DR31.3.1",
+          "333786574",
+          4,
+          "ارض"
+        ],
+        [
+          "DR31.3.1",
+          "333786574",
+          5,
+          "طا"
+        ],
+        [
+          "DR31.3.1",
+          "333786574",
+          6,
+          "بعد"
+        ],
+        [
+          "DR31.3.1",
+          "333786574",
+          7,
+          "از"
+        ],
+        [
+          "DR31.3.1",
+          "333786574",
+          8,
+          "ابتلاي"
+        ],
+        [
+          "DR31.3.1",
+          "333786574",
+          9,
+          "لا"
+        ],
+        [
+          "DR31.3.1",
+          "333786574",
+          10,
+          "يحصي"
+        ],
+        [
+          "DR31.3.1",
+          "333786574",
+          11,
+          "بعراق"
+        ],
+        [
+          "DR31.3.1",
+          "333786574",
+          12,
+          "عرب"
+        ]
+      ],
+      "text": "اي مريم از ارض طا بعد از ابتلاي لا يحصي بعراق عرب",
+      "judgments": [
+        [
+          3,
+          1,
+          12,
+          "O Mary, from the land of Ṭā, after an ordeal beyond counting, in Arab Iraq. The address is followed by origin, time, and place. The Arabic cannot be counted modifies the Persian ordeal, and the final location can locate that ordeal."
+        ],
+        [
+          2,
+          1,
+          12,
+          "‘O Mary, from the land of Ṭā, after a trial without number, to Arab Iraq.’ The address and locative frame carry into the timing phrase, the Arabic relative description of the trial, and the second Persian prepositional phrase. The verb of movement remains outside the span."
+        ]
+      ],
+      "overlap": [
+        1,
+        12
+      ]
+    },
+    "DCE028": {
+      "batch": "sentences",
+      "case": "A-across-middle",
+      "role": "intact",
+      "loci": [
+        [
+          "DR07.13.1",
+          "105765392",
+          1,
+          "اياكم"
+        ],
+        [
+          "DR07.13.1",
+          "105765392",
+          2,
+          "يا"
+        ],
+        [
+          "DR07.13.1",
+          "105765392",
+          3,
+          "قوم"
+        ],
+        [
+          "DR07.13.1",
+          "105765392",
+          4,
+          "ان"
+        ],
+        [
+          "DR07.13.1",
+          "105765392",
+          5,
+          "تحرموا"
+        ],
+        [
+          "DR07.13.1",
+          "105765392",
+          6,
+          "انفسكم"
+        ],
+        [
+          "DR07.13.1",
+          "105765392",
+          7,
+          "من"
+        ],
+        [
+          "DR07.13.1",
+          "105765392",
+          8,
+          "نفحات"
+        ],
+        [
+          "DR07.13.1",
+          "105765392",
+          9,
+          "هذه"
+        ],
+        [
+          "DR07.13.1",
+          "105765392",
+          10,
+          "الايام"
+        ],
+        [
+          "DR07.13.1",
+          "105765392",
+          11,
+          "وفيها"
+        ],
+        [
+          "DR07.13.1",
+          "105765392",
+          12,
+          "تهب"
+        ]
+      ],
+      "text": "اياكم يا قوم ان تحرموا انفسكم من نفحات هذه الايام وفيها تهب",
+      "judgments": [
+        [
+          3,
+          1,
+          12,
+          "Beware, O people, of depriving yourselves of the breezes of these days, in which [they] blow. The object yourselves closes the first six words and of the breezes supplies what they would forgo. In them points to the days and the final verb naturally takes the breezes as its subject."
+        ],
+        [
+          3,
+          1,
+          12,
+          "‘Beware, O people, of depriving yourselves of the breezes of these days, during which [they/it] blow.’ The imperative warning governs the deprivation clause and its prepositional complement, and وفيها refers back to the days within which the blowing occurs."
+        ]
+      ],
+      "overlap": [
+        1,
+        12
+      ]
+    },
+    "4D643C": {
+      "batch": "sentences",
+      "case": "A-inside-middle",
+      "role": "shuffle",
+      "loci": [
+        [
+          "DR27.38.1",
+          "814192167",
+          10,
+          "قرب"
+        ],
+        [
+          "DR27.10.2",
+          "818625861",
+          5,
+          "الخلد"
+        ],
+        [
+          "DR27.6.2",
+          "384988703",
+          7,
+          "بشري"
+        ],
+        [
+          "DR27.39.1",
+          "814192169",
+          10,
+          "بينقاب"
+        ],
+        [
+          "DR27.22.1",
+          "141104955",
+          6,
+          "الخضيب"
+        ],
+        [
+          "DR27.11.2",
+          "818625863",
+          6,
+          "هذا"
+        ],
+        [
+          "DR27.26.1",
+          "663308203",
+          5,
+          "عن"
+        ],
+        [
+          "DR27.35.1",
+          "814192161",
+          8,
+          "الي"
+        ],
+        [
+          "DR27.26.2",
+          "663308203",
+          5,
+          "الخلد"
+        ],
+        [
+          "DR27.19.1",
+          "931616719",
+          6,
+          "جمالها"
+        ],
+        [
+          "DR27.27.2",
+          "663308205",
+          5,
+          "الخلد"
+        ],
+        [
+          "DR27.32.2",
+          "629400285",
+          5,
+          "الخلد"
+        ]
+      ],
+      "text": "قرب الخلد بشري بينقاب الخضيب هذا عن الي الخلد جمالها الخلد الخلد",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Nearness to eternity, good news, by a veil, the dyed one, this, from, to, eternity, her beauty, eternity, eternity. A chain of nouns and conflicting prepositions leaves the proposed good news unidentified."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘Near paradise,’ ‘glad tidings,’ and ‘this’ are recognizable. بينقاب could mean ‘with a veil,’ but عن الي are adjacent incompatible prepositions and no predicate links these nouns."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "0824CD": {
+      "batch": "sentences",
+      "case": "A-across-last",
+      "role": "alternate",
+      "loci": [
+        [
+          "DR31.5.4",
+          "333786578",
+          14,
+          "كند"
+        ],
+        [
+          "DR22.9.10",
+          "172276855",
+          10,
+          "ذكرك"
+        ],
+        [
+          "DR44.7.2",
+          "168722648",
+          5,
+          "الرحمن"
+        ],
+        [
+          "DR27.5.1",
+          "384988701",
+          8,
+          "حفيظ"
+        ],
+        [
+          "DR12.27.1",
+          "626295691",
+          10,
+          "عجاب"
+        ],
+        [
+          "DR15.8.1",
+          "398472158",
+          7,
+          "الاكوان"
+        ],
+        [
+          "DR44.5.2",
+          "168722644",
+          8,
+          "الزمان"
+        ],
+        [
+          "DR32.14.3",
+          "722277584",
+          6,
+          "الارض"
+        ],
+        [
+          "DR10.11.2",
+          "606564599",
+          6,
+          "الكريم"
+        ],
+        [
+          "DR10.20.2",
+          "110978417",
+          7,
+          "العظيم"
+        ],
+        [
+          "DR42.7.2",
+          "563878862",
+          7,
+          "العارفين"
+        ],
+        [
+          "DR32.6.1",
+          "570220678",
+          8,
+          "الكتاب"
+        ]
+      ],
+      "text": "كند ذكرك الرحمن حفيظ عجاب الاكوان الزمان الارض الكريم العظيم العارفين الكتاب",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Does, your remembrance, the Merciful, guarding, wondrous, the worlds, time, earth, the noble, the great, the knowing, the book. Apposition and titles are possible locally, with no clear syntax across the run."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘May he do,’ ‘your remembrance,’ ‘the All-Merciful,’ and a chain of epithets and nouns are recognizable. Nothing establishes a definite clause relating the worlds, time, earth, knowers, and book."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "95FF74": {
+      "batch": "sentences",
+      "case": "A-across-first",
+      "role": "length",
+      "loci": [
+        [
+          "DR22.9.10",
+          "172276855",
+          1,
+          "فلك"
+        ],
+        [
+          "DR35.2.4",
+          "335069538",
+          1,
+          "وهذه"
+        ],
+        [
+          "DR42.4.2",
+          "638312486",
+          1,
+          "فيا"
+        ],
+        [
+          "DR06.3.3",
+          "501063910",
+          1,
+          "تعلم"
+        ],
+        [
+          "DR07.3.2",
+          "864427032",
+          1,
+          "فيا"
+        ],
+        [
+          "DR10.3.3",
+          "471637143",
+          1,
+          "سبحان"
+        ],
+        [
+          "DR12.2.1",
+          "203164291",
+          1,
+          "وانصعقت"
+        ],
+        [
+          "DR12.11.1",
+          "399759409",
+          1,
+          "وسطعت"
+        ],
+        [
+          "DR12.17.1",
+          "877847461",
+          1,
+          "واعطت"
+        ],
+        [
+          "DR27.26.1",
+          "663308203",
+          1,
+          "وشقت"
+        ],
+        [
+          "DR27.38.2",
+          "814192167",
+          1,
+          "اگر"
+        ],
+        [
+          "DR30.2.1",
+          "921662643",
+          1,
+          "در"
+        ]
+      ],
+      "text": "فلك وهذه فيا تعلم فيا سبحان وانصعقت وسطعت واعطت وشقت اگر در",
+      "judgments": [
+        [
+          2,
+          7,
+          10,
+          "And she was thunderstruck, shone, gave, and split. The four feminine verbs can narrate successive actions by one subject supplied outside the span. There is no clear antecedent in the preceding invocation, and the following if in opens an unfinished Persian condition."
+        ],
+        [
+          2,
+          7,
+          10,
+          "‘And she/it was struck down, shone, gave, and split/tore.’ The inflected Arabic verbs can share a feminine subject. ‘Glory’ before them supplies no such subject and ‘if in’ after them is an unfinished Persian shift."
+        ]
+      ],
+      "overlap": [
+        7,
+        10
+      ]
+    },
+    "8F520E": {
+      "batch": "sentences",
+      "case": "B-across-last",
+      "role": "written",
+      "loci": [
+        [
+          "CB02.92.4",
+          "785204390",
+          10,
+          "الخلق"
+        ],
+        [
+          "CB02.19.1",
+          "759071731",
+          6,
+          "نخواهد"
+        ],
+        [
+          "CB07.4.1",
+          "434805764",
+          5,
+          "امرت"
+        ],
+        [
+          "CB05.4.1",
+          "502612927",
+          13,
+          "نيايد"
+        ],
+        [
+          "CB02.45.4",
+          "017249727",
+          8,
+          "اثباته"
+        ],
+        [
+          "CB07.3.1",
+          "656880323",
+          6,
+          "برگشتي"
+        ],
+        [
+          "CB02.92.2",
+          "785204390",
+          11,
+          "مولاك"
+        ],
+        [
+          "CB02.20.3",
+          "260613829",
+          9,
+          "بشكرد"
+        ],
+        [
+          "CB03.6.6",
+          "861833346",
+          10,
+          "نگردد"
+        ],
+        [
+          "CB02.80.3",
+          "215506730",
+          11,
+          "معلوم"
+        ],
+        [
+          "CB04.3.1",
+          "537447611",
+          12,
+          "وفؤادك"
+        ],
+        [
+          "CB02.77.5",
+          "934535144",
+          9,
+          "گردد"
+        ]
+      ],
+      "text": "الخلق نخواهد امرت نيايد اثباته برگشتي مولاك بشكرد نگردد معلوم وفؤادك گردد",
+      "judgments": [
+        [
+          2,
+          9,
+          10,
+          "[It] does not become known. An inverted Persian predication with known after the negative verb. The following and your heart may start another clause but leaves it without a complement, and the preceding verbs do not connect."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘Creation will not,’ ‘your affair may not come,’ and ‘you returned’ do not combine syntactically. ‘Your heart may become’ lacks a predicate before it ends and بشكرد is uncertain."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "1FE277": {
+      "batch": "sentences",
+      "case": "B-inside-first",
+      "role": "shuffle",
+      "loci": [
+        [
+          "CB02.65.3",
+          "805080559",
+          1,
+          "گاهي"
+        ],
+        [
+          "CB02.80.3",
+          "215506730",
+          1,
+          "وان"
+        ],
+        [
+          "CB02.10.5",
+          "350004923",
+          1,
+          "گفت"
+        ],
+        [
+          "CB02.77.5",
+          "934535144",
+          1,
+          "اگر"
+        ],
+        [
+          "CB02.88.3",
+          "417588153",
+          1,
+          "اگر"
+        ],
+        [
+          "CB02.25.4",
+          "613997204",
+          1,
+          "بيك"
+        ],
+        [
+          "CB02.73.2",
+          "256193158",
+          1,
+          "از"
+        ],
+        [
+          "CB02.20.3",
+          "260613829",
+          1,
+          "نهنگ"
+        ],
+        [
+          "CB02.77.3",
+          "934535144",
+          1,
+          "اين"
+        ],
+        [
+          "CB02.92.2",
+          "785204390",
+          1,
+          "ك"
+        ],
+        [
+          "CB02.25.5",
+          "613997204",
+          1,
+          "طبيبان"
+        ],
+        [
+          "CB02.32.2",
+          "128605214",
+          1,
+          "بيش"
+        ]
+      ],
+      "text": "گاهي وان گفت اگر اگر بيك از نهنگ اين ك طبيبان بيش",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Sometimes and that one said, if if, to one, from the whale, this, that, the physicians, more. Said offers a short reporting formula, but its apparent content never reaches a connected idea."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘Sometimes,’ ‘and that,’ ‘said,’ ‘from a whale,’ and ‘physicians’ are recognizable. Consecutive ‘if if’ and the unaccounted-for demonstratives prevent a specific thought."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "8BF063": {
+      "batch": "sentences",
+      "case": "B-inside-middle",
+      "role": "reverse",
+      "loci": [
+        [
+          "CB06.7.3",
+          "352878529",
+          10,
+          "كل"
+        ],
+        [
+          "CB06.10.1",
+          "771334805",
+          8,
+          "را"
+        ],
+        [
+          "CB06.3.1",
+          "622557657",
+          13,
+          "نار"
+        ],
+        [
+          "CB06.5.3",
+          "352878523",
+          7,
+          "نمايد"
+        ],
+        [
+          "CB06.9.3",
+          "771334803",
+          14,
+          "وظهور"
+        ],
+        [
+          "CB06.2.1",
+          "622557655",
+          12,
+          "افئدة"
+        ],
+        [
+          "CB06.5.1",
+          "352878523",
+          16,
+          "الحقيقه"
+        ],
+        [
+          "CB06.4.2",
+          "622557659",
+          11,
+          "ذكر"
+        ],
+        [
+          "CB06.2.3",
+          "622557655",
+          12,
+          "عن"
+        ],
+        [
+          "CB06.4.1",
+          "622557659",
+          20,
+          "الله"
+        ],
+        [
+          "CB06.11.2",
+          "771334807",
+          12,
+          "بغايت"
+        ],
+        [
+          "CB06.10.2",
+          "771334805",
+          16,
+          "را"
+        ]
+      ],
+      "text": "كل را نار نمايد وظهور افئدة الحقيقه ذكر عن الله بغايت را",
+      "judgments": [
+        [
+          2,
+          1,
+          4,
+          "[He or it] makes all into fire. The object marker connects all to the verb with fire as its result. And the appearance introduces a further noun without a clear predicate here."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘All’ marked as object, ‘fire,’ ‘would show,’ and ‘appearance of hearts’ can be recognized. The first three do not express a stable subject-object relation, and the final object marker has no readable role."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "8330A6": {
+      "batch": "sentences",
+      "case": "B-inside-last",
+      "role": "alternate",
+      "loci": [
+        [
+          "CB02.92.2",
+          "785204390",
+          11,
+          "مولاك"
+        ],
+        [
+          "CB02.9.2",
+          "023119229",
+          9,
+          "ماندهاند"
+        ],
+        [
+          "CB02.25.5",
+          "613997204",
+          9,
+          "جستند"
+        ],
+        [
+          "CB02.83.2",
+          "035444136",
+          10,
+          "الظهور"
+        ],
+        [
+          "CB02.32.2",
+          "128605214",
+          7,
+          "نيست"
+        ],
+        [
+          "CB02.75.1",
+          "295637952",
+          10,
+          "ميزند"
+        ],
+        [
+          "CB02.10.1",
+          "350004923",
+          8,
+          "گرفت"
+        ],
+        [
+          "CB02.19.1",
+          "759071731",
+          6,
+          "نخواهد"
+        ],
+        [
+          "CB02.80.3",
+          "215506730",
+          11,
+          "معلوم"
+        ],
+        [
+          "CB02.18.2",
+          "593435725",
+          8,
+          "يابي"
+        ],
+        [
+          "CB02.73.2",
+          "256193158",
+          12,
+          "مپسند"
+        ],
+        [
+          "CB02.32.1",
+          "128605214",
+          13,
+          "والمحبوب"
+        ]
+      ],
+      "text": "مولاك ماندهاند جستند الظهور نيست ميزند گرفت نخواهد معلوم يابي مپسند والمحبوب",
+      "judgments": [
+        [
+          2,
+          1,
+          2,
+          "Your master, they have remained. Tentatively the second word predicates remaining with honorific plural agreement. Sought, manifestation, and the cluster of downstream verbs cannot be assigned roles in this clause."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘Your lord,’ ‘they have remained,’ ‘they sought,’ ‘is not,’ and ‘it strikes’ can be recognized. Changing number and tense plus the Arabic الظهور leave no stable structure."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "90EFDF": {
+      "batch": "sentences",
+      "case": "A-across-middle",
+      "role": "shuffle",
+      "loci": [
+        [
+          "DR23.5.3",
+          "649287935",
+          9,
+          "من"
+        ],
+        [
+          "DR22.9.12",
+          "172276855",
+          9,
+          "نسمات"
+        ],
+        [
+          "DR10.8.1",
+          "606564593",
+          7,
+          "الله"
+        ],
+        [
+          "DR14.6.3",
+          "778754721",
+          8,
+          "والسماء"
+        ],
+        [
+          "DR28.5.1",
+          "265004645",
+          9,
+          "هذا"
+        ],
+        [
+          "DR27.41.1",
+          "433131003",
+          10,
+          "يمين"
+        ],
+        [
+          "DR28.5.6",
+          "265004645",
+          9,
+          "يشهد"
+        ],
+        [
+          "DR41.1.2",
+          "230832475",
+          10,
+          "اووا"
+        ],
+        [
+          "DR07.13.1",
+          "105765392",
+          11,
+          "وفيها"
+        ],
+        [
+          "DR16.14.4",
+          "814722098",
+          8,
+          "انزل"
+        ],
+        [
+          "DR44.9.1",
+          "262328272",
+          12,
+          "والايقان"
+        ],
+        [
+          "DR34.5.1",
+          "497694342",
+          8,
+          "الي"
+        ]
+      ],
+      "text": "من نسمات الله والسماء هذا يمين يشهد اووا وفيها انزل والايقان الي",
+      "judgments": [
+        [
+          0,
+          0,
+          0,
+          "From breezes of God and heaven, this, a right hand or oath, he testifies, an unclear form, therein, sent down, certainty, to. The demonstrative, witnessing and sending down do not share a clear grammatical relation."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘From the breezes of God’ is a stock prepositional phrase. ‘And the sky, this, right hand, witnesses’ gives no connected predication through اووا, possibly ‘they sought refuge.’"
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "184045": {
+      "batch": "sentences",
+      "case": "B-across-middle",
+      "role": "reverse",
+      "loci": [
+        [
+          "CB02.20.4",
+          "260613829",
+          5,
+          "قلبش"
+        ],
+        [
+          "CB02.50.1",
+          "263444419",
+          2,
+          "بسيار"
+        ],
+        [
+          "CB02.77.1",
+          "934535144",
+          5,
+          "است"
+        ],
+        [
+          "CB07.25.1",
+          "696714040",
+          5,
+          "البته"
+        ],
+        [
+          "CB02.25.3",
+          "613997204",
+          6,
+          "گشته"
+        ],
+        [
+          "CB02.19.2",
+          "759071731",
+          4,
+          "بيند"
+        ],
+        [
+          "CB02.18.2",
+          "593435725",
+          4,
+          "بيني"
+        ],
+        [
+          "CB02.32.2",
+          "128605214",
+          4,
+          "گفتن"
+        ],
+        [
+          "CB02.88.3",
+          "417588153",
+          3,
+          "يافت"
+        ],
+        [
+          "CB07.16.1",
+          "134420752",
+          4,
+          "بسيار"
+        ],
+        [
+          "CB02.25.4",
+          "613997204",
+          5,
+          "جان"
+        ],
+        [
+          "CB04.6.1",
+          "537447617",
+          5,
+          "لجة"
+        ]
+      ],
+      "text": "قلبش بسيار است البته گشته بيند بيني گفتن يافت بسيار جان لجة",
+      "judgments": [
+        [
+          2,
+          1,
+          3,
+          "His heart is much or great. The possessed heart is the subject and much the predicative adjective. Certainly could point in either direction, but the following become, sees, you see lacks a recoverable join."
+        ],
+        [
+          2,
+          1,
+          3,
+          "‘His/her heart is much/great.’ The possessive subject, quantity predicate, and copula form a Persian clause. ‘Of course, become, may see’ does not continue that thought grammatically."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "44E0D9": {
+      "batch": "sentences",
+      "case": "B-across-last",
+      "role": "reverse",
+      "loci": [
+        [
+          "CB02.77.5",
+          "934535144",
+          9,
+          "گردد"
+        ],
+        [
+          "CB04.3.1",
+          "537447611",
+          12,
+          "وفؤادك"
+        ],
+        [
+          "CB02.80.3",
+          "215506730",
+          11,
+          "معلوم"
+        ],
+        [
+          "CB03.6.6",
+          "861833346",
+          10,
+          "نگردد"
+        ],
+        [
+          "CB02.20.3",
+          "260613829",
+          9,
+          "بشكرد"
+        ],
+        [
+          "CB02.92.2",
+          "785204390",
+          11,
+          "مولاك"
+        ],
+        [
+          "CB07.3.1",
+          "656880323",
+          6,
+          "برگشتي"
+        ],
+        [
+          "CB02.45.4",
+          "017249727",
+          8,
+          "اثباته"
+        ],
+        [
+          "CB05.4.1",
+          "502612927",
+          13,
+          "نيايد"
+        ],
+        [
+          "CB07.4.1",
+          "434805764",
+          5,
+          "امرت"
+        ],
+        [
+          "CB02.19.1",
+          "759071731",
+          6,
+          "نخواهد"
+        ],
+        [
+          "CB02.92.4",
+          "785204390",
+          10,
+          "الخلق"
+        ]
+      ],
+      "text": "گردد وفؤادك معلوم نگردد بشكرد مولاك برگشتي اثباته نيايد امرت نخواهد الخلق",
+      "judgments": [
+        [
+          2,
+          2,
+          4,
+          "And may your heart not become known. The Arabic possessed noun can serve as subject of the two Persian words meaning fail to become known. The before and after verbs and scattered possessives do not extend it."
+        ],
+        [
+          2,
+          2,
+          4,
+          "‘And may your heart not become known.’ The Arabic possessive subject and Persian negative predicate have a possible mixed-language reading. The following obscure بشكرد has no clear attachment."
+        ]
+      ],
+      "overlap": [
+        2,
+        4
+      ]
+    },
+    "5B42EB": {
+      "batch": "sentences",
+      "case": "B-inside-last",
+      "role": "length",
+      "loci": [
+        [
+          "CB02.88.3",
+          "417588153",
+          6,
+          "ايد"
+        ],
+        [
+          "CB02.50.1",
+          "263444419",
+          4,
+          "بيشمار"
+        ],
+        [
+          "CB02.50.3",
+          "263444419",
+          4,
+          "الجاهلون"
+        ],
+        [
+          "CB02.75.2",
+          "295637952",
+          7,
+          "لنا"
+        ],
+        [
+          "CB02.32.2",
+          "128605214",
+          7,
+          "نيست"
+        ],
+        [
+          "CB02.10.3",
+          "350004923",
+          7,
+          "ميجويم"
+        ],
+        [
+          "CB02.19.1",
+          "759071731",
+          6,
+          "نخواهد"
+        ],
+        [
+          "CB02.19.2",
+          "759071731",
+          8,
+          "جويد"
+        ],
+        [
+          "CB02.18.2",
+          "593435725",
+          8,
+          "يابي"
+        ],
+        [
+          "CB02.10.1",
+          "350004923",
+          8,
+          "گرفت"
+        ],
+        [
+          "CB02.24.2",
+          "247147122",
+          9,
+          "كند"
+        ],
+        [
+          "CB02.56.3",
+          "044779399",
+          9,
+          "است"
+        ]
+      ],
+      "text": "ايد بيشمار الجاهلون لنا نيست ميجويم نخواهد جويد يابي گرفت كند است",
+      "judgments": [
+        [
+          2,
+          5,
+          8,
+          "[It] is absent. I seek [it]. [He] will not seek [it]. Persian permits the missing subjects and objects, but the referents and the join between these successive predicates are uncertain. The following find, took, do, is does not extend the thought."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘Countless,’ ‘the ignorant,’ ‘for us,’ ‘I seek,’ and ‘he may seek’ are recognizable. The alternation of finite predicates and ‘is’ does not supply a stable proposition with them."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "6C8BBD": {
+      "batch": "sentences",
+      "case": "A-across-first",
+      "role": "alternate",
+      "loci": [
+        [
+          "DR38.5.3",
+          "104048014",
+          1,
+          "ورضيت"
+        ],
+        [
+          "DR29.8.1",
+          "438953419",
+          1,
+          "وانا"
+        ],
+        [
+          "DR14.5.3",
+          "802386309",
+          1,
+          "كل"
+        ],
+        [
+          "DR27.11.1",
+          "818625863",
+          1,
+          "فلما"
+        ],
+        [
+          "DR17.5.3",
+          "978049666",
+          1,
+          "انك"
+        ],
+        [
+          "DR16.18.1",
+          "446778906",
+          1,
+          "لك"
+        ],
+        [
+          "DR10.26.1",
+          "863282229",
+          1,
+          "ثم"
+        ],
+        [
+          "DR32.12.1",
+          "371203240",
+          1,
+          "بگو"
+        ],
+        [
+          "DR44.22.1",
+          "342745248",
+          1,
+          "ان"
+        ],
+        [
+          "DR12.5.1",
+          "203164297",
+          1,
+          "واشرقت"
+        ],
+        [
+          "DR44.4.1",
+          "168722642",
+          1,
+          "وفيها"
+        ],
+        [
+          "DR03.6.2",
+          "257029821",
+          1,
+          "اي"
+        ]
+      ],
+      "text": "ورضيت وانا كل فلما انك لك ثم بگو ان واشرقت وفيها اي",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "And I was pleased, while I, all, then when, that you, for you, then, say, that, and she shone, and therein, O. The opening verb is isolated and the particle after say cannot securely introduce and she shone."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘And I was pleased, and I …’ is an unfinished formula. فلما انك does not introduce a clear temporal clause, and Persian ‘say’ has no coherent continuation through the Arabic verbs."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "2E110C": {
+      "batch": "sentences",
+      "case": "B-inside-middle",
+      "role": "shuffle",
+      "loci": [
+        [
+          "CB06.10.1",
+          "771334805",
+          8,
+          "را"
+        ],
+        [
+          "CB06.11.2",
+          "771334807",
+          12,
+          "بغايت"
+        ],
+        [
+          "CB06.4.1",
+          "622557659",
+          20,
+          "الله"
+        ],
+        [
+          "CB06.2.3",
+          "622557655",
+          12,
+          "عن"
+        ],
+        [
+          "CB06.9.3",
+          "771334803",
+          14,
+          "وظهور"
+        ],
+        [
+          "CB06.5.1",
+          "352878523",
+          16,
+          "الحقيقه"
+        ],
+        [
+          "CB06.7.3",
+          "352878529",
+          10,
+          "كل"
+        ],
+        [
+          "CB06.10.2",
+          "771334805",
+          16,
+          "را"
+        ],
+        [
+          "CB06.3.1",
+          "622557657",
+          13,
+          "نار"
+        ],
+        [
+          "CB06.2.1",
+          "622557655",
+          12,
+          "افئدة"
+        ],
+        [
+          "CB06.4.2",
+          "622557659",
+          11,
+          "ذكر"
+        ],
+        [
+          "CB06.5.3",
+          "352878523",
+          7,
+          "نمايد"
+        ]
+      ],
+      "text": "را بغايت الله عن وظهور الحقيقه كل را نار افئدة ذكر نمايد",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "The marked object all and the noun fire could belong together with a verb, but hearts and mention intervene before makes. The earlier prepositions and of reality do not give a single connected clause."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘To the utmost,’ ‘from,’ ‘and revelation,’ ‘truth,’ and ‘fire’ are recognizable. The opening object marker and عن وظهور do not provide a readable object and Arabic prepositional complement."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "268A58": {
+      "batch": "sentences",
+      "case": "B-across-first",
+      "role": "shuffle",
+      "loci": [
+        [
+          "TU05.10.1",
+          "941744418",
+          1,
+          "اي"
+        ],
+        [
+          "CB02.80.5",
+          "215506730",
+          1,
+          "فصول"
+        ],
+        [
+          "CB02.92.5",
+          "785204390",
+          1,
+          "ش"
+        ],
+        [
+          "CB03.8.2",
+          "861833340",
+          1,
+          "معلوم"
+        ],
+        [
+          "CB02.22.1",
+          "950613829",
+          1,
+          "پس"
+        ],
+        [
+          "CB02.19.5",
+          "759071731",
+          1,
+          "پس"
+        ],
+        [
+          "CB07.44.2",
+          "895350705",
+          1,
+          "ذكر"
+        ],
+        [
+          "CB02.54.1",
+          "457351665",
+          1,
+          "والا"
+        ],
+        [
+          "CB02.84.2",
+          "151252436",
+          1,
+          "احوال"
+        ],
+        [
+          "CB02.27.1",
+          "012800758",
+          1,
+          "ديد"
+        ],
+        [
+          "CB02.53.2",
+          "426380911",
+          1,
+          "ولكن"
+        ],
+        [
+          "CB02.83.4",
+          "035444136",
+          1,
+          "بلي"
+        ]
+      ],
+      "text": "اي فصول ش معلوم پس پس ذكر والا احوال ديد ولكن بلي",
+      "judgments": [
+        [
+          0,
+          0,
+          0,
+          "O sections, stray letter, known, then then, mention, otherwise, conditions, saw, but yes. The noun groups and discourse particles do not give the verb a stable construction."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘O chapters,’ one isolated ش, ‘known,’ and two occurrences of ‘then’ give no connected clause. ‘Saw but yes’ has no clear relation to them."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "A832C7": {
+      "batch": "sentences",
+      "case": "A-inside-first",
+      "role": "length",
+      "loci": [
+        [
+          "DR04.1.1",
+          "555471585",
+          1,
+          "شهد"
+        ],
+        [
+          "DR04.9.2",
+          "948739301",
+          1,
+          "فسبحانك"
+        ],
+        [
+          "DR04.11.1",
+          "948739305",
+          1,
+          "فسبحانك"
+        ],
+        [
+          "DR04.6.1",
+          "488175365",
+          1,
+          "سبحانك"
+        ],
+        [
+          "DR04.9.1",
+          "948739301",
+          1,
+          "حينئذ"
+        ],
+        [
+          "DR04.4.2",
+          "488175361",
+          1,
+          "فسبحانك"
+        ],
+        [
+          "DR04.7.1",
+          "488175367",
+          1,
+          "فها"
+        ],
+        [
+          "DR04.8.1",
+          "488175369",
+          1,
+          "فوعزتك"
+        ],
+        [
+          "DR04.14.1",
+          "172518101",
+          1,
+          "سبحانك"
+        ],
+        [
+          "DR04.13.1",
+          "948739309",
+          1,
+          "فوعزتك"
+        ],
+        [
+          "DR04.5.2",
+          "488175363",
+          1,
+          "ثم"
+        ],
+        [
+          "DR04.6.2",
+          "488175365",
+          1,
+          "فتعالي"
+        ]
+      ],
+      "text": "شهد فسبحانك فسبحانك سبحانك حينئذ فسبحانك فها فوعزتك سبحانك فوعزتك ثم فتعالي",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "He witnessed, then glory to You repeated, then, here or look, by Your might, glory to You, by Your might, then exalted be [You]. Oaths and praise repeat without a recoverable object of witnessed or a proposition sworn to."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘He witnessed,’ repeated ‘glory be to You,’ ‘then,’ and repeated ‘by Your might’ are recognizable. The vocatives and oaths are formulas without an identifiable witnessed event or oath content."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "43D9F2": {
+      "batch": "sentences",
+      "case": "A-across-first",
+      "role": "intact",
+      "loci": [
+        [
+          "DR39.1.1",
+          "739844522",
+          1,
+          "فيا"
+        ],
+        [
+          "DR39.1.1",
+          "739844522",
+          2,
+          "ليت"
+        ],
+        [
+          "DR39.1.1",
+          "739844522",
+          3,
+          "انك"
+        ],
+        [
+          "DR39.1.1",
+          "739844522",
+          4,
+          "كنت"
+        ],
+        [
+          "DR39.1.1",
+          "739844522",
+          5,
+          "حينئذ"
+        ],
+        [
+          "DR39.1.1",
+          "739844522",
+          6,
+          "حاضرا"
+        ],
+        [
+          "DR39.1.1",
+          "739844522",
+          7,
+          "لدي"
+        ],
+        [
+          "DR39.1.1",
+          "739844522",
+          8,
+          "العرش"
+        ],
+        [
+          "DR39.1.1",
+          "739844522",
+          9,
+          "وسمعت"
+        ],
+        [
+          "DR39.1.1",
+          "739844522",
+          10,
+          "لحنات"
+        ],
+        [
+          "DR39.1.1",
+          "739844522",
+          11,
+          "البقاء"
+        ],
+        [
+          "DR39.1.1",
+          "739844522",
+          12,
+          "كيف"
+        ]
+      ],
+      "text": "فيا ليت انك كنت حينئذ حاضرا لدي العرش وسمعت لحنات البقاء كيف",
+      "judgments": [
+        [
+          3,
+          1,
+          12,
+          "Would that you had then been present at the Throne and heard the melodies of abiding life, how [they sounded or acted]. The second half locates the presence and adds the coordinated act of hearing under the same wish. How looks forward to a further complement."
+        ],
+        [
+          3,
+          1,
+          12,
+          "‘Oh, would that you had then been present at the throne and heard the melodies of eternity, how …’ The wish scopes over both presence and listening. The second half completes the location, adds the coordinated perception, and opens an unfinished question."
+        ]
+      ],
+      "overlap": [
+        1,
+        12
+      ]
+    },
+    "DE9FB0": {
+      "batch": "sentences",
+      "case": "A-inside-last",
+      "role": "intact",
+      "loci": [
+        [
+          "DR03.11.1",
+          "555471581",
+          1,
+          "ثم"
+        ],
+        [
+          "DR03.11.1",
+          "555471581",
+          2,
+          "اسئلك"
+        ],
+        [
+          "DR03.11.1",
+          "555471581",
+          3,
+          "يا"
+        ],
+        [
+          "DR03.11.1",
+          "555471581",
+          4,
+          "الهي"
+        ],
+        [
+          "DR03.11.1",
+          "555471581",
+          5,
+          "بان"
+        ],
+        [
+          "DR03.11.1",
+          "555471581",
+          6,
+          "تؤلف"
+        ],
+        [
+          "DR03.11.1",
+          "555471581",
+          7,
+          "بين"
+        ],
+        [
+          "DR03.11.1",
+          "555471581",
+          8,
+          "قلوب"
+        ],
+        [
+          "DR03.11.1",
+          "555471581",
+          9,
+          "احبائك"
+        ],
+        [
+          "DR03.11.1",
+          "555471581",
+          10,
+          "وتوفقهم"
+        ],
+        [
+          "DR03.11.1",
+          "555471581",
+          11,
+          "علي"
+        ],
+        [
+          "DR03.11.1",
+          "555471581",
+          12,
+          "الاتفاق"
+        ]
+      ],
+      "text": "ثم اسئلك يا الهي بان تؤلف بين قلوب احبائك وتوفقهم علي الاتفاق",
+      "judgments": [
+        [
+          3,
+          1,
+          12,
+          "Then I ask You, my God, to join the hearts of Your loved ones and grant them success in concord. The wish in the second half is coordinated with joining the hearts in the first half inside one petition."
+        ],
+        [
+          3,
+          1,
+          12,
+          "‘Then I ask you, my God, to unite the hearts of your loved ones and enable them to agree.’ بان governs both requests, with the second half completing ‘between’ and coordinating a second verb with the same people as its object."
+        ]
+      ],
+      "overlap": [
+        1,
+        12
+      ]
+    },
+    "EAEC77": {
+      "batch": "sentences",
+      "case": "A-inside-last",
+      "role": "length",
+      "loci": [
+        [
+          "DR03.11.2",
+          "555471581",
+          10,
+          "العالمين"
+        ],
+        [
+          "DR03.7.2",
+          "257029823",
+          13,
+          "حكمتك"
+        ],
+        [
+          "DR03.9.5",
+          "257029827",
+          12,
+          "الحكيم"
+        ],
+        [
+          "DR03.8.1",
+          "257029825",
+          15,
+          "لديك"
+        ],
+        [
+          "DR03.6.2",
+          "257029821",
+          16,
+          "شتي"
+        ],
+        [
+          "DR03.6.3",
+          "257029821",
+          12,
+          "واقتدارك"
+        ],
+        [
+          "DR03.8.4",
+          "257029825",
+          14,
+          "امرك"
+        ],
+        [
+          "DR03.1.3",
+          "520073531",
+          14,
+          "لحضرتك"
+        ],
+        [
+          "DR03.7.3",
+          "257029823",
+          18,
+          "سبيلك"
+        ],
+        [
+          "DR03.8.3",
+          "257029825",
+          18,
+          "سواك"
+        ],
+        [
+          "DR03.9.3",
+          "257029827",
+          19,
+          "وجهك"
+        ],
+        [
+          "DR03.9.2",
+          "257029827",
+          16,
+          "بوحدانيتك"
+        ]
+      ],
+      "text": "العالمين حكمتك الحكيم لديك شتي واقتدارك امرك لحضرتك سبيلك سواك وجهك بوحدانيتك",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "The worlds, Your wisdom, the Wise, with You, various, and Your power, Your command, for Your presence, Your path, other than You, Your face, by Your oneness. Possessives and invocations accumulate without expressing a clear relation."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘The worlds,’ ‘Your wisdom,’ ‘the Wise,’ and ‘with You’ are recognizable. شتي can mean ‘various’ and the chain of possessives and ‘other than You’ yields no stable predication."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "9B2C9B": {
+      "batch": "sentences",
+      "case": "B-inside-last",
+      "role": "shuffle",
+      "loci": [
+        [
+          "TU02.16.1",
+          "686303362",
+          160,
+          "ومذهبهم"
+        ],
+        [
+          "TU02.53.1",
+          "845151626",
+          121,
+          "راجعون"
+        ],
+        [
+          "TU02.41.1",
+          "715430532",
+          111,
+          "نشده"
+        ],
+        [
+          "TU02.2.1",
+          "272226443",
+          128,
+          "ميدهند"
+        ],
+        [
+          "TU02.23.1",
+          "351105936",
+          118,
+          "بوده"
+        ],
+        [
+          "TU02.29.1",
+          "443150908",
+          97,
+          "الهي"
+        ],
+        [
+          "TU02.27.1",
+          "443150904",
+          129,
+          "انتهي"
+        ],
+        [
+          "TU02.5.1",
+          "272226449",
+          129,
+          "الحكيم"
+        ],
+        [
+          "TU02.46.1",
+          "941073562",
+          130,
+          "والواحه"
+        ],
+        [
+          "TU02.54.1",
+          "845151628",
+          94,
+          "شود"
+        ],
+        [
+          "TU02.31.1",
+          "916849112",
+          148,
+          "بوده"
+        ],
+        [
+          "TU02.6.1",
+          "996872902",
+          159,
+          "است"
+        ]
+      ],
+      "text": "ومذهبهم راجعون نشده ميدهند بوده الهي انتهي الحكيم والواحه شود بوده است",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "And their sect, returners, has not become, they give, has been, divine, it ended, the Wise, and His tablets, become, has been. The final perfect is recognizable but neither it nor become takes a recoverable subject or complement from the sequence."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘And their creed,’ ‘returning,’ ‘has not become,’ and ‘they give’ offer incompatible clause pieces. ‘Has been’ and the quotation marker do not establish a predicate for them."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "91C03A": {
+      "batch": "sentences",
+      "case": "B-across-middle",
+      "role": "length",
+      "loci": [
+        [
+          "CB02.64.2",
+          "716055843",
+          4,
+          "يكن"
+        ],
+        [
+          "CB02.75.3",
+          "295637952",
+          3,
+          "من"
+        ],
+        [
+          "CB02.88.3",
+          "417588153",
+          3,
+          "يافت"
+        ],
+        [
+          "CB02.50.1",
+          "263444419",
+          2,
+          "بسيار"
+        ],
+        [
+          "CB02.50.3",
+          "263444419",
+          2,
+          "نقطة"
+        ],
+        [
+          "CB06.7.2",
+          "352878529",
+          3,
+          "معشوق"
+        ],
+        [
+          "CB07.3.1",
+          "656880323",
+          3,
+          "تير"
+        ],
+        [
+          "CB02.75.2",
+          "295637952",
+          4,
+          "ما"
+        ],
+        [
+          "CB02.32.2",
+          "128605214",
+          4,
+          "گفتن"
+        ],
+        [
+          "CB03.6.4",
+          "861833346",
+          3,
+          "كه"
+        ],
+        [
+          "CB07.40.2",
+          "189428894",
+          3,
+          "ميفرمايد"
+        ],
+        [
+          "CB03.4.4",
+          "861833342",
+          3,
+          "ومحو"
+        ]
+      ],
+      "text": "يكن من يافت بسيار نقطة معشوق تير ما گفتن كه ميفرمايد ومحو",
+      "judgments": [
+        [
+          2,
+          3,
+          6,
+          "[He] found many points of the beloved. Many can quantify point, and beloved follows as a Persian genitive with an unwritten linker. The quantifier phrase comes after the verb, and the next noun arrow is hard to join."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘Point of the beloved,’ ‘our arrow,’ and ‘which [he] says/commands’ can be recognized. The relative clause has no settled antecedent, and the final ‘and effacement’ has no clear coordination."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "D2B75F": {
+      "batch": "sentences",
+      "case": "A-across-last",
+      "role": "reverse",
+      "loci": [
+        [
+          "DR22.10.3",
+          "172276857",
+          8,
+          "وانعامك"
+        ],
+        [
+          "DR34.4.1",
+          "785837230",
+          12,
+          "الاولين"
+        ],
+        [
+          "DR12.28.1",
+          "626295693",
+          11,
+          "عجاب"
+        ],
+        [
+          "DR12.20.1",
+          "877847467",
+          9,
+          "عجاب"
+        ],
+        [
+          "DR16.17.7",
+          "446778904",
+          6,
+          "معكم"
+        ],
+        [
+          "DR12.17.1",
+          "877847461",
+          10,
+          "عجاب"
+        ],
+        [
+          "DR30.2.1",
+          "921662643",
+          10,
+          "نيارميدم"
+        ],
+        [
+          "DR16.17.8",
+          "446778904",
+          8,
+          "اية"
+        ],
+        [
+          "DR32.1.2",
+          "625161626",
+          5,
+          "نيفزوديم"
+        ],
+        [
+          "DR16.12.5",
+          "814722094",
+          9,
+          "المخزون"
+        ],
+        [
+          "DR27.20.1",
+          "141104951",
+          6,
+          "الكونين"
+        ],
+        [
+          "DR33.3.1",
+          "120783452",
+          14,
+          "الله"
+        ]
+      ],
+      "text": "وانعامك الاولين عجاب عجاب معكم عجاب نيارميدم اية نيفزوديم المخزون الكونين الله",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "And Your favor, the ancients, wondrous twice, with you, wondrous, I did not rest, a sign, we did not add, the hidden, the two worlds, God. The switches of person and bare noun strings do not give either Persian verb a stable role."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘Wonders,’ ‘with you,’ ‘I did not rest,’ and ‘we did not add’ are recognizable. The intervening Arabic labels and Persian verbs have no stable grammatical relation."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "1FDA15": {
+      "batch": "sentences",
+      "case": "B-across-last",
+      "role": "intact",
+      "loci": [
+        [
+          "CB02.92.1",
+          "785204390",
+          1,
+          "واين"
+        ],
+        [
+          "CB02.92.1",
+          "785204390",
+          2,
+          "حروفات"
+        ],
+        [
+          "CB02.92.1",
+          "785204390",
+          3,
+          "در"
+        ],
+        [
+          "CB02.92.1",
+          "785204390",
+          4,
+          "مقامي"
+        ],
+        [
+          "CB02.92.1",
+          "785204390",
+          5,
+          "اشاره"
+        ],
+        [
+          "CB02.92.1",
+          "785204390",
+          6,
+          "بتقديس"
+        ],
+        [
+          "CB02.92.1",
+          "785204390",
+          7,
+          "است"
+        ],
+        [
+          "CB02.92.2",
+          "785204390",
+          1,
+          "ك"
+        ],
+        [
+          "CB02.92.2",
+          "785204390",
+          2,
+          "اي"
+        ],
+        [
+          "CB02.92.2",
+          "785204390",
+          3,
+          "كف"
+        ],
+        [
+          "CB02.92.2",
+          "785204390",
+          4,
+          "نفسك"
+        ],
+        [
+          "CB02.92.2",
+          "785204390",
+          5,
+          "عما"
+        ]
+      ],
+      "text": "واين حروفات در مقامي اشاره بتقديس است ك اي كف نفسك عما",
+      "judgments": [
+        [
+          3,
+          1,
+          12,
+          "And these letters, in one station, refer to sanctification, that is, O, restrain yourself from what [follows]. The Persian statement leads into the Arabic imperative, whose final complement continues beyond the edge."
+        ],
+        [
+          2,
+          1,
+          9,
+          "‘And these letters at a certain station are an allusion to sanctification, that …’ The Persian demonstrative, locative, and copula make a statement with a trailing conjunction ك. اي has no clear role connecting the Arabic ‘restrain yourself from what …’ to it."
+        ]
+      ],
+      "overlap": [
+        1,
+        9
+      ]
+    },
+    "2456D6": {
+      "batch": "sentences",
+      "case": "B-inside-middle",
+      "role": "length",
+      "loci": [
+        [
+          "CB02.61.2",
+          "379256720",
+          8,
+          "راجع"
+        ],
+        [
+          "CB02.69.2",
+          "369595726",
+          7,
+          "فكرت"
+        ],
+        [
+          "CB02.11.1",
+          "739799581",
+          9,
+          "عاقل"
+        ],
+        [
+          "CB02.32.1",
+          "128605214",
+          7,
+          "چنانچه"
+        ],
+        [
+          "CB02.53.3",
+          "426380911",
+          8,
+          "غرور"
+        ],
+        [
+          "CB02.49.1",
+          "492218217",
+          10,
+          "وخروج"
+        ],
+        [
+          "CB02.67.1",
+          "514979860",
+          10,
+          "است"
+        ],
+        [
+          "CB02.9.3",
+          "023119229",
+          9,
+          "وجهاني"
+        ],
+        [
+          "CB02.34.1",
+          "707510544",
+          8,
+          "پرواز"
+        ],
+        [
+          "CB02.45.2",
+          "017249727",
+          9,
+          "بود"
+        ],
+        [
+          "CB02.56.2",
+          "044779399",
+          10,
+          "اول"
+        ],
+        [
+          "CB02.46.1",
+          "261313895",
+          8,
+          "من"
+        ]
+      ],
+      "text": "راجع فكرت عاقل چنانچه غرور وخروج است وجهاني پرواز بود اول من",
+      "judgments": [
+        [
+          2,
+          4,
+          7,
+          "Since it is pride and departure. The coordinated nouns supply the predicate after since. The preceding regarding your thought, wise one has uncertain syntax, and the following and a world, flight was has no clear join."
+        ],
+        [
+          2,
+          4,
+          7,
+          "‘Since/as there is pride and departure …’ The connective introduces a Persian nominal predication with coordinated nouns. ‘And there was a world of flight’ is possible with an unusual ezafe, but the attachment and sense are unclear."
+        ]
+      ],
+      "overlap": [
+        4,
+        7
+      ]
+    },
+    "626746": {
+      "batch": "sentences",
+      "case": "B-inside-first",
+      "role": "intact",
+      "loci": [
+        [
+          "CB02.92.1",
+          "785204390",
+          1,
+          "واين"
+        ],
+        [
+          "CB02.92.1",
+          "785204390",
+          2,
+          "حروفات"
+        ],
+        [
+          "CB02.92.1",
+          "785204390",
+          3,
+          "در"
+        ],
+        [
+          "CB02.92.1",
+          "785204390",
+          4,
+          "مقامي"
+        ],
+        [
+          "CB02.92.1",
+          "785204390",
+          5,
+          "اشاره"
+        ],
+        [
+          "CB02.92.1",
+          "785204390",
+          6,
+          "بتقديس"
+        ],
+        [
+          "CB02.92.1",
+          "785204390",
+          7,
+          "است"
+        ],
+        [
+          "CB02.92.2",
+          "785204390",
+          1,
+          "ك"
+        ],
+        [
+          "CB02.92.2",
+          "785204390",
+          2,
+          "اي"
+        ],
+        [
+          "CB02.92.2",
+          "785204390",
+          3,
+          "كف"
+        ],
+        [
+          "CB02.92.2",
+          "785204390",
+          4,
+          "نفسك"
+        ],
+        [
+          "CB02.92.2",
+          "785204390",
+          5,
+          "عما"
+        ]
+      ],
+      "text": "واين حروفات در مقامي اشاره بتقديس است ك اي كف نفسك عما",
+      "judgments": [
+        [
+          3,
+          1,
+          12,
+          "And these letters, in one station, refer to sanctification, that is, O, restrain yourself from what [follows]. The Persian statement leads into the Arabic imperative, whose final complement continues beyond the edge."
+        ],
+        [
+          2,
+          1,
+          9,
+          "‘And these letters at a certain station are an allusion to sanctification, that …’ The Persian demonstrative, locative, and copula make a statement with a trailing conjunction ك. اي has no clear role connecting the Arabic ‘restrain yourself from what …’ to it."
+        ]
+      ],
+      "overlap": [
+        1,
+        9
+      ]
+    },
+    "149F4C": {
+      "batch": "sentences",
+      "case": "A-across-middle",
+      "role": "reverse",
+      "loci": [
+        [
+          "DR16.14.4",
+          "814722098",
+          8,
+          "انزل"
+        ],
+        [
+          "DR23.5.3",
+          "649287935",
+          9,
+          "من"
+        ],
+        [
+          "DR27.41.1",
+          "433131003",
+          10,
+          "يمين"
+        ],
+        [
+          "DR14.6.3",
+          "778754721",
+          8,
+          "والسماء"
+        ],
+        [
+          "DR22.9.12",
+          "172276855",
+          9,
+          "نسمات"
+        ],
+        [
+          "DR44.9.1",
+          "262328272",
+          12,
+          "والايقان"
+        ],
+        [
+          "DR28.5.1",
+          "265004645",
+          9,
+          "هذا"
+        ],
+        [
+          "DR34.5.1",
+          "497694342",
+          8,
+          "الي"
+        ],
+        [
+          "DR10.8.1",
+          "606564593",
+          7,
+          "الله"
+        ],
+        [
+          "DR41.1.2",
+          "230832475",
+          10,
+          "اووا"
+        ],
+        [
+          "DR28.5.6",
+          "265004645",
+          9,
+          "يشهد"
+        ],
+        [
+          "DR07.13.1",
+          "105765392",
+          11,
+          "وفيها"
+        ]
+      ],
+      "text": "انزل من يمين والسماء نسمات والايقان هذا الي الله اووا يشهد وفيها",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "He sent down, from a right hand, and heaven, breezes and certainty, this, to God, an unclear form, witnesses, and in it. Possible phrase from a right hand, but heaven and the later demonstrative do not resolve what was sent from where."
+        ],
+        [
+          2,
+          1,
+          3,
+          "‘[He] sent down from a right hand.’ Arabic verb with an unstated object and a prepositional source. ‘And the sky, breezes, and certainty’ do not supply a stable continuation from that source."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "B8C428": {
+      "batch": "sentences",
+      "case": "A-inside-middle",
+      "role": "length",
+      "loci": [
+        [
+          "DR29.2.2",
+          "390629237",
+          9,
+          "تحرموا"
+        ],
+        [
+          "DR29.2.1",
+          "390629237",
+          8,
+          "بعد"
+        ],
+        [
+          "DR29.3.2",
+          "390629239",
+          9,
+          "الاعظم"
+        ],
+        [
+          "DR29.14.2",
+          "364605321",
+          8,
+          "القدس"
+        ],
+        [
+          "DR29.14.1",
+          "364605321",
+          7,
+          "لتكون"
+        ],
+        [
+          "DR29.11.4",
+          "234678655",
+          8,
+          "لن"
+        ],
+        [
+          "DR29.8.1",
+          "438953419",
+          7,
+          "فتبارك"
+        ],
+        [
+          "DR29.6.3",
+          "438953415",
+          6,
+          "فيكم"
+        ],
+        [
+          "DR29.1.2",
+          "390629235",
+          7,
+          "عن"
+        ],
+        [
+          "DR29.1.3",
+          "390629235",
+          6,
+          "وسلطانه"
+        ],
+        [
+          "DR29.13.6",
+          "234678659",
+          7,
+          "هل"
+        ],
+        [
+          "DR29.7.2",
+          "438953417",
+          5,
+          "من"
+        ]
+      ],
+      "text": "تحرموا بعد الاعظم القدس لتكون لن فتبارك فيكم عن وسلطانه هل من",
+      "judgments": [
+        [
+          2,
+          1,
+          4,
+          "[Do not] deprive [yourselves or others] after the Most Great, the Holy. Tentatively an edge-dependent second-person verb followed by a temporal phrase with honorifics. The following so that you may be, will not, then blessed cannot extend this syntax."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘Deprive,’ ‘after,’ ‘holy,’ and ‘so that [you] may be’ are recognizable. The following لن is a stranded negative particle before a finite formula, and the earlier phrase does not connect the two."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "6D67A8": {
+      "batch": "sentences",
+      "case": "B-across-first",
+      "role": "intact",
+      "loci": [
+        [
+          "CB02.92.1",
+          "785204390",
+          1,
+          "واين"
+        ],
+        [
+          "CB02.92.1",
+          "785204390",
+          2,
+          "حروفات"
+        ],
+        [
+          "CB02.92.1",
+          "785204390",
+          3,
+          "در"
+        ],
+        [
+          "CB02.92.1",
+          "785204390",
+          4,
+          "مقامي"
+        ],
+        [
+          "CB02.92.1",
+          "785204390",
+          5,
+          "اشاره"
+        ],
+        [
+          "CB02.92.1",
+          "785204390",
+          6,
+          "بتقديس"
+        ],
+        [
+          "CB02.92.1",
+          "785204390",
+          7,
+          "است"
+        ],
+        [
+          "CB02.92.2",
+          "785204390",
+          1,
+          "ك"
+        ],
+        [
+          "CB02.92.2",
+          "785204390",
+          2,
+          "اي"
+        ],
+        [
+          "CB02.92.2",
+          "785204390",
+          3,
+          "كف"
+        ],
+        [
+          "CB02.92.2",
+          "785204390",
+          4,
+          "نفسك"
+        ],
+        [
+          "CB02.92.2",
+          "785204390",
+          5,
+          "عما"
+        ]
+      ],
+      "text": "واين حروفات در مقامي اشاره بتقديس است ك اي كف نفسك عما",
+      "judgments": [
+        [
+          3,
+          1,
+          12,
+          "And these letters, in one station, refer to sanctification, that is, O, restrain yourself from what [follows]. The Persian statement leads into the Arabic imperative, whose final complement continues beyond the edge."
+        ],
+        [
+          2,
+          1,
+          9,
+          "‘And these letters at a certain station are an allusion to sanctification, that …’ The Persian demonstrative, locative, and copula make a statement with a trailing conjunction ك. اي has no clear role connecting the Arabic ‘restrain yourself from what …’ to it."
+        ]
+      ],
+      "overlap": [
+        1,
+        9
+      ]
+    },
+    "EEFBC2": {
+      "batch": "sentences",
+      "case": "A-inside-last",
+      "role": "alternate",
+      "loci": [
+        [
+          "DR27.7.1",
+          "384988705",
+          8,
+          "العارفين"
+        ],
+        [
+          "DR27.27.2",
+          "663308205",
+          9,
+          "عظيم"
+        ],
+        [
+          "DR27.13.1",
+          "818625867",
+          8,
+          "عظيم"
+        ],
+        [
+          "DR27.27.1",
+          "663308205",
+          11,
+          "مليح"
+        ],
+        [
+          "DR27.4.1",
+          "813846379",
+          10,
+          "منير"
+        ],
+        [
+          "DR27.17.2",
+          "931616715",
+          9,
+          "بديع"
+        ],
+        [
+          "DR27.4.2",
+          "813846379",
+          9,
+          "منيع"
+        ],
+        [
+          "DR27.19.1",
+          "931616719",
+          11,
+          "مبين"
+        ],
+        [
+          "DR27.5.2",
+          "384988701",
+          9,
+          "عظيم"
+        ],
+        [
+          "DR27.32.2",
+          "629400285",
+          9,
+          "عظيم"
+        ],
+        [
+          "DR27.29.1",
+          "663308209",
+          7,
+          "مكين"
+        ],
+        [
+          "DR27.3.2",
+          "813846377",
+          9,
+          "عظيم"
+        ]
+      ],
+      "text": "العارفين عظيم عظيم مليح منير بديع منيع مبين عظيم عظيم مكين عظيم",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "The knowers, great great, fair, luminous, marvelous, inaccessible, clear, great great, well-established, great. An accumulation of predicates or epithets with no stable subject or proposition."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘The knowers’ followed by repeated ‘great,’ then ‘beautiful,’ ‘luminous,’ and other masculine singular epithets lacks a referent or connecting clause."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "A5DD4B": {
+      "batch": "sentences",
+      "case": "A-inside-first",
+      "role": "written",
+      "loci": [
+        [
+          "DR31.3.2",
+          "333786574",
+          1,
+          "بقسمي"
+        ],
+        [
+          "DR31.17.1",
+          "625161622",
+          1,
+          "باري"
+        ],
+        [
+          "DR31.1.1",
+          "967473900",
+          1,
+          "اي"
+        ],
+        [
+          "DR31.14.3",
+          "573286666",
+          1,
+          "بلي"
+        ],
+        [
+          "DR31.5.3",
+          "333786578",
+          1,
+          "بلي"
+        ],
+        [
+          "DR31.10.2",
+          "519725068",
+          1,
+          "دلرا"
+        ],
+        [
+          "DR31.2.1",
+          "333786572",
+          1,
+          "شئونات"
+        ],
+        [
+          "DR31.13.2",
+          "573286664",
+          1,
+          "وجود"
+        ],
+        [
+          "DR31.14.1",
+          "573286666",
+          1,
+          "اي"
+        ],
+        [
+          "DR31.15.2",
+          "573286668",
+          1,
+          "غلام"
+        ],
+        [
+          "DR31.6.3",
+          "333786570",
+          1,
+          "قسم"
+        ],
+        [
+          "DR31.11.1",
+          "519725060",
+          1,
+          "اي"
+        ]
+      ],
+      "text": "بقسمي باري اي بلي بلي دلرا شئونات وجود اي غلام قسم اي",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "By my oath, Creator, O, yes yes, the heart as object, aspects of existence, O servant, oath, O. The calls and affirmations leave the marked object without a verb."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘In a way,’ ‘anyway,’ ‘yes, yes,’ ‘the heart’ as object, and ‘aspects of existence’ are recognizable. No verb licenses the object or connects the addresses."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "E11C25": {
+      "batch": "sentences",
+      "case": "A-inside-last",
+      "role": "written",
+      "loci": [
+        [
+          "DR03.11.2",
+          "555471581",
+          10,
+          "العالمين"
+        ],
+        [
+          "DR03.9.5",
+          "257029827",
+          12,
+          "الحكيم"
+        ],
+        [
+          "DR03.10.2",
+          "257029829",
+          11,
+          "الكريم"
+        ],
+        [
+          "DR03.2.2",
+          "520073533",
+          11,
+          "خلقك"
+        ],
+        [
+          "DR03.1.2",
+          "520073531",
+          19,
+          "بيانك"
+        ],
+        [
+          "DR03.7.2",
+          "257029823",
+          13,
+          "حكمتك"
+        ],
+        [
+          "DR03.7.3",
+          "257029823",
+          18,
+          "سبيلك"
+        ],
+        [
+          "DR03.6.3",
+          "257029821",
+          12,
+          "واقتدارك"
+        ],
+        [
+          "DR03.8.1",
+          "257029825",
+          15,
+          "لديك"
+        ],
+        [
+          "DR03.1.1",
+          "520073531",
+          21,
+          "الممكنات"
+        ],
+        [
+          "DR03.11.1",
+          "555471581",
+          24,
+          "ايامك"
+        ],
+        [
+          "DR03.8.4",
+          "257029825",
+          14,
+          "امرك"
+        ]
+      ],
+      "text": "العالمين الحكيم الكريم خلقك بيانك حكمتك سبيلك واقتدارك لديك الممكنات ايامك امرك",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "The worlds, the Wise, the Noble, Your creation, Your expression, Your wisdom, Your path, and Your power, with You, contingent beings, Your days, Your command. Titles and possessives are recognizable, but they have no clear grammatical roles in a clause."
+        ],
+        [
+          2,
+          9,
+          10,
+          "‘With you are the possible beings.’ Arabic locative predicate followed by its subject. The preceding and following nouns with ‘your’ do not provide a linked clause."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "CC1D2F": {
+      "batch": "sentences",
+      "case": "B-inside-first",
+      "role": "alternate",
+      "loci": [
+        [
+          "TU02.46.1",
+          "941073562",
+          1,
+          "واينكه"
+        ],
+        [
+          "TU02.27.1",
+          "443150904",
+          1,
+          "يكي"
+        ],
+        [
+          "TU02.54.1",
+          "845151628",
+          1,
+          "سؤال"
+        ],
+        [
+          "TU02.23.1",
+          "351105936",
+          1,
+          "ملاحظه"
+        ],
+        [
+          "TU02.58.1",
+          "537894456",
+          1,
+          "في"
+        ],
+        [
+          "TU02.44.1",
+          "715430538",
+          1,
+          "سؤال"
+        ],
+        [
+          "TU02.17.1",
+          "686303364",
+          1,
+          "در"
+        ],
+        [
+          "TU02.22.1",
+          "351105934",
+          1,
+          "از"
+        ],
+        [
+          "TU02.29.1",
+          "443150908",
+          1,
+          "ميزان"
+        ],
+        [
+          "TU02.56.1",
+          "537894452",
+          1,
+          "امروز"
+        ],
+        [
+          "TU02.47.1",
+          "941073564",
+          1,
+          "سؤال"
+        ],
+        [
+          "TU02.26.1",
+          "443150902",
+          1,
+          "يومي"
+        ]
+      ],
+      "text": "واينكه يكي سؤال ملاحظه في سؤال در از ميزان امروز سؤال يومي",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "And that, one question, observation, in question, in from, balance, today, daily question. The stacked particles obstruct a reading of the middle, and the ending is another noun phrase."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘And that one question,’ ‘consideration,’ and ‘today, the question of a day/daily question’ are recognizable. Arabic في and Persian successive در از have no grammatical role connecting these pieces."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "EFB61B": {
+      "batch": "sentences",
+      "case": "A-inside-last",
+      "role": "reverse",
+      "loci": [
+        [
+          "DR03.8.4",
+          "257029825",
+          14,
+          "امرك"
+        ],
+        [
+          "DR03.11.1",
+          "555471581",
+          24,
+          "ايامك"
+        ],
+        [
+          "DR03.1.1",
+          "520073531",
+          21,
+          "الممكنات"
+        ],
+        [
+          "DR03.8.1",
+          "257029825",
+          15,
+          "لديك"
+        ],
+        [
+          "DR03.6.3",
+          "257029821",
+          12,
+          "واقتدارك"
+        ],
+        [
+          "DR03.7.3",
+          "257029823",
+          18,
+          "سبيلك"
+        ],
+        [
+          "DR03.7.2",
+          "257029823",
+          13,
+          "حكمتك"
+        ],
+        [
+          "DR03.1.2",
+          "520073531",
+          19,
+          "بيانك"
+        ],
+        [
+          "DR03.2.2",
+          "520073533",
+          11,
+          "خلقك"
+        ],
+        [
+          "DR03.10.2",
+          "257029829",
+          11,
+          "الكريم"
+        ],
+        [
+          "DR03.9.5",
+          "257029827",
+          12,
+          "الحكيم"
+        ],
+        [
+          "DR03.11.2",
+          "555471581",
+          10,
+          "العالمين"
+        ]
+      ],
+      "text": "امرك ايامك الممكنات لديك واقتدارك سبيلك حكمتك بيانك خلقك الكريم الحكيم العالمين",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Your command, Your days, contingent things, with You, and Your power, Your path, Your wisdom, Your utterance, Your creation, the noble, the wise, the worlds. A series of names and possessives without a definite predication."
+        ],
+        [
+          2,
+          3,
+          4,
+          "‘The possible beings are with you.’ Arabic nominal subject and locative predicate make a statement. The surrounding possessives require another construction and cannot carry the statement through."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "4EA90D": {
+      "batch": "sentences",
+      "case": "A-across-first",
+      "role": "written",
+      "loci": [
+        [
+          "DR39.1.2",
+          "739844522",
+          1,
+          "تالله"
+        ],
+        [
+          "DR13.3.1",
+          "798259075",
+          1,
+          "اي"
+        ],
+        [
+          "DR27.33.2",
+          "629400287",
+          1,
+          "فيا"
+        ],
+        [
+          "DR38.9.1",
+          "368656192",
+          1,
+          "قل"
+        ],
+        [
+          "DR26.17.1",
+          "782547912",
+          1,
+          "يا"
+        ],
+        [
+          "DR29.6.2",
+          "438953415",
+          1,
+          "من"
+        ],
+        [
+          "DR38.4.4",
+          "104048012",
+          1,
+          "اياكم"
+        ],
+        [
+          "DR29.1.1",
+          "390629235",
+          1,
+          "اتي"
+        ],
+        [
+          "DR22.7.2",
+          "172276851",
+          1,
+          "لم"
+        ],
+        [
+          "DR28.5.7",
+          "265004645",
+          1,
+          "ان"
+        ],
+        [
+          "DR15.11.1",
+          "170840094",
+          1,
+          "هذا"
+        ],
+        [
+          "DR30.3.1",
+          "921662645",
+          1,
+          "ومع"
+        ]
+      ],
+      "text": "تالله اي فيا قل يا من اياكم اتي لم ان هذا ومع",
+      "judgments": [
+        [
+          2,
+          4,
+          8,
+          "Say, O you whom I come to, taking the emphatic plural you as the fronted object of I come and as the link back to the addressee. The preceding oath and following particles hang loose."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘By God,’ ‘say,’ and ‘O you who …’ are recognizable. يا من lacks a viable relative clause before the warning word and the final conjunction and demonstrative do not connect."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "5B97AB": {
+      "batch": "sentences",
+      "case": "B-across-middle",
+      "role": "intact",
+      "loci": [
+        [
+          "CB04.6.1",
+          "537447617",
+          1,
+          "وفي"
+        ],
+        [
+          "CB04.6.1",
+          "537447617",
+          2,
+          "الرابع"
+        ],
+        [
+          "CB04.6.1",
+          "537447617",
+          3,
+          "فادخل"
+        ],
+        [
+          "CB04.6.1",
+          "537447617",
+          4,
+          "في"
+        ],
+        [
+          "CB04.6.1",
+          "537447617",
+          5,
+          "لجة"
+        ],
+        [
+          "CB04.6.1",
+          "537447617",
+          6,
+          "ابحر"
+        ],
+        [
+          "CB04.6.1",
+          "537447617",
+          7,
+          "الفردانية"
+        ],
+        [
+          "CB04.6.1",
+          "537447617",
+          8,
+          "وطمطام"
+        ],
+        [
+          "CB04.6.1",
+          "537447617",
+          9,
+          "عز"
+        ],
+        [
+          "CB04.6.1",
+          "537447617",
+          10,
+          "الصمدانية"
+        ],
+        [
+          "CB04.6.2",
+          "537447617",
+          1,
+          "في"
+        ],
+        [
+          "CB04.6.2",
+          "537447617",
+          2,
+          "ذلك"
+        ]
+      ],
+      "text": "وفي الرابع فادخل في لجة ابحر الفردانية وطمطام عز الصمدانية في ذلك",
+      "judgments": [
+        [
+          3,
+          1,
+          12,
+          "And at the fourth [stage], enter the depths of the seas of singleness and the surging deep of the might of eternal self-sufficiency, in that [follows]. The command governs both waters through the coordinated nouns. The final in that opens another complement."
+        ],
+        [
+          3,
+          1,
+          12,
+          "‘And in the fourth, enter the depths of the seas of singleness and the roaring depths of the glory of eternal self-sufficiency, in that …’ The imperative governs the first chain of genitives and its coordinated counterpart across the midpoint, with a trailing locative."
+        ]
+      ],
+      "overlap": [
+        1,
+        12
+      ]
+    },
+    "B10150": {
+      "batch": "sentences",
+      "case": "A-inside-middle",
+      "role": "intact",
+      "loci": [
+        [
+          "DR27.26.1",
+          "663308203",
+          1,
+          "وشقت"
+        ],
+        [
+          "DR27.26.1",
+          "663308203",
+          2,
+          "ثياب"
+        ],
+        [
+          "DR27.26.1",
+          "663308203",
+          3,
+          "اهل"
+        ],
+        [
+          "DR27.26.1",
+          "663308203",
+          4,
+          "الفردوس"
+        ],
+        [
+          "DR27.26.1",
+          "663308203",
+          5,
+          "عن"
+        ],
+        [
+          "DR27.26.1",
+          "663308203",
+          6,
+          "هذا"
+        ],
+        [
+          "DR27.26.1",
+          "663308203",
+          7,
+          "المنظر"
+        ],
+        [
+          "DR27.26.1",
+          "663308203",
+          8,
+          "المشرق"
+        ],
+        [
+          "DR27.26.1",
+          "663308203",
+          9,
+          "القديم"
+        ],
+        [
+          "DR27.26.2",
+          "663308203",
+          1,
+          "فيا"
+        ],
+        [
+          "DR27.26.2",
+          "663308203",
+          2,
+          "بشري"
+        ],
+        [
+          "DR27.26.2",
+          "663308203",
+          3,
+          "هذا"
+        ]
+      ],
+      "text": "وشقت ثياب اهل الفردوس عن هذا المنظر المشرق القديم فيا بشري هذا",
+      "judgments": [
+        [
+          3,
+          1,
+          12,
+          "And the robes of the people of Paradise split open at this ancient radiant sight, so O, good tidings of this. The first this points to the sight that occasions the event and the final this can point back to it in the exclamation. Split can also be read actively with the robes as object."
+        ],
+        [
+          3,
+          1,
+          12,
+          "‘And the garments of the people of paradise were torn at this radiant, ancient sight. O glad tidings, this …’ The garment event links through the preposition to its cause in the next six words, then gives way to an exclamation and unfinished demonstrative."
+        ]
+      ],
+      "overlap": [
+        1,
+        12
+      ]
+    },
+    "BA5651": {
+      "batch": "sentences",
+      "case": "B-inside-first",
+      "role": "length",
+      "loci": [
+        [
+          "CB02.20.3",
+          "260613829",
+          1,
+          "نهنگ"
+        ],
+        [
+          "CB02.25.3",
+          "613997204",
+          1,
+          "از"
+        ],
+        [
+          "CB02.77.4",
+          "934535144",
+          1,
+          "ان"
+        ],
+        [
+          "CB02.51.1",
+          "623888580",
+          1,
+          "واز"
+        ],
+        [
+          "CB02.77.3",
+          "934535144",
+          1,
+          "اين"
+        ],
+        [
+          "CB02.92.2",
+          "785204390",
+          1,
+          "ك"
+        ],
+        [
+          "CB02.7.4",
+          "045038022",
+          1,
+          "هيچ"
+        ],
+        [
+          "CB02.9.2",
+          "023119229",
+          1,
+          "چه"
+        ],
+        [
+          "CB02.18.1",
+          "593435725",
+          1,
+          "وعاشق"
+        ],
+        [
+          "CB02.23.3",
+          "246438995",
+          1,
+          "در"
+        ],
+        [
+          "CB02.35.5",
+          "319608173",
+          1,
+          "همه"
+        ],
+        [
+          "CB02.25.4",
+          "613997204",
+          1,
+          "بيك"
+        ]
+      ],
+      "text": "نهنگ از ان واز اين ك هيچ چه وعاشق در همه بيك",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "The whale, from that and from this, that, nothing, what, and a lover, in all, to one. There are noun and preposition groups, with no predicate joining them."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘A whale from that and from this’ can be read as a prepositional noun phrase. The following ‘that, nothing, what, and a lover’ never supplies a coherent relation or predicate."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "E35D21": {
+      "batch": "sentences",
+      "case": "B-across-first",
+      "role": "alternate",
+      "loci": [
+        [
+          "TU02.27.1",
+          "443150904",
+          1,
+          "يكي"
+        ],
+        [
+          "TU02.54.1",
+          "845151628",
+          1,
+          "سؤال"
+        ],
+        [
+          "TU05.2.1",
+          "831351972",
+          1,
+          "وچون"
+        ],
+        [
+          "TU02.23.1",
+          "351105936",
+          1,
+          "ملاحظه"
+        ],
+        [
+          "TU02.58.1",
+          "537894456",
+          1,
+          "في"
+        ],
+        [
+          "TU02.44.1",
+          "715430538",
+          1,
+          "سؤال"
+        ],
+        [
+          "TU02.17.1",
+          "686303364",
+          1,
+          "در"
+        ],
+        [
+          "TU02.22.1",
+          "351105934",
+          1,
+          "از"
+        ],
+        [
+          "TU02.29.1",
+          "443150908",
+          1,
+          "ميزان"
+        ],
+        [
+          "TU03.4.1",
+          "677600061",
+          1,
+          "اغاز"
+        ],
+        [
+          "CB06.8.2",
+          "771334801",
+          1,
+          "اينست"
+        ],
+        [
+          "TU02.56.1",
+          "537894452",
+          1,
+          "امروز"
+        ]
+      ],
+      "text": "يكي سؤال وچون ملاحظه في سؤال در از ميزان اغاز اينست امروز",
+      "judgments": [
+        [
+          2,
+          10,
+          12,
+          "The beginning is this, today [follows]. Beginning is the subject, this is the predicate, and today can introduce what this points to. The preceding stacked in, in, from interrupts the reference to a question."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘One question’ and ‘and when [one] considers’ are recognizable, with Arabic في before the second ‘question.’ Successive در از have no shared complement structure and ‘the beginning is this, today’ does not resolve the preceding conditional."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "265595": {
+      "batch": "sentences",
+      "case": "B-across-middle",
+      "role": "shuffle",
+      "loci": [
+        [
+          "CB07.25.1",
+          "696714040",
+          5,
+          "البته"
+        ],
+        [
+          "CB07.16.1",
+          "134420752",
+          4,
+          "بسيار"
+        ],
+        [
+          "CB02.19.2",
+          "759071731",
+          4,
+          "بيند"
+        ],
+        [
+          "CB04.6.1",
+          "537447617",
+          5,
+          "لجة"
+        ],
+        [
+          "CB02.25.3",
+          "613997204",
+          6,
+          "گشته"
+        ],
+        [
+          "CB02.25.4",
+          "613997204",
+          5,
+          "جان"
+        ],
+        [
+          "CB02.18.2",
+          "593435725",
+          4,
+          "بيني"
+        ],
+        [
+          "CB02.77.1",
+          "934535144",
+          5,
+          "است"
+        ],
+        [
+          "CB02.88.3",
+          "417588153",
+          3,
+          "يافت"
+        ],
+        [
+          "CB02.32.2",
+          "128605214",
+          4,
+          "گفتن"
+        ],
+        [
+          "CB02.20.4",
+          "260613829",
+          5,
+          "قلبش"
+        ],
+        [
+          "CB02.50.1",
+          "263444419",
+          2,
+          "بسيار"
+        ]
+      ],
+      "text": "البته بسيار بيند لجة گشته جان بيني است يافت گفتن قلبش بسيار",
+      "judgments": [
+        [
+          2,
+          1,
+          3,
+          "Certainly [he] sees much. Certainly and much directly modify sees. The abyss and became that follow cannot naturally serve as its object together, and the later verbs fail to join."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘Of course,’ ‘much,’ ‘may see,’ ‘deep,’ and ‘his/her heart’ are recognizable. The sequence ‘you see, is, found, saying’ does not admit a coherent clause in that order."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "1BE35D": {
+      "batch": "sentences",
+      "case": "B-inside-last",
+      "role": "reverse",
+      "loci": [
+        [
+          "TU02.6.1",
+          "996872902",
+          159,
+          "است"
+        ],
+        [
+          "TU02.31.1",
+          "916849112",
+          148,
+          "بوده"
+        ],
+        [
+          "TU02.41.1",
+          "715430532",
+          111,
+          "نشده"
+        ],
+        [
+          "TU02.16.1",
+          "686303362",
+          160,
+          "ومذهبهم"
+        ],
+        [
+          "TU02.53.1",
+          "845151626",
+          121,
+          "راجعون"
+        ],
+        [
+          "TU02.2.1",
+          "272226443",
+          128,
+          "ميدهند"
+        ],
+        [
+          "TU02.27.1",
+          "443150904",
+          129,
+          "انتهي"
+        ],
+        [
+          "TU02.5.1",
+          "272226449",
+          129,
+          "الحكيم"
+        ],
+        [
+          "TU02.23.1",
+          "351105936",
+          118,
+          "بوده"
+        ],
+        [
+          "TU02.29.1",
+          "443150908",
+          97,
+          "الهي"
+        ],
+        [
+          "TU02.46.1",
+          "941073562",
+          130,
+          "والواحه"
+        ],
+        [
+          "TU02.54.1",
+          "845151628",
+          94,
+          "شود"
+        ]
+      ],
+      "text": "است بوده نشده ومذهبهم راجعون ميدهند انتهي الحكيم بوده الهي والواحه شود",
+      "judgments": [
+        [
+          2,
+          5,
+          6,
+          "The returners give [something]. The Arabic plural can serve as the subject of the Persian verb. The immediately preceding and their sect has no clear link and the following ended shifts construction."
+        ],
+        [
+          1,
+          0,
+          0,
+          "‘Is, has been, has not become’ is a string of Persian auxiliaries. The following ‘and their creed,’ ‘returning,’ and quote-end marker do not connect those auxiliaries to a proposition."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    }
+  }
+}
