@@ -5,9 +5,9 @@ import sys
 import json
 from itertools import permutations
 from cycle_four import parse
-from month_stride import SIX
 from gate_month import LONG, edges, mapping, winners
 from month_stride import (
+    SIX,
     VIA,
     KEEP,
     follows,

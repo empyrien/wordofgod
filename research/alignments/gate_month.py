@@ -1,6 +1,7 @@
 """Directed relations in two readings of the Báb's index. See gate-month-plan.md."""
 
-from collections import defaultdict
+from collections import defaultdict, Counter
+from functools import lru_cache
 from itertools import permutations
 from math import comb
 from pathlib import Path
@@ -183,6 +184,25 @@ def vote(pairs):
     )
 
 
+def full(seq, ed, mode):
+    # Optimize over all permutations by final vertex, and count exact ties.
+    @lru_cache(None)
+    def best(head, rest):
+        if not rest:
+            return 0, 1
+        scores = []
+        for j in rest:
+            after, n = best(j, rest - {j})
+            scores.append((after + (score((head, j), ed, mode) if head else 0), n))
+        optimum = max(v for v, _ in scores)
+        return optimum, sum(n for v, n in scores if v == optimum)
+
+    pts, n = best(None, frozenset(seq))
+    return ("unique" if n == 1 else "tied") + (
+        "-hit" if score(seq, ed, mode) == pts else "-miss"
+    )
+
+
 def apply(pool, ed, mask):
     pairs = {(i, j) for s in pool for i, j in zip(s, s[1:])}
     stats = {}
@@ -196,11 +216,7 @@ def apply(pool, ed, mask):
     stats["adjusted"] = holm({k: stats[k]["tail"] for k in MODES[:2]})
     detail = []
     for s in sorted(pool):
-        if (
-            len(s) > 9
-            or not any(p in mask or p[::-1] in mask for p in zip(s, s[1:]))
-            and not any((a, b) in mask for a in s for b in s)
-        ):
+        if len(s) > 9 or not any((a, b) in mask for a in s for b in s):
             continue
         info = {}
         for mode in MODES:
@@ -230,6 +246,7 @@ def apply(pool, ed, mask):
         directions=stats,
         slots=n,
         insertions=counts,
+        full={m: Counter(full(s, ed, m) for s in pool if len(s) <= 9) for m in MODES},
         detail=detail,
     )
 

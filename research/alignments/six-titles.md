@@ -2,7 +2,7 @@
 
 **The six names can be selected without specifying a number.** At the end of a list in one of the Báb’s prayers, eleven titles begin and end with the same word. Put the ten different names in the places the Báb gives them in a separate work. Six touch one another. Four stand alone. The six are exactly the names in a quotation in a Tablet of Bahá’u’lláh. Their average letter value is the value of the word at both ends.
 
-We knew the quotation when we found this relation. The tests on other passages have yet to supply a second instance. There is no recovered instruction or new sentence here.
+We knew the quotation when we found this relation. [Two further lists](calendar-evidence.md) also contain the group in different orders. [Gate nine and the calendar](gate-month.md) give a conditional reconstruction of the quotation. There is no recovered instruction or new sentence here.
 
 [Three texts and the scans](title-copies.md) · [All the controls](title-tests.md) · [Can we get the order?](title-order.md) · [What led here](six-orders.md) · [Reproduce it](replay.md)
 

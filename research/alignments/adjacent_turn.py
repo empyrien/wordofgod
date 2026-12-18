@@ -51,6 +51,7 @@ def catalog():
     seen = set()
     hits = defaultdict(list)
     trail = defaultdict(dict)
+    any_turn = defaultdict(dict)
     for key, p in chains():
         group = tuple(sorted(p))
         if group not in seen:
@@ -59,6 +60,8 @@ def catalog():
             ans = solve(group)
             if ans:
                 hits["any"].append((group, ans))
+        if solve(p):
+            any_turn[key[:-1]][key[-1]] = p
         if p[-2] in solve(p):
             trail[key[:-1]][key[-1]] = p
     matched = {tuple(sorted(p)) for path in trail.values() for p in path.values()}
@@ -84,6 +87,12 @@ def catalog():
         member=hits["any"],
         turn=sorted(matched),
         consecutive=sorted(adj),
+        consecutive_any=[
+            (p, path[j + 1])
+            for path in any_turn.values()
+            for j, p in path.items()
+            if j + 1 in path
+        ],
         variants=detail,
     )
 

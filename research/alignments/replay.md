@@ -130,3 +130,25 @@ python3.12 -B two_means.py "$WORK/volumes" "$WORK/original.tsv" "$WORK/related.t
 ~~~
 
 The plans for the [shared titles](greatest-plan.md), [mean](mean-plan.md), [shape](connected-plan.md), [spelling correction](spelling-correction.md), [position](position-plan.md), [invocations](two-means-plan.md), [order](title-order-plan.md), [repetition](repeat-plan.md) and [endings](anchored-end-plan.md) describe the known examples and the comparisons that followed. The [results](title-tests.md) and [order tests](title-order.md) record the limits on inference.
+
+## The six names and the calendar
+
+A stand-alone check reads the saved chart and the first twenty pairs recorded in the litany. It needs only the Python standard library. It enumerates every subset directly, using its own abjad table and coordinate comparisons. It derives both tips and the order before comparing the result with the quotation.
+
+```sh
+python3 -B -S gate_audit.py
+```
+
+For a full replay use the original-language TSV and Tanzil file specified above. The scripts verify saved data by default. Keep this order since later checks also read earlier results. Each output is the script stem with hyphens in place of underscores in results/ and the suffix .json.gz, except that gate_audit.py has no output file.
+
+```sh
+set -e
+for script in gate_month cycle_four month_stride calendar_copies adjacent_turn start_title
+do
+  python3.12 -B "$script.py" "$WORK/original.tsv"
+done
+python3.12 -B magnitude.py
+python3.12 -B hereafter.py "$WORK/original.tsv" "$WORK/simple-full.txt"
+```
+
+The [derivation](gate-month.md) and [transfer and witness report](calendar-evidence.md) record how each plan relates to the next. The pair selection in second-list-plan.md runs inside month_stride.py. The manuscript checks are separate from this numerical replay.

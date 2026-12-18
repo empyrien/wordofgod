@@ -2,7 +2,7 @@
 
 [Ranked project findings](../landscape/README.md) · [Sentence index](results/units.tsv) · [All nineteen sectors](sectors.md) · [Known overlap](results/overlap.tsv) · [Replay](replay.md)
 
-**A longer prayer of the Báb picks out [six titles in a quotation](six-titles.md).** The last eleven names start and end with the same title. Four of the ten different names stand alone in the Báb’s numbered index. The six that touch are precisely the six in the quotation. The mean of their letter values equals the repeated name. [The remaining choice of order](title-order.md) was made with the example visible. [Other passages](title-tests.md) provide no reliable transfer.
+**A longer prayer of the Báb picks out [six titles in a quotation](six-titles.md).** The last eleven names start and end with the same title. Four of the ten different names stand alone in the Báb’s numbered index. The six that touch are precisely the six in the quotation. The mean of their letter values equals the repeated name. The [shared gate and the calendar](gate-month.md) place the repeated title uniquely once the tips are oriented. The example was visible when we chose the rules. [Other passages](title-tests.md) provide no reliable transfer.
 
 The [invocations](openings.md) give an example of how one written letter can supply a third word in a visible sequence. The [image comparisons](circles.md) show how a complete order can survive changes of content. Varying signs in one band stay in sequence when another band is added and every letter in a row of names changes. With the fifteen less distinctive signs shuffled, three readers matched 13, 15 and 13 of them to their counterparts. Once the existing letters were supplied, one mapping restored three nineteen-letter inscriptions. Neither the signs nor the abjad totals have supplied unknown prose.
 
@@ -10,6 +10,7 @@ The [invocations](openings.md) give an example of how one written letter can sup
 
 | Question | Main result |
 |---|---|
+| [Can geometry determine the order?](gate-month.md) | The two ends leave two best orders. The prayer suggests a direction. [Other lists](calendar-evidence.md) repeat the group in different orders. |
 | [What separates the six titles from the seven?](six-titles.md) | Only one omission gives a connected group or a mean equal to a retained name. [The images](title-copies.md) support both readings. |
 | [Does the index determine which title goes where?](title-order.md) | The other five occur in order in the longer prayer. The place of the repeated title is fitted. |
 | [What if the three words exchange places?](six-orders.md) | One prayer of the Báb does reverse the first two of three. A second inventory instance is uncertain. |

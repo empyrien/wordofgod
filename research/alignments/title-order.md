@@ -2,6 +2,8 @@
 
 [The six names](six-titles.md) · [The numerical comparisons](title-tests.md) · [Manuscripts](title-copies.md) · [Replay](replay.md)
 
+**Follow-up.** [Gate nine and the turn of the year](gate-month.md) recover the quoted order given a starting direction. The new rule also uses the known example.
+
 **Five of the names are already in order in a different prayer of the Báb.** The sixth occurs twice there, on either side of the others. We can write down a rule that gives the complete known quotation. Its decisive last step was fitted to the answer. We have no second successful application of the rule.
 
 ## Reconstruct the known case
