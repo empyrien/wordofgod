@@ -128,6 +128,9 @@ def replay(original, folder, commentary, xhtml, temp, resume=False, editions=Non
     run("window_audit", *pair, commentary, temp)
     readers(temp, "window", ["window"])
     run("published", *three, commentary, temp)
+    run("placement", *three)
+    run("tablet_openings", *three)
+    run("opening_audit", *three)
     compare(temp, editions)
 
 
