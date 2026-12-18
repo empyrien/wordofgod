@@ -14,10 +14,62 @@ IMAGE = ("savuj.jpg", 544, 675, 2.35, 249, 181, 333, 116.0)
 DIGEST = "f9161f8f4b9dcb1d627f5630b344e46709f5835c64ee679b5eb5c453244ba137"
 
 
+# Angle of each observed spoke, beginning at the left edge of the vacant division.
+# Maximum fraction of ink at integer radii 230..359. See measure().
+DIVIDERS = [
+    89.8,
+    105.7,
+    124.5,
+    144.7,
+    163.1,
+    182.4,
+    205.0,
+    223.3,
+    237.3,
+    253.7,
+    270.9,
+    288.9,
+    308.5,
+    327.6,
+    343.6,
+    359.0,
+    375.6,
+    393.3,
+    412.3,
+    431.0,
+    449.8,
+]
+
+
+def measure(src):
+    from PIL import Image
+    import numpy as np
+
+    im = np.asarray(Image.open(src / "savuj.jpg").convert("L")) < 130
+    d = np.arange(0, 3600) / 10
+    a = np.deg2rad(d[:, None])
+    r = np.arange(230, 360)[None, :]
+    x = np.rint(544 - np.sin(a) * r).astype(int)
+    y = np.rint(675 - np.cos(a) * r).astype(int)
+    ink = im[y, x].mean(1)
+    boundaries = []
+    for pole in range(90, 451, 18):
+        diff = (d - pole + 180) % 360 - 180
+        j = np.argmax(np.where(abs(diff) < 8, ink, 0))
+        boundaries.append(round(float(pole + diff[j]), 1))
+    assert boundaries == DIVIDERS, boundaries
+    return boundaries
+
+
+def mid(j):
+    return (DIVIDERS[j] + DIVIDERS[j + 1]) / 2
+
+
 def views(viewer, src, out):
     viewer = Path(viewer).resolve()
     src = Path(src)
     out = Path(out)
+    measure(src)
     out.mkdir(parents=True, exist_ok=True)
     for f, d in [
         ("ch2.pdf", HASH["ch2"]),
@@ -45,7 +97,10 @@ def views(viewer, src, out):
         for side, source in [("A", SOURCES[key]), ("B", IMAGE)]:
             img, x, y, z, w, h, dist, off = source
             step = 360 / 19 if side == "A" else 18
-            angles = ",".join(str(off + (j - 1) * step) for j in shuffle(case, side))
+            angles = ",".join(
+                str(mid(j) if side == "B" else off + (j - 1) * step)
+                for j in shuffle(case, side)
+            )
             pic = (out if img == "fig4.png" else src) / img
             subprocess.run(
                 [
