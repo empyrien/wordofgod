@@ -60,6 +60,8 @@ def rerun(src, catalog, ab, brl):
         read_again(work, groups, "sequence-readings")
         read_again(work, ["endings"], "sequence-ending-readings")
         run("endings")
+        run("continuation", src, brl, work)
+        read_again(work, ["continuation"], "sequence-continuation-readings")
         expected = {p.name for p in RESULTS.glob("sequence-*.json*")}
         actual = {p.name for p in work.glob("sequence-*.json*")}
         assert expected == actual, (expected - actual, actual - expected)

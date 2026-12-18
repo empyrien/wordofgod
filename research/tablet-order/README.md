@@ -4,6 +4,8 @@
 
 **The names carry information about which works appear together. We have not found a reliable instruction for which Tablet to read next.** Several methods produced short, readable Arabic fragments. None sustained a reading through six different Tablets under the controls. The Persian trials did not yield a sustained reading either.
 
+[Follow-up on conserved book order and 176](sequence.md) · [Nineteen numbered sections and the three words about dawn](nineteen.md)
+
 ## A join you can check by hand
 
 Take **الأمر**. Count its written letters with the article, counting the alif bearing a hamza once.
