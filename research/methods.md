@@ -1,20 +1,20 @@
 # Which methods have been tested?
 
-The register covers 805 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 825 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Numerical word positions and shared openings | 2 | 39 | 8 | 5 | 0 | 3 |
 | Recovering words and word order from abjad values | 7 | 46 | 18 | 0 | 0 | 30 |
 | Letter skips, paragraph endings and repeating keys | 4 | 30 | 1 | 0 | 0 | 17 |
-| Square grids imposed on prose | 0 | 8 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 19 | 6 | 31 | 10 | 0 | 42 |
+| Square grids imposed on prose | 1 | 11 | 0 | 0 | 0 | 1 |
+| Manuscript diagrams, marks and spacing | 19 | 6 | 32 | 11 | 0 | 42 |
 | Abjad totals, divisibility and periodicity | 3 | 32 | 9 | 3 | 0 | 23 |
-| Name forms, letter changes and order | 13 | 29 | 22 | 7 | 0 | 34 |
+| Name forms, letter changes and order | 15 | 33 | 23 | 9 | 0 | 35 |
 | Calendar order and groups of nineteen | 2 | 5 | 3 | 0 | 0 | 3 |
-| Quotation, vocabulary and passage retrieval | 25 | 36 | 23 | 10 | 0 | 70 |
+| Quotation, vocabulary and passage retrieval | 25 | 36 | 24 | 10 | 0 | 72 |
 | Initials and personal identifications | 1 | 0 | 5 | 1 | 0 | 5 |
-| Author-stated numbers, names and units | 8 | 12 | 24 | 9 | 0 | 40 |
+| Author-stated numbers, names and units | 8 | 12 | 24 | 9 | 0 | 41 |
 | Abjad tables as model weights | 1 | 2 | 0 | 0 | 0 | 3 |
 | Transfer of original features into English | 1 | 3 | 0 | 0 | 1 | 1 |
 | Dots, roots, doubled letters and changes of alphabet | 0 | 3 | 1 | 0 | 4 | 1 |
@@ -466,6 +466,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 **When to revisit.** Identify textual or manuscript evidence for the dimensions, orientation, starting point and reading path before scoring another grid.
 
+- **Exact prediction missed.** [Does the third mapped name in the manuscript point down one unit?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/pages.md) The next mapped title is A‘lá. From the start of BH11692, the third definite chart title at 213.12 predicts الأعدل, contradicted by الأعلى on 215.
+
 - **No reliable support.** [Names and sums in 5 × 5, 9 × 9 and 19 × 19 Arabic grids](geometry/grids.json) No excess detected. 521 opening grids yielded no equal-line square. One Aqdas diagonal spells Bahá. No. All 18 adjusted p-values were 1.000 for diagonal equality, border divisibility and name hits.
 
 - **No reliable support.** [Do naturally ordered symbol streams contain complete permutation tables or Latin squares?](reordered-sets/README.md) No such tables in 572,432 streams. Tested all orders on three and four symbols and Latin squares from four to nineteen. Exact screening only. The compiled search passed synthetic controls.
@@ -481,6 +483,12 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **No reliable support.** [Can the fifteen nonempty combinations of four places reorder the answer?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/question.md) No exact order. No permutation of four places and no invertible binary linear map reproduces all fifteen letters. No match survives Holm correction across thirteen optimizations on 9,999 shuffled arrangements. 5/15 for 24 coordinate orders. 8/15 for 20,160 linear maps against mean 8.57, raw p .9676.
 
 - **No reliable support.** [Do letter-compatible maps preserve the geometry of nearby positions?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/question.md) Fourteen of 28 edges at best. The observed maximum is ordinary when all 96 possible assignments get the same freedom under shuffling. No match survives Holm correction across thirteen optimizations on 9,999 shuffled arrangements. 14 retained neighbor pairs versus mean 11.42, raw p .1021, adjusted 1.
+
+- **No reliable support.** [Can nearby variant readings restore the boundary moves?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/pages.md) No listed variant restores one. All combinations miss after slot seven. Slot thirteen has a successor only in some readings. Counting possible bare forms separately at the opening also fails. A single catalogue witness with mixed voices. No significance claim or additional language recovered. 96 combinations, 38 reach the last comparison
+
+- **No reliable support.** [Are vertical steps concentrated at the three boundaries in a work?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/counts.md) None at the designated positions. All 816 alternative triples of positions tie or exceed their score in each catalogue. Restricting to adjacent pairs also gives none at the boundaries. Exploratory counts on overlapping samples. The movement is rare even at other positions. No confirmatory probability. BB 0 of 272 versus 3 of 1,035. BH 0 of 2,803 versus 2 of 9,433
+
+- **No reliable support.** [What if we read the month heading over the chart row?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/counts.md) Row labels do not restore the effect. The position of Ajmal is in the first unit even though the prayer pairs it with month three. Rows 3, 7 and 13 show no downward hit. Exploratory counts on overlapping samples. The movement is rare even at other positions. No confirmatory probability. BB 0 of 271 and BH 0 of 847
 
 - **Observed.** [Where else do nineteen rows of nineteen words have two changing positions?](nineteen/README.md) Only BB00116 met the single-paragraph rule. Across breaks, the rule also found the Red prayer and the Long Healing Prayer.
 
@@ -600,6 +608,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Inconclusive.** [Do the copies preserve the first word needed for the other six-word mean?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-copies.md) The five epithets can survive without the same beginning. BH00778 in INBA 48 has الله. INBA 92 appears to omit it, INBA 49 is less clear and the Library starts with the body.
 
+- **Inconclusive.** [Do the four supplemental year-end cases survive source review?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/pages.md) One remains a usable comparison. INBA 33 admits the reading إلّا على. INBA 38 and 45 duplicate earlier wording. Only the latter duplicate matched the return.
+
 - **Could not test.** [Does the haykal for the Báb’s uncle specify a calculation and its target?](manuscript-screening.md) The Council could not establish the input, operation and target together. The screen concerns INBA 58, manuscript p. 155, a copied witness. The proposed calculation was never run.
 
 - **Could not test.** [Can whitespace in the Bayanic opening independently establish the verse divisions in chapter I of the Qayyúmu’l-Asmáʾ?](manuscript-screening.md) The Council confirmed one of the three required comparison points. The Bayanic opening and INBA 3 did not yield enough legible matched controls to classify the spaces. The proposed independent count of 42 remains unresolved.
@@ -619,6 +629,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Could not test.** [Can the small Ankara and Konya reproductions verify the eleven distinctive position checks?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/savuj.md) Stroke detail insufficient. The four specific landmarks and the seven comparisons with unanimous earlier matches could not all be read securely.
 
 - **Could not test.** [Do seven previously read Bábí album examples contain measurable Ankara-like centres?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/centres.md) A repeated motif instead. The plate predictions were retained. None supplied sixteen distinct numerical entries in a square.
+
+- **Could not test.** [Are both other reserve catalogue entries eligible?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/pages.md) No independent title trial. BH01935 contains a quotation with no usable pair. The heading for BH11685 names Mírzá Músá as the letter writer.
 
 - **Observed.** [The Báb’s circle, Cambridge B.6](geometry/circle/README.md) Matched both counts. 19 sectors, each with one sign group in the third ring.
 
@@ -878,6 +890,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Does the next prayer keep all six of the same pairings?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md) The six definite forms miss. The paired nouns and titles in slots 1, 2, 3, 10, 19 and 20 of BB00011 ¶302 sought side by side in BB00096 ¶12.
 
+- **Exact prediction missed.** [Can ADM2 no. 66 supply a second calendar forecast?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/pages.md) Aqwam follows among chart words. Printed p. 121 lines 10–11 in the BH00446 excerpt. Neither الأنور nor الأرفع is the next indexed title after الأعظم.
+
+- **Exact prediction missed.** [Does the year-end prediction repeat on INBA 51 p. 178?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/pages.md) The same title recurs. INBA 51 export line 492 tokens 54 and 66. After الأفق الأعلى the next indexed title is in قلمي الأعلى, not الأبهى.
+
 - **No reliable support.** [Do the Báb’s epithet initials and actual words transfer to the four Temple letters?](order/README.md) Two initials and one exact epithet matched. The four letters occur at positions 1, 3, 1 and 3 within the four Temple words. Only the first is an exact match to BB00504. Targeted comparison with a familiar work. Neither the four initial positions nor the full list of labels worked as predicted.
 
 - **No reliable support.** [Does the subject help predict exact Arabic glosses of letters?](semantics/README.md) 3 of 34 with a subject clue and 8 without. The Báb’s three household names were correct in order. One long prayer accounts for six comparison hits. Only one fresh Bahá’u’lláh reading qualified. Five selected readings with dependent words. Equal weight per reading gives 20.0% versus 18.0%. The top-three counts were 5/34 versus 14/34.
@@ -936,6 +952,14 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Does expanding the month dictionary preserve the apparent direction?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md) Only one clean pair appears, in both directions. The inclusive panel contains known calendar material. Unadjusted .015625 for dependent pairs, absent after excluding the seven. 6 forward only and 0 reverse only in the inclusive panel
 
+- **No reliable support.** [Does a downward turn at Ajmal recur in earlier texts outside the source families?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/counts.md) No fresh counterpart in the older data. Of ten BB cues with following titles, five continued to the next calendar month. Both directly preceded by Ajall did so. The one available BH continuation repeated Ajmal. Descriptive comparisons only. Copies, ordinary vocabulary and multiple related tests preclude a claim of significance. Downward 0 of 10 BB and 0 of 1 BH, within 19 words
+
+- **No reliable support.** [Does the noun Jamál predict ‘Alá before Bahá?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/counts.md) The first step failed. No first step in the 53 conservative contexts, including index matter. Two joined bare spellings also miss. The older control gives ‘Aẓamat 80 and 25 times. Descriptive comparisons only. Copies, ordinary vocabulary and multiple related tests preclude a claim of significance. 0 of 53 immediate, 0 of 6 wider. Earlier 0 of 189 BB and 0 of 525 BH
+
+- **No reliable support.** [Does the fourth-month control continue to Anwar or Arfa‘?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/counts.md) Neither wins in the conservative screen. The first INBA 7 control continues Aqdam. No qualifying INBA control gives either rival first. Descriptive comparisons only. Copies, ordinary vocabulary and multiple related tests preclude a claim of significance. 0 of 29 immediate and 0 of 16 wider
+
+- **No reliable support.** [Do runs in the additional 27 volumes reproduce a turn after the third title?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/counts.md) The familiar quotation turns at slot four. Only one maximal run type was absent from the old sample. Its vertical step went up. Exploratory counts on overlapping samples. The movement is rare even at other positions. No confirmatory probability. 0 of 28 eligible types, 0 of 41 eligible occurrences
+
 - **Inconclusive.** [Does the Báb explicitly say to replace yāʾ with alif?](ya-source/README.md) No verified instruction in the sources searched. A digital transcription of Qayyúmu’l-Asmáʾ chapter 48 reads yāʾ at a critical point. Two different manuscript images have bāʾ. The passage describes earlier knowledge of the Book.
 
 - **Inconclusive.** [Do the same title and number predict a name in the Báb’s correspondence?](constraints/README.md) Three predictions, one qualified editorial corroboration and two unresolved. The family letter has 92. A note identifies Muḥammad but prints 91. We found no independent copy spelling out the predicted word in place.
@@ -980,6 +1004,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Inconclusive.** [Can a fresh pair test the direction between neighboring units?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md) Only I.11 and II.11 provide evidence. The correct order occurs in BB00096 ¶16 and is supported by INBA 58. One pair cannot establish the rule.
 
+- **Inconclusive.** [Can the start of an uninterrupted invocation change the answer?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/counts.md) BH00996 changes slot number. The title in the preceding paragraph moves the apparent third transition to fourth. Its source word denotes month four.
+
 - **Could not test.** [Can the prayer’s specific threefold letter change be tried in other Additional Tablets?](sequence-echo/README.md) No eligible comparison outside the prayer. The prayer supplied 22 consecutive groups of three four-letter names under the repeated address rule. None of the other 874 entries supplied one such group.
 
 - **Could not test.** [Does the Book of Names word order recur in Bahá’u’lláh’s Additional Tablets?](names-transfer/README.md) Zero exact triples in 875 entries. The scanner found 60 occurrences across 49 roots in INBA 29 when each triple had to fit on one transcription line. It found none in 914,029 words in the target collection.
@@ -993,6 +1019,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Could not test.** [Do the four descriptions occur close enough to compare their cyclic order elsewhere?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md) No other window qualifies within 29 words. The only two wider cases are from the same visitation. Both give a different order.
 
 - **Could not test.** [Can fresh pairs test the strict month score?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md) No calendar pair remains outside the seven. The dictionary has only five mapped titles and the only possible steps use these familiar words.
+
+- **Could not test.** [Is the third-month title present in a fresh continuation in the 27 volumes?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/counts.md) Only the original quotation qualified. INBA 31 line 139 matched the quotation in BH00033. Extra checks of attached particles found no other example.
+
+- **Could not test.** [Can the same test use the ends of months seven and thirteen?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/counts.md) Neither description supplies a unique starting cell. The two descriptions in BB00011 ¶302 lack unique entries in the indexed titles.
 
 - **Observed.** [Do five names associated with the Promised One in the Persian Bayán recur in order in the Long Healing Prayer?](five-attributes/README.md) All five occur in a cyclic rotation. The Long Healing Prayer places Sultan, ‘Álim, Qádir, ‘Ádil and Fáḍil in that order. Earlier prayers already give the first three in order and the final two as an adjacent pair.
 
@@ -1061,6 +1091,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [What happens with all six positions free?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/gate-month.md) Gate and month links leave two winners if the tips are the ends. Keeping the order of the tips in the longer prayer selects the quotation without supplying the four middle positions.
 
 - **Observed.** [Do the three early months and their titles recur?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md) Five short BB windows keep the circular order of the first three. Joined forms and hamza spelling affect the paired readings. There is no fourth title in these short windows.
+
+- **Observed.** [What is the next indexed title in the first eligible manuscript pair?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/pages.md) The year-end forecast matched. Two additional blinded AI readers agreed on the phrase. A conjunction and a noun intervene. Who is speaking at this point remains uncertain.
 
 ## Calendar order and groups of nineteen
 
@@ -1264,6 +1296,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Inconclusive.** [Do the two prayers share the image of fire becoming light?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-order.md) The image recurs in both and in other works. Keep only النار followed by نورا within five word steps. BB00011 paragraph 129 has it in the same paragraph and BB00171 two paragraphs later.
 
+- **Inconclusive.** [Does local wording already predict the NLAI completion?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/counts.md) The usual continuation gives the same answer. Among older BH contexts with the same intervening horizon, eight continue Abhá and one Asmá. The most frequent indexed title following A‘lá is already Abhá.
+
 - **Could not test.** [Can successive exact matches in a fixed pair of Tablets order eight words?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) Maximum two usable steps. 5,491 pairs. None had two different substitutions under the full frame. All ten two-step cases used the familiar 172 pair.
 
 - **Could not test.** [Does retaining just the pronoun, run length and title position permit an eight-step route?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) The longest path still had two steps. 32,110 work pairs. Thirty-nine had two different substitutions and 18 allowed them in increasing order with successors.
@@ -1423,6 +1457,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [What are the words immediately before the descriptions?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md) Calendar nouns occupy all nineteen positions under the wider spelling rule. Medial hamza and attached endings restore four. Allowing مشيتك restores month eleven.
 
 - **Observed.** [What follows the phrase ending in Thy Name in another prayer?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md) BB00051 explicitly compares the number of Mustagháth. The same five-word introduction is followed by a single name. The manuscript supports the numerical comparison.
+
+- **Observed.** [Does one source demonstrate both a year-end return and ordinary continuation through month three?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/README.md) BB00411 does both. Paragraph 7 keeps the next month after Ajmal. Paragraphs 11–13 place Bahá after ‘Alá in a different frame.
+
+- **Observed.** [Does BH11692 have an opening outside the staged text?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/pages.md) The short opening check passed. No 16-letter substring at the stated offsets in the joined older works for this or the three reserve incipits. Internal phrases still recur.
 
 ## Initials and personal identifications
 
@@ -1641,6 +1679,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [How does matching the lengths of the six constrain a search on the chart?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md) The actual group is unique among a small subset. Keep two three-letter and four four-letter titles beginning with alif. The original all-four restriction is ineligible.
 
 - **Observed.** [Which connected subsets survive without choosing six or specifying 111?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-order.md) The repeated name is enough to locate the same group in the long list. Enumerate every connected subset of at least three different addresses in the final eleven. Check for any member whose value equals the mean.
+
+- **Observed.** [Do the year and the index invoke the same four operations?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/README.md) The four terms agree in order. The Bayán gives month blocks. BB00016 ¶3 invokes the four aspects within each name. Neither passage directs a vertical move.
 
 ## Abjad tables as model weights
 

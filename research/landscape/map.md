@@ -2,18 +2,18 @@
 
 [Ranked summary](README.md) · [Study plans](plans.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)
 
-**83 series · 805 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
+**86 series · 825 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
 
 These counts include controls, inherited reports, repeated measurements and eligibility checks. An observation can be a known reading or a planted example. Dividing the observations by the total would give a misleading success rate.
 
 | Register assessment | Records |
 |---|---:|
-| Exact prediction missed | 86 |
-| No reliable support | 251 |
-| Inconclusive | 145 |
-| Could not test | 45 |
+| Exact prediction missed | 89 |
+| No reliable support | 258 |
+| Inconclusive | 148 |
+| Could not test | 48 |
 | Reported only | 5 |
-| Observed | 273 |
+| Observed | 277 |
 
 ## Where do letters and recurring words carry an order?
 
@@ -47,6 +47,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [46](../test-register.md#which-instructions-change-how-all-things-are-counted) | 11 | Omitting repeated opening groups gives 103 short-name letters. Omitting repeated letters gives 37. | [46.1](https://github.com/empyrien/wordofgod/blob/6f3a564863952a18deecd2cf95714c30adc8243e/research/machine/switches.md) |
 | [66](../test-register.md#the-number-left-at-the-end-of-a-name) | 6 | In two neighboring passages about Fāṭima, 92 + 40 + 3 reaches 135, and 10 × 13 leaves the explicitly named last letter worth five. | [66.1](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/remainder.md) |
 | [67](../test-register.md#the-same-subtraction-in-persian-and-arabic) | 5 | The Persian text says to count the name witr and deduct dāl. This clarifies the Arabic address, where a place name intervenes. | [67.1](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/witr.md) |
+| [84](../test-register.md#calendar-divisions-and-a-turn-at-the-third-month) | 7 | The Báb gives both a year-end return and a sequence that stays in calendar order after the third month. | [84.2](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/README.md) |
 
 ## Which arithmetic and tables can we reconstruct?
 
@@ -91,6 +92,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [72](../test-register.md#which-invocations-appear-in-the-copies) | 4 | The same couplet falls on different sides of an invocation in two editions. This changes 37 of the next 38 word positions. | [72.4](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/opening-copies.md) |
 | [74](../test-register.md#seven-titles-in-the-prayer-and-six-in-the-quotation) | 8 | Two copies of the standalone prayer have seven titles. The quotation in INBA 31 has six. Nearby differences make intentional omission uncertain. | [74.2](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-copies.md) |
 | [81](../test-register.md#the-calendar-litany-and-its-parallels) | 8 | The calendar nouns survive at equal intervals. Only five of fifteen further descriptions match the forecast. | [81.4](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md) |
+| [85](../test-register.md#blind-title-forecasts-on-manuscript-pages) | 9 | A calendar return matched a new page. Ordinary phrasing gives the same completion, and the separate third-position move missed. | [85.2](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/pages.md) |
 
 ## How well do the tests recognize real or planted text?
 
@@ -127,6 +129,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [78](../test-register.md#an-order-for-the-five-names-and-a-place-for-the-sixth) | 6 | The path through the six cells has the right endpoints. In the quotation only two of the five steps join neighboring cells. | [78.1](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-order.md) |
 | [79](../test-register.md#testing-a-repeated-name-outside-the-known-prayers) | 9 | Permitting intervening prose leaves two fresh intervals with a repeated title and enough connected names. Both fail the arithmetic test. | [79.5](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-order.md) |
 | [83](../test-register.md#starting-and-ending-the-six-names) | 8 | The order rule makes only two unique placements in 102 clean trials. Both depend on the same pair of titles. | [83.3](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md) |
+| [86](../test-register.md#testing-the-position-of-a-calendar-turn) | 4 | None of 2,803 eligible BH transitions at slots 3, 7 and 13 move down a unit. Only two do so elsewhere. | [86.1](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/counts.md) |
 
 ## Scope and updates
 

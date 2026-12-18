@@ -5095,3 +5095,135 @@ Transfer tests outside the quotation family and a direct comparison of lead-in e
 - **No additional paragraph combines the two expressions.** The closing words occur after the quotation stops and have ordinary religious usage.
 - **Statistical significance** · Descriptive. Matched words and positions in a list are dependent. 96 BB and 1,060 BH forward time pairs outside exclusions, 0 other joint paragraphs
 - **Previously known?** These comparisons follow the known quotation. Tests outside that family assess whether the proposed rules can be reused. Partial Inventory BB and BH, original languages. Exclusions, individual readings and source checks are linked in the report.
+
+## Calendar divisions and a turn at the third month
+
+The month associated with a title and the month heading its unit need separate tests.
+
+### [Do the year and the index invoke the same four operations?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/README.md)
+
+- **The four terms agree in order.** The Bayán gives month blocks. BB00016 ¶3 invokes the four aspects within each name. Neither passage directs a vertical move.
+- **Statistical significance** · Descriptive comparisons only. Copies, ordinary vocabulary and multiple related tests preclude a claim of significance. 3 + 4 + 6 + 6, boundaries 3, 7, 13 and 19
+- **Previously known?** The quotation and the longer prayer were known. The two rival paths were fixed before opening masked continuations in the additional volumes. Persian Bayán V.3, the Báb’s BB00016 and BB00011, PI originals, and the 27 cited INBA volumes.
+
+### [Does one source demonstrate both a year-end return and ordinary continuation through month three?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/README.md)
+
+- **BB00411 does both.** Paragraph 7 keeps the next month after Ajmal. Paragraphs 11–13 place Bahá after ‘Alá in a different frame.
+- **Statistical significance** · Descriptive comparisons only. Copies, ordinary vocabulary and multiple related tests preclude a claim of significance. Two contexts in one work
+- **Previously known?** The quotation and the longer prayer were known. The two rival paths were fixed before opening masked continuations in the additional volumes. Persian Bayán V.3, the Báb’s BB00016 and BB00011, PI originals, and the 27 cited INBA volumes.
+
+### [Is the third-month title present in a fresh continuation in the 27 volumes?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/counts.md)
+
+- **Only the original quotation qualified.** INBA 31 line 139 matched the quotation in BH00033. Extra checks of attached particles found no other example.
+- **Statistical significance** · Descriptive comparisons only. Copies, ordinary vocabulary and multiple related tests preclude a claim of significance. 1 trigger, 4 of 4 old chunks, 0 new trials
+- **Previously known?** The quotation and the longer prayer were known. The two rival paths were fixed before opening masked continuations in the additional volumes. Persian Bayán V.3, the Báb’s BB00016 and BB00011, PI originals, and the 27 cited INBA volumes.
+
+### [Can the same test use the ends of months seven and thirteen?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/counts.md)
+
+- **Neither description supplies a unique starting cell.** The two descriptions in BB00011 ¶302 lack unique entries in the indexed titles.
+- **Statistical significance** · Descriptive comparisons only. Copies, ordinary vocabulary and multiple related tests preclude a claim of significance. 14 of 19 uniquely located, 13 with a downward target
+- **Previously known?** The quotation and the longer prayer were known. The two rival paths were fixed before opening masked continuations in the additional volumes. Persian Bayán V.3, the Báb’s BB00016 and BB00011, PI originals, and the 27 cited INBA volumes.
+
+### [Does a downward turn at Ajmal recur in earlier texts outside the source families?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/counts.md)
+
+- **No fresh counterpart in the older data.** Of ten BB cues with following titles, five continued to the next calendar month. Both directly preceded by Ajall did so. The one available BH continuation repeated Ajmal.
+- **Statistical significance** · Descriptive comparisons only. Copies, ordinary vocabulary and multiple related tests preclude a claim of significance. Downward 0 of 10 BB and 0 of 1 BH, within 19 words
+- **Previously known?** The quotation and the longer prayer were known. The two rival paths were fixed before opening masked continuations in the additional volumes. Persian Bayán V.3, the Báb’s BB00016 and BB00011, PI originals, and the 27 cited INBA volumes.
+
+### [Does the noun Jamál predict ‘Alá before Bahá?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/counts.md)
+
+- **The first step failed.** No first step in the 53 conservative contexts, including index matter. Two joined bare spellings also miss. The older control gives ‘Aẓamat 80 and 25 times.
+- **Statistical significance** · Descriptive comparisons only. Copies, ordinary vocabulary and multiple related tests preclude a claim of significance. 0 of 53 immediate, 0 of 6 wider. Earlier 0 of 189 BB and 0 of 525 BH
+- **Previously known?** The quotation and the longer prayer were known. The two rival paths were fixed before opening masked continuations in the additional volumes. Persian Bayán V.3, the Báb’s BB00016 and BB00011, PI originals, and the 27 cited INBA volumes.
+
+### [Does the fourth-month control continue to Anwar or Arfa‘?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/counts.md)
+
+- **Neither wins in the conservative screen.** The first INBA 7 control continues Aqdam. No qualifying INBA control gives either rival first.
+- **Statistical significance** · Descriptive comparisons only. Copies, ordinary vocabulary and multiple related tests preclude a claim of significance. 0 of 29 immediate and 0 of 16 wider
+- **Previously known?** The quotation and the longer prayer were known. The two rival paths were fixed before opening masked continuations in the additional volumes. Persian Bayán V.3, the Báb’s BB00016 and BB00011, PI originals, and the 27 cited INBA volumes.
+
+## Blind title forecasts on manuscript pages
+
+A correct pair and a switch have different requirements.
+
+### [Does BH11692 have an opening outside the staged text?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/pages.md)
+
+- **The short opening check passed.** No 16-letter substring at the stated offsets in the joined older works for this or the three reserve incipits. Internal phrases still recur.
+- **Statistical significance** · A single catalogue witness with mixed voices. No significance claim or additional language recovered. 0 hits for 5, 6, 7 and 5 overlapping anchors
+- **Previously known?** The manuscript and the forecasts were fixed before reading BH11692. Ordinary phrasing and supplemental controls were studied after seeing the first match. NLAI BH1 pp. 212–221, other pinned PI witnesses, and the same comparison volumes. See the linked source notes.
+
+### [What is the next indexed title in the first eligible manuscript pair?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/pages.md)
+
+- **The year-end forecast matched.** Two additional blinded AI readers agreed on the phrase. A conjunction and a noun intervene. Who is speaking at this point remains uncertain.
+- **Statistical significance** · A single catalogue witness with mixed voices. No significance claim or additional language recovered. NLAI 213.12, 28 to 6. The rival was 47
+- **Previously known?** The manuscript and the forecasts were fixed before reading BH11692. Ordinary phrasing and supplemental controls were studied after seeing the first match. NLAI BH1 pp. 212–221, other pinned PI witnesses, and the same comparison volumes. See the linked source notes.
+
+### [Does local wording already predict the NLAI completion?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/counts.md)
+
+- **The usual continuation gives the same answer.** Among older BH contexts with the same intervening horizon, eight continue Abhá and one Asmá. The most frequent indexed title following A‘lá is already Abhá.
+- **Statistical significance** · A single catalogue witness with mixed voices. No significance claim or additional language recovered. 8 of 9, exact longer context 2 of 3, broad context 469 of 1,192
+- **Previously known?** The manuscript and the forecasts were fixed before reading BH11692. Ordinary phrasing and supplemental controls were studied after seeing the first match. NLAI BH1 pp. 212–221, other pinned PI witnesses, and the same comparison volumes. See the linked source notes.
+
+### [Does the third mapped name in the manuscript point down one unit?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/pages.md)
+
+- **The next mapped title is A‘lá.** The next mapped title after Abhá is A‘lá even if the disputed readings at 215.3 and 215.8 are omitted. The next cell along the row also fails.
+- **Statistical significance** · A single catalogue witness with mixed voices. No significance claim or additional language recovered. 6 to 28, predicted 25
+- **Previously known?** The manuscript and the forecasts were fixed before reading BH11692. Ordinary phrasing and supplemental controls were studied after seeing the first match. NLAI BH1 pp. 212–221, other pinned PI witnesses, and the same comparison volumes. See the linked source notes.
+
+### [Can nearby variant readings restore the boundary moves?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/pages.md)
+
+- **No listed variant restores one.** All combinations miss after slot seven. Slot thirteen has a successor only in some readings. Counting possible bare forms separately at the opening also fails.
+- **Statistical significance** · A single catalogue witness with mixed voices. No significance claim or additional language recovered. 96 combinations, 38 reach the last comparison
+- **Previously known?** The manuscript and the forecasts were fixed before reading BH11692. Ordinary phrasing and supplemental controls were studied after seeing the first match. NLAI BH1 pp. 212–221, other pinned PI witnesses, and the same comparison volumes. See the linked source notes.
+
+### [Can ADM2 no. 66 supply a second calendar forecast?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/pages.md)
+
+- **Aqwam follows among chart words.** The intervening Atamm is not a unique index term. The excerpt has too few titles for a positional trial.
+- **Statistical significance** · A single catalogue witness with mixed voices. No significance claim or additional language recovered. 10 to 5, predicted 11 or 29
+- **Previously known?** The manuscript and the forecasts were fixed before reading BH11692. Ordinary phrasing and supplemental controls were studied after seeing the first match. NLAI BH1 pp. 212–221, other pinned PI witnesses, and the same comparison volumes. See the linked source notes.
+
+### [Are both other reserve catalogue entries eligible?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/pages.md)
+
+- **No independent title trial.** BH01935 contains a quotation with no usable pair. The heading for BH11685 names Mírzá Músá as the letter writer.
+- **Statistical significance** · A single catalogue witness with mixed voices. No significance claim or additional language recovered. 2 checked, 0 usable
+- **Previously known?** The manuscript and the forecasts were fixed before reading BH11692. Ordinary phrasing and supplemental controls were studied after seeing the first match. NLAI BH1 pp. 212–221, other pinned PI witnesses, and the same comparison volumes. See the linked source notes.
+
+### [Do the four supplemental year-end cases survive source review?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/pages.md)
+
+- **One remains a usable comparison.** INBA 33 admits the reading إلّا على. INBA 38 and 45 duplicate earlier wording. Only the latter duplicate matched the return.
+- **Statistical significance** · A single catalogue witness with mixed voices. No significance claim or additional language recovered. 4 screened, 1 apparent segmentation error, 2 prior passages
+- **Previously known?** The manuscript and the forecasts were fixed before reading BH11692. Ordinary phrasing and supplemental controls were studied after seeing the first match. NLAI BH1 pp. 212–221, other pinned PI witnesses, and the same comparison volumes. See the linked source notes.
+
+### [Does the year-end prediction repeat on INBA 51 p. 178?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/pages.md)
+
+- **The same title recurs.** KB 620 p. 171 reproduces the same page. The two images count as one witness.
+- **Statistical significance** · A single catalogue witness with mixed voices. No significance claim or additional language recovered. 28 to 28, predicted 6 against 47
+- **Previously known?** The manuscript and the forecasts were fixed before reading BH11692. Ordinary phrasing and supplemental controls were studied after seeing the first match. NLAI BH1 pp. 212–221, other pinned PI witnesses, and the same comparison volumes. See the linked source notes.
+
+## Testing the position of a calendar turn
+
+Compare position in the work, position in a list and the unit heading.
+
+### [Are vertical steps concentrated at the three boundaries in a work?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/counts.md)
+
+- **None at the designated positions.** All 816 alternative triples of positions tie or exceed their score in each catalogue. Restricting to adjacent pairs also gives none at the boundaries.
+- **Statistical significance** · Exploratory counts on overlapping samples. The movement is rare even at other positions. No confirmatory probability. BB 0 of 272 versus 3 of 1,035. BH 0 of 2,803 versus 2 of 9,433
+- **Previously known?** The 3, 7 and 13 positions were specified before the manuscript. The run comparison was specified after seeing BH00996. Earlier PI representatives outside the source families, the 361 chart entries and 27 INBA volumes.
+
+### [What if we read the month heading over the chart row?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/counts.md)
+
+- **Row labels do not restore the effect.** The position of Ajmal is in the first unit even though the prayer pairs it with month three. Rows 3, 7 and 13 show no downward hit.
+- **Statistical significance** · Exploratory counts on overlapping samples. The movement is rare even at other positions. No confirmatory probability. BB 0 of 271 and BH 0 of 847
+- **Previously known?** The 3, 7 and 13 positions were specified before the manuscript. The run comparison was specified after seeing BH00996. Earlier PI representatives outside the source families, the 361 chart entries and 27 INBA volumes.
+
+### [Can the start of an uninterrupted invocation change the answer?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/counts.md)
+
+- **BH00996 changes slot number.** The title in the preceding paragraph moves the apparent third transition to fourth. Its source word denotes month four.
+- **Statistical significance** · Exploratory counts on overlapping samples. The movement is rare even at other positions. No confirmatory probability. 1 of 83 BH run types at slot three. 0 of 12 BB
+- **Previously known?** The 3, 7 and 13 positions were specified before the manuscript. The run comparison was specified after seeing BH00996. Earlier PI representatives outside the source families, the 361 chart entries and 27 INBA volumes.
+
+### [Do runs in the additional 27 volumes reproduce a turn after the third title?](https://github.com/empyrien/wordofgod/blob/2b853278b2a3bf68cc20d6919fd83f62da8257e0/research/calendar-turn/counts.md)
+
+- **The familiar quotation turns at slot four.** Only one maximal run type was absent from the old sample. Its vertical step went up.
+- **Statistical significance** · Exploratory counts on overlapping samples. The movement is rare even at other positions. No confirmatory probability. 0 of 28 eligible types, 0 of 41 eligible occurrences
+- **Previously known?** The 3, 7 and 13 positions were specified before the manuscript. The run comparison was specified after seeing BH00996. Earlier PI representatives outside the source families, the 361 chart entries and 27 INBA volumes.

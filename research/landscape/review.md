@@ -58,6 +58,8 @@ The [study-plan index](plans.md) also covers plans that are not explicitly linke
 
 The fourth review keeps the six at rank five. [Gate nine and the calendar](../alignments/gate-month.md) now place the repeated word after we choose which tip comes first. A separate enumeration reproduced the group and both winning orders. [Further comparisons](../alignments/calendar-evidence.md) found the same six in two more lists and failed to supply a second correct full order. The 28 additional checks bring the alignment studies to 234 entries in 31 series and the register to **805 entries in 83 series**.
 
+The [calendar follow-up](../calendar-turn/README.md) keeps the six at rank five. An advance prediction recovered the next indexed title on a new manuscript page, a continuation already favored by the local phrase. The independent position rule missed. The exact third-month fork had no new instance in the 27 volumes. The [review guide](../calendar-turn/review.md) starts with the pages and separates image checks from replay of the saved counts. These 20 entries bring the register to **825 entries in 86 series**.
+
 ## Related work on other branches
 
 These are reports on parallel branches as of this review. Some revisit existing entries. They are linked for comparison and excluded from the totals above.
