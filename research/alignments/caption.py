@@ -62,7 +62,7 @@ def verses(path):
         yield int(a), int(b), t
 
 
-def windows(path, record, keep):
+def spans(path, keep):
     found = defaultdict(list)
     for a, b, raw in verses(path):
         ws = cleanq(raw).split()
@@ -88,6 +88,11 @@ def windows(path, record, keep):
                         )
                     )
                     break
+    return found
+
+
+def windows(path, record, keep):
+    found = spans(path, keep)
     targets = {k: num(v) for k, v in record.items() if k != 10}
     results = {}
     for label, test in {
