@@ -1,6 +1,6 @@
 # Reading and reproducing the research
 
-[Repeated names across Tablets](tablet-order/README.md) · [Two six-work paths](tablet-order/paths.md) · [Manuscript sequences](tablet-order/witnesses.md) · [Equal invocations](tablet-order/arithmetic.md) · [Reproduction](tablet-order/reproduction.md)
+[Repeated names across Tablets](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/README.md) · [Two six-work paths](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/paths.md) · [Manuscript sequences](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/witnesses.md) · [Equal invocations](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/arithmetic.md) · [Reproduction](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/reproduction.md)
 
 [The two ring passages](products/README.md) · [Five gates](products/five.md) · [Manuscript readings](products/readings.md) · [Thirteen shared passages](products/route.md) · [The lists about an ant](products/earlier.md) · [Reproduction](products/results.md)
 
