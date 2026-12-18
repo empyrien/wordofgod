@@ -3135,3 +3135,97 @@ Reconstruction with equal names, sensitivity to omitting whole figures, ordered 
 - **Neither reader accepted any of the four actual samples.** All four intact controls had a possible connected reading from both, with caveats in two. One shifted control received a marginal reading from one reader.
 - **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. Six-word rule. Zero of four real extractions, zero of four reordered and zero of four shifted controls passed jointly.
 - **Previously known?** Two separate AI sessions of the same model saw independently shuffled sheets before unmasking.. The reading threshold was fixed before extraction. This is not human corroboration.
+
+## Reassembling the nineteen figures from repeated names
+
+Withholding the starting steps or the order, checking the limit against four scales and testing word choice in ambiguous contexts.
+
+### [How many steps are forced by equal names and one reference number?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md)
+
+- **Nine further steps under either anchor.** With the two affected slots and earlier start windows supplied, 28 or 108 fixes nine other steps and both changes. Line 2 is free. With 28 this survives every single-figure omission in both sources.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. 43/50 and 42/49. Multiplication alone gives 35 and 34, leaving lines 2 and 5 free.
+- **Previously known?** Previous work supplied all eleven steps.. The nineteenth-figure chart in BB00005, Ocean and the related partial PI transcription.
+
+### [Can the stated first-figure total fix all eleven steps?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md)
+
+- **Four scales tie.** With no line or change supplied, the ten linked steps are a multiple of a vector totaling 151. The second line takes the remainder of 662.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. Second values 511, 360, 209 and 58 in all optimal systems.
+- **Previously known?** The preliminary solver timed out after exposing two possible values.. Integer optimization completed in both transcriptions. The sum cannot choose on its own.
+
+### [Does requiring the last line to be largest resolve the four scales?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md)
+
+- **One step vector, with eight starts for the fifth line.** The solver recovers the known eleven steps, +20 on line 7 from figure 7 and −4 on line 5 from one of figures 2–9.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. 43/50 and 42/49 pairs. Whole names give 24/29 and 23/28.
+- **Previously known?** A retrospective ranking assumption motivated by the limiting name.. No priority claim or independent replication.
+
+### [When do the four scales first cross the limiting name in BH00132?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md)
+
+- **Only the known vector crosses at 19.** The first four crossings by scale are at figures 4, 6, 10 and 19. The last yields 2,052. The name alone gives 2,041 and هو accounts for eleven.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. The crossing figure holds under ordinary multiplication and all admissible starts.
+- **Previously known?** The shortfall and its explanation are in the commentary. The comparison came after seeing the scales.. The reading of BH00132 paragraphs 26–31 depends on PI.
+
+### [Do unused line 2 names identify its scale?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md)
+
+- **Only 58 receives exact spelling support.** At scale four, 29 divides every ordinary product in the second line and none elsewhere. The changes permit one overlap at 464 with differing labels.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. 12/19 letter sums at 58. Zero for the other three candidates.
+- **Previously known?** Check after seeing the four scales.. Retain the ambiguous Princeton reading at 13.5.
+
+### [What breaks when whole figures or the six supporting names are removed?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md)
+
+- **The answer depends on the available links.** Every best fit retains the eleven steps in 18 omissions and both changes in 17. Removing figure 11 or 19 allows alternative changes.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. 19 omissions per source. Without six labels there are 930 solutions before expanding starts.
+- **Previously known?** Total and last-line ranking, both changes unknown.. Ten alternative change patterns times 93 splits of 94 in the six-label removal.
+
+### [Can the unknown-step fit restore the seven original shares with figure 5 removed?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md)
+
+- **Six forced and one ambiguous.** At figure 5 the last six slots force 540 to 240 in decrements of 60. The fifth slot may be 176 or 180.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. 38/45 and 37/44 retained equalities. Four of eight starts yield 180.
+- **Previously known?** The original allocation is known from the Arabic Bayán and Aqdas.. Conditioning starts on the old shares cannot count as predicting all seven.
+
+### [Can anonymous bundles be ordered using ordinary multiplication or earlier shifts?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md)
+
+- **Fourteen then seventeen positions fixed in Ocean.** Using the published construction, multiplication alone gives 120 best orders in Ocean and 840 in partial PI. The earlier shifts leave two orders in either.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. Whole-label scoring with supplied changes gives the same two. Plain whole-label scores allow 120 and 720 orders.
+- **Previously known?** The former fits assumed known strip positions.. All eight allowed starts checked separately and pooled.
+
+### [Can the figure order and two unknown changes be solved together?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md)
+
+- **All best solutions fix seventeen positions.** Given only starting steps, slots and anonymous equality links, two orders remain. The changes are +20 on line 7 and −4 on line 5. Only figures 1 and 13 have no cross-links.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. Two orders times eight starts, 43/50 and 42/49 pairs. Shuffled identifiers give the same complete sets.
+- **Previously known?** Retrospective joint search under an earlier two-change model.. The ordering count is conditional on the model and is not a p-value.
+
+### [Can the opening name resolve the tie between 1 and 13?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md)
+
+- **One complete order with the external clue.** Only one unlinked strip begins with وحيد. BB00005 paragraph 1417 identifies the corresponding first-line value.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. 1 of 2 orders in both transcriptions.
+- **Previously known?** This step discloses a spelling and uses the known opening.. The clue does not resolve the fifth-line start or select new words.
+
+### [Does another manuscript give a legible independent complete grid?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md)
+
+- **No additional grid in the screened pages.** INBA 1, 82, 6007C and supplementary contents checks did not supply a scorable grid. The BnF scan returned 403.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. Page ranges in the report. Zero additional complete grids scored.
+- **Previously known?** Princeton and the two digital texts were already known.. No inference about unexamined pages or manuscript descent.
+
+### [Which order of the same three letters appears in the repeated prayer?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md)
+
+- **Both INBA slots appear to read علمك.** Using the repetition instruction and later occurrence, predict علمك انفذه in the first slot. Two readings support that form on manuscript pages 90 and 91. The first medial letter group is less distinct.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. Two readings of one scan. PI has عملك then علمك.
+- **Previously known?** BB00660 paragraphs 1–6 and INBA 6007C.. Treat as a probable variant. No silent correction.
+
+### [Does the exact prayer frame transfer from BB to BH?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md)
+
+- **No BH right-frame match.** The unbroken left phrase fails even in the prayer because وكل intervenes. In BB the following epithet gives 29 علمك, one عملك and one separate definite form.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. Zero BH matches across the six token searches.
+- **Previously known?** Strict adjacency fixed before comparison. The intervening-word variation is reported separately.. No eligible BH examples for transfer.
+
+### [Do immediate neighbors distinguish abjad-equivalent spellings in BH?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md)
+
+- **Useful on common formulas with highly uneven coverage.** After filtering extended phrase overlap, 42 adjacent-swap pairs remain from 520. BB family votes yield 16,906 correct versus 16,012 by majority.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. 17,362 attempts of 46,925 opportunities. 487 of 16,929 distinct contexts get any prediction.
+- **Previously known?** Both directions, center-balanced scoring and formula exclusions in the report.. Known wording. Correlated formula occurrences and overlapping pairs.
+
+### [Can the flank votes choose when both words really occur between those neighbors?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md)
+
+- **Near chance under equal weighting.** In 68 frames attesting both words, 305 of 430 raw choices agree. Giving each frame and actual center equal weight removes this apparent advantage.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. 25.45 correct in 51.45 attempted units, 49.5 percent. Majority 25.00.
+- **Previously known?** Post hoc difficulty diagnostic within the known-word benchmark.. Limited to the tested Arabic-script pairs and context rule.

@@ -1,20 +1,20 @@
 # Which methods have been tested?
 
-The register covers 501 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 516 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Numerical word positions and shared openings | 2 | 27 | 4 | 3 | 0 | 3 |
-| Recovering words and word order from abjad values | 6 | 25 | 9 | 0 | 0 | 16 |
+| Recovering words and word order from abjad values | 6 | 26 | 9 | 0 | 0 | 20 |
 | Letter skips, paragraph endings and repeating keys | 4 | 16 | 1 | 0 | 0 | 11 |
 | Square grids imposed on prose | 0 | 3 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 16 | 1 | 14 | 5 | 0 | 23 |
+| Manuscript diagrams, marks and spacing | 16 | 1 | 14 | 6 | 0 | 25 |
 | Abjad totals, divisibility and periodicity | 2 | 18 | 5 | 2 | 0 | 16 |
 | Name forms, letter changes and order | 9 | 14 | 12 | 5 | 0 | 20 |
 | Calendar order and groups of nineteen | 2 | 5 | 2 | 0 | 0 | 2 |
-| Quotation, vocabulary and passage retrieval | 22 | 25 | 14 | 3 | 0 | 46 |
+| Quotation, vocabulary and passage retrieval | 22 | 25 | 14 | 4 | 0 | 46 |
 | Initials and personal identifications | 1 | 0 | 5 | 1 | 0 | 5 |
-| Author-stated numbers, names and units | 8 | 5 | 11 | 3 | 0 | 27 |
+| Author-stated numbers, names and units | 8 | 5 | 14 | 3 | 0 | 30 |
 | Abjad tables as model weights | 1 | 2 | 0 | 0 | 0 | 3 |
 | Transfer of original features into English | 1 | 3 | 0 | 0 | 1 | 1 |
 | Dots, roots, doubled letters and changes of alphabet | 0 | 3 | 1 | 0 | 4 | 1 |
@@ -178,6 +178,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Does the first name for an amount supply the names in later figures?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md) 26 of 59 exact in the complete transcription. The dictionary trained on figures 1–10 gave five exact spellings in fifteen later attempts. Amounts can have several spellings. diagnostic or descriptive unless specified in the reported comparisons. 18 of 42 repeated values kept one spelling throughout. Removing exposed classes gave 21 exact repeats in 48.
 
+- **No reliable support.** [Can the flank votes choose when both words really occur between those neighbors?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md) Near chance under equal weighting. In 68 frames attesting both words, 305 of 430 raw choices agree. Giving each frame and actual center equal weight removes this apparent advantage. diagnostic or descriptive unless specified in the reported comparisons. 25.45 correct in 51.45 attempted units, 49.5 percent. Majority 25.00.
+
 - **Inconclusive.** [If words can be drawn from anywhere in the text, how much does knowing the first one help?](word-bags/README.md) Thousands of possible sequences remain. Across 19 four-value bags, the median count in INBA 49 fell from 200,640 ordered sequences to 4,704 with the correct first word.
 
 - **Inconclusive.** [Do six names totaling 800 and the initials of the circle predict words after the opening formula?](three-sources/README.md) Zero near and one far window matched in only six pairs. The formula itself was excluded. The additional pair check yielded no matches.
@@ -227,6 +229,14 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Can preceding structure resolve ties among equal-value title locations?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) 103 additional unique destinations after using the preceding words. With a word available on both sides, 122 of 522 source slots initially had one destination. Longest matching context raised this to 225.
 
 - **Observed.** [Can a full-value source jump land on its own word?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse.md) The eighth jump lands on كلشيء after 361 words. BH00130 ¶38 supplies a cumulative 1,326 after BH00125 ¶17, landing in ¶33. Both contexts share four words.
+
+- **Observed.** [Do unused line 2 names identify its scale?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md) Only 58 receives exact spelling support. At scale four, 29 divides every ordinary product in the second line and none elsewhere. The changes permit one overlap at 464 with differing labels.
+
+- **Observed.** [Can the opening name resolve the tie between 1 and 13?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md) One complete order with the external clue. Only one unlinked strip begins with وحيد. BB00005 paragraph 1417 identifies the corresponding first-line value.
+
+- **Observed.** [Which order of the same three letters appears in the repeated prayer?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md) Both INBA slots appear to read علمك. Using the repetition instruction and later occurrence, predict علمك انفذه in the first slot. Two readings support that form on manuscript pages 90 and 91. The first medial letter group is less distinct.
+
+- **Observed.** [Do immediate neighbors distinguish abjad-equivalent spellings in BH?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md) Useful on common formulas with highly uneven coverage. After filtering extended phrase overlap, 42 adjacent-swap pairs remain from 520. BB family votes yield 16,906 correct versus 16,012 by majority.
 
 ## Letter skips, paragraph endings and repeating keys
 
@@ -384,6 +394,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Could not test.** [Do nineteen verse boundaries transfer between two Cambridge illustrations?](index-table/circle.md) The second diagram has a different arrangement. The second object appears to have five bands. The first name pair and the split around the word for throne cannot be securely read in that reproduction.
 
+- **Could not test.** [Does another manuscript give a legible independent complete grid?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md) No additional grid in the screened pages. INBA 1, 82, 6007C and supplementary contents checks did not supply a scorable grid. The BnF scan returned 403.
+
 - **Observed.** [The Báb’s circle, Cambridge B.6](geometry/circle/README.md) Matched both counts. 19 sectors, each with one sign group in the third ring.
 
 - **Observed.** [Names in six chambers of the Star Tablet](geometry/manuscript/README.md) Matched counts, unequal sums. 19 designated positions. Mirrored arm pairs have 3 and 3, then 4 and 4 positions. Their name values differ in both pairs.
@@ -429,6 +441,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Do names that occur once support the changes found using repeated names?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md) Eleven of sixteen recorded numerals and twelve letter sums match. Original products give one matching numeral and no matching letter sum in those positions.
 
 - **Observed.** [Does withholding whole figures change the recovered offsets?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md) The offsets are forced in seventeen of nineteen omissions. Withholding figure 5 retains all eight fits. Omitting 11 or 19 admits competing adjustments.
+
+- **Observed.** [Can anonymous bundles be ordered using ordinary multiplication or earlier shifts?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md) Fourteen then seventeen positions fixed in Ocean. Using the published construction, multiplication alone gives 120 best orders in Ocean and 840 in partial PI. The earlier shifts leave two orders in either.
+
+- **Observed.** [Can the figure order and two unknown changes be solved together?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md) All best solutions fix seventeen positions. Given only starting steps, slots and anonymous equality links, two orders remain. The changes are +20 on line 7 and −4 on line 5. Only figures 1 and 13 have no cross-links.
 
 ## Abjad totals, divisibility and periodicity
 
@@ -802,6 +818,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Could not test.** [Is there another full-value كلشيء return among tied leaders?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md) No further eligible source. 4,745 paths and 9,121 steps excluding both motivating records. A common لا formula returned once.
 
+- **Could not test.** [Does the exact prayer frame transfer from BB to BH?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md) No BH right-frame match. The unbroken left phrase fails even in the prayer because وكل intervenes. In BB the following epithet gives 29 علمك, one عملك and one separate definite form.
+
 - **Observed.** [Can original questions locate the Arabic Aqdas paragraphs linked by the editors?](aqdas-question-links/README.md) 20 of 65 eligible holdout questions ranked a linked paragraph first. Among 190 Arabic paragraphs, 40 of 65 also placed a linked paragraph in the top five. English supplied editorial reference labels only.
 
 - **Observed.** [Can repeated words restore the local order of two Hidden Words?](hidden-words-order/README.md) 23 wins, 8 losses and 6 ties in 37 local choices. Among decided cases, Arabic gave 10 wins in 13 and Persian gave 13 in 18. Each choice kept the outside sayings fixed.
@@ -974,6 +992,12 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Inconclusive.** [Does a request to include alif and lām remain active only on the named operand?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/scope.md) Two affected repetitions of one terminal name in the same work. The rule reads 2041 in BH00132. An indiscriminate change would turn eleven into 42 elsewhere.
 
+- **Inconclusive.** [Can the stated first-figure total fix all eleven steps?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md) Four scales tie. With no line or change supplied, the ten linked steps are a multiple of a vector totaling 151. The second line takes the remainder of 662.
+
+- **Inconclusive.** [What breaks when whole figures or the six supporting names are removed?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md) The answer depends on the available links. Every best fit retains the eleven steps in 18 omissions and both changes in 17. Removing figure 11 or 19 allows alternative changes.
+
+- **Inconclusive.** [Can the unknown-step fit restore the seven original shares with figure 5 removed?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md) Six forced and one ambiguous. At figure 5 the last six slots force 540 to 240 in decrements of 60. The fifth slot may be 176 or 180.
+
 - **Could not test.** [Does the continuation of the prayer on alif give a point total of 17?](fourteen/README.md) No explicit point total to score. The passage names fourteen stages and 31 alifs. Counting implied dots cannot verify a prediction of an explicit number.
 
 - **Could not test.** [Does a numerical gloss on the letters of affirmation test the same change in BH?](https://github.com/empyrien/wordofgod/blob/6f3a564863952a18deecd2cf95714c30adc8243e/research/machine/switches.md) Four mentions, none with a local count. Ten paragraphs have one complete paired predicate. None gave a longer run under the fixed syntax.
@@ -1033,6 +1057,12 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Which differences from the multiplication rule affect the count?](https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md) Three positions remove exactly three matches. The ideal products give 22 matches. The prior shifts in lines 7 and 5 alone reproduce all nineteen recorded locations.
 
 - **Observed.** [Does Arabic Bayán X.3 mention both hayákil and the number of hāʾ?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md) Both in the closing sentences of the inheritance discussion. The printed page and the transcription have both expressions. The number occurs in the clause about the Day of Resurrection.
+
+- **Observed.** [How many steps are forced by equal names and one reference number?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md) Nine further steps under either anchor. With the two affected slots and earlier start windows supplied, 28 or 108 fixes nine other steps and both changes. Line 2 is free. With 28 this survives every single-figure omission in both sources.
+
+- **Observed.** [Does requiring the last line to be largest resolve the four scales?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md) One step vector, with eight starts for the fifth line. The solver recovers the known eleven steps, +20 on line 7 from figure 7 and −4 on line 5 from one of figures 2–9.
+
+- **Observed.** [When do the four scales first cross the limiting name in BH00132?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md) Only the known vector crosses at 19. The first four crossings by scale are at figures 4, 6, 10 and 19. The last yields 2,052. The name alone gives 2,041 and هو accounts for eleven.
 
 ## Abjad tables as model weights
 
