@@ -1,0 +1,615 @@
+{
+ "ocean": {
+  "scales": [
+   {
+    "first": 7,
+    "second": 511,
+    "largest": 511,
+    "first_crossing": [
+     4,
+     2,
+     2044
+    ],
+    "unused_line2_sums": 0
+   },
+   {
+    "first": 14,
+    "second": 360,
+    "largest": 360,
+    "first_crossing": [
+     6,
+     2,
+     2160
+    ],
+    "unused_line2_sums": 0
+   },
+   {
+    "first": 21,
+    "second": 209,
+    "largest": 209,
+    "first_crossing": [
+     10,
+     2,
+     2090
+    ],
+    "unused_line2_sums": 0
+   },
+   {
+    "first": 28,
+    "second": 58,
+    "largest": 108,
+    "first_crossing": [
+     19,
+     11,
+     2052
+    ],
+    "unused_line2_sums": 12
+   }
+  ],
+  "terminal_multiple": 2052,
+  "deficit": 11,
+  "shares": [
+   {
+    "start": 2,
+    "amounts": [
+     540,
+     480,
+     420,
+     360,
+     300,
+     240,
+     176
+    ],
+    "exact": 6
+   },
+   {
+    "start": 3,
+    "amounts": [
+     540,
+     480,
+     420,
+     360,
+     300,
+     240,
+     176
+    ],
+    "exact": 6
+   },
+   {
+    "start": 4,
+    "amounts": [
+     540,
+     480,
+     420,
+     360,
+     300,
+     240,
+     176
+    ],
+    "exact": 6
+   },
+   {
+    "start": 5,
+    "amounts": [
+     540,
+     480,
+     420,
+     360,
+     300,
+     240,
+     176
+    ],
+    "exact": 6
+   },
+   {
+    "start": 6,
+    "amounts": [
+     540,
+     480,
+     420,
+     360,
+     300,
+     240,
+     180
+    ],
+    "exact": 7
+   },
+   {
+    "start": 7,
+    "amounts": [
+     540,
+     480,
+     420,
+     360,
+     300,
+     240,
+     180
+    ],
+    "exact": 7
+   },
+   {
+    "start": 8,
+    "amounts": [
+     540,
+     480,
+     420,
+     360,
+     300,
+     240,
+     180
+    ],
+    "exact": 7
+   },
+   {
+    "start": 9,
+    "amounts": [
+     540,
+     480,
+     420,
+     360,
+     300,
+     240,
+     180
+    ],
+    "exact": 7
+   }
+  ],
+  "unused_alternatives": [
+   [
+    8,
+    2,
+    13,
+    5,
+    464
+   ]
+  ],
+  "example_cells": [
+   {
+    "word": "رشد",
+    "cells": [
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      18,
+      1
+     ]
+    ],
+    "before": [
+     504,
+     504,
+     504
+    ],
+    "shifted": [
+     [
+      504,
+      504,
+      504
+     ]
+    ],
+    "common_ordinary": [
+     504
+    ]
+   },
+   {
+    "word": "فرح",
+    "cells": [
+     [
+      3,
+      10
+     ],
+     [
+      4,
+      8
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      9,
+      3
+     ]
+    ],
+    "before": [
+     288,
+     288,
+     288,
+     288
+    ],
+    "shifted": [
+     [
+      288,
+      288,
+      288,
+      288
+     ]
+    ],
+    "common_ordinary": [
+     288,
+     576
+    ]
+   },
+   {
+    "word": "ترف",
+    "cells": [
+     [
+      11,
+      7
+     ],
+     [
+      17,
+      4
+     ],
+     [
+      19,
+      5
+     ]
+    ],
+    "before": [
+     660,
+     680,
+     684
+    ],
+    "shifted": [
+     [
+      680,
+      680,
+      680
+     ]
+    ],
+    "common_ordinary": [
+     360
+    ]
+   }
+  ],
+  "unlinked": [
+   1,
+   13
+  ],
+  "permutations": 121645100408832000,
+  "uncertain_bases": [
+   19
+  ],
+  "uncertain_changes": [
+   11,
+   19
+  ],
+  "uncertain_locations": [
+   6,
+   7,
+   9,
+   10,
+   11,
+   19
+  ],
+  "collision_checks": [
+   [
+    8,
+    2,
+    "موتحر",
+    654,
+    464
+   ],
+   [
+    13,
+    5,
+    "مكاتب",
+    463,
+    463
+   ]
+  ]
+ },
+ "pi": {
+  "scales": [
+   {
+    "first": 7,
+    "second": 511,
+    "largest": 511,
+    "first_crossing": [
+     4,
+     2,
+     2044
+    ],
+    "unused_line2_sums": 0
+   },
+   {
+    "first": 14,
+    "second": 360,
+    "largest": 360,
+    "first_crossing": [
+     6,
+     2,
+     2160
+    ],
+    "unused_line2_sums": 0
+   },
+   {
+    "first": 21,
+    "second": 209,
+    "largest": 209,
+    "first_crossing": [
+     10,
+     2,
+     2090
+    ],
+    "unused_line2_sums": 0
+   },
+   {
+    "first": 28,
+    "second": 58,
+    "largest": 108,
+    "first_crossing": [
+     19,
+     11,
+     2052
+    ],
+    "unused_line2_sums": 12
+   }
+  ],
+  "terminal_multiple": 2052,
+  "deficit": 11,
+  "shares": [
+   {
+    "start": 2,
+    "amounts": [
+     540,
+     480,
+     420,
+     360,
+     300,
+     240,
+     176
+    ],
+    "exact": 6
+   },
+   {
+    "start": 3,
+    "amounts": [
+     540,
+     480,
+     420,
+     360,
+     300,
+     240,
+     176
+    ],
+    "exact": 6
+   },
+   {
+    "start": 4,
+    "amounts": [
+     540,
+     480,
+     420,
+     360,
+     300,
+     240,
+     176
+    ],
+    "exact": 6
+   },
+   {
+    "start": 5,
+    "amounts": [
+     540,
+     480,
+     420,
+     360,
+     300,
+     240,
+     176
+    ],
+    "exact": 6
+   },
+   {
+    "start": 6,
+    "amounts": [
+     540,
+     480,
+     420,
+     360,
+     300,
+     240,
+     180
+    ],
+    "exact": 7
+   },
+   {
+    "start": 7,
+    "amounts": [
+     540,
+     480,
+     420,
+     360,
+     300,
+     240,
+     180
+    ],
+    "exact": 7
+   },
+   {
+    "start": 8,
+    "amounts": [
+     540,
+     480,
+     420,
+     360,
+     300,
+     240,
+     180
+    ],
+    "exact": 7
+   },
+   {
+    "start": 9,
+    "amounts": [
+     540,
+     480,
+     420,
+     360,
+     300,
+     240,
+     180
+    ],
+    "exact": 7
+   }
+  ],
+  "unused_alternatives": [
+   [
+    8,
+    2,
+    13,
+    5,
+    464
+   ]
+  ],
+  "example_cells": [
+   {
+    "word": "رشد",
+    "cells": [
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      8
+     ],
+     [
+      18,
+      1
+     ]
+    ],
+    "before": [
+     504,
+     504,
+     504
+    ],
+    "shifted": [
+     [
+      504,
+      504,
+      504
+     ]
+    ],
+    "common_ordinary": [
+     504
+    ]
+   },
+   {
+    "word": "فرح",
+    "cells": [
+     [
+      3,
+      10
+     ],
+     [
+      4,
+      8
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      9,
+      3
+     ]
+    ],
+    "before": [
+     288,
+     288,
+     288,
+     288
+    ],
+    "shifted": [
+     [
+      288,
+      288,
+      288,
+      288
+     ]
+    ],
+    "common_ordinary": [
+     288,
+     576
+    ]
+   },
+   {
+    "word": "ترف",
+    "cells": [
+     [
+      11,
+      7
+     ],
+     [
+      17,
+      4
+     ],
+     [
+      19,
+      5
+     ]
+    ],
+    "before": [
+     660,
+     680,
+     684
+    ],
+    "shifted": [
+     [
+      680,
+      680,
+      680
+     ]
+    ],
+    "common_ordinary": [
+     360
+    ]
+   }
+  ],
+  "unlinked": [
+   1,
+   13
+  ],
+  "permutations": 121645100408832000,
+  "uncertain_bases": [
+   19
+  ],
+  "uncertain_changes": [
+   11,
+   19
+  ],
+  "uncertain_locations": [
+   6,
+   7,
+   9,
+   10,
+   11,
+   19
+  ],
+  "collision_checks": [
+   [
+    8,
+    2,
+    "موتحر",
+    654,
+    464
+   ],
+   [
+    13,
+    5,
+    "مكاتب",
+    463,
+    463
+   ]
+  ]
+ },
+ "source_sha256": "8b0e3d69f2333cf46620ccb15563124cfc6c0294fa7018cf2b05c14f03c0823b"
+}
