@@ -2,6 +2,8 @@
 
 17 December 2026 · [Previous investigation](README.md) · [Plan fixed before the transfer screen](https://github.com/empyrien/wordofgod/blob/afa21e3966a7280736046e932b5d79c5dd8a3cc8/research/machine/switch-plan.md) · [Spelling audit plan](switch-audit-plan.md) · [Numeral benchmark plan](switch-benchmark-plan.md)
 
+**Later check.** [Where the expression ends](scope.md) and [two names that locate the fifth figure](fifth.md).
+
 **An explicit change of unit works.** The Báb describes *Kull-i-Shay’* in terms of a Váḥid within a Váḥid. Bahá’u’lláh describes it as nineteen Váḥids. The tempting numerical shortcut of adding the digits of the individual letters of كل شيء gives **10**, even though it gives **19** for another set of letters worth 361. The two operations answer different questions.
 
 **A general signal for moving between methods remains elusive.** We tested two proposed cues in the Arabic and Persian texts. Neither transferred. We also found a useful check against forcing a match. Treating a doubled consonant as a second letter can manufacture a nineteen where the printed text specifies fourteen.
