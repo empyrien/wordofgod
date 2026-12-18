@@ -46,7 +46,9 @@ git diff --exit-code -- machine/inverse-order.json machine/inverse-joint-ocean.j
 
 ## Additions since the starting snapshot
 
-The [six alignment studies](../alignments/README.md) contribute 70 register entries. The [replay guide](../alignments/replay.md) gives a small offline check and the full source-based rebuild. Both ran successfully on this revision of the evidence. The complete check compared 46 saved files. It reuses the recorded judgments. The new comparison of signs entered the shortlist because it restores a supplied order with visual information alone. The sequence of drawn signs has a published precedent.
+The [first six alignment studies and nine follow-ups](../alignments/README.md) contribute 114 register entries. The first six added 70. The nine follow-ups added 44. The [replay guide](../alignments/replay.md) gives a small offline check and the full source-based rebuild. Both ran successfully on this revision of the evidence. The expanded check compared 60 saved files, including one archived matrix that was separately regenerated from the source images. It reuses the recorded judgments. The new comparison of signs entered the shortlist because it restores a supplied order with visual information alone. The sequence of drawn signs has a published precedent.
+
+The second review elevated the known [question and answer](../order/anagram.md) because the target itself has now been checked against thirteen concrete approaches to order. The two [calculations for Fāṭima](../alignments/remainder.md) and the [Persian parallel](../alignments/witr.md) come next. They help identify an operation in the words of the text. The signs move down because a [related medical illustration](../alignments/savuj.md) also preserves their order. The comparison squares remain outside the ranked list of results in the Writings.
 
 The [study-plan index](plans.md) also covers plans that are not explicitly linked from a register entry. Related files are shown for review. A filename cannot settle whether a proposed test ran.
 

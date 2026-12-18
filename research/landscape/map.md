@@ -2,18 +2,18 @@
 
 [Ranked summary](README.md) · [Study plans](plans.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)
 
-**58 series · 641 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
+**67 series · 685 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
 
 These counts include controls, inherited reports, repeated measurements and eligibility checks. An observation can be a known reading or a planted example. Dividing the observations by the total would give a misleading success rate.
 
 | Register assessment | Records |
 |---|---:|
-| Exact prediction missed | 78 |
-| No reliable support | 206 |
-| Inconclusive | 102 |
-| Could not test | 34 |
+| Exact prediction missed | 81 |
+| No reliable support | 213 |
+| Inconclusive | 113 |
+| Could not test | 37 |
 | Reported only | 5 |
-| Observed | 216 |
+| Observed | 236 |
 
 ## Where do letters and recurring words carry an order?
 
@@ -29,6 +29,8 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [38](../test-register.md#selecting-letters-equal-values-and-the-written-ending-before-a-prayer-formula) | 34 | Two rhyme cues predicted 34 of 39 endings in a specific recurring formula, against 28 for one fixed choice. | [38.29](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/cadence.md) |
 | [42](../test-register.md#do-equal-value-divine-attributes-link-the-next-words-of-different-tablets) | 17 | Two Tablets swap the same two equal-value titles when the address changes. The continuation is uncertain. | [42.14](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge.md) |
 | [57](../test-register.md#the-nineteen-signs-in-two-circular-designs) | 14 | After four landmarks were removed, readers placed 13, 15 and 13 of the remaining 15 signs correctly. Zero of 19 letters stayed fixed in the six-name line. | [57.5](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/circles.md) |
+| [59](../test-register.md#nineteen-checks-on-a-row-of-names) | 5 | The letter names and the initials of the accompanying words check all nineteen positions. A second list varies across copies. | [59.1](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/names.md) |
+| [64](../test-register.md#fifteen-letters-in-the-question-and-answer) | 5 | The question and answer use exactly the same letters. None of 20,160 binary linear orders produces the answer. | [64.2](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/question.md) |
 
 ## What does a passage explicitly tell a reader to do?
 
@@ -41,6 +43,8 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [33](../test-register.md#the-index-directions-to-other-texts-and-the-reading-of-a-circle) | 10 | Two texts put the Throne Verse before the names. Several circular layouts still fit. | [33.7](../index-table/circle.md) |
 | [45](../test-register.md#what-changes-when-a-reader-remembers-which-letters-have-appeared) | 7 | Counting the five distinct letters once gives 361 in two passages with different totals when repeats count. | [45.2](https://github.com/empyrien/wordofgod/blob/b0277254ee3971366d3ad9aca6f671964167b679/research/machine/README.md) |
 | [46](../test-register.md#which-instructions-change-how-all-things-are-counted) | 11 | Omitting repeated opening groups gives 103 short-name letters. Omitting repeated letters gives 37. | [46.1](https://github.com/empyrien/wordofgod/blob/6f3a564863952a18deecd2cf95714c30adc8243e/research/machine/switches.md) |
+| [66](../test-register.md#the-number-left-at-the-end-of-a-name) | 6 | In two neighboring passages about Fāṭima, 92 + 40 + 3 reaches 135, and 10 × 13 leaves the explicitly named last letter worth five. | [66.1](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/remainder.md) |
+| [67](../test-register.md#the-same-subtraction-in-persian-and-arabic) | 5 | The Persian text says to count the name witr and deduct dāl. This clarifies the Arabic address, where a place name intervenes. | [67.1](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/witr.md) |
 
 ## Which arithmetic and tables can we reconstruct?
 
@@ -58,6 +62,8 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [49](../test-register.md#one-name-in-three-places-and-the-two-changes-in-the-table) | 12 | Withholding one figure at a time left both corrections forced in 17 of 19 fits. | [49.5](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md) |
 | [50](../test-register.md#reassembling-the-nineteen-figures-from-repeated-names) | 15 | Equality links fix 17 of 19 shuffled positions under the model. An opening clue separates the last two. | [50.9](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md) |
 | [58](../test-register.md#letter-pairs-and-numerical-addresses-in-the-circles) | 13 | Two nineteen-letter passages give 1,073 and match at exactly positions 1, 10 and 19. The number and those letters leave two answers. | [58.7](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/numbers.md) |
+| [62](../test-register.md#reconstructing-the-ankara-line-sum) | 4 | One of 18,752 squares best fits the masked digits on three scores. Two ways to use its sum of 2,370 still give two different verses. | [62.2](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/square.md) |
+| [65](../test-register.md#a-repeated-ten-and-the-ends-of-a-title) | 5 | The total and endpoints select عظيم in each vocabulary. About four out of five ordinary four-letter types are likewise identifiable. | [65.3](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/two-scales.md) |
 
 ## What do related works, copies and page layouts settle?
 
@@ -75,6 +81,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [52](../test-register.md#conserved-order-nineteen-numbered-sections-and-the-words-about-dawn) | 17 | Differently arranged books preserve groups of up to twelve works. Shared transmission could preserve that order. | [52.1](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/sequence.md) |
 | [55](../test-register.md#refrains-and-their-transmission) | 10 | A related copy preserved all 47 forecast responses. None of six manuscript scans preserved the three modern exceptions. | [55.8](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/refrains.md) |
 | [56](../test-register.md#citations-and-one-letter-changes) | 9 | The surrounding document predicted 12 of 16 spellings of Kull-i-Shay’ and abstained on four. Different editions print the same passage both ways. | [56.8](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/passages.md) |
+| [60](../test-register.md#comparing-nineteen-signs-with-an-iranian-medical-book) | 3 | The same order is recognizable in an 1853 medical book. Nine or ten of fifteen shuffled signs could be paired by sight. | [60.2](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/savuj.md) |
 
 ## How well do the tests recognize real or planted text?
 
@@ -84,6 +91,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [12](../test-register.md#reading-nonconsecutive-words-in-their-original-order) | 3 | A test recovered 94 of 115 planted continuations, with no reliable advantage on the untouched material. | [12.3](../fragments/README.md) |
 | [14](../test-register.md#names-total-values-and-permitted-letters) | 4 | On 120 planted triples, adding letter and distinctness clues improved recovery from 55 to 106. | [14.3](../name-fragments/README.md) |
 | [39](../test-register.md#unknown-language-repeated-clauses-and-manuscript-evidence) | 17 | Four of eight highly ranked alternative orders passed the reading test. A random swap alone is too easy a comparison. | [39.16](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/two-streams.md) |
+| [61](../test-register.md#the-innermost-line-in-three-comparison-figures) | 5 | Tehran’s inner line strongly favors Qurʾān 6:122. Neither new photograph yielded the full forecast. Three Bahá’u’lláh passages continue the known quotation. | [61.1](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/an-am.md) |
 
 ## Which attractive routes weakened or stopped?
 
@@ -102,6 +110,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [43](../test-register.md#can-one-tablet-specify-the-distances-to-read-in-another) | 15 | A jump of 361 lands on the word for all things. Comparable shared-phrase hits occurred three times in 13,513 steps. | [43.12](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md) |
 | [53](../test-register.md#equal-sentences-and-the-order-of-their-words) | 15 | Of twelve readings in sentence-value order, none gave both masked readers six words in common. All twelve ordinary prose controls did. | [53.7](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/sentences.md) |
 | [54](../test-register.md#neighboring-works-and-rectangular-readings) | 9 | The Bell’s four parts change places as predicted. None of 16,582 compact windows of six to 36 phrases formed a larger rectangle. | [54.6](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/geometry.md) |
+| [63](../test-register.md#which-other-centres-and-inscriptions-follow-suit) | 6 | Seven clear squares give four matches to the last phrase alone and none to the three-ring sum. In one restricted list a forecast from 1,233 succeeded. | [63.1](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/centres.md) |
 
 ## Scope and updates
 

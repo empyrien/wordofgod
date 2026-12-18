@@ -64,3 +64,5 @@ Both begin with alif and end with hāʾ. The **second** letter is wāw for the f
 The Tehran reproduction strongly favors the first line, independently of this square. It is a **different object**. The Ankara primary calls score 7 for the first line and 8 for its rival, out of 54, and the photograph fails the image-calibration check. We cannot transfer Tehran’s reading to Ankara on that basis. Finding the same total in another source with a legible accompanying line or identifying a better photograph of this particular Ankara leaf would materially change the evidence.
 
 The Ankara object is a comparison outside the Writings. The [tests of actual Bábí circles and other centres](centres.md) are critical to interpreting it.
+
+[Local copy of the test plan](square-reverse-plan.md)

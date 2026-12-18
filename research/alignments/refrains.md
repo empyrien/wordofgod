@@ -44,3 +44,5 @@ A calculation that moved the alternation breaks separately for different version
 - Among 23 fixed pairs and one leftover response in the long work, no adjacent pair in that pairing had equal body totals or equal totals including the responses. No two paired sums agreed. None of the ten initial and final letter rules yielded the prescribed fourteen-letter, three-word self-reference. This last check could miss unknown new wording. Only one BH record repeated both responses in the specified spelling. [Initial plan](refrains-plan.md) · [Full measurements](results/refrains.json)
 
 The principal practical result is a way to align copies even when they divide verse differently. An interpretation that depends on the exact modern exceptions needs independent evidence for those readings.
+
+[Local copy of the test plan](agreement-plan.md)

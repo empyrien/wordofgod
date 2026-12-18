@@ -4011,3 +4011,303 @@ Reproduction of the earlier spokes calculation and transfer to the second design
 - **No matching digits.** Check the same and neighboring paragraphs, with and without bracketed material. Number words and allusions remain separate questions.
 - **Statistical significance** · Fixed local search. 22 of 1,451 BB and 133 of 700 BH occurrences had nearby digits. No match.
 - **Previously known?** A known inscription supplies the numerical and letter clues for a retrieval benchmark. Pinned Tanzil Simple 1.1 and the Báb’s prescribed choices with their variants, compared with PI in the original script.
+
+## Nineteen checks on a row of names
+
+An omitted name, a repeated mīm and different versions of the second row.
+
+### [Can every expanded position be checked two ways in the commentary?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/names.md)
+
+- **All nineteen positions agree.** The named letters and initials of the attached terms after article removal each recover the six names in order.
+- **Statistical significance** · Descriptive comparison of connected witnesses. 19/19 in each stream, 800 in total.
+- **Previously known?** Six known names are expanded in the Báb’s prayer and commentary. The Arabic expansion and shorter translation were already visible. BB00032 ¶¶67–73, Asrár IV, INBA 14 and 69, Berlin Ms. or. oct. 3655, MacEoin and BB00381.
+
+### [Which three positions are absent in the short English list?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/names.md)
+
+- **The attached words resolve two indistinguishable mīms.** Three images and the source in print preserve positions ten through twelve. The difference is one complete name, حكم.
+- **Statistical significance** · Descriptive comparison of connected witnesses. 800 − 732 = 68. Deleting 9–11 or 10–12 produces identical letters. Only one deletion agrees with the attached words.
+- **Previously known?** Six known names are expanded in the Báb’s prayer and commentary. The Arabic expansion and shorter translation were already visible. BB00032 ¶¶67–73, Asrár IV, INBA 14 and 69, Berlin Ms. or. oct. 3655, MacEoin and BB00381.
+
+### [Does the next list of names spell the full opening formula in every version?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/names.md)
+
+- **One printed list does.** The order differs at six and seven. Taking the vocative as an initial at both sites merely moves a miss in Cambridge.
+- **Statistical significance** · Descriptive comparison of connected witnesses. Main initials give Asrár 19/19, Cambridge 18, PI 16. Using yāʾ at both calls gives Cambridge 18 and PI 17.
+- **Previously known?** Six known names are expanded in the Báb’s prayer and commentary. The Arabic expansion and shorter translation were already visible. BB00032 ¶¶67–73, Asrár IV, INBA 14 and 69, Berlin Ms. or. oct. 3655, MacEoin and BB00381.
+
+### [Does the rule for name initials recover a stream in the eight-band drawing?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/names.md)
+
+- **One agreement with each local row.** The known formula gives two agreements. Neither orientation and no rotation gives five on the initials.
+- **Statistical significance** · Descriptive comparison of connected witnesses. 1/19 at the stated start against each of three inscriptions.
+- **Previously known?** Six known names are expanded in the Báb’s prayer and commentary. The Arabic expansion and shorter translation were already visible. BB00032 ¶¶67–73, Asrár IV, INBA 14 and 69, Berlin Ms. or. oct. 3655, MacEoin and BB00381.
+
+### [Is the equality of the first two letters of the calls an instruction to exchange them?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/names.md)
+
+- **The equation holds at a chosen boundary.** Both هو and يا have value eleven. The whole يا ذا counts 712. No explicit instruction emerged in the co-occurrence search.
+- **Statistical significance** · Descriptive comparison of connected witnesses. 232 paragraph flags. 33, 16 and seven runs of four or more calls in BB, BH and AB. Only the two known records matched four consecutive reference names.
+- **Previously known?** Six known names are expanded in the Báb’s prayer and commentary. The Arabic expansion and shorter translation were already visible. BB00032 ¶¶67–73, Asrár IV, INBA 14 and 69, Berlin Ms. or. oct. 3655, MacEoin and BB00381.
+
+## Comparing nineteen signs with an Iranian medical book
+
+The illustrated lithograph is an external control on specificity.
+
+### [Do all four predicted landmarks recur in the medical lithograph?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/savuj.md)
+
+- **Two broad matches.** There is a tall peak at 12 with a different stroke arrangement, and three hooks at 19. Positions 13 and 16 lack the forecast peaks.
+- **Statistical significance** · Shared visual tradition is a sufficient explanation. No words are inferred from a mark. Two of four broad features. Smaller humps instead at 11 and 18.
+- **Previously known?** The Tehran cholera treatise was identified from a modern history of medicine. The presence of an illustration and nineteen signs was known. Sāvujī, Tehran lithograph of 1853, folio 146 in Ghajarjazi figure 1. Cambridge and folded comparison images.
+
+### [Can readers pair fifteen shuffled signs with the medical illustration?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/savuj.md)
+
+- **The order travels outside the comparison drawings.** Three AI readers share seven exact matches. All three send 14 to 18. No other rotation or reflection gives more than two correct pairs.
+- **Statistical significance** · Exact uniform-bijection comparison on the same related images. No inference about authorship. 10, 9 and 9 out of 15. Largest Holm-adjusted p .000002251 across three readers.
+- **Previously known?** The Tehran cholera treatise was identified from a modern history of medicine. The presence of an illustration and nineteen signs was known. Sāvujī, Tehran lithograph of 1853, folio 146 in Ghajarjazi figure 1. Cambridge and folded comparison images.
+
+### [Can the small Ankara and Konya reproductions verify the eleven distinctive position checks?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/savuj.md)
+
+- **Stroke detail insufficient.** The four specific landmarks and the seven comparisons with unanimous earlier matches could not all be read securely.
+- **Statistical significance** · Shared visual tradition is a sufficient explanation. No words are inferred from a mark. No additional shuffled trial.
+- **Previously known?** The Tehran cholera treatise was identified from a modern history of medicine. The presence of an illustration and nineteen signs was known. Sāvujī, Tehran lithograph of 1853, folio 146 in Ghajarjazi figure 1. Cambridge and folded comparison images.
+
+## The innermost line in three comparison figures
+
+Test recognition on shuffled handwriting separately from forecasting another plate.
+
+### [Which nineteen-letter Qurʾānic line best fits the Tehran image?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/an-am.md)
+
+- **The beginning of 6:122 leads alone.** Two readers received shuffled cells without the chapter clue. Each independently selected this phrase by the score.
+- **Statistical significance** · Family of 22 ordered-position comparisons, conditional on the existing candidate bank. Eight calls disagree. 14/19 and 13/16. Pooled 27/35 versus 17 for the runner-up among 12,152 letter streams. Zero of 9,999 shuffled maxima matched, Holm .0022.
+- **Previously known?** The investigator had seen the Tehran opening and a chapter clue. A later manual and a circulating table already give the formula. Ghajarjazi Fig. 1, Çakın supplementary plate, Tanzil Simple 1.1, BB and BH original-language inventory.
+
+### [How much of the Tehran inscription would identify the phrase in the bank?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/an-am.md)
+
+- **A fifth letter resolves the initial ambiguity.** The first four alone give 43:18 and 6:122. Adding the last instead of the fifth also selects 6:122.
+- **Statistical significance** · A reconstruction of known text from existing writing. The source clue preceded this comparison. 12,154 whole-word strings, 12,152 letter streams at 13,180 locations.
+- **Previously known?** The investigator had seen the Tehran opening and a chapter clue. A later manual and a circulating table already give the formula. Ghajarjazi Fig. 1, Çakın supplementary plate, Tanzil Simple 1.1, BB and BH original-language inventory.
+
+### [Would both new figures show the complete four-word forecast in the same positions?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/an-am.md)
+
+- **Neither complete line recovered.** Ankara has 332 better letter streams on primary calls. Konya has 8,361. Broader alternatives improve Ankara but change the criterion.
+- **Statistical significance** · A reconstruction of known text from existing writing. The source clue preceded this comparison. 7/54 and 1/54 primary calls for 6:122. No complete readings.
+- **Previously known?** The investigator had seen the Tehran opening and a chapter clue. A later manual and a circulating table already give the formula. Ghajarjazi Fig. 1, Çakın supplementary plate, Tanzil Simple 1.1, BB and BH original-language inventory.
+
+### [Can image similarity distinguish the two chapter-six rivals?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/an-am.md)
+
+- **Only Tehran passes calibration.** Known outer rows could be measured in Tehran. A favorable Konya cross-row result cannot repair failed calibration.
+- **Statistical significance** · Exploratory Holm across 15 tests, using the same images. Tehran calibration and both 6:122 comparisons Holm .00015 each. Ankara and Konya calibration .91112 and 1.
+- **Previously known?** The investigator had seen the Tehran opening and a chapter clue. A later manual and a circulating table already give the formula. Ghajarjazi Fig. 1, Çakın supplementary plate, Tanzil Simple 1.1, BB and BH original-language inventory.
+
+### [Do the actual passages in Bahá’u’lláh continue after these nineteen letters?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/an-am.md)
+
+- **All three continue the known verse.** The Báb’s staged text has no exact match. No instruction there places this verse in the drawing.
+- **Statistical significance** · A reconstruction of known text from existing writing. The source clue preceded this comparison. BH00330 ¶17, BH00012 ¶70 and BH00002 ¶130. Three out of three continue with the Qurʾānic wording.
+- **Previously known?** The investigator had seen the Tehran opening and a chapter clue. A later manual and a circulating table already give the formula. Ghajarjazi Fig. 1, Çakın supplementary plate, Tanzil Simple 1.1, BB and BH original-language inventory.
+
+## Reconstructing the Ankara line sum
+
+A comparison object outside the Writings. The supplied word bank is separate from the digit fit.
+
+### [Is the proposed sum directly legible in the Ankara square?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/square.md)
+
+- **Only one complete line.** All three readers identify 600 in the upper left. The remaining readings disagree on many digits.
+- **Statistical significance** · Comparison within specified families of magic squares, conditional on the corner and the recorded calls. 1 of 30 uncorrected lines totals 2,370. A fit constrained in advance to that value has 416 candidates.
+- **Previously known?** The Ankara corner and candidate verse were known before fitting. Reversing the fit removes the target sum from the computation. Ankara 06 Hk 437/4 in Çakın, p. 295, and Çelebi on constructing squares.
+
+### [Can the readings choose the line sum without seeing a verse?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/square.md)
+
+- **One best square and sum on three scores.** Among consecutive numbers and sets with one extra step, the matrix wins on entries, suffixes and individual low digits.
+- **Statistical significance** · Common cell shuffles allow the full search. These scores share observations. The digits are reconstructed. 18,752 squares and 64 sums. Best 9, 22 and 64 versus next 6, 16 and 54. Shuffle hits 0, 1 and 0 of 9,999, Holm .0003 each.
+- **Previously known?** The Ankara corner and candidate verse were known before fitting. Reversing the fit removes the target sum from the computation. Ankara 06 Hk 437/4 in Çakın, p. 295, and Çelebi on constructing squares.
+
+### [Which parts of the Ankara fit depend on a particular reader or corner?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/square.md)
+
+- **Lower digits survive, hundreds need an anchor.** Withhold each of the other cells in turn. Withholding the most confident reader removes the whole-entry evidence. Both low-digit scores retain the unique square.
+- **Statistical significance** · Comparison within specified families of magic squares, conditional on the corner and the recorded calls. 15 omissions per rule. With all 100 shifts and corner hidden, sum is 370 modulo 400.
+- **Previously known?** The Ankara corner and candidate verse were known before fitting. Reversing the fit removes the target sum from the computation. Ankara 06 Hk 437/4 in Çakın, p. 295, and Çelebi on constructing squares.
+
+### [Does the square alone determine which verse to read?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/square.md)
+
+- **Two counting methods lead to different verses.** Subtracting the two known rings gives 784 and selects 6:122 within chapter six. Taking the line alone selects 6:99. Both start and end alike.
+- **Statistical significance** · Candidate counts after a known chapter cue. The primary Ankara letter calls favor neither reliably. Seven candidates versus four before the chapter filter, one each afterwards. The second letter would distinguish them.
+- **Previously known?** The Ankara corner and candidate verse were known before fitting. Reversing the fit removes the target sum from the computation. Ankara 06 Hk 437/4 in Çakın, p. 295, and Çelebi on constructing squares.
+
+## Which other centres and inscriptions follow suit?
+
+Separate tests for another legible design, a different kind of centre and an unresolved inscription.
+
+### [Do other clear squares count the three rings together?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/centres.md)
+
+- **Four fit the last phrase alone, none the combined value.** All rows, columns and diagonals in each example agree. All seven share a single order of ranks.
+- **Statistical significance** · The manual examples are related. Their sums test transfer of a specific counting rule. 70 exact lines. Differences from last phrase +10, 0, +520, 0, 0, −54, 0. None equals +1,586.
+- **Previously known?** The manual’s 784 and two anomalous values were known. The Báb’s central instructions and album had been seen. Çelebi pp. 330–352, BB00032, the Bayanic album, the eight-band drawing and the two Ottoman plates in Çakın.
+
+### [Does 1,233 select the actual phrase on the manual page from the Báb’s twenty?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/centres.md)
+
+- **The sixteenth phrase was correct.** Before checking the surrounding label the unique list answer was 48:1. We abstained for 624.
+- **Statistical significance** · The limited list was supplied by the investigator. Only one reading was called. 1/1 forecast and one abstention. Nine candidates in the larger bank at 1,233.
+- **Previously known?** The manual’s 784 and two anomalous values were known. The Báb’s central instructions and album had been seen. Çelebi pp. 330–352, BB00032, the Bayanic album, the eight-band drawing and the two Ottoman plates in Çakın.
+
+### [Does the unlabelled sign strip establish a shift in the next drawing?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/centres.md)
+
+- **Proposed shift missed.** Beginning with the three hooks suggested 19 then 1 through 18. The drawing anchored on bāʾ does not support the shift.
+- **Statistical significance** · The manual examples are related. Their sums test transfer of a specific counting rule. One specified rotation failed.
+- **Previously known?** The manual’s 784 and two anomalous values were known. The Báb’s central instructions and album had been seen. Çelebi pp. 330–352, BB00032, the Bayanic album, the eight-band drawing and the two Ottoman plates in Çakın.
+
+### [Do seven previously read Bábí album examples contain measurable Ankara-like centres?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/centres.md)
+
+- **A repeated motif instead.** The plate predictions were retained. None supplied sixteen distinct numerical entries in a square.
+- **Statistical significance** · No arithmetic trial available. Zero eligible centres among seven plates.
+- **Previously known?** The manual’s 784 and two anomalous values were known. The Báb’s central instructions and album had been seen. Çelebi pp. 330–352, BB00032, the Bayanic album, the eight-band drawing and the two Ottoman plates in Çakın.
+
+### [Can either numerical rule account for the Báb’s specified centres?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/centres.md)
+
+- **Neither count gives the prescribed number.** The earlier example repeats 1114. In the other design 1,073 and 2,745 fail to explain the competing central readings.
+- **Statistical significance** · Restricted number and context search. 31, 107 and 91 paragraph candidates in BB, BH and AB. The only explicit numeral hit was the known 1114 in BB00032 ¶77.
+- **Previously known?** The manual’s 784 and two anomalous values were known. The Báb’s central instructions and album had been seen. Çelebi pp. 330–352, BB00032, the Bayanic album, the eight-band drawing and the two Ottoman plates in Çakın.
+
+### [Does allowing one omission on each side help read the Konya ring?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/centres.md)
+
+- **A different known verse becomes the best candidate.** The fifth entry from the Báb’s list, 20:111 without initial wāw, leads alone in all three sets of calls. It was noticed before this broader comparison.
+- **Statistical significance** · A retrospective candidate with a nonunique alignment, even after charging shuffles for optimizing the gap. 17 in fixed order, 30 with a gap. Holm .0012 across twelve shuffled comparisons. Twelve tied gap placements. Seven adjacent exchanges retain the maximum.
+- **Previously known?** The manual’s 784 and two anomalous values were known. The Báb’s central instructions and album had been seen. Çelebi pp. 330–352, BB00032, the Bayanic album, the eight-band drawing and the two Ottoman plates in Çakın.
+
+## Fifteen letters in the question and answer
+
+Distinguish a tentative reading of a circle’s name from a claim to know its mechanism.
+
+### [Do other images name the circle for extracting an answer?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/question.md)
+
+- **One hand suggests a group of four letters.** The uprights and lower point differ from the inventory reading. Readers given the isolated writing did not independently agree on الايقغية.
+- **Statistical significance** · Manuscript question open. Two further images, no consensus. Eight group-word and 22 question-and-answer paragraph flags.
+- **Previously known?** The question, the exact answer, 96 possible reassignments and earlier printed reading were known. The name of the circle is disputed. BB00003 ¶5285, INBA 29, Bayanic E 71, manuscript scan 452 and the example in BB00506 ¶11.
+
+### [Can the fifteen nonempty combinations of four places reorder the answer?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/question.md)
+
+- **No exact order.** No permutation of four places and no invertible binary linear map reproduces all fifteen letters.
+- **Statistical significance** · No match survives Holm correction across thirteen optimizations on 9,999 shuffled arrangements. 5/15 for 24 coordinate orders. 8/15 for 20,160 linear maps against mean 8.57, raw p .9676.
+- **Previously known?** The question, the exact answer, 96 possible reassignments and earlier printed reading were known. The name of the circle is disputed. BB00003 ¶5285, INBA 29, Bayanic E 71, manuscript scan 452 and the example in BB00506 ¶11.
+
+### [Do letter-compatible maps preserve the geometry of nearby positions?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/question.md)
+
+- **Fourteen of 28 edges at best.** The observed maximum is ordinary when all 96 possible assignments get the same freedom under shuffling.
+- **Statistical significance** · No match survives Holm correction across thirteen optimizations on 9,999 shuffled arrangements. 14 retained neighbor pairs versus mean 11.42, raw p .1021, adjusted 1.
+- **Previously known?** The question, the exact answer, 96 possible reassignments and earlier printed reading were known. The name of the circle is disputed. BB00003 ¶5285, INBA 29, Bayanic E 71, manuscript scan 452 and the example in BB00506 ¶11.
+
+### [Can a circular alphabetic sort reproduce the fifteen-letter answer?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/question.md)
+
+- **At most five letters agree.** Every allowed start and both directions were tried under both orders of letters.
+- **Statistical significance** · No match survives Holm correction across thirteen optimizations on 9,999 shuffled arrangements. 4/15 in abjad order and 5/15 in decimal groups.
+- **Previously known?** The question, the exact answer, 96 possible reassignments and earlier printed reading were known. The name of the circle is disputed. BB00003 ¶5285, INBA 29, Bayanic E 71, manuscript scan 452 and the example in BB00506 ¶11.
+
+### [Does a dated question verify the proposed 698-day interval?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/question.md)
+
+- **No independent starting date.** A proposed identification and the date 1 August 1849 give dates to look for in the record.
+- **Statistical significance** · These are implied dates, not confirmed dates of writing. 3 September 1847 elapsed, 4 September inclusive.
+- **Previously known?** The question, the exact answer, 96 possible reassignments and earlier printed reading were known. The name of the circle is disputed. BB00003 ¶5285, INBA 29, Bayanic E 71, manuscript scan 452 and the example in BB00506 ¶11.
+
+## A repeated ten and the ends of a title
+
+How much order comes from numbers and how much from a supplied lexicon?
+
+### [Do two readings of a repeated ten preserve the listed sequence?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/two-scales.md)
+
+- **Only keeping the last yāʾ gives the five letters.** Dropping the first yāʾ takes the ordinary name to 1,010 while preserving the order printed in PI. A second edition has a gap.
+- **Statistical significance** · A reconstruction conditioned on the names, their endpoints and the supplied vocabularies. 1,020 for شيخ علي. The surviving list ش خ ع ل ي has value 1,010.
+- **Previously known?** The correspondence between Shaykh ʿAlí and ʿAẓím at 1,020 is published. Both titles were visible. BB00047 and BB00288, with those records excluded from vocabulary comparisons.
+
+### [Where can a repeated ten be restored in the five-letter inventory?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/two-scales.md)
+
+- **Only one spelling is attested.** One restored letter, allowing all one- and two-token spellings in the other texts, leaves شيخ علي. Some occurrences are ambiguous in context.
+- **Statistical significance** · A reconstruction conditioned on the names, their endpoints and the supplied vocabularies. Six insertion positions yield five strings. BB 3, BH 12 and AB 17 joined or separate matches.
+- **Previously known?** The correspondence between Shaykh ʿAlí and ʿAẓím at 1,020 is published. Both titles were visible. BB00047 and BB00288, with those records excluded from vocabulary comparisons.
+
+### [Does the sum of the title and its two endpoints identify one word?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/two-scales.md)
+
+- **عظيم remains alone in each vocabulary.** Arithmetically there are still two orders for the middle letters. The vocabularies distinguish them.
+- **Statistical significance** · A reconstruction conditioned on the names, their endpoints and the supplied vocabularies. 1,078 four-letter strings at 1,020. The unrestricted-length counts are 45, 41 and 37 before endpoints. One each afterwards.
+- **Previously known?** The correspondence between Shaykh ʿAlí and ʿAẓím at 1,020 is published. Both titles were visible. BB00047 and BB00288, with those records excluded from vocabulary comparisons.
+
+### [How unusual is uniqueness with a total and both endpoints?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/two-scales.md)
+
+- **Most four-letter types are identified.** These clues are generally informative in this vocabulary. The outcome for the title is common.
+- **Statistical significance** · Conditional frequency among four-letter types. 7,809 of 10,162 in BB, 8,143 of 10,216 in BH, 8,110 of 10,065 in AB.
+- **Previously known?** The correspondence between Shaykh ʿAlí and ʿAẓím at 1,020 is published. Both titles were visible. BB00047 and BB00288, with those records excluded from vocabulary comparisons.
+
+### [Do joining two elevens or adding the One yield a uniquely instructed operation?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/two-scales.md)
+
+- **No independent operation recovered.** Adding 11 and 11 gives 22 for حبيب. Juxtaposition would give 1,111 for ظهور. The ordinary additions to 1,010 or 1,020 do not yield 1,111.
+- **Statistical significance** · Several plausible arithmetic interpretations. No test of unknown text. 478 loose endpoint windows, ten with numerical flags. No clear fresh double-endpoint and number test.
+- **Previously known?** The correspondence between Shaykh ʿAlí and ʿAẓím at 1,020 is published. Both titles were visible. BB00047 and BB00288, with those records excluded from vocabulary comparisons.
+
+## The number left at the end of a name
+
+The position of the letter is stated as part of the operation. A second selected reading with the continuation hidden had a separate uncertainty.
+
+### [Do the two neighboring calculations reach the same name?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/remainder.md)
+
+- **The product reaches the letter just before the end.** The father’s name taken as Muḥammad gives 92. Add forty and three. Multiplying ten by thirteen leaves the value five. The text specifies final hāʾ.
+- **Statistical significance** · Worked calculations. Neither an independent prediction of the name nor a discovery claim. 92 + 40 + 3 = 135. 10 × 13 = 130 for فاطم. Final ه gives 135. Counting ة as ت gives 530.
+- **Previously known?** The name Fāṭima was explicit and the paragraph on multiplication already known at the time of the witness forecast. BB00014 ¶¶109–110, INBA 14 and 40, Princeton 2, BB00067 ¶17, BH01460 ¶6 and the numerical-remnant search.
+
+### [Do manuscript images preserve the stages of the multiplication?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/remainder.md)
+
+- **All three preserve the sequence of operations.** INBA 14, INBA 40 and Princeton 2 show ten, multiplication by thirteen and a reference to final hāʾ. The order of words for first and alif varies.
+- **Statistical significance** · Readings agree on the operations, independence of the traditions is unknown. Three scans. Treat the printed copy and INBA 40 together.
+- **Previously known?** The name Fāṭima was explicit and the paragraph on multiplication already known at the time of the witness forecast. BB00014 ¶¶109–110, INBA 14 and 40, Princeton 2, BB00067 ¶17, BH01460 ¶6 and the numerical-remnant search.
+
+### [How many of the seven comparison names have a prefix worth 130?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/remainder.md)
+
+- **Only Fāṭima.** Two prefixes are divisible by ten. If the multiplier floats, the seven names give other single-letter differences.
+- **Statistical significance** · Worked calculations. Neither an independent prediction of the name nor a discovery claim. One prefix at 130. Fifteen of 133 differences are a single abjad value. Two match the actual final letter and three the first.
+- **Previously known?** The name Fāṭima was explicit and the paragraph on multiplication already known at the time of the witness forecast. BB00014 ¶¶109–110, INBA 14 and 40, Princeton 2, BB00067 ¶17, BH01460 ¶6 and the numerical-remnant search.
+
+### [Can the same calculation select a word across the collections?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/remainder.md)
+
+- **Many spellings share the value and ending.** Even the five letters of فاطمه rearranged to فطامه occur in Bahá’u’lláh. The latter refers to weaning.
+- **Statistical significance** · The equivalent alternatives were observed after enumerating the vocabulary. Among 85,422, 75,293 and 79,156 scorable types, 46, 27 and 27 fit in BB, BH and AB. None fit with hāʾ first.
+- **Previously known?** The name Fāṭima was explicit and the paragraph on multiplication already known at the time of the witness forecast. BB00014 ¶¶109–110, INBA 14 and 40, Princeton 2, BB00067 ¶17, BH01460 ¶6 and the numerical-remnant search.
+
+### [Would the next phrase name hāʾ when the remainder was hidden?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/remainder.md)
+
+- **The next words are إلّا الهاء.** A selected passage on هو gave a correct letter. Six was a conjecture about one dot in the preceding text.
+- **Statistical significance** · Selected after screening and previous work on this book. The earlier numerical step is unresolved. One forecast and one correct named letter. Two literal possibilities in the starting word. 1,434 markers on the review list.
+- **Previously known?** The preceding passage, prior uses of five and six, and the presence of cues around the blank were known. BB00657 ¶8 and the masked continuation archived before reading.
+
+### [Is the proposed reading of six independently confirmed?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/remainder.md)
+
+- **Pointed transcription reads al-sunna.** The transcription has السنة with explicit vowels. I could not verify الستة in an image of the source. A separate example connects the wāw and six.
+- **Statistical significance** · Do not amend the edition to force 11 − 6. Prediction of the numerical premise unverified. No second witness located.
+- **Previously known?** The name Fāṭima was explicit and the paragraph on multiplication already known at the time of the witness forecast. BB00657 ¶8 and BB00032 ¶26.
+
+## The same subtraction in Persian and Arabic
+
+The subtraction helps choose the starting word while leaving the historical referent uncertain.
+
+### [Does another text give the same operand and subtraction without the intervening place name?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/witr.md)
+
+- **A Persian passage makes the operand clearer.** Both link witr, subtraction of dāl and the number of all things. The Persian wording identifies the name witr without the place Ṣād.
+- **Statistical significance** · Post-search comparison of two already visible passages. No statistical priority claim. 72 witr tokens in the specified forms. Two within twelve words of a deduction. Both have dāl and a count of all things in the paragraph.
+- **Previously known?** The Book of Names address was already studied. The second use emerged in a broad search for subtractions. BB00003 ¶4093 and BB00242 ¶9. INBA 29 p. 332 and Princeton 3 folio 157r.
+
+### [Does the cross-reference uniquely identify a person?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/witr.md)
+
+- **It narrows a reading without identifying anyone.** Single dāl gives 602. Spelled dāl gives 571. The difference between these counts equals the article.
+- **Statistical significance** · A short vocabulary cannot establish identity. Four ordered names at 602 in a pool of 1,980. None at 571 or 633.
+- **Previously known?** The Book of Names address was already studied. The second use emerged in a broad search for subtractions. BB00003 ¶4093 and BB00242 ¶9. INBA 29 p. 332 and Princeton 3 folio 157r.
+
+### [Are the writings with the repeated subtraction long verbatim duplicates?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/witr.md)
+
+- **No long run with either adjacent gate.** The same formula is surrounded by different text in Arabic and Persian. Shared traditions or abridgment remain possible.
+- **Statistical significance** · Post-search comparison of two already visible passages. No statistical priority claim. Maximal exact run of three normalized words with X.4, four with X.5. Ten elsewhere.
+- **Previously known?** The Book of Names address was already studied. The second use emerged in a broad search for subtractions. BB00003 ¶4093 and BB00242 ¶9. INBA 29 p. 332 and Princeton 3 folio 157r.
+
+### [Do the same additional prayer count and pair of citations recur?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/witr.md)
+
+- **The extra instructions do not transfer.** Neither adjacent gate gives the explicit 298 direction with Raḥmān and both verses. X.5 shares a common ending.
+- **Statistical significance** · Two specified gates, targeted comparisons. 298 + name in the letter alone. A possible 602 elsewhere continues to 662.
+- **Previously known?** The Book of Names address was already studied. The second use emerged in a broad search for subtractions. BB00003 ¶4093 and BB00242 ¶9. INBA 29 p. 332 and Princeton 3 folio 157r.
+
+### [Does reading the next word in the two languages yield a continuation?](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/witr.md)
+
+- **Both resume local syntax.** انكنت and بوده belong to their own clauses. No next-word instruction links them.
+- **Statistical significance** · Does not test any other offset. Two words, one after each expression.
+- **Previously known?** The Book of Names address was already studied. The second use emerged in a broad search for subtractions. BB00003 ¶4093 and BB00242 ¶9. INBA 29 p. 332 and Princeton 3 folio 157r.

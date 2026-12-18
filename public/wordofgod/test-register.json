@@ -8265,5 +8265,590 @@
         "evidence": "https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/numbers.md"
       }
     ]
+  },
+  {
+    "title": "Nineteen checks on a row of names",
+    "note": "An omitted name, a repeated mīm and different versions of the second row.",
+    "rows": [
+      {
+        "method": "letter-paths",
+        "assessment": "observed",
+        "test": "Can every expanded position be checked two ways in the commentary?",
+        "outcome": "All nineteen positions agree",
+        "observation": "The named letters and initials of the attached terms after article removal each recover the six names in order.",
+        "statistic": "19/19 in each stream, 800 in total.",
+        "prior": "Six known names are expanded in the Báb’s prayer and commentary. The Arabic expansion and shorter translation were already visible",
+        "attribution": "BB00032 ¶¶67–73, Asrár IV, INBA 14 and 69, Berlin Ms. or. oct. 3655, MacEoin and BB00381.",
+        "significance": "Descriptive comparison of connected witnesses",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/names.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "test": "Which three positions are absent in the short English list?",
+        "outcome": "The attached words resolve two indistinguishable mīms",
+        "observation": "Three images and the source in print preserve positions ten through twelve. The difference is one complete name, حكم.",
+        "statistic": "800 − 732 = 68. Deleting 9–11 or 10–12 produces identical letters. Only one deletion agrees with the attached words.",
+        "prior": "Six known names are expanded in the Báb’s prayer and commentary. The Arabic expansion and shorter translation were already visible",
+        "attribution": "BB00032 ¶¶67–73, Asrár IV, INBA 14 and 69, Berlin Ms. or. oct. 3655, MacEoin and BB00381.",
+        "significance": "Descriptive comparison of connected witnesses",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/names.md"
+      },
+      {
+        "method": "name-forms",
+        "assessment": "inconclusive",
+        "test": "Does the next list of names spell the full opening formula in every version?",
+        "outcome": "One printed list does",
+        "observation": "The order differs at six and seven. Taking the vocative as an initial at both sites merely moves a miss in Cambridge.",
+        "statistic": "Main initials give Asrár 19/19, Cambridge 18, PI 16. Using yāʾ at both calls gives Cambridge 18 and PI 17.",
+        "prior": "Six known names are expanded in the Báb’s prayer and commentary. The Arabic expansion and shorter translation were already visible",
+        "attribution": "BB00032 ¶¶67–73, Asrár IV, INBA 14 and 69, Berlin Ms. or. oct. 3655, MacEoin and BB00381.",
+        "significance": "Descriptive comparison of connected witnesses",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/names.md"
+      },
+      {
+        "method": "name-forms",
+        "assessment": "no-support",
+        "test": "Does the rule for name initials recover a stream in the eight-band drawing?",
+        "outcome": "One agreement with each local row",
+        "observation": "The known formula gives two agreements. Neither orientation and no rotation gives five on the initials.",
+        "statistic": "1/19 at the stated start against each of three inscriptions.",
+        "prior": "Six known names are expanded in the Báb’s prayer and commentary. The Arabic expansion and shorter translation were already visible",
+        "attribution": "BB00032 ¶¶67–73, Asrár IV, INBA 14 and 69, Berlin Ms. or. oct. 3655, MacEoin and BB00381.",
+        "significance": "Descriptive comparison of connected witnesses",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/names.md"
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "inconclusive",
+        "test": "Is the equality of the first two letters of the calls an instruction to exchange them?",
+        "outcome": "The equation holds at a chosen boundary",
+        "observation": "Both هو and يا have value eleven. The whole يا ذا counts 712. No explicit instruction emerged in the co-occurrence search.",
+        "statistic": "232 paragraph flags. 33, 16 and seven runs of four or more calls in BB, BH and AB. Only the two known records matched four consecutive reference names.",
+        "prior": "Six known names are expanded in the Báb’s prayer and commentary. The Arabic expansion and shorter translation were already visible",
+        "attribution": "BB00032 ¶¶67–73, Asrár IV, INBA 14 and 69, Berlin Ms. or. oct. 3655, MacEoin and BB00381.",
+        "significance": "Descriptive comparison of connected witnesses",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/names.md"
+      }
+    ]
+  },
+  {
+    "title": "Comparing nineteen signs with an Iranian medical book",
+    "note": "The illustrated lithograph is an external control on specificity.",
+    "rows": [
+      {
+        "method": "manuscript-layout",
+        "assessment": "fixed-miss",
+        "test": "Do all four predicted landmarks recur in the medical lithograph?",
+        "outcome": "Two broad matches",
+        "observation": "There is a tall peak at 12 with a different stroke arrangement, and three hooks at 19. Positions 13 and 16 lack the forecast peaks.",
+        "statistic": "Two of four broad features. Smaller humps instead at 11 and 18.",
+        "prior": "The Tehran cholera treatise was identified from a modern history of medicine. The presence of an illustration and nineteen signs was known",
+        "attribution": "Sāvujī, Tehran lithograph of 1853, folio 146 in Ghajarjazi figure 1. Cambridge and folded comparison images.",
+        "significance": "Shared visual tradition is a sufficient explanation. No words are inferred from a mark",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/savuj.md",
+        "scope": "The four exact landmarks at the specified starting point in this image."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "observed",
+        "test": "Can readers pair fifteen shuffled signs with the medical illustration?",
+        "outcome": "The order travels outside the comparison drawings",
+        "observation": "Three AI readers share seven exact matches. All three send 14 to 18. No other rotation or reflection gives more than two correct pairs.",
+        "statistic": "10, 9 and 9 out of 15. Largest Holm-adjusted p .000002251 across three readers.",
+        "prior": "The Tehran cholera treatise was identified from a modern history of medicine. The presence of an illustration and nineteen signs was known",
+        "attribution": "Sāvujī, Tehran lithograph of 1853, folio 146 in Ghajarjazi figure 1. Cambridge and folded comparison images.",
+        "significance": "Exact uniform-bijection comparison on the same related images. No inference about authorship",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/savuj.md"
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "not-testable",
+        "test": "Can the small Ankara and Konya reproductions verify the eleven distinctive position checks?",
+        "outcome": "Stroke detail insufficient",
+        "observation": "The four specific landmarks and the seven comparisons with unanimous earlier matches could not all be read securely.",
+        "statistic": "No additional shuffled trial.",
+        "prior": "The Tehran cholera treatise was identified from a modern history of medicine. The presence of an illustration and nineteen signs was known",
+        "attribution": "Sāvujī, Tehran lithograph of 1853, folio 146 in Ghajarjazi figure 1. Cambridge and folded comparison images.",
+        "significance": "Shared visual tradition is a sufficient explanation. No words are inferred from a mark",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/savuj.md"
+      }
+    ]
+  },
+  {
+    "title": "The innermost line in three comparison figures",
+    "note": "Test recognition on shuffled handwriting separately from forecasting another plate.",
+    "rows": [
+      {
+        "method": "manuscript-layout",
+        "assessment": "observed",
+        "test": "Which nineteen-letter Qurʾānic line best fits the Tehran image?",
+        "outcome": "The beginning of 6:122 leads alone",
+        "observation": "Two readers received shuffled cells without the chapter clue. Each independently selected this phrase by the score.",
+        "statistic": "14/19 and 13/16. Pooled 27/35 versus 17 for the runner-up among 12,152 letter streams. Zero of 9,999 shuffled maxima matched, Holm .0022.",
+        "prior": "The investigator had seen the Tehran opening and a chapter clue. A later manual and a circulating table already give the formula",
+        "attribution": "Ghajarjazi Fig. 1, Çakın supplementary plate, Tanzil Simple 1.1, BB and BH original-language inventory.",
+        "significance": "Family of 22 ordered-position comparisons, conditional on the existing candidate bank. Eight calls disagree",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/an-am.md"
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "observed",
+        "test": "How much of the Tehran inscription would identify the phrase in the bank?",
+        "outcome": "A fifth letter resolves the initial ambiguity",
+        "observation": "The first four alone give 43:18 and 6:122. Adding the last instead of the fifth also selects 6:122.",
+        "statistic": "12,154 whole-word strings, 12,152 letter streams at 13,180 locations.",
+        "prior": "The investigator had seen the Tehran opening and a chapter clue. A later manual and a circulating table already give the formula",
+        "attribution": "Ghajarjazi Fig. 1, Çakın supplementary plate, Tanzil Simple 1.1, BB and BH original-language inventory.",
+        "significance": "A reconstruction of known text from existing writing. The source clue preceded this comparison",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/an-am.md"
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "fixed-miss",
+        "test": "Would both new figures show the complete four-word forecast in the same positions?",
+        "outcome": "Neither complete line recovered",
+        "observation": "Ankara has 332 better letter streams on primary calls. Konya has 8,361. Broader alternatives improve Ankara but change the criterion.",
+        "statistic": "7/54 and 1/54 primary calls for 6:122. No complete readings.",
+        "prior": "The investigator had seen the Tehran opening and a chapter clue. A later manual and a circulating table already give the formula",
+        "attribution": "Ghajarjazi Fig. 1, Çakın supplementary plate, Tanzil Simple 1.1, BB and BH original-language inventory.",
+        "significance": "A reconstruction of known text from existing writing. The source clue preceded this comparison",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/an-am.md",
+        "scope": "Complete identity at the fixed orientation on these two reproductions."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "inconclusive",
+        "test": "Can image similarity distinguish the two chapter-six rivals?",
+        "outcome": "Only Tehran passes calibration",
+        "observation": "Known outer rows could be measured in Tehran. A favorable Konya cross-row result cannot repair failed calibration.",
+        "statistic": "Tehran calibration and both 6:122 comparisons Holm .00015 each. Ankara and Konya calibration .91112 and 1.",
+        "prior": "The investigator had seen the Tehran opening and a chapter clue. A later manual and a circulating table already give the formula",
+        "attribution": "Ghajarjazi Fig. 1, Çakın supplementary plate, Tanzil Simple 1.1, BB and BH original-language inventory.",
+        "significance": "Exploratory Holm across 15 tests, using the same images",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/an-am.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "test": "Do the actual passages in Bahá’u’lláh continue after these nineteen letters?",
+        "outcome": "All three continue the known verse",
+        "observation": "The Báb’s staged text has no exact match. No instruction there places this verse in the drawing.",
+        "statistic": "BH00330 ¶17, BH00012 ¶70 and BH00002 ¶130. Three out of three continue with the Qurʾānic wording.",
+        "prior": "The investigator had seen the Tehran opening and a chapter clue. A later manual and a circulating table already give the formula",
+        "attribution": "Ghajarjazi Fig. 1, Çakın supplementary plate, Tanzil Simple 1.1, BB and BH original-language inventory.",
+        "significance": "A reconstruction of known text from existing writing. The source clue preceded this comparison",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/an-am.md"
+      }
+    ]
+  },
+  {
+    "title": "Reconstructing the Ankara line sum",
+    "note": "A comparison object outside the Writings. The supplied word bank is separate from the digit fit.",
+    "rows": [
+      {
+        "method": "manuscript-layout",
+        "assessment": "inconclusive",
+        "test": "Is the proposed sum directly legible in the Ankara square?",
+        "outcome": "Only one complete line",
+        "observation": "All three readers identify 600 in the upper left. The remaining readings disagree on many digits.",
+        "statistic": "1 of 30 uncorrected lines totals 2,370. A fit constrained in advance to that value has 416 candidates.",
+        "prior": "The Ankara corner and candidate verse were known before fitting. Reversing the fit removes the target sum from the computation",
+        "attribution": "Ankara 06 Hk 437/4 in Çakın, p. 295, and Çelebi on constructing squares.",
+        "significance": "Comparison within specified families of magic squares, conditional on the corner and the recorded calls",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/square.md"
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "observed",
+        "test": "Can the readings choose the line sum without seeing a verse?",
+        "outcome": "One best square and sum on three scores",
+        "observation": "Among consecutive numbers and sets with one extra step, the matrix wins on entries, suffixes and individual low digits.",
+        "statistic": "18,752 squares and 64 sums. Best 9, 22 and 64 versus next 6, 16 and 54. Shuffle hits 0, 1 and 0 of 9,999, Holm .0003 each.",
+        "prior": "The Ankara corner and candidate verse were known before fitting. Reversing the fit removes the target sum from the computation",
+        "attribution": "Ankara 06 Hk 437/4 in Çakın, p. 295, and Çelebi on constructing squares.",
+        "significance": "Common cell shuffles allow the full search. These scores share observations. The digits are reconstructed",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/square.md"
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "inconclusive",
+        "test": "Which parts of the Ankara fit depend on a particular reader or corner?",
+        "outcome": "Lower digits survive, hundreds need an anchor",
+        "observation": "Withhold each of the other cells in turn. Withholding the most confident reader removes the whole-entry evidence. Both low-digit scores retain the unique square.",
+        "statistic": "15 omissions per rule. With all 100 shifts and corner hidden, sum is 370 modulo 400.",
+        "prior": "The Ankara corner and candidate verse were known before fitting. Reversing the fit removes the target sum from the computation",
+        "attribution": "Ankara 06 Hk 437/4 in Çakın, p. 295, and Çelebi on constructing squares.",
+        "significance": "Comparison within specified families of magic squares, conditional on the corner and the recorded calls",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/square.md"
+      },
+      {
+        "method": "letter-sums",
+        "assessment": "inconclusive",
+        "test": "Does the square alone determine which verse to read?",
+        "outcome": "Two counting methods lead to different verses",
+        "observation": "Subtracting the two known rings gives 784 and selects 6:122 within chapter six. Taking the line alone selects 6:99. Both start and end alike.",
+        "statistic": "Seven candidates versus four before the chapter filter, one each afterwards. The second letter would distinguish them.",
+        "prior": "The Ankara corner and candidate verse were known before fitting. Reversing the fit removes the target sum from the computation",
+        "attribution": "Ankara 06 Hk 437/4 in Çakın, p. 295, and Çelebi on constructing squares.",
+        "significance": "Candidate counts after a known chapter cue. The primary Ankara letter calls favor neither reliably",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/square.md"
+      }
+    ]
+  },
+  {
+    "title": "Which other centres and inscriptions follow suit?",
+    "note": "Separate tests for another legible design, a different kind of centre and an unresolved inscription.",
+    "rows": [
+      {
+        "method": "stated-numbers",
+        "assessment": "observed",
+        "test": "Do other clear squares count the three rings together?",
+        "outcome": "Four fit the last phrase alone, none the combined value",
+        "observation": "All rows, columns and diagonals in each example agree. All seven share a single order of ranks.",
+        "statistic": "70 exact lines. Differences from last phrase +10, 0, +520, 0, 0, −54, 0. None equals +1,586.",
+        "prior": "The manual’s 784 and two anomalous values were known. The Báb’s central instructions and album had been seen",
+        "attribution": "Çelebi pp. 330–352, BB00032, the Bayanic album, the eight-band drawing and the two Ottoman plates in Çakın.",
+        "significance": "The manual examples are related. Their sums test transfer of a specific counting rule",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/centres.md"
+      },
+      {
+        "method": "letter-sums",
+        "assessment": "observed",
+        "test": "Does 1,233 select the actual phrase on the manual page from the Báb’s twenty?",
+        "outcome": "The sixteenth phrase was correct",
+        "observation": "Before checking the surrounding label the unique list answer was 48:1. We abstained for 624.",
+        "statistic": "1/1 forecast and one abstention. Nine candidates in the larger bank at 1,233.",
+        "prior": "The manual’s 784 and two anomalous values were known. The Báb’s central instructions and album had been seen",
+        "attribution": "Çelebi pp. 330–352, BB00032, the Bayanic album, the eight-band drawing and the two Ottoman plates in Çakın.",
+        "significance": "The limited list was supplied by the investigator. Only one reading was called",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/centres.md"
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "fixed-miss",
+        "test": "Does the unlabelled sign strip establish a shift in the next drawing?",
+        "outcome": "Proposed shift missed",
+        "observation": "Beginning with the three hooks suggested 19 then 1 through 18. The drawing anchored on bāʾ does not support the shift.",
+        "statistic": "One specified rotation failed.",
+        "prior": "The manual’s 784 and two anomalous values were known. The Báb’s central instructions and album had been seen",
+        "attribution": "Çelebi pp. 330–352, BB00032, the Bayanic album, the eight-band drawing and the two Ottoman plates in Çakın.",
+        "significance": "The manual examples are related. Their sums test transfer of a specific counting rule",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/centres.md",
+        "scope": "Order of the marks on the manual’s page 352."
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "not-testable",
+        "test": "Do seven previously read Bábí album examples contain measurable Ankara-like centres?",
+        "outcome": "A repeated motif instead",
+        "observation": "The plate predictions were retained. None supplied sixteen distinct numerical entries in a square.",
+        "statistic": "Zero eligible centres among seven plates.",
+        "prior": "The manual’s 784 and two anomalous values were known. The Báb’s central instructions and album had been seen",
+        "attribution": "Çelebi pp. 330–352, BB00032, the Bayanic album, the eight-band drawing and the two Ottoman plates in Çakın.",
+        "significance": "No arithmetic trial available",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/centres.md"
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "no-support",
+        "test": "Can either numerical rule account for the Báb’s specified centres?",
+        "outcome": "Neither count gives the prescribed number",
+        "observation": "The earlier example repeats 1114. In the other design 1,073 and 2,745 fail to explain the competing central readings.",
+        "statistic": "31, 107 and 91 paragraph candidates in BB, BH and AB. The only explicit numeral hit was the known 1114 in BB00032 ¶77.",
+        "prior": "The manual’s 784 and two anomalous values were known. The Báb’s central instructions and album had been seen",
+        "attribution": "Çelebi pp. 330–352, BB00032, the Bayanic album, the eight-band drawing and the two Ottoman plates in Çakın.",
+        "significance": "Restricted number and context search",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/centres.md"
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "inconclusive",
+        "test": "Does allowing one omission on each side help read the Konya ring?",
+        "outcome": "A different known verse becomes the best candidate",
+        "observation": "The fifth entry from the Báb’s list, 20:111 without initial wāw, leads alone in all three sets of calls. It was noticed before this broader comparison.",
+        "statistic": "17 in fixed order, 30 with a gap. Holm .0012 across twelve shuffled comparisons. Twelve tied gap placements. Seven adjacent exchanges retain the maximum.",
+        "prior": "The manual’s 784 and two anomalous values were known. The Báb’s central instructions and album had been seen",
+        "attribution": "Çelebi pp. 330–352, BB00032, the Bayanic album, the eight-band drawing and the two Ottoman plates in Çakın.",
+        "significance": "A retrospective candidate with a nonunique alignment, even after charging shuffles for optimizing the gap",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/centres.md"
+      }
+    ]
+  },
+  {
+    "title": "Fifteen letters in the question and answer",
+    "note": "Distinguish a tentative reading of a circle’s name from a claim to know its mechanism.",
+    "rows": [
+      {
+        "method": "text-links",
+        "assessment": "inconclusive",
+        "test": "Do other images name the circle for extracting an answer?",
+        "outcome": "One hand suggests a group of four letters",
+        "observation": "The uprights and lower point differ from the inventory reading. Readers given the isolated writing did not independently agree on الايقغية.",
+        "statistic": "Two further images, no consensus. Eight group-word and 22 question-and-answer paragraph flags.",
+        "prior": "The question, the exact answer, 96 possible reassignments and earlier printed reading were known. The name of the circle is disputed",
+        "attribution": "BB00003 ¶5285, INBA 29, Bayanic E 71, manuscript scan 452 and the example in BB00506 ¶11.",
+        "significance": "Manuscript question open",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/question.md"
+      },
+      {
+        "method": "imposed-grids",
+        "assessment": "no-support",
+        "test": "Can the fifteen nonempty combinations of four places reorder the answer?",
+        "outcome": "No exact order",
+        "observation": "No permutation of four places and no invertible binary linear map reproduces all fifteen letters.",
+        "statistic": "5/15 for 24 coordinate orders. 8/15 for 20,160 linear maps against mean 8.57, raw p .9676.",
+        "prior": "The question, the exact answer, 96 possible reassignments and earlier printed reading were known. The name of the circle is disputed",
+        "attribution": "BB00003 ¶5285, INBA 29, Bayanic E 71, manuscript scan 452 and the example in BB00506 ¶11.",
+        "significance": "No match survives Holm correction across thirteen optimizations on 9,999 shuffled arrangements",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/question.md"
+      },
+      {
+        "method": "imposed-grids",
+        "assessment": "no-support",
+        "test": "Do letter-compatible maps preserve the geometry of nearby positions?",
+        "outcome": "Fourteen of 28 edges at best",
+        "observation": "The observed maximum is ordinary when all 96 possible assignments get the same freedom under shuffling.",
+        "statistic": "14 retained neighbor pairs versus mean 11.42, raw p .1021, adjusted 1.",
+        "prior": "The question, the exact answer, 96 possible reassignments and earlier printed reading were known. The name of the circle is disputed",
+        "attribution": "BB00003 ¶5285, INBA 29, Bayanic E 71, manuscript scan 452 and the example in BB00506 ¶11.",
+        "significance": "No match survives Holm correction across thirteen optimizations on 9,999 shuffled arrangements",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/question.md"
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "no-support",
+        "test": "Can a circular alphabetic sort reproduce the fifteen-letter answer?",
+        "outcome": "At most five letters agree",
+        "observation": "Every allowed start and both directions were tried under both orders of letters.",
+        "statistic": "4/15 in abjad order and 5/15 in decimal groups.",
+        "prior": "The question, the exact answer, 96 possible reassignments and earlier printed reading were known. The name of the circle is disputed",
+        "attribution": "BB00003 ¶5285, INBA 29, Bayanic E 71, manuscript scan 452 and the example in BB00506 ¶11.",
+        "significance": "No match survives Holm correction across thirteen optimizations on 9,999 shuffled arrangements",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/question.md"
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "not-testable",
+        "test": "Does a dated question verify the proposed 698-day interval?",
+        "outcome": "No independent starting date",
+        "observation": "A proposed identification and the date 1 August 1849 give dates to look for in the record.",
+        "statistic": "3 September 1847 elapsed, 4 September inclusive.",
+        "prior": "The question, the exact answer, 96 possible reassignments and earlier printed reading were known. The name of the circle is disputed",
+        "attribution": "BB00003 ¶5285, INBA 29, Bayanic E 71, manuscript scan 452 and the example in BB00506 ¶11.",
+        "significance": "These are implied dates, not confirmed dates of writing",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/question.md"
+      }
+    ]
+  },
+  {
+    "title": "A repeated ten and the ends of a title",
+    "note": "How much order comes from numbers and how much from a supplied lexicon?",
+    "rows": [
+      {
+        "method": "name-forms",
+        "assessment": "observed",
+        "test": "Do two readings of a repeated ten preserve the listed sequence?",
+        "outcome": "Only keeping the last yāʾ gives the five letters",
+        "observation": "Dropping the first yāʾ takes the ordinary name to 1,010 while preserving the order printed in PI. A second edition has a gap.",
+        "statistic": "1,020 for شيخ علي. The surviving list ش خ ع ل ي has value 1,010.",
+        "prior": "The correspondence between Shaykh ʿAlí and ʿAẓím at 1,020 is published. Both titles were visible",
+        "attribution": "BB00047 and BB00288, with those records excluded from vocabulary comparisons.",
+        "significance": "A reconstruction conditioned on the names, their endpoints and the supplied vocabularies",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/two-scales.md"
+      },
+      {
+        "method": "name-forms",
+        "assessment": "observed",
+        "test": "Where can a repeated ten be restored in the five-letter inventory?",
+        "outcome": "Only one spelling is attested",
+        "observation": "One restored letter, allowing all one- and two-token spellings in the other texts, leaves شيخ علي. Some occurrences are ambiguous in context.",
+        "statistic": "Six insertion positions yield five strings. BB 3, BH 12 and AB 17 joined or separate matches.",
+        "prior": "The correspondence between Shaykh ʿAlí and ʿAẓím at 1,020 is published. Both titles were visible",
+        "attribution": "BB00047 and BB00288, with those records excluded from vocabulary comparisons.",
+        "significance": "A reconstruction conditioned on the names, their endpoints and the supplied vocabularies",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/two-scales.md"
+      },
+      {
+        "method": "letter-sums",
+        "assessment": "observed",
+        "test": "Does the sum of the title and its two endpoints identify one word?",
+        "outcome": "عظيم remains alone in each vocabulary",
+        "observation": "Arithmetically there are still two orders for the middle letters. The vocabularies distinguish them.",
+        "statistic": "1,078 four-letter strings at 1,020. The unrestricted-length counts are 45, 41 and 37 before endpoints. One each afterwards.",
+        "prior": "The correspondence between Shaykh ʿAlí and ʿAẓím at 1,020 is published. Both titles were visible",
+        "attribution": "BB00047 and BB00288, with those records excluded from vocabulary comparisons.",
+        "significance": "A reconstruction conditioned on the names, their endpoints and the supplied vocabularies",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/two-scales.md"
+      },
+      {
+        "method": "letter-sums",
+        "assessment": "observed",
+        "test": "How unusual is uniqueness with a total and both endpoints?",
+        "outcome": "Most four-letter types are identified",
+        "observation": "These clues are generally informative in this vocabulary. The outcome for the title is common.",
+        "statistic": "7,809 of 10,162 in BB, 8,143 of 10,216 in BH, 8,110 of 10,065 in AB.",
+        "prior": "The correspondence between Shaykh ʿAlí and ʿAẓím at 1,020 is published. Both titles were visible",
+        "attribution": "BB00047 and BB00288, with those records excluded from vocabulary comparisons.",
+        "significance": "Conditional frequency among four-letter types",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/two-scales.md"
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "inconclusive",
+        "test": "Do joining two elevens or adding the One yield a uniquely instructed operation?",
+        "outcome": "No independent operation recovered",
+        "observation": "Adding 11 and 11 gives 22 for حبيب. Juxtaposition would give 1,111 for ظهور. The ordinary additions to 1,010 or 1,020 do not yield 1,111.",
+        "statistic": "478 loose endpoint windows, ten with numerical flags. No clear fresh double-endpoint and number test.",
+        "prior": "The correspondence between Shaykh ʿAlí and ʿAẓím at 1,020 is published. Both titles were visible",
+        "attribution": "BB00047 and BB00288, with those records excluded from vocabulary comparisons.",
+        "significance": "Several plausible arithmetic interpretations. No test of unknown text",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/two-scales.md"
+      }
+    ]
+  },
+  {
+    "title": "The number left at the end of a name",
+    "note": "The position of the letter is stated as part of the operation. A second selected reading with the continuation hidden had a separate uncertainty.",
+    "rows": [
+      {
+        "method": "stated-numbers",
+        "assessment": "observed",
+        "test": "Do the two neighboring calculations reach the same name?",
+        "outcome": "The product reaches the letter just before the end",
+        "observation": "The father’s name taken as Muḥammad gives 92. Add forty and three. Multiplying ten by thirteen leaves the value five. The text specifies final hāʾ.",
+        "statistic": "92 + 40 + 3 = 135. 10 × 13 = 130 for فاطم. Final ه gives 135. Counting ة as ت gives 530.",
+        "prior": "The name Fāṭima was explicit and the paragraph on multiplication already known at the time of the witness forecast",
+        "attribution": "BB00014 ¶¶109–110, INBA 14 and 40, Princeton 2, BB00067 ¶17, BH01460 ¶6 and the numerical-remnant search.",
+        "significance": "Worked calculations. Neither an independent prediction of the name nor a discovery claim",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/remainder.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "test": "Do manuscript images preserve the stages of the multiplication?",
+        "outcome": "All three preserve the sequence of operations",
+        "observation": "INBA 14, INBA 40 and Princeton 2 show ten, multiplication by thirteen and a reference to final hāʾ. The order of words for first and alif varies.",
+        "statistic": "Three scans. Treat the printed copy and INBA 40 together.",
+        "prior": "The name Fāṭima was explicit and the paragraph on multiplication already known at the time of the witness forecast",
+        "attribution": "BB00014 ¶¶109–110, INBA 14 and 40, Princeton 2, BB00067 ¶17, BH01460 ¶6 and the numerical-remnant search.",
+        "significance": "Readings agree on the operations, independence of the traditions is unknown",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/remainder.md"
+      },
+      {
+        "method": "name-forms",
+        "assessment": "observed",
+        "test": "How many of the seven comparison names have a prefix worth 130?",
+        "outcome": "Only Fāṭima",
+        "observation": "Two prefixes are divisible by ten. If the multiplier floats, the seven names give other single-letter differences.",
+        "statistic": "One prefix at 130. Fifteen of 133 differences are a single abjad value. Two match the actual final letter and three the first.",
+        "prior": "The name Fāṭima was explicit and the paragraph on multiplication already known at the time of the witness forecast",
+        "attribution": "BB00014 ¶¶109–110, INBA 14 and 40, Princeton 2, BB00067 ¶17, BH01460 ¶6 and the numerical-remnant search.",
+        "significance": "Worked calculations. Neither an independent prediction of the name nor a discovery claim",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/remainder.md"
+      },
+      {
+        "method": "word-values",
+        "assessment": "observed",
+        "test": "Can the same calculation select a word across the collections?",
+        "outcome": "Many spellings share the value and ending",
+        "observation": "Even the five letters of فاطمه rearranged to فطامه occur in Bahá’u’lláh. The latter refers to weaning.",
+        "statistic": "Among 85,422, 75,293 and 79,156 scorable types, 46, 27 and 27 fit in BB, BH and AB. None fit with hāʾ first.",
+        "prior": "The name Fāṭima was explicit and the paragraph on multiplication already known at the time of the witness forecast",
+        "attribution": "BB00014 ¶¶109–110, INBA 14 and 40, Princeton 2, BB00067 ¶17, BH01460 ¶6 and the numerical-remnant search.",
+        "significance": "The equivalent alternatives were observed after enumerating the vocabulary",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/remainder.md"
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "observed",
+        "test": "Would the next phrase name hāʾ when the remainder was hidden?",
+        "outcome": "The next words are إلّا الهاء",
+        "observation": "A selected passage on هو gave a correct letter. Six was a conjecture about one dot in the preceding text.",
+        "statistic": "One forecast and one correct named letter. Two literal possibilities in the starting word. 1,434 markers on the review list.",
+        "prior": "The preceding passage, prior uses of five and six, and the presence of cues around the blank were known",
+        "attribution": "BB00657 ¶8 and the masked continuation archived before reading.",
+        "significance": "Selected after screening and previous work on this book. The earlier numerical step is unresolved",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/remainder.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "inconclusive",
+        "test": "Is the proposed reading of six independently confirmed?",
+        "outcome": "Pointed transcription reads al-sunna",
+        "observation": "The transcription has السنة with explicit vowels. I could not verify الستة in an image of the source. A separate example connects the wāw and six.",
+        "statistic": "Prediction of the numerical premise unverified. No second witness located.",
+        "prior": "The name Fāṭima was explicit and the paragraph on multiplication already known at the time of the witness forecast",
+        "attribution": "BB00657 ¶8 and BB00032 ¶26.",
+        "significance": "Do not amend the edition to force 11 − 6",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/remainder.md"
+      }
+    ]
+  },
+  {
+    "title": "The same subtraction in Persian and Arabic",
+    "note": "The subtraction helps choose the starting word while leaving the historical referent uncertain.",
+    "rows": [
+      {
+        "method": "stated-numbers",
+        "assessment": "observed",
+        "test": "Does another text give the same operand and subtraction without the intervening place name?",
+        "outcome": "A Persian passage makes the operand clearer",
+        "observation": "Both link witr, subtraction of dāl and the number of all things. The Persian wording identifies the name witr without the place Ṣād.",
+        "statistic": "72 witr tokens in the specified forms. Two within twelve words of a deduction. Both have dāl and a count of all things in the paragraph.",
+        "prior": "The Book of Names address was already studied. The second use emerged in a broad search for subtractions",
+        "attribution": "BB00003 ¶4093 and BB00242 ¶9. INBA 29 p. 332 and Princeton 3 folio 157r.",
+        "significance": "Post-search comparison of two already visible passages. No statistical priority claim",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/witr.md"
+      },
+      {
+        "method": "name-forms",
+        "assessment": "inconclusive",
+        "test": "Does the cross-reference uniquely identify a person?",
+        "outcome": "It narrows a reading without identifying anyone",
+        "observation": "Single dāl gives 602. Spelled dāl gives 571. The difference between these counts equals the article.",
+        "statistic": "Four ordered names at 602 in a pool of 1,980. None at 571 or 633.",
+        "prior": "The Book of Names address was already studied. The second use emerged in a broad search for subtractions",
+        "attribution": "BB00003 ¶4093 and BB00242 ¶9. INBA 29 p. 332 and Princeton 3 folio 157r.",
+        "significance": "A short vocabulary cannot establish identity",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/witr.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "test": "Are the writings with the repeated subtraction long verbatim duplicates?",
+        "outcome": "No long run with either adjacent gate",
+        "observation": "The same formula is surrounded by different text in Arabic and Persian. Shared traditions or abridgment remain possible.",
+        "statistic": "Maximal exact run of three normalized words with X.4, four with X.5. Ten elsewhere.",
+        "prior": "The Book of Names address was already studied. The second use emerged in a broad search for subtractions",
+        "attribution": "BB00003 ¶4093 and BB00242 ¶9. INBA 29 p. 332 and Princeton 3 folio 157r.",
+        "significance": "Post-search comparison of two already visible passages. No statistical priority claim",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/witr.md"
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "no-support",
+        "test": "Do the same additional prayer count and pair of citations recur?",
+        "outcome": "The extra instructions do not transfer",
+        "observation": "Neither adjacent gate gives the explicit 298 direction with Raḥmān and both verses. X.5 shares a common ending.",
+        "statistic": "298 + name in the letter alone. A possible 602 elsewhere continues to 662.",
+        "prior": "The Book of Names address was already studied. The second use emerged in a broad search for subtractions",
+        "attribution": "BB00003 ¶4093 and BB00242 ¶9. INBA 29 p. 332 and Princeton 3 folio 157r.",
+        "significance": "Two specified gates, targeted comparisons",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/witr.md"
+      },
+      {
+        "method": "word-pointers",
+        "assessment": "no-support",
+        "test": "Does reading the next word in the two languages yield a continuation?",
+        "outcome": "Both resume local syntax",
+        "observation": "انكنت and بوده belong to their own clauses. No next-word instruction links them.",
+        "statistic": "Two words, one after each expression.",
+        "prior": "The Book of Names address was already studied. The second use emerged in a broad search for subtractions",
+        "attribution": "BB00003 ¶4093 and BB00242 ¶9. INBA 29 p. 332 and Princeton 3 folio 157r.",
+        "significance": "Does not test any other offset",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/witr.md"
+      }
+    ]
   }
 ]

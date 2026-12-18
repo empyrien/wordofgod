@@ -85,3 +85,5 @@ This record and the five/six relation have been studied here before. A literal d
 - [BB00007 ¶846](https://portlandiator.github.io/PI_browser/?id=BB00007&paragraph=846&lang=original) speaks of قل (130), then of subtracting a letter identified as hāʾ. The syntax also involves lām and other expressions. A repeated 130 and 5 alone does not connect it with Fāṭima. There was no prior prediction here.
 - [BB00045 ¶23](https://portlandiator.github.io/PI_browser/?id=BB00045&paragraph=23&lang=original) concerns deletion of repetitions in expanded letter names. [BB00421 ¶1](../groups-of-ten/README.md) gives the previously studied seven. Neither supplies an independent repeat of 13 × 10.
 - A subtraction in both Persian and Arabic deserves [its own check](witr.md). It may clarify **which word to count**, while the difference itself is too large to be one letter.
+
+[Local copy of the test plan](six-plan.md)
