@@ -1,20 +1,20 @@
 # Which methods have been tested?
 
-The register covers 489 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 501 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Numerical word positions and shared openings | 2 | 25 | 4 | 3 | 0 | 3 |
-| Recovering words and word order from abjad values | 6 | 24 | 9 | 0 | 0 | 16 |
+| Numerical word positions and shared openings | 2 | 27 | 4 | 3 | 0 | 3 |
+| Recovering words and word order from abjad values | 6 | 25 | 9 | 0 | 0 | 16 |
 | Letter skips, paragraph endings and repeating keys | 4 | 16 | 1 | 0 | 0 | 11 |
 | Square grids imposed on prose | 0 | 3 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 16 | 1 | 13 | 5 | 0 | 19 |
-| Abjad totals, divisibility and periodicity | 2 | 18 | 4 | 2 | 0 | 16 |
+| Manuscript diagrams, marks and spacing | 16 | 1 | 14 | 5 | 0 | 23 |
+| Abjad totals, divisibility and periodicity | 2 | 18 | 5 | 2 | 0 | 16 |
 | Name forms, letter changes and order | 9 | 14 | 12 | 5 | 0 | 20 |
 | Calendar order and groups of nineteen | 2 | 5 | 2 | 0 | 0 | 2 |
-| Quotation, vocabulary and passage retrieval | 22 | 24 | 14 | 3 | 0 | 46 |
+| Quotation, vocabulary and passage retrieval | 22 | 25 | 14 | 3 | 0 | 46 |
 | Initials and personal identifications | 1 | 0 | 5 | 1 | 0 | 5 |
-| Author-stated numbers, names and units | 8 | 4 | 11 | 3 | 0 | 26 |
+| Author-stated numbers, names and units | 8 | 5 | 11 | 3 | 0 | 27 |
 | Abjad tables as model weights | 1 | 2 | 0 | 0 | 0 | 3 |
 | Transfer of original features into English | 1 | 3 | 0 | 0 | 1 | 1 |
 | Dots, roots, doubled letters and changes of alphabet | 0 | 3 | 1 | 0 | 4 | 1 |
@@ -87,6 +87,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **No reliable support.** [Do the new readings continue across words 5 to 12?](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md) 0 of 11 full readings, 8 of 11 intact controls. No reordered control passed. Two abbreviated five-word leads also stopped short, and both abbreviated intact controls passed. Descriptive masked follow-up. One Arabic span extended through word 9. A Persian span reaching 9 inherited five consecutive words.
 
 - **No reliable support.** [Did a continuous reading survive the nine-stage restart?](https://github.com/empyrien/wordofgod/blob/b0277254ee3971366d3ad9aca6f671964167b679/research/machine/README.md) One initial agreement and no continuation. Two masked model readings shared at least six words in one of twelve outputs, zero for each alternative and eleven intact controls. Four of the eight words in the Persian fragment were consecutive at source. Exploratory, no significance claim. The separate bridge readings marked positions 1 to 3 and 6 to 9, with no overlap. Five additional cases masked the one eligible continuation.
+
+- **No reliable support.** [Do the seven original inheritance amounts give readable jump distances?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md) Neither starting sequence nor the two further cycles passed. Counting from the final letter name, all six initial order or phase comparisons gave adjusted fractions of 1. The later cycles also missed. diagnostic or descriptive unless specified in the reported comparisons. First jump order ranks including ties 4,064/5,040 in BB00020 and 1,019/5,040 in BH00001. All 60 phases and all same-word orders checked.
+
+- **No reliable support.** [Can masked readers distinguish connected language in the seven-word extractions?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md) Neither reader accepted any of the four actual samples. All four intact controls had a possible connected reading from both, with caveats in two. One shifted control received a marginal reading from one reader. diagnostic or descriptive unless specified in the reported comparisons. Six-word rule. Zero of four real extractions, zero of four reordered and zero of four shifted controls passed jointly.
 
 - **Inconclusive.** [Does a shared opening address predict the first word that follows?](opening-pointers/README.md) One of five predicted words matched. The Báb’s most frequent next words supplied predictions for two addresses in Bahá’u’lláh’s Additional Tablets. The only match was a common particle.
 
@@ -171,6 +175,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **No reliable support.** [Does the ambiguous Persian reading continue through the next eight positions?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) Only positions 8 and 9 were shared at the break. The fragment from BH03219 and BH00042 reduced to وكل مقصود. The first readers had differed on the initial seven words. Follow-up after inspection. Zero of six in each extracted group covered 5–12. Six of six intact controls passed. Two fresh masked AI sessions.
 
 - **No reliable support.** [Can four successive digits-table entries occur as four adjacent word values?](https://github.com/empyrien/wordofgod/blob/1b62012b787cfffe26ab7d8d4d9e5e970f2a05c2/research/fourteen/cube.md) No match in 5,679,204 four-word windows. Two BB triples and three BH triples. No fourth consecutive term with the displayed order or any of the 23 other axis orders. Exploratory, no significance claim. 642 BB and 11,657 BH records after the family exclusions. Positive synthetic tests recovered all imposed sequences.
+
+- **No reliable support.** [Does the first name for an amount supply the names in later figures?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md) 26 of 59 exact in the complete transcription. The dictionary trained on figures 1–10 gave five exact spellings in fifteen later attempts. Amounts can have several spellings. diagnostic or descriptive unless specified in the reported comparisons. 18 of 42 repeated values kept one spelling throughout. Removing exposed classes gave 21 exact repeats in 48.
 
 - **Inconclusive.** [If words can be drawn from anywhere in the text, how much does knowing the first one help?](word-bags/README.md) Thousands of possible sequences remain. Across 19 four-value bags, the median count in INBA 49 fell from 200,640 ordered sequences to 4,704 with the correct first word.
 
@@ -366,6 +372,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Inconclusive.** [Is the nineteen-position selection stable across copies?](https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md) Two discrepancies account for seventeen matches in PI. The lower group of figure 10 is absent in PI and 15.1 gives 720. The print supports 480 at 10.6 and 420 at 15.1. The reading of Princeton 3.7 is uncertain.
 
+- **Inconclusive.** [Can the repeated labels and the seven amounts force the same nineteen places?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md) Yes when figure 5 is hidden, ambiguous with all nineteen positions hidden. The seven shares leave four full-grid fits, each yielding exactly the original 19 positions. With the selected cells withheld only four of eight share-compatible fits recover all positions.
+
 - **Could not test.** [Does the haykal for the Báb’s uncle specify a calculation and its target?](manuscript-screening.md) The Council could not establish the input, operation and target together. The screen concerns INBA 58, manuscript p. 155, a copied witness. The proposed calculation was never run.
 
 - **Could not test.** [Can whitespace in the Bayanic opening independently establish the verse divisions in chapter I of the Qayyúmu’l-Asmáʾ?](manuscript-screening.md) The Council confirmed one of the three required comparison points. The Bayanic opening and INBA 3 did not yield enough legible matched controls to classify the spaces. The proposed independent count of 42 remains unresolved.
@@ -413,6 +421,14 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Do the equalities survive counting written double consonants and checking other editions?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) Four of 19 pairs retained equality somewhere with marked consonants counted twice. The pinned Additional Tablets reproduced three pairs in matching frames. An example at 142 led to two different continuations. The Persian candidate at 91 breaks under marked doubling.
 
 - **Observed.** [Can one position be followed through all nineteen figures?](https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md) Eleven series of nineteen distinct labels each. The Báb gives eleven Váḥids of names and nineteen figures. In BH00132 Bahá’u’lláh gives the first three names in line 11 and names the final term with the article.
+
+- **Observed.** [Can the relative positions of identical labels reconstruct line changes?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md) Both fitted shifts agree with the earlier numerical study. Hide cell numerals and letter sums. Score each equal-spelling pair once. Every best fit gives −4 in line 5 and +20 from figure 7 in line 7.
+
+- **Observed.** [Does overweighting a three-way match determine the result?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md) Removing all three copies of ترف preserves the two adjustments. Scoring one point per complete label gives 24 of 29, and 23 of 28 without the triple. Both methods leave eight tied starts.
+
+- **Observed.** [Do names that occur once support the changes found using repeated names?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md) Eleven of sixteen recorded numerals and twelve letter sums match. Original products give one matching numeral and no matching letter sum in those positions.
+
+- **Observed.** [Does withholding whole figures change the recovered offsets?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md) The offsets are forced in seventeen of nineteen omissions. Withholding figure 5 retains all eight fits. Omitting 11 or 19 admits competing adjustments.
 
 ## Abjad totals, divisibility and periodicity
 
@@ -465,6 +481,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Inconclusive.** [Does the written name of Tháʾ match the length of the preceding refrain?](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/tha.md) The digital reading gives 533 letters followed by 33. The same spelling gives 533 and the named letter 500. The letter and counts were visible before the hypothesis.
 
 - **Inconclusive.** [Do other five-word frames with two changing nouns double the first value?](https://github.com/empyrien/wordofgod/blob/444fb0459b7c89b0b669975084666a64fb2e6011/research/order-clues/refrain-evidence.md) No forward doubling among seven comparisons. Two BH pairs, four BB pairs and one AB pair meet the close rule outside the motivating family.
+
+- **Inconclusive.** [Is the nineteenth match in figure 9 stable?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md) The tie changes with a single attested variant. Substituting PI 432 for Ocean 342 at 9.6 increases the ninth result from 19 to 20. The three forms of كتيب sum to 432.
 
 - **Could not test.** [Can the detached-opening abjad rule transfer to the Kitāb al-Rūḥ?](abjad-transfer/eligibility.md) Unscored at eligibility. The source review verified zero fresh chapters with a comparable detached opening. The scorer received neither an edition file nor an opening transcription packet.
 
@@ -748,6 +766,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Does a separate list run from علم to مقت across paragraph boundaries?](https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md) No qualifying span. Allowed definite articles and tested words and marked invocations separately, within each representative work. Descriptive comparison on previously studied material. 617 BB and 11,414 BH representatives. Neither 19 inclusive nor 19 interior units.
 
+- **No reliable support.** [Do other Tablets reproduce three or more consecutive names from any row or line?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md) One ordinary Persian triple without the fourth entry. The controls recover two triples in BH00132. The remaining match in BH01301 ¶7 includes a common verb and the expression light of joy. diagnostic or descriptive unless specified in the reported comparisons. One family in 11,412. 572/999 permutations match or exceed it. Upper fraction .573, Holm 1 for two channels.
+
 - **Inconclusive.** [Changed words in Qur’ánic echoes](quotation-review.md) Four passages located. Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
 
 - **Inconclusive.** [Can a quotation resolve readings in three selected source comparisons?](text-families/witnesses.md) Evidence for the separate word حيث and two contrasting prayer prepositions. The fish gloss failed. A printed version has من الحد حيث but the earlier pronoun differs. INBA 86 and 92 preserve near-identical prayers.
@@ -930,6 +950,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Do the two bare endpoints recur together literally in the same BH paragraph?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/fifth.md) No eligible ordered pair in BH. The corresponding inheritance amounts occur without this pair of words. Descriptive comparison on previously studied material. Six ordered pairs in five BB paragraphs including incidental occurrences. Zero in BH.
 
+- **No reliable support.** [Do other marked number phrases give ordered triples from the grid?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md) The Aqdas control recovers seven, no further triple. The final four amounts of that passage also occur down line 7. Outside the controls, only two BH representatives offered three eligible numerical mentions in range. diagnostic or descriptive unless specified in the reported comparisons. Zero new matches in 11,412 works. Raw and Holm fractions 1.
+
 - **Inconclusive.** [Four references to 202 in Persian passages](audit/audit.md) One of four fits. Only one cited passage says 202 years. The other three refer to 202 thousand years, a weight or a repetition count.
 
 - **Inconclusive.** [Does the direction to judge by seven fix a reading after multiplication?](fourteen/README.md) The operation and output remain ambiguous. A single subtraction, repeated removal of sevens and prior addition give different results. Historical examples assign remainders different functions.
@@ -1009,6 +1031,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Does the Báb associate the fifth stage with inheritance elsewhere in the same work?](https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md) The enumeration pauses at five to mention inheritance. BB00005 ¶1459 mentions the division of inheritances after the fifth by the fifth. Paragraph 1461 takes up the sixth and continues to nineteen.
 
 - **Observed.** [Which differences from the multiplication rule affect the count?](https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md) Three positions remove exactly three matches. The ideal products give 22 matches. The prior shifts in lines 7 and 5 alone reproduce all nineteen recorded locations.
+
+- **Observed.** [Does Arabic Bayán X.3 mention both hayákil and the number of hāʾ?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md) Both in the closing sentences of the inheritance discussion. The printed page and the transcription have both expressions. The number occurs in the clause about the Day of Resurrection.
 
 ## Abjad tables as model weights
 

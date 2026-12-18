@@ -6377,5 +6377,155 @@
         "evidence": "https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md"
       }
     ]
+  },
+  {
+    "title": "One name in three places and the two changes in the table",
+    "note": "Reconstruction with equal names, sensitivity to omitting whole figures, ordered references and blind readings of the seven inheritance distances.",
+    "rows": [
+      {
+        "method": "word-values",
+        "assessment": "no-support",
+        "test": "Does the first name for an amount supply the names in later figures?",
+        "outcome": "26 of 59 exact in the complete transcription",
+        "observation": "The dictionary trained on figures 1–10 gave five exact spellings in fifteen later attempts. Amounts can have several spellings.",
+        "statistic": "18 of 42 repeated values kept one spelling throughout. Removing exposed classes gave 21 exact repeats in 48.",
+        "prior": "Follows the nineteen occurrences and the name-to-number benchmark.",
+        "attribution": "Retrospective comparison of the Ocean, PI, product and letter-sum keys.",
+        "significance": "diagnostic or descriptive unless specified in the reported comparisons",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md"
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "observed",
+        "test": "Can the relative positions of identical labels reconstruct line changes?",
+        "outcome": "Both fitted shifts agree with the earlier numerical study",
+        "observation": "Hide cell numerals and letter sums. Score each equal-spelling pair once. Every best fit gives −4 in line 5 and +20 from figure 7 in line 7.",
+        "statistic": "35/50 equal products initially, 38/50 with one change allowed, 43/50 with two. PI gives 34, 37 and 42 out of 49.",
+        "prior": "Exploratory follow-up to the individual votes and earlier shifts. The two-change model was chosen with prior knowledge.",
+        "attribution": "Six distinct spellings reconcile eight pairs. The precise start in line 5 remains open.",
+        "significance": "diagnostic or descriptive unless specified in the reported comparisons",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md"
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "observed",
+        "test": "Does overweighting a three-way match determine the result?",
+        "outcome": "Removing all three copies of ترف preserves the two adjustments",
+        "observation": "Scoring one point per complete label gives 24 of 29, and 23 of 28 without the triple. Both methods leave eight tied starts.",
+        "statistic": "Each word withheld separately gives 21 forced agreements, three possible and five failed. Four are forced gains over multiplication.",
+        "prior": "The most striking triple was already known at the time of the omission.",
+        "attribution": "The same tests in PI retain both lines and values. The record set overlaps.",
+        "significance": "diagnostic or descriptive unless specified in the reported comparisons",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md"
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "observed",
+        "test": "Do names that occur once support the changes found using repeated names?",
+        "outcome": "Eleven of sixteen recorded numerals and twelve letter sums match",
+        "observation": "Original products give one matching numeral and no matching letter sum in those positions.",
+        "statistic": "Each reader of Princeton 2 f. 58v supplied ten uncaveated numeral agreements. Nine were clear to both.",
+        "prior": "Earlier numerical inspection informed the class of models.",
+        "attribution": "These are selected positions. They share repeated additions in only two lines. Uncertain ink and divergent readings have been retained.",
+        "significance": "diagnostic or descriptive unless specified in the reported comparisons",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md"
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "observed",
+        "test": "Does withholding whole figures change the recovered offsets?",
+        "outcome": "The offsets are forced in seventeen of nineteen omissions",
+        "observation": "Withholding figure 5 retains all eight fits. Omitting 11 or 19 admits competing adjustments.",
+        "statistic": "Same two exceptions in the partial PI reading. Starting rows need not be unique.",
+        "prior": "Omission planned after the full grid was fitted.",
+        "attribution": "Each test refits without the words of the chosen figure. This assesses sensitivity on familiar data.",
+        "significance": "diagnostic or descriptive unless specified in the reported comparisons",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md"
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "inconclusive",
+        "test": "Can the repeated labels and the seven amounts force the same nineteen places?",
+        "outcome": "Yes when figure 5 is hidden, ambiguous with all nineteen positions hidden",
+        "observation": "The seven shares leave four full-grid fits, each yielding exactly the original 19 positions. With the selected cells withheld only four of eight share-compatible fits recover all positions.",
+        "statistic": "The same ambiguity remains after withholding all instances of the selected spellings. Ten of 55 endpoint choices give figure 5 nineteen hits on each preferred grid.",
+        "prior": "Follows an exploratory numerical coincidence.",
+        "attribution": "The counts rely on the lookup rule. They do not determine an intended list or order.",
+        "significance": "diagnostic or descriptive unless specified in the reported comparisons",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md"
+      },
+      {
+        "method": "letter-sums",
+        "assessment": "inconclusive",
+        "test": "Is the nineteenth match in figure 9 stable?",
+        "outcome": "The tie changes with a single attested variant",
+        "observation": "Substituting PI 432 for Ocean 342 at 9.6 increases the ninth result from 19 to 20. The three forms of كتيب sum to 432.",
+        "statistic": "A second substitution by letter sum would give 21. The model gives 24 or 25. Figure 5 remains at 19 in these mixed sensitivity checks.",
+        "prior": "The earlier Ocean comparison found two groups with count 19.",
+        "attribution": "No source is silently amended.",
+        "significance": "diagnostic or descriptive unless specified in the reported comparisons",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md"
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "observed",
+        "test": "Does Arabic Bayán X.3 mention both hayákil and the number of hāʾ?",
+        "outcome": "Both in the closing sentences of the inheritance discussion",
+        "observation": "The printed page and the transcription have both expressions. The number occurs in the clause about the Day of Resurrection.",
+        "statistic": "Only one normalized paragraph in that work has either exact phrase.",
+        "prior": "A source check prompted by the fifth-figure study.",
+        "attribution": "No direct instruction to index words or to read a particular column.",
+        "significance": "diagnostic or descriptive unless specified in the reported comparisons",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "no-support",
+        "test": "Do other Tablets reproduce three or more consecutive names from any row or line?",
+        "outcome": "One ordinary Persian triple without the fourth entry",
+        "observation": "The controls recover two triples in BH00132. The remaining match in BH01301 ¶7 includes a common verb and the expression light of joy.",
+        "statistic": "One family in 11,412. 572/999 permutations match or exceed it. Upper fraction .573, Holm 1 for two channels.",
+        "prior": "All rows and lines, both directions and 120 tokens per paragraph fixed before search.",
+        "attribution": "Permute both axes together with all name duplications retained.",
+        "significance": "diagnostic or descriptive unless specified in the reported comparisons",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md"
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "no-support",
+        "test": "Do other marked number phrases give ordered triples from the grid?",
+        "outcome": "The Aqdas control recovers seven, no further triple",
+        "observation": "The final four amounts of that passage also occur down line 7. Outside the controls, only two BH representatives offered three eligible numerical mentions in range.",
+        "statistic": "Zero new matches in 11,412 works. Raw and Holm fractions 1.",
+        "prior": "The earlier operand parser and the original allocation provide a known check.",
+        "attribution": "Limited to quantities introduced by the specified number marker.",
+        "significance": "diagnostic or descriptive unless specified in the reported comparisons",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md"
+      },
+      {
+        "method": "word-pointers",
+        "assessment": "no-support",
+        "test": "Do the seven original inheritance amounts give readable jump distances?",
+        "outcome": "Neither starting sequence nor the two further cycles passed",
+        "observation": "Counting from the final letter name, all six initial order or phase comparisons gave adjusted fractions of 1. The later cycles also missed.",
+        "statistic": "First jump order ranks including ties 4,064/5,040 in BB00020 and 1,019/5,040 in BH00001. All 60 phases and all same-word orders checked.",
+        "prior": "A conjectural extension of a documented list, following earlier distance experiments.",
+        "attribution": "No general conclusion about word distances outside those two starts.",
+        "significance": "diagnostic or descriptive unless specified in the reported comparisons",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md"
+      },
+      {
+        "method": "word-pointers",
+        "assessment": "no-support",
+        "test": "Can masked readers distinguish connected language in the seven-word extractions?",
+        "outcome": "Neither reader accepted any of the four actual samples",
+        "observation": "All four intact controls had a possible connected reading from both, with caveats in two. One shifted control received a marginal reading from one reader.",
+        "statistic": "Six-word rule. Zero of four real extractions, zero of four reordered and zero of four shifted controls passed jointly.",
+        "prior": "Two separate AI sessions of the same model saw independently shuffled sheets before unmasking.",
+        "attribution": "The reading threshold was fixed before extraction. This is not human corroboration.",
+        "significance": "diagnostic or descriptive unless specified in the reported comparisons",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md"
+      }
+    ]
   }
 ]

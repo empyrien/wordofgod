@@ -3059,3 +3059,79 @@ A documented direction of reading, a separate exploratory count of nineteen occu
 - **Two discrepancies account for seventeen matches in PI.** The lower group of figure 10 is absent in PI and 15.1 gives 720. The print supports 480 at 10.6 and 420 at 15.1. The reading of Princeton 3.7 is uncertain.
 - **Statistical significance** · Descriptive comparison on previously studied material. 203 comparable positions, five differing numerals and one differing label. No verified independent total.
 - **Previously known?** Follows up the exploratory count and the earlier Princeton check.. Corrected the direction of the upper PI number groups for 11–19. The earlier fifth-figure comparisons are unchanged.
+
+## One name in three places and the two changes in the table
+
+Reconstruction with equal names, sensitivity to omitting whole figures, ordered references and blind readings of the seven inheritance distances.
+
+### [Does the first name for an amount supply the names in later figures?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md)
+
+- **26 of 59 exact in the complete transcription.** The dictionary trained on figures 1–10 gave five exact spellings in fifteen later attempts. Amounts can have several spellings.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. 18 of 42 repeated values kept one spelling throughout. Removing exposed classes gave 21 exact repeats in 48.
+- **Previously known?** Follows the nineteen occurrences and the name-to-number benchmark.. Retrospective comparison of the Ocean, PI, product and letter-sum keys.
+
+### [Can the relative positions of identical labels reconstruct line changes?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md)
+
+- **Both fitted shifts agree with the earlier numerical study.** Hide cell numerals and letter sums. Score each equal-spelling pair once. Every best fit gives −4 in line 5 and +20 from figure 7 in line 7.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. 35/50 equal products initially, 38/50 with one change allowed, 43/50 with two. PI gives 34, 37 and 42 out of 49.
+- **Previously known?** Exploratory follow-up to the individual votes and earlier shifts. The two-change model was chosen with prior knowledge.. Six distinct spellings reconcile eight pairs. The precise start in line 5 remains open.
+
+### [Does overweighting a three-way match determine the result?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md)
+
+- **Removing all three copies of ترف preserves the two adjustments.** Scoring one point per complete label gives 24 of 29, and 23 of 28 without the triple. Both methods leave eight tied starts.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. Each word withheld separately gives 21 forced agreements, three possible and five failed. Four are forced gains over multiplication.
+- **Previously known?** The most striking triple was already known at the time of the omission.. The same tests in PI retain both lines and values. The record set overlaps.
+
+### [Do names that occur once support the changes found using repeated names?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md)
+
+- **Eleven of sixteen recorded numerals and twelve letter sums match.** Original products give one matching numeral and no matching letter sum in those positions.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. Each reader of Princeton 2 f. 58v supplied ten uncaveated numeral agreements. Nine were clear to both.
+- **Previously known?** Earlier numerical inspection informed the class of models.. These are selected positions. They share repeated additions in only two lines. Uncertain ink and divergent readings have been retained.
+
+### [Does withholding whole figures change the recovered offsets?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md)
+
+- **The offsets are forced in seventeen of nineteen omissions.** Withholding figure 5 retains all eight fits. Omitting 11 or 19 admits competing adjustments.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. Same two exceptions in the partial PI reading. Starting rows need not be unique.
+- **Previously known?** Omission planned after the full grid was fitted.. Each test refits without the words of the chosen figure. This assesses sensitivity on familiar data.
+
+### [Can the repeated labels and the seven amounts force the same nineteen places?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md)
+
+- **Yes when figure 5 is hidden, ambiguous with all nineteen positions hidden.** The seven shares leave four full-grid fits, each yielding exactly the original 19 positions. With the selected cells withheld only four of eight share-compatible fits recover all positions.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. The same ambiguity remains after withholding all instances of the selected spellings. Ten of 55 endpoint choices give figure 5 nineteen hits on each preferred grid.
+- **Previously known?** Follows an exploratory numerical coincidence.. The counts rely on the lookup rule. They do not determine an intended list or order.
+
+### [Is the nineteenth match in figure 9 stable?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md)
+
+- **The tie changes with a single attested variant.** Substituting PI 432 for Ocean 342 at 9.6 increases the ninth result from 19 to 20. The three forms of كتيب sum to 432.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. A second substitution by letter sum would give 21. The model gives 24 or 25. Figure 5 remains at 19 in these mixed sensitivity checks.
+- **Previously known?** The earlier Ocean comparison found two groups with count 19.. No source is silently amended.
+
+### [Does Arabic Bayán X.3 mention both hayákil and the number of hāʾ?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md)
+
+- **Both in the closing sentences of the inheritance discussion.** The printed page and the transcription have both expressions. The number occurs in the clause about the Day of Resurrection.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. Only one normalized paragraph in that work has either exact phrase.
+- **Previously known?** A source check prompted by the fifth-figure study.. No direct instruction to index words or to read a particular column.
+
+### [Do other Tablets reproduce three or more consecutive names from any row or line?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md)
+
+- **One ordinary Persian triple without the fourth entry.** The controls recover two triples in BH00132. The remaining match in BH01301 ¶7 includes a common verb and the expression light of joy.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. One family in 11,412. 572/999 permutations match or exceed it. Upper fraction .573, Holm 1 for two channels.
+- **Previously known?** All rows and lines, both directions and 120 tokens per paragraph fixed before search.. Permute both axes together with all name duplications retained.
+
+### [Do other marked number phrases give ordered triples from the grid?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md)
+
+- **The Aqdas control recovers seven, no further triple.** The final four amounts of that passage also occur down line 7. Outside the controls, only two BH representatives offered three eligible numerical mentions in range.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. Zero new matches in 11,412 works. Raw and Holm fractions 1.
+- **Previously known?** The earlier operand parser and the original allocation provide a known check.. Limited to quantities introduced by the specified number marker.
+
+### [Do the seven original inheritance amounts give readable jump distances?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md)
+
+- **Neither starting sequence nor the two further cycles passed.** Counting from the final letter name, all six initial order or phase comparisons gave adjusted fractions of 1. The later cycles also missed.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. First jump order ranks including ties 4,064/5,040 in BB00020 and 1,019/5,040 in BH00001. All 60 phases and all same-word orders checked.
+- **Previously known?** A conjectural extension of a documented list, following earlier distance experiments.. No general conclusion about word distances outside those two starts.
+
+### [Can masked readers distinguish connected language in the seven-word extractions?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md)
+
+- **Neither reader accepted any of the four actual samples.** All four intact controls had a possible connected reading from both, with caveats in two. One shifted control received a marginal reading from one reader.
+- **Statistical significance** · diagnostic or descriptive unless specified in the reported comparisons. Six-word rule. Zero of four real extractions, zero of four reordered and zero of four shifted controls passed jointly.
+- **Previously known?** Two separate AI sessions of the same model saw independently shuffled sheets before unmasking.. The reading threshold was fixed before extraction. This is not human corroboration.
