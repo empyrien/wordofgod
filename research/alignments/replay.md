@@ -8,7 +8,7 @@ Run from this directory. All locations use the 18 December 2026 research snapsho
 python3 -B -S quick.py
 ```
 
-This reads the published tables and raw reader assignments. It independently checks the sentence pair and triple counts, the readable-span tally, all shuffled assignments, the supplied letters, sums and overlap intervals. It does not re-read a photograph or replace the full source check.
+This reads the published tables and raw reader assignments. It independently recounts the two names, letter inventory of the fifteen-letter answer, Fāṭima alternatives, the Ankara scores from all 48 original calls, and the ten line sums of each of seven other squares. It independently checks the sentence pair and triple counts, the readable-span tally, all shuffled assignments, the supplied letters, sums and overlap intervals. It does not re-read a photograph or replace the full source check.
 
 ## See the sentences in numerical order
 
@@ -39,7 +39,7 @@ Use the [Tanzil Project](https://tanzil.net/download/) **Simple 1.1** Arabic Qur
 python3.12 -B verify.py "$WORK/volumes" "$WORK/original.tsv" "$WORK/related.tsv" "$PI" "$WORK/simple-full.txt" "$WORK/legacy" "$WORK/scans" --images
 ```
 
-The verifier builds in a separate temporary directory. It validates the known [Bell](geometry.md) and artificial examples, checks the two regenerated masked reading sheets by hash before applying stored judgments, recomputes the original [spoke test](../order-clues/spokes.json), and checks data equality for **46 files** including decompressed JSON and byte-identical TSVs. Original-language corpora, full editions, scans and temporary packets stay with their source or the local reader. The recorded AI judgments, manual image classifications and user-supplied research question are inputs, not independently regenerated observations.
+The verifier builds in a separate temporary directory. It validates the known [Bell](geometry.md) and artificial examples, checks the two regenerated masked reading sheets by hash before applying stored judgments, recomputes the original [spoke test](../order-clues/spokes.json), and checks data equality for **60 files** including decompressed JSON and byte-identical TSVs. Original-language corpora, full editions, scans and temporary packets stay with their source or the local reader. The recorded AI judgments, manual image classifications and user-supplied research question are inputs, not independently regenerated observations.
 
 ## Reader assignments and source checks
 
@@ -57,3 +57,33 @@ The two images for each reader form a pair. Count positions left to right in eac
 - In [sentence results](sentences.md) and [the paragraph checks](results/paragraphs.json) the word **matched** means the alphabets preserve value classes and the three fixed letters in the plan. In [the copies](refrains.md) the labels indicate response families, not exact vocalization. In comparisons of writing, **PI** denotes the [pinned inventory](../partial-inventory/snapshot.json). BB, BH and AB are its catalogue labels. Quoted material, headings and surrounding editor text can have another author.
 - The compact [phrase positions](results/pieces-positions.json.gz) are grouped by record pair. Each entry has the primary list of blocks and a second list if the uncontested cores differ. Each block gives paragraph, joined-word start in the first record, paragraph, joined-word start in the second and length. The [gap coordinates](results/variant-gaps.json) use the core chain numbering in [parallels.tsv](results/parallels.tsv). Starts are one-based. In [quotes19-positions.json.gz](results/quotes19-positions.json.gz) a row gives record, paragraph, start, end, candidate index, exact-spacing flag, then left and right extension flags within the source verse, and left and right across the chapter. Candidate indices are zero-based encounter order in [caption.py](caption.py). Resolve them through coordinates in [quotes19.json](results/quotes19.json).
 - The [external checks](witnesses.tsv) are source locations and file digests for manual inspection. The first loop over BRL paragraphs and the matched-spelling checks can include different punctuation and page matter. The more general spelling-frequency survey includes all paragraphs of those editions. Never use a raw frequency as a count of independent authorship decisions.
+
+## Rebuild the later image measurements
+
+The normal run uses the recorded reader responses, including [Tehran signs](savuj-assignments.json), [Tehran letters](savuj-letters.json), [Ankara digits](ankara-digits.json) and [Ankara and Konya letters](ottoman-letters.json). One of the sixty files, [the image similarity matrix](results/ink.json.gz), is also an input to that run. Regenerate it independently as follows. Save the public PDFs labelled savuj.pdf and cakin.pdf in [witnesses.tsv](witnesses.tsv) in the scans directory. Leave the Cambridge PDF and other.jpg there too. No complete image is distributed here. For this part I used pypdf 6.21.4, Pillow 13.0.0 and NumPy 2.3.5.
+
+```sh
+S="$WORK/scans"
+python3 -B pictures.py "$S" "$S"
+mkdir -p "$WORK/measured"
+python3 -B ink.py "$S" "$WORK/measured"
+cmp "$WORK/measured/ink.json.gz" results/ink.json.gz
+python3 -B savuj.py --views "$WORK/lens" "$S" "$WORK/signs"
+python3 -B blind_letters.py "$WORK/lens" "$S/savuj.jpg" "$WORK/tehran"
+python3 -B tiles.py "$WORK/lens" "$S/cak19-0.jpg" "$WORK/digits"
+python3 -B ottoman.py "$WORK/lens" "$S" "$WORK/inner"
+```
+
+The extraction checks file hashes before and after pulling the embedded objects. It requires PDF page 11, image 0 of the Tehran study and page 19, images 0 and 1 of the two Turkish figures. The separate byte comparison passed in the environment above. On a different build of zlib or NumPy, compare the decoded matrices if the compressed bytes differ.
+
+## Repeat the count and letter checks
+
+The final part of [verify.py](verify.py) regenerates the indicator tables for [names](name_band.py), [the question](fifteen.py), [repeated letters](two_scales.py), [remainders](remainder.py) and [the two languages](witr.py). It uses the reduced original-language cache for vocabulary and the full source archive for digits and pointings. Each file reports its own denominator. A record without normalized tokens may have a heading or digits in the original. Running the following writes a **private** local sheet of prefixes for new readers. It does not substitute for the already posted forecast.
+
+```sh
+mkdir -p "$WORK/masked-text"
+python3.12 -B remainder.py "$WORK/original.tsv" "$WORK/related.tsv" "$WORK/masked-text" "$WORK/masked-text/prefixes.tsv"
+python3.12 -B witr.py "$WORK/original.tsv" "$WORK/related.tsv" "$PI" "$WORK/masked-text"
+```
+
+In the exported index, rows are numbered from one in display order. Offsets in the masks are one-based token numbers. The digest is SHA-256 of up to 40 following normalized tokens separated by a single space, encoded as UTF-8. Row 104 is the check in [the recorded forecast](six-plan.md). As with the images, keep local source text out of a public commit.

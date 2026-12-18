@@ -2,7 +2,23 @@
 
 [Ranked project findings](../landscape/README.md) · [Sentence index](results/units.tsv) · [All nineteen sectors](sectors.md) · [Known overlap](results/overlap.tsv) · [Replay](replay.md)
 
-**The clearest result comes from comparing drawings.** Varying signs in one band stay in sequence when another band is added and every letter in a row of names changes. With the fifteen less distinctive signs shuffled, three readers matched 13, 15 and 13 of them to their counterparts. Once the existing letters were supplied, one mapping restored three nineteen-letter inscriptions. Neither the signs nor the abjad totals have supplied unknown prose.
+**The clearest evidence for order comes from drawings.** Varying signs in one band stay in sequence when another band is added and every letter in a row of names changes. With the fifteen less distinctive signs shuffled, three readers matched 13, 15 and 13 of them to their counterparts. Once the existing letters were supplied, one mapping restored three nineteen-letter inscriptions. Neither the signs nor the abjad totals have supplied unknown prose.
+
+### More recent tests
+
+| Question | Main result |
+|---|---|
+| [Can two works clarify each other?](witr.md) | One Arabic address and one Persian passage both subtract dāl from the number of witr. The second passage helps identify the starting word. |
+| [Can a clue supply an actual letter?](remainder.md) | Ten times thirteen reaches the end of فاطم. The passage specifies the remaining ه. Another masked test got the named letter right, with the numerical premise still uncertain. |
+| [What else does a name need?](two-scales.md) | Total and two endpoints identify عظيم in three vocabularies. The same constraints uniquely specify most four-letter spellings. |
+| [Does a known question give the order?](question.md) | Both sides use the same fifteen letters. None of 20,160 binary linear arrangements gives the answer. The name of the circle is disputed. |
+| [Can a missing piece be checked?](names.md) | An expansion checks all nineteen positions. The full words resolve an ambiguity between two repeated mīms. |
+| [Are the signs specific to these Writings?](savuj.md) | Readers also match nine or ten of fifteen shuffled signs in an 1853 Tehran medical book. |
+| [Can isolated marks recover a line?](an-am.md) | One set of nineteen cells strongly favors Qurʾān 6:122. The two additional complete-line forecasts fail. |
+| [Can the numbers select the Arabic?](square.md) | One of 18,752 squares fits best. Two rules still lead to two different verses. |
+| [Does that rule travel?](centres.md) | Four of seven other squares count one phrase. None counts all three rings. One predicted phrase is right from a limited list. |
+
+### Starting comparisons
 
 | In order of relevance to recovering language | What we learned | What would change the conclusion |
 |---|---|---|
