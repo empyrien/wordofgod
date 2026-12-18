@@ -1,20 +1,20 @@
 # Which methods have been tested?
 
-The register covers 516 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 554 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Numerical word positions and shared openings | 2 | 27 | 4 | 3 | 0 | 3 |
-| Recovering words and word order from abjad values | 6 | 26 | 9 | 0 | 0 | 20 |
+| Numerical word positions and shared openings | 2 | 34 | 8 | 4 | 0 | 3 |
+| Recovering words and word order from abjad values | 6 | 34 | 10 | 0 | 0 | 22 |
 | Letter skips, paragraph endings and repeating keys | 4 | 16 | 1 | 0 | 0 | 11 |
 | Square grids imposed on prose | 0 | 3 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 16 | 1 | 14 | 6 | 0 | 25 |
+| Manuscript diagrams, marks and spacing | 16 | 3 | 15 | 6 | 0 | 27 |
 | Abjad totals, divisibility and periodicity | 2 | 18 | 5 | 2 | 0 | 16 |
-| Name forms, letter changes and order | 9 | 14 | 12 | 5 | 0 | 20 |
+| Name forms, letter changes and order | 9 | 15 | 14 | 5 | 0 | 21 |
 | Calendar order and groups of nineteen | 2 | 5 | 2 | 0 | 0 | 2 |
-| Quotation, vocabulary and passage retrieval | 22 | 25 | 14 | 4 | 0 | 46 |
+| Quotation, vocabulary and passage retrieval | 22 | 26 | 14 | 4 | 0 | 48 |
 | Initials and personal identifications | 1 | 0 | 5 | 1 | 0 | 5 |
-| Author-stated numbers, names and units | 8 | 5 | 14 | 3 | 0 | 30 |
+| Author-stated numbers, names and units | 8 | 6 | 14 | 5 | 0 | 30 |
 | Abjad tables as model weights | 1 | 2 | 0 | 0 | 0 | 3 |
 | Transfer of original features into English | 1 | 3 | 0 | 0 | 1 | 1 |
 | Dots, roots, doubled letters and changes of alphabet | 0 | 3 | 1 | 0 | 4 | 1 |
@@ -92,6 +92,20 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Can masked readers distinguish connected language in the seven-word extractions?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md) Neither reader accepted any of the four actual samples. All four intact controls had a possible connected reading from both, with caveats in two. One shifted control received a marginal reading from one reader. diagnostic or descriptive unless specified in the reported comparisons. Six-word rule. Zero of four real extractions, zero of four reordered and zero of four shifted controls passed jointly.
 
+- **No reliable support.** [Do ranked six-word fragments continue without rearrangement?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/search.md) The four-word near miss stops. يعطي من تمسك ويعرض leaves two words unresolved. The source of the last verb continues with a greeting. Local comparisons only. See the report for the test family, selection and controls.. 0 of 13 ordered readings accepted in full by both, 8 of 13 intact. No agreed continuation in five longer cases.
+
+- **No reliable support.** [Can the forced prayer joins or the next length group supply readable language?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/search.md) No reliable continuation. Zero of 21 selected joins supported an agreed reading across both sides. Ordering by increasing length also showed no numerical gain. Local comparisons only. See the report for the test family, selection and controls.. 18 of 21 intact passages read across both sides. One of eight ascending readings complete.
+
+- **No reliable support.** [Does the reverse join worth 176 create a distinctive grammatical clause?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/readings.md) Many alternative openings fit. The two masked pairs could read the eight joined words from BH05847 and BH04044. All four replacement openings fit and the next join failed. Local comparisons only. See the report for the test family, selection and controls.. Four of four alternative openings, three of four alternative endings fit. No agreed 16-word continuation.
+
+- **No reliable support.** [Do title links within Arabic paragraphs supply new readable sentences?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/readings.md) No sustained Arabic reading. Exclude ten words at each end. Numerical changes supplied no reliable improvement on either side of the title. Local comparisons only. See the report for the test family, selection and controls.. 6,984 eligible works, no agreed full reading in 14 selected cases.
+
+- **No reliable support.** [Do Persian titles reveal a continuous order?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/readings.md) No sustained Persian reading. The original 1,422-work Persian panel reached five at most. Adding 27 Persian forms produced overlapping longer routes dependent on 458. Local comparisons only. See the report for the test family, selection and controls.. 0 of 17 ordered readings versus 8 of 17 intact.
+
+- **No reliable support.** [Does the joint distance and spelling choice recur outside the four manuscript sets?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/witnesses.md) No correct joint choice. Remove identifiable overlap before testing the exact word rule. The two selectors agree eleven times, nine with a known target. None is correct. Local comparisons only. See the report for the test family, selection and controls.. 2,838 adjacencies. Only 0.17 correct joint choices expected. Distance alone four vs 5.08.
+
+- **No reliable support.** [Do two different names voting by abjad distance yield unusually long paths?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/paths.md) Six works are common under comparison keys. The joined-word search produced 2,784 double matches. Nine have three names. The letter version reaches only three works. Local comparisons only. See the report for the test family, selection and controls.. 733 of 999 alternate keys reach six works or more by words. Double-match count adjusted p .600.
+
 - **Inconclusive.** [Does a shared opening address predict the first word that follows?](opening-pointers/README.md) One of five predicted words matched. The Báb’s most frequent next words supplied predictions for two addresses in Bahá’u’lláh’s Additional Tablets. The only match was a common particle.
 
 - **Inconclusive.** [Does the number eleven address a particular gate of the Book of Names?](one-and-he/stages.md) Ten available eleventh headings. The instruction about the prayer comes under IX.19. The parallel promise comes under III.11. XV.11 is absent from the available headings.
@@ -100,11 +114,21 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Inconclusive.** [Are the steps of five at the start of BH01037 exceptional?](https://github.com/empyrien/wordofgod/blob/b0277254ee3971366d3ad9aca6f671964167b679/research/machine/README.md) One instance and comparable alternative programs. Positions 15, 20, 25 and 30 form an initial progression. Splitting the printed Persian prefix changes the last two indices by one without changing the selected words.
 
+- **Inconclusive.** [Can the nearest aligned names supply an interleaved clause?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/search.md) Strained reading with doubled adjectives. One compact comparison reached seven of eight words in one direction. Taking words outside complete runs gave insufficient length.
+
+- **Inconclusive.** [Does the official eight-work sequence selected through 187 sustain a reading?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/readings.md) Six readable words with a fragile link. القيوم matches العفو at 187. The latter is a noun in its passage. Removing that one use ends the route after two works.
+
+- **Inconclusive.** [Can a name value give a distance and agree with the spelling choice?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/witnesses.md) الامر at 272 selects one correct successor. The inventory gives 199 plus 73 for BH00777 → BH04548. A consistent split gives 274. Two separate masked AI counts gave 273 with uncertainties.
+
+- **Inconclusive.** [Does the Pen fragment from four Tablets extend across the two outside words?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/paths.md) Two readers parsed the four middle words. القلم المهيمن هو الامر under the split of الذينهم left both outer words unresolved. A fresh pair disagreed on the central reading.
+
 - **Could not test.** [Does a letter stand for the position of a different letter inside a named word?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/checks.md) No second strict opportunity after BB00204. Only removing the article makes ج as 3 select ر in ثمر. In eleven broader cases six were out of range, three unscored and two misses.
 
 - **Could not test.** [Can the next title run sustain a walk across eight different destinations?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) All 225 starts stopped after one word. The next run was unavailable in 83 cases. The remaining 142 had no unique outgoing step.
 
 - **Could not test.** [Does skipping to the next usable title run support a longer walk?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) One two-word walk and 224 single words. BH04327 to BH00130 to BH00125 gave من ان.
+
+- **Could not test.** [Can the 1,216 headings order body words by distinct values?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/arithmetic.md) Too few unique positions. Among fifteen matching works only two supplied unique eligible positions. A separate wider search gave a six-word row with no agreed complete reading.
 
 - **Observed.** [Can the procedure recover concealed continuations without matching known sentences?](fragments/README.md) 94 of 115 planted 25-word continuations recovered exactly. Among 30 controls without any five-word overlap in the training paragraphs, 20 were recovered exactly.
 
@@ -180,6 +204,22 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Can the flank votes choose when both words really occur between those neighbors?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md) Near chance under equal weighting. In 68 frames attesting both words, 305 of 430 raw choices agree. Giving each frame and actual center equal weight removes this apparent advantage. diagnostic or descriptive unless specified in the reported comparisons. 25.45 correct in 51.45 attempted units, 49.5 percent. Majority 25.00.
 
+- **No reliable support.** [Do title totals order shared-name series into language?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/search.md) Exploratory score did not transfer. The average adjacency score improved in exploration. The reserve and best six-word tests did not confirm it. Local comparisons only. See the report for the test family, selection and controls.. 111 and 119 series, exploratory adjusted p .0472. Reserve raw p .7823.
+
+- **No reliable support.** [Does matching end titles to beginnings order prayer groups of comparable length?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/search.md) Minimal gain beyond spelling. Optimizing within 31 groups gave scores 146 and 144. Retaining the internal dependence of single-run prayers explained a seeming deficit. Local comparisons only. See the report for the test family, selection and controls.. 73 forced joins. Only two gained a match through differing spellings. Alternate alphabet p .6728 and .3261.
+
+- **No reliable support.** [Can two simultaneous numerical replacements and a common name align different texts?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/search.md) Reused works and ambiguous matches. Six of eight broad four-name alignments use BH00186. The five-name example spans different addressees. Local comparisons only. See the report for the test family, selection and controls.. Adjusted p .9296 for the broad four and .1648 for the narrower five.
+
+- **No reliable support.** [Do equal numbers improve the similarity of actual book neighbors?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/order.md) No reliable extra similarity. Credit each different spelling at equal value once beyond exact agreement. Local comparisons only. See the report for the test family, selection and controls.. Four raw p values .7283, .9122, .3264 and .4407.
+
+- **No reliable support.** [Can different opening words preserve the numerical sequence across consecutive works?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/order.md) One pair, no chain. الأبهى and الحي give 49 in a salutation and a separate invocation. No six-work sequence qualified. Local comparisons only. See the report for the test family, selection and controls.. One changed match across four panels, official comparison p .0705.
+
+- **No reliable support.** [Can numerical similarity identify the immediate neighbor in its book?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/order.md) Fewer correct choices after adding numerical matches. Across 3,329 adjacencies, 39 forward choices fell to 36. Allowing both directions gained five and lost eight. Local comparisons only. See the report for the test family, selection and controls.. 72 became 69 in either direction. Local p .132 for numerical forward recovery.
+
+- **No reliable support.** [Do name sets recover the successor agreed by two manuscript copies?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/witnesses.md) Three successes with numbers, two with spellings. The first two reference sets supplied 299 eligible transitions. Other vocabulary recovered six. No two successive numerical successes. Local comparisons only. See the report for the test family, selection and controls.. Numerical gain p .7389, Holm 1. End pairs alone 1 of 278 either way.
+
+- **No reliable support.** [Can the scores order the twelve prayers preserved in two volumes?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/witnesses.md) All orders tie on distance. No permutation has any exact repeated-name distance. The actual order has a shared spelling score of 14 against 15 expected. Local comparisons only. See the report for the test family, selection and controls.. 479,001,600 orders by exact subset recurrence. Spelling p .704.
+
 - **Inconclusive.** [If words can be drawn from anywhere in the text, how much does knowing the first one help?](word-bags/README.md) Thousands of possible sequences remain. Across 19 four-value bags, the median count in INBA 49 fell from 200,640 ordered sequences to 4,704 with the correct first word.
 
 - **Inconclusive.** [Do six names totaling 800 and the initials of the circle predict words after the opening formula?](three-sources/README.md) Zero near and one far window matched in only six pairs. The formula itself was excluded. The additional pair check yielded no matches.
@@ -197,6 +237,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Inconclusive.** [Does allowing the fourth term later in the paragraph extend a triple?](https://github.com/empyrien/wordofgod/blob/1b62012b787cfffe26ab7d8d4d9e5e970f2a05c2/research/fourteen/cube.md) Two later completions in five cases. BB00166 reaches 110 at word 55. BH02691 reaches 1,011 at word 19, with 11 intervening words.
 
 - **Inconclusive.** [Can the nine interior numerals of figure 5 select nineteen entries across the whole table?](https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md) Nineteen occurrences of thirteen names in eight figures. The same lookup on figure 9 also gives 19. Only 17 entries agree with the selected numbers by letter sum. Matching the nine spellings directly gives 14 occurrences.
+
+- **Inconclusive.** [Can two repeated titles impose consistent ratios between works?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/search.md) A six-work tree lacks an independent loop. One reserve group has scales 10, 12, 15, 24, 30, 60. Four links depend on the same numerical equality at 172.
 
 - **Observed.** [Can four unknown words and their order be recovered from scrambled abjad values?](word-bags/README.md) 15 of 19 passages recovered blind from the complete volume. With the source pages withheld the decoder recovered two. An independently scored scenario supplied the true first word and resolved all 19 in the complete volume.
 
@@ -237,6 +279,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Which order of the same three letters appears in the repeated prayer?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md) Both INBA slots appear to read علمك. Using the repetition instruction and later occurrence, predict علمك انفذه in the first slot. Two readings support that form on manuscript pages 90 and 91. The first medial letter group is less distinct.
 
 - **Observed.** [Do immediate neighbors distinguish abjad-equivalent spellings in BH?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md) Useful on common formulas with highly uneven coverage. After filtering extended phrase overlap, 42 adjacent-swap pairs remain from 520. BB family votes yield 16,906 correct versus 16,012 by majority.
+
+- **Observed.** [Do different Persian epithets keep a whole invocation at 64 times nineteen?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/arithmetic.md) Two headings agree at 1,216. توانا and بیهمتا each give 458. Removing the common letters leaves 57 for each. With به نام the whole total changes.
+
+- **Observed.** [Are two epistles of the Báb equal in value with a different name in the same place?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/arithmetic.md) Two openings total 469. Epistles 5 and 16 exchange الاقدم and المهيمن, both 176, within the same formula.
 
 ## Letter skips, paragraph endings and repeating keys
 
@@ -356,6 +402,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Can the address at the opening predict the sparrow at the end?](third-letter/README.md) Both short copies also contain the sparrow. All four have five instructions after a first farewell. Two of four predictions of presence or absence succeeded. Always keeping the bird gets all four. The exact second imperative in INBA 33 is less clear.
 
+- **No reliable support.** [Do the two six-work paths survive substituting official electronic copies?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/paths.md) Two links lost on the Pen route. The fourth work changes an incoming interval from 775 to 774. With two replacements the third work has 90 tied choices, with broader substitution 89. The other route survives limited coverage. Local comparisons only. See the report for the test family, selection and controls.. 596 whole works among 787 candidates. One covered work on each path.
+
+- **No reliable support.** [Does the Pen route survive the visible bounds of NLAI BH1?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/paths.md) Neither fixed join retains any supporting name. Change only the ten-word preface and the 39-word ending in both electronic versions. The incoming and outgoing pairs of votes disappear independently. Local comparisons only. See the report for the test family, selection and controls.. Eight boundary scenarios. Both original successors unique only with both inventory limits and inventory wording.
+
 - **Inconclusive.** [The fifth ring of the Báb’s circle](geometry/circle/README.md) Partial reading. Three alifs and four lāms fall in the expected places in the 19-letter invocation. Some dots are faint.
 
 - **Inconclusive.** [The square inside the circle](geometry/circle/README.md) Partly verified. A 7 × 7 grid is visible. Of five sampled cells, two clearly show the 1114 motif, two are partly obscured and one is unreadable.
@@ -383,6 +433,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Inconclusive.** [Is the nineteen-position selection stable across copies?](https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md) Two discrepancies account for seventeen matches in PI. The lower group of figure 10 is absent in PI and 15.1 gives 720. The print supports 480 at 10.6 and 420 at 15.1. The reading of Princeton 3.7 is uncertain.
 
 - **Inconclusive.** [Can the repeated labels and the seven amounts force the same nineteen places?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md) Yes when figure 5 is hidden, ambiguous with all nineteen positions hidden. The seven shares leave four full-grid fits, each yielding exactly the original 19 positions. With the selected cells withheld only four of eight share-compatible fits recover all positions.
+
+- **Inconclusive.** [Can a near miss become exact in two typed copies?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/witnesses.md) العزيز reaches 125 but four works tie. One shared exact distance after strict boundary filters. Applying the word division throughout leaves four eligible destinations. A separate 109 miss stays short.
 
 - **Could not test.** [Does the haykal for the Báb’s uncle specify a calculation and its target?](manuscript-screening.md) The Council could not establish the input, operation and target together. The screen concerns INBA 58, manuscript p. 155, a copied witness. The proposed calculation was never run.
 
@@ -445,6 +497,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Can anonymous bundles be ordered using ordinary multiplication or earlier shifts?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md) Fourteen then seventeen positions fixed in Ocean. Using the published construction, multiplication alone gives 120 best orders in Ocean and 840 in partial PI. The earlier shifts leave two orders in either.
 
 - **Observed.** [Can the figure order and two unknown changes be solved together?](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md) All best solutions fix seventeen positions. Given only starting steps, slots and anonymous equality links, two orders remain. The changes are +20 on line 7 and −4 on line 5. Only figures 1 and 13 have no cross-links.
+
+- **Observed.** [How many consecutive AQA invocations share the four names?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/order.md) Eight printed invocations, seven identical ten-word lists. Two printings of no. 248 order the first names differently from BH06575. A fifth recognized form enters the ten-word window.
+
+- **Observed.** [Do manuscript collections preserve recurring ordered blocks?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/witnesses.md) Two reference pairs and further shared runs. The two described overlaps supply 197 and 118 same-direction adjacencies. Twelve successive prayers were checked in both 49 and 92.
 
 ## Abjad totals, divisibility and periodicity
 
@@ -586,6 +642,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Does the Báb favor the smaller word before its double?](https://github.com/empyrien/wordofgod/blob/444fb0459b7c89b0b669975084666a64fb2e6011/research/order-clues/refrain-evidence.md) The directional difference was inconclusive. 25 works forward and 18 reversed. Fourteen were forward-only and seven reverse-only. One-sided exact tail .0946. 9,999 keys preserving the prefix and magnitude bands gave .142 for the difference and .0378 for forward coverage alone.
 
+- **No reliable support.** [Does the Báb’s 176 exchange yield an ordering in Bahá’u’lláh’s texts?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/arithmetic.md) No transferable sequence. Neither complete formula occurred. A shorter shared environment did not extend to a directed sequence. Local comparisons only. See the report for the test family, selection and controls.. For the final pairs, zero versus 432 exact occurrences. Conditioned slot tests had minimum adjusted p .1275.
+
 - **Inconclusive.** [Does the Báb explicitly say to replace yāʾ with alif?](ya-source/README.md) No verified instruction in the sources searched. A digital transcription of Qayyúmu’l-Asmáʾ chapter 48 reads yāʾ at a critical point. Two different manuscript images have bāʾ. The passage describes earlier knowledge of the Book.
 
 - **Inconclusive.** [Do the same title and number predict a name in the Báb’s correspondence?](constraints/README.md) Three predictions, one qualified editorial corroboration and two unresolved. The family letter has 92. A note identifies Muḥammad but prints 91. We found no independent copy spelling out the predicted word in place.
@@ -609,6 +667,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Inconclusive.** [Can the first title predict the other title after a change between He and Thou?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) Zero switches predicted correctly in three forward cases and one in five reverse cases. After omitting all 41 maximum-path records the results were 0 of 3 and 1 of 4. Every actual ending counted.
 
 - **Inconclusive.** [Will a different sequence of intervening titles allow the same reversal to predict an ending?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) One of seven and zero of five. Removing all maximum-path works gave 1 of 4 and 0 of 4. A target outside the list remained a miss.
+
+- **Inconclusive.** [Do reversed invocation pairs and a return worth 176 recur?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/search.md) A printed example with few comparable neighbors. BH09398 and BH09961 reverse two names in their openings. The second closes with المهيمن worth the same as الاقدم. No other three-way example met the conditions.
+
+- **Inconclusive.** [Does the sequence inside otherwise identical opening lists add information?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/order.md) Few comparisons can distinguish orders. Among 77 AQA pairs with identical title multiplicities only eight pairs could change when exchanging observed permutations within the book.
 
 - **Could not test.** [Can the prayer’s specific threefold letter change be tried in other Additional Tablets?](sequence-echo/README.md) No eligible comparison outside the prayer. The prayer supplied 22 consecutive groups of three four-letter names under the repeated address rule. None of the other 874 entries supplied one such group.
 
@@ -659,6 +721,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Do different BH records put equal-value titles in the same expression?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge.md) 19 distinct pairs in 4,487 possible substitutions. 16,202 candidate title runs in 7,123 records yielded 5,895 cross-record matches. The two familiar titles worth 172 account for 5,684.
 
 - **Observed.** [Do two Tablets reverse the same two equal-value names when the address switches?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge.md) BH00102 and BH01124 exchange العلّام and المنّان. The He and Thou expressions exchange endings in the inventory at paragraphs 6 and 12 against 5 and 12.
+
+- **Observed.** [Do adjacent opening title lists recur beyond their formula category?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/order.md) An excess in the printed AQA panel. Require the same local position group, initial word class and opening title count in shuffles. The manuscript panel does not reproduce the stricter result.
 
 ## Calendar order and groups of nineteen
 
@@ -783,6 +847,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **No reliable support.** [Does a separate list run from علم to مقت across paragraph boundaries?](https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md) No qualifying span. Allowed definite articles and tested words and marked invocations separately, within each representative work. Descriptive comparison on previously studied material. 617 BB and 11,414 BH representatives. Neither 19 inclusive nor 19 interior units.
 
 - **No reliable support.** [Do other Tablets reproduce three or more consecutive names from any row or line?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md) One ordinary Persian triple without the fourth entry. The controls recover two triples in BH00132. The remaining match in BH01301 ¶7 includes a common verb and the expression light of joy. diagnostic or descriptive unless specified in the reported comparisons. One family in 11,412. 572/999 permutations match or exceed it. Upper fraction .573, Holm 1 for two channels.
+
+- **No reliable support.** [Do the six ratio assignments survive new candidate pools or support a reading?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/search.md) No stable order. In the larger graph the six belong to an inconsistent component. Quotation and composition boundaries matter. Local comparisons only. See the report for the test family, selection and controls.. 0 of 999 seeded samples reproduced the six, 0 of 6 complete readings versus 4 of 6 intact.
 
 - **Inconclusive.** [Changed words in Qur’ánic echoes](quotation-review.md) Four passages located. Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
 
@@ -912,6 +978,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [How long do the ten correct visible continuations last?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) One familiar formula reaches four words. Seven stop after one word. Two are reciprocal instances of the same two-word agreement. BH03636 and BH00679 share لا اله الا هو, then change titles.
 
+- **Observed.** [Do adjacent texts use more of the same title spellings?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/order.md) Clustering in all four panels. Within-book shuffles match language, length and number of titles. Grouping can reflect compilation and audience.
+
+- **Observed.** [Where does spelling similarity arise under local shuffles?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/order.md) Strong contributions from openings. Splitting credit across first ten, middle and final ten words shows excess opening overlap in AQA and INBA. No reliable closing to opening direction.
+
 ## Initials and personal identifications
 
 **When to revisit.** Fix which part of a name must be recovered, score overpredictions and abstentions, and use a fresh case with an independent identification.
@@ -970,6 +1040,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Do other marked number phrases give ordered triples from the grid?](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md) The Aqdas control recovers seven, no further triple. The final four amounts of that passage also occur down line 7. Outside the controls, only two BH representatives offered three eligible numerical mentions in range. diagnostic or descriptive unless specified in the reported comparisons. Zero new matches in 11,412 works. Raw and Holm fractions 1.
 
+- **No reliable support.** [Can the Báb’s numerical steps recover three documented sequences of Tablets?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/search.md) No positions forced correctly. The Báb benchmark recovers 17 positions. The three BH orders have zero, one and zero numerical agreements. Local comparisons only. See the report for the test family, selection and controls.. All six corrected p values 1.
+
 - **Inconclusive.** [Four references to 202 in Persian passages](audit/audit.md) One of four fits. Only one cited passage says 202 years. The other three refer to 202 thousand years, a weight or a repetition count.
 
 - **Inconclusive.** [Does the direction to judge by seven fix a reading after multiplication?](fourteen/README.md) The operation and output remain ambiguous. A single subtraction, repeated removal of sevens and prior addition give different results. Historical examples assign remainders different functions.
@@ -1003,6 +1075,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Could not test.** [Does a numerical gloss on the letters of affirmation test the same change in BH?](https://github.com/empyrien/wordofgod/blob/6f3a564863952a18deecd2cf95714c30adc8243e/research/machine/switches.md) Four mentions, none with a local count. Ten paragraphs have one complete paired predicate. None gave a longer run under the fixed syntax.
 
 - **Could not test.** [Can a second witness or a complete list verify seven further single-letter quantities?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/scope.md) No separate total established for the seven. Letter wording survives in several witnesses. No independent closed list with a secure endpoint was identified.
+
+- **Could not test.** [Can two names in different slots supply the address of a Tablet?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/search.md) Too few occupied rows. With the article removed, matching name values reach two rows of nineteen. The full forms reach none.
+
+- **Could not test.** [Can the stated hundred-bayt length supply several exact prayer groups?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/search.md) Exact length unavailable. No screened prayer proxy supplied the specified 3,000 unmarked letters. Broader length groups were separate tests.
 
 - **Observed.** [Can the Báb’s number instructions recover a name and a recitation count?](value-pointers/README.md) Mustagháth and 700 recovered. Persian Bayán VII.10 gives the arithmetic for Mustagháth, and VIII.14 gives 700 through the named letter dhál.
 
