@@ -1,5 +1,5 @@
 name: Propose a hypothesis
-description: Record a reading rule and a prediction that can be checked.
+description: Describe a reading rule and how to test the result, even if the words are unknown.
 title: "[Hypothesis] "
 body:
   - type: textarea
@@ -12,14 +12,14 @@ body:
   - type: textarea
     id: prediction
     attributes:
-      label: What does your rule predict?
-      description: Specify the letters, spelling, geometry, starting point and direction. For a proposed plaintext, state the language, full extraction rule and how independent readers could agree on the meaning.
+      label: How does the rule work, and what would count as success?
+      description: Give the source positions, direction, start and stop. For an unknown text, leave the words open. Describe how readers could evaluate the Arabic or Persian in order, allowing fragments. See READING.md.
     validations:
       required: true
   - type: textarea
     id: comparison
     attributes:
       label: How could another reader test this?
-      description: Identify the comparison, a possible failed prediction, and which outcomes you have already seen. Check the method ledger (research/methods.md). If a related rule was tested, link it and say what you will replicate or change.
+      description: Give comparisons and a result that would count against the rule. Consider shuffled words, similar passages and genuine prose in a blind reading. Note what you have seen. Link related work in research/methods.md.
     validations:
       required: true
