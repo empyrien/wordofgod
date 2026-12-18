@@ -1,0 +1,488 @@
+{
+  "cases": {
+    "NFR": {
+      "n": 141,
+      "works": {
+        "BH09961": {
+          "length": 340,
+          "bin30": 11,
+          "words": 78,
+          "meeting": [
+            [
+              1,
+              5,
+              "الاقدم"
+            ],
+            [
+              2,
+              72,
+              "المهيمن"
+            ]
+          ],
+          "headings": [
+            [
+              "الاعظم",
+              "الاقدم"
+            ],
+            [
+              "المهيمن",
+              "القيوم"
+            ]
+          ],
+          "prayer": [
+            false,
+            true
+          ],
+          "ends": [
+            "المهيمن",
+            "القيوم",
+            "المهيمن",
+            "القيوم"
+          ]
+        },
+        "BH09398": {
+          "length": 352,
+          "bin30": 11,
+          "words": 79,
+          "meeting": [
+            [
+              1,
+              2,
+              "الاقدم"
+            ]
+          ],
+          "headings": [
+            [
+              "الاقدم",
+              "الاعظم"
+            ],
+            [
+              "العليم",
+              "الحكيم"
+            ]
+          ],
+          "prayer": [
+            false,
+            true
+          ],
+          "ends": [
+            "الاقدم",
+            "الاعظم",
+            "العليم",
+            "الحكيم"
+          ]
+        }
+      },
+      "rank": {
+        "BH09961": {
+          "literal": {
+            "target": [
+              6,
+              13
+            ],
+            "best": [
+              [
+                "BH07660",
+                10,
+                13
+              ],
+              [
+                "BH09951",
+                10,
+                13
+              ]
+            ],
+            "ahead": 19,
+            "tied": 3
+          },
+          "all": {
+            "target": [
+              6,
+              13
+            ],
+            "best": [
+              [
+                "BH07660",
+                10,
+                13
+              ],
+              [
+                "BH09951",
+                10,
+                13
+              ]
+            ],
+            "ahead": 19,
+            "tied": 3
+          },
+          "without176": {
+            "target": [
+              6,
+              13
+            ],
+            "best": [
+              [
+                "BH07660",
+                10,
+                13
+              ],
+              [
+                "BH09951",
+                10,
+                13
+              ]
+            ],
+            "ahead": 19,
+            "tied": 3
+          }
+        },
+        "BH09398": {
+          "literal": {
+            "target": [
+              6,
+              13
+            ],
+            "best": [
+              [
+                "BH08242",
+                10,
+                11
+              ],
+              [
+                "BH09850",
+                10,
+                11
+              ]
+            ],
+            "ahead": 39,
+            "tied": 10
+          },
+          "all": {
+            "target": [
+              6,
+              13
+            ],
+            "best": [
+              [
+                "BH06578",
+                12,
+                13
+              ]
+            ],
+            "ahead": 55,
+            "tied": 8
+          },
+          "without176": {
+            "target": [
+              6,
+              13
+            ],
+            "best": [
+              [
+                "BH08242",
+                10,
+                11
+              ],
+              [
+                "BH09850",
+                10,
+                11
+              ]
+            ],
+            "ahead": 39,
+            "tied": 10
+          }
+        }
+      }
+    },
+    "INBA49": {
+      "n": 38,
+      "works": {
+        "BH05847": {
+          "length": 622,
+          "bin30": 20,
+          "words": 150,
+          "meeting": [
+            [
+              2,
+              51,
+              "المهيمن"
+            ],
+            [
+              3,
+              36,
+              "المهيمن"
+            ]
+          ],
+          "headings": [
+            [
+              "العليم",
+              "الخبير"
+            ],
+            null
+          ],
+          "prayer": [
+            false,
+            false
+          ],
+          "ends": [
+            "المبين",
+            "العليم",
+            "السامع",
+            "المجيب"
+          ]
+        },
+        "BH04044": {
+          "length": 874,
+          "bin30": 29,
+          "words": 208,
+          "meeting": [
+            [
+              1,
+              4,
+              "الاقدم"
+            ]
+          ],
+          "headings": [
+            null,
+            null
+          ],
+          "prayer": [
+            false,
+            false
+          ],
+          "ends": [
+            "المقتدر",
+            "القدير",
+            "المقتدر",
+            "القدير"
+          ]
+        }
+      },
+      "rank": {
+        "BH05847": {
+          "literal": {
+            "target": [
+              10,
+              27
+            ],
+            "best": [
+              [
+                "BH04224",
+                10,
+                24
+              ]
+            ],
+            "ahead": 2,
+            "tied": 1
+          },
+          "all": {
+            "target": [
+              12,
+              27
+            ],
+            "best": [
+              [
+                "BH04044",
+                12,
+                27
+              ]
+            ],
+            "ahead": 0,
+            "tied": 1
+          },
+          "without176": {
+            "target": [
+              10,
+              27
+            ],
+            "best": [
+              [
+                "BH04224",
+                10,
+                24
+              ]
+            ],
+            "ahead": 2,
+            "tied": 1
+          }
+        },
+        "BH04044": {
+          "literal": {
+            "target": [
+              10,
+              27
+            ],
+            "best": [
+              [
+                "BH07576",
+                14,
+                25
+              ]
+            ],
+            "ahead": 6,
+            "tied": 1
+          },
+          "all": {
+            "target": [
+              12,
+              27
+            ],
+            "best": [
+              [
+                "BH07576",
+                16,
+                25
+              ]
+            ],
+            "ahead": 5,
+            "tied": 2
+          },
+          "without176": {
+            "target": [
+              10,
+              27
+            ],
+            "best": [
+              [
+                "BH07576",
+                14,
+                25
+              ]
+            ],
+            "ahead": 7,
+            "tied": 1
+          }
+        }
+      }
+    }
+  },
+  "read": {
+    "count": 8,
+    "sheets": {
+      "1": {
+        "sha": "dde99866209b7c0fb395b40929e617ba074c00fa810079b9a043ed61da52f630",
+        "order": [
+          "58F1A6",
+          "60B8CA",
+          "9BD49B",
+          "922021",
+          "2D50C6",
+          "D99002",
+          "C7BE2F",
+          "C92588"
+        ]
+      },
+      "2": {
+        "sha": "a6e57925325df29d89ebf18c34f076eab83c17bf95370eccbd2778109619ac24",
+        "order": [
+          "C7BE2F",
+          "9BD49B",
+          "58F1A6",
+          "922021",
+          "2D50C6",
+          "C92588",
+          "D99002",
+          "60B8CA"
+        ]
+      }
+    },
+    "commitment": "85d3e574ae565ce697cf85eba7e7cdba71c3ed56673e2d9778508b4996b50390"
+  },
+  "eligibility": {
+    "LHKM1": {
+      "overlap": 50,
+      "used": 67,
+      "partial_missing": 3,
+      "no_title": 2
+    },
+    "LHKM2": {
+      "overlap": 88,
+      "used": 56,
+      "partial_missing": 5,
+      "no_title": 2
+    },
+    "LHKM3": {
+      "overlap": 202,
+      "no_title": 4,
+      "used": 27,
+      "partial_missing": 12,
+      "ambiguous": 1
+    }
+  },
+  "lhkm": {
+    "counts": {
+      "LHKM1": {
+        "literal": {
+          "works": 67,
+          "has_next": 47,
+          "unique": 61,
+          "ambiguous": 6,
+          "longest": 6,
+          "next": 3,
+          "either": 7
+        },
+        "number": {
+          "works": 67,
+          "has_next": 47,
+          "unique": 61,
+          "ambiguous": 6,
+          "longest": 6,
+          "next": 3,
+          "either": 7
+        }
+      },
+      "LHKM2": {
+        "literal": {
+          "works": 56,
+          "has_next": 41,
+          "unique": 50,
+          "ambiguous": 6,
+          "longest": 4,
+          "next": 2,
+          "either": 6
+        },
+        "number": {
+          "works": 56,
+          "has_next": 41,
+          "unique": 50,
+          "ambiguous": 6,
+          "longest": 4,
+          "next": 2,
+          "either": 4
+        }
+      },
+      "LHKM3": {
+        "literal": {
+          "works": 27,
+          "has_next": 20,
+          "unique": 25,
+          "ambiguous": 2,
+          "longest": 5,
+          "next": 0,
+          "either": 1
+        },
+        "number": {
+          "works": 27,
+          "has_next": 20,
+          "unique": 25,
+          "ambiguous": 2,
+          "longest": 5,
+          "next": 0,
+          "either": 1
+        }
+      }
+    },
+    "extra": [],
+    "walks": [
+      [
+        "BH07043",
+        "BH05215",
+        "BH07993",
+        "BH10268",
+        "BH06041",
+        "BH02192"
+      ]
+    ]
+  }
+}
