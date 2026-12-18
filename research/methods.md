@@ -1,6 +1,6 @@
 # Which methods have been tested?
 
-The register covers 470 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 481 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -14,7 +14,7 @@ The register covers 470 distinct questions or screening decisions in 14 method f
 | Calendar order and groups of nineteen | 2 | 5 | 2 | 0 | 0 | 2 |
 | Quotation, vocabulary and passage retrieval | 22 | 23 | 14 | 3 | 0 | 46 |
 | Initials and personal identifications | 1 | 0 | 5 | 1 | 0 | 5 |
-| Author-stated numbers, names and units | 6 | 2 | 8 | 2 | 0 | 20 |
+| Author-stated numbers, names and units | 7 | 4 | 11 | 3 | 0 | 24 |
 | Abjad tables as model weights | 1 | 2 | 0 | 0 | 0 | 3 |
 | Transfer of original features into English | 1 | 3 | 0 | 0 | 1 | 1 |
 | Dots, roots, doubled letters and changes of alphabet | 0 | 3 | 1 | 0 | 4 | 1 |
@@ -908,9 +908,15 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Does the general visitation prescribe nineteen repetitions at each of the five gates?](products/five.md) Nineteen across the five. BB00207 paragraph 7, checked against MKI 4494 leaf 56.
 
+- **Exact prediction missed.** [Are there nineteen names strictly inside the located eleven-line figure?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/fifth.md) Nine internal cells. Only cells strictly between positions 1 and 11 of figure five, one name per position.
+
 - **No reliable support.** [Does the four-four-four-four-three division independently predict the five invocations elsewhere?](products/five.md) No second qualifying sequence. The five pairs recur without these counts. The recognized repetition sequence returns the starting example only. Spelled-number screen. One matching run, no other rotations. Fourteen BB records contain the five exact pairs within 420 letters.
 
 - **No reliable support.** [Is the Báb’s raising of eleven applied explicitly to both Muḥammad and Ḥasan?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/checks.md) Neither further promotion was demonstrated. BB00067 gives reductions. The expected 110 and 100 promotions were not identified there or in the other bounded screens. Two textual predictions. Five four-letter components in the earlier list lead to ‘Alí under the assumed operation.
+
+- **No reliable support.** [Does the total of a letter expression equal the immediately neighboring word?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/scope.md) No matches in 23 BH candidates. In the Báb’s records one coordinated pair with a preceding match reads wāw and sīn for Allah. Descriptive comparison on previously studied material. 129 BB candidates. Two matches on each side. Two spurious BH matches when counting the spelling of a short letter name.
+
+- **No reliable support.** [Do the two bare endpoints recur together literally in the same BH paragraph?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/fifth.md) No eligible ordered pair in BH. The corresponding inheritance amounts occur without this pair of words. Descriptive comparison on previously studied material. Six ordered pairs in five BB paragraphs including incidental occurrences. Zero in BH.
 
 - **Inconclusive.** [Four references to 202 in Persian passages](audit/audit.md) One of four fits. Only one cited passage says 202 years. The other three refer to 202 thousand years, a weight or a repetition count.
 
@@ -928,9 +934,17 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Inconclusive.** [Does return before all things signal a subsequent One within nineteen words?](https://github.com/empyrien/wordofgod/blob/6f3a564863952a18deecd2cf95714c30adc8243e/research/machine/switches.md) No informative matched works in BH. There were zero hits out of fourteen marked windows and nineteen out of 1,121 unmarked windows. BH00132 paragraph 13 lacks space before the anchor.
 
+- **Inconclusive.** [Can a nearby decimal or spelled quantity independently check a number phrase?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/scope.md) Five raw matches across 24 directional comparisons outside fifteen earlier BH paragraphs. The nine over hāʾ and dāl appears to be an annotation. The same work supplies two of the matches for eleven.
+
+- **Inconclusive.** [Do an intervening adjective or possessive ending resolve additional letter counts?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/scope.md) Three changes, two in a single commentary. The revision skips a descriptive adjective in BH01452 and treats اسمنا as a marker twice in BH00132.
+
+- **Inconclusive.** [Does a request to include alif and lām remain active only on the named operand?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/scope.md) Two affected repetitions of one terminal name in the same work. The rule reads 2041 in BH00132. An indiscriminate change would turn eleven into 42 elsewhere.
+
 - **Could not test.** [Does the continuation of the prayer on alif give a point total of 17?](fourteen/README.md) No explicit point total to score. The passage names fourteen stages and 31 alifs. Counting implied dots cannot verify a prediction of an explicit number.
 
 - **Could not test.** [Does a numerical gloss on the letters of affirmation test the same change in BH?](https://github.com/empyrien/wordofgod/blob/6f3a564863952a18deecd2cf95714c30adc8243e/research/machine/switches.md) Four mentions, none with a local count. Ten paragraphs have one complete paired predicate. None gave a longer run under the fixed syntax.
+
+- **Could not test.** [Can a second witness or a complete list verify seven further single-letter quantities?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/scope.md) No separate total established for the seven. Letter wording survives in several witnesses. No independent closed list with a secure endpoint was identified.
 
 - **Observed.** [Can the Báb’s number instructions recover a name and a recitation count?](value-pointers/README.md) Mustagháth and 700 recovered. Persian Bayán VII.10 gives the arithmetic for Mustagháth, and VIII.14 gives 700 through the named letter dhál.
 
@@ -971,6 +985,14 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [How well do five counts recover numbers from bracketed readings?](https://github.com/empyrien/wordofgod/blob/6f3a564863952a18deecd2cf95714c30adc8243e/research/machine/switches.md) Ordinary sums agree in 786 of 865 marked expressions, expanding the shadda in zero. Only eight distinct marked spelling and target combinations remain. Counting each different letter once matched zero of 1,274 examples with written repeats.
 
 - **Observed.** [Do names followed by numerals outside brackets distinguish doubling from ordinary counting?](https://github.com/empyrien/wordofgod/blob/6f3a564863952a18deecd2cf95714c30adc8243e/research/machine/switches.md) All four marked examples agree with the written count. Three names are distinct.. Printed وهّاب appears beside 14. Doubling the marked consonant gives 19. The printed حب lacks the mark found in PI.
+
+- **Observed.** [Where do counts of coordinated letter names end in the Báb’s eleven lines?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/scope.md) Ten values recovered with two marker variants. Six spellings recur exactly and a seventh is rearranged. Three other forms preserve the sum.
+
+- **Observed.** [Does stopping a chain at the first nonletter preserve the initial share scale?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/scope.md) All seven values in the Arabic Bayán and the Aqdas. Stopping at the first letter gives three. The two Persian explanations of eight sixties refer to the same allocation.
+
+- **Observed.** [Do the names at the ends of the outer and inner groups identify the same figure?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/fifth.md) Both numbers and both actual words select figure five. The first line is علم at 140. The last is مقت at 540. The Book of Names gives the same order.
+
+- **Observed.** [Which figure contains the original seven inheritance numbers in order?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/fifth.md) Only figure five, lines eleven down to five. The Báb mentions inheritance before giving the endpoints. Multiplying the last seven bases by five gives the seven sixties-based amounts.
 
 ## Abjad tables as model weights
 

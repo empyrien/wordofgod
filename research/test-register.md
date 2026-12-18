@@ -2937,3 +2937,73 @@ Local counting instructions, a correction to the earlier report, and two tests o
 - **All four marked examples agree with the written count. Three names are distinct..** Printed وهّاب appears beside 14. Doubling the marked consonant gives 19. The printed حب lacks the mark found in PI.
 - **Statistical significance** · Descriptive mathematical or textual comparison. 7 of 15 literal sums matched overall. Four ordinary quantity words and four titles missed. On the marked subset the ordinary, middle and distinct-letter results tie.
 - **Previously known?** The supplementary search followed the dispatch with بهّاج and the parallel with هو.. These records include secretarial language. Some figures appear above the line. They are not independent evidence of authorship.
+
+## The fifth figure and the limits of a numerical phrase
+
+The two word predictions are distinguished from the later comparison with inheritance and the unresolved reference to nineteen names.
+
+### [Where do counts of coordinated letter names end in the Báb’s eleven lines?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/scope.md)
+
+- **Ten values recovered with two marker variants.** Six spellings recur exactly and a seventh is rearranged. Three other forms preserve the sum.
+- **Statistical significance** · Descriptive comparison on previously studied material. The strict PI detector saw eight of ten. Reading only one symbol matched nine of ten on the expanded set. The remaining line gives 32 directly.
+- **Previously known?** The bases and table were already known.. This is a calibration of what to count. It leaves the wording underdetermined.
+
+### [Does the total of a letter expression equal the immediately neighboring word?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/scope.md)
+
+- **No matches in 23 BH candidates.** In the Báb’s records one coordinated pair with a preceding match reads wāw and sīn for Allah.
+- **Statistical significance** · Descriptive comparison on previously studied material. 129 BB candidates. Two matches on each side. Two spurious BH matches when counting the spelling of a short letter name.
+- **Previously known?** BB00035 paragraph 35 supplied the example.. Exact adjacency only.
+
+### [Can a nearby decimal or spelled quantity independently check a number phrase?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/scope.md)
+
+- **Five raw matches across 24 directional comparisons outside fifteen earlier BH paragraphs.** The nine over hāʾ and dāl appears to be an annotation. The same work supplies two of the matches for eleven.
+- **Statistical significance** · Descriptive comparison on previously studied material. Decimals before and after gave zero and one in five each. Spelled quantities gave three in nine and one in five.
+- **Previously known?** Earlier screen and sources overlap.. Dates and partial expressions also enter the windows. They are not independent equations.
+
+### [Does stopping a chain at the first nonletter preserve the initial share scale?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/scope.md)
+
+- **All seven values in the Arabic Bayán and the Aqdas.** Stopping at the first letter gives three. The two Persian explanations of eight sixties refer to the same allocation.
+- **Statistical significance** · Descriptive comparison on previously studied material. Ten coordinated BH pairs in five records. Eight are from one example and its explanations.
+- **Previously known?** The seven allocations are known. This changes the parsing comparison.. The delivery of nine and the commentary on eleven give other contexts with attribution limitations.
+
+### [Do an intervening adjective or possessive ending resolve additional letter counts?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/scope.md)
+
+- **Three changes, two in a single commentary.** The revision skips a descriptive adjective in BH01452 and treats اسمنا as a marker twice in BH00132.
+- **Statistical significance** · Descriptive comparison on previously studied material. One five and two elevens. No changed BB result.
+- **Previously known?** The adjective miss and one possessive phrase motivated the revision.. No fresh independent example settles general usage.
+
+### [Does a request to include alif and lām remain active only on the named operand?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/scope.md)
+
+- **Two affected repetitions of one terminal name in the same work.** The rule reads 2041 in BH00132. An indiscriminate change would turn eleven into 42 elsewhere.
+- **Statistical significance** · Descriptive comparison on previously studied material. Ten BB and two BH candidate mentions. The nearest noun rule also captured non-nouns.
+- **Previously known?** The shortfall of eleven was already known.. The proposed duration of one additional paragraph remains unverified.
+
+### [Can a second witness or a complete list verify seven further single-letter quantities?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/scope.md)
+
+- **No separate total established for the seven.** Letter wording survives in several witnesses. No independent closed list with a secure endpoint was identified.
+- **Statistical significance** · Descriptive comparison on previously studied material. Five proposed fives and two proposed sixes.
+- **Previously known?** Short PI contexts were seen before checking the alternate sources.. Some manuscripts were unavailable. A matching letter alone was insufficient.
+
+### [Do the names at the ends of the outer and inner groups identify the same figure?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/fifth.md)
+
+- **Both numbers and both actual words select figure five.** The first line is علم at 140. The last is مقت at 540. The Book of Names gives the same order.
+- **Statistical significance** · Descriptive comparison on previously studied material. One simultaneous match across sixteen choices of article and group direction. Dividing by 28 and 108 gives five twice.
+- **Previously known?** The table and passage had been seen. The comparison with the named endpoints was recorded before focused collation.. Retrospective cross-reference. No claim of priority.
+
+### [Which figure contains the original seven inheritance numbers in order?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/fifth.md)
+
+- **Only figure five, lines eleven down to five.** The Báb mentions inheritance before giving the endpoints. Multiplying the last seven bases by five gives the seven sixties-based amounts.
+- **Statistical significance** · Descriptive comparison on previously studied material. One exact span among 190 directed spans in the complete transcription. Six of seven using the words at those positions. Zero complete runs by word sums.
+- **Previously known?** The individual scale and the table were known. Their alignment was noticed after the endpoint comparison.. The seven numbers follow one progression. They are dependent.
+
+### [Are there nineteen names strictly inside the located eleven-line figure?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/fifth.md)
+
+- **Nine internal cells.** The passage about the two named endpoints also mentions nineteen names. The straightforward within-figure interpretation fails.
+- **Statistical significance** · Descriptive comparison on previously studied material. Eleven positions minus two endpoints gives nine.
+- **Previously known?** The phrase appears in BB00005 paragraph 1151.. Other arrangements remain unresolved.
+
+### [Do the two bare endpoints recur together literally in the same BH paragraph?](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/fifth.md)
+
+- **No eligible ordered pair in BH.** The corresponding inheritance amounts occur without this pair of words.
+- **Statistical significance** · Descriptive comparison on previously studied material. Six ordered pairs in five BB paragraphs including incidental occurrences. Zero in BH.
+- **Previously known?** The Báb supplied the two words.. Requires whole words with optional definite articles, in order, inside one paragraph.
