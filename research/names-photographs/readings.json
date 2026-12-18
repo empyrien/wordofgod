@@ -1,0 +1,485 @@
+{
+ "note": "Answers of the four blind readers, as returned. Reader A of places 1-10 and reader A of places 11-19 were different subagents, as were the two B readers.",
+ "readers": [
+  {
+   "reader": "A",
+   "places": "1-10",
+   "answers": [
+    {
+     "place": 1,
+     "page": 201,
+     "line": 14,
+     "before": "بامره",
+     "w1": "مهالا",
+     "w2": "ماهلا",
+     "w3": "مهيلا",
+     "after": "سبحان",
+     "confidence": "medium",
+     "notes": "«انه كان مهالا» is at the end of line 14. «ماهلا مهيلا سبحان الذي» opens line 15. w1 is crowded at the line end and may carry an extra tooth (ممهالا?)."
+    },
+    {
+     "place": 2,
+     "page": 293,
+     "line": 12,
+     "before": "بامره",
+     "w1": "سباقا",
+     "w2": "سابقا",
+     "w3": "سبيقا",
+     "after": "سبحان",
+     "confidence": "medium",
+     "notes": "All on line 12. The final letter of w1 is unclear and could be read «سباق» or «سباقی». w2 and w3 are clear."
+    },
+    {
+     "place": 3,
+     "page": 132,
+     "line": 6,
+     "before": "بامره",
+     "w1": "شرافا",
+     "w2": "شارفا",
+     "w3": "شريفا",
+     "after": "سبحان",
+     "confidence": "high",
+     "notes": "«بامره» ends line 5. «انه كان» opens line 6. «سبحان» has its ن written above the line."
+    },
+    {
+     "place": 4,
+     "page": null,
+     "line": null,
+     "before": "",
+     "w1": "",
+     "w2": "",
+     "w3": "",
+     "after": "",
+     "confidence": "low",
+     "notes": "Not found. The only invocation on pages 201–202 is «بسم الله الأمهل الأمهل» (place 1). «بسم الله الأسمق الأسمق» does not appear on these images."
+    },
+    {
+     "place": 5,
+     "page": 458,
+     "line": 14,
+     "before": "بامره",
+     "w1": "سراحا",
+     "w2": "سارحا",
+     "w3": "سريحا",
+     "after": "سبحان",
+     "confidence": "medium",
+     "notes": "All on line 14. «سبحان» at the line end looks like «سبحا», with the ن possibly above the line. «الذي» opens line 15."
+    },
+    {
+     "place": 6,
+     "page": 451,
+     "line": 5,
+     "before": "بامره",
+     "w1": "قساطا",
+     "w2": "قسطا",
+     "w3": "قسيطا",
+     "after": "سبحان",
+     "confidence": "medium",
+     "notes": "All on line 5. w2 seems to have no alif after the qāf («قسطا», not «قاسطا»), though the gap between ق and سطا is ambiguous."
+    },
+    {
+     "place": 7,
+     "page": 383,
+     "line": 4,
+     "before": "بامره",
+     "w1": "زراعا",
+     "w2": "زارعا",
+     "w3": "زريعا",
+     "after": "سبحان",
+     "confidence": "medium",
+     "notes": "All on line 4. The dots on the first letter of each word are unclear: it could be ذ, ز or د («ذراعا ذارعا ذريعا»). The letters around them are clear."
+    },
+    {
+     "place": 8,
+     "page": 170,
+     "line": 12,
+     "before": "بامره",
+     "w1": "فطارا",
+     "w2": "فاطرا",
+     "w3": "فطيرا",
+     "after": "سبحان",
+     "confidence": "high",
+     "notes": "All on line 12, followed by «الذي»."
+    },
+    {
+     "place": 9,
+     "page": 76,
+     "line": 12,
+     "before": "بامره",
+     "w1": "قصاما",
+     "w2": "قاصما",
+     "w3": "قصيما",
+     "after": "سبحان",
+     "confidence": "medium",
+     "notes": "«انه كان قصاما قاصما قصيما» is on line 12. «سبحان الذي» opens line 13, written «سبحا» with the ن above the line. The dots on the first letter of w3 are faint."
+    },
+    {
+     "place": 10,
+     "page": 178,
+     "line": 5,
+     "before": "بامره",
+     "w1": "سخارا",
+     "w2": "ساخرا",
+     "w3": "سخيرا",
+     "after": "سبحان",
+     "confidence": "medium",
+     "notes": "w2 is split across lines: «سا» ends line 5 and «خرا» opens line 6, followed by «سخيرا». «سبحان» is written «سبحا» with the ن above the line. The dots on w1 are unclear."
+    }
+   ]
+  },
+  {
+   "reader": "B",
+   "places": "1-10",
+   "answers": [
+    {
+     "place": 1,
+     "page": 201,
+     "line": 14,
+     "before": "بامره",
+     "w1": "مهالا",
+     "w2": "ماهلا",
+     "w3": "مهيلا",
+     "after": "سبحان",
+     "confidence": "medium",
+     "notes": "«انه كان» and w1 are at the end of line 14. w2, w3 and «سبحان الذي» open line 15. The letter forms of w1 at the line end are cramped, so w1 could have a second mim (ممهالا)."
+    },
+    {
+     "place": 2,
+     "page": 293,
+     "line": 12,
+     "before": "بامره",
+     "w1": "سباقا",
+     "w2": "سابقا",
+     "w3": "سبيقا",
+     "after": "سبحان",
+     "confidence": "high",
+     "notes": "All of it is on line 12. «سبحان الذي» comes at the end of the line."
+    },
+    {
+     "place": 3,
+     "page": 132,
+     "line": 6,
+     "before": "بامره",
+     "w1": "شرافا",
+     "w2": "شارفا",
+     "w3": "شريفا",
+     "after": "سبحان",
+     "confidence": "high",
+     "notes": "«بامره» ends line 5. Line 6 begins with «انه كان»."
+    },
+    {
+     "place": 4,
+     "page": null,
+     "line": null,
+     "before": "",
+     "w1": "",
+     "w2": "",
+     "w3": "",
+     "after": "",
+     "confidence": "low",
+     "notes": "Not found. Neither page 201 nor page 202 has «بسم الله الأسمق الأسمق». Page 201 holds only the الأمهل invocation, and page 202 has no invocation line."
+    },
+    {
+     "place": 5,
+     "page": 458,
+     "line": 14,
+     "before": "بامره",
+     "w1": "سراحا",
+     "w2": "سارحا",
+     "w3": "سريحا",
+     "after": "سبحان",
+     "confidence": "medium",
+     "notes": "The words are at the end of line 14. «سبحان» is squeezed at the line end, and «الذي» opens line 15. The yāʾ tooth in w3 is faint, so w3 could be «سرحا»."
+    },
+    {
+     "place": 6,
+     "page": 451,
+     "line": 5,
+     "before": "بامره",
+     "w1": "قساطا",
+     "w2": "قاسطا",
+     "w3": "قسيطا",
+     "after": "سبحان",
+     "confidence": "medium",
+     "notes": "There is a break after the qāf in w2, which I take for an alif, but it is unclear. If there is no alif, w2 is «قسطا»."
+    },
+    {
+     "place": 7,
+     "page": 383,
+     "line": 4,
+     "before": "بامره",
+     "w1": "زراعا",
+     "w2": "زارعا",
+     "w3": "زريعا",
+     "after": "سبحان",
+     "confidence": "low",
+     "notes": "The dotting is unclear, so the first letter of each word could be ذ rather than ز (ذراعا ذارعا ذريعا). The word shapes are crowded. «سبحان» ends line 4."
+    },
+    {
+     "place": 8,
+     "page": 170,
+     "line": 12,
+     "before": "بامره",
+     "w1": "فطارا",
+     "w2": "فاطرا",
+     "w3": "فطيرا",
+     "after": "سبحان",
+     "confidence": "medium",
+     "notes": "The three words are written tightly together. «سبحان الذي» ends line 12."
+    },
+    {
+     "place": 9,
+     "page": 76,
+     "line": 12,
+     "before": "بامره",
+     "w1": "قصاما",
+     "w2": "قاصما",
+     "w3": "قصيما",
+     "after": "سبحان",
+     "confidence": "medium",
+     "notes": "w1 to w3 end line 12. «سبحان الذي» opens line 13."
+    },
+    {
+     "place": 10,
+     "page": 178,
+     "line": 5,
+     "before": "بامره",
+     "w1": "سخارا",
+     "w2": "ساخرا",
+     "w3": "سخيرا",
+     "after": "سبحان",
+     "confidence": "high",
+     "notes": "w2 is split across the line break, with «سا» at the end of line 5 and «خرا» at the start of line 6. w3 and «سبحان الذي» are on line 6."
+    }
+   ]
+  },
+  {
+   "reader": "A",
+   "places": "11-19",
+   "answers": [
+    {
+     "place": 11,
+     "page": 466,
+     "line": 2,
+     "before": "بامره",
+     "w1": "نعاما",
+     "w2": "ناعما",
+     "w3": "نعيما",
+     "after": "سبحان",
+     "confidence": "medium",
+     "notes": "The invocation is at the foot of p. 465. The passage carries on onto p. 466, where «انه كان» is the first occurrence (line 2). w3 is cramped. The first stroke could be read as an alif («انعما»), but نعيما is the most likely reading."
+    },
+    {
+     "place": 12,
+     "page": 353,
+     "line": 2,
+     "before": "بامره",
+     "w1": "لهاما",
+     "w2": "لاهما",
+     "w3": "الهما",
+     "after": "سبحان",
+     "confidence": "medium",
+     "notes": "The invocation is at the foot of p. 352, and the text runs on to p. 353. w3 seems to have an alif before the lam («الهما»), not a yāʾ form. «سبحان» is written with a small gap before its final nun."
+    },
+    {
+     "place": 13,
+     "page": null,
+     "line": null,
+     "before": null,
+     "w1": null,
+     "w2": null,
+     "w3": null,
+     "after": null,
+     "confidence": "low",
+     "notes": "Invocation «بسم الله الأعظم الأعظم» not found on pp. 68–69. The only invocation is on p. 68, line 4, and it reads «بسم الله الاكثر الاكثر» (followed by «قل الله اكثر فوق كل ذا اكثار»). P. 69 has no invocation. Stopped here."
+    },
+    {
+     "place": 14,
+     "page": 543,
+     "line": 8,
+     "before": "بامره",
+     "w1": "مدادا",
+     "w2": "مادا",
+     "w3": "مديدا",
+     "after": "سبحان",
+     "confidence": "high",
+     "notes": "«سبحان» stands at the start of line 9."
+    },
+    {
+     "place": 15,
+     "page": 490,
+     "line": 12,
+     "before": "بينهما",
+     "w1": "سبابا",
+     "w2": "سابا",
+     "w3": "سبيبا",
+     "after": "سبحان",
+     "confidence": "medium",
+     "notes": "The usual «يخلق ما يشاء بامره» is not written. The line reads «ولا في الارض ولا ما بينهما انه كان …». The teeth and dots of w1 and w3 are crowded. w1 could also be «سببا»."
+    },
+    {
+     "place": 16,
+     "page": 163,
+     "line": 2,
+     "before": "بامره",
+     "w1": "قصادا",
+     "w2": "قاصدا",
+     "w3": "قصيدا",
+     "after": "سبحان",
+     "confidence": "high",
+     "notes": "The invocation is at the foot of p. 162, and the text runs on to p. 163. «ما يشاء بامره انه كان» stands on line 2."
+    },
+    {
+     "place": 17,
+     "page": 535,
+     "line": 13,
+     "before": "بينهما",
+     "w1": "ذهابا",
+     "w2": "ذاهبا",
+     "w3": "ذهيبا",
+     "after": "سبحان",
+     "confidence": "medium",
+     "notes": "«يخلق ما يشاء بامره» is not written. The line reads «السموات ولا في الارض ولا ما بينهما انه كان …». «سبحان» opens line 14."
+    },
+    {
+     "place": 18,
+     "page": 85,
+     "line": 13,
+     "before": "بينهما",
+     "w1": "سلاما",
+     "w2": "سالما",
+     "w3": "سليما",
+     "after": "سبحان",
+     "confidence": "high",
+     "notes": "«يخلق ما يشاء بامره» is not written. The line reads «ولا في الارض ولا ما بينهما انه كان …»."
+    },
+    {
+     "place": 19,
+     "page": 209,
+     "line": 1,
+     "before": "بامره",
+     "w1": "رسالا",
+     "w2": "راسلا",
+     "w3": "رسيلا",
+     "after": "سبحان",
+     "confidence": "high",
+     "notes": "The invocation is near the foot of p. 208. «انه كان» comes on the first line of p. 209, and «سبحان» opens line 2."
+    }
+   ]
+  },
+  {
+   "reader": "B",
+   "places": "11-19",
+   "answers": [
+    {
+     "place": 11,
+     "page": 466,
+     "line": 2,
+     "before": "بامره",
+     "w1": "نعاما",
+     "w2": "ناعما",
+     "w3": "انعيما",
+     "after": "سبحان",
+     "confidence": "medium",
+     "notes": "The invocation is the second-to-last line of page 465 and the passage runs onto page 466. Line 2 of 466 reads «...ما يشاء بامره انه كان نعاما ناعما انعيما سبحان الذى». w1 and w2 are clear. In w3 the letter between the ʿayn and the final mīm-alif is unsure: it may be «انعما» with no yāʾ."
+    },
+    {
+     "place": 12,
+     "page": 353,
+     "line": 2,
+     "before": "بامره",
+     "w1": "لهاما",
+     "w2": "لاهما",
+     "w3": "الهما",
+     "after": "سبحان",
+     "confidence": "medium",
+     "notes": "The invocation is the second-to-last line of page 352 (written «الالهم الالهم»). Line 2 of 353 reads «بامره انه كان لهاما لاهما الهما سبحان الذى». w3 looks short, like «الهما», but it could be «الهيما». Page 354 was not needed."
+    },
+    {
+     "place": 13,
+     "page": null,
+     "line": null,
+     "before": null,
+     "w1": null,
+     "w2": null,
+     "w3": null,
+     "after": null,
+     "confidence": "low",
+     "notes": "The invocation «بسم الله الأعظم الأعظم» is not on pages 68 or 69. Page 68, line 4 has a different invocation, read as «بسم الله الاكثر الاكثر», followed by «قل الله اكثر فوق كل ذا اكثار». Its first «انه كان» is on line 7 of 68: «بامره انه كان كثارا كاثرا كثيرا سبحان», but that line is not under the requested invocation. Page 69 has no invocation."
+    },
+    {
+     "place": 14,
+     "page": 543,
+     "line": 8,
+     "before": "بامره",
+     "w1": "مدادا",
+     "w2": "مادا",
+     "w3": "مديدا",
+     "after": "سبحان",
+     "confidence": "high",
+     "notes": "The invocation is on line 5 of page 543. Line 8 reads «ولا ما بينهما يخلق ما يشاء بامره انه كان مدادا مادا مديدا», and «سبحان الذى» opens line 9. Page 544 was not needed."
+    },
+    {
+     "place": 15,
+     "page": 490,
+     "line": 12,
+     "before": "بينهما",
+     "w1": "سبابا",
+     "w2": "سابا",
+     "w3": "سبيبا",
+     "after": "سبحان",
+     "confidence": "high",
+     "notes": "The invocation is on line 9 of page 490. Line 12 reads «ولا فى الارض ولا ما بينهما انه كان سبابا سابا سبيبا سبحان». The usual «يخلق ما يشاء بامره» is missing before «انه كان» here, so `before` is «بينهما». Page 491 was not needed."
+    },
+    {
+     "place": 16,
+     "page": 163,
+     "line": 2,
+     "before": "بامره",
+     "w1": "قصادا",
+     "w2": "قاصدا",
+     "w3": "قصيدا",
+     "after": "سبحان",
+     "confidence": "high",
+     "notes": "The invocation is the second-to-last line of page 162. The second «الاقصد» is split, with «قصد» written above the line end. The next line goes straight to «قل الله اقصد فوق كل ذا اقصاد...», with no «الله لا اله الا هو» line. Line 2 of 163 reads «ما يشاء بامره انه كان قصادا قاصدا قصيدا سبحان الذى». Page 164 was not needed."
+    },
+    {
+     "place": 17,
+     "page": 535,
+     "line": 13,
+     "before": "بينهما",
+     "w1": "ذهابا",
+     "w2": "ذاهبا",
+     "w3": "ذهيبا",
+     "after": "سبحان",
+     "confidence": "medium",
+     "notes": "The invocation is on line 10 of page 535. Line 13 reads «السموات ولا فى الارض ولا ما بينهما انه كان ذهابا ذاهبا ذهيبا», with no «يخلق ما يشاء بامره», so `before` is «بينهما». «سبحان الذى» opens line 14. The dots on the dhāl are faint, and the words could be read with dāl. Page 536 was not needed."
+    },
+    {
+     "place": 18,
+     "page": 85,
+     "line": 13,
+     "before": "بينهما",
+     "w1": "سلاما",
+     "w2": "سالما",
+     "w3": "سليما",
+     "after": "سبحان",
+     "confidence": "high",
+     "notes": "The invocation is on line 10 of page 85. Line 13 reads «ولا فى الارض ولا ما بينهما انه كان سلاما سالما سليما سبحان», with no «يخلق ما يشاء بامره», so `before` is «بينهما». Page 86 was not needed."
+    },
+    {
+     "place": 19,
+     "page": 209,
+     "line": 1,
+     "before": "بامره",
+     "w1": "رسالا",
+     "w2": "راسلا",
+     "w3": "رسيلا",
+     "after": "سبحان",
+     "confidence": "medium",
+     "notes": "The invocation is the third-to-last line of page 208, and nothing on 208 after it has «انه كان». Line 1 of 209 reads «ولا فى الارض ولا ما بينهما يخلق ما يشاء بامره انه كان رسالا راسلا رسيلا», and «سبحان الذى» opens line 2. A stroke before w2 could be a joined wāw («وراسلا»), but it is probably part of the rāʾ. Page 210 was not needed."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/quotation-copies/README/">
+<meta name="description" content="Compare Bahá’u’lláh’s quotations of the commentary on Joseph with INBA 3, a second text, Princeton 41 and the Bayanic scan.">
+<title>Which copy of the commentary on Joseph do Bahá’u’lláh’s quotations follow? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Which copy of the commentary on Joseph do Bahá’u’lláh’s quotations follow?</h1>
+<p>Bahá’u’lláh and ‘Abdu’l-Bahá quote the Báb’s commentary on the Sura of Joseph, the <em>Qayyúmu’l-Asmá’</em>, in many of their writings. An <a href="../../changed-word-reading/README/">earlier study</a> found that these quotations differ from the manuscript INBA 3 at sixteen places, and that a second typed text, BB00002, has the quotation’s wording at eleven of them. <a href="../../frontiers/">Frontier 5</a> predicted that two photographed copies, Princeton 41 and the Bayanic scan, would have it too, and that this would show which family of copies the quotations follow. Any test that reads the two authors side by side needs to know which text of the commentary to use.</p>
+<p><strong>Result.</strong> The prediction about the eleven places is right. The conclusion drawn from it is not supported.</p>
+<ul>
+<li>Both photographed copies have the quotation’s wording at all eleven places. INBA 3 stands alone there.</li>
+<li>The eleven places were chosen because INBA 3 differs. When the quoted passages of Princeton 41 are read in full, that copy turns out to have slips of its own. It differs from the quotations at 11 places, against 14 for INBA 3 over the same words. The test asked for at most half as many.</li>
+<li>No copy examined here is shown to be the one the quotations follow. Where they disagree, the quotations usually have the wording that most of the copies share.</li>
+</ul>
+<p>The <a href="../protocol/">protocol</a> fixed the rules before each part. This is a study of how a text was copied. It says nothing for or against a cipher.</p>
+<h2>Three texts side by side</h2>
+<p>The earlier count looked only at places where a quotation differs from INBA 3. <a href="../three_texts.py"><code>three_texts.py</code></a> also counts the places where the quotation agrees with INBA 3 and the second text differs. It looks for quoting passages twice, once starting from each text, and so adds two passages that the earlier search missed (BH00159 ¶17 and BH01154 ¶3, both quoting chapter 58). INBA 3 is the typed transcription, with one word of chapter 30 corrected from the photographs.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>In 18 passages with at least ten compared words</th>
+<th>Places</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Quotation and second text agree against INBA 3</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Quotation and INBA 3 agree against the second text</td>
+<td>3</td>
+</tr>
+<tr>
+<td>INBA 3 and the second text agree against the quotation</td>
+<td>4</td>
+</tr>
+<tr>
+<td>All three differ</td>
+<td>1</td>
+</tr>
+<tr>
+<td>The quoting texts disagree with one another</td>
+<td>2</td>
+</tr>
+</tbody></table></div>
+<p>The rule asked for at least twice as many places in the first row as in the second, and for more of them in over half of the chapters. Both conditions hold: nine against three, and three chapters of five (28, 54 and 57). This is mild support for a text nearer to the second one. <a href="../places.csv"><code>places.csv</code></a> lists the places and <a href="../passages.csv"><code>passages.csv</code></a> the passages.</p>
+<p>Two of the places in the second row, both in chapter 4, were not new to me. An <a href="../../text-families/witnesses/">earlier page</a>, which I had read that day, mentions them.</p>
+<h2>The two photographed copies</h2>
+<p>Four language-model readers, two for each copy, looked up nineteen places: the sixteen of the earlier list and the three where the quotation agrees with INBA 3. They saw the wordings in random order and were not told where any came from (<a href="../reader-instructions/">instructions</a>, <a href="../reader-places/">places</a>). The two readers of each copy gave the same answer at all nineteen places.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Chapter</th>
+<th>INBA 3 as typed</th>
+<th>Second text</th>
+<th>Quotation</th>
+<th>Princeton 41</th>
+<th>Bayanic scan</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4</td>
+<td>مرتفعين</td>
+<td>مرتفعا</td>
+<td>المرتفعين</td>
+<td>مرتفعا</td>
+<td>مرتفعا</td>
+</tr>
+<tr>
+<td>4</td>
+<td>حيتان</td>
+<td>حيطان</td>
+<td>حيتان</td>
+<td>neither: جنتان in the margin</td>
+<td>حيتان, over a correction</td>
+</tr>
+<tr>
+<td>4</td>
+<td>لصاحبيه</td>
+<td>لصاحبه</td>
+<td>لصاحبه</td>
+<td><strong>لصاحبه</strong></td>
+<td><strong>لصاحبه</strong></td>
+</tr>
+<tr>
+<td>4</td>
+<td>إنكما</td>
+<td>أيكما</td>
+<td>إنكما</td>
+<td>إنكما</td>
+<td>أيكما</td>
+</tr>
+<tr>
+<td>28</td>
+<td>بالحق هنالك</td>
+<td>بالحق الأكبر هنالك</td>
+<td>بالحق الأكبر هنالك</td>
+<td><strong>as the quotation</strong></td>
+<td><strong>as the quotation</strong></td>
+</tr>
+<tr>
+<td>28</td>
+<td>سم من الإبرة</td>
+<td>سم الإبرة</td>
+<td>سم الإبرة</td>
+<td><strong>سم الإبرة</strong></td>
+<td><strong>سم الإبرة</strong></td>
+</tr>
+<tr>
+<td>28</td>
+<td>على الحق بالحق</td>
+<td>بالحق على الحق</td>
+<td>بالحق على الحق</td>
+<td><strong>as the quotation</strong></td>
+<td><strong>as the quotation</strong></td>
+</tr>
+<tr>
+<td>29</td>
+<td>على نفس</td>
+<td>على نفس</td>
+<td>لنفس</td>
+<td>على نفس</td>
+<td>على نفس</td>
+</tr>
+<tr>
+<td>30</td>
+<td>هذا</td>
+<td>هذه</td>
+<td>هذه</td>
+<td><strong>هذه</strong></td>
+<td><strong>هذه</strong></td>
+</tr>
+<tr>
+<td>54</td>
+<td>لما قدر</td>
+<td>لما قد قدر</td>
+<td>لما قد قدر</td>
+<td><strong>لما قد قدر</strong></td>
+<td><strong>لما قد قدر</strong></td>
+</tr>
+<tr>
+<td>54</td>
+<td>أبواه</td>
+<td>أبويه</td>
+<td>أبويه</td>
+<td><strong>أبويه</strong></td>
+<td><strong>أبويه</strong></td>
+</tr>
+<tr>
+<td>57</td>
+<td>حرفا في</td>
+<td>حرفا من</td>
+<td>حرفا من</td>
+<td><strong>حرفا من</strong></td>
+<td><strong>حرفا من</strong></td>
+</tr>
+<tr>
+<td>57</td>
+<td>فوق</td>
+<td>فوق</td>
+<td>ما فوق</td>
+<td>فوق</td>
+<td>فوق</td>
+</tr>
+<tr>
+<td>57</td>
+<td>السر</td>
+<td>الستر</td>
+<td>الستر</td>
+<td><strong>الستر</strong></td>
+<td><strong>الستر</strong></td>
+</tr>
+<tr>
+<td>57</td>
+<td>الأنفس في</td>
+<td>في الأنفس</td>
+<td>في الأنفس</td>
+<td><strong>في الأنفس</strong></td>
+<td><strong>في الأنفس</strong></td>
+</tr>
+<tr>
+<td>57</td>
+<td>فيومئذ</td>
+<td>فيومئذ</td>
+<td>فسوف</td>
+<td>فيومئذ</td>
+<td>فيومئذ</td>
+</tr>
+<tr>
+<td>57</td>
+<td>زمرا</td>
+<td>زمرا</td>
+<td>رمزا</td>
+<td>رمزا</td>
+<td>رمزا</td>
+</tr>
+<tr>
+<td>58</td>
+<td>بشيء</td>
+<td>شيء</td>
+<td>بشيء</td>
+<td>شيء</td>
+<td>شيء</td>
+</tr>
+<tr>
+<td>58</td>
+<td>أفديت</td>
+<td>فديت</td>
+<td>فديت</td>
+<td><strong>فديت</strong></td>
+<td><strong>فديت</strong></td>
+</tr>
+</tbody></table></div>
+<p>The eleven predicted places are in bold. <a href="../readings.csv"><code>readings.csv</code></a> has what each reader saw and where.</p>
+<ul>
+<li><strong>Prediction 1 holds.</strong> Each copy has the quotation’s wording at eleven of eleven.</li>
+<li><strong>Prediction 2 fails at one place of four.</strong> Neither copy was expected to have a wording that only the quotation had. In chapter 57, verse 11, both copies have «رمزا» (“as a symbol”), as the <em>Kitáb-i-Badí‘</em> quotes it. INBA 3 and the second text have «زمرا» (“in companies”). The two words differ only in which letter carries the dot. I checked all three photographs, and INBA 3 does have its dot on the first letter.</li>
+<li><strong>The test that could reject the idea did not.</strong> It needed two places, in different chapters, where both copies share with the second text a wording that the quotations lack. There is one under the rule, «شيء» for «بشيء» in chapter 58. The first row of the table comes close to being a second. There the quotation and INBA 3 both have the ending <em>-ín</em> and the other three have <em>-an</em>. The rule had put that row in another class because the quotation adds the article, so I noticed this only afterwards and do not count it.</li>
+</ul>
+<p>The nineteen answers agree too well with the prediction to leave it there. They show that INBA 3 is alone at eleven places. The simplest explanation is that INBA 3, or a copy behind it, changed those words. Three copies that all kept the older wording need not be related to one another, or to the copy Bahá’u’lláh used.</p>
+<h2>Princeton 41 read in full</h2>
+<p>The places above were chosen where two typed texts differ. A slip found only in Princeton 41 could not appear among them. Two further readers therefore transcribed all the quoted stretches of that copy, knowing only the first and last words of each (<a href="../transcription-instructions/">instructions</a>, <a href="../transcriptions.json">transcriptions</a>). <a href="../full_passages.py"><code>full_passages.py</code></a> compares them with the quotations in the same way as the two typed texts.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Places that differ from the quotations</th>
+<th>As run</th>
+<th>After checking</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>INBA 3</td>
+<td>14</td>
+<td>15</td>
+</tr>
+<tr>
+<td>Princeton 41</td>
+<td>11</td>
+<td>12</td>
+</tr>
+<tr>
+<td>Second text</td>
+<td>9</td>
+<td>9</td>
+</tr>
+</tbody></table></div>
+<p>The prediction was that Princeton 41 would have at most half as many as INBA 3. It has more than three quarters as many, and <strong>the prediction fails</strong> on either count.</p>
+<p>The second column was added after the first was known. It puts back a sentence of chapter 28 that stands in the margin and that one transcriber left out, corrects one word that both transcribers misread in chapter 28 («رسم» for «سم», where the photograph has a single <em>rá’</em>), and includes one to three words that the first count dropped at the edges of three passages. All places are in <a href="../full-passages.csv"><code>full-passages.csv</code></a>.</p>
+<p>Sorted by which texts differ from the quotation, after checking:</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Text or texts that differ from the quotation</th>
+<th>Places</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>INBA 3 alone</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Princeton 41 alone</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Second text alone</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Princeton 41 and the second text</td>
+<td>2</td>
+</tr>
+<tr>
+<td>INBA 3 and the second text</td>
+<td>1</td>
+</tr>
+<tr>
+<td>All three</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Divided or not settled</td>
+<td>2</td>
+</tr>
+</tbody></table></div>
+<p>The five found only in Princeton 41 are «بماء» for «الماء» in chapter 4, «بريئا» for «مرئيا» in chapter 24, «سكرات» for «سكران» and a missing «قد» in chapter 28, and «حورية» for «لحورية» in chapter 29. At fifteen of the 23 settled places a single copy is out of step and the quotation sides with the other two.</p>
+<h2>What to use in a comparison of the two authors</h2>
+<ul>
+<li>Do not rely on INBA 3 alone. At nine places in these few passages it has a wording that no other text here supports.</li>
+<li>Do not replace it with Princeton 41 alone either. Use all three and prefer the wording that two of them share. In these passages that rule gives a different wording from the quotation at seven places and no answer at one, against nine for the second text, 12 for Princeton 41 and 15 for INBA 3. It was worked out on the same places and has not been tried on others.</li>
+<li>The Bayanic copy is probably recent. It is written on ruled paper, and at one place both readers describe white correction fluid. It agrees with Princeton 41 at 17 of the 19 places. It should not be counted as a second independent witness until its source is known.</li>
+<li>The second text differs from both photographed copies in chapter 4 («حيطان») and in chapter 57 («زمرا»), so it is not a plain transcript of either.</li>
+</ul>
+<h2>Limits</h2>
+<ul>
+<li>The passages hold about 400 different words of the commentary. Several places stand in the same sentence. The counts are small, and no p-value is given.</li>
+<li>All readers were the same language model, Claude Opus 5.5. The two transcribers made the same mistake at one word, which shows that agreement between them is not proof. A person who reads Arabic manuscripts should confirm the table.</li>
+<li>The Bayanic images are small (about 860 by 700 pixels for two pages). Both readers were less sure of «لصاحبه» there.</li>
+<li>The quotations are themselves known from typed and printed texts, and their editors may have corrected them against a copy of the commentary. «ما فوق», «فسوف» and «لنفس» have no support in any copy seen here. They may be Bahá’u’lláh’s own wording, a lost copy’s, or a slip in the quoting text.</li>
+<li>A quotation made from memory could produce the same mixed pattern.</li>
+</ul>
+<h2>What would settle it</h2>
+<p>An early dated copy would help more than further counting. The <a href="https://hurqalya.ucmerced.edu/node/2721/">list of manuscripts</a> names several. The places to look up first are those where the quotation has no support, or only divided support, in the copies seen here: «المرتفعين» (chapter 4), «لنفس» (29), «ما فوق», «فسوف» and «رمزا» (57), and «بشيء» (58). A copy that has most of these would be a real candidate.</p>
+<h2>Rerun</h2>
+<p>Python 3.9 or later, no packages. The inputs are those of the <a href="../../changed-word-reading/README/">earlier study</a>. The photographs are at <a href="https://catalog.princeton.edu/catalog/99131595485606421">Princeton</a> and <a href="https://bayanic.com/lib/scan/sacred/Point/Qayum/Qayyum102.jpg">Bayanic</a>. They were viewed online and are not copied here.</p>
+<pre><code class="language-sh">python3 three_texts.py inba3.txt quran.json COLLECTION .
+python3 make_kit.py reader-places.md key.json
+python3 compare.py key.json readings.json readings.csv results.json
+python3 full_passages.py inba3.txt COLLECTION passages.csv transcriptions.json full-passages.csv full-passages.json
+</code></pre>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

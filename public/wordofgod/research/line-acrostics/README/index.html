@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/line-acrostics/README/">
+<meta name="description" content="Read whether the first or last letters of manuscript lines and pages spell a hidden text in eleven volumes.">
+<title>Do the edges of the written page spell anything? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Do the edges of the written page spell anything?</h1>
+<p>The <a href="../../acrostics/README/">acrostic study</a> read the first and last letters of words and paragraphs, and the <a href="../../verse-acrostics/README/">verse study</a> those of the verses of one book. Both left out the lines of a manuscript page, because the typed texts of the collection do not mark them. But the Afnan Library’s typed transcriptions of whole manuscript volumes do: they start a new line where the scribe does. This study reads the letters at the right and left edge of the page downward in eleven volumes, 61,087 lines on 3,379 pages. Ten volumes have texts of the Báb and one, INBA 49, texts of Bahá’u’lláh.</p>
+<p><strong>Result: no hidden text was found in the line or page edges of these eleven volumes.</strong></p>
+<ul>
+<li><strong>Lines and pages.</strong> None of the 44 streams passes. The lowest p is .007, adjusted .31. Four of the 44 have p ≤ .05, where chance gives about two, and two of the 44 control streams do.</li>
+<li><strong>Reach.</strong> If the typed letters were all right, a phrase of 25 letters down the edge of the lines would be found 88 times in 100. With one letter in twenty wrong it is 65 in 100. A phrase of 12 letters would usually be missed.</li>
+<li><strong>The typed lines are good enough to use.</strong> Two blind readers confirm 93% of the edge letters on eight pages of INBA 3 and 29. This makes the typed volumes usable for other questions about the layout of the page.</li>
+</ul>
+<h2>Why lines are a weak place to hide a text</h2>
+<p>A scribe breaks a line where the page ends, so every copy has other lines. A text in the line edges could survive only if each later scribe kept the lines of the original. None of these eleven copies is claimed here to be in an author’s hand. The typed file of INBA 91 says that it is in the hand of Mullá Ḥusayn, which was not checked. The result is about these copies, and an author’s own sheet could still be tested in the same way.</p>
+<h2>What was fixed in advance</h2>
+<p>The <a href="../protocol/">protocol</a> and the <a href="../run.py">script</a> were written and their hashes <a href="../frozen.sha256">recorded</a> before any edge letter was scored. I had seen the line counts, the opening of each file, and the edges of three pages.</p>
+<ul>
+<li><strong>Four families.</strong> LF and LL, the first and last letter of each line. PF and PL, the first and last letter of each page. The controls are the letters next to them. Each stream is read forward and backward, plain and under the acrostic study’s two keys, the abjad reversed and the Báb’s word قيوم.</li>
+<li><strong>The score.</strong> The acrostic study’s best stretch. Its background model is made from the same volume with its lines broken at other places.</li>
+<li><strong>Two comparisons.</strong> In the first the words keep their order and the lines are <em>broken elsewhere</em>. This keeps every repeated formula and asks only whether the scribe’s own breaks matter. In the second the same edge letters stand in <em>another order</em>, within each page for lines and within the volume for pages. The larger p counts, and Holm’s correction runs over all 44 streams.</li>
+</ul>
+<h2>Do the typed lines follow the manuscript?</h2>
+<p><strong>Photographs at hand.</strong> Four pages each of INBA 3 and INBA 29 were drawn at random. Two model readers wrote down the first and last word of each written line. They were not shown the typed text or told the purpose (<a href="../reader-instructions/">instructions</a>, <a href="../reader-1.csv">reader 1</a>, <a href="../reader-2.csv">reader 2</a>).</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Volume</th>
+<th align="right">Typed lines</th>
+<th align="right">Written lines</th>
+<th align="right">First letter confirmed by both</th>
+<th align="right">Last letter confirmed by both</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>INBA 3, pp. 67, 175, 186, 215</td>
+<td align="right">104</td>
+<td align="right">100</td>
+<td align="right">95</td>
+<td align="right">93</td>
+</tr>
+<tr>
+<td>INBA 29, pp. 99, 103, 388, 596</td>
+<td align="right">76</td>
+<td align="right">76</td>
+<td align="right">70</td>
+<td align="right">76</td>
+</tr>
+</tbody></table></div>
+<p>In INBA 3 most misses stand at the chapter headings. The scribe writes heading and invocation on one line, often with the end of the last verse squeezed in, and the typist gives them lines of their own (<a href="../line-check.json"><code>line-check.json</code></a>).</p>
+<p><strong>One page each in the library’s viewer.</strong> For seven other volumes I compared one page with the photograph, knowing the typed text and not blind. This was added after the scoring.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Page</th>
+<th align="right">Written lines</th>
+<th align="right">Typed line begins with the same word</th>
+<th align="right">Ends with the same word</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="https://afnanlibrary.org/d/inba_v049/?page=100">INBA 49, p. 98</a></td>
+<td align="right">14</td>
+<td align="right">14</td>
+<td align="right">13</td>
+</tr>
+<tr>
+<td><a href="https://afnanlibrary.org/d/inba_v053/?page=100">INBA 53, p. 98</a></td>
+<td align="right">22</td>
+<td align="right">21</td>
+<td align="right">22</td>
+</tr>
+<tr>
+<td><a href="https://afnanlibrary.org/d/inba_v067/?page=100">INBA 67, p. 97</a></td>
+<td align="right">16</td>
+<td align="right">15</td>
+<td align="right">15</td>
+</tr>
+<tr>
+<td><a href="https://afnanlibrary.org/d/inba_v069/?page=100">INBA 69, p. 98</a></td>
+<td align="right">16</td>
+<td align="right">15</td>
+<td align="right">15</td>
+</tr>
+<tr>
+<td><a href="https://afnanlibrary.org/d/inba_v082/?page=100">INBA 82, p. 99</a></td>
+<td align="right">13</td>
+<td align="right">12</td>
+<td align="right">13</td>
+</tr>
+<tr>
+<td><a href="https://afnanlibrary.org/d/inba_v086/?page=100">INBA 86, p. 97</a></td>
+<td align="right">14</td>
+<td align="right">14</td>
+<td align="right">13</td>
+</tr>
+<tr>
+<td><a href="https://afnanlibrary.org/d/inba_v091/?page=60">INBA 91, p. 58</a></td>
+<td align="right">12</td>
+<td align="right">11</td>
+<td align="right">11</td>
+</tr>
+</tbody></table></div>
+<p>INBA 1 and INBA 62 were not compared. INBA 62 has the least regular typed pages of all, so its lines are the least certain.</p>
+<h2>How long a hidden phrase would have to be</h2>
+<p>Before the real streams were scored, pieces of running text were planted in streams from lines broken elsewhere, 400 times for each length (<a href="../power.json"><code>power.json</code></a>). The middle row for each family was added afterwards (<a href="../after.json"><code>after.json</code></a>), because the checks above suggest that about one edge letter in fifteen to twenty is wrong.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Planted letters</th>
+<th align="right">12</th>
+<th align="right">16</th>
+<th align="right">20</th>
+<th align="right">25</th>
+<th align="right">30</th>
+<th align="right">40</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>First letters of lines</td>
+<td align="right">14%</td>
+<td align="right">44%</td>
+<td align="right">74%</td>
+<td align="right">88%</td>
+<td align="right">95%</td>
+<td align="right">98%</td>
+</tr>
+<tr>
+<td>with one letter in twenty wrong</td>
+<td align="right">10%</td>
+<td align="right">22%</td>
+<td align="right">47%</td>
+<td align="right">65%</td>
+<td align="right">77%</td>
+<td align="right">88%</td>
+</tr>
+<tr>
+<td>with one letter in ten wrong</td>
+<td align="right">5%</td>
+<td align="right">19%</td>
+<td align="right">31%</td>
+<td align="right">41%</td>
+<td align="right">55%</td>
+<td align="right">67%</td>
+</tr>
+<tr>
+<td>First letters of pages</td>
+<td align="right">38%</td>
+<td align="right">73%</td>
+<td align="right">90%</td>
+<td align="right">95%</td>
+<td align="right">99%</td>
+<td align="right">99%</td>
+</tr>
+<tr>
+<td>with one letter in twenty wrong</td>
+<td align="right">28%</td>
+<td align="right">55%</td>
+<td align="right">71%</td>
+<td align="right">84%</td>
+<td align="right">92%</td>
+<td align="right">95%</td>
+</tr>
+<tr>
+<td>with one letter in ten wrong</td>
+<td align="right">19%</td>
+<td align="right">37%</td>
+<td align="right">55%</td>
+<td align="right">70%</td>
+<td align="right">77%</td>
+<td align="right">86%</td>
+</tr>
+</tbody></table></div>
+<p>A page has 12 to 26 lines. So a message that fills one page of INBA 91 or 82 could be missed, and one that runs over two pages would probably be found.</p>
+<h2>The streams</h2>
+<p><a href="../streams.csv"><code>streams.csv</code></a> has all 88 streams, real and control. These are the lowest of the real ones.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Volume</th>
+<th>Family</th>
+<th align="right">p, broken elsewhere</th>
+<th align="right">p, other order</th>
+<th align="right">Adjusted p</th>
+<th>Best stretch</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>INBA 69</td>
+<td>PF</td>
+<td align="right">.007</td>
+<td align="right">.007</td>
+<td align="right">.31</td>
+<td>«وعلممنيظ», pages 389 back to 382, abjad reversed</td>
+</tr>
+<tr>
+<td>INBA 67</td>
+<td>LL</td>
+<td align="right">.006</td>
+<td align="right">.025</td>
+<td align="right">1</td>
+<td>«زبكوم», five letters, قيوم key</td>
+</tr>
+<tr>
+<td>INBA 82</td>
+<td>LF</td>
+<td align="right">.018</td>
+<td align="right">.028</td>
+<td align="right">1</td>
+<td>«سايرون», six letters, قيوم key</td>
+</tr>
+<tr>
+<td>INBA 82</td>
+<td>LL</td>
+<td align="right">.025</td>
+<td align="right">.036</td>
+<td align="right">1</td>
+<td>«هنمن», four letters, قيوم key</td>
+</tr>
+</tbody></table></div>
+<p>The stretches are four to eight letters long. «سايرون» is a word, and «وعلم من» can be read in the first one. Such bits are what a search through twelve readings of tens of thousands of letters turns up by chance, and the controls have them too, as «مناهلا» and «الهوا». By the protocol none was sent to blind readers.</p>
+<h2>Limits</h2>
+<ul>
+<li><strong>Eleven copies, two keys.</strong> Other volumes, other copies and other keys were not tried.</li>
+<li><strong>Typed lines.</strong> Where the typist joined or split lines, the stream has an extra or a missing letter there. Seven volumes rest on one page each, and two on the regular line counts only.</li>
+<li><strong>Short phrases.</strong> A name or a single word down the edge of one page would not be seen.</li>
+<li><strong>Model readers.</strong> The two readers and the investigator are the same model, Claude Opus 5.5. No person has checked the readings.</li>
+</ul>
+<h2>What to check next</h2>
+<ol>
+<li>A sheet in an author’s own hand, with its lines read from the photograph. There the line break is the author’s, and even one page is worth reading.</li>
+<li>The couplets of poems that are typed as one paragraph. This is the last unit named by the acrostic study that has not been read.</li>
+</ol>
+<h2>Reproduce</h2>
+<p>Python 3.9 or later, no packages. <code>SOURCES</code> is a folder with the plain-text exports of the Afnan Library’s typed volumes, named as at the top of <a href="../run.py"><code>run.py</code></a>, with their SHA-256 in <a href="../power.json"><code>power.json</code></a>. <code>COLLECTION</code> is the pinned Partial Inventory folder described in the <a href="../../partial-inventory/README/">source guide</a>.</p>
+<pre><code class="language-sh">python3 run.py SOURCES COLLECTION --power
+python3 run.py SOURCES COLLECTION --score
+python3 check_lines.py SOURCES
+python3 after.py SOURCES COLLECTION
+</code></pre>
+<p>Random choices are seeded, so a run gives the same numbers.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

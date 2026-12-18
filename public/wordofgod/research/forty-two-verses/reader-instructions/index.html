@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/forty-two-verses/reader-instructions/">
+<meta name="description" content="The instructions given to each reader of the manuscript’s verse marks.">
+<title>Reading task: verse-divider marks in one chapter of an Arabic manuscript · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Reading task: verse-divider marks in one chapter of an Arabic manuscript</h1>
+<p><em>The readers received this text with absolute folder paths where relative ones are shown here. Nothing else was changed.</em></p>
+<p>You are an independent reader. Your job is to look at photographs of a handwritten Arabic manuscript and record, for a numbered list of places in one chapter, whether the scribe wrote a verse-divider mark there. Report only what you see on the page. Nobody needs a particular answer; a careful &quot;no mark&quot; or &quot;cannot tell&quot; is as useful as a &quot;mark&quot;.</p>
+<h2>The manuscript and the mark</h2>
+<ul>
+<li>The manuscript is a clear naskh hand, about 22 lines to a page, written right to left. The text is rhymed Arabic prose: most verses end in a word with the accusative ending -an (for example عليماً, مسطوراً).</li>
+<li>The scribe ends a verse with a small divider mark written on the line straight after the verse&#39;s last word. It looks like a small isolated letter hā&#39; or a tiny loop or circle: «ه». After a word such as عليما the page shows something like «عليماه» followed by a small gap and the next verse. The divider is not part of the word and should not be confused with the final letter of words that really end in ه/ة, with a sukūn sign above a letter, or with dots.</li>
+<li>Many words ending in -an stand in the middle of a verse and have no divider after them. So a rhyme-looking word is not evidence of a divider. Look at the ink.</li>
+</ul>
+<h2>Your materials</h2>
+<ul>
+<li><code>kit/chNNN.txt</code> (given below as an absolute path): the chapter&#39;s text from a typed transcription, with every candidate place numbered <code>[1]</code>, <code>[2]</code>, … A candidate is any place where a divider could conceivably stand. The kit deliberately does not say which candidates the typed edition treats as verse ends, and a good share of them are not verse ends. The typed text is only a crib to help you find your place; the manuscript may differ from it by a word here and there.</li>
+<li>Lines <code>===== written page P (PDF page Q) =====</code> in the kit say roughly where the typed edition changes page. They can be off by a few lines.</li>
+<li>Pre-rendered crops of each manuscript page, six per page, overlapping, in <code>crops/</code>: <code>p&lt;P&gt;_b&lt;1|2|3&gt;_&lt;right|left&gt;.png</code>, where P is the written page number, b1/b2/b3 are the top, middle and bottom bands, and right/left are the two halves of each line. Arabic lines start at the right, so read <code>right</code> before <code>left</code> in each band. Neighbouring crops overlap, so the same words appear twice at the edges.</li>
+<li>The chapter usually starts part-way down its first page (after the end of the previous chapter) and ends part-way down its last page. The chapter heading is written larger or bolder: «سورة …». Find the heading first. If the chapter&#39;s start or end is not on the pages named in the kit, look at the page before or after.</li>
+<li>To make more crops or zoom in, run (one line):
+<code>./render inba3-facsimile.pdf &lt;PDF page&gt; &lt;out.png&gt; &lt;scale&gt; &lt;x0&gt; &lt;y0&gt; &lt;x1&gt; &lt;y1&gt;</code>
+where x0 y0 x1 y1 are fractions of the page from its top-left corner, and scale 30–45 is a good reading size. PDF page = written page + 4, except written pages 56–61 are PDF pages 62–67 and written pages 62–63 are PDF pages 60–61. On even PDF pages the text block is on the right half of the photograph (x about 0.40–0.87), on odd PDF pages on the left (x about 0.12–0.68). Write any new images under <code>zoom/</code> (create it if needed). Zoom whenever a place is doubtful: a tight crop of two lines at scale 45 usually settles it.</li>
+<li>Use the Read tool to look at images.</li>
+</ul>
+<h2>What to record</h2>
+<p>Work through the chapter in order. For every candidate number in the kit decide:</p>
+<ul>
+<li><code>D</code>: a divider mark is written right after this word;</li>
+<li><code>N</code>: the word is there and no divider follows it;</li>
+<li><code>U</code>: you cannot tell (damaged, cramped, cut off at a crop edge and still unclear after zooming), or you could not find the word.</li>
+</ul>
+<p>Also record any divider mark that stands at a place that is not a numbered candidate, and anything unusual (words in the margin, a number or note written by the heading or at the chapter&#39;s end, a divider that looks different from the rest).</p>
+<p>Do not total your marks, and do not adjust any answer to reach a count you expect. Do not use the meaning of the text to decide: decide from the ink. If the chapter heading or anything else on the page states a number, ignore it for this purpose.</p>
+<h2>Output</h2>
+<p>Write one JSON file to the path given in your assignment, in this form, and nothing else in that file:</p>
+<pre><code class="language-json">{
+  &quot;chapter&quot;: 0,
+  &quot;reader&quot;: &quot;your reader label&quot;,
+  &quot;heading_as_read&quot;: &quot;the heading line as you read it in the manuscript&quot;,
+  &quot;pages_used&quot;: [0],
+  &quot;marks&quot;: [
+    {&quot;k&quot;: 1, &quot;mark&quot;: &quot;D&quot;, &quot;where&quot;: &quot;p3_b1_right, line 2&quot;, &quot;confidence&quot;: &quot;high&quot;}
+  ],
+  &quot;extra_dividers&quot;: [
+    {&quot;after_word&quot;: &quot;…&quot;, &quot;between_candidates&quot;: [4, 5], &quot;where&quot;: &quot;…&quot;}
+  ],
+  &quot;notes&quot;: &quot;anything unusual&quot;
+}
+</code></pre>
+<p><code>marks</code> must contain every candidate number exactly once. <code>confidence</code> is <code>high</code>, <code>medium</code> or <code>low</code>. Then reply with a short plain-text summary: how many D, N and U you recorded, which candidates you found hardest, and anything unusual.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

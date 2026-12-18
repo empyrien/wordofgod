@@ -1,0 +1,278 @@
+{
+ "tally": {
+  "BB": {
+   "once": 17,
+   "neither": 2,
+   "twice": 1
+  },
+  "BH": {
+   "once": 2
+  }
+ },
+ "rows": [
+  {
+   "author": "BB",
+   "place": "BB00005 ¶1436",
+   "source": "counted-words",
+   "expression": "{حقّ}",
+   "stated": "108",
+   "once": "108 = 108",
+   "twice": "208 = 108",
+   "fits": "once",
+   "note": "total of a line in a table",
+   "link": "https://portlandiator.github.io/PI_browser/?id=BB00005&paragraph=1436&lang=original"
+  },
+  {
+   "author": "BB",
+   "place": "BB00005 ¶1437",
+   "source": "counted-words",
+   "expression": "{متكبّر}",
+   "stated": "662",
+   "once": "662 = 662",
+   "twice": "664 = 662",
+   "fits": "once",
+   "note": "total of the table, without the article",
+   "link": "https://portlandiator.github.io/PI_browser/?id=BB00005&paragraph=1437&lang=original"
+  },
+  {
+   "author": "BB",
+   "place": "BB00005 ¶1421",
+   "source": "letter-instructions",
+   "expression": "{متكبّر}+31",
+   "stated": "693",
+   "once": "693 = 693",
+   "twice": "695 = 693",
+   "fits": "once",
+   "note": "with the article, the sum of the opening letters",
+   "link": "https://portlandiator.github.io/PI_browser/?id=BB00005&paragraph=1421&lang=original"
+  },
+  {
+   "author": "BB",
+   "place": "BB00012 ¶92",
+   "source": "counted-words",
+   "expression": "{عليّ}",
+   "stated": "110",
+   "once": "110 = 110",
+   "twice": "120 = 110",
+   "fits": "once",
+   "note": "",
+   "link": "https://portlandiator.github.io/PI_browser/?id=BB00012&paragraph=92&lang=original"
+  },
+  {
+   "author": "BB",
+   "place": "BB00067 ¶16",
+   "source": "counted-words",
+   "expression": "{ربّ}",
+   "stated": "202",
+   "once": "202 = 202",
+   "twice": "204 = 202",
+   "fits": "once",
+   "note": "without the article",
+   "link": "https://portlandiator.github.io/PI_browser/?id=BB00067&paragraph=16&lang=original"
+  },
+  {
+   "author": "BB",
+   "place": "BB00067 ¶19",
+   "source": "counted-words",
+   "expression": "{محمّد}",
+   "stated": "92",
+   "once": "92 = 92",
+   "twice": "132 = 92",
+   "fits": "once",
+   "note": "typed 921; another typed text has 92",
+   "link": "https://portlandiator.github.io/PI_browser/?id=BB00067&paragraph=19&lang=original"
+  },
+  {
+   "author": "BB",
+   "place": "BB00007 ¶852",
+   "source": "letter-instructions",
+   "expression": "{محمّد}",
+   "stated": "92",
+   "once": "92 = 92",
+   "twice": "132 = 92",
+   "fits": "once",
+   "note": "“the number of the name Muḥammad, ninety-two”",
+   "link": "https://portlandiator.github.io/PI_browser/?id=BB00007&paragraph=852&lang=original"
+  },
+  {
+   "author": "BB",
+   "place": "BB00032 ¶45",
+   "source": "counted-words",
+   "expression": "{محمّد}+{رسول}+{اللّه}",
+   "stated": "328",
+   "once": "454 = 328",
+   "twice": "524 = 328",
+   "fits": "neither",
+   "note": "does not agree either way; studied before",
+   "link": "https://portlandiator.github.io/PI_browser/?id=BB00032&paragraph=45&lang=original"
+  },
+  {
+   "author": "BB",
+   "place": "BB00001 ¶1277",
+   "source": "letter-instructions",
+   "expression": "19*{اللّهمّ}-2001",
+   "stated": "13",
+   "once": "13 = 13",
+   "twice": "1343 = 13",
+   "fits": "once",
+   "note": "against احد; the same paragraph gives حي below",
+   "link": "https://portlandiator.github.io/PI_browser/?id=BB00001&paragraph=1277&lang=original"
+  },
+  {
+   "author": "BB",
+   "place": "BB00001 ¶1277",
+   "source": "letter-instructions",
+   "expression": "2032-19*{اللّهمّ}",
+   "stated": "{حيّ}",
+   "once": "18 = 18",
+   "twice": "-1312 = 28",
+   "fits": "once",
+   "note": "al-Mustagháth with the article, 2032; two sides each with a doubled letter",
+   "link": "https://portlandiator.github.io/PI_browser/?id=BB00001&paragraph=1277&lang=original"
+  },
+  {
+   "author": "BB",
+   "place": "BB00047 ¶44",
+   "source": "letter-instructions, article-rule",
+   "expression": "1+7+3+1+6-1",
+   "stated": "{بهيّ}",
+   "once": "17 = 17",
+   "twice": "17 = 27",
+   "fits": "once",
+   "note": "digits of 33164 against al-Bahí; the stated 17",
+   "link": "https://portlandiator.github.io/PI_browser/?id=BB00047&paragraph=44&lang=original"
+  },
+  {
+   "author": "BB",
+   "place": "BB00289 ¶7",
+   "source": "letter-instructions",
+   "expression": "{بسور}",
+   "stated": "{اللّه}+{ربّ}",
+   "once": "268 = 268",
+   "twice": "268 = 300",
+   "fits": "once",
+   "note": "268",
+   "link": "https://portlandiator.github.io/PI_browser/?id=BB00289&paragraph=7&lang=original"
+  },
+  {
+   "author": "BB",
+   "place": "BB00079 ¶17",
+   "source": "number-riddles",
+   "expression": "{عليّ}+{محمّد}",
+   "stated": "{ربّ}",
+   "once": "202 = 202",
+   "twice": "252 = 204",
+   "fits": "once",
+   "note": "“my name matches the name al-Rabb”",
+   "link": "https://portlandiator.github.io/PI_browser/?id=BB00079&paragraph=17&lang=original"
+  },
+  {
+   "author": "BB",
+   "place": "BB00001 ¶1038",
+   "source": "persian-bayan-vi-7",
+   "expression": "{للّه}",
+   "stated": "95",
+   "once": "65 = 95",
+   "twice": "95 = 95",
+   "fits": "twice",
+   "note": "the Persian Bayán VI.7, the known case; the doubling is not named",
+   "link": "https://portlandiator.github.io/PI_browser/?id=BB00001&paragraph=1038&lang=original"
+  },
+  {
+   "author": "BB",
+   "place": "BB00043 ¶4",
+   "source": "number-riddles",
+   "expression": "{للّه}",
+   "stated": "65",
+   "once": "65 = 65",
+   "twice": "95 = 65",
+   "fits": "once",
+   "note": "“if the doubled Lám is not counted”: the doubling is named",
+   "link": "https://portlandiator.github.io/PI_browser/?id=BB00043&paragraph=4&lang=original"
+  },
+  {
+   "author": "BB",
+   "place": "BB00043 ¶4",
+   "source": "number-riddles",
+   "expression": "{ديّان}",
+   "stated": "65",
+   "once": "65 = 65",
+   "twice": "75 = 65",
+   "fits": "once",
+   "note": "65 is stated as لله “if the doubled Lám is not counted”",
+   "link": "https://portlandiator.github.io/PI_browser/?id=BB00043&paragraph=4&lang=original"
+  },
+  {
+   "author": "BB",
+   "place": "BB00003 ¶5173",
+   "source": "number-riddles",
+   "expression": "{شيخ}+{عليّ}",
+   "stated": "{عظيم}",
+   "once": "1020 = 1020",
+   "twice": "1030 = 1020",
+   "fits": "once",
+   "note": "the answer is probable, not stated",
+   "link": "https://portlandiator.github.io/PI_browser/?id=BB00003&paragraph=5173&lang=original"
+  },
+  {
+   "author": "BB",
+   "place": "BB00014 ¶93",
+   "source": "number-riddles",
+   "expression": "{آمنة}",
+   "stated": "{اللّه}+{اكبر}-14",
+   "once": "96 = 275",
+   "twice": "96 = 305",
+   "fits": "neither",
+   "note": "does not agree either way",
+   "link": "https://portlandiator.github.io/PI_browser/?id=BB00014&paragraph=93&lang=original"
+  },
+  {
+   "author": "BB",
+   "place": "BB00090 ¶18",
+   "source": "noticed afterwards",
+   "expression": "{جوّاد}",
+   "stated": "{وجه}",
+   "once": "14 = 14",
+   "twice": "20 = 14",
+   "fits": "once",
+   "note": "“the number of al-wajh is the number of the names al-Jawwád, al-Wahháb and al-Yad”; found while reading N142",
+   "link": "https://portlandiator.github.io/PI_browser/?id=BB00090&paragraph=18&lang=original"
+  },
+  {
+   "author": "BB",
+   "place": "BB00090 ¶18",
+   "source": "noticed afterwards",
+   "expression": "{وهّاب}",
+   "stated": "{وجه}",
+   "once": "14 = 14",
+   "twice": "19 = 14",
+   "fits": "once",
+   "note": "the same sentence",
+   "link": "https://portlandiator.github.io/PI_browser/?id=BB00090&paragraph=18&lang=original"
+  },
+  {
+   "author": "BH",
+   "place": "BH01285 ¶5",
+   "source": "number-riddles",
+   "expression": "{محمّد}",
+   "stated": "{نبيل}",
+   "once": "92 = 92",
+   "twice": "132 = 92",
+   "fits": "once",
+   "note": "a Muḥammad is the one whose name equals Nabíl",
+   "link": "https://portlandiator.github.io/PI_browser/?id=BH01285&paragraph=5&lang=original"
+  },
+  {
+   "author": "BH",
+   "place": "BH06472 ¶15",
+   "source": "number-riddles",
+   "expression": "{محمّد}",
+   "stated": "{نبيل}",
+   "once": "92 = 92",
+   "twice": "132 = 92",
+   "fits": "once",
+   "note": "the same",
+   "link": "https://portlandiator.github.io/PI_browser/?id=BH06472&paragraph=15&lang=original"
+  }
+ ]
+}

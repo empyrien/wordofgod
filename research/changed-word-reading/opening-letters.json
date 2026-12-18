@@ -1,0 +1,176 @@
+{
+ "typed transcription of INBA 3": {
+  "chapters_with_an_opening": 106,
+  "distinct_strings": 52,
+  "distinct_strings_with_alm_and_a_suffix": 25,
+  "chapters_divisible_by_19": {
+   "16": [
+    "المق",
+    171
+   ],
+   "17": [
+    "المعرآ",
+    342
+   ],
+   "21": [
+    "الميص",
+    171
+   ],
+   "27": [
+    "المق",
+    171
+   ],
+   "65": [
+    "المق",
+    171
+   ],
+   "105": [
+    "المعرآ",
+    342
+   ]
+  },
+  "chapters_divisible_by_171": [
+   16,
+   17,
+   21,
+   27,
+   65,
+   105
+  ],
+  "distinct_strings_divisible_by_171": [
+   "المعرا",
+   "المق",
+   "الميص"
+  ],
+  "all_strings": {
+   "divisible_by_171": 3,
+   "of": 52,
+   "expected": 0.4709,
+   "probability": 0.01168
+  },
+  "alm_and_a_suffix": {
+   "divisible_by_171": 3,
+   "of": 25,
+   "expected": 0.8543,
+   "probability": 0.05213
+  }
+ },
+ "second text": {
+  "chapters_with_an_opening": 105,
+  "distinct_strings": 56,
+  "distinct_strings_with_alm_and_a_suffix": 26,
+  "chapters_divisible_by_19": {
+   "13": [
+    "طهسم",
+    114
+   ],
+   "16": [
+    "المق",
+    171
+   ],
+   "21": [
+    "المیص",
+    171
+   ],
+   "27": [
+    "المق",
+    171
+   ],
+   "65": [
+    "المق",
+    171
+   ],
+   "105": [
+    "المعرا",
+    342
+   ]
+  },
+  "chapters_divisible_by_171": [
+   16,
+   21,
+   27,
+   65,
+   105
+  ],
+  "distinct_strings_divisible_by_171": [
+   "المعرا",
+   "المق",
+   "الميص"
+  ],
+  "all_strings": {
+   "divisible_by_171": 3,
+   "of": 56,
+   "expected": 0.5175,
+   "probability": 0.01508
+  },
+  "alm_and_a_suffix": {
+   "divisible_by_171": 3,
+   "of": 26,
+   "expected": 0.8851,
+   "probability": 0.05707
+  }
+ },
+ "INBA 3 as two readers read the photographs": {
+  "chapters_with_an_opening": 105,
+  "distinct_strings": 53,
+  "distinct_strings_with_alm_and_a_suffix": 25,
+  "chapters_divisible_by_19": {
+   "13": [
+    "طهسم",
+    114
+   ],
+   "16": [
+    "المق",
+    171
+   ],
+   "17": [
+    "المعرآ",
+    342
+   ],
+   "21": [
+    "الميص",
+    171
+   ],
+   "27": [
+    "المق",
+    171
+   ],
+   "65": [
+    "المق",
+    171
+   ],
+   "105": [
+    "المعرآ",
+    342
+   ]
+  },
+  "chapters_divisible_by_171": [
+   16,
+   17,
+   21,
+   27,
+   65,
+   105
+  ],
+  "distinct_strings_divisible_by_171": [
+   "المعرا",
+   "المق",
+   "الميص"
+  ],
+  "all_strings": {
+   "divisible_by_171": 3,
+   "of": 53,
+   "expected": 0.4851,
+   "probability": 0.01267
+  },
+  "alm_and_a_suffix": {
+   "divisible_by_171": 3,
+   "of": 25,
+   "expected": 0.8543,
+   "probability": 0.05213
+  },
+  "chapters_left_out_because_readers_differed_or_chose_neither": [
+   18
+  ]
+ }
+}

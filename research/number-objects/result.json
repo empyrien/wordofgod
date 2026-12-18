@@ -1,0 +1,48 @@
+{
+ "test1": {
+  "cues": 246,
+  "passages": 168,
+  "texts": 133,
+  "left_out_letter_frame": 13,
+  "tested": 165,
+  "no_window": 3,
+  "touching": 15,
+  "touching_all": 15,
+  "expected": 9.9,
+  "p_more": 0.05371,
+  "p_fewer": 0.97313,
+  "matches": 6635,
+  "draws": 100000
+ },
+ "test2": {
+  "places": 168,
+  "steps_reader_1": 66,
+  "steps_reader_2": 65,
+  "agreed_steps": 65,
+  "agreed_source": 62,
+  "sources": {
+   "W": 46,
+   "A": 11,
+   "N": 2,
+   "Q": 2,
+   "disagree": 3,
+   "U": 1
+  },
+  "A_by_either_reader_any_place": 15,
+  "agreed_steps_touching_bab": 5,
+  "kappa_step": 0.99,
+  "kappa_source": 0.89,
+  "test2": {
+   "k": 11,
+   "n": 65,
+   "share": 0.169,
+   "upper95": 0.265,
+   "p_below_third": 0.00251,
+   "decision": "not a usual object"
+  }
+ },
+ "holm": {
+  "test2": 0.00502,
+  "test1": 0.0537
+ }
+}

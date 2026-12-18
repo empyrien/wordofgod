@@ -1,0 +1,104 @@
+{
+ "explanations": 254,
+ "term coding, agreement and kappa": [
+  0.913,
+  0.843
+ ],
+ "term codes agreed": {
+  "G": 32,
+  "P": 10,
+  "X": 152,
+  "B": 22,
+  "U": 14,
+  "W": 2
+ },
+ "places tested": 80,
+ "meaning coding, agreement and kappa": [
+  0.913,
+  0.88
+ ],
+ "main test": {
+  "places": 80,
+  "texts": 75,
+  "right by the rule": 33.0,
+  "by chance": 10.02,
+  "p": 1e-05,
+  "adjusted p": 2e-05,
+  "rule and plain reading differ": 32,
+  "only the rule right": 3,
+  "only the plain reading right": 1,
+  "sign p": 0.3125,
+  "sign adjusted p": 0.3125
+ },
+ "without the Íqán": {
+  "places": 77,
+  "texts": 74,
+  "right by the rule": 30.0,
+  "by chance": 9.14,
+  "p": 1e-05,
+  "adjusted p": 2e-05,
+  "rule and plain reading differ": 31,
+  "only the rule right": 2,
+  "only the plain reading right": 1,
+  "sign p": 0.5,
+  "sign adjusted p": 0.5
+ },
+ "one place per text": {
+  "places": 75,
+  "texts": 75,
+  "right by the rule": 31.0,
+  "by chance": 9.3,
+  "p": 1e-05,
+  "adjusted p": 2e-05,
+  "rule and plain reading differ": 31,
+  "only the rule right": 2,
+  "only the plain reading right": 1,
+  "sign p": 0.5,
+  "sign adjusted p": 0.5
+ },
+ "right if a second meaning counts": 34,
+ "by term code": {
+  "G": {
+   "O": 6.5,
+   "S": 5.0,
+   "M": 3.0,
+   "T": 1.0,
+   "Z": 7.5,
+   "L": 7.0,
+   "F": 2.0
+  },
+  "D": {},
+  "W": {
+   "L": 2.0
+  },
+  "P": {
+   "L": 5.0,
+   "Z": 2.0,
+   "S": 1.5,
+   "O": 1.0,
+   "F": 0.5
+  },
+  "B": {
+   "F": 15.0,
+   "Z": 5.0,
+   "N": 1.0,
+   "S": 1.0
+  },
+  "U": {
+   "N": 10.0,
+   "Z": 3.5,
+   "F": 0.5
+  }
+ },
+ "terms outside the rule": {
+  "Z": 94.0,
+  "N": 16.5,
+  "S": 7.0,
+  "F": 13.5,
+  "L": 9.5,
+  "A": 1.5,
+  "M": 7.0,
+  "T": 2.0,
+  "O": 1.0
+ }
+}

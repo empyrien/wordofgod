@@ -1,0 +1,59 @@
+{
+ "reader 1": {
+  "letters": {
+   "cases": 39,
+   "fit": 2,
+   "expected": 0.73,
+   "p": 0.1554,
+   "which": [
+    "A102",
+    "A120"
+   ],
+   "adjusted": 0.3108
+  },
+  "numbers": {
+   "cases": 39,
+   "fit": 0,
+   "expected": 0.51,
+   "p": 1.0,
+   "which": [],
+   "adjusted": 1
+  },
+  "surroundings": {
+   "cases": 27,
+   "mean rank": 0.664,
+   "mean share": 0.358,
+   "other texts": 0.207,
+   "p": 0.0009,
+   "adjusted": 0.0027
+  }
+ },
+ "reader 2": {
+  "letters": {
+   "cases": 39,
+   "fit": 1,
+   "expected": 0.7,
+   "p": 0.5221,
+   "which": [
+    "A120"
+   ],
+   "adjusted": 1
+  },
+  "numbers": {
+   "cases": 39,
+   "fit": 0,
+   "expected": 0.72,
+   "p": 1.0,
+   "which": [],
+   "adjusted": 1
+  },
+  "surroundings": {
+   "cases": 27,
+   "mean rank": 0.67,
+   "mean share": 0.359,
+   "other texts": 0.208,
+   "p": 0.0004,
+   "adjusted": 0.0012
+  }
+ }
+}

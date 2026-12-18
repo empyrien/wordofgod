@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/loose-paraphrase/README/">
+<meta name="description" content="Read in manuscript order the words the Báb puts into Qur’ánic sentences when he changes two or more of their words.">
+<title>The Báb’s changed words in looser Qur’ánic paraphrase · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>The Báb’s changed words in looser Qur’ánic paraphrase</h1>
+<p>The <a href="../../changed-word-reading/README/">changed-word reading</a> took one word from each place where the commentary on Joseph repeats a Qur’ánic passage with exactly one word changed. Read in order, those words did not form a sentence. It left open the “looser paraphrase that an alignment of exact runs cannot see”, such as the reworking of Qur’án 17:42 in chapter 27. This study aligns the commentary with gaps, so that two or more words may be changed, added or left out, and asks the same question of those words.</p>
+<p><strong>Result: no sentence.</strong> In the 54 held-out chapters, 62 looser paraphrases give 97 changed words at 48 places. Read in manuscript order, the joins between places are no more often real Arabic pairs than when the places are shuffled: 13 of 47 against 13.8 on average (p = .73). For the substituted words alone the figure is 3 of 35 against 5.5 (p = .97). Two blind model readers were given the true order, three shuffles and the replaced Qur’ánic words. Neither picked the true order. One found no list more connected than the others, and the other narrowly preferred a shuffle. The test would very probably have caught a hidden passage running through the whole sequence (power .82). It had little chance of catching one confined to a 16-place stretch (power .04).</p>
+<h2>What was fixed in advance</h2>
+<p>The <a href="../protocol/">protocol</a> was written after tuning on the 57 development chapters (the odd-numbered chapters and chapter 14) and before the 54 held-out chapters were aligned. <a href="../frozen.sha256"><code>frozen.sha256</code></a> holds the hashes of <a href="../loose.py"><code>loose.py</code></a> and <a href="../score.py"><code>score.py</code></a> at that point, and both still match.</p>
+<ul>
+<li><strong>Text.</strong> INBA 3 as typed, corrected at the twelve places where the photographs showed that the typist had restored the Qur’án. The <a href="../../disputed-runs/README/">disputed-runs study</a> asks for this text for any rule that counts added or dropped words. All twelve corrections applied.</li>
+<li><strong>Alignment.</strong> The seeds are those of the earlier study. From each seed the alignment is extended in both directions with gaps, within three diagonals: +1 for an equal word, −1 for a different one, −1.5 for a word on one side only, stopping 4 below the best. A segment is kept when it has at least six equal words holding sixteen letters, at least two differences, and at least 60% equal words.</li>
+<li><strong>Changed words.</strong> These are the substituted and inserted commentary words. A word is set aside when it differs only by spelling, when it is one Qur’ánic word that the Qur’án file splits in two, or when the five words round it stand three or more times in the commentary.</li>
+<li><strong>Score.</strong> Each paraphrase gives a block of words. Inside a block the words are the Báb’s own phrase, so only the joins between places are counted. A join counts when the last word of one place and the first word of the next stand side by side anywhere in the Qur’án or the commentary. The null shuffles whole places. Two sequences were tested at .025 each.</li>
+<li><strong>A change made on the development data.</strong> The first draft scored every neighbouring pair, as the earlier study did with one word per place. On the development chapters it gave p = .0001, for the replaced Qur’ánic words as much as for the Báb’s. The reason is that words inside one paraphrase are adjacent by construction. The draft was replaced before freezing. The protocol records both versions.</li>
+</ul>
+<h2>The paraphrases</h2>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Development</th>
+<th>Held out</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Chapters</td>
+<td>57</td>
+<td>54</td>
+</tr>
+<tr>
+<td>Segments kept</td>
+<td>60</td>
+<td>62</td>
+</tr>
+<tr>
+<td>Changed words</td>
+<td>137</td>
+<td>137</td>
+</tr>
+<tr>
+<td>Kept for reading</td>
+<td>111</td>
+<td>97</td>
+</tr>
+<tr>
+<td>Places with a kept word</td>
+<td>54</td>
+<td>48</td>
+</tr>
+</tbody></table></div>
+<p>The held-out segments have 85 substituted words, 52 inserted and 18 dropped. Most have two differences (38 of 62), and five have four or five. <a href="../changed-words.csv"><code>changed-words.csv</code></a> lists every segment of both halves with its Qur’ánic passage, both wordings and the reason any word was set aside.</p>
+<p>The aligner finds the example the frontier named. In chapter 27, Qur’án 17:42 “if there were other gods with Him … they would seek a way to the Lord of the Throne” becomes “if there were a Gate with Him, as you say, you would seek a way to the Remnant of God, the Friend” («باباً», «لابتغيتم», «بقيّة الله الوليّ»). That chapter is in the development half.</p>
+<h2>Scores</h2>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Sequence</th>
+<th>Places</th>
+<th>Words</th>
+<th>Joins attested</th>
+<th>Shuffle mean</th>
+<th>p</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Primary: substituted and inserted words</td>
+<td>48</td>
+<td>97</td>
+<td>13 of 47</td>
+<td>13.8</td>
+<td>.73</td>
+</tr>
+<tr>
+<td>Secondary: substituted words only</td>
+<td>36</td>
+<td>50</td>
+<td>3 of 35</td>
+<td>5.5</td>
+<td>.97</td>
+</tr>
+<tr>
+<td>Comparison: the Qur’ánic words replaced</td>
+<td>36</td>
+<td>50</td>
+<td>7 of 35</td>
+<td>4.1</td>
+<td>.06 (not tested)</td>
+</tr>
+</tbody></table></div>
+<p>Neither tested sequence passes .025 (<a href="../held-score.json"><code>held-score.json</code></a>). On the development chapters, which were seen while tuning, the primary sequence gives p = .57.</p>
+<p><strong>Power.</strong> Contiguous Arabic of the <em>Kitáb-i-Aqdas</em> was cut into places of the observed sizes and scored the same way. That text is outside the reference pairs, and 28% of its neighbouring pairs are attested in them. A sequence running through all 48 places would pass in 82% of 200 trials. A 16-word run, one word at each of 16 places, put into the real sequence passes in 4%. So the score can rule out a passage spread across the whole sequence. It cannot rule out a short one confined to a stretch. The reader test is the better check for that, and it found nothing.</p>
+<h2>Readers</h2>
+<p>Two model readers each had the five lists (<a href="../readers/"><code>readers.md</code></a>). Neither named the true order as most connected. Both found the same one command, «فأتوا بشهدآئكم» (“so bring your witnesses”). It is a single place, the Báb’s rewording of Qur’án 2:23 in chapter 68, so it appears in every shuffle and the Qur’án’s own wording has the command too. Both readers found only fixed phrases from single places, with nothing connecting them across places.</p>
+<h2>Noticed afterwards</h2>
+<ul>
+<li>The replaced Qur’ánic words join slightly more often than the shuffles (p = .06, not one of the pre-registered tests). The likely reason is that several places paraphrase neighbouring verses of the same sura. The earlier study’s pattern shows again. «الذّكر», «الباب», «باب» or «ذكر» make up 11 of the 97 changed words, often where the Qur’án has God, His Messenger, His good pleasure or His religion. These are the titles the commentary gives its author, put openly into the verse. They carry a meaning in plain sight, not a second text.</li>
+<li>Many inserted words are the commentary’s own refrains: «قد» before a verb, «الحقّ» after God, «هو». The stock-phrase rule sets aside only those that recur in a full five-word window.</li>
+</ul>
+<h2>Limits</h2>
+<ul>
+<li>The readers were two language models of one family, not people who read Arabic.</li>
+<li>The aligner needs three equal words in a row, or four round one free word, to seed a segment. Paraphrase with no such run, or one that rearranges a verse, is still unseen.</li>
+<li>The adjacency reference is the Qur’án and the commentary. It catches Qur’ánic and commentary idiom better than other Arabic. That is why the <em>Aqdas</em>, which has 28% of its pairs attested, sets the power.</li>
+<li>The development half was seen while tuning and is reported but not tested.</li>
+<li>Only the corrected typed text of INBA 3 was used. The twelve corrections cover the places read in the photographs, not every place.</li>
+</ul>
+<h2>What this changes</h2>
+<p>Neither the strict rule (one changed word per place) nor this looser one finds a sentence in the Báb’s changed words of the commentary on Joseph. The question of single changed words and short paraphrase need not be asked again of this text with an ordering rule alone. A new attempt would need a rule that chooses fewer words for a stated reason, or one taken from a passage where an author says how to read the changes. The <a href="../../frontiers/">frontier on Qur’ánic allusions</a> is updated.</p>
+<h2>Rerun</h2>
+<p>Python 3.9 or later, no packages. <code>inba3.txt</code>, <code>quran.json</code> and <code>kitab-i-aqdas.xhtml</code> are the source files named in the <a href="../../changed-word-reading/README/">changed-word reading</a> and the project’s local sources. The scripts import <code>text.py</code>, <code>align.py</code> and <code>score.py</code> of the changed-word reading and <code>rerun.py</code> of the disputed-runs study unchanged.</p>
+<pre><code class="language-sh">shasum -a 256 -c frozen.sha256
+python3 loose.py inba3.txt quran.json ../disputed-runs/results.csv dev.json dev
+python3 loose.py inba3.txt quran.json ../disputed-runs/results.csv held.json held
+python3 score.py inba3.txt quran.json kitab-i-aqdas.xhtml held.json held-score.json reader-lists.txt reader-key.json
+python3 tables.py dev.json held.json changed-words.csv
+</code></pre>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

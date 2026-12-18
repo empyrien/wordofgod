@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/names-photographs/reader-instructions/">
+<meta name="description" content="The instructions given to the blind readers of the 19 places in INBA 29.">
+<title>Instructions given to each reader · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Instructions given to each reader</h1>
+<p>Each reader received this text, a list of places from <a href="../reader-places.txt"><code>reader-places.txt</code></a> (places 1–10 or 11–19), and the local paths of the page images. Nothing else was given.</p>
+<hr>
+<p>You are reading photographs of an Arabic manuscript, mostly without vowel marks. Each image is one manuscript page, cropped from a two-page spread, so the edge of the facing page may show at one side. Ignore that edge. Arabic is read from right to left; a page that is listed first comes before the next one.</p>
+<p>For each place in your list:</p>
+<ol>
+<li>Open the images listed for it. Find the line that begins with the invocation given for the place («بسم الله» followed by the same word twice). It may be at any height on the page. If it is not on the images, say so and stop for that place.</li>
+<li>After that invocation, find the <strong>first</strong> occurrence of «انه كان» (also written «إنّه كان»).</li>
+<li>Write down exactly what the scribe wrote:<ul>
+<li><code>before</code>: the word before «انه كان»;</li>
+<li><code>w1</code>, <code>w2</code>, <code>w3</code>: the three words after «انه كان», in order;</li>
+<li><code>after</code>: the word after <code>w3</code>.</li>
+</ul>
+</li>
+<li>Copy the letters as the ink has them. Write each alif, wāw and yāʾ only if you see it. Do not correct the spelling or the grammar, and do not supply a letter you expect. If the scribe joined two words, or split one, report it as written and say so in <code>notes</code>. Undotted letters may be given in their most likely dotted form.</li>
+<li>Mark a letter you cannot read with <code>?</code>. Give <code>confidence</code> as high, medium or low for w1–w3 taken together, and say where the words stand (<code>page</code>, <code>line</code> counted from the top of that page).</li>
+</ol>
+<p>Work from the images only. Do not use any other source, and do not search for the text. Read each place on its own.</p>
+<p>Reply with one JSON object per place, one per line, and nothing else:</p>
+<p><code>{&quot;place&quot;: 7, &quot;page&quot;: 383, &quot;line&quot;: 4, &quot;before&quot;: &quot;…&quot;, &quot;w1&quot;: &quot;…&quot;, &quot;w2&quot;: &quot;…&quot;, &quot;w3&quot;: &quot;…&quot;, &quot;after&quot;: &quot;…&quot;, &quot;confidence&quot;: &quot;high&quot;, &quot;notes&quot;: &quot;…&quot;}</code></p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>
