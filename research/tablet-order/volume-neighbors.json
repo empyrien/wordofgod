@@ -1,0 +1,640 @@
+{
+  "inventory": {
+    "AQA1": {
+      "used": 211,
+      "family": 1
+    },
+    "AQA2": {
+      "family": 2,
+      "used": 64
+    },
+    "AQA3": {
+      "hole": 66,
+      "used": 4,
+      "no_title": 1
+    },
+    "AQA4": {
+      "hole": 72,
+      "used": 28,
+      "family": 3,
+      "partial_or_missing": 1
+    },
+    "AQA5": {
+      "used": 162,
+      "no_title": 12
+    },
+    "AQA6": {
+      "hole": 174,
+      "family": 9,
+      "used": 134,
+      "partial_or_missing": 1,
+      "no_title": 3
+    },
+    "AQA7": {
+      "hole": 323,
+      "used": 172,
+      "family": 12,
+      "partial_or_missing": 7,
+      "no_title": 7
+    },
+    "NFR": {
+      "used": 132,
+      "partial_or_missing": 2,
+      "family": 9
+    },
+    "ADM1": {
+      "used": 35,
+      "partial_or_missing": 42,
+      "family": 6
+    },
+    "ADM2": {
+      "partial_or_missing": 73,
+      "used": 39,
+      "family": 7
+    },
+    "ADM3": {
+      "used": 59,
+      "partial_or_missing": 90,
+      "family": 2
+    },
+    "PMP": {
+      "used": 115,
+      "partial_or_missing": 22,
+      "family": 40,
+      "hole": 7
+    },
+    "DA": {
+      "used": 718,
+      "family": 119,
+      "no_title": 38,
+      "duplicate": 1
+    }
+  },
+  "aqa": {
+    "counts": {
+      "AQA1": {
+        "literal": {
+          "works": 211,
+          "has_next": 209,
+          "unique": 172,
+          "ambiguous": 39,
+          "longest": 6,
+          "next": 4,
+          "either": 5
+        },
+        "number": {
+          "works": 211,
+          "has_next": 209,
+          "unique": 176,
+          "ambiguous": 35,
+          "longest": 6,
+          "next": 4,
+          "either": 6
+        }
+      },
+      "AQA2": {
+        "literal": {
+          "works": 64,
+          "has_next": 62,
+          "unique": 60,
+          "ambiguous": 4,
+          "longest": 5,
+          "next": 2,
+          "either": 3
+        },
+        "number": {
+          "works": 64,
+          "has_next": 62,
+          "unique": 57,
+          "ambiguous": 7,
+          "longest": 5,
+          "next": 2,
+          "either": 4
+        }
+      },
+      "AQA3": {
+        "literal": {
+          "works": 4,
+          "has_next": 2,
+          "unique": 4,
+          "ambiguous": 0,
+          "longest": 3,
+          "next": 1,
+          "either": 3
+        },
+        "number": {
+          "works": 4,
+          "has_next": 2,
+          "unique": 4,
+          "ambiguous": 0,
+          "longest": 3,
+          "next": 1,
+          "either": 3
+        }
+      },
+      "AQA4": {
+        "literal": {
+          "works": 28,
+          "has_next": 24,
+          "unique": 28,
+          "ambiguous": 0,
+          "longest": 5,
+          "next": 1,
+          "either": 2
+        },
+        "number": {
+          "works": 28,
+          "has_next": 24,
+          "unique": 28,
+          "ambiguous": 0,
+          "longest": 5,
+          "next": 1,
+          "either": 3
+        }
+      },
+      "AQA5": {
+        "literal": {
+          "works": 162,
+          "has_next": 153,
+          "unique": 141,
+          "ambiguous": 21,
+          "longest": 5,
+          "next": 2,
+          "either": 4
+        },
+        "number": {
+          "works": 162,
+          "has_next": 153,
+          "unique": 141,
+          "ambiguous": 21,
+          "longest": 5,
+          "next": 2,
+          "either": 4
+        }
+      },
+      "AQA6": {
+        "literal": {
+          "works": 134,
+          "has_next": 122,
+          "unique": 114,
+          "ambiguous": 20,
+          "longest": 5,
+          "next": 3,
+          "either": 5
+        },
+        "number": {
+          "works": 134,
+          "has_next": 122,
+          "unique": 113,
+          "ambiguous": 21,
+          "longest": 5,
+          "next": 2,
+          "either": 3
+        }
+      },
+      "AQA7": {
+        "literal": {
+          "works": 172,
+          "has_next": 148,
+          "unique": 154,
+          "ambiguous": 17,
+          "longest": 6,
+          "next": 2,
+          "either": 4
+        },
+        "number": {
+          "works": 172,
+          "has_next": 148,
+          "unique": 152,
+          "ambiguous": 20,
+          "longest": 5,
+          "next": 2,
+          "either": 3
+        }
+      }
+    },
+    "extra": [
+      [
+        "AQA1",
+        "BH05284",
+        "BH05158",
+        -1,
+        8,
+        9,
+        [
+          [
+            "العالم",
+            "العلام",
+            172,
+            true
+          ]
+        ]
+      ],
+      [
+        "AQA2",
+        "BH00138",
+        "BH00050",
+        -1,
+        46,
+        48,
+        [
+          [
+            "الحميد",
+            "الباطن",
+            93,
+            false
+          ],
+          [
+            "العالم",
+            "العلام",
+            172,
+            true
+          ],
+          [
+            "العطوف",
+            "الاقدس",
+            196,
+            false
+          ],
+          [
+            "العلام",
+            "العالم",
+            172,
+            true
+          ],
+          [
+            "المجيب",
+            "الدائم",
+            86,
+            false
+          ],
+          [
+            "المعزي",
+            "المنزل",
+            158,
+            false
+          ],
+          [
+            "المنان",
+            "العالم",
+            172,
+            false
+          ],
+          [
+            "المنان",
+            "العلام",
+            172,
+            false
+          ]
+        ]
+      ],
+      [
+        "AQA4",
+        "BH00155",
+        "BH00610",
+        -1,
+        11,
+        12,
+        [
+          [
+            "الاعز",
+            "الحكيم",
+            109,
+            false
+          ]
+        ]
+      ]
+    ],
+    "walks": [
+      [
+        "BH04054",
+        "BH01924",
+        "BH01847",
+        "BH01962",
+        "BH02865",
+        "BH03252"
+      ],
+      [
+        "BH04049",
+        "BH09595",
+        "BH09592",
+        "BH02289",
+        "BH03720",
+        "BH02675"
+      ],
+      [
+        "BH05932",
+        "BH03332",
+        "BH01530",
+        "BH02635",
+        "BH05430",
+        "BH05713"
+      ]
+    ]
+  },
+  "prayers": {
+    "counts": {
+      "NFR": {
+        "literal": {
+          "works": 132,
+          "has_next": 121,
+          "unique": 102,
+          "ambiguous": 30,
+          "longest": 5,
+          "next": 1,
+          "either": 1
+        },
+        "number": {
+          "works": 132,
+          "has_next": 121,
+          "unique": 101,
+          "ambiguous": 31,
+          "longest": 5,
+          "next": 1,
+          "either": 1
+        }
+      },
+      "ADM1": {
+        "literal": {
+          "works": 35,
+          "has_next": 17,
+          "unique": 31,
+          "ambiguous": 4,
+          "longest": 4,
+          "next": 1,
+          "either": 3
+        },
+        "number": {
+          "works": 35,
+          "has_next": 17,
+          "unique": 31,
+          "ambiguous": 4,
+          "longest": 4,
+          "next": 1,
+          "either": 3
+        }
+      },
+      "ADM2": {
+        "literal": {
+          "works": 39,
+          "has_next": 25,
+          "unique": 36,
+          "ambiguous": 2,
+          "longest": 5,
+          "next": 2,
+          "either": 2
+        },
+        "number": {
+          "works": 39,
+          "has_next": 25,
+          "unique": 35,
+          "ambiguous": 3,
+          "longest": 6,
+          "next": 2,
+          "either": 2
+        }
+      },
+      "ADM3": {
+        "literal": {
+          "works": 59,
+          "has_next": 43,
+          "unique": 51,
+          "ambiguous": 8,
+          "longest": 6,
+          "next": 1,
+          "either": 2
+        },
+        "number": {
+          "works": 59,
+          "has_next": 43,
+          "unique": 50,
+          "ambiguous": 9,
+          "longest": 6,
+          "next": 1,
+          "either": 2
+        }
+      },
+      "PMP": {
+        "literal": {
+          "works": 115,
+          "has_next": 87,
+          "unique": 92,
+          "ambiguous": 23,
+          "longest": 6,
+          "next": 0,
+          "either": 2
+        },
+        "number": {
+          "works": 115,
+          "has_next": 87,
+          "unique": 90,
+          "ambiguous": 25,
+          "longest": 6,
+          "next": 0,
+          "either": 1
+        }
+      }
+    },
+    "extra": [],
+    "walks": [
+      [
+        "BH03506",
+        "BH02693",
+        "BH08263",
+        "BH05716",
+        "BH09854",
+        "BH09401"
+      ],
+      [
+        "BH08852",
+        "BH02535",
+        "BH08263",
+        "BH05716",
+        "BH09854",
+        "BH09401"
+      ],
+      [
+        "BH03850",
+        "BH02535",
+        "BH08263",
+        "BH05716",
+        "BH09854",
+        "BH09401"
+      ],
+      [
+        "BH03140",
+        "BH08268",
+        "BH10383",
+        "BH08267",
+        "BH10294",
+        "BH08259"
+      ],
+      [
+        "BH07775",
+        "BH05469",
+        "BH02624",
+        "BH09089",
+        "BH07121",
+        "BH10276"
+      ]
+    ]
+  },
+  "official": {
+    "counts": {
+      "DA": {
+        "literal": {
+          "works": 718,
+          "has_next": 601,
+          "unique": 593,
+          "ambiguous": 125,
+          "longest": 8,
+          "next": 2,
+          "either": 3
+        },
+        "number": {
+          "works": 718,
+          "has_next": 601,
+          "unique": 603,
+          "ambiguous": 115,
+          "longest": 8,
+          "next": 2,
+          "either": 3
+        }
+      }
+    },
+    "extra": [
+      [
+        "DA",
+        "DA-575815151",
+        "DA-365786393",
+        1,
+        18,
+        19,
+        [
+          [
+            "الحكيم",
+            "الاعز",
+            109,
+            false
+          ],
+          [
+            "العادل",
+            "المنادي",
+            136,
+            false
+          ]
+        ]
+      ]
+    ],
+    "walks": [
+      [
+        "DA-925141755",
+        "DA-952614586",
+        "DA-749970396",
+        "DA-719902134",
+        "DA-021125915",
+        "DA-212503503",
+        "DA-904792185",
+        "DA-991743486"
+      ],
+      [
+        "DA-952614586",
+        "DA-749970396",
+        "DA-719902134",
+        "DA-021125915",
+        "DA-212503503",
+        "DA-904792185",
+        "DA-991743486"
+      ],
+      [
+        "DA-146510487",
+        "DA-509435927",
+        "DA-932344341",
+        "DA-346292344",
+        "DA-787334651",
+        "DA-875104412",
+        "DA-105407461"
+      ],
+      [
+        "DA-128553155",
+        "DA-143804555",
+        "DA-706121648",
+        "DA-735817619",
+        "DA-357672772",
+        "DA-966615674"
+      ],
+      [
+        "DA-364848464",
+        "DA-520540945",
+        "DA-496068895",
+        "DA-172266341",
+        "DA-314052940",
+        "DA-271306135"
+      ],
+      [
+        "DA-873586788",
+        "DA-143804555",
+        "DA-706121648",
+        "DA-735817619",
+        "DA-357672772",
+        "DA-966615674"
+      ],
+      [
+        "DA-441751878",
+        "DA-223466185",
+        "DA-346292344",
+        "DA-787334651",
+        "DA-875104412",
+        "DA-105407461"
+      ],
+      [
+        "DA-758956267",
+        "DA-143804555",
+        "DA-706121648",
+        "DA-735817619",
+        "DA-357672772",
+        "DA-966615674"
+      ],
+      [
+        "DA-509435927",
+        "DA-932344341",
+        "DA-346292344",
+        "DA-787334651",
+        "DA-875104412",
+        "DA-105407461"
+      ],
+      [
+        "DA-995572475",
+        "DA-636104051",
+        "DA-144528013",
+        "DA-466811417",
+        "DA-675384523",
+        "DA-418366298"
+      ],
+      [
+        "DA-453773401",
+        "DA-599730971",
+        "DA-346292344",
+        "DA-787334651",
+        "DA-875104412",
+        "DA-105407461"
+      ],
+      [
+        "DA-749970396",
+        "DA-719902134",
+        "DA-021125915",
+        "DA-212503503",
+        "DA-904792185",
+        "DA-991743486"
+      ],
+      [
+        "DA-115631131",
+        "DA-194719421",
+        "DA-936932774",
+        "DA-601850822",
+        "DA-314052940",
+        "DA-271306135"
+      ]
+    ]
+  }
+}

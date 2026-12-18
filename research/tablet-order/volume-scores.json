@@ -1,0 +1,1396 @@
+{
+  "main/aqa": {
+    "eligible": 706,
+    "n": 775,
+    "movable": 714,
+    "spelling": 194.52832165520906,
+    "expected_spelling": 180.05412810950236,
+    "extra": 3.0322158705740216,
+    "expected_extra": 3.666247522919267,
+    "extra_pairs": 37,
+    "extra_names": 42,
+    "books": {
+      "AQA1": {
+        "n": 211,
+        "eligible": 208,
+        "language": {
+          "ar": 209,
+          "-": 2
+        },
+        "strata": {
+          "-": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 204,
+            "spell": -0.7540797415632686,
+            "extra": -0.2085525507226238
+          }
+        },
+        "movable": 206,
+        "spelling": 67.22376214253438,
+        "expected_spelling": 67.7444303469365,
+        "extra": 0.6041584724343345,
+        "expected_extra": 0.8178590283049634,
+        "extra_pairs": 7,
+        "extra_names": 7
+      },
+      "AQA2": {
+        "n": 64,
+        "eligible": 58,
+        "language": {
+          "ar": 62,
+          "-": 2
+        },
+        "strata": {
+          "-": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 56,
+            "spell": -0.30971902494739945,
+            "extra": 0.2699577245503698
+          }
+        },
+        "movable": 56,
+        "spelling": 16.639073184921592,
+        "expected_spelling": 16.862473156209113,
+        "extra": 0.8716688017115747,
+        "expected_extra": 0.6192549368103277,
+        "extra_pairs": 10,
+        "extra_names": 12
+      },
+      "AQA3": {
+        "n": 4,
+        "eligible": 0,
+        "language": {
+          "ar": 1,
+          "fa": 2,
+          "-": 1
+        },
+        "strata": {
+          "-": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "fa": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          }
+        },
+        "movable": 0,
+        "spelling": 0.0,
+        "expected_spelling": 0.0,
+        "extra": 0.0,
+        "expected_extra": 0.0,
+        "extra_pairs": 0,
+        "extra_names": 0
+      },
+      "AQA4": {
+        "n": 28,
+        "eligible": 22,
+        "language": {
+          "ar": 26,
+          "fa": 1,
+          "-": 1
+        },
+        "strata": {
+          "-": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 21,
+            "spell": 0.06206269515780671,
+            "extra": -0.010723933796612371
+          },
+          "fa": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          }
+        },
+        "movable": 22,
+        "spelling": 10.51087318755214,
+        "expected_spelling": 10.465873984457822,
+        "extra": 0.13958024520684367,
+        "expected_extra": 0.15030417900345605,
+        "extra_pairs": 4,
+        "extra_names": 5
+      },
+      "AQA5": {
+        "n": 162,
+        "eligible": 152,
+        "language": {
+          "ar": 90,
+          "fa": 28,
+          "-": 44
+        },
+        "strata": {
+          "-": {
+            "n": 14,
+            "spell": 1.127015916455595,
+            "extra": -0.048147044542487166
+          },
+          "ar": {
+            "n": 59,
+            "spell": 2.9428935834023884,
+            "extra": -0.06251703438925466
+          },
+          "fa": {
+            "n": 12,
+            "spell": -0.3360994397759104,
+            "extra": 0.0
+          }
+        },
+        "movable": 153,
+        "spelling": 33.203969321721175,
+        "expected_spelling": 27.54313799198492,
+        "extra": 0.3402777777777778,
+        "expected_extra": 0.574537767818892,
+        "extra_pairs": 4,
+        "extra_names": 4
+      },
+      "AQA6": {
+        "n": 134,
+        "eligible": 119,
+        "language": {
+          "ar": 81,
+          "-": 44,
+          "fa": 9
+        },
+        "strata": {
+          "-": {
+            "n": 16,
+            "spell": 0.5129516684705916,
+            "extra": 0.0028947500468769413
+          },
+          "ar": {
+            "n": 53,
+            "spell": 1.823383218151672,
+            "extra": -0.23179760958440065
+          },
+          "fa": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          }
+        },
+        "movable": 122,
+        "spelling": 31.130947910018627,
+        "expected_spelling": 27.282175594437415,
+        "extra": 0.6582970043560318,
+        "expected_extra": 0.8709224640897556,
+        "extra_pairs": 8,
+        "extra_names": 9
+      },
+      "AQA7": {
+        "n": 172,
+        "eligible": 147,
+        "language": {
+          "-": 53,
+          "ar": 99,
+          "fa": 20
+        },
+        "strata": {
+          "-": {
+            "n": 18,
+            "spell": 0.5913958728718169,
+            "extra": -0.0073971348456376325
+          },
+          "ar": {
+            "n": 57,
+            "spell": 1.2951311480903374,
+            "extra": -0.1455285384461625
+          },
+          "fa": {
+            "n": 3,
+            "spell": 0.24999999999999994,
+            "extra": 0.0
+          }
+        },
+        "movable": 155,
+        "spelling": 35.81969590846114,
+        "expected_spelling": 30.156037035476594,
+        "extra": 0.418233569087459,
+        "expected_extra": 0.633369146891872,
+        "extra_pairs": 4,
+        "extra_names": 5
+      }
+    },
+    "spelling_test": {
+      "observed": 194.52832165520903,
+      "null": 180.05394116991755,
+      "sd": 2.948273733223598,
+      "p": 0.0001,
+      "ties": 0
+    },
+    "number_test": {
+      "observed": -0.6340316523452454,
+      "null": -0.2906691774316534,
+      "sd": 0.7053178400503851,
+      "p": 0.7283,
+      "ties": 0
+    }
+  },
+  "main/prayers": {
+    "eligible": 290,
+    "n": 380,
+    "movable": 352,
+    "spelling": 89.42042083048561,
+    "expected_spelling": 83.36253680080239,
+    "extra": 1.9502745002745001,
+    "expected_extra": 2.3903637354407437,
+    "extra_pairs": 14,
+    "extra_names": 15,
+    "books": {
+      "NFR": {
+        "n": 132,
+        "eligible": 121,
+        "language": {
+          "ar": 127,
+          "-": 5
+        },
+        "strata": {
+          "-": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 112,
+            "spell": -1.1686292806110328,
+            "extra": -0.08987049095345814
+          }
+        },
+        "movable": 128,
+        "spelling": 32.98846209061918,
+        "expected_spelling": 33.96437180447218,
+        "extra": 0.7174240174240174,
+        "expected_extra": 0.7147509408339081,
+        "extra_pairs": 5,
+        "extra_names": 5
+      },
+      "ADM1": {
+        "n": 35,
+        "eligible": 17,
+        "language": {
+          "ar": 31,
+          "-": 4
+        },
+        "strata": {
+          "-": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 15,
+            "spell": 1.2144785657798187,
+            "extra": -0.14770795628090522
+          }
+        },
+        "movable": 32,
+        "spelling": 4.235947087865247,
+        "expected_spelling": 3.1928435590854645,
+        "extra": 0.0,
+        "expected_extra": 0.16993572850867744,
+        "extra_pairs": 0,
+        "extra_names": 0
+      },
+      "ADM2": {
+        "n": 39,
+        "eligible": 25,
+        "language": {
+          "ar": 39
+        },
+        "strata": {
+          "ar": {
+            "n": 25,
+            "spell": 0.947334830607201,
+            "extra": 0.0036596391428244113
+          }
+        },
+        "movable": 36,
+        "spelling": 5.893554647966412,
+        "expected_spelling": 4.946219817359211,
+        "extra": 0.24475524475524477,
+        "expected_extra": 0.24109560561242033,
+        "extra_pairs": 2,
+        "extra_names": 2
+      },
+      "ADM3": {
+        "n": 59,
+        "eligible": 41,
+        "language": {
+          "ar": 54,
+          "-": 5
+        },
+        "strata": {
+          "-": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 33,
+            "spell": 3.163456924354633,
+            "extra": -0.1668280109386068
+          }
+        },
+        "movable": 51,
+        "spelling": 22.54036944980208,
+        "expected_spelling": 19.18361466838958,
+        "extra": 0.29166666666666663,
+        "expected_extra": 0.44222979928402145,
+        "extra_pairs": 2,
+        "extra_names": 3
+      },
+      "PMP": {
+        "n": 115,
+        "eligible": 86,
+        "language": {
+          "ar": 111,
+          "-": 4
+        },
+        "strata": {
+          "-": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 83,
+            "spell": 1.8857367494478114,
+            "extra": -0.09258975643981135
+          }
+        },
+        "movable": 105,
+        "spelling": 23.7620875542327,
+        "expected_spelling": 22.075486951495954,
+        "extra": 0.6964285714285714,
+        "expected_extra": 0.8223516612017161,
+        "extra_pairs": 5,
+        "extra_names": 5
+      }
+    },
+    "spelling_test": {
+      "observed": 89.4204208304856,
+      "null": 83.36229985809919,
+      "sd": 2.359882476484321,
+      "p": 0.0061,
+      "ties": 0
+    },
+    "number_test": {
+      "observed": -0.44008923516624315,
+      "null": 0.07787853005781176,
+      "sd": 0.3644304217725094,
+      "p": 0.9122,
+      "ties": 0
+    }
+  },
+  "main/official": {
+    "eligible": 600,
+    "n": 718,
+    "movable": 695,
+    "spelling": 154.83277557422366,
+    "expected_spelling": 144.29720764061338,
+    "extra": 5.3605951011382516,
+    "expected_extra": 5.155719749681284,
+    "extra_pairs": 87,
+    "extra_names": 99,
+    "books": {
+      "DA": {
+        "n": 718,
+        "eligible": 600,
+        "language": {
+          "fa": 88,
+          "-": 344,
+          "ar": 286
+        },
+        "strata": {
+          "-": {
+            "n": 164,
+            "spell": 1.7004458634583157,
+            "extra": 0.08511035195829751
+          },
+          "ar": {
+            "n": 140,
+            "spell": 4.508773990636108,
+            "extra": 0.30613660069002946
+          },
+          "fa": {
+            "n": 12,
+            "spell": 0.09475074889803184,
+            "extra": 0.10464126529231005
+          }
+        },
+        "movable": 695,
+        "spelling": 154.83277557422366,
+        "expected_spelling": 144.29720764061338,
+        "extra": 5.3605951011382516,
+        "expected_extra": 5.155719749681284,
+        "extra_pairs": 87,
+        "extra_names": 99
+      }
+    },
+    "spelling_test": {
+      "observed": 154.83277557422397,
+      "null": 144.32031215836102,
+      "sd": 2.3695455062928046,
+      "p": 0.0001,
+      "ties": 0
+    },
+    "number_test": {
+      "observed": 0.20487535145696797,
+      "null": -0.020381625702338146,
+      "sd": 0.4758254157383622,
+      "p": 0.3264,
+      "ties": 0
+    }
+  },
+  "count/aqa": {
+    "eligible": 629,
+    "n": 775,
+    "movable": 555,
+    "spelling": 166.78285372666866,
+    "expected_spelling": 156.7325735088414,
+    "extra": 2.616724915607565,
+    "expected_extra": 3.373643078895723,
+    "extra_pairs": 26,
+    "extra_names": 26,
+    "books": {
+      "AQA1": {
+        "n": 211,
+        "eligible": 207,
+        "language": {
+          "ar": 209,
+          "-": 2
+        },
+        "strata": {
+          "-": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 203,
+            "spell": -0.9740825922724319,
+            "extra": -0.16364884977259286
+          }
+        },
+        "movable": 198,
+        "spelling": 66.63839628887584,
+        "expected_spelling": 67.46661015527955,
+        "extra": 0.6041584724343345,
+        "expected_extra": 0.7745640789636843,
+        "extra_pairs": 7,
+        "extra_names": 7
+      },
+      "AQA2": {
+        "n": 64,
+        "eligible": 51,
+        "language": {
+          "ar": 62,
+          "-": 2
+        },
+        "strata": {
+          "-": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 51,
+            "spell": -0.3818113475065035,
+            "extra": 0.17892438881569317
+          }
+        },
+        "movable": 45,
+        "spelling": 12.734048030254218,
+        "expected_spelling": 13.115859377760723,
+        "extra": 0.7804852152678239,
+        "expected_extra": 0.6015608264521308,
+        "extra_pairs": 7,
+        "extra_names": 7
+      },
+      "AQA3": {
+        "n": 4,
+        "eligible": 0,
+        "language": {
+          "ar": 1,
+          "fa": 2,
+          "-": 1
+        },
+        "strata": {
+          "-": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "fa": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          }
+        },
+        "movable": 0,
+        "spelling": 0.0,
+        "expected_spelling": 0.0,
+        "extra": 0.0,
+        "expected_extra": 0.0,
+        "extra_pairs": 0,
+        "extra_names": 0
+      },
+      "AQA4": {
+        "n": 28,
+        "eligible": 3,
+        "language": {
+          "ar": 26,
+          "fa": 1,
+          "-": 1
+        },
+        "strata": {
+          "-": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 3,
+            "spell": 0.022414126753749375,
+            "extra": -0.019230769230769232
+          },
+          "fa": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          }
+        },
+        "movable": 2,
+        "spelling": 1.3181712626995645,
+        "expected_spelling": 1.295757135945815,
+        "extra": 0.0,
+        "expected_extra": 0.019230769230769232,
+        "extra_pairs": 0,
+        "extra_names": 0
+      },
+      "AQA5": {
+        "n": 162,
+        "eligible": 142,
+        "language": {
+          "ar": 90,
+          "fa": 28,
+          "-": 44
+        },
+        "strata": {
+          "-": {
+            "n": 13,
+            "spell": 0.7701582368249039,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 56,
+            "spell": 2.2308143473192343,
+            "extra": 0.0004471613820353215
+          },
+          "fa": {
+            "n": 11,
+            "spell": -0.3911111111111111,
+            "extra": 0.0
+          }
+        },
+        "movable": 120,
+        "spelling": 30.559010415892708,
+        "expected_spelling": 26.861900548577633,
+        "extra": 0.3402777777777778,
+        "expected_extra": 0.446490145808895,
+        "extra_pairs": 4,
+        "extra_names": 4
+      },
+      "AQA6": {
+        "n": 134,
+        "eligible": 93,
+        "language": {
+          "ar": 81,
+          "-": 44,
+          "fa": 9
+        },
+        "strata": {
+          "-": {
+            "n": 5,
+            "spell": 0.10323809523809517,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 49,
+            "spell": 1.941653206198696,
+            "extra": -0.2657512796844493
+          },
+          "fa": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          }
+        },
+        "movable": 75,
+        "spelling": 23.971527442764028,
+        "expected_spelling": 20.723735499920153,
+        "extra": 0.5165806337283417,
+        "expected_extra": 1.0096968136644993,
+        "extra_pairs": 5,
+        "extra_names": 5
+      },
+      "AQA7": {
+        "n": 172,
+        "eligible": 133,
+        "language": {
+          "-": 53,
+          "ar": 99,
+          "fa": 20
+        },
+        "strata": {
+          "-": {
+            "n": 13,
+            "spell": 0.366821836852291,
+            "extra": -0.015503875968992248
+          },
+          "ar": {
+            "n": 55,
+            "spell": 1.6808479532285716,
+            "extra": -0.07483513127962682
+          },
+          "fa": {
+            "n": 3,
+            "spell": 0.08333333333333336,
+            "extra": 0.0
+          }
+        },
+        "movable": 115,
+        "spelling": 31.56170028618231,
+        "expected_spelling": 27.26871079135753,
+        "extra": 0.375222816399287,
+        "expected_extra": 0.5221004447757441,
+        "extra_pairs": 3,
+        "extra_names": 3
+      }
+    },
+    "spelling_test": {
+      "observed": 166.78285372666863,
+      "null": 156.74219997127068,
+      "sd": 2.7180183899589605,
+      "p": 0.0001,
+      "ties": 0
+    },
+    "number_test": {
+      "observed": -0.7569181632881578,
+      "null": -0.2547975889764409,
+      "sd": 0.6122440459336147,
+      "p": 0.8146,
+      "ties": 0
+    }
+  },
+  "count/prayers": {
+    "eligible": 276,
+    "n": 380,
+    "movable": 298,
+    "spelling": 86.03259001922483,
+    "expected_spelling": 81.9483775456541,
+    "extra": 1.8053113553113551,
+    "expected_extra": 2.2124861727613414,
+    "extra_pairs": 12,
+    "extra_names": 13,
+    "books": {
+      "NFR": {
+        "n": 132,
+        "eligible": 114,
+        "language": {
+          "ar": 127,
+          "-": 5
+        },
+        "strata": {
+          "-": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 105,
+            "spell": -1.004490079808966,
+            "extra": -0.09298488975191763
+          }
+        },
+        "movable": 112,
+        "spelling": 31.510559703105805,
+        "expected_spelling": 32.2601717759315,
+        "extra": 0.6633699633699633,
+        "expected_extra": 0.685043240757637,
+        "extra_pairs": 4,
+        "extra_names": 4
+      },
+      "ADM1": {
+        "n": 35,
+        "eligible": 17,
+        "language": {
+          "ar": 31,
+          "-": 4
+        },
+        "strata": {
+          "-": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 15,
+            "spell": 1.267044889874973,
+            "extra": -0.13085979584141347
+          }
+        },
+        "movable": 27,
+        "spelling": 4.235947087865247,
+        "expected_spelling": 3.097297259718668,
+        "extra": 0.0,
+        "expected_extra": 0.13085979584141347,
+        "extra_pairs": 0,
+        "extra_names": 0
+      },
+      "ADM2": {
+        "n": 39,
+        "eligible": 23,
+        "language": {
+          "ar": 39
+        },
+        "strata": {
+          "ar": {
+            "n": 23,
+            "spell": 1.0182501594266302,
+            "extra": -0.015028490028489994
+          }
+        },
+        "movable": 22,
+        "spelling": 5.669312223723988,
+        "expected_spelling": 4.651062064297358,
+        "extra": 0.15384615384615385,
+        "expected_extra": 0.16887464387464388,
+        "extra_pairs": 1,
+        "extra_names": 1
+      },
+      "ADM3": {
+        "n": 59,
+        "eligible": 41,
+        "language": {
+          "ar": 54,
+          "-": 5
+        },
+        "strata": {
+          "-": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 33,
+            "spell": 1.8945269244759424,
+            "extra": -0.10623352416342724
+          }
+        },
+        "movable": 45,
+        "spelling": 22.54036944980208,
+        "expected_spelling": 20.59256826690482,
+        "extra": 0.29166666666666663,
+        "expected_extra": 0.4103184914836887,
+        "extra_pairs": 2,
+        "extra_names": 3
+      },
+      "PMP": {
+        "n": 115,
+        "eligible": 81,
+        "language": {
+          "ar": 111,
+          "-": 4
+        },
+        "strata": {
+          "-": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 80,
+            "spell": 0.9374567092592944,
+            "extra": -0.12096142937538708
+          }
+        },
+        "movable": 92,
+        "spelling": 22.07640155472771,
+        "expected_spelling": 21.34727817880175,
+        "extra": 0.6964285714285714,
+        "expected_extra": 0.8173900008039584,
+        "extra_pairs": 5,
+        "extra_names": 5
+      }
+    },
+    "spelling_test": {
+      "observed": 86.03259001922481,
+      "null": 81.96718673521306,
+      "sd": 2.242179758985431,
+      "p": 0.0364,
+      "ties": 0
+    },
+    "number_test": {
+      "observed": -0.40717481744998607,
+      "null": 0.022622642039085986,
+      "sd": 0.3260819360738713,
+      "p": 0.8862,
+      "ties": 0
+    }
+  },
+  "count/official": {
+    "eligible": 578,
+    "n": 718,
+    "movable": 563,
+    "spelling": 146.28602204332418,
+    "expected_spelling": 138.51479246371332,
+    "extra": 5.115829201953726,
+    "expected_extra": 5.052364629086341,
+    "extra_pairs": 81,
+    "extra_names": 91,
+    "books": {
+      "DA": {
+        "n": 718,
+        "eligible": 578,
+        "language": {
+          "fa": 88,
+          "-": 344,
+          "ar": 286
+        },
+        "strata": {
+          "-": {
+            "n": 156,
+            "spell": 1.9076319818415186,
+            "extra": 0.21121801969420173
+          },
+          "ar": {
+            "n": 137,
+            "spell": 3.252686997750173,
+            "extra": -0.006206355201866021
+          },
+          "fa": {
+            "n": 12,
+            "spell": 0.19296816287490604,
+            "extra": 0.08153310104529618
+          }
+        },
+        "movable": 563,
+        "spelling": 146.28602204332418,
+        "expected_spelling": 138.51479246371332,
+        "extra": 5.115829201953726,
+        "expected_extra": 5.052364629086341,
+        "extra_pairs": 81,
+        "extra_names": 91
+      }
+    },
+    "spelling_test": {
+      "observed": 146.2860220433245,
+      "null": 138.51057857212805,
+      "sd": 2.102590644974782,
+      "p": 0.0004,
+      "ties": 0
+    },
+    "number_test": {
+      "observed": 0.06346457286738451,
+      "null": -0.12320948062577022,
+      "sd": 0.39597809679825063,
+      "p": 0.3164,
+      "ties": 0
+    }
+  },
+  "quotes/aqa": {
+    "eligible": 673,
+    "n": 775,
+    "movable": 714,
+    "spelling": 182.04707641512405,
+    "expected_spelling": 167.96777004567028,
+    "extra": 2.8474887472581596,
+    "expected_extra": 3.5019090008065166,
+    "extra_pairs": 33,
+    "extra_names": 36,
+    "books": {
+      "AQA1": {
+        "n": 211,
+        "eligible": 208,
+        "language": {
+          "ar": 209,
+          "-": 2
+        },
+        "strata": {
+          "-": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 204,
+            "spell": -0.7540797415632686,
+            "extra": -0.2085525507226238
+          }
+        },
+        "movable": 206,
+        "spelling": 67.22376214253438,
+        "expected_spelling": 67.7444303469365,
+        "extra": 0.6041584724343345,
+        "expected_extra": 0.8178590283049634,
+        "extra_pairs": 7,
+        "extra_names": 7
+      },
+      "AQA2": {
+        "n": 64,
+        "eligible": 58,
+        "language": {
+          "ar": 62,
+          "-": 2
+        },
+        "strata": {
+          "-": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 56,
+            "spell": -0.30971902494739945,
+            "extra": 0.2699577245503698
+          }
+        },
+        "movable": 56,
+        "spelling": 16.639073184921592,
+        "expected_spelling": 16.862473156209113,
+        "extra": 0.8716688017115747,
+        "expected_extra": 0.6192549368103277,
+        "extra_pairs": 10,
+        "extra_names": 12
+      },
+      "AQA3": {
+        "n": 4,
+        "eligible": 0,
+        "language": {
+          "ar": 1,
+          "fa": 2,
+          "-": 1
+        },
+        "strata": {
+          "-": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "fa": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          }
+        },
+        "movable": 0,
+        "spelling": 0.0,
+        "expected_spelling": 0.0,
+        "extra": 0.0,
+        "expected_extra": 0.0,
+        "extra_pairs": 0,
+        "extra_names": 0
+      },
+      "AQA4": {
+        "n": 28,
+        "eligible": 22,
+        "language": {
+          "ar": 26,
+          "fa": 1,
+          "-": 1
+        },
+        "strata": {
+          "-": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 21,
+            "spell": 0.06206269515780671,
+            "extra": -0.010723933796612371
+          },
+          "fa": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          }
+        },
+        "movable": 22,
+        "spelling": 10.51087318755214,
+        "expected_spelling": 10.465873984457822,
+        "extra": 0.13958024520684367,
+        "expected_extra": 0.15030417900345605,
+        "extra_pairs": 4,
+        "extra_names": 5
+      },
+      "AQA5": {
+        "n": 162,
+        "eligible": 148,
+        "language": {
+          "ar": 90,
+          "fa": 28,
+          "-": 44
+        },
+        "strata": {
+          "-": {
+            "n": 13,
+            "spell": 1.0721340694297852,
+            "extra": -0.048147044542487166
+          },
+          "ar": {
+            "n": 59,
+            "spell": 2.9428935834023884,
+            "extra": -0.06251703438925466
+          },
+          "fa": {
+            "n": 12,
+            "spell": -0.3360994397759104,
+            "extra": 0.0
+          }
+        },
+        "movable": 153,
+        "spelling": 31.897824928480013,
+        "expected_spelling": 26.290051641977385,
+        "extra": 0.3402777777777778,
+        "expected_extra": 0.5582465979750906,
+        "extra_pairs": 4,
+        "extra_names": 4
+      },
+      "AQA6": {
+        "n": 134,
+        "eligible": 102,
+        "language": {
+          "ar": 81,
+          "-": 44,
+          "fa": 9
+        },
+        "strata": {
+          "-": {
+            "n": 10,
+            "spell": 0.45417237647089864,
+            "extra": -0.011904761904761904
+          },
+          "ar": {
+            "n": 53,
+            "spell": 1.823383218151672,
+            "extra": -0.23179760958440065
+          },
+          "fa": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          }
+        },
+        "movable": 122,
+        "spelling": 24.613239209891184,
+        "expected_spelling": 20.919237897228626,
+        "extra": 0.5165806337283417,
+        "expected_extra": 0.7870657978226105,
+        "extra_pairs": 5,
+        "extra_names": 5
+      },
+      "AQA7": {
+        "n": 172,
+        "eligible": 135,
+        "language": {
+          "-": 53,
+          "ar": 99,
+          "fa": 20
+        },
+        "strata": {
+          "-": {
+            "n": 11,
+            "spell": 0.4694348186776767,
+            "extra": -0.011878761878761877
+          },
+          "ar": {
+            "n": 57,
+            "spell": 1.2951311480903374,
+            "extra": -0.1455285384461625
+          },
+          "fa": {
+            "n": 3,
+            "spell": 0.24999999999999994,
+            "extra": 0.0
+          }
+        },
+        "movable": 155,
+        "spelling": 31.16230376174473,
+        "expected_spelling": 25.685703018860842,
+        "extra": 0.375222816399287,
+        "expected_extra": 0.5691784608900682,
+        "extra_pairs": 3,
+        "extra_names": 3
+      }
+    },
+    "spelling_test": {
+      "observed": 182.047076415124,
+      "null": 167.97081323742194,
+      "sd": 2.9126807831224486,
+      "p": 0.0001,
+      "ties": 0
+    },
+    "number_test": {
+      "observed": -0.654420253548357,
+      "null": -0.2962772629927357,
+      "sd": 0.6928169740821888,
+      "p": 0.7364,
+      "ties": 0
+    }
+  },
+  "quotes/prayers": {
+    "eligible": 290,
+    "n": 380,
+    "movable": 352,
+    "spelling": 89.42042083048561,
+    "expected_spelling": 83.36253680080239,
+    "extra": 1.9502745002745001,
+    "expected_extra": 2.3903637354407437,
+    "extra_pairs": 14,
+    "extra_names": 15,
+    "books": {
+      "NFR": {
+        "n": 132,
+        "eligible": 121,
+        "language": {
+          "ar": 127,
+          "-": 5
+        },
+        "strata": {
+          "-": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 112,
+            "spell": -1.1686292806110328,
+            "extra": -0.08987049095345814
+          }
+        },
+        "movable": 128,
+        "spelling": 32.98846209061918,
+        "expected_spelling": 33.96437180447218,
+        "extra": 0.7174240174240174,
+        "expected_extra": 0.7147509408339081,
+        "extra_pairs": 5,
+        "extra_names": 5
+      },
+      "ADM1": {
+        "n": 35,
+        "eligible": 17,
+        "language": {
+          "ar": 31,
+          "-": 4
+        },
+        "strata": {
+          "-": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 15,
+            "spell": 1.2144785657798187,
+            "extra": -0.14770795628090522
+          }
+        },
+        "movable": 32,
+        "spelling": 4.235947087865247,
+        "expected_spelling": 3.1928435590854645,
+        "extra": 0.0,
+        "expected_extra": 0.16993572850867744,
+        "extra_pairs": 0,
+        "extra_names": 0
+      },
+      "ADM2": {
+        "n": 39,
+        "eligible": 25,
+        "language": {
+          "ar": 39
+        },
+        "strata": {
+          "ar": {
+            "n": 25,
+            "spell": 0.947334830607201,
+            "extra": 0.0036596391428244113
+          }
+        },
+        "movable": 36,
+        "spelling": 5.893554647966412,
+        "expected_spelling": 4.946219817359211,
+        "extra": 0.24475524475524477,
+        "expected_extra": 0.24109560561242033,
+        "extra_pairs": 2,
+        "extra_names": 2
+      },
+      "ADM3": {
+        "n": 59,
+        "eligible": 41,
+        "language": {
+          "ar": 54,
+          "-": 5
+        },
+        "strata": {
+          "-": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 33,
+            "spell": 3.163456924354633,
+            "extra": -0.1668280109386068
+          }
+        },
+        "movable": 51,
+        "spelling": 22.54036944980208,
+        "expected_spelling": 19.18361466838958,
+        "extra": 0.29166666666666663,
+        "expected_extra": 0.44222979928402145,
+        "extra_pairs": 2,
+        "extra_names": 3
+      },
+      "PMP": {
+        "n": 115,
+        "eligible": 86,
+        "language": {
+          "ar": 111,
+          "-": 4
+        },
+        "strata": {
+          "-": {
+            "n": 0,
+            "spell": 0.0,
+            "extra": 0.0
+          },
+          "ar": {
+            "n": 83,
+            "spell": 1.8857367494478114,
+            "extra": -0.09258975643981135
+          }
+        },
+        "movable": 105,
+        "spelling": 23.7620875542327,
+        "expected_spelling": 22.075486951495954,
+        "extra": 0.6964285714285714,
+        "expected_extra": 0.8223516612017161,
+        "extra_pairs": 5,
+        "extra_names": 5
+      }
+    },
+    "spelling_test": {
+      "observed": 89.4204208304856,
+      "null": 83.36229985809919,
+      "sd": 2.359882476484321,
+      "p": 0.0061,
+      "ties": 0
+    },
+    "number_test": {
+      "observed": -0.44008923516624315,
+      "null": 0.07787853005781176,
+      "sd": 0.3644304217725094,
+      "p": 0.9122,
+      "ties": 0
+    }
+  },
+  "quotes/official": {
+    "eligible": 417,
+    "n": 718,
+    "movable": 695,
+    "spelling": 94.56513411322668,
+    "expected_spelling": 85.9145865693279,
+    "extra": 3.668392727886026,
+    "expected_extra": 3.3861164280318503,
+    "extra_pairs": 46,
+    "extra_names": 52,
+    "books": {
+      "DA": {
+        "n": 718,
+        "eligible": 417,
+        "language": {
+          "fa": 88,
+          "-": 344,
+          "ar": 286
+        },
+        "strata": {
+          "-": {
+            "n": 68,
+            "spell": 1.2722779761448542,
+            "extra": 0.10929598426149528
+          },
+          "ar": {
+            "n": 136,
+            "spell": 4.811650457549387,
+            "extra": 0.3245566440418619
+          },
+          "fa": {
+            "n": 10,
+            "spell": 0.033234487445382294,
+            "extra": 0.08403250188964474
+          }
+        },
+        "movable": 695,
+        "spelling": 94.56513411322668,
+        "expected_spelling": 85.9145865693279,
+        "extra": 3.668392727886026,
+        "expected_extra": 3.3861164280318503,
+        "extra_pairs": 46,
+        "extra_names": 52
+      }
+    },
+    "spelling_test": {
+      "observed": 94.56513411322678,
+      "null": 85.92731563508575,
+      "sd": 2.228112851000426,
+      "p": 0.0002,
+      "ties": 0
+    },
+    "number_test": {
+      "observed": 0.2822762998541762,
+      "null": 0.14844615489782303,
+      "sd": 0.4259853725008012,
+      "p": 0.3819,
+      "ties": 0
+    }
+  },
+  "holm": {
+    "main/aqa/spelling_test": 0.0006000000000000001,
+    "main/official/spelling_test": 0.0006000000000000001,
+    "main/prayers/spelling_test": 0.0244,
+    "main/official/number_test": 0.9792000000000001,
+    "main/aqa/number_test": 1,
+    "main/prayers/number_test": 1
+  }
+}
