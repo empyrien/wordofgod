@@ -30,7 +30,7 @@ def readers(temp, group, labels):
     assert load(dest) == expected, group
 
 
-def replay(original, folder, commentary, xhtml, temp, resume=False):
+def replay(original, folder, commentary, xhtml, temp, resume=False, editions=None):
     temp.mkdir(exist_ok=True, parents=True)
     if temp == HERE or (not resume and any(temp.iterdir())):
         raise ValueError("Choose a new output directory for the replay")
@@ -117,11 +117,24 @@ def replay(original, folder, commentary, xhtml, temp, resume=False):
     run("spacing", *pair, temp)
     run("spacing_read", *pair, commentary, temp)
     readers(temp, "spacing", ["spacing"])
-    compare(temp)
+    run("convergence", *pair, temp)
+    if editions is not None:
+        run("editions", *pair, editions)
+        run("main_text", *pair, editions)
+    run("divisions", *pair, temp)
+    readers(temp, "divisions", ["divisions"])
+    run("external", *three, temp)
+    run("windows", *pair, temp)
+    run("window_audit", *pair, commentary, temp)
+    compare(temp, editions)
 
 
-def compare(temp):
+def compare(temp, editions):
     pins = sorted(HERE.glob("*.json*"))
+    if editions is None:
+        skip = [p for p in pins if p.name.startswith(("edition-", "body-", "body."))]
+        print("Optional INBA collation not run", [p.name for p in skip])
+        pins = [p for p in pins if p not in skip]
     failed = []
     for f in pins:
         p = temp / f.name
@@ -141,5 +154,12 @@ if __name__ == "__main__":
         action="store_true",
         help="Resume a partial local replay without repeating completed computations",
     )
+    parser.add_argument(
+        "--editions",
+        type=lambda s: Path(s).resolve(),
+        help="Directory of Afnan and published comparison texts for the additional manuscript tests",
+    )
     a = parser.parse_args()
-    replay(a.original, a.collection, a.commentary, a.xhtml, a.output, a.resume)
+    replay(
+        a.original, a.collection, a.commentary, a.xhtml, a.output, a.resume, a.editions
+    )

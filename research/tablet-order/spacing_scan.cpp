@@ -85,6 +85,9 @@ int main() {
             path[i]=(top>=2 ? winner : -1);
         }
         fill(seen.begin(),seen.end(),-1);
+        #ifdef WINDOWS
+        log.clear();
+        #endif
         int longest=0;
         for (int i=0; i<n; ++i) {
             if (path[i]<0) continue;
@@ -94,6 +97,12 @@ int main() {
                 ++count;
             }
             longest=max(longest,count);
+            #ifdef WINDOWS
+            if (count>=6) {
+                int j=i;
+                for (int k=0;k<6;++k,j=path[j]) log.push_back({3,r,i,j});
+            }
+            #endif
         }
         #ifdef CONVERGENCE
         log.clear();
