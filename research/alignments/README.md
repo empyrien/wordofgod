@@ -10,6 +10,7 @@ The [invocations](openings.md) give an example of how one written letter can sup
 
 | Question | Main result |
 |---|---|
+| [When would a reader change direction?](../calendar-turn/README.md) | A new page matched a familiar year-end pair. The predicted change of direction at the third title missed. |
 | [Can geometry determine the order?](gate-month.md) | The two ends leave two best orders. The prayer suggests a direction. [Other lists](calendar-evidence.md) repeat the group in different orders. |
 | [What separates the six titles from the seven?](six-titles.md) | Only one omission gives a connected group or a mean equal to a retained name. [The images](title-copies.md) support both readings. |
 | [Does the index determine which title goes where?](title-order.md) | The other five occur in order in the longer prayer. The place of the repeated title is fitted. |

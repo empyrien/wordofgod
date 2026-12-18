@@ -6,6 +6,8 @@
 
 We knew the quotation before developing this rule. I found no direction from the Báb to combine these operations. This is a reconstruction of a visible passage. A fresh order, a hidden sentence and authorial intent all remain unestablished.
 
+[Follow-up on a new page](../calendar-turn/README.md) · The calendar predicted a familiar phrase. The proposed switch by position missed.
+
 ## What we have to explain
 
 A [Tablet preserved among Bahá’u’lláh’s Writings](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/138668668/1#128315354) quotes the Báb. The six successive titles, here with normalized spelling, are
