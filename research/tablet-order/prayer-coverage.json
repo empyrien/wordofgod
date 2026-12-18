@@ -1,0 +1,331 @@
+{
+  "explore": {
+    "all": {
+      "n": 4473,
+      "languages": {
+        "mixed": 1652,
+        "Ara": 2480,
+        "Per": 341
+      },
+      "any_name": 2830,
+      "distinct_lengths": 1925,
+      "at3000": [],
+      "letters": {
+        "largest": 9,
+        "in_pairs": 2721,
+        "largest_with_names": 6,
+        "groups_of_six": 5,
+        "groups_of_ten": 0,
+        "at100": {}
+      },
+      "full": {
+        "largest": 137,
+        "in_pairs": 4237,
+        "largest_with_names": 85,
+        "groups_of_six": 101,
+        "groups_of_ten": 64,
+        "at100": {
+          "Ara": 3,
+          "mixed": 4
+        }
+      },
+      "ceiling": {
+        "largest": 140,
+        "in_pairs": 4234,
+        "largest_with_names": 83,
+        "groups_of_six": 103,
+        "groups_of_ten": 65,
+        "at100": {
+          "Ara": 2,
+          "mixed": 1
+        }
+      }
+    },
+    "collection": {
+      "n": 71,
+      "languages": {
+        "Ara": 70,
+        "mixed": 1
+      },
+      "any_name": 59,
+      "distinct_lengths": 67,
+      "at3000": [],
+      "letters": {
+        "largest": 2,
+        "in_pairs": 8,
+        "largest_with_names": 2,
+        "groups_of_six": 0,
+        "groups_of_ten": 0,
+        "at100": {}
+      },
+      "full": {
+        "largest": 6,
+        "in_pairs": 54,
+        "largest_with_names": 5,
+        "groups_of_six": 0,
+        "groups_of_ten": 0,
+        "at100": {
+          "Ara": 2
+        }
+      },
+      "ceiling": {
+        "largest": 6,
+        "in_pairs": 56,
+        "largest_with_names": 5,
+        "groups_of_six": 0,
+        "groups_of_ten": 0,
+        "at100": {}
+      }
+    },
+    "address": {
+      "n": 510,
+      "languages": {
+        "Ara": 331,
+        "mixed": 144,
+        "Per": 35
+      },
+      "any_name": 373,
+      "distinct_lengths": 391,
+      "at3000": [],
+      "letters": {
+        "largest": 4,
+        "in_pairs": 136,
+        "largest_with_names": 4,
+        "groups_of_six": 0,
+        "groups_of_ten": 0,
+        "at100": {}
+      },
+      "full": {
+        "largest": 27,
+        "in_pairs": 445,
+        "largest_with_names": 22,
+        "groups_of_six": 15,
+        "groups_of_ten": 10,
+        "at100": {
+          "Ara": 2,
+          "mixed": 1
+        }
+      },
+      "ceiling": {
+        "largest": 26,
+        "in_pairs": 444,
+        "largest_with_names": 23,
+        "groups_of_six": 15,
+        "groups_of_ten": 10,
+        "at100": {
+          "mixed": 1
+        }
+      }
+    },
+    "either": {
+      "n": 522,
+      "languages": {
+        "Ara": 342,
+        "mixed": 145,
+        "Per": 35
+      },
+      "any_name": 383,
+      "distinct_lengths": 398,
+      "at3000": [],
+      "letters": {
+        "largest": 4,
+        "in_pairs": 144,
+        "largest_with_names": 4,
+        "groups_of_six": 0,
+        "groups_of_ten": 0,
+        "at100": {}
+      },
+      "full": {
+        "largest": 27,
+        "in_pairs": 455,
+        "largest_with_names": 23,
+        "groups_of_six": 15,
+        "groups_of_ten": 10,
+        "at100": {
+          "Ara": 2,
+          "mixed": 1
+        }
+      },
+      "ceiling": {
+        "largest": 27,
+        "in_pairs": 456,
+        "largest_with_names": 24,
+        "groups_of_six": 15,
+        "groups_of_ten": 10,
+        "at100": {
+          "mixed": 1
+        }
+      }
+    }
+  },
+  "full": {
+    "all": {
+      "n": 11117,
+      "languages": {
+        "mixed": 4143,
+        "Ara": 6141,
+        "Per": 832,
+        "unknown lang": 1
+      },
+      "any_name": 7015,
+      "distinct_lengths": 3114,
+      "at3000": [
+        "BH00948",
+        "BH01030"
+      ],
+      "letters": {
+        "largest": 21,
+        "in_pairs": 8444,
+        "largest_with_names": 13,
+        "groups_of_six": 190,
+        "groups_of_ten": 17,
+        "at100": {
+          "Per": 1
+        }
+      },
+      "full": {
+        "largest": 302,
+        "in_pairs": 10776,
+        "largest_with_names": 203,
+        "groups_of_six": 205,
+        "groups_of_ten": 129,
+        "at100": {
+          "Ara": 6,
+          "mixed": 7
+        }
+      },
+      "ceiling": {
+        "largest": 298,
+        "in_pairs": 10769,
+        "largest_with_names": 201,
+        "groups_of_six": 199,
+        "groups_of_ten": 129,
+        "at100": {
+          "mixed": 12,
+          "Ara": 5,
+          "Per": 1
+        }
+      }
+    },
+    "collection": {
+      "n": 149,
+      "languages": {
+        "Ara": 148,
+        "mixed": 1
+      },
+      "any_name": 130,
+      "distinct_lengths": 136,
+      "at3000": [],
+      "letters": {
+        "largest": 2,
+        "in_pairs": 26,
+        "largest_with_names": 2,
+        "groups_of_six": 0,
+        "groups_of_ten": 0,
+        "at100": {}
+      },
+      "full": {
+        "largest": 15,
+        "in_pairs": 124,
+        "largest_with_names": 15,
+        "groups_of_six": 6,
+        "groups_of_ten": 3,
+        "at100": {
+          "Ara": 2
+        }
+      },
+      "ceiling": {
+        "largest": 16,
+        "in_pairs": 123,
+        "largest_with_names": 15,
+        "groups_of_six": 6,
+        "groups_of_ten": 3,
+        "at100": {}
+      }
+    },
+    "address": {
+      "n": 1247,
+      "languages": {
+        "Ara": 821,
+        "mixed": 346,
+        "Per": 80
+      },
+      "any_name": 923,
+      "distinct_lengths": 718,
+      "at3000": [],
+      "letters": {
+        "largest": 7,
+        "in_pairs": 585,
+        "largest_with_names": 6,
+        "groups_of_six": 1,
+        "groups_of_ten": 0,
+        "at100": {
+          "Per": 1
+        }
+      },
+      "full": {
+        "largest": 67,
+        "in_pairs": 1151,
+        "largest_with_names": 53,
+        "groups_of_six": 35,
+        "groups_of_ten": 23,
+        "at100": {
+          "Ara": 2,
+          "mixed": 1
+        }
+      },
+      "ceiling": {
+        "largest": 66,
+        "in_pairs": 1150,
+        "largest_with_names": 53,
+        "groups_of_six": 35,
+        "groups_of_ten": 23,
+        "at100": {
+          "mixed": 1
+        }
+      }
+    },
+    "either": {
+      "n": 1269,
+      "languages": {
+        "Ara": 842,
+        "mixed": 347,
+        "Per": 80
+      },
+      "any_name": 942,
+      "distinct_lengths": 727,
+      "at3000": [],
+      "letters": {
+        "largest": 7,
+        "in_pairs": 597,
+        "largest_with_names": 6,
+        "groups_of_six": 1,
+        "groups_of_ten": 0,
+        "at100": {
+          "Per": 1
+        }
+      },
+      "full": {
+        "largest": 67,
+        "in_pairs": 1169,
+        "largest_with_names": 53,
+        "groups_of_six": 36,
+        "groups_of_ten": 23,
+        "at100": {
+          "Ara": 2,
+          "mixed": 1
+        }
+      },
+      "ceiling": {
+        "largest": 66,
+        "in_pairs": 1168,
+        "largest_with_names": 54,
+        "groups_of_six": 36,
+        "groups_of_ten": 23,
+        "at100": {
+          "mixed": 1
+        }
+      }
+    }
+  }
+}
