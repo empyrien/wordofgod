@@ -8,7 +8,7 @@ import subprocess
 import sys
 
 from sentences import HERE
-from materials import load
+from materials import cache, load
 from grade import validate, write_result
 
 
@@ -17,6 +17,26 @@ SHEETS = [
     "016ea4b4539b3638e1a40ca643d336a0d79ddb52927ce390a8246dedbc30cf42",
     "5725f00eb5d90e0449fad165aed6e993af152aa6fca876a3fb64c6880d3040f1",
 ]
+
+
+def check_chart(original):
+    """Re-extract all chart labels from the pinned original paragraphs."""
+    source = {n: text.split() for k, n, text in cache(original) if k == "BB00016"}
+    grid = load(HERE.parent / "last-gate/key.json")["chart"]
+    assert len(grid) == 361
+    assert {(u, g) for u, g, *_ in grid} == {
+        (u, g) for u in range(1, 20) for g in range(1, 20)
+    }
+    for u, g, n, w, *_ in grid:
+        assert n == 46 + 20 * (u - 1) + g
+        row = source[n]
+        words = [
+            row[j + 2]
+            for j in range(len(row) - 3)
+            if row[j : j + 2] == ["قل", "الله"] and row[j + 3] == "فوق"
+        ]
+        assert words == [w], (u, g, n, w, words)
+    print("Checked all 361 chart entries against BB00016.", flush=True)
 
 
 def replay_votes(out):
@@ -106,6 +126,14 @@ def replay(volumes, original, related, collection, quran, legacy, scans, images=
         step("alif", volumes, original, related, quran, out)
         step("joined", volumes, original, related, quran, collection, out)
         step("alternatives", volumes, original, out)
+        for name in ("six_orders", "nineteen_titles", "greatest", "omissions", "mean"):
+            step(name, volumes, original, related, quran, out)
+        check_chart(original)
+        step("chart", out)
+        step("title_place", original, out)
+        step("two_means", volumes, original, related, quran, legacy, out)
+        for name in ("title_order", "repeat_titles", "anchored_end"):
+            step(name, volumes, original, related, quran, out)
 
         files = {p.name for p in PUBLISHED.iterdir() if not p.name.startswith(".")}
         built = {

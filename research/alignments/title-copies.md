@@ -1,0 +1,49 @@
+# What can be checked on the page?
+
+[Six titles](six-titles.md) · [Orders and the long list](six-orders.md) · [Tests of spelling and number](title-tests.md) · [Source URLs, page numbers, cropped areas and hashes](title-images.json)
+
+A witness here is a particular copy or edition. Two sources can derive from the same exemplar. All Arabic in the discussion is lightly standardized for comparison. Uncertain details of dots, hamzas and final letters require a specialist reading. These are observations on visible pages, not a critical edition.
+
+## What the images settle
+
+| Text | Inspect | Reading at issue |
+|---|---|---|
+| [BB00011 ¶129](https://portlandiator.github.io/PI_browser/?id=BB00011&paragraph=129&lang=original) | [Princeton 3, image 18](https://iiif-cloud.princeton.edu/iiif/2/c0%2Fab%2F8c%2Fc0ab8cd3d9124c5b87d555afea8e3266%2Fintermediate_file/full/full/0/default.jpg), folio 14r, bottom left. Continue on [image 19](https://iiif-cloud.princeton.edu/iiif/2/1b%2F86%2F64%2F1b8664e57fad46cdb512a79fc15b84f8%2Fintermediate_file/full/full/0/default.jpg), top right. | العالي العلي الأعلى, with الأعلى again **after** الأبهى at the end. The list contains الأمنع الأرفع in this order. |
+| [BB00171 ¶12](https://portlandiator.github.io/PI_browser/?id=BB00171&paragraph=12&lang=original) | [Princeton 3, image 8](https://iiif-cloud.princeton.edu/iiif/2/a7%2F10%2F32%2Fa710320b0d9f43a6ad1d541473a76bf6%2Fintermediate_file/full/full/0/default.jpg), folio 4r, left, lines 6–7. | **Seven**. الأرفع at the end of one line, الأمنع الأعزّ at the start of the next. Ends الأعلى الأبهى. |
+| Same prayer | [MKI 4511, PDF 14](http://bluefin.live/wp-content/uploads/2024/08/MKI-34-Ae-Arabi-4511.pdf#page=14), lower part, folio 14r, lines 1–2. | **Seven**. Both الأرفع and الأمنع complete the first line. The next starts الأعزّ. Same final pair. |
+| [BH00033 ¶¶78–79](https://portlandiator.github.io/PI_browser/?id=BH00033&paragraph=78&lang=original) | [INBA 31, p. 42](https://www.datocms-assets.com/74307/1659043611-inba_v031.pdf#page=24), lower left, then [p. 43](https://www.datocms-assets.com/74307/1659043611-inba_v031.pdf#page=25), right, lines 2–3. | **Six**. الأرفع ends a line and الأعزّ begins the next. Same final pair. The closing of the quoted passage is visible. |
+| Same quotation in print | [Collected edition, PDF 825, printed p. 786](https://bahai-library.com/bahailib/567.pdf#page=825), first three lines. Compare the [Bahá’í Reference Library paragraph](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/138668668/1#128315354) and [Ocean of Lights](https://oceanoflights.org/bahaullah-pub07-393-fa/). | **Six** in each. This is further evidence for the quoted reading. The editions may be related. |
+
+The standalone prayer and collection of thirty prayers **follow one another in the same volume** at [Princeton](https://catalog.princeton.edu/catalog/99131595489406421). The two passages here are several folios apart. Only the shorter of the two prayers was also checked in a second manuscript. MKI 4511 was available through the inventory’s public HTTP address. The recorded hash identifies the bytes examined. It cannot authenticate that site.
+
+### The witnesses disagree elsewhere too
+
+The [plan](greatest-plan.md) recorded the digital readings before checking the images. The witnesses of the standalone prayer were expected to give seven and the quotation six. The pages confirm this much. In the standalone copies **لم يكن مثله** contrasts with **لم يكن أعلى منه** in the quotation. The first verb appears closer to تريني in the standalone prayer and تزيّن in the quotation, with uncertainty about points. The standalone inventory transcription also has a longer passage mentioning Muḥammad and His family between two mentions of the book of the exalted ones. I do not see that extension at this point in either inspected standalone copy. These are distinct forms of a longer passage.
+
+INBA 19 p. 369 and INBA 32 p. 316, named as possibilities before the check, belong to [a comparison of BH00094](../order-clues/five-quotation.md). They provide no additional witness for the prayer here. The [scope correction](spelling-correction.md) preserves the history.
+
+### Who is speaking?
+
+At the [Library paragraph](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/138668668/1#128315354) a Persian introduction glosses the end of the passage as **تا آنکه منتهی شود باسم اعظم**, roughly “until it reaches the Greatest Name.” It then introduces the Báb’s prayer. In the Arabic request **و تخلقنّ فی مقامها احرف نورانیّة**, the addressee asked to create luminous letters in their place is God. After **انتهی** the explanation resumes. The surrounding prose mentions **این خادم فانی**, roughly “this fleeting servant.” These glosses are working readings.
+
+[Stephen Lambden’s discussion of another section of the same manuscript](https://hurqalya.ucmerced.edu/node/71) describes INBMC 31 pp. 22–45 as a composite Tablet of Bahá’u’lláh and Khádim-Alláh addressed to Áqá Mírzá Áqá. The Library includes the text in Bahá’u’lláh’s Writings. We cannot assign responsibility for the absence of one word in an embedded quotation or infer an instruction to a reader from this evidence.
+
+## The 361 places
+
+Use [BB00016 ¶46 onward](https://portlandiator.github.io/PI_browser/?id=BB00016&paragraph=46&lang=original), the inventory’s *Summary of the Kitáb-i-Asmá’*. Unit I is headed by the month Bahá and II by Jalál. At each address take the X in **قل الله X فوق**. The [rebuild](verify.py) reads all 361 afresh and checks them against the [earlier table](../last-gate/key.json). See especially [¶¶52–56](https://portlandiator.github.io/PI_browser/?id=BB00016&paragraph=52&lang=original), [¶70](https://portlandiator.github.io/PI_browser/?id=BB00016&paragraph=70&lang=original) and [¶¶74–76](https://portlandiator.github.io/PI_browser/?id=BB00016&paragraph=74&lang=original). The only one of the seven positions and two possible additional corners with a corresponding numbered comparison in the longer work is II.10. It gives أرفع. The other eight are missing from that check.
+
+The [Partial Inventory, BB00016](https://bahai-library.com/inventory/BB%2A%26sort%3Dmss-desc/) assigns the summary to the Báb and points to MKI 4491, 316–341. The [Turkish catalogue, item 13236](https://portal.yek.gov.tr/works/search/full/13230?lang_id=en) lists the volume under Bahá’u’lláh, Ali Emiri Arabi 4491, bibliography 154418. The catalogue describes the volume as a whole. We could not examine images of these particular pages. The check of the labels is therefore against the inventory transcription, with the authorship convention of that inventory. This is the most important remaining source check.
+
+## The two readings of a heading and an interlinear title
+
+Two fresh AI contexts of the same model read four fragments each, in different orders without a candidate reading. They did not judge the seven-versus-six question. The recorded summaries are in [title-images.json](title-images.json).
+
+- On Princeton 3 folio 14r the two readers agreed on the order of the three forms of علي. Both tentatively saw المكنون above the writing near المخزون. A tiny preceding mark and where the addition belongs are uncertain. On the following page both favored **الأنور** over the inventory’s **الأقدر**, while agreeing on the reversed final pair. Either reading leaves the connected group unchanged.
+- For [BB00023](https://bahai-library.com/inventory/BB00023/), compare [Princeton 7, image 5](https://iiif-cloud.princeton.edu/iiif/2/58%2Ff4%2F59%2F58f459fa55d64c4f900d10e0f6578edc%2Fintermediate_file/full/full/0/default.jpg), right side at the top. Lighter **هو العالي**, a darker invocation in the middle and lighter material to the left make a continuous reading doubtful. Both favored العظيم at the end. The inventory appears to read الأعلى. Retain both machine matches and give the first more weight.
+- Both gave **هو العلي العالي الأعلى** for [INBA 35, printed p. 41](https://www.datocms-assets.com/74307/1659043003-inba_v035.pdf#page=24), right, toward the bottom. This repeats the positive control in [the earlier comparison](opening-copies.md).
+
+## A separate invocation and a spelling test
+
+The numerical relation in [BH00778](https://portlandiator.github.io/PI_browser/?id=BH00778&paragraph=1&lang=original) depends on which words one counts. In [INBA 48 p. 80](https://www.datocms-assets.com/74307/1659043208-inba_v048.pdf#page=82), line 2, the prayer has بسم الله الأقدس الأمنع الأعزّ العليّ الأعلى. In [INBA 49 p. 180](https://www.datocms-assets.com/74307/1659043036-inba_v049.pdf#page=182), the five epithets occur in material preceding the prayer, with writing to the left and the beginning unclear. In [INBA 92 p. 278](https://www.datocms-assets.com/74307/1659040813-inba_v092-dark.pdf#page=138), lower left, I read بسم followed directly by the epithets without الله. The [Library version of prayer 56](https://www.bahai.org/r/485755758) starts with the body. A heading can disappear or change. No identification of who wrote a heading follows.
+
+For a control outside the two principal inventories, the only mean match in 58 eligible sequences in [‘Abdu’l-Bahá’s inventory](https://portlandiator.github.io/PI_browser/?id=AB10854&paragraph=1&lang=original) is instructive. The [printed page 221, no. 300](https://reference.bahai.org/fa/t/ab/SWA5/swa5-224.html) has **الرحمان** in next-to-last position, with a written alif. Its six full words total 1,980, six times 330. [INBA 84 p. 495, lower prayer](https://www.datocms-assets.com/74307/1659547133-inba_v084.pdf#page=498) reads **الرحمن**, with no full alif there. The total is then 1,979 while six times 329 is 1,974. One common spelling variant changes the verdict. This justifies checking near misses in other copies without silently modifying a text to rescue a result.

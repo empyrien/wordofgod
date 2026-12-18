@@ -2,12 +2,17 @@
 
 [Ranked project findings](../landscape/README.md) · [Sentence index](results/units.tsv) · [All nineteen sectors](sectors.md) · [Known overlap](results/overlap.tsv) · [Replay](replay.md)
 
-**Two new results concern order.** The [invocations](openings.md) give an example of how one written letter can supply a third word in a visible sequence. The [image comparisons](circles.md) show how a complete order can survive changes of content. Varying signs in one band stay in sequence when another band is added and every letter in a row of names changes. With the fifteen less distinctive signs shuffled, three readers matched 13, 15 and 13 of them to their counterparts. Once the existing letters were supplied, one mapping restored three nineteen-letter inscriptions. Neither the signs nor the abjad totals have supplied unknown prose.
+**A longer prayer of the Báb picks out [six titles in a quotation](six-titles.md).** The last eleven names start and end with the same title. Four of the ten different names stand alone in the Báb’s numbered index. The six that touch are precisely the six in the quotation. The mean of their letter values equals the repeated name. [The remaining choice of order](title-order.md) was made with the example visible. [Other passages](title-tests.md) provide no reliable transfer.
+
+The [invocations](openings.md) give an example of how one written letter can supply a third word in a visible sequence. The [image comparisons](circles.md) show how a complete order can survive changes of content. Varying signs in one band stay in sequence when another band is added and every letter in a row of names changes. With the fifteen less distinctive signs shuffled, three readers matched 13, 15 and 13 of them to their counterparts. Once the existing letters were supplied, one mapping restored three nineteen-letter inscriptions. Neither the signs nor the abjad totals have supplied unknown prose.
 
 ### More recent tests
 
 | Question | Main result |
 |---|---|
+| [What separates the six titles from the seven?](six-titles.md) | Only one omission gives a connected group or a mean equal to a retained name. [The images](title-copies.md) support both readings. |
+| [Does the index determine which title goes where?](title-order.md) | The other five occur in order in the longer prayer. The place of the repeated title is fitted. |
+| [What if the three words exchange places?](six-orders.md) | One prayer of the Báb does reverse the first two of three. A second inventory instance is uncertain. |
 | [Why do two invocations have the same shape?](openings.md) | The Báb places two pairs in one clause. Bahá’u’lláh uses both pairs together and expands them in separate invocations. One rule for the third word works on a second family. The difference of 93 stops there. |
 | [Do matching letter groups fix the order of the next pair of names?](patterns.md) | Ordinary phrase order accounts for 14 of 15. The reversal leads to a third name. Five links across different works make a chain only after selecting the vocabulary. |
 | [Does the order of the Báb’s fifteen-letter answer transfer?](orders.md) | Neither the other works nor masked readings support the proposed transfer. Matching the intact pieces of source words removes an apparent signal in both parts of the Hidden Words. |

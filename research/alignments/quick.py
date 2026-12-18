@@ -134,6 +134,111 @@ def overlaps():
     print(len(actual), "flagged paragraphs in", len(intervals), "alignment entries")
 
 
+def title_checks(val, packed):
+    """Verify the grid and numerical claims without the text cache."""
+    from itertools import permutations
+
+    orders = packed("six-orders")
+    assert [r[4] for r in orders["BB"]["plain"]["triples"]] == ["213", "213"]
+    assert [r[4] for r in orders["BH"]["plain"]["triples"]] == 7 * ["123"]
+    assert (
+        packed("nineteen-titles")["tables"]["BB"]["runs"]["stops"]["lengths"]["19"] == 3
+    )
+    long = "الاعلي الامنع الارفع الابدع الاظهر الاقدر الاعز الاجل الاجمل الابهي الاعلي".split()
+    original = read("greatest.json")
+    seven = original["titles"]["7"]
+    six = original["titles"]["quoted"]
+    assert seven[:1] + seven[2:] == six
+    assert [val(w[2:]) for w in seven] == original["values"]["7"]
+    assert sum(map(val, seven)) == 1044 and sum(map(val, six)) == 852 == 6 * val(
+        six[-2]
+    )
+    chart = json.loads((ROOT.parents[1] / "last-gate/key.json").read_bytes())["chart"]
+    counts = Counter(w for _, _, _, w, *_ in chart)
+    lookup = {"ال" + w: (a, b) for a, b, n, w, *_ in chart if counts[w] == 1}
+    assert len(lookup) == 349 and len(chart) == 361
+    names = {v: k for k, v in lookup.items()}
+    assert long[0] == long[-1] == six[-2]
+
+    def touches(a, b):
+        return sum(abs(q - p) for q, p in zip(lookup[a], lookup[b])) == 1
+
+    def connected(seq):
+        past = {seq[0]}
+        while True:
+            new = {v for v in seq if v not in past and any(touches(u, v) for u in past)}
+            if not new:
+                return len(past) == len(seq)
+            past.update(new)
+
+    def balanced(t):
+        return sum(map(val, t)) in [len(t) * val(v) for v in t]
+
+    tests = [seven[:i] + seven[i + 1 :] for i in range(7)]
+    assert [t for t in tests if connected(t)] == [six]
+    assert [t for t in tests if balanced(t)] == [six]
+    # Independently enumerate every subset of the ten distinct names.
+    options = [
+        z
+        for n in range(3, 11)
+        for z in combinations(sorted(set(long)), n)
+        if connected(z)
+    ]
+    assert [set(t) for t in options if balanced(t)] == [set(six)]
+    assert max(map(len, options)) == 6
+    ordered = [w for w in long[1:-1] if w in six]
+    assert ordered == six[:4] + six[-1:]
+    assert ordered[:-1] + [long[0]] + ordered[-1:] == six
+    order_data = Counter(
+        sum(touches(u, v) for u, v in zip(t, t[1:])) for t in permutations(six)
+    )
+    assert {str(k): v for k, v in order_data.items()} == packed("chart")["six"][
+        "permutations"
+    ]
+    # Grow from the named anchor, using coordinates directly.
+    cells = {frozenset([lookup[long[0]]])}
+    for _ in range(5):
+        cells = {
+            z | {(a + dx, b + dy)}
+            for z in cells
+            for a, b in z
+            for dx, dy in [(0, 1), (1, 0), (-1, 0), (0, -1)]
+            if (a + dx, b + dy) in names and (a + dx, b + dy) not in z
+        }
+    found = [
+        {names[u] for u in z}
+        for z in cells
+        if sum(val(names[u]) for u in z) == 6 * val(long[0])
+    ]
+    assert len(cells) == 658 and found == [set(six)]
+    data = packed("repeat-titles")
+    assert data["baselines"]["unique"]["anchor"]["total"] == len(cells)
+    assert not any(t["counts"].get("anchors_pred", 0) for t in data["data"].values())
+    seq = packed("title-order")
+    assert seq["cover"]["any"]["choices"]["penult"]["sets"] == len(found)
+    assert seq["cover"]["any"]["choices"]["penult"]["orders"] == 120
+    assert seq["mean"]["old"]["BB BH"]["other"]["real"] == 4
+    assert not any(
+        row["counts"].get("prediction", 0)
+        for author in packed("anchored-end")["transfers"].values()
+        for key, row in author.items()
+        if key.endswith("-test")
+    )
+    assert packed("omissions")["tests"]["bb_bh"]["unambiguous"]["n"] == 1225
+    assert packed("title-place")["stop"]["interior"]["unambiguous"]["n"] == 1017
+    assert packed("two-means")["collapsed"]["n"]["penult"] == 252
+    assert len(packed("mean")["inventories"]["chart"]["modes"]["exact"]["hidden"]) == 6
+    print(
+        "Unique omission",
+        seven[1],
+        "and connected groups containing",
+        long[0],
+        len(cells),
+        "with the required average",
+        len(found),
+    )
+
+
 def later_checks():
     """Recompute small, transparent checks without the source corpora."""
     import gzip
@@ -254,6 +359,8 @@ def later_checks():
         "and completed forms",
         {k: len(v) for k, v in filled.items()},
     )
+    title_checks(val, packed)
+
     v = packed("name-band")["versions"]
     assert (
         "".join(s[0] for s in v["names"])

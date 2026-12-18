@@ -8,7 +8,7 @@ Run from this directory. All locations use the 18 December 2026 research snapsho
 python3 -B -S quick.py
 ```
 
-This reads the published tables and raw reader assignments. It independently recounts the paired invocations, the 93-point continuation counts, the ordinary pair-order probability, the two names, letter inventory of the fifteen-letter answer, Fāṭima alternatives, the Ankara scores from all 48 original calls, and the ten line sums of each of seven other squares. It independently checks the sentence pair and triple counts, the readable-span tally, all shuffled assignments, the supplied letters, sums and overlap intervals. It does not re-read a photograph or replace the full source check.
+This reads the published tables and raw reader assignments. It checks the [six titles](six-titles.md) by trying all seven omissions and all 720 orders, enumerating every subgroup of the ten names in the longer list, and growing all 658 connected groups of six which contain أعلى. It independently recounts the paired invocations, the 93-point continuation counts, the ordinary pair-order probability, the two names, letter inventory of the fifteen-letter answer, Fāṭima alternatives, the Ankara scores from all 48 original calls, and the ten line sums of each of seven other squares. It independently checks the sentence pair and triple counts, the readable-span tally, all shuffled assignments, the supplied letters, sums and overlap intervals. It does not re-read a photograph or replace the full source check.
 
 ## See the sentences in numerical order
 
@@ -39,7 +39,7 @@ Use the [Tanzil Project](https://tanzil.net/download/) **Simple 1.1** Arabic Qur
 python3.12 -B verify.py "$WORK/volumes" "$WORK/original.tsv" "$WORK/related.tsv" "$PI" "$WORK/simple-full.txt" "$WORK/legacy" "$WORK/scans" --images
 ```
 
-The verifier builds in a separate temporary directory. It validates the known [Bell](geometry.md) and artificial examples, checks the two regenerated masked reading sheets by hash before applying stored judgments, recomputes the original [spoke test](../order-clues/spokes.json), and checks data equality for **71 files** including decompressed JSON and byte-identical TSVs. Original-language corpora, full editions, scans and temporary packets stay with their source or the local reader. The recorded AI judgments, manual image classifications and user-supplied research question are inputs, not independently regenerated observations.
+The verifier builds in a separate temporary directory. It validates the known [Bell](geometry.md) and artificial examples, checks the two regenerated masked reading sheets by hash before applying stored judgments, recomputes the original [spoke test](../order-clues/spokes.json), and checks data equality for **82 files** including decompressed JSON and byte-identical TSVs. Original-language corpora, full editions, scans and temporary packets stay with their source or the local reader. The recorded AI judgments, manual image classifications and user-supplied research question are inputs, not independently regenerated observations.
 
 ## Reader assignments and source checks
 
@@ -101,4 +101,32 @@ python3.12 -B judgments.py "$out"
 
 The stored [anonymous calls](letter-divisions.json) record a yes or no and a list of proposed word lengths. Joining the unaltered strings to the two recorded orders must recreate the shown SHA-256 digests. The joint check counts a continuous sequence of at least four agreed words across the midpoint when both readers accept a connection. A rerun with different readers should be recorded separately.
 
-For the [word forms](patterns.md), [alif sequence](openings.md) and edition comparison, follow the last eight calls of [verify.py](verify.py) from triples through alternatives, with the question data and unseen.json.gz already present. Explicitly keep the same paths for the two staged inventory files, the fourteen volumes, the PI collection and Tanzil Simple. [Opening scans](opening-images.json) are separately recorded inputs for the textual discussion. Their hashes identify the copies read and the crops shown to readers. They are outside the 71-file computation. No calculation transcribes a scan by itself.
+For the [word forms](patterns.md), [alif sequence](openings.md) and edition comparison, follow the eight calls of [verify.py](verify.py) from triples through alternatives, with the question data and unseen.json.gz already present. Explicitly keep the same paths for the two staged inventory files, the fourteen volumes, the PI collection and Tanzil Simple. [Opening scans](opening-images.json) are separately recorded inputs for the textual discussion. Their hashes identify the copies read and the crops shown to readers. They are outside the 82-file computation. No calculation transcribes a scan by itself.
+
+
+## Reconstruct the six names
+
+Run the following from this directory for an independent whole-chart enumeration using only the Python standard library. The default input is [the earlier grid](../last-gate/key.json). The output keeps the failed length restriction as well as the corrected one.
+
+~~~sh
+python3 -B -S chart_audit.py
+python3 -B -S title_figure.py --check
+~~~
+
+The full verifier also extracts all 361 labels from the PI transcription of BB00016 using the frame **قل الله X فوق** at each numbered location. The [image notes](title-images.json) are source checks on the prayers, not part of the 82 regenerated outputs. A masked reading is an observation. Running the calculation again does not supply a second reader.
+
+For just the eleven new numerical files, use the following with the staged files above and NumPy installed. The chart, alphabet, identification of related works and stock vocabulary are taken from the same checkout. The last two legacy readings use the original legacy text directory supplied to verify.py.
+
+~~~sh
+out=$(mktemp -d)
+LEGACY="$WORK/legacy"
+for script in six_orders nineteen_titles greatest omissions mean title_order repeat_titles anchored_end
+do
+  python3.12 -B "${script}.py" "$WORK/volumes" "$WORK/original.tsv" "$WORK/related.tsv" "$WORK/simple-full.txt" "$out"
+done
+python3.12 -B chart.py "$out"
+python3.12 -B title_place.py "$WORK/original.tsv" "$out"
+python3.12 -B two_means.py "$WORK/volumes" "$WORK/original.tsv" "$WORK/related.tsv" "$WORK/simple-full.txt" "$LEGACY" "$out"
+~~~
+
+The plans for the [shared titles](greatest-plan.md), [mean](mean-plan.md), [shape](connected-plan.md), [spelling correction](spelling-correction.md), [position](position-plan.md), [invocations](two-means-plan.md), [order](title-order-plan.md), [repetition](repeat-plan.md) and [endings](anchored-end-plan.md) describe the known examples and the comparisons that followed. The [results](title-tests.md) and [order tests](title-order.md) record the limits on inference.

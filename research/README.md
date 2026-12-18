@@ -1,5 +1,7 @@
 # Reading and reproducing the research
 
+[Ranked findings](landscape/README.md) · [One result per study series](landscape/map.md) · [Test plans](landscape/plans.md) · [Sentence alignments](alignments/README.md) · [Six titles and a repeated name](alignments/six-titles.md)
+
 [Nineteen sections and two spellings of dawn](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/nineteen.md) · [Conserved sequences and the test of 176](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/sequence.md) · [Reproduction](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/sequence.md#reproduction)
 
 [Repeated names across Tablets](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/README.md) · [Two six-work paths](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/paths.md) · [Manuscript sequences](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/witnesses.md) · [Equal invocations](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/arithmetic.md) · [Reproduction](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/reproduction.md)

@@ -2,6 +2,8 @@
 
 [Research shortlist](../landscape/README.md) · [Read the copies](opening-copies.md) · [Why this was tested](patterns.md) · [Calculations](#how-to-check-it)
 
+> **Scope of the order test.** This study requires the short form first. The Báb also uses [a different order](six-orders.md) in a list which led to the [comparison of six titles](six-titles.md).
+
 **The Báb puts two pairs of words in the same clause. Bahá’u’lláh also names the two pairs together. In separate invocations in His Writings, a third word comes between the members of each pair. The two middle words are made in exactly the same way.**
 
 | Passage | First | Word in the middle | Last |
