@@ -37,6 +37,7 @@ class Index:
                 store.extend(ids.setdefault(t, len(ids)) for t in words)
         assert len(set(names)) == len(names)
         self.w = np.frombuffer(store, np.int32)
+        self.words = tuple(ids)
         self.names = names
         self.pars = pars
         self.first = first
