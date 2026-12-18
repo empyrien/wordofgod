@@ -36,6 +36,9 @@ int main() {
         long long once=0, many=0, three=0, forced=0, two=0, hits=0, agreements=0, any=0;
         int maximum=0;
         vector<vector<int>> log;
+        #ifdef CONVERGENCE
+        vector<int> matches;
+        #endif
         for (int i=0; i<n; ++i) {
             touched.clear();
             for (auto [t,b] : tail[i]) {
@@ -72,7 +75,12 @@ int main() {
                 if (r==0) log.push_back({1,i,winner,top});
                 ++forced;
                 if (top>=2) ++two;
-                if (winner==gold[i]) ++hits;
+                if (winner==gold[i]) {
+                    ++hits;
+                    #ifdef CONVERGENCE
+                    matches.push_back(i);
+                    #endif
+                }
             }
             path[i]=(top>=2 ? winner : -1);
         }
@@ -87,6 +95,10 @@ int main() {
             }
             longest=max(longest,count);
         }
+        #ifdef CONVERGENCE
+        log.clear();
+        for (int q : matches) log.push_back({2,r,q,0});
+        #endif
         cout << once << " " << many << " " << three << " " << maximum << " "
              << forced << " " << two << " " << longest << " " << hits << " "
              << agreements << " " << any << " " << log.size() << "\n";

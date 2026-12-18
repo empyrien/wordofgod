@@ -38,7 +38,7 @@ def traces(pin, unit):
     return [(t[0], t[a], t[a + 1]) for t in pin]
 
 
-def scan(exe, seq, gold, vv):
+def scan(exe, seq, gold, vv, events=False):
     h = len(vv[0])
     assert all(len(v) == h for v in vv)
     txt = [f"{len(seq)} {h} {len(vv)}"]
@@ -56,14 +56,17 @@ def scan(exe, seq, gold, vv):
     ).stdout.splitlines()
     lines = iter(data)
     array = []
-    saved = [{}, {}]
+    saved = {} if events else [{}, {}]
     for i in range(len(vv)):
         *row, m = map(int, next(lines).split())
-        assert len(row) == len(COLS) and (not i or m == 0)
+        assert len(row) == len(COLS) and (not i or m == 0 or events)
         array.append(row)
         for _ in range(m):
             tag, a, b, n = map(int, next(lines).split())
-            saved[tag][(a, b)] = n
+            if tag == 2:
+                saved.setdefault(a, []).append(b)
+            else:
+                saved[tag][(a, b)] = n
     assert next(lines, None) is None
     return np.array(array).T, saved
 
