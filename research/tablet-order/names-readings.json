@@ -1,0 +1,3886 @@
+{
+  "results": {
+    "neighbor": {
+      "total": 13,
+      "full1": 0,
+      "full2": 3,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "shuffled": {
+      "total": 13,
+      "full1": 1,
+      "full2": 1,
+      "full_both": 1,
+      "one_short_both": 0,
+      "minimum_2_each_side": 1
+    },
+    "ordered": {
+      "total": 13,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "prose": {
+      "total": 13,
+      "full1": 8,
+      "full2": 12,
+      "full_both": 8,
+      "one_short_both": 4,
+      "minimum_2_each_side": 12
+    }
+  },
+  "items": {
+    "DBFE31": {
+      "batch": "explore",
+      "case": "04579f25cb98651acd1ed3b32c2be51fc263fbfc50a8184b6fc1815eb108a2f6",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00123",
+          10,
+          73,
+          81,
+          81,
+          "القدير"
+        ],
+        [
+          "BH00091",
+          28,
+          82,
+          89,
+          89,
+          "الاسماء"
+        ],
+        [
+          "BH01553",
+          2,
+          108,
+          121,
+          121,
+          "يفعل"
+        ],
+        [
+          "BH08133",
+          3,
+          58,
+          63,
+          63,
+          "ينفعكما"
+        ],
+        [
+          "BH00418",
+          9,
+          72,
+          76,
+          76,
+          "نشهد"
+        ],
+        [
+          "BH01562",
+          5,
+          16,
+          18,
+          18,
+          "ان"
+        ]
+      ],
+      "text": "القدير الاسماء يفعل ينفعكما نشهد ان",
+      "judgments": [
+        [
+          2,
+          5,
+          6,
+          "“We testify that [something].” The verb governs the unfinished complement. The Mighty, the names, he acts, and he benefits you both have no secure links to one another or to the testimony."
+        ],
+        [
+          3,
+          3,
+          6,
+          "He acts, he benefits you two. We testify that … The two verbs can be successive assertions; that introduces the missing content of the testimony."
+        ]
+      ],
+      "overlap": [
+        5,
+        6
+      ]
+    },
+    "BAF282": {
+      "batch": "explore",
+      "case": "04579f25cb98651acd1ed3b32c2be51fc263fbfc50a8184b6fc1815eb108a2f6",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH01553",
+          2,
+          109,
+          122,
+          122,
+          "انه"
+        ],
+        [
+          "BH00123",
+          10,
+          74,
+          82,
+          82,
+          "انه"
+        ],
+        [
+          "BH00418",
+          9,
+          73,
+          77,
+          77,
+          "انه"
+        ],
+        [
+          "BH00091",
+          28,
+          83,
+          90,
+          90,
+          "انه"
+        ],
+        [
+          "BH01562",
+          5,
+          17,
+          19,
+          19,
+          "ربه"
+        ],
+        [
+          "BH08133",
+          3,
+          59,
+          64,
+          64,
+          "انه"
+        ]
+      ],
+      "text": "انه انه انه انه ربه انه",
+      "judgments": [
+        [
+          3,
+          4,
+          5,
+          "“Indeed, He is his lord.” The possessive noun completes that instance of innahu. The other instances have no secure predicate."
+        ],
+        [
+          3,
+          4,
+          6,
+          "Indeed he is his Lord. Indeed he … The last word initiates a new assertion; the referent of his is unspecified."
+        ]
+      ],
+      "overlap": [
+        4,
+        5
+      ]
+    },
+    "99BC1F": {
+      "batch": "explore",
+      "case": "5afb3070ef9a83d6319d872c63e2ac4375b53171e3f7d1aca4f733c198a1f660",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH04348",
+          3,
+          85,
+          95,
+          96,
+          "وانك"
+        ],
+        [
+          "BH00456",
+          15,
+          7,
+          8,
+          8,
+          "انك"
+        ],
+        [
+          "BH00695",
+          4,
+          61,
+          75,
+          75,
+          "الا"
+        ],
+        [
+          "BH00094",
+          40,
+          59,
+          62,
+          62,
+          "انك"
+        ],
+        [
+          "BH02272",
+          10,
+          39,
+          42,
+          42,
+          "انك"
+        ],
+        [
+          "BH01127",
+          6,
+          49,
+          56,
+          56,
+          "انك"
+        ]
+      ],
+      "text": "وانك انك الا انك انك انك",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Repeated “and indeed you” and “except that you,” with no identifiable predicate. Formula openings only."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Repeated indeed you and except or behold without a predicate."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "E2056A": {
+      "batch": "explore",
+      "case": "5afb3070ef9a83d6319d872c63e2ac4375b53171e3f7d1aca4f733c198a1f660",
+      "role": "prose",
+      "loci": [
+        [
+          "BH04348",
+          3,
+          82,
+          91,
+          92,
+          "وانك"
+        ],
+        [
+          "BH04348",
+          3,
+          83,
+          93,
+          93,
+          "انت"
+        ],
+        [
+          "BH04348",
+          3,
+          84,
+          94,
+          94,
+          "الستار"
+        ],
+        [
+          "BH04348",
+          3,
+          85,
+          95,
+          96,
+          "وانك"
+        ],
+        [
+          "BH04348",
+          3,
+          86,
+          97,
+          97,
+          "انت"
+        ],
+        [
+          "BH04348",
+          3,
+          87,
+          98,
+          98,
+          "الرحمن"
+        ]
+      ],
+      "text": "وانك انت الستار وانك انت الرحمن",
+      "judgments": [
+        [
+          3,
+          1,
+          6,
+          "“And indeed You are the Concealer, and indeed You are the All-Merciful.” Two coordinated nominal clauses with emphatic separate pronouns. Familiar devotional diction."
+        ],
+        [
+          3,
+          1,
+          6,
+          "Indeed, you are the Concealer, and indeed, you are the All-Merciful. Each title predicates of you, and wa joins the assertions."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "DAE136": {
+      "batch": "explore",
+      "case": "c6f51df36968084cabca965b676ebcfcb5cf5b95f4945e01c98b24439bdd8711",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH06965",
+          2,
+          98,
+          109,
+          110,
+          "وعلي"
+        ],
+        [
+          "BH00204",
+          31,
+          40,
+          43,
+          43,
+          "لك"
+        ],
+        [
+          "BH08272",
+          2,
+          76,
+          83,
+          83,
+          "جاءك"
+        ],
+        [
+          "BH08461",
+          2,
+          56,
+          60,
+          60,
+          "المقبلين"
+        ],
+        [
+          "BH10110",
+          2,
+          51,
+          63,
+          63,
+          "فزت"
+        ],
+        [
+          "BH01790",
+          6,
+          18,
+          21,
+          21,
+          "ما"
+        ]
+      ],
+      "text": "وعلي لك جاءك المقبلين فزت ما",
+      "judgments": [
+        [
+          3,
+          5,
+          5,
+          "“You/I prevailed.” Vocalization decides the person. Preceding “those approaching” is oblique and cannot readily be the subject of “came to you.” Following mā has no demonstrable function with this intransitive verb."
+        ],
+        [
+          3,
+          2,
+          3,
+          "For you, he came to you. The initial lām can mark the beneficiary and the suffix of came marks the destination; the duplication is awkward."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "A65B71": {
+      "batch": "explore",
+      "case": "04579f25cb98651acd1ed3b32c2be51fc263fbfc50a8184b6fc1815eb108a2f6",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00123",
+          10,
+          74,
+          82,
+          82,
+          "انه"
+        ],
+        [
+          "BH00091",
+          28,
+          83,
+          90,
+          90,
+          "انه"
+        ],
+        [
+          "BH01553",
+          2,
+          109,
+          122,
+          122,
+          "انه"
+        ],
+        [
+          "BH08133",
+          3,
+          59,
+          64,
+          64,
+          "انه"
+        ],
+        [
+          "BH00418",
+          9,
+          73,
+          77,
+          77,
+          "انه"
+        ],
+        [
+          "BH01562",
+          5,
+          17,
+          19,
+          19,
+          "ربه"
+        ]
+      ],
+      "text": "انه انه انه انه انه ربه",
+      "judgments": [
+        [
+          3,
+          5,
+          6,
+          "“Indeed, He is his lord.” The final possessive noun predicates the final innahu. The earlier four copies have no secure attachment."
+        ],
+        [
+          3,
+          5,
+          6,
+          "Indeed, he is his Lord. The possessive pronoun in his Lord has an unspoken referent."
+        ]
+      ],
+      "overlap": [
+        5,
+        6
+      ]
+    },
+    "98C6A3": {
+      "batch": "explore",
+      "case": "d8a5e0ad345022337a1ebe04d6cccc683a6e21fbb50f8b7235772b78b76b151f",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00237",
+          7,
+          48,
+          54,
+          55,
+          "والارضين"
+        ],
+        [
+          "BH00237",
+          7,
+          49,
+          56,
+          56,
+          "لا"
+        ],
+        [
+          "BH00237",
+          7,
+          50,
+          57,
+          57,
+          "اله"
+        ],
+        [
+          "BH00237",
+          7,
+          51,
+          58,
+          58,
+          "الا"
+        ],
+        [
+          "BH00237",
+          7,
+          52,
+          59,
+          59,
+          "هو"
+        ],
+        [
+          "BH00237",
+          7,
+          53,
+          60,
+          60,
+          "العزيز"
+        ]
+      ],
+      "text": "والارضين لا اله الا هو العزيز",
+      "judgments": [
+        [
+          3,
+          2,
+          6,
+          "“There is no god except Him, the Mighty.” A familiar profession followed by a title. Initial “and the earths” appears to carry over from prior text, though a separate oath reading is possible."
+        ],
+        [
+          3,
+          1,
+          6,
+          "… and the earths. There is no god but He, the Mighty. The first word coordinates with something before it; the rest forms the familiar declaration with a concluding title."
+        ]
+      ],
+      "overlap": [
+        2,
+        6
+      ]
+    },
+    "DCB4AA": {
+      "batch": "explore",
+      "case": "c6f51df36968084cabca965b676ebcfcb5cf5b95f4945e01c98b24439bdd8711",
+      "role": "prose",
+      "loci": [
+        [
+          "BH06965",
+          2,
+          94,
+          105,
+          105,
+          "الامر"
+        ],
+        [
+          "BH06965",
+          2,
+          95,
+          106,
+          106,
+          "الحكيم"
+        ],
+        [
+          "BH06965",
+          2,
+          96,
+          107,
+          107,
+          "البهاء"
+        ],
+        [
+          "BH06965",
+          2,
+          97,
+          108,
+          108,
+          "عليك"
+        ],
+        [
+          "BH06965",
+          2,
+          98,
+          109,
+          110,
+          "وعلي"
+        ],
+        [
+          "BH06965",
+          2,
+          99,
+          111,
+          111,
+          "من"
+        ]
+      ],
+      "text": "الامر الحكيم البهاء عليك وعلي من",
+      "judgments": [
+        [
+          3,
+          3,
+          6,
+          "“Glory be upon you and upon whoever [follows].” Wāw coordinates two prepositional predicates. The relative awaits a clause, supplied only illustratively in the translation. “The wise command” remains separate."
+        ],
+        [
+          2,
+          3,
+          6,
+          "Glory be upon you and upon whoever … The two prepositional phrases are joined; the relative clause after whoever is missing. Familiar blessing formula."
+        ]
+      ],
+      "overlap": [
+        3,
+        6
+      ]
+    },
+    "96ED29": {
+      "batch": "explore",
+      "case": "9f36b0a14022ac3dc53cb6ca2b240e1e8b2897ea32f7f09fbe34d245b6a88cea",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH00629",
+          13,
+          34,
+          37,
+          38,
+          "وانك"
+        ],
+        [
+          "BH07089",
+          3,
+          54,
+          63,
+          63,
+          "الا"
+        ],
+        [
+          "BH08015",
+          2,
+          64,
+          70,
+          70,
+          "انك"
+        ],
+        [
+          "BH10427",
+          3,
+          28,
+          31,
+          31,
+          "انك"
+        ],
+        [
+          "BH11092",
+          2,
+          24,
+          33,
+          33,
+          "الا"
+        ],
+        [
+          "BH11144",
+          2,
+          40,
+          42,
+          42,
+          "الا"
+        ]
+      ],
+      "text": "وانك الا انك انك الا الا",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "“And indeed you” and repeated except and “indeed you.” No stated predicate."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Repeated indeed you and except or behold, with no established predicate."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "B9E41B": {
+      "batch": "explore",
+      "case": "8fe31f33a358ef693fe004a3ea56a86fe80806800328739a504146bd976c2fe3",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH01816",
+          3,
+          24,
+          24,
+          24,
+          "ثم"
+        ],
+        [
+          "BH01775",
+          2,
+          44,
+          46,
+          47,
+          "وانزل"
+        ],
+        [
+          "BH05161",
+          1,
+          4,
+          4,
+          5,
+          "والكتاب"
+        ],
+        [
+          "BH03547",
+          4,
+          13,
+          13,
+          13,
+          "ان"
+        ],
+        [
+          "BH08272",
+          2,
+          75,
+          82,
+          82,
+          "ان"
+        ],
+        [
+          "BH03724",
+          1,
+          4,
+          4,
+          4,
+          "هذا"
+        ]
+      ],
+      "text": "ثم وانزل والكتاب ان ان هذا",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "“Then,” “and He sent down,” “and the Book,” two occurrences of “that/indeed,” and “this.” A familiar revelation verb, but no secure join across the successive conjunctions and particles."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Then, and he sent down, and by the Book, that, that, this. Conjunctions and assertion particles have no secure larger join."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "6A008E": {
+      "batch": "explore",
+      "case": "8fe31f33a358ef693fe004a3ea56a86fe80806800328739a504146bd976c2fe3",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH01816",
+          3,
+          25,
+          25,
+          25,
+          "اقرا"
+        ],
+        [
+          "BH01775",
+          2,
+          45,
+          48,
+          48,
+          "معهم"
+        ],
+        [
+          "BH05161",
+          1,
+          5,
+          6,
+          6,
+          "العظيم"
+        ],
+        [
+          "BH03547",
+          4,
+          14,
+          14,
+          14,
+          "الذين"
+        ],
+        [
+          "BH08272",
+          2,
+          76,
+          83,
+          83,
+          "جاءك"
+        ],
+        [
+          "BH03724",
+          1,
+          5,
+          5,
+          5,
+          "كتاب"
+        ]
+      ],
+      "text": "اقرا معهم العظيم الذين جاءك كتاب",
+      "judgments": [
+        [
+          2,
+          1,
+          3,
+          "“Read the great [one or thing] with them.” The adjective can be substantivized as the object. The plural relative and “a book came to you” do not provide a clear continuation."
+        ],
+        [
+          3,
+          1,
+          3,
+          "Read with them the great one. The adjective can be substantival as the direct object; the item to be read is unspecified."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "E159B5": {
+      "batch": "explore",
+      "case": "d8a5e0ad345022337a1ebe04d6cccc683a6e21fbb50f8b7235772b78b76b151f",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00237",
+          7,
+          51,
+          58,
+          58,
+          "الا"
+        ],
+        [
+          "BH01894",
+          5,
+          37,
+          41,
+          41,
+          "انه"
+        ],
+        [
+          "BH05574",
+          2,
+          32,
+          35,
+          36,
+          "وبانه"
+        ],
+        [
+          "BH01244",
+          2,
+          16,
+          19,
+          19,
+          "ربك"
+        ],
+        [
+          "BH00818",
+          16,
+          15,
+          15,
+          15,
+          "انه"
+        ],
+        [
+          "BH02818",
+          4,
+          55,
+          60,
+          60,
+          "انه"
+        ]
+      ],
+      "text": "الا انه وبانه ربك انه انه",
+      "judgments": [
+        [
+          3,
+          3,
+          4,
+          "“And that He is your Lord,” with the prepositional connective literally “and by the fact that.” The preceding “except that he” and following repeated innahu have no secure predicates."
+        ],
+        [
+          3,
+          3,
+          4,
+          "And that he is your Lord. Wa coordinates with something preceding; by or with the fact that is also possible for the bā."
+        ]
+      ],
+      "overlap": [
+        3,
+        4
+      ]
+    },
+    "0893E2": {
+      "batch": "explore",
+      "case": "c6f51df36968084cabca965b676ebcfcb5cf5b95f4945e01c98b24439bdd8711",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH08272",
+          2,
+          75,
+          82,
+          82,
+          "ان"
+        ],
+        [
+          "BH06965",
+          2,
+          97,
+          108,
+          108,
+          "عليك"
+        ],
+        [
+          "BH10110",
+          2,
+          50,
+          62,
+          62,
+          "انك"
+        ],
+        [
+          "BH00204",
+          31,
+          39,
+          42,
+          42,
+          "طوبي"
+        ],
+        [
+          "BH01790",
+          6,
+          17,
+          20,
+          20,
+          "انا"
+        ],
+        [
+          "BH08461",
+          2,
+          55,
+          59,
+          59,
+          "يؤيد"
+        ]
+      ],
+      "text": "ان عليك انك طوبي انا يؤيد",
+      "judgments": [
+        [
+          3,
+          3,
+          4,
+          "“Indeed, you are blessedness.” A literal nominal clause if ṭūbā is treated as an abstract predicate, though the metaphor is uncertain. “Indeed upon you” is unfinished and “I, he supports” does not agree."
+        ],
+        [
+          1,
+          0,
+          0,
+          "That or if, upon you, indeed you, blessedness, I, he supports. No secure join between the pronouns or clauses."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "C5B44C": {
+      "batch": "explore",
+      "case": "5afb3070ef9a83d6319d872c63e2ac4375b53171e3f7d1aca4f733c198a1f660",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH00695",
+          4,
+          61,
+          75,
+          75,
+          "الا"
+        ],
+        [
+          "BH04348",
+          3,
+          85,
+          95,
+          96,
+          "وانك"
+        ],
+        [
+          "BH02272",
+          10,
+          39,
+          42,
+          42,
+          "انك"
+        ],
+        [
+          "BH00456",
+          15,
+          7,
+          8,
+          8,
+          "انك"
+        ],
+        [
+          "BH01127",
+          6,
+          49,
+          56,
+          56,
+          "انك"
+        ],
+        [
+          "BH00094",
+          40,
+          59,
+          62,
+          62,
+          "انك"
+        ]
+      ],
+      "text": "الا وانك انك انك انك انك",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "“Except” followed by “and indeed you” and repeated “indeed you.” No stated predicate."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Except or behold, and indeed you, followed by repetitions of indeed you without a predicate."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "E7C0E0": {
+      "batch": "explore",
+      "case": "c6f51df36968084cabca965b676ebcfcb5cf5b95f4945e01c98b24439bdd8711",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH06965",
+          2,
+          97,
+          108,
+          108,
+          "عليك"
+        ],
+        [
+          "BH00204",
+          31,
+          39,
+          42,
+          42,
+          "طوبي"
+        ],
+        [
+          "BH08272",
+          2,
+          75,
+          82,
+          82,
+          "ان"
+        ],
+        [
+          "BH08461",
+          2,
+          55,
+          59,
+          59,
+          "يؤيد"
+        ],
+        [
+          "BH10110",
+          2,
+          50,
+          62,
+          62,
+          "انك"
+        ],
+        [
+          "BH01790",
+          6,
+          17,
+          20,
+          20,
+          "انا"
+        ]
+      ],
+      "text": "عليك طوبي ان يؤيد انك انا",
+      "judgments": [
+        [
+          3,
+          1,
+          2,
+          "“Blessedness be upon you.” The prepositional predicate is fronted. “That He may support [someone]” is intelligible independently but not securely attached. “Indeed you, I” remains unresolved."
+        ],
+        [
+          2,
+          2,
+          4,
+          "Blessedness that he should support … An can nominalize the following verb; the beneficiary is missing and the blessing construction is unusual."
+        ]
+      ],
+      "overlap": [
+        2,
+        2
+      ]
+    },
+    "D5AC15": {
+      "batch": "explore",
+      "case": "5afb3070ef9a83d6319d872c63e2ac4375b53171e3f7d1aca4f733c198a1f660",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH04348",
+          3,
+          84,
+          94,
+          94,
+          "الستار"
+        ],
+        [
+          "BH00456",
+          15,
+          6,
+          7,
+          7,
+          "اليك"
+        ],
+        [
+          "BH00695",
+          4,
+          60,
+          74,
+          74,
+          "اله"
+        ],
+        [
+          "BH00094",
+          40,
+          58,
+          61,
+          61,
+          "دونك"
+        ],
+        [
+          "BH02272",
+          10,
+          38,
+          41,
+          41,
+          "جمالك"
+        ],
+        [
+          "BH01127",
+          6,
+          48,
+          55,
+          55,
+          "مرة"
+        ]
+      ],
+      "text": "الستار اليك اله دونك جمالك مرة",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "“The Concealer,” “to you,” “god,” “besides you,” “your beauty,” “once.” Local phrases are clear, but no secure clause joins them. Dūnaka can also be exhortative, with an uncertain reading here."
+        ],
+        [
+          3,
+          4,
+          6,
+          "Take your beauty once. Dūnaka can be an imperative expression taking your beauty as object, with once adverbial; the sense is uncertain."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "68354D": {
+      "batch": "explore",
+      "case": "53504ea7780def35bbbba5b97be261a858ddae41398638d4e875d3b12f3d0ca9",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00107",
+          43,
+          32,
+          36,
+          36,
+          "كتابك"
+        ],
+        [
+          "BH00162",
+          33,
+          60,
+          64,
+          64,
+          "قبولك"
+        ],
+        [
+          "BH02791",
+          3,
+          73,
+          83,
+          83,
+          "اله"
+        ],
+        [
+          "BH00585",
+          10,
+          85,
+          94,
+          94,
+          "اله"
+        ],
+        [
+          "BH02576",
+          2,
+          62,
+          69,
+          70,
+          "ويخلق"
+        ],
+        [
+          "BH00679",
+          11,
+          26,
+          33,
+          33,
+          "اراد"
+        ]
+      ],
+      "text": "كتابك قبولك اله اله ويخلق اراد",
+      "judgments": [
+        [
+          3,
+          5,
+          5,
+          "“And He creates.” The verb has an implicit subject and can be used absolutely. “Your book,” “your acceptance,” and the doubled “God” are unattached. “He willed” lacks a join to the verb."
+        ],
+        [
+          3,
+          1,
+          2,
+          "Your book is your acceptance. The possessive nouns can be subject and predicate; their relation is unclear."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "B89B7D": {
+      "batch": "explore",
+      "case": "04579f25cb98651acd1ed3b32c2be51fc263fbfc50a8184b6fc1815eb108a2f6",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00123",
+          10,
+          71,
+          79,
+          79,
+          "انه"
+        ],
+        [
+          "BH00123",
+          10,
+          72,
+          80,
+          80,
+          "لهو"
+        ],
+        [
+          "BH00123",
+          10,
+          73,
+          81,
+          81,
+          "القدير"
+        ],
+        [
+          "BH00123",
+          10,
+          74,
+          82,
+          82,
+          "انه"
+        ],
+        [
+          "BH00123",
+          10,
+          75,
+          83,
+          83,
+          "لهو"
+        ],
+        [
+          "BH00123",
+          10,
+          76,
+          84,
+          84,
+          "القوي"
+        ]
+      ],
+      "text": "انه لهو القدير انه لهو القوي",
+      "judgments": [
+        [
+          3,
+          1,
+          6,
+          "“Indeed, He is the Powerful. Indeed, He is the Strong.” Two complete nominal clauses with emphatic la-huwa and parallel predicative titles. Familiar devotional diction."
+        ],
+        [
+          3,
+          1,
+          6,
+          "Indeed he is surely the Able. Indeed he is surely the Strong. Two complete parallel assertions."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "306F85": {
+      "batch": "explore",
+      "case": "53504ea7780def35bbbba5b97be261a858ddae41398638d4e875d3b12f3d0ca9",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00107",
+          43,
+          30,
+          34,
+          34,
+          "انزلته"
+        ],
+        [
+          "BH00107",
+          43,
+          31,
+          35,
+          35,
+          "في"
+        ],
+        [
+          "BH00107",
+          43,
+          32,
+          36,
+          36,
+          "كتابك"
+        ],
+        [
+          "BH00107",
+          43,
+          33,
+          37,
+          37,
+          "انك"
+        ],
+        [
+          "BH00107",
+          43,
+          34,
+          38,
+          38,
+          "انت"
+        ],
+        [
+          "BH00107",
+          43,
+          35,
+          39,
+          39,
+          "المقتدر"
+        ]
+      ],
+      "text": "انزلته في كتابك انك انت المقتدر",
+      "judgments": [
+        [
+          3,
+          1,
+          6,
+          "“You sent it down in Your book. Indeed, You are the All-Powerful.” Read the verb as second person with object suffix in agreement with the address. The second clause begins afresh with an emphatic pronoun and divine title."
+        ],
+        [
+          3,
+          1,
+          6,
+          "You sent it down in your book. Indeed you are the Powerful. The suffix of sent down refers to an unnamed object; the last three words form an emphatic nominal clause."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "F95EA2": {
+      "batch": "explore",
+      "case": "53504ea7780def35bbbba5b97be261a858ddae41398638d4e875d3b12f3d0ca9",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00107",
+          43,
+          33,
+          37,
+          37,
+          "انك"
+        ],
+        [
+          "BH00162",
+          33,
+          61,
+          65,
+          65,
+          "انك"
+        ],
+        [
+          "BH02791",
+          3,
+          74,
+          84,
+          84,
+          "الا"
+        ],
+        [
+          "BH00585",
+          10,
+          86,
+          95,
+          95,
+          "الا"
+        ],
+        [
+          "BH02576",
+          2,
+          63,
+          71,
+          71,
+          "انك"
+        ],
+        [
+          "BH00679",
+          11,
+          27,
+          34,
+          34,
+          "انك"
+        ]
+      ],
+      "text": "انك انك الا الا انك انك",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Repeated “indeed you” and repeated except without a predicate."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Repeated indeed you and except or behold, with no established predicate."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "97B2F8": {
+      "batch": "explore",
+      "case": "9f36b0a14022ac3dc53cb6ca2b240e1e8b2897ea32f7f09fbe34d245b6a88cea",
+      "role": "prose",
+      "loci": [
+        [
+          "BH07089",
+          3,
+          51,
+          59,
+          60,
+          "والارضين"
+        ],
+        [
+          "BH07089",
+          3,
+          52,
+          61,
+          61,
+          "لا"
+        ],
+        [
+          "BH07089",
+          3,
+          53,
+          62,
+          62,
+          "اله"
+        ],
+        [
+          "BH07089",
+          3,
+          54,
+          63,
+          63,
+          "الا"
+        ],
+        [
+          "BH07089",
+          3,
+          55,
+          64,
+          64,
+          "انت"
+        ],
+        [
+          "BH07089",
+          3,
+          56,
+          65,
+          65,
+          "الامر"
+        ]
+      ],
+      "text": "والارضين لا اله الا انت الامر",
+      "judgments": [
+        [
+          3,
+          2,
+          6,
+          "“There is no god except You, the One who commands,” if read al-āmir as an apposed title. The unvocalized final word could also be “the command.” Initial “and the earths” lacks a clear role in this clause."
+        ],
+        [
+          3,
+          1,
+          6,
+          "… and the earths. There is no god but you, the Commander. The first word coordinates with a preceding expression; the rest is the familiar declaration with a title read al-āmir."
+        ]
+      ],
+      "overlap": [
+        2,
+        6
+      ]
+    },
+    "F336DD": {
+      "batch": "explore",
+      "case": "8fe31f33a358ef693fe004a3ea56a86fe80806800328739a504146bd976c2fe3",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH05161",
+          1,
+          4,
+          4,
+          5,
+          "والكتاب"
+        ],
+        [
+          "BH01816",
+          3,
+          24,
+          24,
+          24,
+          "ثم"
+        ],
+        [
+          "BH08272",
+          2,
+          75,
+          82,
+          82,
+          "ان"
+        ],
+        [
+          "BH01775",
+          2,
+          44,
+          46,
+          47,
+          "وانزل"
+        ],
+        [
+          "BH03724",
+          1,
+          4,
+          4,
+          4,
+          "هذا"
+        ],
+        [
+          "BH03547",
+          4,
+          13,
+          13,
+          13,
+          "ان"
+        ]
+      ],
+      "text": "والكتاب ثم ان وانزل هذا ان",
+      "judgments": [
+        [
+          3,
+          4,
+          5,
+          "“And He sent this down.” The demonstrative is the direct object. The preceding book and then, and the trailing that, do not resolve into the clause."
+        ],
+        [
+          3,
+          4,
+          6,
+          "And he sent down this. Indeed … This can serve as the direct object of sent down; the final inna begins an unfinished assertion."
+        ]
+      ],
+      "overlap": [
+        4,
+        5
+      ]
+    },
+    "2A3BD2": {
+      "batch": "explore",
+      "case": "d8a5e0ad345022337a1ebe04d6cccc683a6e21fbb50f8b7235772b78b76b151f",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH05574",
+          2,
+          32,
+          35,
+          36,
+          "وبانه"
+        ],
+        [
+          "BH00237",
+          7,
+          51,
+          58,
+          58,
+          "الا"
+        ],
+        [
+          "BH00818",
+          16,
+          15,
+          15,
+          15,
+          "انه"
+        ],
+        [
+          "BH01894",
+          5,
+          37,
+          41,
+          41,
+          "انه"
+        ],
+        [
+          "BH02818",
+          4,
+          55,
+          60,
+          60,
+          "انه"
+        ],
+        [
+          "BH01244",
+          2,
+          16,
+          19,
+          19,
+          "ربك"
+        ]
+      ],
+      "text": "وبانه الا انه انه انه ربك",
+      "judgments": [
+        [
+          3,
+          5,
+          6,
+          "“Indeed, he is your Lord.” The final Lord is the predicate of innahu. The earlier particles and pronouns repeat without a clear attachment."
+        ],
+        [
+          3,
+          5,
+          6,
+          "Indeed, he is your Lord. The final innahu has the predicate your Lord; the preceding repeated particles do not establish another clause."
+        ]
+      ],
+      "overlap": [
+        5,
+        6
+      ]
+    },
+    "704F62": {
+      "batch": "explore",
+      "case": "8fe31f33a358ef693fe004a3ea56a86fe80806800328739a504146bd976c2fe3",
+      "role": "prose",
+      "loci": [
+        [
+          "BH01816",
+          3,
+          21,
+          21,
+          21,
+          "هو"
+        ],
+        [
+          "BH01816",
+          3,
+          22,
+          22,
+          22,
+          "العزيز"
+        ],
+        [
+          "BH01816",
+          3,
+          23,
+          23,
+          23,
+          "العليم"
+        ],
+        [
+          "BH01816",
+          3,
+          24,
+          24,
+          24,
+          "ثم"
+        ],
+        [
+          "BH01816",
+          3,
+          25,
+          25,
+          25,
+          "اقرا"
+        ],
+        [
+          "BH01816",
+          3,
+          26,
+          26,
+          26,
+          "ما"
+        ]
+      ],
+      "text": "هو العزيز العليم ثم اقرا ما",
+      "judgments": [
+        [
+          3,
+          1,
+          6,
+          "“He is the Mighty, the Knowing. Then read what [ … ].” The two titles predicate He, and then introduces an imperative with a free relative object whose clause is cut off. Familiar devotional diction."
+        ],
+        [
+          3,
+          1,
+          6,
+          "He is the Mighty, the Knowing. Then read what … Then joins the declaration to an imperative; what opens its missing object clause."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "B6AE7F": {
+      "batch": "explore",
+      "case": "9f36b0a14022ac3dc53cb6ca2b240e1e8b2897ea32f7f09fbe34d245b6a88cea",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH07089",
+          3,
+          53,
+          62,
+          62,
+          "اله"
+        ],
+        [
+          "BH10427",
+          3,
+          27,
+          30,
+          30,
+          "عرشك"
+        ],
+        [
+          "BH00629",
+          13,
+          33,
+          36,
+          36,
+          "السنتهم"
+        ],
+        [
+          "BH11144",
+          2,
+          39,
+          41,
+          41,
+          "اله"
+        ],
+        [
+          "BH08015",
+          2,
+          63,
+          69,
+          69,
+          "جودك"
+        ],
+        [
+          "BH11092",
+          2,
+          23,
+          32,
+          32,
+          "اله"
+        ]
+      ],
+      "text": "اله عرشك السنتهم اله جودك اله",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "“God of your throne” and “God of your bounty” are genitive phrases. “Their tongues” and final “God” have no secure join."
+        ],
+        [
+          1,
+          0,
+          0,
+          "God of your throne; their tongues; God of your generosity; God. Possessive phrases and possible vocatives have no clear predicate."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "9AA909": {
+      "batch": "explore",
+      "case": "53504ea7780def35bbbba5b97be261a858ddae41398638d4e875d3b12f3d0ca9",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH02791",
+          3,
+          74,
+          84,
+          84,
+          "الا"
+        ],
+        [
+          "BH00107",
+          43,
+          33,
+          37,
+          37,
+          "انك"
+        ],
+        [
+          "BH02576",
+          2,
+          63,
+          71,
+          71,
+          "انك"
+        ],
+        [
+          "BH00162",
+          33,
+          61,
+          65,
+          65,
+          "انك"
+        ],
+        [
+          "BH00679",
+          11,
+          27,
+          34,
+          34,
+          "انك"
+        ],
+        [
+          "BH00585",
+          10,
+          86,
+          95,
+          95,
+          "الا"
+        ]
+      ],
+      "text": "الا انك انك انك انك الا",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "“Except” and four copies of “indeed you,” followed by another “except.” No stated predicate."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Repeated except or behold and indeed you without a predicate."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "DCA7CF": {
+      "batch": "explore",
+      "case": "9f36b0a14022ac3dc53cb6ca2b240e1e8b2897ea32f7f09fbe34d245b6a88cea",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH07089",
+          3,
+          54,
+          63,
+          63,
+          "الا"
+        ],
+        [
+          "BH10427",
+          3,
+          28,
+          31,
+          31,
+          "انك"
+        ],
+        [
+          "BH00629",
+          13,
+          34,
+          37,
+          38,
+          "وانك"
+        ],
+        [
+          "BH11144",
+          2,
+          40,
+          42,
+          42,
+          "الا"
+        ],
+        [
+          "BH08015",
+          2,
+          64,
+          70,
+          70,
+          "انك"
+        ],
+        [
+          "BH11092",
+          2,
+          24,
+          33,
+          33,
+          "الا"
+        ]
+      ],
+      "text": "الا انك وانك الا انك الا",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Repeated “except that you,” “and indeed you,” and “except.” No lexical predicate."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Repeated except or behold and indeed you without a predicate."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "885E83": {
+      "batch": "explore",
+      "case": "d8a5e0ad345022337a1ebe04d6cccc683a6e21fbb50f8b7235772b78b76b151f",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00237",
+          7,
+          50,
+          57,
+          57,
+          "اله"
+        ],
+        [
+          "BH01894",
+          5,
+          36,
+          40,
+          40,
+          "الجنية"
+        ],
+        [
+          "BH05574",
+          2,
+          31,
+          33,
+          34,
+          "وبصره"
+        ],
+        [
+          "BH01244",
+          2,
+          15,
+          18,
+          18,
+          "ان"
+        ],
+        [
+          "BH00818",
+          16,
+          14,
+          14,
+          14,
+          "لدنا"
+        ],
+        [
+          "BH02818",
+          4,
+          54,
+          59,
+          59,
+          "عباده"
+        ]
+      ],
+      "text": "اله الجنية وبصره ان لدنا عباده",
+      "judgments": [
+        [
+          3,
+          4,
+          6,
+          "“That with Us are His servants.” The locative is fronted and “His servants” is the delayed noun governed by anna. “God of the female jinn” and “and his sight” or “and he made him see” do not clearly govern it."
+        ],
+        [
+          3,
+          1,
+          6,
+          "O God of the female jinn, make him see that his servants are with us. The first two words can be a vocative without yā; baṣṣirhu is an imperative with suffix and an introduces its content. The designation and the pronouns are uncertain."
+        ]
+      ],
+      "overlap": [
+        4,
+        6
+      ]
+    },
+    "D1921E": {
+      "batch": "reserve",
+      "case": "4b7690206addabf8c09d7e8b6852edc738e710f2f4394094b320f8eff9712333",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00117",
+          19,
+          153,
+          170,
+          170,
+          "تشاء"
+        ],
+        [
+          "BH00767",
+          13,
+          82,
+          93,
+          93,
+          "اله"
+        ],
+        [
+          "BH00264",
+          31,
+          42,
+          46,
+          46,
+          "اله"
+        ],
+        [
+          "BH01713",
+          2,
+          104,
+          114,
+          114,
+          "لايامك"
+        ],
+        [
+          "BH00046",
+          72,
+          46,
+          53,
+          53,
+          "اله"
+        ],
+        [
+          "BH01605",
+          4,
+          57,
+          66,
+          66,
+          "مشيتك"
+        ]
+      ],
+      "text": "تشاء اله اله لايامك اله مشيتك",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "“You will,” repeated “God,” “for your days,” and “God of your will.” The finite verb can finish a preceding context, and final pair is a local genitive phrase, with no secure connection across the row."
+        ],
+        [
+          2,
+          1,
+          6,
+          "… you wish, O God, O God, for your days, O God of your will. The vocatives can interrupt the verb and its purpose or time phrase, though the placement and sense of that phrase are uncertain."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "E49199": {
+      "batch": "reserve",
+      "case": "e1303770f32df57ac949bb6096e426f0cf38be1db3a96fa94b19547a82cbfdef",
+      "role": "prose",
+      "loci": [
+        [
+          "BH01860",
+          5,
+          56,
+          58,
+          58,
+          "امر"
+        ],
+        [
+          "BH01860",
+          5,
+          57,
+          59,
+          59,
+          "محبوب"
+        ],
+        [
+          "BH01860",
+          5,
+          58,
+          60,
+          60,
+          "گردد"
+        ],
+        [
+          "BH01860",
+          5,
+          59,
+          61,
+          61,
+          "انه"
+        ],
+        [
+          "BH01860",
+          5,
+          60,
+          62,
+          62,
+          "لهو"
+        ],
+        [
+          "BH01860",
+          5,
+          61,
+          63,
+          63,
+          "المجيب"
+        ]
+      ],
+      "text": "امر محبوب گردد انه لهو المجيب",
+      "judgments": [
+        [
+          3,
+          1,
+          6,
+          "“May the matter become beloved. Indeed, He is the One who answers.” Persian predicate adjective with gardad, followed by a complete Arabic assertion. The Persian can also be read as a present “becomes beloved.”"
+        ],
+        [
+          3,
+          1,
+          6,
+          "The command becomes beloved. Indeed he is surely the Answerer. Persian gardad predicates the change and the Arabic assertion follows; beloved could also be read in an ezafe phrase, the command of the Beloved."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "9BB897": {
+      "batch": "reserve",
+      "case": "eee6bcbac1aa277be109f7c32bdace7c9f7301a4a387528744ce1df8d08debf2",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH00096",
+          8,
+          70,
+          78,
+          78,
+          "انه"
+        ],
+        [
+          "BH00240",
+          3,
+          44,
+          50,
+          50,
+          "الرحمن"
+        ],
+        [
+          "BH00114",
+          15,
+          54,
+          60,
+          60,
+          "الرحمن"
+        ],
+        [
+          "BH00158",
+          32,
+          59,
+          63,
+          63,
+          "الرحمن"
+        ],
+        [
+          "BH11135",
+          2,
+          40,
+          43,
+          43,
+          "انه"
+        ],
+        [
+          "BH00211",
+          8,
+          52,
+          57,
+          57,
+          "ربك"
+        ]
+      ],
+      "text": "انه الرحمن الرحمن الرحمن انه ربك",
+      "judgments": [
+        [
+          3,
+          1,
+          6,
+          "“Indeed, He is the All-Merciful, the All-Merciful, the All-Merciful. Indeed, He is your Lord.” Repeated title can emphasize the first predicate. The second innahu opens a fresh nominal clause. Familiar devotional diction."
+        ],
+        [
+          3,
+          1,
+          6,
+          "Indeed he is the All-Merciful, the All-Merciful, the All-Merciful. Indeed he is your Lord. The repeated title can be emphatic."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "16B30D": {
+      "batch": "reserve",
+      "case": "f1807e050ea827e040042638115cee7caaac74bae14b9dc2bf7093a93abf510b",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH05546",
+          3,
+          25,
+          28,
+          28,
+          "امره"
+        ],
+        [
+          "BH03521",
+          5,
+          21,
+          21,
+          21,
+          "من"
+        ],
+        [
+          "BH04684",
+          2,
+          30,
+          31,
+          31,
+          "غلبت"
+        ],
+        [
+          "BH06930",
+          2,
+          59,
+          62,
+          62,
+          "اعرف"
+        ],
+        [
+          "BH02264",
+          2,
+          25,
+          26,
+          26,
+          "ان"
+        ],
+        [
+          "BH06059",
+          4,
+          41,
+          43,
+          43,
+          "البهاء"
+        ]
+      ],
+      "text": "امره من غلبت اعرف ان البهاء",
+      "judgments": [
+        [
+          2,
+          4,
+          6,
+          "“Know that the glory [is …].” Read the imperative iʿrif and an as its complementizer. Alternatively “I know,” depending on vocalization. His affair and whoever prevailed/whom you overcame are unattached."
+        ],
+        [
+          2,
+          4,
+          6,
+          "I know that the glory … Know introduces an inna clause; the predicate is missing."
+        ]
+      ],
+      "overlap": [
+        4,
+        6
+      ]
+    },
+    "8E328B": {
+      "batch": "reserve",
+      "case": "4b7690206addabf8c09d7e8b6852edc738e710f2f4394094b320f8eff9712333",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH00264",
+          31,
+          43,
+          47,
+          47,
+          "الا"
+        ],
+        [
+          "BH00117",
+          19,
+          154,
+          171,
+          172,
+          "وانك"
+        ],
+        [
+          "BH00046",
+          72,
+          47,
+          54,
+          54,
+          "الا"
+        ],
+        [
+          "BH00767",
+          13,
+          83,
+          94,
+          94,
+          "الا"
+        ],
+        [
+          "BH01605",
+          4,
+          58,
+          67,
+          67,
+          "انك"
+        ],
+        [
+          "BH01713",
+          2,
+          105,
+          115,
+          115,
+          "انك"
+        ]
+      ],
+      "text": "الا وانك الا الا انك انك",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Repeated except and “indeed you,” including a prefixed conjunction. No stated predicate."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Repeated except or behold and indeed you, with no established predicate."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "06E9AF": {
+      "batch": "reserve",
+      "case": "4b7690206addabf8c09d7e8b6852edc738e710f2f4394094b320f8eff9712333",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00117",
+          19,
+          151,
+          168,
+          168,
+          "علي"
+        ],
+        [
+          "BH00117",
+          19,
+          152,
+          169,
+          169,
+          "ما"
+        ],
+        [
+          "BH00117",
+          19,
+          153,
+          170,
+          170,
+          "تشاء"
+        ],
+        [
+          "BH00117",
+          19,
+          154,
+          171,
+          172,
+          "وانك"
+        ],
+        [
+          "BH00117",
+          19,
+          155,
+          173,
+          173,
+          "انت"
+        ],
+        [
+          "BH00117",
+          19,
+          156,
+          174,
+          174,
+          "المهيمن"
+        ]
+      ],
+      "text": "علي ما تشاء وانك انت المهيمن",
+      "judgments": [
+        [
+          3,
+          1,
+          6,
+          "“Upon whatever You will, and indeed You are the Guardian.” Read first ʿalā governing a free relative with a missing matrix at the left edge. The following coordinated formula includes an emphatic pronoun and a clear predicate."
+        ],
+        [
+          3,
+          1,
+          6,
+          "… over whatever you will, and indeed you are the Guardian. The opening prepositional phrase depends on a preceding expression; wa joins the nominal assertion."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "FF45BE": {
+      "batch": "reserve",
+      "case": "eee6bcbac1aa277be109f7c32bdace7c9f7301a4a387528744ce1df8d08debf2",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00240",
+          3,
+          43,
+          49,
+          49,
+          "ربنا"
+        ],
+        [
+          "BH00158",
+          32,
+          58,
+          62,
+          62,
+          "ربنا"
+        ],
+        [
+          "BH00096",
+          8,
+          69,
+          77,
+          77,
+          "گردي"
+        ],
+        [
+          "BH00211",
+          8,
+          51,
+          56,
+          56,
+          "ان"
+        ],
+        [
+          "BH00114",
+          15,
+          53,
+          59,
+          59,
+          "ربنا"
+        ],
+        [
+          "BH11135",
+          2,
+          39,
+          42,
+          42,
+          "عنده"
+        ]
+      ],
+      "text": "ربنا ربنا گردي ان ربنا عنده",
+      "judgments": [
+        [
+          2,
+          4,
+          6,
+          "“That our Lord has with him [something].” The initial particle governs our Lord, with a locative predicate that may introduce more. The repeated Lord invocation and Persian gardī do not join it."
+        ],
+        [
+          3,
+          4,
+          6,
+          "Indeed our Lord is with him. The possessive pronoun in the locative has no overt referent."
+        ]
+      ],
+      "overlap": [
+        4,
+        6
+      ]
+    },
+    "2A38A5": {
+      "batch": "reserve",
+      "case": "e1303770f32df57ac949bb6096e426f0cf38be1db3a96fa94b19547a82cbfdef",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH01860",
+          5,
+          58,
+          60,
+          60,
+          "گردد"
+        ],
+        [
+          "BH03206",
+          4,
+          22,
+          24,
+          24,
+          "ان"
+        ],
+        [
+          "BH00191",
+          24,
+          50,
+          56,
+          56,
+          "ان"
+        ],
+        [
+          "BH01254",
+          7,
+          88,
+          96,
+          96,
+          "نمايد"
+        ],
+        [
+          "BH00145",
+          13,
+          120,
+          134,
+          134,
+          "نمايند"
+        ],
+        [
+          "BH08458",
+          5,
+          24,
+          26,
+          26,
+          "نفرمايد"
+        ]
+      ],
+      "text": "گردد ان ان نمايد نمايند نفرمايد",
+      "judgments": [
+        [
+          3,
+          3,
+          4,
+          "“He does/shows that.” Persian ān can be the object of namāyad, with subject implicit. The preceding “becomes” and repeated ān, and the following plural verb and negative verb, have no clear links."
+        ],
+        [
+          3,
+          2,
+          4,
+          "That one may show that. The two demonstratives can serve as subject and unmarked object in Persian; the following verbs do not have a secure join."
+        ]
+      ],
+      "overlap": [
+        3,
+        4
+      ]
+    },
+    "FB7911": {
+      "batch": "reserve",
+      "case": "4b7690206addabf8c09d7e8b6852edc738e710f2f4394094b320f8eff9712333",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00117",
+          19,
+          154,
+          171,
+          172,
+          "وانك"
+        ],
+        [
+          "BH00767",
+          13,
+          83,
+          94,
+          94,
+          "الا"
+        ],
+        [
+          "BH00264",
+          31,
+          43,
+          47,
+          47,
+          "الا"
+        ],
+        [
+          "BH01713",
+          2,
+          105,
+          115,
+          115,
+          "انك"
+        ],
+        [
+          "BH00046",
+          72,
+          47,
+          54,
+          54,
+          "الا"
+        ],
+        [
+          "BH01605",
+          4,
+          58,
+          67,
+          67,
+          "انك"
+        ]
+      ],
+      "text": "وانك الا الا انك الا انك",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "“And indeed you” with repeated except and “indeed you.” Formula fragments without a predicate."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Repeated indeed you and except or behold without a predicate."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "551E0F": {
+      "batch": "reserve",
+      "case": "1d0c2af0d3b94d6a10a35ed62060e005eef8291b872f4fb2f73c411b942b417f",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH03701",
+          2,
+          28,
+          29,
+          29,
+          "من"
+        ],
+        [
+          "BH10491",
+          2,
+          55,
+          57,
+          57,
+          "اقبل"
+        ],
+        [
+          "BH02399",
+          5,
+          26,
+          28,
+          28,
+          "في"
+        ],
+        [
+          "BH01829",
+          8,
+          39,
+          45,
+          45,
+          "السلام"
+        ],
+        [
+          "BH01059",
+          11,
+          20,
+          20,
+          20,
+          "اذا"
+        ],
+        [
+          "BH06053",
+          2,
+          23,
+          24,
+          24,
+          "عليا"
+        ]
+      ],
+      "text": "من اقبل في السلام اذا عليا",
+      "judgments": [
+        [
+          2,
+          1,
+          4,
+          "“Whoever approached in peace [ … ].” The relative or conditional man takes the initial verb and prepositional adjunct. If conditional, the consequence is missing. Final idhā and ʿaliyyan or ʿalayyā are unclear."
+        ],
+        [
+          2,
+          1,
+          4,
+          "Whoever approached in peace … Man opens a relative or conditional expression and in peace modifies approached; the outcome is missing."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "A17537": {
+      "batch": "reserve",
+      "case": "8bfa5b51e093d1ae849f5e78385cb9384b47bdad9e96444584a5b8509333a8c6",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH03734",
+          3,
+          24,
+          26,
+          26,
+          "الا"
+        ],
+        [
+          "BH05826",
+          4,
+          30,
+          34,
+          34,
+          "عنايتك"
+        ],
+        [
+          "BH06395",
+          5,
+          12,
+          15,
+          15,
+          "انك"
+        ],
+        [
+          "BH05276",
+          3,
+          73,
+          80,
+          80,
+          "انك"
+        ],
+        [
+          "BH04334",
+          3,
+          74,
+          84,
+          84,
+          "انك"
+        ],
+        [
+          "BH03033",
+          24,
+          72,
+          79,
+          79,
+          "انك"
+        ]
+      ],
+      "text": "الا عنايتك انك انك انك انك",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "“Except Your solicitude” can complete an omitted governing phrase. The remaining copies of “indeed you” have no predicate."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Except for your care, followed by repetitions of indeed you with no predicate."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "F30B72": {
+      "batch": "reserve",
+      "case": "e1303770f32df57ac949bb6096e426f0cf38be1db3a96fa94b19547a82cbfdef",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH00191",
+          24,
+          51,
+          57,
+          57,
+          "ربك"
+        ],
+        [
+          "BH01860",
+          5,
+          59,
+          61,
+          61,
+          "انه"
+        ],
+        [
+          "BH00145",
+          13,
+          121,
+          135,
+          135,
+          "انه"
+        ],
+        [
+          "BH03206",
+          4,
+          23,
+          25,
+          25,
+          "ربك"
+        ],
+        [
+          "BH08458",
+          5,
+          25,
+          27,
+          27,
+          "انه"
+        ],
+        [
+          "BH01254",
+          7,
+          89,
+          97,
+          97,
+          "انه"
+        ]
+      ],
+      "text": "ربك انه انه ربك انه انه",
+      "judgments": [
+        [
+          3,
+          3,
+          4,
+          "“Indeed, He is your Lord.” This pair forms a nominal clause. The initial “your Lord” and other occurrences of innahu have no secure attachment."
+        ],
+        [
+          3,
+          3,
+          4,
+          "Indeed, he is your Lord. Innahu supplies the pronominal subject; the neighboring repetitions lack a further predicate."
+        ]
+      ],
+      "overlap": [
+        3,
+        4
+      ]
+    },
+    "C73C7B": {
+      "batch": "reserve",
+      "case": "f1807e050ea827e040042638115cee7caaac74bae14b9dc2bf7093a93abf510b",
+      "role": "prose",
+      "loci": [
+        [
+          "BH05546",
+          3,
+          21,
+          23,
+          23,
+          "لهو"
+        ],
+        [
+          "BH05546",
+          3,
+          22,
+          24,
+          24,
+          "العزيز"
+        ],
+        [
+          "BH05546",
+          3,
+          23,
+          25,
+          25,
+          "المحبوب"
+        ],
+        [
+          "BH05546",
+          3,
+          24,
+          26,
+          27,
+          "ويرفع"
+        ],
+        [
+          "BH05546",
+          3,
+          25,
+          28,
+          28,
+          "امره"
+        ],
+        [
+          "BH05546",
+          3,
+          26,
+          29,
+          29,
+          "من"
+        ]
+      ],
+      "text": "لهو العزيز المحبوب ويرفع امره من",
+      "judgments": [
+        [
+          3,
+          1,
+          5,
+          "“He indeed is the Mighty, the Beloved, and He raises His Cause.” The epithets form the first predicate and the conjunction joins the following verb clause. Final min can begin an incomplete adjunct."
+        ],
+        [
+          3,
+          1,
+          6,
+          "Truly he is the Mighty, the Beloved, and he raises the cause of whoever … Wa joins predication and action; whoever could instead belong to a following prepositional phrase."
+        ]
+      ],
+      "overlap": [
+        1,
+        5
+      ]
+    },
+    "7D9EB2": {
+      "batch": "reserve",
+      "case": "1d0c2af0d3b94d6a10a35ed62060e005eef8291b872f4fb2f73c411b942b417f",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH03701",
+          2,
+          27,
+          28,
+          28,
+          "يعطي"
+        ],
+        [
+          "BH10491",
+          2,
+          54,
+          56,
+          56,
+          "من"
+        ],
+        [
+          "BH02399",
+          5,
+          25,
+          27,
+          27,
+          "تمسك"
+        ],
+        [
+          "BH01829",
+          8,
+          38,
+          43,
+          44,
+          "ويعرض"
+        ],
+        [
+          "BH01059",
+          11,
+          19,
+          19,
+          19,
+          "انك"
+        ],
+        [
+          "BH06053",
+          2,
+          22,
+          22,
+          23,
+          "وان"
+        ]
+      ],
+      "text": "يعطي من تمسك ويعرض انك وان",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "“He gives to whoever held fast and turns away.” The relative supplies the recipient of gives. Turns away can coordinate with gives with an implicit subject and complement. The two following particles begin unresolved material."
+        ],
+        [
+          3,
+          1,
+          4,
+          "He gives to whoever held fast, and turns away. Man introduces the recipient and its relative verb; wa joins the two main verbs."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "9532B7": {
+      "batch": "reserve",
+      "case": "f1807e050ea827e040042638115cee7caaac74bae14b9dc2bf7093a93abf510b",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH05546",
+          3,
+          24,
+          26,
+          27,
+          "ويرفع"
+        ],
+        [
+          "BH03521",
+          5,
+          20,
+          20,
+          20,
+          "كبر"
+        ],
+        [
+          "BH04684",
+          2,
+          29,
+          30,
+          30,
+          "قد"
+        ],
+        [
+          "BH06930",
+          2,
+          58,
+          61,
+          61,
+          "ان"
+        ],
+        [
+          "BH02264",
+          2,
+          24,
+          24,
+          25,
+          "واردنا"
+        ],
+        [
+          "BH06059",
+          4,
+          40,
+          42,
+          42,
+          "انما"
+        ]
+      ],
+      "text": "ويرفع كبر قد ان واردنا انما",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "“And he raises,” “grew large/pride,” “already/may,” “that/if,” “our newcomer/He sent us in,” “only.” Taking kibar or kibr as the object is possible but semantically underdetermined. No secure join."
+        ],
+        [
+          2,
+          4,
+          6,
+          "Indeed our newcomer only … Inna introduces the subject and innamā can open the missing predicate clause."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "1DA5E6": {
+      "batch": "reserve",
+      "case": "1d0c2af0d3b94d6a10a35ed62060e005eef8291b872f4fb2f73c411b942b417f",
+      "role": "prose",
+      "loci": [
+        [
+          "BH03701",
+          2,
+          24,
+          25,
+          25,
+          "الواحد"
+        ],
+        [
+          "BH03701",
+          2,
+          25,
+          26,
+          26,
+          "العزيز"
+        ],
+        [
+          "BH03701",
+          2,
+          26,
+          27,
+          27,
+          "الودود"
+        ],
+        [
+          "BH03701",
+          2,
+          27,
+          28,
+          28,
+          "يعطي"
+        ],
+        [
+          "BH03701",
+          2,
+          28,
+          29,
+          29,
+          "من"
+        ],
+        [
+          "BH03701",
+          2,
+          29,
+          30,
+          30,
+          "يشاء"
+        ]
+      ],
+      "text": "الواحد العزيز الودود يعطي من يشاء",
+      "judgments": [
+        [
+          3,
+          1,
+          6,
+          "“The One, the Mighty, the Loving, gives to whomever He wills.” The three titles can stand together as subject with the following verbal predicate. Familiar devotional formula."
+        ],
+        [
+          3,
+          1,
+          6,
+          "The One, the Mighty, the Loving, gives whomever he wills. The titles furnish the subject of gives; the verb wills is in the relative clause."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "B8D488": {
+      "batch": "reserve",
+      "case": "f1807e050ea827e040042638115cee7caaac74bae14b9dc2bf7093a93abf510b",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH04684",
+          2,
+          29,
+          30,
+          30,
+          "قد"
+        ],
+        [
+          "BH05546",
+          3,
+          24,
+          26,
+          27,
+          "ويرفع"
+        ],
+        [
+          "BH02264",
+          2,
+          24,
+          24,
+          25,
+          "واردنا"
+        ],
+        [
+          "BH03521",
+          5,
+          20,
+          20,
+          20,
+          "كبر"
+        ],
+        [
+          "BH06059",
+          4,
+          40,
+          42,
+          42,
+          "انما"
+        ],
+        [
+          "BH06930",
+          2,
+          58,
+          61,
+          61,
+          "ان"
+        ]
+      ],
+      "text": "قد ويرفع واردنا كبر انما ان",
+      "judgments": [
+        [
+          3,
+          2,
+          3,
+          "“And He raises our arrival/our newcomer,” or “and our newcomer raises [something],” depending on case. Qad does not naturally precede the conjunction here. The following growth/pride and restrictive particles do not securely join."
+        ],
+        [
+          3,
+          2,
+          5,
+          "And he raises our newcomer. It grew great. The newcomer is the object, and the next verb can be read kabura; only begins a clause whose continuation is missing."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "09F134": {
+      "batch": "reserve",
+      "case": "8bfa5b51e093d1ae849f5e78385cb9384b47bdad9e96444584a5b8509333a8c6",
+      "role": "prose",
+      "loci": [
+        [
+          "BH05826",
+          4,
+          27,
+          31,
+          31,
+          "الي"
+        ],
+        [
+          "BH05826",
+          4,
+          28,
+          32,
+          32,
+          "افق"
+        ],
+        [
+          "BH05826",
+          4,
+          29,
+          33,
+          33,
+          "سماء"
+        ],
+        [
+          "BH05826",
+          4,
+          30,
+          34,
+          34,
+          "عنايتك"
+        ],
+        [
+          "BH05826",
+          4,
+          31,
+          35,
+          35,
+          "انت"
+        ],
+        [
+          "BH05826",
+          4,
+          32,
+          36,
+          36,
+          "الجواد"
+        ]
+      ],
+      "text": "الي افق سماء عنايتك انت الجواد",
+      "judgments": [
+        [
+          3,
+          1,
+          6,
+          "“To the horizon of the heaven of Your solicitude. You are the Generous.” The initial preposition governs a three-noun construct chain with its matrix clipped to the left. The final pronoun and title make a separate complete assertion."
+        ],
+        [
+          3,
+          1,
+          6,
+          "… to the horizon of the heaven of your care. You are the Bountiful. The nested genitives depend on to and belong to a preceding clause; the final two words form a nominal sentence."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "4CEE1D": {
+      "batch": "reserve",
+      "case": "8bfa5b51e093d1ae849f5e78385cb9384b47bdad9e96444584a5b8509333a8c6",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH05826",
+          4,
+          29,
+          33,
+          33,
+          "سماء"
+        ],
+        [
+          "BH05276",
+          3,
+          72,
+          79,
+          79,
+          "لاوليائك"
+        ],
+        [
+          "BH03734",
+          3,
+          23,
+          25,
+          25,
+          "اله"
+        ],
+        [
+          "BH03033",
+          24,
+          71,
+          78,
+          78,
+          "عطائك"
+        ],
+        [
+          "BH06395",
+          5,
+          11,
+          14,
+          14,
+          "اشهد"
+        ],
+        [
+          "BH04334",
+          3,
+          73,
+          82,
+          83,
+          "وعطائك"
+        ]
+      ],
+      "text": "سماء لاوليائك اله عطائك اشهد وعطائك",
+      "judgments": [
+        [
+          3,
+          3,
+          6,
+          "“O God of Your giving, I bear witness, by Your giving.” The opening pair can be a vocative with yā implicit, and last wāw can introduce an oath. If wāw is merely coordinative the oath reading fails. “A heaven for Your friends” is separate."
+        ],
+        [
+          3,
+          1,
+          6,
+          "… a heaven for your friends, O God of your giving. I bear witness, and by your giving … The first phrase can finish a prior statement or stand as an existential; the final wa can introduce an oath whose assertion is missing."
+        ]
+      ],
+      "overlap": [
+        3,
+        6
+      ]
+    },
+    "587F90": {
+      "batch": "reserve",
+      "case": "e1303770f32df57ac949bb6096e426f0cf38be1db3a96fa94b19547a82cbfdef",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH01860",
+          5,
+          59,
+          61,
+          61,
+          "انه"
+        ],
+        [
+          "BH03206",
+          4,
+          23,
+          25,
+          25,
+          "ربك"
+        ],
+        [
+          "BH00191",
+          24,
+          51,
+          57,
+          57,
+          "ربك"
+        ],
+        [
+          "BH01254",
+          7,
+          89,
+          97,
+          97,
+          "انه"
+        ],
+        [
+          "BH00145",
+          13,
+          121,
+          135,
+          135,
+          "انه"
+        ],
+        [
+          "BH08458",
+          5,
+          25,
+          27,
+          27,
+          "انه"
+        ]
+      ],
+      "text": "انه ربك ربك انه انه انه",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "“Indeed, He is your Lord, your Lord.” Exact repetition can emphasize the predicate. The remaining three occurrences of innahu have no predicate."
+        ],
+        [
+          3,
+          1,
+          3,
+          "Indeed, he is your Lord, your Lord. The second occurrence can emphasize the first predicate."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "FC3C76": {
+      "batch": "reserve",
+      "case": "eee6bcbac1aa277be109f7c32bdace7c9f7301a4a387528744ce1df8d08debf2",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00240",
+          3,
+          41,
+          47,
+          47,
+          "حضرتكم"
+        ],
+        [
+          "BH00240",
+          3,
+          42,
+          48,
+          48,
+          "ان"
+        ],
+        [
+          "BH00240",
+          3,
+          43,
+          49,
+          49,
+          "ربنا"
+        ],
+        [
+          "BH00240",
+          3,
+          44,
+          50,
+          50,
+          "الرحمن"
+        ],
+        [
+          "BH00240",
+          3,
+          45,
+          51,
+          51,
+          "لهو"
+        ],
+        [
+          "BH00240",
+          3,
+          46,
+          52,
+          52,
+          "المعطي"
+        ]
+      ],
+      "text": "حضرتكم ان ربنا الرحمن لهو المعطي",
+      "judgments": [
+        [
+          3,
+          2,
+          6,
+          "“Indeed, our Lord, the All-Merciful, is assuredly the Giver.” The title apposes the governed noun or qualifies it, and la-huwa emphasizes the predication. Initial “your presence” or the Persian honorific phrase is unattached."
+        ],
+        [
+          3,
+          1,
+          6,
+          "… your presence. Indeed our Lord, the All-Merciful, is surely the Giver. The first word can be a preceding address or sentence fragment; the final title predicates of our Lord."
+        ]
+      ],
+      "overlap": [
+        2,
+        6
+      ]
+    },
+    "673604": {
+      "batch": "reserve",
+      "case": "eee6bcbac1aa277be109f7c32bdace7c9f7301a4a387528744ce1df8d08debf2",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00240",
+          3,
+          44,
+          50,
+          50,
+          "الرحمن"
+        ],
+        [
+          "BH00158",
+          32,
+          59,
+          63,
+          63,
+          "الرحمن"
+        ],
+        [
+          "BH00096",
+          8,
+          70,
+          78,
+          78,
+          "انه"
+        ],
+        [
+          "BH00211",
+          8,
+          52,
+          57,
+          57,
+          "ربك"
+        ],
+        [
+          "BH00114",
+          15,
+          54,
+          60,
+          60,
+          "الرحمن"
+        ],
+        [
+          "BH11135",
+          2,
+          40,
+          43,
+          43,
+          "انه"
+        ]
+      ],
+      "text": "الرحمن الرحمن انه ربك الرحمن انه",
+      "judgments": [
+        [
+          3,
+          3,
+          5,
+          "“Indeed, He is your Lord, the All-Merciful.” The title apposes Lord or is a second predicate. The same title twice before this reads as an invocation. Final innahu has no following predicate."
+        ],
+        [
+          3,
+          3,
+          6,
+          "Indeed your Lord is the All-Merciful. Indeed he … The first assertion has your Lord as subject and the title as predicate; the last word starts an unfinished assertion."
+        ]
+      ],
+      "overlap": [
+        3,
+        5
+      ]
+    },
+    "8737D6": {
+      "batch": "reserve",
+      "case": "8bfa5b51e093d1ae849f5e78385cb9384b47bdad9e96444584a5b8509333a8c6",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH05826",
+          4,
+          30,
+          34,
+          34,
+          "عنايتك"
+        ],
+        [
+          "BH05276",
+          3,
+          73,
+          80,
+          80,
+          "انك"
+        ],
+        [
+          "BH03734",
+          3,
+          24,
+          26,
+          26,
+          "الا"
+        ],
+        [
+          "BH03033",
+          24,
+          72,
+          79,
+          79,
+          "انك"
+        ],
+        [
+          "BH06395",
+          5,
+          12,
+          15,
+          15,
+          "انك"
+        ],
+        [
+          "BH04334",
+          3,
+          74,
+          84,
+          84,
+          "انك"
+        ]
+      ],
+      "text": "عنايتك انك الا انك انك انك",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "“Your solicitude” followed by repeated “indeed you” with an intervening except. The initial noun has no secure relation to the particles."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Your care, then repeated indeed you and except or behold with no established predicate."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "45C10A": {
+      "batch": "reserve",
+      "case": "1d0c2af0d3b94d6a10a35ed62060e005eef8291b872f4fb2f73c411b942b417f",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH02399",
+          5,
+          25,
+          27,
+          27,
+          "تمسك"
+        ],
+        [
+          "BH03701",
+          2,
+          27,
+          28,
+          28,
+          "يعطي"
+        ],
+        [
+          "BH01059",
+          11,
+          19,
+          19,
+          19,
+          "انك"
+        ],
+        [
+          "BH10491",
+          2,
+          54,
+          56,
+          56,
+          "من"
+        ],
+        [
+          "BH06053",
+          2,
+          22,
+          22,
+          23,
+          "وان"
+        ],
+        [
+          "BH01829",
+          8,
+          38,
+          43,
+          44,
+          "ويعرض"
+        ]
+      ],
+      "text": "تمسك يعطي انك من وان ويعرض",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "“Held fast/hold fast,” “he gives,” “indeed you,” “who/from,” “and that/if,” “and he turns away.” Familiar verbs, but the particles interrupt their expected joins."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Held fast, he gives, indeed you, from or whoever, and if, and he turns away. The verbs and particles lack secure connections."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    }
+  }
+}
