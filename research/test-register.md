@@ -3007,3 +3007,55 @@ The two word predictions are distinguished from the later comparison with inheri
 - **No eligible ordered pair in BH.** The corresponding inheritance amounts occur without this pair of words.
 - **Statistical significance** · Descriptive comparison on previously studied material. Six ordered pairs in five BB paragraphs including incidental occurrences. Zero in BH.
 - **Previously known?** The Báb supplied the two words.. Requires whole words with optional definite articles, in order, inside one paragraph.
+
+## Following the Báb’s names through nineteen figures
+
+A documented direction of reading, a separate exploratory count of nineteen occurrences and the evidence needed to tell them apart.
+
+### [Can one position be followed through all nineteen figures?](https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md)
+
+- **Eleven series of nineteen distinct labels each.** The Báb gives eleven Váḥids of names and nineteen figures. In BH00132 Bahá’u’lláh gives the first three names in line 11 and names the final term with the article.
+- **Statistical significance** · Descriptive comparison on previously studied material. 209 positions. The two named endpoints in figure 5 occur on different lines.
+- **Previously known?** The commentary and grid had been studied. Reorganized here in full by line.. The table supplies the other names. The terminal expression includes an additional هو. No unique identification of the nineteen in ¶1151.
+
+### [Does the Báb associate the fifth stage with inheritance elsewhere in the same work?](https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md)
+
+- **The enumeration pauses at five to mention inheritance.** BB00005 ¶1459 mentions the division of inheritances after the fifth by the fifth. Paragraph 1461 takes up the sixth and continues to nineteen.
+- **Statistical significance** · Descriptive comparison on previously studied material. One direct textual connection in addition to the earlier seven amounts.
+- **Previously known?** Earlier comparison of the endpoint locations and shares.. This corroborates the context. It gives no selection of nineteen names.
+
+### [Do the two names delimit nineteen places in ordinary traversals of the transcribed grid?](https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md)
+
+- **The names enclose nine or 189 entries.** Both exact words occur only in figure 5. No one-per-figure selection can include both. The extra 540 at 15.5 has a different spelling.
+- **Statistical significance** · Descriptive comparison on previously studied material. 16 straight or alternating orders across the two axes. Neither 17 nor 19 interior positions.
+- **Previously known?** The earlier report had checked figure 5 directly.. The fixed endpoints are علم and مقت in the Ocean of Lights table. Literal sums give the same result.
+
+### [Are nineteen intermediate numbers recoverable by range, equal increments or one per figure?](https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md)
+
+- **The first figure falls entirely below 140.** The recorded values lack five of the nineteen required steps of twenty between 140 and 540. The letter sums lack the same five.
+- **Statistical significance** · Descriptive comparison on previously studied material. 88 cells with 57 distinct intermediate numerals. The exact products miss six steps.
+- **Previously known?** Both limits were known.. Range and step comparisons keep the two limits fixed.
+
+### [Does a separate list run from علم to مقت across paragraph boundaries?](https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md)
+
+- **No qualifying span.** Allowed definite articles and tested words and marked invocations separately, within each representative work.
+- **Statistical significance** · Descriptive comparison on previously studied material. 617 BB and 11,414 BH representatives. Neither 19 inclusive nor 19 interior units.
+- **Previously known?** Extends the earlier within-paragraph check.. Literal normalized tokens or permissive يا and ويا markers. Joined words, unmarked invocations and missing texts limit coverage.
+
+### [Can the nine interior numerals of figure 5 select nineteen entries across the whole table?](https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md)
+
+- **Nineteen occurrences of thirteen names in eight figures.** The same lookup on figure 9 also gives 19. Only 17 entries agree with the selected numbers by letter sum. Matching the nine spellings directly gives 14 occurrences.
+- **Statistical significance** · Descriptive comparison on previously studied material. Two of 19 figures. Omitting any pair of lines gives 19 in 96 of 1,045 correlated cases.
+- **Previously known?** Observed after inspecting the labels and counts. Exploratory.. Ocean of Lights. No independent order, source instruction or significance claim.
+
+### [Which differences from the multiplication rule affect the count?](https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md)
+
+- **Three positions remove exactly three matches.** The ideal products give 22 matches. The prior shifts in lines 7 and 5 alone reproduce all nineteen recorded locations.
+- **Statistical significance** · Descriptive comparison on previously studied material. 7.7, 8.7 and 10.5. The last recorded value is one below the shifted model.
+- **Previously known?** The two shifts had been studied before the repeated-number lookup.. Consequences of repeated addition can be dependent. The count does not establish intention.
+
+### [Is the nineteen-position selection stable across copies?](https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md)
+
+- **Two discrepancies account for seventeen matches in PI.** The lower group of figure 10 is absent in PI and 15.1 gives 720. The print supports 480 at 10.6 and 420 at 15.1. The reading of Princeton 3.7 is uncertain.
+- **Statistical significance** · Descriptive comparison on previously studied material. 203 comparable positions, five differing numerals and one differing label. No verified independent total.
+- **Previously known?** Follows up the exploratory count and the earlier Princeton check.. Corrected the direction of the upper PI number groups for 11–19. The earlier fifth-figure comparisons are unchanged.

@@ -6273,5 +6273,109 @@
         "evidence": "https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/fifth.md"
       }
     ]
+  },
+  {
+    "title": "Following the Báb’s names through nineteen figures",
+    "note": "A documented direction of reading, a separate exploratory count of nineteen occurrences and the evidence needed to tell them apart.",
+    "rows": [
+      {
+        "method": "manuscript-layout",
+        "assessment": "observed",
+        "test": "Can one position be followed through all nineteen figures?",
+        "outcome": "Eleven series of nineteen distinct labels each",
+        "observation": "The Báb gives eleven Váḥids of names and nineteen figures. In BH00132 Bahá’u’lláh gives the first three names in line 11 and names the final term with the article.",
+        "statistic": "209 positions. The two named endpoints in figure 5 occur on different lines.",
+        "prior": "The commentary and grid had been studied. Reorganized here in full by line.",
+        "attribution": "The table supplies the other names. The terminal expression includes an additional هو. No unique identification of the nineteen in ¶1151.",
+        "significance": "Descriptive comparison on previously studied material",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md"
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "observed",
+        "test": "Does the Báb associate the fifth stage with inheritance elsewhere in the same work?",
+        "outcome": "The enumeration pauses at five to mention inheritance",
+        "observation": "BB00005 ¶1459 mentions the division of inheritances after the fifth by the fifth. Paragraph 1461 takes up the sixth and continues to nineteen.",
+        "statistic": "One direct textual connection in addition to the earlier seven amounts.",
+        "prior": "Earlier comparison of the endpoint locations and shares.",
+        "attribution": "This corroborates the context. It gives no selection of nineteen names.",
+        "significance": "Descriptive comparison on previously studied material",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md"
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "fixed-miss",
+        "test": "Do the two names delimit nineteen places in ordinary traversals of the transcribed grid?",
+        "outcome": "The names enclose nine or 189 entries",
+        "observation": "Both exact words occur only in figure 5. No one-per-figure selection can include both. The extra 540 at 15.5 has a different spelling.",
+        "statistic": "16 straight or alternating orders across the two axes. Neither 17 nor 19 interior positions.",
+        "prior": "The earlier report had checked figure 5 directly.",
+        "attribution": "The fixed endpoints are علم and مقت in the Ocean of Lights table. Literal sums give the same result.",
+        "significance": "Descriptive comparison on previously studied material",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md",
+        "scope": "Nineteen positions inclusive or exclusive in the sixteen specified traversals of the 19 by 11 transcription, or a one-per-figure selection including both exact names."
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "fixed-miss",
+        "test": "Are nineteen intermediate numbers recoverable by range, equal increments or one per figure?",
+        "outcome": "The first figure falls entirely below 140",
+        "observation": "The recorded values lack five of the nineteen required steps of twenty between 140 and 540. The letter sums lack the same five.",
+        "statistic": "88 cells with 57 distinct intermediate numerals. The exact products miss six steps.",
+        "prior": "Both limits were known.",
+        "attribution": "Range and step comparisons keep the two limits fixed.",
+        "significance": "Descriptive comparison on previously studied material",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md",
+        "scope": "Strict range of 140 to 540, one strictly intermediate number in every figure, or the full nineteen equal steps inside the bounds in the transcribed and constructed tables."
+      },
+      {
+        "method": "text-links",
+        "assessment": "no-support",
+        "test": "Does a separate list run from علم to مقت across paragraph boundaries?",
+        "outcome": "No qualifying span",
+        "observation": "Allowed definite articles and tested words and marked invocations separately, within each representative work.",
+        "statistic": "617 BB and 11,414 BH representatives. Neither 19 inclusive nor 19 interior units.",
+        "prior": "Extends the earlier within-paragraph check.",
+        "attribution": "Literal normalized tokens or permissive يا and ويا markers. Joined words, unmarked invocations and missing texts limit coverage.",
+        "significance": "Descriptive comparison on previously studied material",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md"
+      },
+      {
+        "method": "word-values",
+        "assessment": "inconclusive",
+        "test": "Can the nine interior numerals of figure 5 select nineteen entries across the whole table?",
+        "outcome": "Nineteen occurrences of thirteen names in eight figures",
+        "observation": "The same lookup on figure 9 also gives 19. Only 17 entries agree with the selected numbers by letter sum. Matching the nine spellings directly gives 14 occurrences.",
+        "statistic": "Two of 19 figures. Omitting any pair of lines gives 19 in 96 of 1,045 correlated cases.",
+        "prior": "Observed after inspecting the labels and counts. Exploratory.",
+        "attribution": "Ocean of Lights. No independent order, source instruction or significance claim.",
+        "significance": "Descriptive comparison on previously studied material",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md"
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "observed",
+        "test": "Which differences from the multiplication rule affect the count?",
+        "outcome": "Three positions remove exactly three matches",
+        "observation": "The ideal products give 22 matches. The prior shifts in lines 7 and 5 alone reproduce all nineteen recorded locations.",
+        "statistic": "7.7, 8.7 and 10.5. The last recorded value is one below the shifted model.",
+        "prior": "The two shifts had been studied before the repeated-number lookup.",
+        "attribution": "Consequences of repeated addition can be dependent. The count does not establish intention.",
+        "significance": "Descriptive comparison on previously studied material",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md"
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "inconclusive",
+        "test": "Is the nineteen-position selection stable across copies?",
+        "outcome": "Two discrepancies account for seventeen matches in PI",
+        "observation": "The lower group of figure 10 is absent in PI and 15.1 gives 720. The print supports 480 at 10.6 and 420 at 15.1. The reading of Princeton 3.7 is uncertain.",
+        "statistic": "203 comparable positions, five differing numerals and one differing label. No verified independent total.",
+        "prior": "Follows up the exploratory count and the earlier Princeton check.",
+        "attribution": "Corrected the direction of the upper PI number groups for 11–19. The earlier fifth-figure comparisons are unchanged.",
+        "significance": "Descriptive comparison on previously studied material",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md"
+      }
+    ]
   }
 ]
