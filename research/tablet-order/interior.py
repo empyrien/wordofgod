@@ -37,7 +37,7 @@ def train(src, ab):
     )
 
 
-def inner(d, tag):
+def inner(d, tag, recognize=mark):
     before = 0
     picks = []
     for p, row in d.paragraphs.items():
@@ -47,7 +47,7 @@ def inner(d, tag):
             picks.extend(
                 (p, j, t, before)
                 for j, w in enumerate(words)
-                if 10 <= before + j < d.length - 10 and (t := mark(w))
+                if 10 <= before + j < d.length - 10 and (t := recognize(w))
             )
         before += m
     if len({t for _, _, t, _ in picks}) < 2:
@@ -55,11 +55,11 @@ def inner(d, tag):
     p, j, _, start = picks[0]
     row = d.paragraphs[p]
     left = right = j
-    while left > 0 and mark(row[left - 1][0]):
+    while left > 0 and recognize(row[left - 1][0]):
         left -= 1
     if left > 0 and row[left - 1][0] in START:
         left -= 1
-    while right + 1 < len(row) and mark(row[right + 1][0]):
+    while right + 1 < len(row) and recognize(row[right + 1][0]):
         right += 1
 
     def point(pos):
@@ -87,8 +87,8 @@ def signatures(P, values):
     return np.column_stack(columns).astype(np.float32)
 
 
-def choose(rows, values):
-    p = incidence(rows)
+def choose(rows, values, make_matrix=incidence):
+    p = make_matrix(rows)
     cnt = p.sum(axis=1)
     cols = signatures(p, values)
     assert np.array_equal(cols.sum(1), cnt)
