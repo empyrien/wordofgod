@@ -3461,3 +3461,109 @@ Testing whether repeated names can select different Tablets in order, produce in
 - **Neither fixed join retains any supporting name.** Change only the ten-word preface and the 39-word ending in both electronic versions. The incoming and outgoing pairs of votes disappear independently.
 - **Statistical significance** · Local comparisons only. See the report for the test family, selection and controls.. Eight boundary scenarios. Both original successors unique only with both inventory limits and inventory wording.
 - **Previously known?** Boundary sensitivity, no full manuscript count inferred.. NLAI BH1 pp. 256 and 269, official BH11278 and the inventory.
+
+## Conserved order, nineteen numbered sections and the words about dawn
+
+Can repeated names or section endings determine a reading across Tablets? The reported clauses are experimental juxtapositions. Consult the source contexts and the shuffled controls.
+
+### [Do differently arranged books retain the same local sequences?](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/sequence.md)
+
+- **Groups as long as twelve works survive.** 107 book comparisons with absolute rank correlation below .5 retained 165 forward and 48 reversed adjacencies. Shared ancestry remains possible.
+- **Statistical significance** · Local comparisons only. See the report for the test family, selection and controls.. 213 occurrences versus expectations of 30.49 shuffled freely and 62.05 in blocks of ten. No pooled p.
+- **Previously known?** Earlier work saw the INBA 49 and 92 group.. Partial Inventory c6ce6b98, documented starts in manuscript and print references.
+
+### [Do the positions of repeated attributes indicate which work comes first?](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/sequence.md)
+
+- **More wrong directions than right.** Of 176 distinct links across the reordered books, 43 had conflicting evidence. Of 133 left, 41 correct and 52 wrong with 40 ties.
+- **Statistical significance** · Local comparisons only. See the report for the test family, selection and controls.. Connected group reversals p .8663, adjusted 1.
+- **Previously known?** Summed fractional distances from the join for the same spellings.. Partial Inventory c6ce6b98, documented starts in manuscript and print references.
+
+### [Do different spellings worth the same number resolve direction after exact matches?](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/sequence.md)
+
+- **Three ties resolved correctly.** Combined decisions still gave 44 right against 52 wrong. Two gains use 176 and one uses 49. Only one case has a name near both edges.
+- **Statistical significance** · Local comparisons only. See the report for the test family, selection and controls.. Substitute alphabets p .0294, adjusted .0882. Wider page gaps gave a descriptive .0056.
+- **Previously known?** The numerical rules follow the earlier spelling and distance studies.. Partial Inventory c6ce6b98, documented starts in manuscript and print references.
+
+### [Can a shared name span its own numerical value in words and select a direction on these links?](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/sequence.md)
+
+- **Only one informative decision.** The only decision was wrong. 132 pairs tied. In the larger single-book transfer set 61 right opposed 64 wrong.
+- **Statistical significance** · Local comparisons only. See the report for the test family, selection and controls.. Initial comparison adjusted p 1.
+- **Previously known?** The literal distance rule uses all occurrences of repeated forms.. Partial Inventory c6ce6b98, documented starts in manuscript and print references.
+
+### [Does the apparent gain travel to work families excluded from the original comparison?](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/sequence.md)
+
+- **Little evidence of directional gain.** No changed decision in 26 repeated links. In 8,805 single-book pairs 129 changed and the correct-minus-wrong gain was ten.
+- **Statistical significance** · Local comparisons only. See the report for the test family, selection and controls.. Adjusted p .8274 against alphabets and .5646 against reference reversals in the larger set.
+- **Previously known?** The previous 1,821 endpoint families were excluded.. Partial Inventory c6ce6b98, documented starts in manuscript and print references.
+
+### [Do the two forms worth 176 disproportionately help determine direction in the transfer sample?](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/sequence.md)
+
+- **Removing 176 improved the score by four.** On 84 single-book links with a contribution, 24 decisions changed. Five wrong-to-right and nine right-to-wrong flips occurred alongside smaller changes.
+- **Statistical significance** · Local comparisons only. See the report for the test family, selection and controls.. Adjusted p .8274 for improvement. Sparse changes.
+- **Previously known?** Motivated by the two apparent gains and an older backward match involving these names.. Partial Inventory c6ce6b98, documented starts in manuscript and print references.
+
+### [Do preserved runs yield connected language at the nearest shared title?](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/sequence.md)
+
+- **No sustained clause.** Three runs supplied six attempts. Five stopped early. The one full six was a sequence of epithets and other words.
+- **Statistical significance** · Local comparisons only. See the report for the test family, selection and controls.. Zero full agreements on one complete row. No second full six.
+- **Previously known?** Historical order supplied to the reader construction.. Paired AI assessments of masked rows. No human adjudication.
+
+### [Do three consecutive titles in BH11577 have nineteen numbered sections in geometric progression?](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/nineteen.md)
+
+- **9, 6 and 4 in the cited order.** Each step multiplies by two-thirds. The counts follow uniquely from the sum and decreasing integer progression together.
+- **Statistical significance** · Local comparisons only. See the report for the test family, selection and controls.. Descriptive. Both conditions were noticed together.
+- **Previously known?** The counts were published earlier. No priority claim for their joint interpretation.. BH11577 ¶13, the three original Tablets and Buck’s earlier list.
+
+### [Do other lists of the three titles prescribe one order?](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/nineteen.md)
+
+- **Five of six orders occur.** BH05904 ¶5 uses 9, 4 and 6. References concern gathering or supplying texts among other purposes.
+- **Statistical significance** · Local comparisons only. See the report for the test family, selection and controls.. 21 complete lists in 19 document families among 148,554 paragraphs.
+- **Previously known?** One order was selected before inspecting the others.. PI BH, BB and AB records with manual review.
+
+### [Does the opening of the first Ṭaráz contain all three singular forms and the word for knowledge?](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/nineteen.md)
+
+- **Four forms together in the first fourteen joined words.** The first Ṭaráz concerns knowing oneself. The first Tajallí concerns knowing God. The Íqán and BH00210 explicitly pair these concepts.
+- **Statistical significance** · Local comparisons only. See the report for the test family, selection and controls.. One paragraph with the four forms inside fifteen words in this scan. Window chosen after seeing them.
+- **Previously known?** A literary parallel. No inference of numerical encoding.. Official original-language Tablets of Bahá’u’lláh and the PI texts.
+
+### [Do sections aligned proportionally across 9, 6 and 4 share unusual wording or attributes?](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/nineteen.md)
+
+- **The proportional alignment did not stand out.** Same-form overlap and weighted vocabulary similarity were below shuffle means. No different equal-value forms could add a match.
+- **Statistical significance** · Local comparisons only. See the report for the test family, selection and controls.. All four primary adjusted p values 1. Extended vocabulary adjusted p .17924.
+- **Previously known?** Equal widths per section, 36 positions across each work.. Official original-language Tablets of Bahá’u’lláh and the PI texts.
+
+### [Do the Báb’s first-column counts reach a continuous sequence in these nineteen sections?](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/nineteen.md)
+
+- **Most indices exceed the available length.** Using 28 times the figure number gives only two occupied positions, or four with longer endings.
+- **Statistical significance** · Local comparisons only. See the report for the test family, selection and controls.. No complete six. No wrapping or replacement.
+- **Previously known?** The Báb’s first-column construction supplied the proposed counts.. Official original-language Tablets of Bahá’u’lláh and the PI texts.
+
+### [Do selected words carry language across the two joins in the listed order?](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/nineteen.md)
+
+- **No accepted whole crossing.** Three selected rows and three adjacent previous rows gave no full agreement. The triple about dawn is entirely within one work.
+- **Statistical significance** · Local comparisons only. See the report for the test family, selection and controls.. Best crossing search p .3383, or .6197 with longer endings. Four orders tied for highest.
+- **Previously known?** Compared all six book orders and 9,999 within-work shuffles.. Paired AI assessments of masked rows. No human adjudication.
+
+### [Does the singular reading of dawn hold when earlier and current written forms are restored?](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/nineteen.md)
+
+- **The two official editions differ.** The older hamza below supports the singular. The current hamza above also permits a plural analysis that changes the syntax. A calligraphic scan leaves the mark unresolved.
+- **Statistical significance** · Local comparisons only. See the report for the test family, selection and controls.. Textual comparison only.
+- **Previously known?** The normalized extraction merged both readings.. Tajallí 2, the legacy and current libraries, ISH 203 and al-Qurṭubí on 6:96.
+
+### [Are consecutive triples of section endings easier to read than the same words rearranged?](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/nineteen.md)
+
+- **Seven of thirty in each condition.** The words about dawn also allowed a shuffled clause with another subject. Five of ten intact controls had full agreement.
+- **Statistical significance** · Local comparisons only. See the report for the test family, selection and controls.. Three pairs favored actual order only, three shuffled only. Overlapping windows.
+- **Previously known?** The noticed triple motivated a new assessment in five numbered series.. Paired AI assessments of masked rows. No human adjudication.
+
+### [Does the longer four-word reading select its own order or extend through the neighboring numbered sections?](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/nineteen.md)
+
+- **Six orders worked with the salutation.** All orders keeping the verb first worked at the longer endpoint. No complete order worked with the main ending. Both boundary choices failed to continue.
+- **Statistical significance** · Local comparisons only. See the report for the test family, selection and controls.. Six of 24 long, zero of 24 short, zero of six full continuations. Three of ten intact controls.
+- **Previously known?** Tests after the four-word possibility emerged.. Paired AI assessments of masked rows. No human adjudication.
+
+### [Can the nineteen units recover shared language in the fifteen Glad-Tidings?](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/nineteen.md)
+
+- **Two strong correspondences, both in the Ishráqát.** The sixth Ishráq and third Glad-Tiding share eight consecutive words. The eighth and thirteenth share 72. The name rule identified only one of the two.
+- **Statistical significance** · Local comparisons only. See the report for the test family, selection and controls.. Two of 285 pairs reached six joined words in both sources. Too few sources to rank three books.
+- **Previously known?** The Browne manuscript inscription motivates a positive comparison for actual reuse.. Official original-language Tablets of Bahá’u’lláh and the PI texts.

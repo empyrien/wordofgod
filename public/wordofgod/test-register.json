@@ -7175,5 +7175,215 @@
         "evidence": "https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/paths.md"
       }
     ]
+  },
+  {
+    "title": "Conserved order, nineteen numbered sections and the words about dawn",
+    "note": "Can repeated names or section endings determine a reading across Tablets? The reported clauses are experimental juxtapositions. Consult the source contexts and the shuffled controls.",
+    "rows": [
+      {
+        "method": "manuscript-layout",
+        "assessment": "observed",
+        "test": "Do differently arranged books retain the same local sequences?",
+        "outcome": "Groups as long as twelve works survive",
+        "observation": "107 book comparisons with absolute rank correlation below .5 retained 165 forward and 48 reversed adjacencies. Shared ancestry remains possible.",
+        "statistic": "213 occurrences versus expectations of 30.49 shuffled freely and 62.05 in blocks of ten. No pooled p.",
+        "prior": "Earlier work saw the INBA 49 and 92 group.",
+        "attribution": "Partial Inventory c6ce6b98, documented starts in manuscript and print references.",
+        "significance": "Local comparisons only. See the report for the test family, selection and controls.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/sequence.md"
+      },
+      {
+        "method": "name-forms",
+        "assessment": "no-support",
+        "test": "Do the positions of repeated attributes indicate which work comes first?",
+        "outcome": "More wrong directions than right",
+        "observation": "Of 176 distinct links across the reordered books, 43 had conflicting evidence. Of 133 left, 41 correct and 52 wrong with 40 ties.",
+        "statistic": "Connected group reversals p .8663, adjusted 1.",
+        "prior": "Summed fractional distances from the join for the same spellings.",
+        "attribution": "Partial Inventory c6ce6b98, documented starts in manuscript and print references.",
+        "significance": "Local comparisons only. See the report for the test family, selection and controls.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/sequence.md"
+      },
+      {
+        "method": "word-values",
+        "assessment": "inconclusive",
+        "test": "Do different spellings worth the same number resolve direction after exact matches?",
+        "outcome": "Three ties resolved correctly",
+        "observation": "Combined decisions still gave 44 right against 52 wrong. Two gains use 176 and one uses 49. Only one case has a name near both edges.",
+        "statistic": "Substitute alphabets p .0294, adjusted .0882. Wider page gaps gave a descriptive .0056.",
+        "prior": "The numerical rules follow the earlier spelling and distance studies.",
+        "attribution": "Partial Inventory c6ce6b98, documented starts in manuscript and print references.",
+        "significance": "Local comparisons only. See the report for the test family, selection and controls.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/sequence.md"
+      },
+      {
+        "method": "word-pointers",
+        "assessment": "not-testable",
+        "test": "Can a shared name span its own numerical value in words and select a direction on these links?",
+        "outcome": "Only one informative decision",
+        "observation": "The only decision was wrong. 132 pairs tied. In the larger single-book transfer set 61 right opposed 64 wrong.",
+        "statistic": "Initial comparison adjusted p 1.",
+        "prior": "The literal distance rule uses all occurrences of repeated forms.",
+        "attribution": "Partial Inventory c6ce6b98, documented starts in manuscript and print references.",
+        "significance": "Local comparisons only. See the report for the test family, selection and controls.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/sequence.md"
+      },
+      {
+        "method": "word-values",
+        "assessment": "no-support",
+        "test": "Does the apparent gain travel to work families excluded from the original comparison?",
+        "outcome": "Little evidence of directional gain",
+        "observation": "No changed decision in 26 repeated links. In 8,805 single-book pairs 129 changed and the correct-minus-wrong gain was ten.",
+        "statistic": "Adjusted p .8274 against alphabets and .5646 against reference reversals in the larger set.",
+        "prior": "The previous 1,821 endpoint families were excluded.",
+        "attribution": "Partial Inventory c6ce6b98, documented starts in manuscript and print references.",
+        "significance": "Local comparisons only. See the report for the test family, selection and controls.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/sequence.md"
+      },
+      {
+        "method": "word-values",
+        "assessment": "no-support",
+        "test": "Do the two forms worth 176 disproportionately help determine direction in the transfer sample?",
+        "outcome": "Removing 176 improved the score by four",
+        "observation": "On 84 single-book links with a contribution, 24 decisions changed. Five wrong-to-right and nine right-to-wrong flips occurred alongside smaller changes.",
+        "statistic": "Adjusted p .8274 for improvement. Sparse changes.",
+        "prior": "Motivated by the two apparent gains and an older backward match involving these names.",
+        "attribution": "Partial Inventory c6ce6b98, documented starts in manuscript and print references.",
+        "significance": "Local comparisons only. See the report for the test family, selection and controls.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/sequence.md"
+      },
+      {
+        "method": "word-pointers",
+        "assessment": "no-support",
+        "test": "Do preserved runs yield connected language at the nearest shared title?",
+        "outcome": "No sustained clause",
+        "observation": "Three runs supplied six attempts. Five stopped early. The one full six was a sequence of epithets and other words.",
+        "statistic": "Zero full agreements on one complete row. No second full six.",
+        "prior": "Historical order supplied to the reader construction.",
+        "attribution": "Paired AI assessments of masked rows. No human adjudication.",
+        "significance": "Local comparisons only. See the report for the test family, selection and controls.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/sequence.md"
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "observed",
+        "test": "Do three consecutive titles in BH11577 have nineteen numbered sections in geometric progression?",
+        "outcome": "9, 6 and 4 in the cited order",
+        "observation": "Each step multiplies by two-thirds. The counts follow uniquely from the sum and decreasing integer progression together.",
+        "statistic": "Descriptive. Both conditions were noticed together.",
+        "prior": "The counts were published earlier. No priority claim for their joint interpretation.",
+        "attribution": "BH11577 ¶13, the three original Tablets and Buck’s earlier list.",
+        "significance": "Local comparisons only. See the report for the test family, selection and controls.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/nineteen.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "no-support",
+        "test": "Do other lists of the three titles prescribe one order?",
+        "outcome": "Five of six orders occur",
+        "observation": "BH05904 ¶5 uses 9, 4 and 6. References concern gathering or supplying texts among other purposes.",
+        "statistic": "21 complete lists in 19 document families among 148,554 paragraphs.",
+        "prior": "One order was selected before inspecting the others.",
+        "attribution": "PI BH, BB and AB records with manual review.",
+        "significance": "Local comparisons only. See the report for the test family, selection and controls.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/nineteen.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "test": "Does the opening of the first Ṭaráz contain all three singular forms and the word for knowledge?",
+        "outcome": "Four forms together in the first fourteen joined words",
+        "observation": "The first Ṭaráz concerns knowing oneself. The first Tajallí concerns knowing God. The Íqán and BH00210 explicitly pair these concepts.",
+        "statistic": "One paragraph with the four forms inside fifteen words in this scan. Window chosen after seeing them.",
+        "prior": "A literary parallel. No inference of numerical encoding.",
+        "attribution": "Official original-language Tablets of Bahá’u’lláh and the PI texts.",
+        "significance": "Local comparisons only. See the report for the test family, selection and controls.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/nineteen.md"
+      },
+      {
+        "method": "name-forms",
+        "assessment": "no-support",
+        "test": "Do sections aligned proportionally across 9, 6 and 4 share unusual wording or attributes?",
+        "outcome": "The proportional alignment did not stand out",
+        "observation": "Same-form overlap and weighted vocabulary similarity were below shuffle means. No different equal-value forms could add a match.",
+        "statistic": "All four primary adjusted p values 1. Extended vocabulary adjusted p .17924.",
+        "prior": "Equal widths per section, 36 positions across each work.",
+        "attribution": "Official original-language Tablets of Bahá’u’lláh and the PI texts.",
+        "significance": "Local comparisons only. See the report for the test family, selection and controls.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/nineteen.md"
+      },
+      {
+        "method": "stated-numbers",
+        "assessment": "not-testable",
+        "test": "Do the Báb’s first-column counts reach a continuous sequence in these nineteen sections?",
+        "outcome": "Most indices exceed the available length",
+        "observation": "Using 28 times the figure number gives only two occupied positions, or four with longer endings.",
+        "statistic": "No complete six. No wrapping or replacement.",
+        "prior": "The Báb’s first-column construction supplied the proposed counts.",
+        "attribution": "Official original-language Tablets of Bahá’u’lláh and the PI texts.",
+        "significance": "Local comparisons only. See the report for the test family, selection and controls.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/nineteen.md"
+      },
+      {
+        "method": "word-pointers",
+        "assessment": "no-support",
+        "test": "Do selected words carry language across the two joins in the listed order?",
+        "outcome": "No accepted whole crossing",
+        "observation": "Three selected rows and three adjacent previous rows gave no full agreement. The triple about dawn is entirely within one work.",
+        "statistic": "Best crossing search p .3383, or .6197 with longer endings. Four orders tied for highest.",
+        "prior": "Compared all six book orders and 9,999 within-work shuffles.",
+        "attribution": "Paired AI assessments of masked rows. No human adjudication.",
+        "significance": "Local comparisons only. See the report for the test family, selection and controls.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/nineteen.md"
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "inconclusive",
+        "test": "Does the singular reading of dawn hold when earlier and current written forms are restored?",
+        "outcome": "The two official editions differ",
+        "observation": "The older hamza below supports the singular. The current hamza above also permits a plural analysis that changes the syntax. A calligraphic scan leaves the mark unresolved.",
+        "statistic": "Textual comparison only.",
+        "prior": "The normalized extraction merged both readings.",
+        "attribution": "Tajallí 2, the legacy and current libraries, ISH 203 and al-Qurṭubí on 6:96.",
+        "significance": "Local comparisons only. See the report for the test family, selection and controls.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/nineteen.md"
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "no-support",
+        "test": "Are consecutive triples of section endings easier to read than the same words rearranged?",
+        "outcome": "Seven of thirty in each condition",
+        "observation": "The words about dawn also allowed a shuffled clause with another subject. Five of ten intact controls had full agreement.",
+        "statistic": "Three pairs favored actual order only, three shuffled only. Overlapping windows.",
+        "prior": "The noticed triple motivated a new assessment in five numbered series.",
+        "attribution": "Paired AI assessments of masked rows. No human adjudication.",
+        "significance": "Local comparisons only. See the report for the test family, selection and controls.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/nineteen.md"
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "no-support",
+        "test": "Does the longer four-word reading select its own order or extend through the neighboring numbered sections?",
+        "outcome": "Six orders worked with the salutation",
+        "observation": "All orders keeping the verb first worked at the longer endpoint. No complete order worked with the main ending. Both boundary choices failed to continue.",
+        "statistic": "Six of 24 long, zero of 24 short, zero of six full continuations. Three of ten intact controls.",
+        "prior": "Tests after the four-word possibility emerged.",
+        "attribution": "Paired AI assessments of masked rows. No human adjudication.",
+        "significance": "Local comparisons only. See the report for the test family, selection and controls.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/nineteen.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "test": "Can the nineteen units recover shared language in the fifteen Glad-Tidings?",
+        "outcome": "Two strong correspondences, both in the Ishráqát",
+        "observation": "The sixth Ishráq and third Glad-Tiding share eight consecutive words. The eighth and thirteenth share 72. The name rule identified only one of the two.",
+        "statistic": "Two of 285 pairs reached six joined words in both sources. Too few sources to rank three books.",
+        "prior": "The Browne manuscript inscription motivates a positive comparison for actual reuse.",
+        "attribution": "Official original-language Tablets of Bahá’u’lláh and the PI texts.",
+        "significance": "Local comparisons only. See the report for the test family, selection and controls.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/nineteen.md"
+      }
+    ]
   }
 ]
