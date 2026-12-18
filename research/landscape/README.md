@@ -1,0 +1,42 @@
+# What have we learned?
+
+**Some passages demonstrably carry a second, shorter sequence.** We can recover names in their original order, reconstruct a numerical table, and locate a gap in a transcription. No tested rule has yet produced a previously unknown, sustained Arabic or Persian passage that holds up in a second setting.
+
+[Every series in one line](map.md) · [Method ledger](../methods.md) · [Detailed tests](../test-register.md) · [How to judge a new reading](../../READING.md)
+
+## Strongest findings, in order
+
+This is an editorial ranking for the task of recovering language. It favors a rule that specifies **what to take, in which order, and where to stop**, with an independent check. A result can rank highly even if the underlying text has long been known. The linked records include the misses. No claim of historical priority is implied.
+
+1. **The third of the Báb’s six prayers spells the headings of all six.** In nineteen paired petitions, read the letter after **بـ** in each attribute. Both halves give **فرد حي قيوم حكم عدل قدوس**. The last three names belong to prayers still to come. The headings supply the spaces. An image check supports all 38 initials, but only 37 of the expected 38 written verbs. This is one example, found during a broad search. [See all nineteen pairs](../letter-streams/six.md) · [Princeton 194v–195r](https://iiif-cloud.princeton.edu/iiif/2/af%2Fb6%2F36%2Fafb636c4884f4173a4d6b6ea1fda6127%2Fintermediate_file/full/full/0/default.jpg)
+2. **Four addresses in a Tablet of Bahá’u’lláh spell the name of the person commemorated.** Read the letters explicitly named after **ان یا** in order. **م ه د ی** gives Mihdí. The name was recorded before checking the context, and Shoghi Effendi had already identified him. The predicted second spelling failed. The four addresses stay in order across different paragraph divisions. [Arabic](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/138668453/1#894735078) · [Prior identification](https://www.bahai.org/r/838238406) · [Test](../order/README.md)
+3. **Two names each point to the same one of nineteen figures.** In their indicated slots, **علم** gives 140 ÷ 28 = 5 and **مقت** gives 540 ÷ 108 = 5. Both words occur there. The Báb mentions inheritance nearby. Reading the last seven **numerals** upward gives the earlier shares recounted in the *Aqdas*. The endpoints were forecast. The seven-number link was noticed afterwards, and one name’s letter sum differs from its numeral. [Check the row](../machine/fifth.md) · [The Báb’s table](https://oceanoflights.org/bab-japa-11-16-fa/)
+4. **The repeated names preserve 17 of 19 positions even when the figures are shuffled.** Keep the eleven slots and their starting values, but hide labels, numerals and name spellings. Knowing which words recur leaves two best orders under the two-adjustment model. The opening instruction separates the final pair. This reconstruction uses a previously studied table. [Why the positions are constrained](../machine/inverse.md)
+5. **The 19 × 19 index in the Book of Names locates a real break.** At 176 longer headings, 119 names match their numbered addresses. Thirteen further matches are one place late, all in unit VI. A second copy preserves VI.2, including the expected name **الوكيل**, at the break inside one inventory paragraph. The catalogued relation between the works is known. The cause of the break is open. [Alignment and images](../last-gate/README.md) · [Other copy](https://bayanic.com/lib/scan/sacred/Point/Asma/three/ASMA-D-007.jpg)
+6. **The four corners of the Tablet of the Bell allow two orders that actually occur in print.** Starting at the upper right, read across the rows or down the columns. The middle two clauses exchange places. The original prediction for a circuit around the circle missed. A second layout differs, so the history of either edition remains open. [Page 466](https://www.datocms-assets.com/74307/1670590472-inba_v036.pdf#page=467) · [Trace both routes](../bell/README.md)
+7. **Two Friday prayers keep the alphabet in order while the two parts of each petition trade places.** The day prayer predicts 26 of 28 attribute initials in the eve prayer and 17 complete words. The Báb names the letters explicitly. The numbers attached to them are unnecessary here. [Side by side](../nineteen/friday.md)
+
+## What moved down the list?
+
+| Attractive lead | What changed our assessment |
+|---|---|
+| A pattern of three names in the Long Healing Prayer | [Yá’ changes to alif three times](../sequence-echo/README.md) in the same order. The [two later predictions](../healing-key/README.md) missed. |
+| Use the Báb’s 361 entries to select Bahá’u’lláh’s next words | [2 of 178](../two-names/README.md) exact continuations against 16 for a simple ordinary continuation rule. |
+| Same-value names connect two Tablets | [Genuine reversals occur](../order-clues/bridge.md). No sustained connected reading followed. |
+| Let arithmetic and structure independently choose a word | In [a separate test](../order-clues/crossing.md) no reading out of 74 sustained a shared six-word interpretation across a paragraph break. |
+| Three series of 9, 6 and 4 might determine one order | [The total is nineteen](../tablet-order/nineteen.md), but another reference puts them in 9, 4, 6 order. The [three-word dawn fragment](../tablet-order/nineteen.md) did not continue under the fixed rule. |
+| Other works might repeat the six-prayer mechanism | [6,112 eligible records of Bahá’u’lláh](../letter-streams/README.md) gave no matches to the specified repeated-marker and existing-word-list search. That search would miss a sentence absent from the comparison lists. |
+
+## What the controls taught us
+
+- **The source library matters.** A blind search given four scrambled word values recovered [15 of 19 real passages](../word-bags/README.md) with their pages present and two with them withheld. This measures retrieval of existing text.
+- **A plausible fragment is easy to find if we choose the best one.** In a [small masked comparison](../order-clues/two-streams.md), seven of eight original passages and four of eight high-scoring alternatives passed. Any new search must give its comparison material the same freedom to choose.
+- **The text can tell us which number to count.** Bahá’u’lláh discusses the difference **19 × 108 − 2,041 = 11** and the eleven lines of the construction. Including **هو** fills the difference. The [passage](../constraints/commentary.md) also warns readers about treating the work as *jafr*. This is an explicit explanation with a particular subject. Extending that rule to other prose is a separate hypothesis.
+
+## Where the evidence points
+
+1. Use **visible boundaries** first. Ask whether whole sentences with the same letter sum line up in multiple works. Compare with other assignments of the same numbers to the alphabet. Keep the original order as a control.
+2. Look for **a second direction of reading** where independently preserved texts contain the same units. Require more than the single swap that explains a two-by-two square.
+3. Test any new order for **language** without prescribing the message. Keep the words intact, compare with scrambled versions and ordinary prose, then follow the same rule through the next passage.
+
+This page is a shortlist. The [full map](map.md) connects each series with the underlying records. A new experiment earns a higher place by removing an ambiguity, surviving another witness or working in an unexamined passage.

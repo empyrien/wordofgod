@@ -1,0 +1,104 @@
+# One finding from every research series
+
+[Ranked summary](README.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)
+
+**52 series · 571 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
+
+These counts include controls, inherited reports, repeated measurements and eligibility checks. An observation can be a known reading or a planted example. Dividing the observations by the total would give a misleading success rate.
+
+| Register assessment | Records |
+|---|---:|
+| Exact prediction missed | 74 |
+| No reliable support | 177 |
+| Inconclusive | 91 |
+| Could not test | 29 |
+| Reported only | 5 |
+| Observed | 195 |
+
+## Where do letters and recurring words carry an order?
+
+| Series | Records | Takeaway | Study |
+|---:|---:|---|---:|
+| [11](../test-register.md#reading-order-in-marked-letters-anagrams-and-stages) | 18 | Four explicit letters spell Mihdí in sequence, matching a prior identification. | [11.11](../order/README.md) |
+| [18](../test-register.md#two-positions-the-alphabet-and-the-paired-friday-prayers) | 9 | The Friday prayers reverse the two parts of a petition while retaining 26 of 28 attribute initials. | [18.7](../nineteen/friday.md) |
+| [19](../test-register.md#six-prayer-headings-alphabetic-visitations-and-word-predictions) | 14 | In prayer three, paired initials give the names of all six prayers in order. | [19.1](../letter-streams/six.md) |
+| [20](../test-register.md#orders-of-divine-attributes-and-the-stages-of-creation) | 7 | The longest tested uninterrupted attribute order reached nineteen positions in the Báb and four in Bahá’u’lláh. | [20.2](../paired-invocations/README.md) |
+| [23](../test-register.md#two-alphabets-an-unnamed-epithet-and-a-quotation-in-the-seven-valleys) | 8 | A numerical difference of five identifies an unnamed epithet already explained in print. | [23.3](../shadow-words/README.md) |
+| [25](../test-register.md#numerical-readings-letter-points-and-an-explicit-comparison-of-two-names) | 11 | A predicted final tá’ is visible in the Princeton witness. | [25.5](../two-counts/README.md) |
+| [35](../test-register.md#seven-days-sixteen-headings-and-the-change-of-speaker) | 10 | Four expressions supply all sixteen ordered pairs in print. The last six change order across copies. | [35.6](../weekday/README.md) |
+| [38](../test-register.md#selecting-letters-equal-values-and-the-written-ending-before-a-prayer-formula) | 34 | Two rhyme cues predicted 34 of 39 endings in a specific recurring formula, against 28 for one fixed choice. | [38.29](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/cadence.md) |
+| [42](../test-register.md#do-equal-value-divine-attributes-link-the-next-words-of-different-tablets) | 17 | Two Tablets swap the same two equal-value titles when the address changes. The continuation is uncertain. | [42.14](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge.md) |
+
+## What does a passage explicitly tell a reader to do?
+
+| Series | Records | Takeaway | Study |
+|---:|---:|---|---:|
+| [7](../test-register.md#partial-inventory-original-language-comparisons) | 5 | A manuscript confirms an instruction about the first letter of a group of ten. | [7.1](../partial-inventory/README.md) |
+| [10](../test-register.md#multiple-constraints-on-names-numbers-and-initials) | 10 | Bahá’u’lláh connects a numerical shortfall of eleven to the eleven lines of the construction. | [10.1](../constraints/commentary.md) |
+| [27](../test-register.md#the-eleven-stages-the-prayer-of-al-ʿadīla-and-the-reading-of-two-names) | 14 | The Prayer for the Dead follows all six formulas of the Persian Bayán. The Arabic Bayán differs in three. | [27.12](../one-and-he/recitations.md) |
+| [32](../test-register.md#the-two-copying-directions-the-travellers-and-the-order-of-names) | 7 | A later copying direction refers back to the earlier one. A manuscript preserves the sequence. | [32.2](../copy-orders/README.md) |
+| [33](../test-register.md#the-index-directions-to-other-texts-and-the-reading-of-a-circle) | 10 | Two texts put the Throne Verse before the names. Several circular layouts still fit. | [33.7](../index-table/circle.md) |
+| [45](../test-register.md#what-changes-when-a-reader-remembers-which-letters-have-appeared) | 7 | Counting the five distinct letters once gives 361 in two passages with different totals when repeats count. | [45.2](https://github.com/empyrien/wordofgod/blob/b0277254ee3971366d3ad9aca6f671964167b679/research/machine/README.md) |
+| [46](../test-register.md#which-instructions-change-how-all-things-are-counted) | 11 | Omitting repeated opening groups gives 103 short-name letters. Omitting repeated letters gives 37. | [46.1](https://github.com/empyrien/wordofgod/blob/6f3a564863952a18deecd2cf95714c30adc8243e/research/machine/switches.md) |
+
+## Which arithmetic and tables can we reconstruct?
+
+| Series | Records | Takeaway | Study |
+|---:|---:|---|---:|
+| [2](../test-register.md#more-tests-in-the-original-writings) | 19 | The seven stated allocations in the Aqdas reproduce. Other claims depend on spelling and edition. | [2.6](../audit/audit.md) |
+| [8](../test-register.md#groups-of-ten-and-decimal-letters) | 4 | Applying the Báb’s pairings to four named decimal levels gives two products of 1,000. | [8.4](../groups-of-ten/README.md) |
+| [9](../test-register.md#fourteen-stages-of-alif-and-the-recovery-of-names) | 11 | In the nineteen figures, a difference of twenty persists down the seventh column. | [9.6](../fourteen/table.md) |
+| [28](../test-register.md#the-wall-the-tenfold-directions-and-the-list-for-ʿarafa) | 10 | The word for striking and chapter 112 both give 1,002 under specific boundary choices. | [28.1](../friday-counts/arithmetic.md) |
+| [37](../test-register.md#equal-numbers-the-square-of-eleven-and-the-next-word) | 8 | Every equal-value list found in the Báb’s sample uses the same four words worth fourteen. No matching list appeared in the Bahá’u’lláh sample. | [37.3](https://github.com/empyrien/wordofgod/blob/b7950d296910d69a566120f63d7e48e7fcd40b2f/research/equal-names/evidence.md) |
+| [41](../test-register.md#recurring-expressions-two-sided-sums-and-the-factor-of-17) | 15 | A doubled pair divisible by seventeen occurs in earlier devotional literature too. | [41.15](https://github.com/empyrien/wordofgod/blob/444fb0459b7c89b0b669975084666a64fb2e6011/research/order-clues/refrain-evidence.md) |
+| [44](../test-register.md#do-the-bábs-four-decimal-places-give-a-rule-for-moving-between-word-values) | 5 | Subsets of four decimal places reproduce all 75 displayed terms in one edition. | [44.1](https://github.com/empyrien/wordofgod/blob/1b62012b787cfffe26ab7d8d4d9e5e970f2a05c2/research/fourteen/cube.md) |
+| [47](../test-register.md#the-fifth-figure-and-the-limits-of-a-numerical-phrase) | 11 | Only figure five gives the seven original inheritance amounts when read from line eleven up to five. | [47.9](https://github.com/empyrien/wordofgod/blob/11499c6fb066b0964fd5358daad984bed77e1bc3/research/machine/fifth.md) |
+| [48](../test-register.md#following-the-bábs-names-through-nineteen-figures) | 8 | Following one slot through the nineteen figures gives nineteen distinct names in each of eleven lines. | [48.1](https://github.com/empyrien/wordofgod/blob/fe6575c16606da689e3337fec1f47171c078a58c/research/machine/between.md) |
+| [49](../test-register.md#one-name-in-three-places-and-the-two-changes-in-the-table) | 12 | Withholding one figure at a time left both corrections forced in 17 of 19 fits. | [49.5](https://github.com/empyrien/wordofgod/blob/77f1a6e61c8a8688d3796a84c85eccbf9a97c153/research/machine/stock.md) |
+| [50](../test-register.md#reassembling-the-nineteen-figures-from-repeated-names) | 15 | Equality links fix 17 of 19 shuffled positions under the model. An opening clue separates the last two. | [50.9](https://github.com/empyrien/wordofgod/blob/00a3761ce6e87756feb538318b090881699d2d9d/research/machine/inverse.md) |
+
+## What do related works, copies and page layouts settle?
+
+| Series | Records | Takeaway | Study |
+|---:|---:|---|---:|
+| [21](../test-register.md#related-texts-and-the-order-of-the-qayyúmul-asmá) | 7 | The two catalogue groups share 105 long stretches across 62 pairs. Count related passages together. | [21.3](../text-families/README.md) |
+| [22](../test-register.md#scriptural-echoes-literary-devices-and-parallel-readings) | 10 | Parallels support two short readings at gaps. The long prediction missed and one case remains open. | [22.10](../parallel-gaps/README.md) |
+| [24](../test-register.md#four-copies-of-the-seven-valleys-the-fifteen-letters-and-linked-clauses) | 10 | Both reading cautions occur in all four copies examined in the Seven Valleys study. | [24.4](../third-letter/README.md) |
+| [26](../test-register.md#the-book-of-names-across-two-lists-and-three-collections) | 7 | Thirteen shifted matches concentrate in one unit. A second copy supplies gate VI.2 at the break. | [26.3](../last-gate/README.md) |
+| [29](../test-register.md#three-passages-in-the-commentary-on-joseph) | 8 | A stricter check of the three tellings in the commentary on Joseph preserves 245 words in order. | [29.8](../verse-spans/controls.md) |
+| [30](../test-register.md#two-forms-of-the-address-from-prison-and-parallel-answers-on-assistance) | 8 | Both royal recensions retain a generic reference to books. | [30.2](../parallel-tablets/README.md) |
+| [31](../test-register.md#the-seal-the-family-in-qazvín-and-the-wording-of-the-arabic-bayán) | 9 | A biography confirms the predicted father of a poet in Qazvín. The pen name varies. | [31.4](../attestations/family.md) |
+| [34](../test-register.md#the-four-corners-the-five-lists-and-the-name-in-the-verb) | 12 | Row and column readings of four corners reproduce two published clause orders in the Tablet of the Bell. | [34.2](../bell/README.md) |
+| [51](../test-register.md#repeated-names-and-the-order-of-tablets) | 38 | Neighboring works cluster by title spelling in four panels. Compilation and audience could explain the result. | [51.13](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/order.md) |
+| [52](../test-register.md#conserved-order-nineteen-numbered-sections-and-the-words-about-dawn) | 17 | Differently arranged books preserve groups of up to twelve works. Shared transmission could preserve that order. | [52.1](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/sequence.md) |
+
+## How well do the tests recognize real or planted text?
+
+| Series | Records | Takeaway | Study |
+|---:|---:|---|---:|
+| [1](../test-register.md#original-language-and-manuscript-tests) | 35 | Matching Persian questions to Arabic law ranked a published reference first in 20 of 65 reserved cases. | [1.1](../aqdas-question-links/README.md) |
+| [12](../test-register.md#reading-nonconsecutive-words-in-their-original-order) | 3 | A test recovered 94 of 115 planted continuations, with no reliable advantage on the untouched material. | [12.3](../fragments/README.md) |
+| [14](../test-register.md#names-total-values-and-permitted-letters) | 4 | On 120 planted triples, adding letter and distinctness clues improved recovery from 55 to 106. | [14.3](../name-fragments/README.md) |
+| [39](../test-register.md#unknown-language-repeated-clauses-and-manuscript-evidence) | 17 | Four of eight highly ranked alternative orders passed the reading test. A random swap alone is too easy a comparison. | [39.16](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/two-streams.md) |
+
+## Which attractive routes weakened or stopped?
+
+| Series | Records | Takeaway | Study |
+|---:|---:|---|---:|
+| [3](../test-register.md#earlier-notebook-searches-in-the-originals) | 5 | A remainder pattern in the Book of Names changes when headings are removed. | [3.1](../audit/audit.md) |
+| [4](../test-register.md#additional-searches-from-the-contributor) | 5 | The contributor’s dots, alphabets and date sums yielded no reported positive after correction. | [4.1](../handoff-review.md) |
+| [5](../test-register.md#secondary-comparisons-with-english-translations) | 6 | All 68 singular salutations survive translation. None of seven grid hits survived at the corresponding English positions. | [5.5](../paired/README.md) |
+| [6](../test-register.md#notebook-comparisons-and-manuscript-eligibility-checks) | 3 | The saved passage series showed no reliable 9- or 19-step cycle. | [6.1](../handoff-review.md) |
+| [13](../test-register.md#using-the-current-word-to-choose-the-next-word) | 6 | Letting the current word set the next distance gave no corrected advantage on 148 interiors. | [13.4](../word-steps/README.md) |
+| [15](../test-register.md#a-value-three-initials-and-a-reading-location) | 7 | A value and three initials matched 29 nearby windows against 34 comparisons in 3,222 pairs. | [15.1](../three-sources/README.md) |
+| [16](../test-register.md#letter-prayers-distance-and-word-choice) | 7 | Abjad improved probability estimates slightly, with a net three additional correct choices in 14,226. | [16.5](../choice/README.md) |
+| [17](../test-register.md#nineteen-pairs-and-the-long-healing-prayer) | 4 | The counts 744 and 775 in the Long Healing Prayer depend on the version and the division of words. | [17.4](../nineteen/healing-editions.md) |
+| [36](../test-register.md#the-two-ring-passages-five-gates-and-the-order-of-quotations) | 14 | On separate material, the proposed name order predicted 2 of 178 continuations, an ordinary rule 16. | [36.14](../two-names/README.md) |
+| [40](../test-register.md#independent-word-selections-and-the-next-paragraph) | 4 | None of the first 52 joint readings carried a shared thought into the next paragraph. Another 22 also failed. | [40.2](https://github.com/empyrien/wordofgod/blob/5ac20c1548fe29a888205ddca56b1f2f401d835e/research/order-clues/crossing.md) |
+| [43](../test-register.md#can-one-tablet-specify-the-distances-to-read-in-another) | 15 | A jump of 361 lands on the word for all things. Comparable shared-phrase hits occurred three times in 13,513 steps. | [43.12](https://github.com/empyrien/wordofgod/blob/a919ee762e165ac9bb3efc03791f6759e2cb87bc/research/order-clues/traverse-evidence.md) |
+
+## Scope and updates
+
+This map covers the register on this revision. [Work on other branches](review.md) is separate until reconciled. The six headings are a reading guide. The formal classifications remain in the method ledger.
+
+Review the entry in [series.json](series.json) when adding or revising a series. Cite the exact test title, enter the number of records reviewed and write one takeaway. Run `python3 research/landscape/build.py` from the repository root after rebuilding the register. Use `--check` to detect missing reviews, changed row counts, outdated output and broken local links.
