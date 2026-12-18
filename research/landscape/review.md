@@ -46,7 +46,7 @@ git diff --exit-code -- machine/inverse-order.json machine/inverse-joint-ocean.j
 
 ## Additions since the starting snapshot
 
-The [alignment studies](../alignments/README.md) contribute 206 entries across 27 series. The first six added 70. Nine further series added 44. The last twelve added 92. With the starting register, that gives **777 entries in 79 series**. Some are controls, variants, and eligibility questions about the same example. There are 13 items on the ranked shortlist.
+Before the fourth review the [alignment studies](../alignments/README.md) contributed 206 entries across 27 series. The first six added 70. Nine further series added 44. The last twelve added 92. With the starting register, that gave 777 entries in 79 series. Some are controls, variants, and eligibility questions about the same example. There are 13 items on the ranked shortlist.
 
 The [replay guide](../alignments/replay.md) gives a small offline check and the full source-based rebuild. The offline checks agreed under Python 3.9 and 3.12. The expanded source check reproduced 82 saved files, including one archived matrix that was separately regenerated from the source images, and re-extracted all 361 index entries from the inventory transcription. The replay uses the recorded judgments. It cannot independently evaluate a reading of the handwriting. The [separate grid enumeration](../alignments/chart_audit.py) agrees on the 50,986 connected groups with unique addresses.
 
@@ -55,6 +55,8 @@ The second review elevated the known [question and answer](../order/anagram.md) 
 The third review added [six titles](../alignments/six-titles.md) in fifth place. The numbered index selects a complete group of visible names that can be checked in related texts. Its value for discovering language is limited by the retrospective choice of operations and the [unsolved placement of one title](../alignments/title-order.md). The [Persian parallel](../alignments/witr.md) clarifies an arithmetic operation but leaves an identification unresolved. The [short alif rule](../alignments/openings.md) gave a next word in one other family and did not extend to prose. The project ranking favors the examples with stronger evidence for a source-given order or operation.
 
 The [study-plan index](plans.md) also covers plans that are not explicitly linked from a register entry. Related files are shown for review. A filename cannot settle whether a proposed test ran.
+
+The fourth review keeps the six at rank five. [Gate nine and the calendar](../alignments/gate-month.md) now place the repeated word after we choose which tip comes first. A separate enumeration reproduced the group and both winning orders. [Further comparisons](../alignments/calendar-evidence.md) found the same six in two more lists and failed to supply a second correct full order. The 28 additional checks bring the alignment studies to 234 entries in 31 series and the register to **805 entries in 83 series**.
 
 ## Related work on other branches
 

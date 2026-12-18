@@ -4911,3 +4911,187 @@ The evidence for a structure in the original list is much stronger than the evid
 - **One contact changes the inference.** Rerun omitting each pair and then the words of the three original lists.
 - **Statistical significance** · An exploratory comparison in the same corpus that supplies the chart. Four of 23 touching, raw .0313. Leave out one touching pair and the tail becomes at least .1031. Removing example words gives one of eight, .3273.
 - **Previously known?** The three related passages had been explored. Tests elsewhere exclude named records, families and observed answers. The tests of order, repetition and broader intervals link to the fixed plans, source locations and complete results.
+
+## Gate nine and the turn of the year
+
+Known six and seven, all positions, both endpoint directions.
+
+### [Can an ordinary path across the six give the order?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/gate-month.md)
+
+- **The directed walk keeps only the two ends.** A circular sweep of the top row also misses.
+- **Statistical significance** · Retrospective enumeration. No chance or independent transfer claim. 2 complete paths, 0 match
+- **Previously known?** The six, the seven and the longer prayer were known before this reconstruction. The Báb’s chart BB00016, prayers BB00011 and BB00171, and the quotation in BH00033. See the linked plans, scans and exact-order audit.
+
+### [Does the shared gate place the repeated title among the known five?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/gate-month.md)
+
+- **I.9 followed by II.9 puts it fifth.** Only Ajmal and A‘lá share a gate. Increasing the unit by one is an assumption.
+- **Statistical significance** · Retrospective enumeration. No chance or independent transfer claim. 1 of 6 possible insertions
+- **Previously known?** The six, the seven and the longer prayer were known before this reconstruction. The Báb’s chart BB00016, prayers BB00011 and BB00171, and the quotation in BH00033. See the linked plans, scans and exact-order audit.
+
+### [Does the turn from the last month to the first give the same slot?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/gate-month.md)
+
+- **The calendar puts A‘lá before Abhá.** The Báb explicitly names the two ends of the year. Continuing from one to the other is inferred.
+- **Statistical significance** · Retrospective enumeration. No chance or independent transfer claim. 1 best insertion, 5 tied without the turn
+- **Previously known?** The six, the seven and the longer prayer were known before this reconstruction. The Báb’s chart BB00016, prayers BB00011 and BB00171, and the quotation in BH00033. See the linked plans, scans and exact-order audit.
+
+### [What happens with all six positions free?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/gate-month.md)
+
+- **Gate and month links leave two winners if the tips are the ends.** Keeping the order of the tips in the longer prayer selects the quotation without supplying the four middle positions.
+- **Statistical significance** · Retrospective enumeration. No chance or independent transfer claim. 24 of 720 best, 2 of 48 with both tips, 1 of 24 after orientation
+- **Previously known?** The six, the seven and the longer prayer were known before this reconstruction. The Báb’s chart BB00016, prayers BB00011 and BB00171, and the quotation in BH00033. See the linked plans, scans and exact-order audit.
+
+### [How specific is the assignment of four months?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/gate-month.md)
+
+- **Two assignments return the quotation alone.** Reversing either direction or cutting the year after 19 changes the result.
+- **Statistical significance** · Retrospective enumeration. No chance or independent transfer claim. 8 of 24 label assignments give a unique winner
+- **Previously known?** The six, the seven and the longer prayer were known before this reconstruction. The Báb’s chart BB00016, prayers BB00011 and BB00171, and the quotation in BH00033. See the linked plans, scans and exact-order audit.
+
+### [Does the same score settle the seven-name reading?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/gate-month.md)
+
+- **The standalone reading ties with many others.** The additional title has no calendar step or vertical partner among these words.
+- **Statistical significance** · Retrospective enumeration. No chance or independent transfer claim. 96 of 5,040 share first place
+- **Previously known?** The six, the seven and the longer prayer were known before this reconstruction. The Báb’s chart BB00016, prayers BB00011 and BB00171, and the quotation in BH00033. See the linked plans, scans and exact-order audit.
+
+## The calendar litany and its parallels
+
+The nouns, the descriptions, the six-word stride and competing readings.
+
+### [Is a last-to-first transition actually written in a repeated frame?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md)
+
+- **The sequence of nouns follows months 18, 19, 1 in BB00411.** The printed inventory supports the sequence. No other eligible paragraph pair repeats the turn.
+- **Statistical significance** · Exploratory comparisons on overlapping lists in related material. 1 known turn, 0 of 15 additional pairs
+- **Previously known?** The four anchors were visible before the interior forecast. Earlier research knew of calendar order in the litany. Partial Inventory BB and BH, original languages. Exclusions, individual readings and source checks are linked in the report.
+
+### [Do the four descriptions occur close enough to compare their cyclic order elsewhere?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md)
+
+- **No other window qualifies within 29 words.** The only two wider cases are from the same visitation. Both give a different order.
+- **Statistical significance** · Exploratory comparisons on overlapping lists in related material. 615 BB and 11,647 BH records outside the exclusions
+- **Previously known?** The four anchors were visible before the interior forecast. Earlier research knew of calendar order in the litany. Partial Inventory BB and BH, original languages. Exclusions, individual readings and source checks are linked in the report.
+
+### [Do the three early months and their titles recur?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md)
+
+- **Five short BB windows keep the circular order of the first three.** Joined forms and hamza spelling affect the paired readings. There is no fourth title in these short windows.
+- **Statistical significance** · Exploratory comparisons on overlapping lists in related material. 5 BB, 0 BH within 19 words
+- **Previously known?** The four anchors were visible before the interior forecast. Earlier research knew of calendar order in the litany. Partial Inventory BB and BH, original languages. Exclusions, individual readings and source checks are linked in the report.
+
+### [Do all fifteen interior titles recur every six words?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md)
+
+- **Ten titles differ.** Four previously seen anchors were left out of the forecast.
+- **Statistical significance** · Exploratory comparisons on overlapping lists in related material. 5 of 15 correct
+- **Previously known?** The four anchors were visible before the interior forecast. Earlier research knew of calendar order in the litany. Partial Inventory BB and BH, original languages. Exclusions, individual readings and source checks are linked in the report.
+
+### [What are the words immediately before the descriptions?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md)
+
+- **Calendar nouns occupy all nineteen positions under the wider spelling rule.** Medial hamza and attached endings restore four. Allowing مشيتك restores month eleven.
+- **Statistical significance** · Exploratory comparisons on overlapping lists in related material. 14 literal, 18 with attached endings, 19 with the last variant
+- **Previously known?** The four anchors were visible before the interior forecast. Earlier research knew of calendar order in the litany. Partial Inventory BB and BH, original languages. Exclusions, individual readings and source checks are linked in the report.
+
+### [Does the next prayer keep all six of the same pairings?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md)
+
+- **The six definite forms miss.** Five related possessive descriptions occur. The continuation after the year differs.
+- **Statistical significance** · Exploratory comparisons on overlapping lists in related material. 0 exact, 5 analogous
+- **Previously known?** The four anchors were visible before the interior forecast. Earlier research knew of calendar order in the litany. Partial Inventory BB and BH, original languages. Exclusions, individual readings and source checks are linked in the report.
+
+### [Do the same six combinations occur in another paragraph?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md)
+
+- **Only the source supplies all six.** Allowing possessives adds 29 BB paragraphs with five. No BH paragraph has more than two.
+- **Statistical significance** · Exploratory comparisons on overlapping lists in related material. 77 BB and 425 BH paragraphs with at least one
+- **Previously known?** The four anchors were visible before the interior forecast. Earlier research knew of calendar order in the litany. Partial Inventory BB and BH, original languages. Exclusions, individual readings and source checks are linked in the report.
+
+### [Is the exact six-name order written elsewhere at constant spacing?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md)
+
+- **The quotation alone has the order.** The other four spans are 7, 9, 115 and 126 words.
+- **Statistical significance** · Exploratory comparisons on overlapping lists in related material. 5 paragraphs contain the six, 1 constant-step fit
+- **Previously known?** The four anchors were visible before the interior forecast. Earlier research knew of calendar order in the litany. Partial Inventory BB and BH, original languages. Exclusions, individual readings and source checks are linked in the report.
+
+## The same six and a neighboring shape
+
+Test the selection over more than one list and keep the alternate shape.
+
+### [Can the earlier mean rule select the group in the Kāf prayer?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md)
+
+- **The first twenty pairs pick out the same six.** No size or value was required. No solution at 19, the same at 23, and two in the whole paragraph.
+- **Statistical significance** · Exploratory comparisons on overlapping lists in related material. 1 of 83 connected groups, 2 of 175 in the full paragraph
+- **Previously known?** The additional lists and the membership of the six were visible. The rule for selecting a connected set was used in earlier work. Partial Inventory BB and BH, original languages. Exclusions, individual readings and source checks are linked in the report.
+
+### [Do the opening invocations in BB00071 permit the group?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md)
+
+- **The first fifteen also isolate the six.** The first nineteen and twenty admit a second solution. The scan supports all seven headings with a small difference between headings.
+- **Statistical significance** · Exploratory comparisons on overlapping lists in related material. 1 of 29, then 2 of 98 and 2 of 134
+- **Previously known?** The additional lists and the membership of the six were visible. The rule for selecting a connected set was used in earlier work. Partial Inventory BB and BH, original languages. Exclusions, individual readings and source checks are linked in the report.
+
+### [Can reserving the calendar endpoints reproduce six and seven?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md)
+
+- **The visitation allows both known readings.** The longer prayer permits the six but keeps the extra name ahead of Arfa‘ for the seven.
+- **Statistical significance** · Exploratory comparisons on overlapping lists in related material. 3 of 4 reconstructions, rule fitted
+- **Previously known?** The additional lists and the membership of the six were visible. The rule for selecting a connected set was used in earlier work. Partial Inventory BB and BH, original languages. Exclusions, individual readings and source checks are linked in the report.
+
+### [Does the same stepped outline admit a second adjacent solution?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md)
+
+- **One shifted pair works when the mean can be anywhere.** In the second shape the mean lies at the tip. Neither equality survives counting final ى as one or doubling marked consonants.
+- **Statistical significance** · Exploratory comparisons on overlapping lists in related material. 21 of 16,100 match a member, 3 at the bend, 0 neighboring pairs both at the bend
+- **Previously known?** The additional lists and the membership of the six were visible. The rule for selecting a connected set was used in earlier work. Partial Inventory BB and BH, original languages. Exclusions, individual readings and source checks are linked in the report.
+
+### [Do the proposed seven positions reproduce a second order?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md)
+
+- **Both lists disagree with all winning orders.** Neither list has the seven consecutively. The two first-occurrence orders differ.
+- **Statistical significance** · Exploratory comparisons on overlapping lists in related material. 2 solutions from one end and 1 from the other, 0 matches
+- **Previously known?** The additional lists and the membership of the six were visible. The rule for selecting a connected set was used in earlier work. Partial Inventory BB and BH, original languages. Exclusions, individual readings and source checks are linked in the report.
+
+### [How often do connected sets of three through seven have this property?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md)
+
+- **All seventeen qualifying groups occur in one long visitation.** Only the six and the overlapping seven also occur elsewhere. The large component was capped at size seven.
+- **Statistical significance** · Exploratory comparisons on overlapping lists in related material. 1,977 eligible paragraphs, 17 sets
+- **Previously known?** The additional lists and the membership of the six were visible. The rule for selecting a connected set was used in earlier work. Partial Inventory BB and BH, original languages. Exclusions, individual readings and source checks are linked in the report.
+
+## Starting and ending the six names
+
+Transfer tests outside the quotation family and a direct comparison of lead-in expressions.
+
+### [Can fresh pairs test the strict month score?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md)
+
+- **No calendar pair remains outside the seven.** The dictionary has only five mapped titles and the only possible steps use these familiar words.
+- **Statistical significance** · Descriptive. Matched words and positions in a list are dependent. 0 usable pairs in 32 lists
+- **Previously known?** These comparisons follow the known quotation. Tests outside that family assess whether the proposed rules can be reused. Partial Inventory BB and BH, original languages. Exclusions, individual readings and source checks are linked in the report.
+
+### [Can a fresh pair test the direction between neighboring units?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md)
+
+- **Only I.11 and II.11 provide evidence.** The correct order occurs in BB00096 ¶16 and is supported by INBA 58. One pair cannot establish the rule.
+- **Statistical significance** · Descriptive. Matched words and positions in a list are dependent. 1 forward, 0 reverse, Holm reference 1
+- **Previously known?** These comparisons follow the known quotation. Tests outside that family assess whether the proposed rules can be reused. Partial Inventory BB and BH, original languages. Exclusions, individual readings and source checks are linked in the report.
+
+### [Does the joint rule restore other lists of names?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md)
+
+- **It never uniquely restores an entire fresh list.** Both correct insertions come from one pair. Suppressing links entirely inside the seven in the inclusive panel gives 8 right and 8 wrong.
+- **Statistical significance** · Descriptive. Matched words and positions in a list are dependent. 32 clean lists, 2 right and 100 ties out of 102 placements
+- **Previously known?** These comparisons follow the known quotation. Tests outside that family assess whether the proposed rules can be reused. Partial Inventory BB and BH, original languages. Exclusions, individual readings and source checks are linked in the report.
+
+### [Does expanding the month dictionary preserve the apparent direction?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md)
+
+- **Only one clean pair appears, in both directions.** The inclusive panel contains known calendar material.
+- **Statistical significance** · Unadjusted .015625 for dependent pairs, absent after excluding the seven. 6 forward only and 0 reverse only in the inclusive panel
+- **Previously known?** These comparisons follow the known quotation. Tests outside that family assess whether the proposed rules can be reused. Partial Inventory BB and BH, original languages. Exclusions, individual readings and source checks are linked in the report.
+
+### [Can the last title before a list choose the starting tip elsewhere?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md)
+
+- **No other strict list forms a connected simple path.** The weaker test with disconnected tips points to the last word in BB00076. BH11737 has the two tips together in the proposed direction.
+- **Statistical significance** · Descriptive. Matched words and positions in a list are dependent. 0 eligible strict paths of length at least 3
+- **Previously known?** These comparisons follow the known quotation. Tests outside that family assess whether the proposed rules can be reused. Partial Inventory BB and BH, original languages. Exclusions, individual readings and source checks are linked in the report.
+
+### [What follows the phrase ending in Thy Name in another prayer?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md)
+
+- **BB00051 explicitly compares the number of Mustagháth.** The same five-word introduction is followed by a single name. The manuscript supports the numerical comparison.
+- **Statistical significance** · Descriptive. Matched words and positions in a list are dependent. 1 other occurrence, no sorting instruction
+- **Previously known?** These comparisons follow the known quotation. Tests outside that family assess whether the proposed rules can be reused. Partial Inventory BB and BH, original languages. Exclusions, individual readings and source checks are linked in the report.
+
+### [Does the greatest value usually come first and the least last?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md)
+
+- **The tendency reverses after excluding the seven.** The six and seven keep their extremes under spelling changes. No internal descending order fits.
+- **Statistical significance** · Descriptive. Matched words and positions in a list are dependent. 43 to 19 in the 213 lists, 2 to 7 in the 32 clean lists
+- **Previously known?** These comparisons follow the known quotation. Tests outside that family assess whether the proposed rules can be reused. Partial Inventory BB and BH, original languages. Exclusions, individual readings and source checks are linked in the report.
+
+### [Does the expression about the Hereafter orient the last two titles?](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md)
+
+- **No additional paragraph combines the two expressions.** The closing words occur after the quotation stops and have ordinary religious usage.
+- **Statistical significance** · Descriptive. Matched words and positions in a list are dependent. 96 BB and 1,060 BH forward time pairs outside exclusions, 0 other joint paragraphs
+- **Previously known?** These comparisons follow the known quotation. Tests outside that family assess whether the proposed rules can be reused. Partial Inventory BB and BH, original languages. Exclusions, individual readings and source checks are linked in the report.

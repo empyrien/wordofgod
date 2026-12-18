@@ -2,18 +2,18 @@
 
 [Ranked summary](README.md) · [Study plans](plans.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)
 
-**79 series · 777 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
+**83 series · 805 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
 
 These counts include controls, inherited reports, repeated measurements and eligibility checks. An observation can be a known reading or a planted example. Dividing the observations by the total would give a misleading success rate.
 
 | Register assessment | Records |
 |---|---:|
-| Exact prediction missed | 84 |
-| No reliable support | 244 |
-| Inconclusive | 140 |
-| Could not test | 41 |
+| Exact prediction missed | 86 |
+| No reliable support | 251 |
+| Inconclusive | 145 |
+| Could not test | 45 |
 | Reported only | 5 |
-| Observed | 263 |
+| Observed | 273 |
 
 ## Where do letters and recurring words carry an order?
 
@@ -68,6 +68,8 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [65](../test-register.md#a-repeated-ten-and-the-ends-of-a-title) | 5 | The total and endpoints select عظيم in each vocabulary. About four out of five ordinary four-letter types are likewise identifiable. | [65.3](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/two-scales.md) |
 | [75](../test-register.md#a-repeated-title-and-the-six-names-in-a-quotation) | 6 | The ten different names at the end of a prayer split into four isolated positions and a group of six. These are the six in a quotation, and their mean equals the repeated name. | [75.1](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/six-titles.md) |
 | [76](../test-register.md#alternative-groups-and-the-role-of-the-title-spellings) | 12 | Of the 54 words on the chart that can be the mean of a connected group of six containing them, 41 select just one such group. | [76.5](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md) |
+| [80](../test-register.md#gate-nine-and-the-turn-of-the-year) | 6 | A shared gate and two calendar steps recover the quotation once the starting tip is chosen. The example was visible. | [80.4](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/gate-month.md) |
+| [82](../test-register.md#the-same-six-and-a-neighboring-shape) | 6 | In a second prayer the first twenty pairs yield one solution among 83 connected groups. The complete paragraph admits two. | [82.1](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md) |
 
 ## What do related works, copies and page layouts settle?
 
@@ -88,6 +90,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [60](../test-register.md#comparing-nineteen-signs-with-an-iranian-medical-book) | 3 | The same order is recognizable in an 1853 medical book. Nine or ten of fifteen shuffled signs could be paired by sight. | [60.2](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/savuj.md) |
 | [72](../test-register.md#which-invocations-appear-in-the-copies) | 4 | The same couplet falls on different sides of an invocation in two editions. This changes 37 of the next 38 word positions. | [72.4](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/opening-copies.md) |
 | [74](../test-register.md#seven-titles-in-the-prayer-and-six-in-the-quotation) | 8 | Two copies of the standalone prayer have seven titles. The quotation in INBA 31 has six. Nearby differences make intentional omission uncertain. | [74.2](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-copies.md) |
+| [81](../test-register.md#the-calendar-litany-and-its-parallels) | 8 | The calendar nouns survive at equal intervals. Only five of fifteen further descriptions match the forecast. | [81.4](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md) |
 
 ## How well do the tests recognize real or planted text?
 
@@ -123,6 +126,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [77](../test-register.md#which-title-disappears-from-a-shorter-expression) | 11 | After separating الله from its epithets the average made just two choices across 1,017 comparisons. It got one right. Dropping the second word got both. | [77.5](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md) |
 | [78](../test-register.md#an-order-for-the-five-names-and-a-place-for-the-sixth) | 6 | The path through the six cells has the right endpoints. In the quotation only two of the five steps join neighboring cells. | [78.1](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-order.md) |
 | [79](../test-register.md#testing-a-repeated-name-outside-the-known-prayers) | 9 | Permitting intervening prose leaves two fresh intervals with a repeated title and enough connected names. Both fail the arithmetic test. | [79.5](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-order.md) |
+| [83](../test-register.md#starting-and-ending-the-six-names) | 8 | The order rule makes only two unique placements in 102 clean trials. Both depend on the same pair of titles. | [83.3](https://github.com/empyrien/wordofgod/blob/af2f7cf7147777d3fd398d8f5a6025adf1232c4b/research/alignments/calendar-evidence.md) |
 
 ## Scope and updates
 
