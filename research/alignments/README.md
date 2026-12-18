@@ -1,0 +1,16 @@
+# What determines the order of a passage?
+
+[Ranked project findings](../landscape/README.md) · [Sentence index](results/units.tsv) · [All nineteen sectors](sectors.md) · [Known overlap](results/overlap.tsv) · [Replay](replay.md)
+
+**The clearest result comes from comparing drawings.** Varying signs in one band stay in sequence when another band is added and every letter in a row of names changes. With the fifteen less distinctive signs shuffled, three readers matched 13, 15 and 13 of them to their counterparts. Once the existing letters were supplied, one mapping restored three nineteen-letter inscriptions. Neither the signs nor the abjad totals have supplied unknown prose.
+
+| In order of relevance to recovering language | What we learned | What would change the conclusion |
+|---|---|---|
+| 1 · [Nineteen positions](circles.md) | A reader can recognize the order of signs even when the writing beside them changes. | A source specifying which text, letter or operation to use at each sign. |
+| 2 · [What a number can identify](numbers.md) | A total plus three positions identifies 12,080 of 12,154 candidate phrases. The actual example is one of the ambiguous ones. | Independent evidence for both the number and the positions, before seeing the letters. |
+| 3 · [Quotations in both collections](passages.md) | A shared sequence can be a direct quotation or even part of the surrounding editor’s text. Document spelling habits explain a recurring 360/361 difference. | A transfer that survives withholding the known parallels and changing editions. |
+| 4 · [Whole sentences and paragraphs](sentences.md) | Matching totals and equal changes never extended to another step. Neither complete sentences nor word sequences in that order provided a reproducible reading. | An independently specified boundary, direction and source context that succeed in another work. |
+| 5 · [Reading by rows or columns](geometry.md) | The Bell supplies a real four-part check. Larger apparent transpositions were scattered and occurred at the expected scale. | A preserved layout specifying more than one interchange and extending to another example. |
+| 6 · [Alternating responses](refrains.md) | A related copy reproduced all 47 responses. None of six scanned copies preserved the three modern exceptions. | Another transmission line confirming the exceptions at the same words. |
+
+These reports distinguish physical order, the retrieval of known wording, and the [test for new intelligible language](../../READING.md). The word *new* refers to the current investigation. No historical priority, theological interpretation or attribution follows from a statistical rank. The linked plans record prior exposure and when the comparisons were set. A plan is not itself a result.

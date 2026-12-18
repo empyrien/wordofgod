@@ -1,0 +1,59 @@
+# Repeating the alignment studies
+
+Run from this directory. All locations use the 18 December 2026 research snapshot. The experiments use source languages. English descriptions and reader glosses do not enter the abjad counts.
+
+## Fast check, no downloads
+
+```sh
+python3 -B -S quick.py
+```
+
+This reads the published tables and raw reader assignments. It independently checks the sentence pair and triple counts, the readable-span tally, all shuffled assignments, the supplied letters, sums and overlap intervals. It does not re-read a photograph or replace the full source check.
+
+## See the sentences in numerical order
+
+```sh
+WORK=$(mktemp -d)
+python3.12 -B sentences.py "$WORK/volumes" "$WORK/view" --fetch --show
+```
+
+Open **local-reader.tsv** in the view directory. The last column contains the actual original words for comparison. The [published index](results/units.tsv) omits this large text column. The index is sorted within panel by value and then by source position. The field same_vector_as identifies a retained earlier occurrence, follows_previous indicates an unbroken source link, and the rank is left blank for a removed copy. [Edition URLs and file fingerprints](volumes.json) are checked on every run. Reuse a local directory and omit --fetch to avoid downloads.
+
+## All source-based checks
+
+The verified environment used CPython 3.12.14 and NumPy 2.5.5, with macOS textutil for the legacy Word formats. The three initial volumes, the [six scans and older print](readings.json) and the other public editions can be staged separately. Files subject to change are pinned. A changed file needs an edition review before using a new hash. The additional --images flag checks large scans but has no effect on the saved visual readings.
+
+```sh
+# Reuse WORK above or create a new empty directory.
+git clone https://github.com/portlandiator/PI_browser.git "$WORK/PI_browser"
+git -C "$WORK/PI_browser" checkout --detach c6ce6b98de1e26023a5470980303ed132289d5c9
+PI="$WORK/PI_browser/data/collection"
+python3.12 -B ../order-clues/stage.py "$PI" "$WORK/original.tsv"
+python3.12 -B ../order-clues/commentary.py "$PI" "$WORK/related.tsv"
+python3.12 -B prepare.py "$WORK/volumes" "$WORK/legacy" "$WORK/scans" --fetch --images
+```
+
+Use the [Tanzil Project](https://tanzil.net/download/) **Simple 1.1** Arabic Qur’an with vowel marks and chapter and verse fields (one row per verse, vertical bars) for simple-full.txt in WORK. Keep the original file intact. SHA-256 of the 6,236 data lines joined by a single newline, excluding a final newline, is **244fef960ae27eb289ade46144d913041dc0944461a156ae18e471c0fe3a58d1**. The project's [earlier reference](../order-clues/kawthar.py) specifies the same input. Simple Clean and Uthmani spellings do not substitute for this file.
+
+```sh
+python3.12 -B verify.py "$WORK/volumes" "$WORK/original.tsv" "$WORK/related.tsv" "$PI" "$WORK/simple-full.txt" "$WORK/legacy" "$WORK/scans" --images
+```
+
+The verifier builds in a separate temporary directory. It validates the known [Bell](geometry.md) and artificial examples, checks the two regenerated masked reading sheets by hash before applying stored judgments, recomputes the original [spoke test](../order-clues/spokes.json), and checks data equality for **46 files** including decompressed JSON and byte-identical TSVs. Original-language corpora, full editions, scans and temporary packets stay with their source or the local reader. The recorded AI judgments, manual image classifications and user-supplied research question are inputs, not independently regenerated observations.
+
+## Reader assignments and source checks
+
+Three image comparisons used the [Cambridge print](../geometry/circle/README.md) at 220 dpi on page 18 of the chapter PDF (save as ch2.pdf), the [Afnán plate](https://bahai-library.com/bab_haykal_3) (plate3.jpg) and the [larger folded image](https://bahai-library.com/bahaullah_daira_haykal) (other.jpg). [blinds.py](blinds.py) includes the SHA-256 digests, centre points, angles, shuffles and viewing sizes. Use Poppler and Swift with CoreGraphics locally.
+
+```sh
+swiftc inspect.swift -o "$WORK/lens"
+python3.12 -B blinds.py --lenses "$WORK/lens" "$WORK/scans" "$WORK/masked"
+```
+
+The two images for each reader form a pair. Count positions left to right in each line of five, then top to bottom. The number in row i of the assignment list names the counterpart on sheet B of symbol i on sheet A. [assignments.json](assignments.json) is the recorded response. The four conspicuous shapes are held out of this shuffle. Every literal character in the restoration comes from an already transcribed line. The independent proof is of the ordering of the marks only, conditional on these readings.
+
+### Reading the tables
+
+- In [sentence results](sentences.md) and [the paragraph checks](results/paragraphs.json) the word **matched** means the alphabets preserve value classes and the three fixed letters in the plan. In [the copies](refrains.md) the labels indicate response families, not exact vocalization. In comparisons of writing, **PI** denotes the [pinned inventory](../partial-inventory/snapshot.json). BB, BH and AB are its catalogue labels. Quoted material, headings and surrounding editor text can have another author.
+- The compact [phrase positions](results/pieces-positions.json.gz) are grouped by record pair. Each entry has the primary list of blocks and a second list if the uncontested cores differ. Each block gives paragraph, joined-word start in the first record, paragraph, joined-word start in the second and length. The [gap coordinates](results/variant-gaps.json) use the core chain numbering in [parallels.tsv](results/parallels.tsv). Starts are one-based. In [quotes19-positions.json.gz](results/quotes19-positions.json.gz) a row gives record, paragraph, start, end, candidate index, exact-spacing flag, then left and right extension flags within the source verse, and left and right across the chapter. Candidate indices are zero-based encounter order in [caption.py](caption.py). Resolve them through coordinates in [quotes19.json](results/quotes19.json).
+- The [external checks](witnesses.tsv) are source locations and file digests for manual inspection. The first loop over BRL paragraphs and the matched-spelling checks can include different punctuation and page matter. The more general spelling-frequency survey includes all paragraphs of those editions. Never use a raw frequency as a count of independent authorship decisions.

@@ -79,6 +79,8 @@ def replay(volumes, original, related, collection, quran, legacy, scans, images=
         step("anchors19", original, related, quran, out)
         step("quotes19", original, related, collection, quran, out)
         step("sectors", out)
+        step("parallel", original, out)
+        step("spellings", collection, volumes, out)
 
         files = {p.name for p in PUBLISHED.iterdir() if not p.name.startswith(".")}
         built = {
@@ -88,7 +90,7 @@ def replay(volumes, original, related, collection, quran, legacy, scans, images=
                 p.name.endswith((".json", ".json.gz"))
                 and p.name != "sentences-key.json"
             )
-            or p.name == "units.tsv"
+            or p.name in {"units.tsv", "parallels.tsv", "overlap.tsv"}
         }
         if files != built:
             raise ValueError((files - built, built - files))
