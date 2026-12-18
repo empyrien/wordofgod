@@ -1,6 +1,6 @@
 # Reading and reproducing the research
 
-[Ranked findings](landscape/README.md) · [One result per study series](landscape/map.md) · [Test plans](landscape/plans.md) · [Sentence alignments](alignments/README.md) · [Six titles and a repeated name](alignments/six-titles.md)
+[Ranked findings](https://github.com/empyrien/wordofgod/blob/b006d35b6a67f17c3d00b66d09193515c5983098/research/landscape/README.md) · [One result per study series](https://github.com/empyrien/wordofgod/blob/b006d35b6a67f17c3d00b66d09193515c5983098/research/landscape/map.md) · [Test plans](https://github.com/empyrien/wordofgod/blob/b006d35b6a67f17c3d00b66d09193515c5983098/research/landscape/plans.md) · [Sentence alignments](https://github.com/empyrien/wordofgod/blob/b006d35b6a67f17c3d00b66d09193515c5983098/research/alignments/README.md) · [Six titles and a repeated name](https://github.com/empyrien/wordofgod/blob/b006d35b6a67f17c3d00b66d09193515c5983098/research/alignments/six-titles.md)
 
 [Nineteen sections and two spellings of dawn](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/nineteen.md) · [Conserved sequences and the test of 176](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/sequence.md) · [Reproduction](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/sequence.md#reproduction)
 
