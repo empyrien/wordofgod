@@ -1,0 +1,758 @@
+{
+  "results": {
+    "neighbor": {
+      "total": 2,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "prose": {
+      "total": 2,
+      "full1": 2,
+      "full2": 2,
+      "full_both": 2,
+      "one_short_both": 0,
+      "minimum_2_each_side": 2
+    },
+    "ordered": {
+      "total": 2,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 1,
+      "minimum_2_each_side": 2
+    },
+    "shuffled": {
+      "total": 2,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 1
+    }
+  },
+  "items": {
+    "C866D8": {
+      "batch": "align",
+      "case": "BH00094/BH09369/individual/ba",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH09369",
+          3,
+          33,
+          36,
+          36,
+          "بعروة"
+        ],
+        [
+          "BH00094",
+          7,
+          25,
+          28,
+          28,
+          "اللطيف"
+        ],
+        [
+          "BH09369",
+          3,
+          41,
+          45,
+          45,
+          "المنيع"
+        ],
+        [
+          "BH00094",
+          7,
+          27,
+          30,
+          30,
+          "المنيع"
+        ],
+        [
+          "BH09369",
+          3,
+          42,
+          46,
+          46,
+          "كذلك"
+        ],
+        [
+          "BH00094",
+          7,
+          28,
+          31,
+          31,
+          "انا"
+        ],
+        [
+          "BH09369",
+          3,
+          43,
+          47,
+          47,
+          "نطق"
+        ],
+        [
+          "BH00094",
+          7,
+          29,
+          32,
+          32,
+          "ذكرناك"
+        ]
+      ],
+      "text": "بعروة اللطيف المنيع المنيع كذلك انا نطق ذكرناك",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "“By the handle of the Gentle, the Unassailable” is a stock construction with a repeated epithet. The middle moves to “so am I,” followed by “he spoke” or “utterance” and “we remembered you,” without a clear continuous join."
+        ],
+        [
+          2,
+          1,
+          4,
+          "By the handle of the subtle, impregnable, impregnable one. The stock «by the handle of» frame takes a genitive complement with an emphatically repeated epithet. At 4|5 «thus» can begin «so am I», but there is no predicate of clinging, and «he spoke» and «We mentioned you» supply no secure continuation."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "6BD901": {
+      "batch": "align",
+      "case": "BH00094/BH09369/individual/ab",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH00094",
+          7,
+          25,
+          28,
+          28,
+          "اللطيف"
+        ],
+        [
+          "BH09369",
+          3,
+          33,
+          36,
+          36,
+          "بعروة"
+        ],
+        [
+          "BH00094",
+          7,
+          27,
+          30,
+          30,
+          "المنيع"
+        ],
+        [
+          "BH09369",
+          3,
+          41,
+          45,
+          45,
+          "المنيع"
+        ],
+        [
+          "BH00094",
+          7,
+          28,
+          31,
+          31,
+          "انا"
+        ],
+        [
+          "BH09369",
+          3,
+          42,
+          46,
+          46,
+          "كذلك"
+        ],
+        [
+          "BH00094",
+          7,
+          29,
+          32,
+          32,
+          "ذكرناك"
+        ],
+        [
+          "BH09369",
+          3,
+          43,
+          47,
+          47,
+          "نطق"
+        ]
+      ],
+      "text": "اللطيف بعروة المنيع المنيع انا كذلك ذكرناك نطق",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "“By the handle of the Unassailable” is a stock construction, with the epithet repeated. The middle moves to “I am likewise,” and “we remembered you” and “he spoke” have no evident connection to it. Initial “the Gentle” has no clear role."
+        ],
+        [
+          3,
+          6,
+          7,
+          "Thus We mentioned you. The manner adverb governs a well-formed verb with first-person plural subject and singular object suffix. At 4|5 the repeated «impregnable» may close the stock «by the handle of» phrase, but «I» has no role in «We mentioned you» and the final «he spoke» starts afresh."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "23FB59": {
+      "batch": "align",
+      "case": "BH00094/BH09369/individual/ba",
+      "role": "prose",
+      "loci": [
+        [
+          "BH09369",
+          3,
+          28,
+          31,
+          31,
+          "هذا"
+        ],
+        [
+          "BH09369",
+          3,
+          29,
+          32,
+          32,
+          "الكتاب"
+        ],
+        [
+          "BH09369",
+          3,
+          30,
+          33,
+          33,
+          "الناطق"
+        ],
+        [
+          "BH09369",
+          3,
+          31,
+          34,
+          34,
+          "المبين"
+        ],
+        [
+          "BH09369",
+          3,
+          32,
+          35,
+          35,
+          "تمسك"
+        ],
+        [
+          "BH09369",
+          3,
+          33,
+          36,
+          36,
+          "بعروة"
+        ],
+        [
+          "BH09369",
+          3,
+          34,
+          37,
+          37,
+          "الفضل"
+        ],
+        [
+          "BH09369",
+          3,
+          35,
+          38,
+          39,
+          "وتشبث"
+        ]
+      ],
+      "text": "هذا الكتاب الناطق المبين تمسك بعروة الفضل وتشبث",
+      "judgments": [
+        [
+          3,
+          1,
+          8,
+          "This speaking, clear Book held fast to the handle of bounty and clung. The middle joins the subject to the verb if both verbs are vocalized as past and the Book is personified. The same letters also permit a break there, with the stock injunction “hold fast to the handle of bounty and cling.”"
+        ],
+        [
+          3,
+          1,
+          8,
+          "This is the speaking, clarifying book. Cling to the handle of grace and hold fast. The demonstrative clause is followed at 4|5 by an imperative; the prepositional phrase completes the stock exhortation and «and hold fast» coordinates a second imperative with its complement unexpressed."
+        ]
+      ],
+      "overlap": [
+        1,
+        8
+      ]
+    },
+    "995122": {
+      "batch": "align",
+      "case": "BH00094/BH09369/individual/ba",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH09369",
+          3,
+          32,
+          35,
+          35,
+          "تمسك"
+        ],
+        [
+          "BH00094",
+          7,
+          24,
+          27,
+          27,
+          "الخفيف"
+        ],
+        [
+          "BH09369",
+          3,
+          40,
+          44,
+          44,
+          "العزيز"
+        ],
+        [
+          "BH00094",
+          7,
+          26,
+          29,
+          29,
+          "العزيز"
+        ],
+        [
+          "BH09369",
+          3,
+          41,
+          45,
+          45,
+          "المنيع"
+        ],
+        [
+          "BH00094",
+          7,
+          27,
+          30,
+          30,
+          "المنيع"
+        ],
+        [
+          "BH09369",
+          3,
+          42,
+          46,
+          46,
+          "كذلك"
+        ],
+        [
+          "BH00094",
+          7,
+          28,
+          31,
+          31,
+          "انا"
+        ]
+      ],
+      "text": "تمسك الخفيف العزيز العزيز المنيع المنيع كذلك انا",
+      "judgments": [
+        [
+          3,
+          1,
+          7,
+          "The light, mighty, mighty, unassailable, unassailable one held firm thus. Past verb with a following subject and agreeing epithets across the middle. Kadhālika can modify the verb, but final anā also invites the stock reply “so am I.”"
+        ],
+        [
+          3,
+          1,
+          7,
+          "The light, mighty, mighty, impregnable, impregnable one held fast thus. A past verb takes the following subject, and the sequence of definite adjectives crosses 4|5, although two emphatic repetitions and «light» as a personal epithet are strained. «Thus» works as a manner adverb; final «I» is left over."
+        ]
+      ],
+      "overlap": [
+        1,
+        7
+      ]
+    },
+    "B79E41": {
+      "batch": "align",
+      "case": "BH00094/BH09369/individual/ab",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00094",
+          7,
+          20,
+          23,
+          23,
+          "هذا"
+        ],
+        [
+          "BH00094",
+          7,
+          21,
+          24,
+          24,
+          "الهواء"
+        ],
+        [
+          "BH00094",
+          7,
+          22,
+          25,
+          25,
+          "المقدس"
+        ],
+        [
+          "BH00094",
+          7,
+          23,
+          26,
+          26,
+          "المنزه"
+        ],
+        [
+          "BH00094",
+          7,
+          24,
+          27,
+          27,
+          "الخفيف"
+        ],
+        [
+          "BH00094",
+          7,
+          25,
+          28,
+          28,
+          "اللطيف"
+        ],
+        [
+          "BH00094",
+          7,
+          26,
+          29,
+          29,
+          "العزيز"
+        ],
+        [
+          "BH00094",
+          7,
+          27,
+          30,
+          30,
+          "المنيع"
+        ]
+      ],
+      "text": "هذا الهواء المقدس المنزه الخفيف اللطيف العزيز المنيع",
+      "judgments": [
+        [
+          3,
+          1,
+          8,
+          "This is the sacred, exalted, light, gentle, mighty, unassailable air. Demonstrative with a definite predicate and agreeing adjectives continuing across the middle. Also readable as one noun phrase, “this sacred … air.”"
+        ],
+        [
+          3,
+          1,
+          8,
+          "This is the holy, purified, light, subtle, precious, inaccessible air. The demonstrative can serve as subject with the definite air phrase as predicate, or the whole can be a demonstrative noun phrase. Definite masculine adjectives continue across 4|5; the last two have elevated senses."
+        ]
+      ],
+      "overlap": [
+        1,
+        8
+      ]
+    },
+    "A6A87B": {
+      "batch": "align",
+      "case": "BH00094/BH09369/individual/ab",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH00094",
+          7,
+          24,
+          27,
+          27,
+          "الخفيف"
+        ],
+        [
+          "BH09369",
+          3,
+          32,
+          35,
+          35,
+          "تمسك"
+        ],
+        [
+          "BH00094",
+          7,
+          26,
+          29,
+          29,
+          "العزيز"
+        ],
+        [
+          "BH09369",
+          3,
+          40,
+          44,
+          44,
+          "العزيز"
+        ],
+        [
+          "BH00094",
+          7,
+          27,
+          30,
+          30,
+          "المنيع"
+        ],
+        [
+          "BH09369",
+          3,
+          41,
+          45,
+          45,
+          "المنيع"
+        ],
+        [
+          "BH00094",
+          7,
+          28,
+          31,
+          31,
+          "انا"
+        ],
+        [
+          "BH09369",
+          3,
+          42,
+          46,
+          46,
+          "كذلك"
+        ]
+      ],
+      "text": "الخفيف تمسك العزيز العزيز المنيع المنيع انا كذلك",
+      "judgments": [
+        [
+          3,
+          2,
+          6,
+          "The Mighty, the Mighty, the Unassailable, the Unassailable held firm. Read tamassaka as a past verb with a following subject. The middle joins the title to its agreeing epithet, each repeated for emphasis. Al-khafīf on the left and anā kadhālika on the right do not continue this parse."
+        ],
+        [
+          3,
+          2,
+          6,
+          "The mighty, mighty, impregnable, impregnable one held fast. The past verb can take the following nominative subject; the adjectives at 4|5 join as epithets, with emphatic doubling needed twice. Initial «the light» can instead be the topic of «held fast»; «I likewise» starts a separate thought."
+        ]
+      ],
+      "overlap": [
+        2,
+        6
+      ]
+    },
+    "FB45D5": {
+      "batch": "align",
+      "case": "BH00094/BH09369/individual/ab",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH00094",
+          7,
+          26,
+          29,
+          29,
+          "العزيز"
+        ],
+        [
+          "BH00094",
+          7,
+          24,
+          27,
+          27,
+          "الخفيف"
+        ],
+        [
+          "BH00094",
+          7,
+          27,
+          30,
+          30,
+          "المنيع"
+        ],
+        [
+          "BH09369",
+          3,
+          32,
+          35,
+          35,
+          "تمسك"
+        ],
+        [
+          "BH09369",
+          3,
+          41,
+          45,
+          45,
+          "المنيع"
+        ],
+        [
+          "BH09369",
+          3,
+          40,
+          44,
+          44,
+          "العزيز"
+        ],
+        [
+          "BH09369",
+          3,
+          42,
+          46,
+          46,
+          "كذلك"
+        ],
+        [
+          "BH00094",
+          7,
+          28,
+          31,
+          31,
+          "انا"
+        ]
+      ],
+      "text": "العزيز الخفيف المنيع تمسك المنيع العزيز كذلك انا",
+      "judgments": [
+        [
+          3,
+          4,
+          7,
+          "The unassailable, mighty one held firm thus. The middle joins a possible past verb to its subject and epithet. The opening titles permit a competing clause ending with that verb. Final anā can start the stock reply “so am I” with kadhālika."
+        ],
+        [
+          3,
+          4,
+          7,
+          "The impregnable, mighty one held fast thus. Past verb takes the following nominative subject across 4|5; the object of clinging is unexpressed. The opening epithets hang loose and «I» starts a new phrase."
+        ]
+      ],
+      "overlap": [
+        4,
+        7
+      ]
+    },
+    "3D2569": {
+      "batch": "align",
+      "case": "BH00094/BH09369/individual/ba",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH09369",
+          3,
+          40,
+          44,
+          44,
+          "العزيز"
+        ],
+        [
+          "BH09369",
+          3,
+          32,
+          35,
+          35,
+          "تمسك"
+        ],
+        [
+          "BH09369",
+          3,
+          41,
+          45,
+          45,
+          "المنيع"
+        ],
+        [
+          "BH00094",
+          7,
+          24,
+          27,
+          27,
+          "الخفيف"
+        ],
+        [
+          "BH00094",
+          7,
+          27,
+          30,
+          30,
+          "المنيع"
+        ],
+        [
+          "BH00094",
+          7,
+          26,
+          29,
+          29,
+          "العزيز"
+        ],
+        [
+          "BH00094",
+          7,
+          28,
+          31,
+          31,
+          "انا"
+        ],
+        [
+          "BH09369",
+          3,
+          42,
+          46,
+          46,
+          "كذلك"
+        ]
+      ],
+      "text": "العزيز تمسك المنيع الخفيف المنيع العزيز انا كذلك",
+      "judgments": [
+        [
+          3,
+          2,
+          6,
+          "The unassailable, light, unassailable, mighty one held firm. Read tamassaka as past with a following subject. The middle joins two agreeing descriptions, though al-manīʿ recurs awkwardly after al-khafīf. Initial al-ʿazīz and final anā kadhālika are outside this parse."
+        ],
+        [
+          3,
+          2,
+          6,
+          "The impregnable, light, impregnable, mighty one held fast. The past verb takes a following subject, with repeated definite epithets running across 4|5; both the repetition and «light» as an epithet are strained. Initial «the mighty» can instead be the topic of «held fast»; final «I likewise» is separate."
+        ]
+      ],
+      "overlap": [
+        2,
+        6
+      ]
+    }
+  }
+}
