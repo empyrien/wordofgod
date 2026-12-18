@@ -81,6 +81,16 @@ def replay(volumes, original, related, collection, quran, legacy, scans, images=
         step("sectors", out)
         step("parallel", original, out)
         step("spellings", collection, volumes, out)
+        step("name_band", original, collection, out)
+        step("savuj", "--out", out)
+        step("square", out)
+        step("inverse", out)
+        step("letters", quran, out)
+        step("transfer", quran, original, collection, out)
+        step("konya", quran, original, out)
+        # ink.json.gz is the observation matrix, like the archived reader calls.
+        # Regenerate it from the original images with ink.py separately.
+        step("hand", quran, out)
 
         files = {p.name for p in PUBLISHED.iterdir() if not p.name.startswith(".")}
         built = {
