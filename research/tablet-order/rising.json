@@ -1,0 +1,735 @@
+{
+  "explore": {
+    "standard": {
+      "all": {
+        "starts": 383,
+        "linked": 261,
+        "ties": 33,
+        "unique": 228,
+        "changed": 6,
+        "reachable": 126,
+        "longest": 9,
+        "six": 29,
+        "in_six": 59,
+        "twelve": 0
+      },
+      "mixed": {
+        "starts": 85,
+        "linked": 45,
+        "ties": 4,
+        "unique": 41,
+        "changed": 3,
+        "reachable": 26,
+        "longest": 6,
+        "six": 2,
+        "in_six": 7,
+        "twelve": 0
+      },
+      "Per": {
+        "starts": 8,
+        "linked": 0,
+        "ties": 0,
+        "unique": 0,
+        "changed": 0,
+        "reachable": 0,
+        "longest": 1,
+        "six": 0,
+        "in_six": 0,
+        "twelve": 0
+      },
+      "Ara": {
+        "starts": 290,
+        "linked": 216,
+        "ties": 29,
+        "unique": 187,
+        "changed": 3,
+        "reachable": 100,
+        "longest": 9,
+        "six": 27,
+        "in_six": 52,
+        "twelve": 0
+      }
+    },
+    "exact": {
+      "all": {
+        "starts": 383,
+        "linked": 256,
+        "ties": 32,
+        "unique": 224,
+        "changed": 0,
+        "reachable": 121,
+        "longest": 9,
+        "six": 29,
+        "in_six": 59,
+        "twelve": 0
+      },
+      "mixed": {
+        "starts": 85,
+        "linked": 42,
+        "ties": 4,
+        "unique": 38,
+        "changed": 0,
+        "reachable": 23,
+        "longest": 6,
+        "six": 2,
+        "in_six": 7,
+        "twelve": 0
+      },
+      "Per": {
+        "starts": 8,
+        "linked": 0,
+        "ties": 0,
+        "unique": 0,
+        "changed": 0,
+        "reachable": 0,
+        "longest": 1,
+        "six": 0,
+        "in_six": 0,
+        "twelve": 0
+      },
+      "Ara": {
+        "starts": 290,
+        "linked": 214,
+        "ties": 28,
+        "unique": 186,
+        "changed": 0,
+        "reachable": 98,
+        "longest": 9,
+        "six": 27,
+        "in_six": 52,
+        "twelve": 0
+      }
+    },
+    "one_name": {
+      "all": {
+        "starts": 383,
+        "linked": 24,
+        "ties": 4,
+        "unique": 20,
+        "changed": 9,
+        "reachable": 15,
+        "longest": 4,
+        "six": 0,
+        "in_six": 0,
+        "twelve": 0
+      },
+      "mixed": {
+        "starts": 85,
+        "linked": 8,
+        "ties": 0,
+        "unique": 8,
+        "changed": 2,
+        "reachable": 7,
+        "longest": 4,
+        "six": 0,
+        "in_six": 0,
+        "twelve": 0
+      },
+      "Per": {
+        "starts": 8,
+        "linked": 0,
+        "ties": 0,
+        "unique": 0,
+        "changed": 0,
+        "reachable": 0,
+        "longest": 1,
+        "six": 0,
+        "in_six": 0,
+        "twelve": 0
+      },
+      "Ara": {
+        "starts": 290,
+        "linked": 16,
+        "ties": 4,
+        "unique": 12,
+        "changed": 7,
+        "reachable": 8,
+        "longest": 2,
+        "six": 0,
+        "in_six": 0,
+        "twelve": 0
+      }
+    },
+    "next_bin": {
+      "all": {
+        "starts": 383,
+        "linked": 62,
+        "ties": 13,
+        "unique": 49,
+        "changed": 1,
+        "reachable": 38,
+        "longest": 4,
+        "six": 0,
+        "in_six": 0,
+        "twelve": 0
+      },
+      "mixed": {
+        "starts": 85,
+        "linked": 2,
+        "ties": 0,
+        "unique": 2,
+        "changed": 0,
+        "reachable": 2,
+        "longest": 2,
+        "six": 0,
+        "in_six": 0,
+        "twelve": 0
+      },
+      "Per": {
+        "starts": 8,
+        "linked": 0,
+        "ties": 0,
+        "unique": 0,
+        "changed": 0,
+        "reachable": 0,
+        "longest": 1,
+        "six": 0,
+        "in_six": 0,
+        "twelve": 0
+      },
+      "Ara": {
+        "starts": 290,
+        "linked": 60,
+        "ties": 13,
+        "unique": 47,
+        "changed": 1,
+        "reachable": 36,
+        "longest": 4,
+        "six": 0,
+        "in_six": 0,
+        "twelve": 0
+      }
+    },
+    "readers": {
+      "leaders": {
+        "Ara": [
+          "BH09870",
+          "BH09029",
+          "BH06583",
+          "BH05269",
+          "BH04427",
+          "BH02282",
+          "BH01753",
+          "BH01692",
+          "BH00848"
+        ],
+        "mixed": [
+          "BH07761",
+          "BH06138",
+          "BH01572",
+          "BH01403",
+          "BH01102",
+          "BH00443"
+        ]
+      },
+      "complete_prefix": {
+        "0": 30,
+        "9": 2,
+        "8": 2,
+        "7": 3,
+        "1": 5,
+        "6": 16
+      },
+      "cases": [
+        {
+          "path": [
+            "BH09870",
+            "BH09029",
+            "BH06583",
+            "BH05269",
+            "BH04427",
+            "BH02282",
+            "BH01753",
+            "BH01692",
+            "BH00848"
+          ],
+          "id": "08d31c3d35b7d9408cd60308c5cccea6baffb29be94e48f77eed73c714c89a18",
+          "direction": -1,
+          "length": 9,
+          "control": "neighbor",
+          "next_positions": [
+            [
+              "BH01753",
+              4,
+              74,
+              86,
+              86
+            ],
+            [
+              "BH01692",
+              5,
+              43,
+              50,
+              50
+            ],
+            [
+              "BH00848",
+              10,
+              45,
+              53,
+              54
+            ]
+          ]
+        },
+        {
+          "path": [
+            "BH10283",
+            "BH09029",
+            "BH06583",
+            "BH05269",
+            "BH04427",
+            "BH02282",
+            "BH01753",
+            "BH01692",
+            "BH00848"
+          ],
+          "id": "fd73dae9a6c9a6c9e0b0398544fc15bbfb5b126005a775e8512aee3e684b4869",
+          "direction": -1,
+          "length": 9,
+          "control": "neighbor",
+          "next_positions": [
+            [
+              "BH01753",
+              4,
+              74,
+              86,
+              86
+            ],
+            [
+              "BH01692",
+              5,
+              43,
+              50,
+              50
+            ],
+            [
+              "BH00848",
+              10,
+              45,
+              53,
+              54
+            ]
+          ]
+        },
+        {
+          "path": [
+            "BH09029",
+            "BH06583",
+            "BH05269",
+            "BH04427",
+            "BH02282",
+            "BH01753",
+            "BH01692",
+            "BH00848"
+          ],
+          "id": "1b75258e132606a96a8ced7d62c8d9bb4b5574839923112df79f0743fee54a53",
+          "direction": -1,
+          "length": 8,
+          "control": "neighbor",
+          "next_positions": [
+            [
+              "BH01692",
+              5,
+              43,
+              50,
+              50
+            ],
+            [
+              "BH00848",
+              10,
+              45,
+              53,
+              54
+            ]
+          ]
+        }
+      ]
+    },
+    "null": {
+      "observed": 9,
+      "mean": 8.991199119911991,
+      "table": {
+        "9": 9798,
+        "10": 77,
+        "11": 13,
+        "7": 80,
+        "8": 31
+      },
+      "distinct": 9988,
+      "p": 0.9889
+    }
+  },
+  "reserve": {
+    "standard": {
+      "all": {
+        "starts": 371,
+        "linked": 230,
+        "ties": 29,
+        "unique": 201,
+        "changed": 9,
+        "reachable": 106,
+        "longest": 7,
+        "six": 5,
+        "in_six": 15,
+        "twelve": 0
+      },
+      "mixed": {
+        "starts": 87,
+        "linked": 49,
+        "ties": 1,
+        "unique": 48,
+        "changed": 1,
+        "reachable": 23,
+        "longest": 4,
+        "six": 0,
+        "in_six": 0,
+        "twelve": 0
+      },
+      "Per": {
+        "starts": 10,
+        "linked": 1,
+        "ties": 0,
+        "unique": 1,
+        "changed": 0,
+        "reachable": 1,
+        "longest": 2,
+        "six": 0,
+        "in_six": 0,
+        "twelve": 0
+      },
+      "Ara": {
+        "starts": 274,
+        "linked": 180,
+        "ties": 28,
+        "unique": 152,
+        "changed": 8,
+        "reachable": 82,
+        "longest": 7,
+        "six": 5,
+        "in_six": 15,
+        "twelve": 0
+      }
+    },
+    "exact": {
+      "all": {
+        "starts": 371,
+        "linked": 226,
+        "ties": 29,
+        "unique": 197,
+        "changed": 0,
+        "reachable": 101,
+        "longest": 8,
+        "six": 7,
+        "in_six": 17,
+        "twelve": 0
+      },
+      "mixed": {
+        "starts": 87,
+        "linked": 49,
+        "ties": 1,
+        "unique": 48,
+        "changed": 0,
+        "reachable": 22,
+        "longest": 4,
+        "six": 0,
+        "in_six": 0,
+        "twelve": 0
+      },
+      "Per": {
+        "starts": 10,
+        "linked": 1,
+        "ties": 0,
+        "unique": 1,
+        "changed": 0,
+        "reachable": 1,
+        "longest": 2,
+        "six": 0,
+        "in_six": 0,
+        "twelve": 0
+      },
+      "Ara": {
+        "starts": 274,
+        "linked": 176,
+        "ties": 28,
+        "unique": 148,
+        "changed": 0,
+        "reachable": 78,
+        "longest": 8,
+        "six": 7,
+        "in_six": 17,
+        "twelve": 0
+      }
+    },
+    "one_name": {
+      "all": {
+        "starts": 371,
+        "linked": 55,
+        "ties": 1,
+        "unique": 54,
+        "changed": 13,
+        "reachable": 24,
+        "longest": 4,
+        "six": 0,
+        "in_six": 0,
+        "twelve": 0
+      },
+      "mixed": {
+        "starts": 87,
+        "linked": 24,
+        "ties": 0,
+        "unique": 24,
+        "changed": 1,
+        "reachable": 7,
+        "longest": 4,
+        "six": 0,
+        "in_six": 0,
+        "twelve": 0
+      },
+      "Per": {
+        "starts": 10,
+        "linked": 0,
+        "ties": 0,
+        "unique": 0,
+        "changed": 0,
+        "reachable": 0,
+        "longest": 1,
+        "six": 0,
+        "in_six": 0,
+        "twelve": 0
+      },
+      "Ara": {
+        "starts": 274,
+        "linked": 31,
+        "ties": 1,
+        "unique": 30,
+        "changed": 12,
+        "reachable": 17,
+        "longest": 3,
+        "six": 0,
+        "in_six": 0,
+        "twelve": 0
+      }
+    },
+    "next_bin": {
+      "all": {
+        "starts": 371,
+        "linked": 63,
+        "ties": 12,
+        "unique": 51,
+        "changed": 2,
+        "reachable": 36,
+        "longest": 5,
+        "six": 0,
+        "in_six": 0,
+        "twelve": 0
+      },
+      "mixed": {
+        "starts": 87,
+        "linked": 5,
+        "ties": 1,
+        "unique": 4,
+        "changed": 0,
+        "reachable": 4,
+        "longest": 2,
+        "six": 0,
+        "in_six": 0,
+        "twelve": 0
+      },
+      "Per": {
+        "starts": 10,
+        "linked": 0,
+        "ties": 0,
+        "unique": 0,
+        "changed": 0,
+        "reachable": 0,
+        "longest": 1,
+        "six": 0,
+        "in_six": 0,
+        "twelve": 0
+      },
+      "Ara": {
+        "starts": 274,
+        "linked": 58,
+        "ties": 11,
+        "unique": 47,
+        "changed": 2,
+        "reachable": 32,
+        "longest": 5,
+        "six": 0,
+        "in_six": 0,
+        "twelve": 0
+      }
+    },
+    "readers": {
+      "leaders": {
+        "Ara": [
+          "BH09396",
+          "BH09505",
+          "BH08243",
+          "BH08249",
+          "BH07663",
+          "BH05073",
+          "BH02101"
+        ]
+      },
+      "complete_prefix": {
+        "0": 7,
+        "7": 1,
+        "2": 1,
+        "6": 1
+      },
+      "cases": [
+        {
+          "path": [
+            "BH09396",
+            "BH09505",
+            "BH08243",
+            "BH08249",
+            "BH07663",
+            "BH05073",
+            "BH02101"
+          ],
+          "id": "5ff2df1ea568b33decf0b4b143892a37a14012669d4681b71530472f96943a17",
+          "direction": -1,
+          "length": 7,
+          "control": "neighbor",
+          "next_positions": [
+            [
+              "BH02101",
+              6,
+              46,
+              50,
+              50
+            ]
+          ]
+        },
+        {
+          "path": [
+            "BH09505",
+            "BH08243",
+            "BH08249",
+            "BH07663",
+            "BH05073",
+            "BH02101"
+          ],
+          "id": "2ce36a460f557621f87f2543583ca876b26da7be6020310ec6599cc6c2329a84",
+          "direction": -1,
+          "length": 6,
+          "control": "neighbor",
+          "next_positions": []
+        }
+      ]
+    },
+    "null": {
+      "observed": 7,
+      "mean": 7.870287028702871,
+      "table": {
+        "8": 8700,
+        "7": 1298,
+        "9": 1
+      },
+      "distinct": 9981,
+      "p": 1.0
+    }
+  },
+  "holm": {
+    "explore": 1,
+    "reserve": 1
+  },
+  "whole": {
+    "count": 12,
+    "sheets": {
+      "1": {
+        "sha": "9a4f024fe65da9b45bd3c8481606b3ef16d382a24501914aee92595e9c563a60",
+        "order": [
+          "856C18",
+          "AB9482",
+          "B68BEF",
+          "0D2A83",
+          "346340",
+          "802674",
+          "58FC24",
+          "261CEF",
+          "FD09DF",
+          "691530",
+          "3A6981",
+          "82E75B"
+        ]
+      },
+      "2": {
+        "sha": "f3cacc1fd79a9bcbb606f63e14404475dace3b06695ebc30ee0c7d92bfb25fb7",
+        "order": [
+          "0D2A83",
+          "691530",
+          "58FC24",
+          "82E75B",
+          "802674",
+          "3A6981",
+          "AB9482",
+          "FD09DF",
+          "346340",
+          "856C18",
+          "B68BEF",
+          "261CEF"
+        ]
+      }
+    },
+    "commitment": "a7d991990fa870c2b4d146da0211e0fd9f63a7d78b33bb72aa42f444a6f08279"
+  },
+  "words": {
+    "count": 20,
+    "sheets": {
+      "1": {
+        "sha": "e1a19bc7c76788144b6c4e3aa2da9aa2f4906dd8a2e87c39b1919a9d0f0488ad",
+        "order": [
+          "F3316F",
+          "64AA9E",
+          "137743",
+          "97630B",
+          "0DDD89",
+          "1609B5",
+          "363598",
+          "035708",
+          "2AD93A",
+          "5DF599",
+          "0CC46F",
+          "A4FF71",
+          "1B2DCB",
+          "223835",
+          "567C18",
+          "BCB1BD",
+          "7C1D11",
+          "91EECE",
+          "4EF95D",
+          "62F209"
+        ]
+      },
+      "2": {
+        "sha": "d770a1560be7fd5d0490a847383efff171e4a2f75318b6e4e4f2135f5e114df0",
+        "order": [
+          "7C1D11",
+          "0CC46F",
+          "223835",
+          "F3316F",
+          "64AA9E",
+          "5DF599",
+          "4EF95D",
+          "A4FF71",
+          "0DDD89",
+          "BCB1BD",
+          "91EECE",
+          "567C18",
+          "1B2DCB",
+          "137743",
+          "62F209",
+          "1609B5",
+          "97630B",
+          "363598",
+          "2AD93A",
+          "035708"
+        ]
+      }
+    },
+    "commitment": "4b8516a8436c0d16b9755b594a468586c77d32dad9a7857758e778119cb79d6b"
+  }
+}
