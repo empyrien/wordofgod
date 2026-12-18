@@ -1,0 +1,47 @@
+{
+  "volumes": {
+    "DR": {
+      "numbered": 522,
+      "eligible_paragraphs": 514,
+      "units": 1183,
+      "retained": 1140,
+      "joined_words": 25972,
+      "duplicate": 43,
+      "omission": 7,
+      "unfinished": 1
+    },
+    "CB": {
+      "numbered": 197,
+      "unfinished": 34,
+      "eligible_paragraphs": 162,
+      "units": 399,
+      "retained": 399,
+      "joined_words": 8609,
+      "numeral": 1
+    },
+    "TU": {
+      "numbered": 121,
+      "eligible_paragraphs": 121,
+      "units": 121,
+      "retained": 121,
+      "joined_words": 7890
+    }
+  },
+  "unknown": {},
+  "panels": {
+    "A": {
+      "works": 44,
+      "units": 1183,
+      "unique": 1140,
+      "consecutive": 1052,
+      "text_sha256": "5099bcca480de83298875448b73d4a07b0613ee13135a99133c0fce61079c1fc"
+    },
+    "B": {
+      "works": 11,
+      "units": 520,
+      "unique": 520,
+      "consecutive": 472,
+      "text_sha256": "1f901dad36976dee077eb3926ecc2003018f119273e532366ca6121702c783db"
+    }
+  }
+}
