@@ -1,0 +1,1016 @@
+{
+  "pairs": {
+    "all": 5995,
+    "unbroken": 436,
+    "shared": 161
+  },
+  "shapes": {
+    "4": 4,
+    "6": 8,
+    "8": 8,
+    "9": 4,
+    "10": 8,
+    "12": 16,
+    "14": 8,
+    "15": 8,
+    "16": 12,
+    "18": 16,
+    "20": 16,
+    "21": 8,
+    "22": 8,
+    "24": 24,
+    "25": 4,
+    "26": 8,
+    "27": 8,
+    "28": 16,
+    "30": 24,
+    "32": 16,
+    "33": 8,
+    "34": 8,
+    "35": 8,
+    "36": 28
+  },
+  "counts": {
+    "unbroken": {
+      "4": {
+        "windows": 1805,
+        "nonlinear": 19,
+        "linear": 1786,
+        "fits": 4,
+        "at_least_four_changed": 1
+      },
+      "6": {
+        "windows": 1546,
+        "nonlinear": 14,
+        "linear": 1532
+      },
+      "8": {
+        "windows": 1372,
+        "linear": 1358,
+        "nonlinear": 14
+      },
+      "9": {
+        "windows": 1302,
+        "linear": 1285,
+        "nonlinear": 17
+      },
+      "10": {
+        "windows": 1234,
+        "linear": 1217,
+        "nonlinear": 17
+      },
+      "12": {
+        "windows": 1112,
+        "linear": 1093,
+        "nonlinear": 19
+      },
+      "14": {
+        "windows": 1002,
+        "linear": 982,
+        "nonlinear": 20
+      },
+      "15": {
+        "windows": 951,
+        "linear": 932,
+        "nonlinear": 19
+      },
+      "16": {
+        "windows": 903,
+        "linear": 886,
+        "nonlinear": 17
+      },
+      "18": {
+        "windows": 816,
+        "linear": 802,
+        "nonlinear": 14
+      },
+      "20": {
+        "windows": 740,
+        "linear": 727,
+        "nonlinear": 13
+      },
+      "21": {
+        "windows": 703,
+        "linear": 690,
+        "nonlinear": 13
+      },
+      "22": {
+        "windows": 670,
+        "linear": 657,
+        "nonlinear": 13
+      },
+      "24": {
+        "windows": 608,
+        "linear": 595,
+        "nonlinear": 13
+      },
+      "25": {
+        "windows": 579,
+        "linear": 566,
+        "nonlinear": 13
+      },
+      "26": {
+        "windows": 551,
+        "linear": 538,
+        "nonlinear": 13
+      },
+      "27": {
+        "windows": 524,
+        "linear": 511,
+        "nonlinear": 13
+      },
+      "28": {
+        "windows": 501,
+        "linear": 488,
+        "nonlinear": 13
+      },
+      "30": {
+        "windows": 456,
+        "linear": 443,
+        "nonlinear": 13
+      },
+      "32": {
+        "windows": 412,
+        "linear": 399,
+        "nonlinear": 13
+      },
+      "33": {
+        "windows": 394,
+        "linear": 381,
+        "nonlinear": 13
+      },
+      "34": {
+        "windows": 377,
+        "linear": 364,
+        "nonlinear": 13
+      },
+      "35": {
+        "windows": 360,
+        "linear": 347,
+        "nonlinear": 13
+      },
+      "36": {
+        "windows": 345,
+        "linear": 332,
+        "nonlinear": 13
+      }
+    },
+    "shared": {
+      "30": {
+        "windows": 1442,
+        "nonlinear": 82,
+        "linear": 1360
+      },
+      "28": {
+        "windows": 1476,
+        "nonlinear": 74,
+        "linear": 1402
+      },
+      "4": {
+        "windows": 2314,
+        "linear": 2247,
+        "nonlinear": 67,
+        "fits": 13,
+        "at_least_four_changed": 4
+      },
+      "6": {
+        "windows": 2148,
+        "linear": 2105,
+        "nonlinear": 43
+      },
+      "10": {
+        "windows": 1968,
+        "nonlinear": 61,
+        "linear": 1907
+      },
+      "9": {
+        "windows": 2012,
+        "nonlinear": 62,
+        "linear": 1950
+      },
+      "8": {
+        "windows": 2046,
+        "linear": 1998,
+        "nonlinear": 48
+      },
+      "14": {
+        "windows": 1814,
+        "nonlinear": 56,
+        "linear": 1758
+      },
+      "12": {
+        "windows": 1882,
+        "nonlinear": 53,
+        "linear": 1829
+      },
+      "15": {
+        "windows": 1784,
+        "linear": 1726,
+        "nonlinear": 58
+      },
+      "16": {
+        "windows": 1751,
+        "linear": 1697,
+        "nonlinear": 54
+      },
+      "18": {
+        "windows": 1700,
+        "linear": 1644,
+        "nonlinear": 56
+      },
+      "20": {
+        "windows": 1649,
+        "linear": 1592,
+        "nonlinear": 57
+      },
+      "21": {
+        "windows": 1630,
+        "linear": 1567,
+        "nonlinear": 63
+      },
+      "22": {
+        "windows": 1608,
+        "linear": 1542,
+        "nonlinear": 66
+      },
+      "24": {
+        "windows": 1562,
+        "linear": 1492,
+        "nonlinear": 70
+      },
+      "25": {
+        "windows": 1537,
+        "linear": 1469,
+        "nonlinear": 68
+      },
+      "26": {
+        "windows": 1515,
+        "linear": 1446,
+        "nonlinear": 69
+      },
+      "27": {
+        "windows": 1493,
+        "linear": 1423,
+        "nonlinear": 70
+      },
+      "32": {
+        "windows": 1404,
+        "linear": 1323,
+        "nonlinear": 81
+      },
+      "33": {
+        "windows": 1389,
+        "linear": 1305,
+        "nonlinear": 84
+      },
+      "34": {
+        "windows": 1371,
+        "linear": 1287,
+        "nonlinear": 84
+      },
+      "35": {
+        "windows": 1354,
+        "linear": 1269,
+        "nonlinear": 85
+      },
+      "36": {
+        "windows": 1341,
+        "linear": 1253,
+        "nonlinear": 88
+      }
+    }
+  },
+  "examples": [
+    {
+      "mode": "shared",
+      "books": [
+        "AQA1",
+        "INBA23"
+      ],
+      "original_locations": [
+        [
+          77,
+          102,
+          111,
+          156
+        ],
+        [
+          40,
+          57,
+          75,
+          95
+        ]
+      ],
+      "ids": [
+        "BH03515",
+        "BH03809",
+        "BH03865",
+        "BH04532"
+      ],
+      "shape": [
+        [
+          2,
+          2,
+          -1,
+          1
+        ]
+      ],
+      "distance": 4,
+      "overlap": [],
+      "permutation": [
+        3,
+        1,
+        4,
+        2
+      ]
+    },
+    {
+      "mode": "shared",
+      "books": [
+        "AQA1",
+        "INBA23"
+      ],
+      "original_locations": [
+        [
+          162,
+          167,
+          207,
+          211
+        ],
+        [
+          226,
+          228,
+          229,
+          247
+        ]
+      ],
+      "ids": [
+        "BH04633",
+        "BH05106",
+        "BH07178",
+        "BH07282"
+      ],
+      "shape": [
+        [
+          2,
+          2,
+          -1,
+          -1
+        ]
+      ],
+      "distance": 2,
+      "overlap": [],
+      "permutation": [
+        4,
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "mode": "unbroken",
+      "books": [
+        "BLIB_Or15695",
+        "BLIB_Or15724"
+      ],
+      "original_locations": [
+        [
+          34,
+          35,
+          36,
+          37
+        ],
+        [
+          52,
+          53,
+          54,
+          55
+        ]
+      ],
+      "ids": [
+        "BH06868",
+        "BH04700",
+        "BH07999",
+        "BH06360"
+      ],
+      "shape": [
+        [
+          2,
+          2,
+          1,
+          -1
+        ]
+      ],
+      "distance": 4,
+      "overlap": [],
+      "permutation": [
+        2,
+        4,
+        1,
+        3
+      ]
+    },
+    {
+      "mode": "shared",
+      "books": [
+        "BLIB_Or15695",
+        "BLIB_Or15724"
+      ],
+      "original_locations": [
+        [
+          26,
+          28,
+          29,
+          30
+        ],
+        [
+          43,
+          46,
+          47,
+          48
+        ]
+      ],
+      "ids": [
+        "BH01661",
+        "BH06019",
+        "BH04139",
+        "BH04141"
+      ],
+      "shape": [
+        [
+          2,
+          2,
+          1,
+          1
+        ]
+      ],
+      "distance": 2,
+      "overlap": [],
+      "permutation": [
+        1,
+        3,
+        2,
+        4
+      ]
+    },
+    {
+      "mode": "shared",
+      "books": [
+        "BLIB_Or15695",
+        "BLIB_Or15724"
+      ],
+      "original_locations": [
+        [
+          34,
+          35,
+          36,
+          37
+        ],
+        [
+          52,
+          53,
+          54,
+          55
+        ]
+      ],
+      "ids": [
+        "BH06868",
+        "BH04700",
+        "BH07999",
+        "BH06360"
+      ],
+      "shape": [
+        [
+          2,
+          2,
+          1,
+          -1
+        ]
+      ],
+      "distance": 4,
+      "overlap": [],
+      "permutation": [
+        2,
+        4,
+        1,
+        3
+      ]
+    },
+    {
+      "mode": "unbroken",
+      "books": [
+        "BLIB_Or15696",
+        "BLIB_Or15734.2"
+      ],
+      "original_locations": [
+        [
+          53,
+          54,
+          55,
+          56
+        ],
+        [
+          101,
+          102,
+          103,
+          104
+        ]
+      ],
+      "ids": [
+        "BH09163",
+        "BH08980",
+        "BH08104",
+        "BH06962"
+      ],
+      "shape": [
+        [
+          2,
+          2,
+          1,
+          1
+        ]
+      ],
+      "distance": 2,
+      "overlap": [],
+      "permutation": [
+        1,
+        3,
+        2,
+        4
+      ]
+    },
+    {
+      "mode": "shared",
+      "books": [
+        "BLIB_Or15696",
+        "BLIB_Or15734.2"
+      ],
+      "original_locations": [
+        [
+          53,
+          54,
+          55,
+          56
+        ],
+        [
+          101,
+          102,
+          103,
+          104
+        ]
+      ],
+      "ids": [
+        "BH09163",
+        "BH08980",
+        "BH08104",
+        "BH06962"
+      ],
+      "shape": [
+        [
+          2,
+          2,
+          1,
+          1
+        ]
+      ],
+      "distance": 2,
+      "overlap": [],
+      "permutation": [
+        1,
+        3,
+        2,
+        4
+      ]
+    },
+    {
+      "mode": "shared",
+      "books": [
+        "BLIB_Or15710",
+        "BLIB_Or15715"
+      ],
+      "original_locations": [
+        [
+          206,
+          210,
+          211,
+          212
+        ],
+        [
+          323,
+          324,
+          325,
+          326
+        ]
+      ],
+      "ids": [
+        "BH03128",
+        "BH10011",
+        "BH08420",
+        "BH05856"
+      ],
+      "shape": [
+        [
+          2,
+          2,
+          1,
+          1
+        ]
+      ],
+      "distance": 2,
+      "overlap": [],
+      "permutation": [
+        1,
+        3,
+        2,
+        4
+      ]
+    },
+    {
+      "mode": "unbroken",
+      "books": [
+        "BLIB_Or15710",
+        "BLIB_Or15719"
+      ],
+      "original_locations": [
+        [
+          144,
+          145,
+          146,
+          147
+        ],
+        [
+          61,
+          62,
+          63,
+          64
+        ]
+      ],
+      "ids": [
+        "BH10003",
+        "BH10880",
+        "BH10222",
+        "BH10211"
+      ],
+      "shape": [
+        [
+          2,
+          2,
+          -1,
+          -1
+        ]
+      ],
+      "distance": 2,
+      "overlap": [],
+      "permutation": [
+        4,
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "mode": "shared",
+      "books": [
+        "BLIB_Or15710",
+        "BLIB_Or15719"
+      ],
+      "original_locations": [
+        [
+          144,
+          145,
+          146,
+          147
+        ],
+        [
+          61,
+          62,
+          63,
+          64
+        ]
+      ],
+      "ids": [
+        "BH10003",
+        "BH10880",
+        "BH10222",
+        "BH10211"
+      ],
+      "shape": [
+        [
+          2,
+          2,
+          -1,
+          -1
+        ]
+      ],
+      "distance": 2,
+      "overlap": [],
+      "permutation": [
+        4,
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "mode": "shared",
+      "books": [
+        "BLIB_Or15716",
+        "BLIB_Or15728"
+      ],
+      "original_locations": [
+        [
+          276,
+          277,
+          281,
+          331
+        ],
+        [
+          59,
+          60,
+          61,
+          62
+        ]
+      ],
+      "ids": [
+        "BH09103",
+        "BH06451",
+        "BH05684",
+        "BH08950"
+      ],
+      "shape": [
+        [
+          2,
+          2,
+          1,
+          1
+        ]
+      ],
+      "distance": 2,
+      "overlap": [],
+      "permutation": [
+        1,
+        3,
+        2,
+        4
+      ]
+    },
+    {
+      "mode": "unbroken",
+      "books": [
+        "INBA15",
+        "INBA26"
+      ],
+      "original_locations": [
+        [
+          177,
+          178,
+          179,
+          180
+        ],
+        [
+          177,
+          178,
+          179,
+          180
+        ]
+      ],
+      "ids": [
+        "BH06101",
+        "BH03851",
+        "BH10227",
+        "BH10073"
+      ],
+      "shape": [
+        [
+          2,
+          2,
+          1,
+          1
+        ]
+      ],
+      "distance": 2,
+      "overlap": [],
+      "permutation": [
+        1,
+        3,
+        2,
+        4
+      ]
+    },
+    {
+      "mode": "shared",
+      "books": [
+        "INBA15",
+        "INBA26"
+      ],
+      "original_locations": [
+        [
+          177,
+          178,
+          179,
+          180
+        ],
+        [
+          177,
+          178,
+          179,
+          180
+        ]
+      ],
+      "ids": [
+        "BH06101",
+        "BH03851",
+        "BH10227",
+        "BH10073"
+      ],
+      "shape": [
+        [
+          2,
+          2,
+          1,
+          1
+        ]
+      ],
+      "distance": 2,
+      "overlap": [],
+      "permutation": [
+        1,
+        3,
+        2,
+        4
+      ]
+    },
+    {
+      "mode": "shared",
+      "books": [
+        "INBA23",
+        "INBA34"
+      ],
+      "original_locations": [
+        [
+          40,
+          57,
+          75,
+          95
+        ],
+        [
+          82,
+          107,
+          116,
+          161
+        ]
+      ],
+      "ids": [
+        "BH03865",
+        "BH03515",
+        "BH04532",
+        "BH03809"
+      ],
+      "shape": [
+        [
+          2,
+          2,
+          1,
+          -1
+        ]
+      ],
+      "distance": 4,
+      "overlap": [],
+      "permutation": [
+        2,
+        4,
+        1,
+        3
+      ]
+    },
+    {
+      "mode": "shared",
+      "books": [
+        "INBA23",
+        "INBA34"
+      ],
+      "original_locations": [
+        [
+          226,
+          228,
+          229,
+          247
+        ],
+        [
+          167,
+          172,
+          212,
+          216
+        ]
+      ],
+      "ids": [
+        "BH07282",
+        "BH05106",
+        "BH07178",
+        "BH04633"
+      ],
+      "shape": [
+        [
+          2,
+          2,
+          -1,
+          -1
+        ]
+      ],
+      "distance": 2,
+      "overlap": [],
+      "permutation": [
+        4,
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "mode": "shared",
+      "books": [
+        "INBA36",
+        "NLAI_BH1"
+      ],
+      "original_locations": [
+        [
+          194,
+          195,
+          199,
+          204
+        ],
+        [
+          156,
+          157,
+          158,
+          159
+        ]
+      ],
+      "ids": [
+        "BH05800",
+        "BH01622",
+        "BH05638",
+        "BH02404"
+      ],
+      "shape": [
+        [
+          2,
+          2,
+          -1,
+          -1
+        ]
+      ],
+      "distance": 2,
+      "overlap": [],
+      "permutation": [
+        4,
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "mode": "shared",
+      "books": [
+        "INBA48",
+        "INBA92"
+      ],
+      "original_locations": [
+        [
+          4,
+          8,
+          9,
+          10
+        ],
+        [
+          167,
+          168,
+          169,
+          171
+        ]
+      ],
+      "ids": [
+        "BH00437",
+        "BH00652",
+        "BH00778",
+        "BH00848"
+      ],
+      "shape": [
+        [
+          2,
+          2,
+          -1,
+          1
+        ]
+      ],
+      "distance": 4,
+      "overlap": [],
+      "permutation": [
+        3,
+        1,
+        4,
+        2
+      ]
+    }
+  ]
+}
