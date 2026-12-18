@@ -4,7 +4,7 @@ Word of God investigates letter patterns, numerical values, and manuscript layou
 
 **The research has yet to establish a cipher or decode a message.** Word of God is an independent research project with no Bahá’í institutional affiliation. [Project homepage](https://www.empyrien.com/wordofgod/)
 
-[**What we have learned, ranked**](research/landscape/README.md) · [One takeaway per research series](research/landscape/map.md) · [How the findings were checked](research/landscape/review.md)
+[**What we have learned, ranked**](research/landscape/README.md) · [One takeaway per research series](research/landscape/map.md) · [How the findings were checked](research/landscape/review.md) · [Study plans and related files](research/landscape/plans.md)
 
 **How to test an unknown reading.** Fix the method and leave the wording open. Can readers independently make sense of the Arabic or Persian in the order recovered, even when it is only part of a longer sentence? [Standing reading protocol](READING.md)
 

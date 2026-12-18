@@ -7,6 +7,8 @@ from pathlib import Path
 import re
 import sys
 
+from plans import build_plans
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -47,7 +49,7 @@ def build(groups, notes, taxonomy):
     out = [
         "# One finding from every research series",
         "",
-        "[Ranked summary](README.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)",
+        "[Ranked summary](README.md) · [Study plans](plans.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)",
         "",
         f"**{len(groups)} series · {len(rows):,} records · {len(set(r['method'] for r in rows))} method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.",
         "",
@@ -113,12 +115,15 @@ def main():
     taxonomy = json.loads(
         (HERE.parent / "method-families.json").read_text(encoding="utf-8")
     )
-    text = build(groups, notes, taxonomy)
-    path = HERE / "map.md"
-    if args.check:
-        check(text == path.read_text(encoding="utf-8"), "Rebuild map.md")
-    else:
-        path.write_text(text, encoding="utf-8")
+    for name, text in (
+        ("map.md", build(groups, notes, taxonomy)),
+        ("plans.md", build_plans(groups, slug)),
+    ):
+        path = HERE / name
+        if args.check:
+            check(text == path.read_text(encoding="utf-8"), "Rebuild " + name)
+        else:
+            path.write_text(text, encoding="utf-8")
     register = (HERE.parent / "test-register.md").read_text(encoding="utf-8")
     check(
         re.findall("^## (.+)$", register, re.M) == [g["title"] for g in groups],

@@ -3567,3 +3567,447 @@ Can repeated names or section endings determine a reading across Tablets? The re
 - **Two strong correspondences, both in the Ishráqát.** The sixth Ishráq and third Glad-Tiding share eight consecutive words. The eighth and thirteenth share 72. The name rule identified only one of the two.
 - **Statistical significance** · Local comparisons only. See the report for the test family, selection and controls.. Two of 285 pairs reached six joined words in both sources. Too few sources to rank three books.
 - **Previously known?** The Browne manuscript inscription motivates a positive comparison for actual reuse.. Official original-language Tablets of Bahá’u’lláh and the PI texts.
+
+## Equal sentences and the order of their words
+
+Complete sentences, paragraph checks and open-ended readings in Arabic and Persian. A and B are separate panels. C and D test the paragraph lead.
+
+### [Can the Báb’s Selections supply the same full-stop sentence comparison?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/sentences.md)
+
+- **Comparable boundaries missing.** The original-language edition did not supply the required sentence punctuation. It was excluded from this comparison.
+- **Statistical significance** · Eligibility only. No comparable sentence panel for the Báb.
+- **Previously known?** A reader proposed ordering sentences by whole-unit abjad value. Selections from the Writings of the Báb, Reference Library.
+
+### [Do whole sentences in different works add to the same value unusually often?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/sentences.md)
+
+- **The second panel had fewer matches than expected.** Of 1,703 eligible sentences, 43 repeated a histogram. In 55 works this left 1,140 and 520 sentences.
+- **Statistical significance** · No replicated effect after Holm correction across six tests per panel. 56 of 627,094 pairs against 40.50 expected, raw p .0453. In B, 2 of 103,144 against 3.93, p .8939. 9,999 matched alphabets.
+- **Previously known?** A reader proposed ordering sentences by whole-unit abjad value. Original-script Reference Library editions of Days of Remembrance (A), The Call of the Divine Beloved and The Tabernacle of Unity (B).
+
+### [Does the next sentence retain the same total in two works?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/sentences.md)
+
+- **No two consecutive agreements.** No exact pair continued in either direction. Such a continuation is also rare for the comparison alphabets.
+- **Statistical significance** · No replicated effect after Holm correction across six tests per panel. 0 in 532,910 and 0 in 85,330 opportunities. Null means .005 and zero.
+- **Previously known?** A reader proposed ordering sentences by whole-unit abjad value. Original-script Reference Library editions of Days of Remembrance (A), The Call of the Divine Beloved and The Tabernacle of Unity (B).
+
+### [Can a fixed difference between sentence totals persist?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/sentences.md)
+
+- **None of 69 equal steps extended.** Matching the change from one sentence to the next permits two passages to be offset by a constant. Neither spelling check supplied a third sentence at the same displacement.
+- **Statistical significance** · No replicated effect after Holm correction across six tests per panel. 59 versus 45.05 and 10 versus 5.43, p .0733 and .0622. Doubling shadda gave .0052 and .0665. Counting seated hamza separately gave .2271 and .7586.
+- **Previously known?** A reader proposed ordering sentences by whole-unit abjad value. Original-script Reference Library editions of Days of Remembrance (A), The Call of the Divine Beloved and The Tabernacle of Unity (B).
+
+### [Do sentences from three works converge on one total?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/sentences.md)
+
+- **One triple at 4,718.** Days 16.17.2, 26.3.1 and 35.2.3 have 15, 17 and 12 words. No further agreement.
+- **Statistical significance** · No replicated effect after Holm correction across six tests per panel. A had 221,805,980 triples of candidates and 1.21 expected hits, p .6665. B had zero hits, p 1.
+- **Previously known?** A reader proposed ordering sentences by whole-unit abjad value. Original-script Reference Library editions of Days of Remembrance (A), The Call of the Divine Beloved and The Tabernacle of Unity (B).
+
+### [Do first, middle or last words of sentences in value order continue as language?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/sentences.md)
+
+- **No winner exceeded the matched comparisons.** Take one fixed slot in either direction. Score both six-word halves, including the join, among within-work and cross-work candidates.
+- **Statistical significance** · No replicated effect after Holm correction across six tests per panel. 3,662 and 6,772 windows in A, 2,384 and 2,976 in B. Best-window ranks .2551 and .2727 in A, .3310 and .3236 in B.
+- **Previously known?** A reader proposed ordering sentences by whole-unit abjad value. Original-script Reference Library editions of Days of Remembrance (A), The Call of the Divine Beloved and The Tabernacle of Unity (B).
+
+### [Do masked readers agree on sense-bearing spans from the sentence sort?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/sentences.md)
+
+- **Longest shared span was three words.** Two AI readers of the same family marked overlapping spans in جان بسيار يافت. No six-word overlap from the proposed order, reversal, length order or shuffle.
+- **Statistical significance** · Descriptive agreement in 72 masked items. Meaning requires an additional judgment. At six words, 0 of 12 proposed, 1 of 12 matched alphabet and 12 of 12 intact, ten distinct intact passages. Nine complete intact strings accepted by both.
+- **Previously known?** A reader proposed ordering sentences by whole-unit abjad value. Original-script Reference Library editions of Days of Remembrance (A), The Call of the Divine Beloved and The Tabernacle of Unity (B).
+
+### [Do whole sentences sorted by value lead into one another?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/sentences.md)
+
+- **No advantage for numerical order.** Test rare vocabulary, three-word reuse and transitions. The transition check also worked poorly on genuine neighbors.
+- **Statistical significance** · No corrected result. Smallest of 12 matched ranks .2239. One vocabulary score reached .1008 after adjustment under length-stratified controls.
+- **Previously known?** A reader proposed ordering sentences by whole-unit abjad value. Original-script Reference Library editions of Days of Remembrance (A), The Call of the Divine Beloved and The Tabernacle of Unity (B).
+
+### [Can the sentence tests recognize actual adjacency and an inserted message?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/sentences.md)
+
+- **Real neighbors share more phrases.** A three-word comparison detected original order in both panels. The extraction test also recovered an inserted twelve-word sequence.
+- **Statistical significance** · Calibration only. Source-adjacent phrase ranks .0021 and .0344 against shuffled sentences.
+- **Previously known?** Planted and genuine positive controls. Original-script Reference Library editions of Days of Remembrance (A), The Call of the Divine Beloved and The Tabernacle of Unity (B).
+
+### [Does switching from sentences to paragraphs preserve an excess of exact totals?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/sentences.md)
+
+- **An excess in two of four panels.** A had nine agreements and B none. After excluding repeated material, 683 paragraphs in C yielded eleven and 5,905 in D yielded 270.
+- **Statistical significance** · D raw count significant after four tests. Local contrast and replication failed. D had 270 against 175.00, p .0009 and adjusted .0036, but 243.88 expected locally and adjusted p .147. C had 11 against 11.12 locally.
+- **Previously known?** Exploratory A and B motivated fixed transfer to C and D. Original-script Reference Library volumes, including Prayers and Meditations (C) and Additional Tablets (D).
+
+### [Does a common change or exact equality continue in the paragraph tests?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/sentences.md)
+
+- **No extended alignment.** Preserve source gaps. Look for a second equality or a third position at the same offset in either direction.
+- **Statistical significance** · No replicated sequence. No continuation across four panels. The stricter comparison held all hundreds fixed.
+- **Previously known?** A reader proposed ordering sentences by whole-unit abjad value. Original-script Reference Library volumes, including Prayers and Meditations (C) and Additional Tablets (D).
+
+### [Which of the nine Days paragraph matches survive a change of edition?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/sentences.md)
+
+- **Only some agreements recur.** Using boundaries fixed by text, the PI retained 6,494. AT retained 3,467 and 5,129. The limited editions may be related.
+- **Statistical significance** · Coverage check. PI 1 of 6 comparable pairs, AT 2 of 4 and AHM 0 of 1.
+- **Previously known?** Follow-up on the nine observed equalities. PI snapshot, earlier Ayyám-i-Tis‘ih (AT), Ad‘iyiy-i-Ḥaḍrat-i-Maḥbúb (AHM), INBA 8 and the Reference Library.
+
+### [Do paragraph pairs one to five apart become equal in another edition?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/sentences.md)
+
+- **No exact rescue.** Check both sides in the same edition. Of 32 near pairs, some are unavailable in the older texts.
+- **Statistical significance** · Edition sensitivity only. 0 of 24 comparable pairs in PI and 0 of 6 in AT. None testable in AHM.
+- **Previously known?** Near matches fixed in Days. PI snapshot, earlier Ayyám-i-Tis‘ih (AT), Ad‘iyiy-i-Ḥaḍrat-i-Maḥbúb (AHM), INBA 8 and the Reference Library.
+
+### [Does INBA 8 settle whether a single alif changes 10,449?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/sentences.md)
+
+- **The visible stroke is uncertain.** PI BH01010 and the typed INBA text have الملائكة. The library has الملئكة. The original image does not settle the separate alif.
+- **Statistical significance** · No transcription error established. 10,449 in the library, 10,450 in PI, 10,849 with further changes in AT. Two image checks.
+- **Previously known?** Single-letter disagreement between editions. PI snapshot, earlier Ayyám-i-Tis‘ih (AT), Ad‘iyiy-i-Ḥaḍrat-i-Maḥbúb (AHM), INBA 8 and the Reference Library.
+
+### [Does the 4,718 triple survive a second text?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/sentences.md)
+
+- **The middle sentence varies.** PI BH00759 ¶3 has different words before the refrain. Direct comparison after failed automated location gives 4,899. AT and AHM support the library wording.
+- **Statistical significance** · Selected case. Two of three retained in PI. The other edition readings are shown separately.
+- **Previously known?** Triple identified in the current printed edition. PI snapshot, earlier Ayyám-i-Tis‘ih (AT), Ad‘iyiy-i-Ḥaḍrat-i-Maḥbúb (AHM), INBA 8 and the Reference Library.
+
+## Neighboring works and rectangular readings
+
+Whole works, then matched phrases within them. A two-by-two square can amount to a single swap.
+
+### [Do neighboring works in source volumes have equal paragraph totals?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/geometry.md)
+
+- **A small raw excess fell short after adjustment.** Excluding earlier families left 10,359 adjacent pairs and 369,606 paragraph comparisons. No equality continued.
+- **Statistical significance** · Four planned checks. 16 against a mean 8.69 in 9,999 matched draws, p .0248, adjusted .0992. Local estimate 12.94.
+- **Previously known?** One equality between nearby items motivated the neighbor test. Original-script Partial Inventory and 110 source series. The related volumes are described by the Afnan Library.
+
+### [Are exact matches more frequent next door than two to five works away?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/geometry.md)
+
+- **No reliable proximity advantage.** Compare neighbors with 833,939 paragraph pairs two to five positions apart.
+- **Statistical significance** · Holm correction over four comparisons. 16 against 33 matches in the respective samples. Both raw and local rate comparisons have adjusted p .6366.
+- **Previously known?** One equality between nearby items motivated the neighbor test. Original-script Partial Inventory and 110 source series. The related volumes are described by the Afnan Library.
+
+### [Do copies follow different rectangle routes of six to 36 works?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/geometry.md)
+
+- **No complete fits.** Across 436 eligible pairs of series, test unbroken runs and then lists reduced to shared works.
+- **Statistical significance** · Overlapping windows. Descriptive comparison only. 0 of 17,458 and 0 of 37,876. Of those, 333 and 1,532 differed by more than simple reversal.
+- **Previously known?** Two orders of the Bell interchange the middle units. Original-script Partial Inventory and 110 source series. The related volumes are described by the Afnan Library.
+
+### [Does the four-work interchange occur in actual volumes?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/geometry.md)
+
+- **A single exchange is visible in INBA 15 and 26.** BH06101 and BH10073 frame BH03851 and BH10227. The order of the inner pair differs in the related copies. There is no visible square of these works.
+- **Statistical significance** · Overlapping windows. Descriptive comparison only. 4 of 1,805 unbroken four-place windows and 13 of 2,314 restricted windows fit.
+- **Previously known?** Two orders of the Bell interchange the middle units. Original-script Partial Inventory and 110 source series. The related volumes are described by the Afnan Library.
+
+### [Can a phrase comparison recover the four-part Bell example?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/geometry.md)
+
+- **Yes when ambiguous endpoints are removed.** Taking the longest disjoint phrases missed the two middle units. Removing contested words preserved four distinct blocks.
+- **Statistical significance** · Calibration on the motivating example. 9, 12, 10 and 15 words. The second order was 1, 3, 2, 4.
+- **Previously known?** Two orders of the Bell interchange the middle units. PI texts in BB and BH, with a positive control from two orders of the Tablet of the Bell.
+
+### [Do recurring phrases form larger rectangles across the two collections?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/geometry.md)
+
+- **Scattered six-block examples occurred at the expected scale.** 5,621,104 joined words in 12,309 records. Restrict to distinctive matches, used once on either side. No fit in 396 primary cross-label windows outside the shared families.
+- **Statistical significance** · Overlapping windows. Descriptive comparison only. 10 of 31,051 and 9 of 31,116 under two treatments of endpoints. The inversion-matched means were 10.93 and 11.01.
+- **Previously known?** Two orders of the Bell interchange the middle units. PI texts in BB and BH, with a positive control from two orders of the Tablet of the Bell.
+
+### [Do the rectangular matches follow natural boundaries or fit within 361 words?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/geometry.md)
+
+- **No compact match.** No primary fit respected rows and columns defined by paragraph divisions. Restricting both sides to short passages eliminated every candidate.
+- **Statistical significance** · Overlapping windows. Descriptive comparison only. 0 of 10 primary fits respect the divisions. Compact windows gave 0 of 16,582 and 0 of 16,684.
+- **Previously known?** Two orders of the Bell interchange the middle units. PI texts in BB and BH, with a positive control from two orders of the Tablet of the Bell.
+
+### [Do the two missing names appear in reverse order in the second prayer?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/geometry.md)
+
+- **Neither forecast name occurred in place.** The four shared names do reverse, but القدرة and الغرة do not fill the proposed gaps. No further internal name remained for the weaker order test.
+- **Statistical significance** · Exact forecast. 0 of 2 additions. The two prayers occur in Cambridge F.20.
+- **Previously known?** Four names seen before making this prediction. BB00184 ¶10 and BB00408 ¶¶18–26.
+
+### [Do other prayers give six names in uninterrupted reverse order?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/geometry.md)
+
+- **No extension elsewhere.** A separate screen used both the strict marker and the shorter alternative.
+- **Statistical significance** · Overlapping windows. Descriptive comparison only. 14 other strict and 35 shorter-marker comparisons.
+- **Previously known?** Follow-up to a reversal among four names. PI texts in BB and BH, with a positive control from two orders of the Tablet of the Bell.
+
+## Refrains and their transmission
+
+Responses divide the verse without assuming that modern punctuation or the breaks in any one copy are original.
+
+### [Are 47 responses stable across electronic paragraph divisions?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/refrains.md)
+
+- **The response sequence agrees.** The library and PI represent the text differently but have the same 24 A and 23 B. There are 95 PI paragraphs including the heading.
+- **Statistical significance** · Descriptive checks on specified words and copies. 47 of 47 responses. Modern repeats at positions 25, 27 and 42.
+- **Previously known?** The division into 47 verses and the responses are published. BH01447, BH11879, the Reference Library, INBA 15, 19, 26, 32, 36 and 81 and the earlier printed edition on pp. 61–64.
+
+### [Does the shorter work give nineteen corresponding responses?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/refrains.md)
+
+- **Fifteen including the alternate wording.** Fourteen instances with ربي and one with ربك.
+- **Statistical significance** · Descriptive checks on specified words and copies. 14 or 15 under the two specified readings.
+- **Previously known?** The division into 47 verses and the responses are published. BH01447, BH11879, the Reference Library, INBA 15, 19, 26, 32, 36 and 81 and the earlier printed edition on pp. 61–64.
+
+### [Can the endings of Qur’an 87 identify the order of either work?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/refrains.md)
+
+- **All controls tied.** The comparison of verse endings supplies no distinction between the orders being tested.
+- **Statistical significance** · No discriminatory power. 19,999 of 19,999 matched rearrangements tied in both works.
+- **Previously known?** The division into 47 verses and the responses are published. BH01447, BH11879, the Reference Library, INBA 15, 19, 26, 32, 36 and 81 and the earlier printed edition on pp. 61–64.
+
+### [Do the fixed pairs of verse bodies balance?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/refrains.md)
+
+- **None had equal totals.** Take disjoint pairs of successive responses from the start. Compare the bodies and then add the responses. The sums of the pairs were distinct.
+- **Statistical significance** · Descriptive checks on specified words and copies. 0 of 23 on either convention, one body left over.
+- **Previously known?** The division into 47 verses and the responses are published. BH01447, BH11879, the Reference Library, INBA 15, 19, 26, 32, 36 and 81 and the earlier printed edition on pp. 61–64.
+
+### [Do boundary letters in the long poem give a three-word self-reference?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/refrains.md)
+
+- **No specified self-reference.** Read initial and final letters by ten rules. The criteria require fourteen letters and three words. Only one BH record repeats both stipulated responses.
+- **Statistical significance** · Descriptive checks on specified words and copies. 0 of 10. This comparison would miss a new phrase outside the list.
+- **Previously known?** The division into 47 verses and the responses are published. BH01447, BH11879, the Reference Library, INBA 15, 19, 26, 32, 36 and 81 and the earlier printed edition on pp. 61–64.
+
+### [Are three breaks in alternation marked by recurring words?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/refrains.md)
+
+- **A modern association depends on its edition.** غرتها at 25 and 42 accompanies بلى ثم بلى at 27. The chosen motifs were noticed after viewing the responses.
+- **Statistical significance** · Retrospective, uncorrected for choices of motif. 11 of 1,771 type-preserving placements have some such word pattern. 614 of 1,081 body pairs share a word.
+- **Previously known?** The division into 47 verses and the responses are published. BH01447, BH11879, the Reference Library, INBA 15, 19, 26, 32, 36 and 81 and the earlier printed edition on pp. 61–64.
+
+### [Do other copies preserve the three modern breaks and the two instances of غرتها?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/refrains.md)
+
+- **None preserves the entire pattern.** The six scans and one older print have جبينها in the corresponding second position. INBA 36 is faint. Four manuscripts had a second check.
+- **Statistical significance** · Witness comparison. 0 of 6 scanned copies has all three breaks. The counts range from 45 to 47.
+- **Previously known?** Modern association selected before these checks. BH01447, BH11879, the Reference Library, INBA 15, 19, 26, 32, 36 and 81 and the earlier printed edition on pp. 61–64.
+
+### [Can the full response sequence in INBA 19 predict INBA 32?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/refrains.md)
+
+- **All 47 agreed.** All five departures from alternation recur at 13, 15, 24, 26 and 41. The catalogue relates the volumes.
+- **Statistical significance** · Forecast within a related transmission line. 47 of 47 including each specified repeat type.
+- **Previously known?** Related copies are catalogued. The response forecast followed the first count. BH01447, BH11879, the Reference Library, INBA 15, 19, 26, 32, 36 and 81 and the earlier printed edition on pp. 61–64.
+
+### [Does the doubled answer repeat at comparable questions elsewhere?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/refrains.md)
+
+- **No eligible second work at the main limit.** Excluding relatives and applying the stated markers left no other work with an internal comparison at 30 words. Some copies combine the question and answer.
+- **Statistical significance** · Eligibility only. Additional 12 and 60 word screens recorded separately.
+- **Previously known?** The division into 47 verses and the responses are published. BH01447, BH11879, the Reference Library, INBA 15, 19, 26, 32, 36 and 81 and the earlier printed edition on pp. 61–64.
+
+### [Is the unanimous run of eight longer than expected?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/refrains.md)
+
+- **It weakens when shared changes move together.** All nine versions agree at 28–35 under the main readings. Omitting uncertain responses shortens the longest confirmed run to five.
+- **Statistical significance** · The joint comparison accounts for shared changes. Separate changes p .00962. Of 7,560 joint placements, 69 also keep each row total and 12 of those have a run of eight or more, p .174.
+- **Previously known?** The division into 47 verses and the responses are published. BH01447, BH11879, the Reference Library, INBA 15, 19, 26, 32, 36 and 81 and the earlier printed edition on pp. 61–64.
+
+## Citations and one-letter changes
+
+A match between inventory labels can be an explicit quotation or editorial apparatus. Check the shared-interval list before choosing holdouts.
+
+### [Can the order of distinctive phrases recover a named citation?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/passages.md)
+
+- **A direct reference to the Persian Bayán agrees.** Across the author labels, 70 forward chains outside shared families come from 49 pairs. Four more occur inside families. The longest under the core filter points to VI.8.
+- **Statistical significance** · Descriptive audit. Repeated passages are not independent trials. 253 words in 26 blocks. BH00008 ¶146 gives the source explicitly. No core chain outside families in reverse.
+- **Previously known?** The source is stated in the receiving work. Partial Inventory BB and BH texts, the specified Tanzil filter and the verified printed pages listed in the report.
+
+### [Does an automatic speaker cue identify these parallels?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/passages.md)
+
+- **63 of 70 have a nearby cue.** Inspecting the remaining seven finds editorial remarks, quoted prayers, commentary and a known attribution problem. Two records with a 120-word overlap already point to the same translation.
+- **Statistical significance** · Descriptive audit. Repeated passages are not independent trials. 38 preceding words on the BH side. All seven unmarked cases reviewed separately.
+- **Previously known?** Study of quotations prompted by the grid search. Partial Inventory BB and BH texts, the specified Tanzil filter and the verified printed pages listed in the report.
+
+### [What explains a later Tablet within an inventory record labelled BB?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/passages.md)
+
+- **The printed history quotes both.** BB00322 ¶9 contains three blocks from BH00354 ¶13. The preceding page context explicitly introduces the borrowed text.
+- **Statistical significance** · Attribution boundary checked directly. 65 matched words. The relevant printed page is 142, PDF 154.
+- **Previously known?** The printed source introduces the quotation. History III, inventory records and the Tablet of Vafá in the Reference Library.
+
+### [How far beyond a match do the two texts continue in the same words?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/passages.md)
+
+- **No twelve-word continuation.** Two forward chains agree for seven and eleven extra words inside reused quotations. All six extensions of isolated runs come from the same BB paragraph.
+- **Statistical significance** · Descriptive audit. Repeated passages are not independent trials. At 6, 12 and 19 further words, 2, 0 and 0 of 70 chains and 6, 0 and 0 of 31 isolated matches.
+- **Previously known?** Study of quotations prompted by the grid search. Partial Inventory BB and BH texts, the specified Tanzil filter and the verified printed pages listed in the report.
+
+### [Do changes inside a quotation keep the same value?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/passages.md)
+
+- **No exact equality for distinct letter counts.** A comparison between the two gaps requires different letter histograms. The result also holds after separate diagnostic spelling normalizations.
+- **Statistical significance** · No excess. Low expected count. 0 of 182 gaps and 0 of 168 distinct comparisons. Matched mean .53 in 9,999 draws.
+- **Previously known?** Study of quotations prompted by the grid search. Partial Inventory BB and BH texts, the specified Tanzil filter and the verified printed pages listed in the report.
+
+### [Which passages could enter both sides of a future holdout?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/passages.md)
+
+- **203 paragraph locations flagged.** The index includes both definitions of an aligned block, isolated matches and shared families. Some positions are counted in both methods.
+- **Statistical significance** · Lower bound on overlap. 225 entries, 786 blocks and 11,527 verified paired word positions.
+- **Previously known?** Reproducibility and source audit. Partial Inventory BB and BH texts, the specified Tanzil filter and the verified printed pages listed in the report.
+
+### [Do spellings outside the matched paragraphs predict 360 or 361?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/passages.md)
+
+- **All four decisive record majorities agreed.** Exclude the 203 marked paragraphs. Two BB records favor the shorter spelling, two BH records the longer. BH00373 abstains.
+- **Statistical significance** · Observed after selecting the spelling contrast. Other uses were 13 to 0, 8 to 0, 0 to 98, 0 to 3 and 0 to 0.
+- **Previously known?** Five near gaps differ by the spelling of Kull-i-Shay’ and one contains the same change in a longer expression. Partial Inventory BB and BH texts, the specified Tanzil filter and the verified printed pages listed in the report.
+
+### [Does the record preference also work with five words of matching context on each side?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/passages.md)
+
+- **Twelve correct and four abstentions.** After excluding all five motivating records and shared families, only two cross-author contexts remain. One agrees in spelling and one differs.
+- **Statistical significance** · Related documents. No independent-trials p value. 12 of 16 occurrences have decisive forecasts, all correct. At three flanking words, 30 correct and six abstentions.
+- **Previously known?** Five near gaps differ by the spelling of Kull-i-Shay’ and one contains the same change in a longer expression. Partial Inventory BB and BH texts, the specified Tanzil filter and the verified printed pages listed in the report.
+
+### [Does this occurrence identify a change in the counting rule?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/passages.md)
+
+- **Another edition of the same Báb passage has the long form.** BB00078 ¶16 has a short form where a second publication and a printed quotation have the long form. A small handwritten mark is insufficient to choose a digital representation.
+- **Statistical significance** · Evidence for variation by edition. 360 and 361 under the specified seated-hamza convention. Two uncertain images kept separate.
+- **Previously known?** Five near gaps differ by the spelling of Kull-i-Shay’ and one contains the same change in a longer expression. PI, Ocean of Lights, Kitáb-i-Badí‘ p. 103, Bayanic prayer 102 and Kashf al-Ghiṭá’ appendix.
+
+## The nineteen signs in two circular designs
+
+Recover positions with the letters hidden. Then check whether the positions specify the content. Some drawings may derive from one object.
+
+### [Do the three streams of separated letters occupy radial rows?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/circles.md)
+
+- **The Afnán plate shows three rows of nineteen.** The expansions match exactly. The joined versions are in editorial brackets in PI, with no second copy in the diagram.
+- **Statistical significance** · Selected diagrams and related witnesses. Independence unestablished. 3 of 3 location calls. All three have 19 letters.
+- **Previously known?** Known talismanic designs and a previously noted attribution question. BB00381, the Afnán plate, the folded drawing, Cambridge illustration and catalogue, and the Báb’s instructions BB00032.
+
+### [Is the skipped paragraph a list of nineteen numerals?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/circles.md)
+
+- **The omitted material denotes graphics.** The catalogue skip refers to bands three through five. The omitted paragraph does not provide the proposed numerical key.
+- **Statistical significance** · Eligibility only. No list of numbers available at that point.
+- **Previously known?** Known talismanic designs and a previously noted attribution question. BB00381, the Afnán plate, the folded drawing, Cambridge illustration and catalogue, and the Báb’s instructions BB00032.
+
+### [Does the other eight-band image have the forecast names and wording?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/circles.md)
+
+- **Guided comparison supports the layout.** The letter shapes are compatible with the invocation, names and Q 1.6. A reader who already knows the answer can overread damaged cells.
+- **Statistical significance** · Prior wording visible during comparison. 2, 8 and 4 uncertain positions respectively in the three streams. Four of the 19 whole names also flagged.
+- **Previously known?** Known talismanic designs and a previously noted attribution question. BB00381, the Afnán plate, the folded drawing, Cambridge illustration and catalogue, and the Báb’s instructions BB00032.
+
+### [Do three middle triangles and three hooks identify the same four positions in Cambridge?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/circles.md)
+
+- **The four forecast locations agree.** From the outer start, the triangles fall at 12, 13 and 16, the hooks at 19. One of 38 orientations keeps all three triangles.
+- **Statistical significance** · Selected landmarks. Both designs previously studied. 4 of 4. The graphic row is fourth in one design and fifth in the other.
+- **Previously known?** MacEoin’s Appendix III already prints an ordered series. BB00381, the Afnán plate, the folded drawing, Cambridge illustration and catalogue, and the Báb’s instructions BB00032.
+
+### [Can masked readers locate the other fifteen signs after separate shuffles?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/circles.md)
+
+- **One perfect placement and two single exchanges.** Three AI readers in the same model family compared shuffled signs. Two saw the folded example in different orders. The third compared the Afnán plate.
+- **Statistical significance** · Against random pairing of supplied signs only. 13, 15 and 13 correct out of 15. Of 15! assignments 106 have at least 13 fixed places. Largest adjusted p at most 1.63 × 10⁻¹⁰.
+- **Previously known?** Known signs. Shuffled comparison designed for this study. BB00381, the Afnán plate, the folded drawing, Cambridge illustration and catalogue, and the Báb’s instructions BB00032.
+
+### [Can the sign assignments put supplied letters back in order?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/circles.md)
+
+- **One reader restored all 57 letters.** Attach previously transcribed letters after assigning signs and replace four known landmarks. The two single swaps have different effects on repeated letters.
+- **Statistical significance** · Reassembly conditional on the given words. 53 of 57, 57 of 57 and 51 of 57 across three rows. No unseen letter supplied.
+- **Previously known?** Known talismanic designs and a previously noted attribution question. BB00381, the Afnán plate, the folded drawing, Cambridge illustration and catalogue, and the Báb’s instructions BB00032.
+
+### [Does a sign transfer the same letter to the other design?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/circles.md)
+
+- **Every place in the six-name line changes.** Both have فرد, beginning at 1 and 8 respectively. Matching names do not keep a fixed position.
+- **Statistical significance** · Selected diagrams and related witnesses. Independence unestablished. 0 of 19 equal letters in the name row. No rotation or reflection exceeds six agreements. The invocations share 11 of 19.
+- **Previously known?** Known talismanic designs and a previously noted attribution question. BB00381, the Afnán plate, the folded drawing, Cambridge illustration and catalogue, and the Báb’s instructions BB00032.
+
+### [Do the four checked witnesses of the prescription show the sign list there?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/circles.md)
+
+- **No comparable list visible at that locus.** The images contain the instruction about the letters. None displayed the whole drawn key at the specified point.
+- **Statistical significance** · Missing illustration at the locus. Asrár IV p. 116, INBA 14 p. 33, INBA 69 p. 148 and Berlin image 148. Other locations remain open.
+- **Previously known?** Known talismanic designs and a previously noted attribution question. BB00381, the Afnán plate, the folded drawing, Cambridge illustration and catalogue, and the Báb’s instructions BB00032.
+
+### [Does the related letter identify the pictured design by its passages?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/circles.md)
+
+- **No section matched.** The number of repetitions was known. The four other epithets helped select the instructions and cannot count as a new forecast.
+- **Statistical significance** · Fixed text comparison. 0 of 4 literal sections in BH11677.
+- **Previously known?** Known talismanic designs and a previously noted attribution question. BB00381, the Afnán plate, the folded drawing, Cambridge illustration and catalogue, and the Báb’s instructions BB00032.
+
+### [Are the rim sectors equal units of five words?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/circles.md)
+
+- **The lengths are unequal.** With the detached conjunction counted separately there are 91 units. Joining it gives 77.
+- **Statistical significance** · Selected diagrams and related witnesses. Independence unestablished. 356 letters across 19 sectors. Ranges of 1–8 words and 3–37 letters.
+- **Previously known?** Known talismanic designs and a previously noted attribution question. BB00381, the Afnán plate, the folded drawing, Cambridge illustration and catalogue, and the Báb’s instructions BB00032.
+
+### [Do the two numerical grids confirm the proposed paired reading?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/circles.md)
+
+- **One reading remains doubtful.** هو الحافظ gives 1,031. Two masked readings favored 1,021 on the left. On the right 1,114 is plausible and prescribed elsewhere.
+- **Statistical significance** · Repeated cells difficult to read. Both left readings retained. The right number occurs explicitly in BB00032 ¶77.
+- **Previously known?** Known talismanic designs and a previously noted attribution question. BB00381, the Afnán plate, the folded drawing, Cambridge illustration and catalogue, and the Báb’s instructions BB00032.
+
+### [Are the eight-band sequences repeated in other records?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/circles.md)
+
+- **Only parts recur.** The complete row of 19 names, rim and new six names occur here alone in the chosen spelling. The opening formula is common.
+- **Statistical significance** · Selected diagrams and related witnesses. Independence unestablished. 49 BH occurrences of the invocation. BH05267 ¶3 has names 5–8 without the repeated هو.
+- **Previously known?** Known talismanic designs and a previously noted attribution question. BB00381, the Afnán plate, the folded drawing, Cambridge illustration and catalogue, and the Báb’s instructions BB00032.
+
+### [Do five or more separate letters expand exactly into adjacent words elsewhere?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/circles.md)
+
+- **One other complete expansion.** AB03527 ¶9 writes the name before its nine letters. No one-letter near misses under the stated rule.
+- **Statistical significance** · Corpus screen. One other case across BB, BH and AB.
+- **Previously known?** Expansion observed in the motivating record. BB00381, the Afnán plate, the folded drawing, Cambridge illustration and catalogue, and the Báb’s instructions BB00032.
+
+### [Can fixed markers in other texts reconstruct the new six names?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/circles.md)
+
+- **No independent sequence within two changes.** The rule recovered the older six in the Báb’s prayers. Looking only for و missed the initial case in ¶73. The second ring’s initials and finals failed too.
+- **Statistical significance** · Tests of specified sequences. Three BB records give the older names explicitly. Eight BH records contain the first three new names as words, none all six.
+- **Previously known?** Positive control from the six prayers. BB00381, the Afnán plate, the folded drawing, Cambridge illustration and catalogue, and the Báb’s instructions BB00032.
+
+## Letter pairs and numerical addresses in the circles
+
+Reproduction of the earlier spokes calculation and transfer to the second design. Distinguish retrieval from supplying an unknown number.
+
+### [Do the two lettered rows in the seven-band drawing distinguish nineteen positions?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/numbers.md)
+
+- **All nineteen pairs and sums differ.** Add the invocation and the six names position by position. No specified name or expression agrees numerically with its sum at the same place in any of six comparisons.
+- **Statistical significance** · Descriptive comparison on an existing example. 2 of 38 orientations, 64 of 720 name orders and 64,555 of 99,999 alternative alphabets gave distinct sums.
+- **Previously known?** An earlier project calculation is rechecked here. Cambridge seven-band drawing, eight-band BB00381 comparison, the earlier project’s spokes test and the Báb’s list in BB00032.
+
+### [Are all nineteen pairs and sums also distinct in the eight-band design?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/numbers.md)
+
+- **Three positions have the same pair.** At 4, 10 and 16 the invocation and six names have ا and د. Each pair sums to five under this alphabet and repeats under every alphabet.
+- **Statistical significance** · Fixed transfer test. 17 pairs and 17 totals.
+- **Previously known?** An earlier project calculation is rechecked here. Cambridge seven-band drawing, eight-band BB00381 comparison, the earlier project’s spokes test and the Báb’s list in BB00032.
+
+### [Do the same signs keep their numerical sums across designs?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/numbers.md)
+
+- **Zero in the expected places.** No agreement even modulo 19. The multisets also differ. At the specified positions no second-band name treatment or rim total supplies the proposed number.
+- **Statistical significance** · Descriptive comparison on an existing example. 0 of 19 for both the sum and residue. No rim orientation produced a full solution.
+- **Previously known?** An earlier project calculation is rechecked here. Cambridge seven-band drawing, eight-band BB00381 comparison, the earlier project’s spokes test and the Báb’s list in BB00032.
+
+### [Does a third band restore distinct sums?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/numbers.md)
+
+- **Nineteen triples have only seventeen sums.** Between rows 6 and 8 there are 17 sums and between 7 and 8 there are 18. The full triples collide at 6 and 7, then 12 and 16.
+- **Statistical significance** · Descriptive comparison on an existing example. 632 of 1,444 rigid comparisons and 4,741 of 12,154 substitute expressions achieve 19 different totals.
+- **Previously known?** An earlier project calculation is rechecked here. Cambridge seven-band drawing, eight-band BB00381 comparison, the earlier project’s spokes test and the Báb’s list in BB00032.
+
+### [Why does a printed title equal the sum of the last line?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/numbers.md)
+
+- **Both can give 1,073.** دعای حفظ and Q 1.6 coincide under written letters. Other spellings and doubled consonants change the answer. The title is editorially transmitted.
+- **Statistical significance** · Post-selection. No global significance or title provenance established. 5 of 99,999 alphabets for that pair and 113 for any pair of nine units. Broad local plus-one rate .00114.
+- **Previously known?** An equality noticed in the printed caption after inspecting the object. Cambridge seven-band drawing, eight-band BB00381 comparison, the earlier project’s spokes test and the Báb’s list in BB00032.
+
+### [Do the Báb’s purpose clauses also supply their answers by sum?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/numbers.md)
+
+- **No direct equality.** The third purpose لطلب الهداية gives 127. Alternate manuscript readings are reported separately.
+- **Statistical significance** · Descriptive comparison on an existing example. 0 of 20 purposes. No explicit 1,073 in the digit and spelled forms searched across BB, BH and AB.
+- **Previously known?** An equality noticed in the printed caption after inspecting the object. Cambridge seven-band drawing, eight-band BB00381 comparison, the earlier project’s spokes test and the Báb’s list in BB00032.
+
+### [Does 1,073 with the first, tenth and last letters identify the known verse?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/numbers.md)
+
+- **Two candidates remain.** Q 1.6 and words 14–17 of Q 49.13 share their total and precisely these three letters. Requiring three words separates them but assumes a further boundary.
+- **Statistical significance** · Exact enumeration. 12,154 distinct nineteen-letter spans. 13 match the number and 87 match the three positions. Two match both.
+- **Previously known?** A known inscription supplies the numerical and letter clues for a retrieval benchmark. Pinned Tanzil Simple 1.1 and the Báb’s prescribed choices with their variants, compared with PI in the original script.
+
+### [How much information do the total and three letters usually provide?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/numbers.md)
+
+- **12,080 of 12,154 candidates are unique.** 37 pairs remain. Requiring the number of words leaves 20 ambiguous candidates. With double consonants counted twice there are 83 ambiguous candidates in 11,808.
+- **Statistical significance** · Measures lookup capacity with information from the target. 37 pairs against mean 27.46, p .09772 in 99,999 draws.
+- **Previously known?** A known inscription supplies the numerical and letter clues for a retrieval benchmark. Pinned Tanzil Simple 1.1 and the Báb’s prescribed choices with their variants, compared with PI in the original script.
+
+### [Are those three positions privileged in the smaller circle list?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/numbers.md)
+
+- **All 969 triples work with sums.** Only two of 23 alternatives have the same sum, 836. Their letters differ at all 19 places. A single arbitrary position breaks the tie.
+- **Statistical significance** · No discriminating power among slot choices. The nominated slots without the sums distinguish 19 of 23. Only 14 exact spellings occur in the full bank.
+- **Previously known?** A known inscription supplies the numerical and letter clues for a retrieval benchmark. Pinned Tanzil Simple 1.1 and the Báb’s prescribed choices with their variants, compared with PI in the original script.
+
+### [Does Bahá’u’lláh use both readings with sum 1,073?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/numbers.md)
+
+- **Both strings occur, with different boundaries.** The Seven Valleys treats Q 1.6. BH02026 and BH07424 both precede the other fragment with إن. That yields 21 letters and 51 extra points.
+- **Statistical significance** · Known quotations. No record in the literal screen gives both alternatives together.
+- **Previously known?** A known inscription supplies the numerical and letter clues for a retrieval benchmark. Pinned Tanzil Simple 1.1 and the Báb’s prescribed choices with their variants, compared with PI in the original script.
+
+### [Can the nominated slots identify nineteen-letter matches in other works better than arbitrary triples?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/numbers.md)
+
+- **Most triples performed at least as well.** Remove extensions into a verse. In BH the number alone identifies two of 92 distinct matches. Adding the slots identifies 89.
+- **Statistical significance** · Comparison with all triples. 965 of 969 triples did as well in BH, 772 in BB and 968 in AB. There were 202, 92 and 76 distinct matches respectively in BB, BH and AB.
+- **Previously known?** A known inscription supplies the numerical and letter clues for a retrieval benchmark. Pinned Tanzil Simple 1.1 and the Báb’s prescribed choices with their variants, compared with PI in the original script.
+
+### [Can the total retrieve a different occurrence outside the work family?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/numbers.md)
+
+- **A single repeated formula dominates.** BH had 623 correct unique returns in 684 phrase-family cases, 424 from the same formula. BB had 536 in 710.
+- **Statistical significance** · Dependent occurrences in a restricted library. 34 distinct correct phrases in BH and 54 in BB. The required number was taken from the known target.
+- **Previously known?** A known inscription supplies the numerical and letter clues for a retrieval benchmark. Pinned Tanzil Simple 1.1 and the Báb’s prescribed choices with their variants, compared with PI in the original script.
+
+### [Does a nearby written number independently supply the phrase total?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/numbers.md)
+
+- **No matching digits.** Check the same and neighboring paragraphs, with and without bracketed material. Number words and allusions remain separate questions.
+- **Statistical significance** · Fixed local search. 22 of 1,451 BB and 133 of 700 BH occurrences had nearby digits. No match.
+- **Previously known?** A known inscription supplies the numerical and letter clues for a retrieval benchmark. Pinned Tanzil Simple 1.1 and the Báb’s prescribed choices with their variants, compared with PI in the original script.

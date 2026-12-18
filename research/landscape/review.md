@@ -44,6 +44,12 @@ python3 -B machine/inverse_joint.py
 git diff --exit-code -- machine/inverse-order.json machine/inverse-joint-ocean.json machine/inverse-joint-pi.json
 ```
 
+## Additions since the starting snapshot
+
+The [six alignment studies](../alignments/README.md) contribute 70 register entries. The [replay guide](../alignments/replay.md) gives a small offline check and the full source-based rebuild. Both ran successfully on this revision of the evidence. The complete check compared 46 saved files. It reuses the recorded judgments. The new comparison of signs entered the shortlist because it restores a supplied order with visual information alone. The sequence of drawn signs has a published precedent.
+
+The [study-plan index](plans.md) also covers plans that are not explicitly linked from a register entry. Related files are shown for review. A filename cannot settle whether a proposed test ran.
+
 ## Related work on other branches
 
 These are reports on parallel branches as of this review. Some revisit existing entries. They are linked for comparison and excluded from the totals above.

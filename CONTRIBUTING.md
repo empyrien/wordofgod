@@ -16,7 +16,7 @@ When citing the [Partial Inventory browser](https://portlandiator.github.io/PI_b
 
 ## Recording a test or a stopped attempt
 
-Before starting, check the [method ledger](research/methods.md) for the closest earlier run. An independent replication can repeat the same rule. For a new variant, link the earlier result and name the change that could affect the answer, such as a different manuscript, a source-supported key, a corrected transcription or a fresh passage chosen in advance.
+Before starting, check the [study plans](research/landscape/plans.md) and [method ledger](research/methods.md) for the closest earlier run. An independent replication can repeat the same rule. For a new variant, link the earlier result and name the change that could affect the answer, such as a different manuscript, a source-supported key, a corrected transcription or a fresh passage chosen in advance.
 
 For every completed test or stopped eligibility check, add a row to the [experiment register](public/wordofgod/test-register.json). Select a `method` and an `assessment` from the [classification key](research/method-families.json). Give the rule, source and extent searched, outcome, evidence link, comparison and any correction for multiple tests. For a `fixed-miss`, give a `scope` naming the exact prediction and inputs that contradicted it. For `not-testable`, identify the missing input or the unmet eligibility threshold. Where plausible spellings disagree, record the readings individually.
 
