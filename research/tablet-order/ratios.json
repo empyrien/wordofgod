@@ -1,0 +1,664 @@
+{
+  "explore/main": {
+    "two": {
+      "links": 12801,
+      "constraints": 12945,
+      "unique": 12658,
+      "involved": 2257,
+      "components": 10,
+      "kinds": {
+        "inconsistent": 3,
+        "ordered": 6,
+        "tied": 1
+      },
+      "largest": 1289,
+      "longest": 2,
+      "six": 0,
+      "fit19": 0,
+      "cases": [],
+      "permuted": {
+        "observed": 2,
+        "mean": 2.4914914914914914,
+        "p": 0.998,
+        "ties": 639,
+        "distribution": {
+          "6": 6,
+          "2": 639,
+          "3": 265,
+          "4": 65,
+          "5": 18,
+          "0": 2,
+          "9": 1,
+          "7": 3
+        },
+        "eligible": {
+          "1": 9,
+          "0": 989,
+          "2": 1
+        }
+      }
+    },
+    "hybrid": {
+      "links": 386,
+      "constraints": 386,
+      "unique": 386,
+      "involved": 350,
+      "components": 40,
+      "kinds": {
+        "inconsistent": 2,
+        "tied": 10,
+        "ordered": 28
+      },
+      "largest": 139,
+      "longest": 4,
+      "six": 0,
+      "fit19": 0,
+      "cases": [],
+      "permuted": {
+        "observed": 4,
+        "mean": 3.6076076076076076,
+        "p": 0.493,
+        "ties": 375,
+        "distribution": {
+          "4": 375,
+          "3": 470,
+          "5": 92,
+          "6": 18,
+          "7": 5,
+          "2": 37,
+          "8": 1,
+          "9": 1
+        },
+        "eligible": {
+          "0": 974,
+          "1": 24,
+          "2": 1
+        }
+      },
+      "letters": {
+        "observed": 4,
+        "mean": 3.4444444444444446,
+        "p": 0.434,
+        "ties": 334,
+        "distribution": {
+          "4": 334,
+          "2": 95,
+          "3": 471,
+          "5": 92,
+          "6": 7
+        },
+        "eligible": {
+          "0": 992,
+          "2": 1,
+          "1": 6
+        }
+      }
+    },
+    "three": {
+      "links": 82,
+      "constraints": 82,
+      "unique": 82,
+      "involved": 121,
+      "components": 42,
+      "kinds": {
+        "ordered": 30,
+        "tied": 12
+      },
+      "largest": 12,
+      "longest": 3,
+      "six": 0,
+      "fit19": 0,
+      "cases": []
+    },
+    "separate": {
+      "links": 2467,
+      "constraints": 2476,
+      "unique": 2458,
+      "involved": 1027,
+      "components": 19,
+      "kinds": {
+        "inconsistent": 2,
+        "ordered": 12,
+        "tied": 5
+      },
+      "largest": 496,
+      "longest": 3,
+      "six": 0,
+      "fit19": 0,
+      "cases": []
+    }
+  },
+  "explore/pooled": {
+    "two": {
+      "links": 26818,
+      "constraints": 27124,
+      "unique": 26515,
+      "involved": 2451,
+      "components": 2,
+      "kinds": {
+        "inconsistent": 1,
+        "ordered": 1
+      },
+      "largest": 2449,
+      "longest": 2,
+      "six": 0,
+      "fit19": 0,
+      "cases": []
+    },
+    "hybrid": {
+      "links": 753,
+      "constraints": 753,
+      "unique": 753,
+      "involved": 519,
+      "components": 23,
+      "kinds": {
+        "inconsistent": 1,
+        "ordered": 13,
+        "tied": 9
+      },
+      "largest": 459,
+      "longest": 4,
+      "six": 0,
+      "fit19": 0,
+      "cases": []
+    },
+    "three": {
+      "links": 196,
+      "constraints": 196,
+      "unique": 196,
+      "involved": 235,
+      "components": 50,
+      "kinds": {
+        "tied": 26,
+        "ordered": 24
+      },
+      "largest": 53,
+      "longest": 3,
+      "six": 0,
+      "fit19": 0,
+      "cases": []
+    },
+    "separate": {
+      "links": 5164,
+      "constraints": 5179,
+      "unique": 5149,
+      "involved": 1199,
+      "components": 4,
+      "kinds": {
+        "inconsistent": 1,
+        "tied": 2,
+        "ordered": 1
+      },
+      "largest": 1189,
+      "longest": 2,
+      "six": 0,
+      "fit19": 0,
+      "cases": []
+    }
+  },
+  "reserve/main": {
+    "two": {
+      "links": 12757,
+      "constraints": 12921,
+      "unique": 12595,
+      "involved": 2194,
+      "components": 7,
+      "kinds": {
+        "inconsistent": 2,
+        "ordered": 2,
+        "tied": 3
+      },
+      "largest": 1205,
+      "longest": 2,
+      "six": 0,
+      "fit19": 0,
+      "cases": [],
+      "permuted": {
+        "observed": 2,
+        "mean": 2.4264264264264264,
+        "p": 0.989,
+        "ties": 647,
+        "distribution": {
+          "3": 259,
+          "2": 647,
+          "4": 63,
+          "6": 4,
+          "5": 14,
+          "0": 11,
+          "7": 1
+        },
+        "eligible": {
+          "0": 994,
+          "1": 5
+        }
+      }
+    },
+    "hybrid": {
+      "links": 410,
+      "constraints": 410,
+      "unique": 410,
+      "involved": 354,
+      "components": 37,
+      "kinds": {
+        "ordered": 18,
+        "tied": 18,
+        "inconsistent": 1
+      },
+      "largest": 131,
+      "longest": 6,
+      "six": 1,
+      "fit19": 0,
+      "cases": [
+        {
+          "n": 6,
+          "status": "ordered",
+          "first_conflict": null,
+          "works": [
+            "BH00013",
+            "BH01496",
+            "BH00209",
+            "BH00451",
+            "BH08591",
+            "BH01674"
+          ],
+          "integer_scale": {
+            "BH00013": 10,
+            "BH00209": 15,
+            "BH08591": 30,
+            "BH01496": 12,
+            "BH00451": 24,
+            "BH01674": 60
+          },
+          "connections": [
+            [
+              "BH00013",
+              "BH00209",
+              3,
+              2,
+              [
+                [
+                  6,
+                  4,
+                  "العليم",
+                  "العليم"
+                ],
+                [
+                  9,
+                  6,
+                  "الاقدس",
+                  "العطوف"
+                ]
+              ]
+            ],
+            [
+              "BH00209",
+              "BH08591",
+              2,
+              1,
+              [
+                [
+                  4,
+                  2,
+                  "العليم",
+                  "العليم"
+                ],
+                [
+                  8,
+                  4,
+                  "المنان",
+                  "العالم"
+                ]
+              ]
+            ],
+            [
+              "BH00451",
+              "BH01496",
+              1,
+              2,
+              [
+                [
+                  1,
+                  2,
+                  "العليم",
+                  "العليم"
+                ],
+                [
+                  5,
+                  10,
+                  "العالم",
+                  "المنان"
+                ]
+              ]
+            ],
+            [
+              "BH00451",
+              "BH01674",
+              5,
+              2,
+              [
+                [
+                  5,
+                  2,
+                  "العالم",
+                  "المنان"
+                ],
+                [
+                  10,
+                  4,
+                  "الحكيم",
+                  "الحكيم"
+                ]
+              ]
+            ],
+            [
+              "BH01496",
+              "BH08591",
+              5,
+              2,
+              [
+                [
+                  5,
+                  2,
+                  "العليم",
+                  "العليم"
+                ],
+                [
+                  10,
+                  4,
+                  "المنان",
+                  "العالم"
+                ]
+              ]
+            ]
+          ],
+          "run": {
+            "BH00013": 2,
+            "BH01496": 1,
+            "BH00209": 2,
+            "BH00451": 1,
+            "BH08591": 1,
+            "BH01674": 1
+          },
+          "1": {
+            "prefix": 1,
+            "id": "8a911588c510257c7a3f0bdce87c078eeb6e7ebc9f20be068709e69ed332ddf4",
+            "loci": [
+              [
+                "BH00013",
+                8,
+                84,
+                96,
+                96
+              ]
+            ],
+            "missing": [
+              "BH01496",
+              "BH00209",
+              "BH00451",
+              "BH08591",
+              "BH01674"
+            ]
+          },
+          "-1": {
+            "prefix": 1,
+            "id": "32b20029ccc0b012725259b92e806a975f906130edc77a77d9dde70383c902bf",
+            "loci": [
+              [
+                "BH00013",
+                8,
+                79,
+                91,
+                91
+              ]
+            ],
+            "missing": [
+              "BH01496",
+              "BH08591"
+            ]
+          },
+          "full": {
+            "size": 476,
+            "status": "inconsistent",
+            "same": false,
+            "conflict": [
+              "BH11396",
+              "BH00407",
+              4,
+              1
+            ]
+          }
+        }
+      ],
+      "permuted": {
+        "observed": 6,
+        "mean": 3.6986986986986987,
+        "p": 0.022,
+        "ties": 16,
+        "distribution": {
+          "3": 428,
+          "4": 431,
+          "5": 106,
+          "2": 13,
+          "6": 16,
+          "7": 5
+        },
+        "eligible": {
+          "0": 978,
+          "1": 20,
+          "2": 1
+        }
+      },
+      "letters": {
+        "observed": 6,
+        "mean": 3.2762762762762763,
+        "p": 0.016,
+        "ties": 15,
+        "distribution": {
+          "3": 581,
+          "4": 195,
+          "2": 125,
+          "5": 82,
+          "6": 15,
+          "0": 1
+        },
+        "eligible": {
+          "0": 984,
+          "1": 15
+        }
+      }
+    },
+    "three": {
+      "links": 137,
+      "constraints": 137,
+      "unique": 137,
+      "involved": 187,
+      "components": 57,
+      "kinds": {
+        "ordered": 32,
+        "tied": 25
+      },
+      "largest": 15,
+      "longest": 3,
+      "six": 0,
+      "fit19": 0,
+      "cases": []
+    },
+    "separate": {
+      "links": 2646,
+      "constraints": 2651,
+      "unique": 2641,
+      "involved": 1011,
+      "components": 11,
+      "kinds": {
+        "inconsistent": 3,
+        "tied": 5,
+        "ordered": 3
+      },
+      "largest": 493,
+      "longest": 2,
+      "six": 0,
+      "fit19": 0,
+      "cases": []
+    }
+  },
+  "reserve/pooled": {
+    "two": {
+      "links": 27085,
+      "constraints": 27449,
+      "unique": 26723,
+      "involved": 2408,
+      "components": 2,
+      "kinds": {
+        "inconsistent": 1,
+        "ordered": 1
+      },
+      "largest": 2406,
+      "longest": 2,
+      "six": 0,
+      "fit19": 0,
+      "cases": []
+    },
+    "hybrid": {
+      "links": 828,
+      "constraints": 828,
+      "unique": 828,
+      "involved": 550,
+      "components": 14,
+      "kinds": {
+        "inconsistent": 1,
+        "tied": 5,
+        "ordered": 8
+      },
+      "largest": 498,
+      "longest": 4,
+      "six": 0,
+      "fit19": 0,
+      "cases": []
+    },
+    "three": {
+      "links": 287,
+      "constraints": 287,
+      "unique": 287,
+      "involved": 296,
+      "components": 56,
+      "kinds": {
+        "tied": 29,
+        "ordered": 27
+      },
+      "largest": 63,
+      "longest": 3,
+      "six": 0,
+      "fit19": 0,
+      "cases": []
+    },
+    "separate": {
+      "links": 5666,
+      "constraints": 5679,
+      "unique": 5653,
+      "involved": 1185,
+      "components": 3,
+      "kinds": {
+        "inconsistent": 1,
+        "tied": 2
+      },
+      "largest": 1177,
+      "longest": 0,
+      "six": 0,
+      "fit19": 0,
+      "cases": []
+    }
+  },
+  "full/main": {
+    "two": {
+      "links": 79488,
+      "constraints": 80479,
+      "unique": 78516,
+      "involved": 6114,
+      "components": 7,
+      "kinds": {
+        "inconsistent": 3,
+        "tied": 2,
+        "ordered": 2
+      },
+      "largest": 3429,
+      "longest": 2,
+      "six": 0,
+      "fit19": 0,
+      "cases": []
+    },
+    "hybrid": {
+      "links": 2439,
+      "constraints": 2443,
+      "unique": 2435,
+      "involved": 1379,
+      "components": 42,
+      "kinds": {
+        "inconsistent": 2,
+        "tied": 17,
+        "ordered": 23
+      },
+      "largest": 779,
+      "longest": 3,
+      "six": 0,
+      "fit19": 0,
+      "cases": []
+    },
+    "three": {
+      "links": 650,
+      "constraints": 650,
+      "unique": 650,
+      "involved": 739,
+      "components": 154,
+      "kinds": {
+        "tied": 69,
+        "ordered": 85
+      },
+      "largest": 74,
+      "longest": 3,
+      "six": 0,
+      "fit19": 0,
+      "cases": []
+    },
+    "separate": {
+      "links": 16104,
+      "constraints": 16157,
+      "unique": 16051,
+      "involved": 2929,
+      "components": 15,
+      "kinds": {
+        "inconsistent": 3,
+        "ordered": 7,
+        "tied": 5
+      },
+      "largest": 1455,
+      "longest": 2,
+      "six": 0,
+      "fit19": 0,
+      "cases": []
+    }
+  },
+  "holm": {
+    "reserve/hybrid": 0.088,
+    "explore/hybrid": 1,
+    "reserve/two": 1,
+    "explore/two": 1
+  },
+  "holm_alphabets": {
+    "reserve": 0.032,
+    "explore": 0.434
+  },
+  "blind": {
+    "count": 0,
+    "sheets": {
+      "1": {
+        "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "order": []
+      },
+      "2": {
+        "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "order": []
+      }
+    },
+    "commitment": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  }
+}

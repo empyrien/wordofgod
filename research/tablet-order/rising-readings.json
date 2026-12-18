@@ -1,0 +1,2606 @@
+{
+  "results": {
+    "ordered": {
+      "total": 8,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "prose": {
+      "total": 8,
+      "full1": 1,
+      "full2": 1,
+      "full_both": 1,
+      "one_short_both": 2,
+      "minimum_2_each_side": 5
+    },
+    "shuffled": {
+      "total": 8,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "other": {
+      "total": 3,
+      "full1": 0,
+      "full2": 1,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "neighbor": {
+      "total": 5,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    }
+  },
+  "items": {
+    "FD09DF": {
+      "batch": "rise-whole",
+      "case": "explore/rise/mixed/3021541496f588704c51ad72af18965263fbcc46922c2ba007b28c055f6cd6ba",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH01572",
+          7,
+          95,
+          100,
+          101,
+          "وانك"
+        ],
+        [
+          "BH01572",
+          7,
+          96,
+          102,
+          102,
+          "انت"
+        ],
+        [
+          "BH01572",
+          7,
+          97,
+          103,
+          103,
+          "ارحم"
+        ],
+        [
+          "BH01572",
+          7,
+          98,
+          104,
+          104,
+          "الراحمين"
+        ],
+        [
+          "BH01403",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH01403",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "BH01403",
+          1,
+          3,
+          3,
+          3,
+          "تعالي"
+        ],
+        [
+          "BH01403",
+          1,
+          4,
+          4,
+          4,
+          "شانه"
+        ]
+      ],
+      "text": "وانك انت ارحم الراحمين هو الله تعالي شانه",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "And indeed You are the most merciful of the merciful. Words 5–8 begin a separate doxology, “He is God, exalted is His station.” No dependency across 4/5."
+        ],
+        [
+          3,
+          1,
+          4,
+          "“And indeed You are the most merciful of the merciful.” Tokens 3–4 are a construct. Token 5 begins the separate “He is God, exalted is His station,” with no 4–5 dependency."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "856C18": {
+      "batch": "rise-whole",
+      "case": "explore/rise/mixed/3021541496f588704c51ad72af18965263fbcc46922c2ba007b28c055f6cd6ba",
+      "role": "prose",
+      "loci": [
+        [
+          "BH01572",
+          3,
+          54,
+          59,
+          59,
+          "جميع"
+        ],
+        [
+          "BH01572",
+          3,
+          55,
+          60,
+          60,
+          "اهل"
+        ],
+        [
+          "BH01572",
+          3,
+          56,
+          61,
+          61,
+          "اكوان"
+        ],
+        [
+          "BH01572",
+          3,
+          57,
+          62,
+          62,
+          "ببحر"
+        ],
+        [
+          "BH01572",
+          3,
+          58,
+          63,
+          63,
+          "اسماء"
+        ],
+        [
+          "BH01572",
+          3,
+          59,
+          64,
+          64,
+          "راجع"
+        ],
+        [
+          "BH01572",
+          3,
+          60,
+          65,
+          66,
+          "واين"
+        ],
+        [
+          "BH01572",
+          3,
+          61,
+          67,
+          67,
+          "بسي"
+        ]
+      ],
+      "text": "جميع اهل اكوان ببحر اسماء راجع واين بسي",
+      "judgments": [
+        [
+          2,
+          1,
+          6,
+          "All inhabitants of worlds, returning in a sea of names. Tentative mixed reading, with “returning” as a participle. Words 4/5 directly form “in a sea of names.” The end may read Persian “and this, much …”"
+        ],
+        [
+          2,
+          1,
+          6,
+          "“All the inhabitants of worlds, returning to/in the sea of names.” Token 5 is the genitive complement of “sea” at 4. Singular “returning” makes Arabic predication uncertain, and Persian reading can supply unwritten ezafe. The last two words are unclear."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "346340": {
+      "batch": "rise-whole",
+      "case": "explore/rise/Ara/2187aac9ddcc8a61f27d337574fd053ca27aa6c225d9d45097df6186dddd3291",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH06583",
+          4,
+          26,
+          29,
+          29,
+          "الا"
+        ],
+        [
+          "BH05269",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "BH06583",
+          4,
+          29,
+          32,
+          32,
+          "الرحيم"
+        ],
+        [
+          "BH05269",
+          1,
+          4,
+          4,
+          4,
+          "الاعظم"
+        ],
+        [
+          "BH06583",
+          4,
+          27,
+          30,
+          30,
+          "انت"
+        ],
+        [
+          "BH05269",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH06583",
+          4,
+          28,
+          31,
+          31,
+          "الغفور"
+        ],
+        [
+          "BH05269",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ]
+      ],
+      "text": "الا ربنا الرحيم الاعظم انت الاقدس الغفور بسم",
+      "judgments": [
+        [
+          3,
+          1,
+          7,
+          "Lo, our merciful, most great Lord, You are the Most Holy, the Forgiving. On this reading word 4 modifies the Lord addressed by “You” at 5. Final “in the name of” opens a new formula. The initial particle may also be a clipped exception."
+        ],
+        [
+          3,
+          5,
+          7,
+          "“You are the Most Holy, the Forgiving.” Tokens 1–4 are a separate clipped exceptive fragment, “except our Lord, the Merciful, the Most Great.” Token 5 restarts with a subject and 8 opens a name invocation."
+        ]
+      ],
+      "overlap": [
+        5,
+        7
+      ]
+    },
+    "261CEF": {
+      "batch": "rise-whole",
+      "case": "explore/rise/mixed/3021541496f588704c51ad72af18965263fbcc46922c2ba007b28c055f6cd6ba",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH01572",
+          7,
+          95,
+          100,
+          101,
+          "وانك"
+        ],
+        [
+          "BH01403",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "BH01572",
+          7,
+          98,
+          104,
+          104,
+          "الراحمين"
+        ],
+        [
+          "BH01403",
+          1,
+          4,
+          4,
+          4,
+          "شانه"
+        ],
+        [
+          "BH01572",
+          7,
+          96,
+          102,
+          102,
+          "انت"
+        ],
+        [
+          "BH01403",
+          1,
+          3,
+          3,
+          3,
+          "تعالي"
+        ],
+        [
+          "BH01572",
+          7,
+          97,
+          103,
+          103,
+          "ارحم"
+        ],
+        [
+          "BH01403",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ]
+      ],
+      "text": "وانك الله الراحمين شانه انت تعالي ارحم هو",
+      "judgments": [
+        [
+          3,
+          1,
+          2,
+          "And indeed You are God. The following oblique “the merciful ones” has no clear governor, and “His station” at 4 does not attach to “You” at 5. The close can separately read “He is more merciful.”"
+        ],
+        [
+          3,
+          1,
+          2,
+          "“And indeed You are God.” The succeeding titles, pronouns, and honorific pieces are scrambled. “His station” at 4 and “You” at 5 form no clear dependency."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "691530": {
+      "batch": "rise-whole",
+      "case": "reserve/rise/Ara/87d8b549f9c307d50bc91a6c525731b3a2e472cb26c6de2c5603fb297feed84f",
+      "role": "other",
+      "loci": [
+        [
+          "BH11808",
+          3,
+          72,
+          81,
+          81,
+          "انت"
+        ],
+        [
+          "BH11808",
+          3,
+          73,
+          82,
+          82,
+          "القوي"
+        ],
+        [
+          "BH11808",
+          3,
+          74,
+          83,
+          83,
+          "الغالب"
+        ],
+        [
+          "BH11808",
+          3,
+          75,
+          84,
+          84,
+          "القدير"
+        ],
+        [
+          "BH08249",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "BH08249",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "BH08249",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH08249",
+          1,
+          4,
+          4,
+          4,
+          "الاعلي"
+        ]
+      ],
+      "text": "انت القوي الغالب القدير بسم الله الاقدس الاعلي",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "You are the Strong, the Prevailing, the Powerful. Word 5 begins the independent formula “In the name of God, the Most Holy, the Most High.” No dependency across 4/5."
+        ],
+        [
+          3,
+          1,
+          4,
+          "“You are the Strong, the Prevailing, the Powerful.” Token 5 begins a separate name invocation, so 4–5 do not depend on one another."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "0D2A83": {
+      "batch": "rise-whole",
+      "case": "reserve/rise/Ara/87d8b549f9c307d50bc91a6c525731b3a2e472cb26c6de2c5603fb297feed84f",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH08243",
+          1,
+          93,
+          110,
+          111,
+          "وانك"
+        ],
+        [
+          "BH08249",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "BH08243",
+          1,
+          96,
+          114,
+          114,
+          "المختار"
+        ],
+        [
+          "BH08249",
+          1,
+          4,
+          4,
+          4,
+          "الاعلي"
+        ],
+        [
+          "BH08243",
+          1,
+          94,
+          112,
+          112,
+          "انت"
+        ],
+        [
+          "BH08249",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH08243",
+          1,
+          95,
+          113,
+          113,
+          "المقتدر"
+        ],
+        [
+          "BH08249",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ]
+      ],
+      "text": "وانك الله المختار الاعلي انت الاقدس المقتدر بسم",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "And indeed You are God, the Chooser, the Most High. Word 4 completes this predication, while “You” at word 5 starts another, “You are the Most Holy, the Powerful.” The last word opens a name formula."
+        ],
+        [
+          3,
+          1,
+          4,
+          "“And indeed You are God, the Chosen, the Most High.” Token 5 restarts predication with “You are the Most Holy, the Able.” Token 4 closes the first title sequence, and 8 opens a clipped name invocation."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "B68BEF": {
+      "batch": "rise-whole",
+      "case": "explore/rise/mixed/3021541496f588704c51ad72af18965263fbcc46922c2ba007b28c055f6cd6ba",
+      "role": "other",
+      "loci": [
+        [
+          "BH02383",
+          6,
+          63,
+          71,
+          71,
+          "الذي"
+        ],
+        [
+          "BH02383",
+          6,
+          64,
+          72,
+          72,
+          "كان"
+        ],
+        [
+          "BH02383",
+          6,
+          65,
+          73,
+          73,
+          "بالحق"
+        ],
+        [
+          "BH02383",
+          6,
+          66,
+          74,
+          74,
+          "مشهودا"
+        ],
+        [
+          "BH01403",
+          1,
+          1,
+          1,
+          1,
+          "هو"
+        ],
+        [
+          "BH01403",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "BH01403",
+          1,
+          3,
+          3,
+          3,
+          "تعالي"
+        ],
+        [
+          "BH01403",
+          1,
+          4,
+          4,
+          4,
+          "شانه"
+        ]
+      ],
+      "text": "الذي كان بالحق مشهودا هو الله تعالي شانه",
+      "judgments": [
+        [
+          3,
+          5,
+          8,
+          "He is God, exalted is His station. Words 1–4 separately say “who was truly witnessed.” No dependence across 4/5."
+        ],
+        [
+          3,
+          1,
+          8,
+          "“He who was witnessed in truth is God, exalted is His station.” Token 4 completes the relative clause. Token 5 resumes its head in the main predication. The final honorific has God as the antecedent of “His.”"
+        ]
+      ],
+      "overlap": [
+        5,
+        8
+      ]
+    },
+    "3A6981": {
+      "batch": "rise-whole",
+      "case": "explore/rise/Ara/2187aac9ddcc8a61f27d337574fd053ca27aa6c225d9d45097df6186dddd3291",
+      "role": "prose",
+      "loci": [
+        [
+          "BH06583",
+          2,
+          19,
+          23,
+          24,
+          "واقبلت"
+        ],
+        [
+          "BH06583",
+          2,
+          20,
+          25,
+          25,
+          "الي"
+        ],
+        [
+          "BH06583",
+          2,
+          21,
+          26,
+          26,
+          "افق"
+        ],
+        [
+          "BH06583",
+          2,
+          22,
+          27,
+          27,
+          "فضلك"
+        ],
+        [
+          "BH06583",
+          2,
+          23,
+          28,
+          29,
+          "وبحر"
+        ],
+        [
+          "BH06583",
+          2,
+          24,
+          30,
+          30,
+          "جودك"
+        ],
+        [
+          "BH06583",
+          2,
+          25,
+          31,
+          32,
+          "وسماء"
+        ],
+        [
+          "BH06583",
+          2,
+          26,
+          33,
+          33,
+          "مشيتك"
+        ]
+      ],
+      "text": "واقبلت الي افق فضلك وبحر جودك وسماء مشيتك",
+      "judgments": [
+        [
+          3,
+          1,
+          8,
+          "And I turned toward the horizon of Your grace, the sea of Your bounty, and the heaven of Your will. The unvowelled verb could also mean “you turned.” Word 5 coordinates a new object of “toward” with the noun phrase ending in word 4."
+        ],
+        [
+          3,
+          1,
+          8,
+          "“And I turned toward the horizon of Your bounty and the sea of Your generosity and the sky of Your will.” Token 5 starts the second destination under the same preposition, coordinated with the first, which ends at 4. The unvowelled verb also admits other persons."
+        ]
+      ],
+      "overlap": [
+        1,
+        8
+      ]
+    },
+    "AB9482": {
+      "batch": "rise-whole",
+      "case": "reserve/rise/Ara/87d8b549f9c307d50bc91a6c525731b3a2e472cb26c6de2c5603fb297feed84f",
+      "role": "prose",
+      "loci": [
+        [
+          "BH08243",
+          1,
+          45,
+          52,
+          53,
+          "وتقديرك"
+        ],
+        [
+          "BH08243",
+          1,
+          46,
+          54,
+          54,
+          "ثم"
+        ],
+        [
+          "BH08243",
+          1,
+          47,
+          55,
+          55,
+          "البسه"
+        ],
+        [
+          "BH08243",
+          1,
+          48,
+          56,
+          56,
+          "درع"
+        ],
+        [
+          "BH08243",
+          1,
+          49,
+          57,
+          57,
+          "حمايتك"
+        ],
+        [
+          "BH08243",
+          1,
+          50,
+          58,
+          58,
+          "ثم"
+        ],
+        [
+          "BH08243",
+          1,
+          51,
+          59,
+          59,
+          "احفظه"
+        ],
+        [
+          "BH08243",
+          1,
+          52,
+          60,
+          60,
+          "عن"
+        ]
+      ],
+      "text": "وتقديرك ثم البسه درع حمايتك ثم احفظه عن",
+      "judgments": [
+        [
+          3,
+          2,
+          7,
+          "Then clothe him in the armor of Your protection, then guard him. Words 4/5 are the construct “armor of Your protection.” Initial “and Your decree” and final “from” are clipped."
+        ],
+        [
+          3,
+          2,
+          8,
+          "“Then clothe him in the armor of Your protection, then guard him from [cut].” Tokens 4–5 form a construct. The preposition at 8 is governed by “guard” and its object is clipped."
+        ]
+      ],
+      "overlap": [
+        2,
+        7
+      ]
+    },
+    "58FC24": {
+      "batch": "rise-whole",
+      "case": "explore/rise/Ara/2187aac9ddcc8a61f27d337574fd053ca27aa6c225d9d45097df6186dddd3291",
+      "role": "other",
+      "loci": [
+        [
+          "BH11291",
+          2,
+          22,
+          23,
+          23,
+          "انت"
+        ],
+        [
+          "BH11291",
+          2,
+          23,
+          24,
+          24,
+          "المشفق"
+        ],
+        [
+          "BH11291",
+          2,
+          24,
+          25,
+          25,
+          "الغفور"
+        ],
+        [
+          "BH11291",
+          2,
+          25,
+          26,
+          26,
+          "الرحيم"
+        ],
+        [
+          "BH05269",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "BH05269",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "BH05269",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH05269",
+          1,
+          4,
+          4,
+          4,
+          "الاعظم"
+        ]
+      ],
+      "text": "انت المشفق الغفور الرحيم بسم ربنا الاقدس الاعظم",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "You are the Compassionate, the Forgiving, the Merciful. Word 5 starts the independent formula “In the name of our Lord, the Most Holy, the Most Great.” No dependence across 4/5."
+        ],
+        [
+          3,
+          1,
+          4,
+          "“You are the Compassionate, the Forgiving, the Merciful.” Token 5 opens a separate “In the name of our Lord, the Most Holy, the Most Great,” with no attachment across 4–5."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "82E75B": {
+      "batch": "rise-whole",
+      "case": "explore/rise/Ara/2187aac9ddcc8a61f27d337574fd053ca27aa6c225d9d45097df6186dddd3291",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH06583",
+          4,
+          26,
+          29,
+          29,
+          "الا"
+        ],
+        [
+          "BH06583",
+          4,
+          27,
+          30,
+          30,
+          "انت"
+        ],
+        [
+          "BH06583",
+          4,
+          28,
+          31,
+          31,
+          "الغفور"
+        ],
+        [
+          "BH06583",
+          4,
+          29,
+          32,
+          32,
+          "الرحيم"
+        ],
+        [
+          "BH05269",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "BH05269",
+          1,
+          2,
+          2,
+          2,
+          "ربنا"
+        ],
+        [
+          "BH05269",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH05269",
+          1,
+          4,
+          4,
+          4,
+          "الاعظم"
+        ]
+      ],
+      "text": "الا انت الغفور الرحيم بسم ربنا الاقدس الاعظم",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "Lo, You are the Forgiving, the Merciful. As “except You, the Forgiving, the Merciful,” this is a clipped exception. Word 5 starts the independent name formula, so there is no dependency across 4/5."
+        ],
+        [
+          2,
+          1,
+          4,
+          "“Except You, the Forgiving, the Merciful,” a clipped exceptive expression with two epithets. Token 5 starts a separate name invocation, with no attachment across 4–5."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "802674": {
+      "batch": "rise-whole",
+      "case": "reserve/rise/Ara/87d8b549f9c307d50bc91a6c525731b3a2e472cb26c6de2c5603fb297feed84f",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH08243",
+          1,
+          93,
+          110,
+          111,
+          "وانك"
+        ],
+        [
+          "BH08243",
+          1,
+          94,
+          112,
+          112,
+          "انت"
+        ],
+        [
+          "BH08243",
+          1,
+          95,
+          113,
+          113,
+          "المقتدر"
+        ],
+        [
+          "BH08243",
+          1,
+          96,
+          114,
+          114,
+          "المختار"
+        ],
+        [
+          "BH08249",
+          1,
+          1,
+          1,
+          1,
+          "بسم"
+        ],
+        [
+          "BH08249",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "BH08249",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH08249",
+          1,
+          4,
+          4,
+          4,
+          "الاعلي"
+        ]
+      ],
+      "text": "وانك انت المقتدر المختار بسم الله الاقدس الاعلي",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "And indeed You are the Powerful, the Chooser. Word 5 begins the independent formula “In the name of God, the Most Holy, the Most High.” No dependency across 4/5."
+        ],
+        [
+          3,
+          1,
+          4,
+          "“And indeed You are the Able, the Chosen.” Token 5 starts a separate name invocation, so 4–5 do not depend on one another."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "223835": {
+      "batch": "rise-words",
+      "case": "explore/word/1b75258e132606a96a8ced7d62c8d9bb4b5574839923112df79f0743fee54a53",
+      "role": "prose",
+      "loci": [
+        [
+          "BH09029",
+          4,
+          15,
+          15,
+          15,
+          "فضلك"
+        ],
+        [
+          "BH09029",
+          4,
+          16,
+          16,
+          17,
+          "وهواء"
+        ],
+        [
+          "BH09029",
+          4,
+          17,
+          18,
+          18,
+          "عنايتك"
+        ],
+        [
+          "BH09029",
+          4,
+          18,
+          19,
+          19,
+          "انك"
+        ],
+        [
+          "BH09029",
+          4,
+          19,
+          20,
+          20,
+          "انت"
+        ],
+        [
+          "BH09029",
+          4,
+          20,
+          21,
+          21,
+          "الغفور"
+        ]
+      ],
+      "text": "فضلك وهواء عنايتك انك انت الغفور",
+      "judgments": [
+        [
+          3,
+          4,
+          6,
+          "Indeed You are the Forgiving. Words 1–3 form the separate nominal fragment “Your favor and the air of Your care.”"
+        ],
+        [
+          3,
+          4,
+          6,
+          "“Indeed You are the Forgiving.” The preceding coordinated nouns mean “Your bounty and the air of Your care.”"
+        ]
+      ],
+      "overlap": [
+        4,
+        6
+      ]
+    },
+    "97630B": {
+      "batch": "rise-words",
+      "case": "explore/word/08d31c3d35b7d9408cd60308c5cccea6baffb29be94e48f77eed73c714c89a18",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH06583",
+          4,
+          26,
+          29,
+          29,
+          "الا"
+        ],
+        [
+          "BH09870",
+          2,
+          66,
+          74,
+          75,
+          "وانك"
+        ],
+        [
+          "BH04427",
+          3,
+          56,
+          63,
+          63,
+          "الا"
+        ],
+        [
+          "BH09029",
+          4,
+          18,
+          19,
+          19,
+          "انك"
+        ],
+        [
+          "BH02282",
+          7,
+          32,
+          36,
+          37,
+          "وانك"
+        ],
+        [
+          "BH05269",
+          3,
+          33,
+          35,
+          35,
+          "الا"
+        ]
+      ],
+      "text": "الا وانك الا انك وانك الا",
+      "judgments": [
+        [
+          0,
+          0,
+          0,
+          "Repeated “except/lo,” “and indeed You,” and “indeed You,” with no resolved predicate or exception."
+        ],
+        [
+          0,
+          0,
+          0,
+          "Repeated “except” and “indeed you” fragments lack complements or predicates."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "1609B5": {
+      "batch": "rise-words",
+      "case": "reserve/word/5ff2df1ea568b33decf0b4b143892a37a14012669d4681b71530472f96943a17",
+      "role": "prose",
+      "loci": [
+        [
+          "BH09396",
+          2,
+          73,
+          81,
+          81,
+          "تشاء"
+        ],
+        [
+          "BH09396",
+          2,
+          74,
+          82,
+          82,
+          "لا"
+        ],
+        [
+          "BH09396",
+          2,
+          75,
+          83,
+          83,
+          "اله"
+        ],
+        [
+          "BH09396",
+          2,
+          76,
+          84,
+          84,
+          "الا"
+        ],
+        [
+          "BH09396",
+          2,
+          77,
+          85,
+          85,
+          "انت"
+        ],
+        [
+          "BH09396",
+          2,
+          78,
+          86,
+          86,
+          "العزيز"
+        ]
+      ],
+      "text": "تشاء لا اله الا انت العزيز",
+      "judgments": [
+        [
+          3,
+          2,
+          6,
+          "There is no god except You, the Mighty. Initial “You will” is clipped from separate material."
+        ],
+        [
+          3,
+          2,
+          6,
+          "“There is no god except You, the Mighty.” A complete profession with a final divine epithet. The opening “You will” is separate."
+        ]
+      ],
+      "overlap": [
+        2,
+        6
+      ]
+    },
+    "4EF95D": {
+      "batch": "rise-words",
+      "case": "reserve/word/5ff2df1ea568b33decf0b4b143892a37a14012669d4681b71530472f96943a17",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH08243",
+          1,
+          73,
+          87,
+          87,
+          "الا"
+        ],
+        [
+          "BH09396",
+          2,
+          76,
+          84,
+          84,
+          "الا"
+        ],
+        [
+          "BH07663",
+          2,
+          71,
+          79,
+          79,
+          "الا"
+        ],
+        [
+          "BH09505",
+          2,
+          35,
+          35,
+          35,
+          "الا"
+        ],
+        [
+          "BH05073",
+          5,
+          30,
+          31,
+          31,
+          "الا"
+        ],
+        [
+          "BH08249",
+          2,
+          89,
+          97,
+          97,
+          "انك"
+        ]
+      ],
+      "text": "الا الا الا الا الا انك",
+      "judgments": [
+        [
+          0,
+          0,
+          0,
+          "Repeated “except/lo” precedes “indeed You,” with no resolved predicate or exception."
+        ],
+        [
+          0,
+          0,
+          0,
+          "Repeated exceptives or attention particles end with “indeed you,” without a predicate."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "0CC46F": {
+      "batch": "rise-words",
+      "case": "explore/word/08d31c3d35b7d9408cd60308c5cccea6baffb29be94e48f77eed73c714c89a18",
+      "role": "prose",
+      "loci": [
+        [
+          "BH09870",
+          2,
+          63,
+          70,
+          70,
+          "الطافك"
+        ],
+        [
+          "BH09870",
+          2,
+          64,
+          71,
+          72,
+          "وكوثر"
+        ],
+        [
+          "BH09870",
+          2,
+          65,
+          73,
+          73,
+          "مواهبك"
+        ],
+        [
+          "BH09870",
+          2,
+          66,
+          74,
+          75,
+          "وانك"
+        ],
+        [
+          "BH09870",
+          2,
+          67,
+          76,
+          76,
+          "انت"
+        ],
+        [
+          "BH09870",
+          2,
+          68,
+          77,
+          77,
+          "الغفور"
+        ]
+      ],
+      "text": "الطافك وكوثر مواهبك وانك انت الغفور",
+      "judgments": [
+        [
+          3,
+          4,
+          6,
+          "And indeed You are the Forgiving. Words 1–3 separately say “Your kindnesses and the abundance of Your gifts.”"
+        ],
+        [
+          3,
+          4,
+          6,
+          "“And indeed You are the Forgiving.” The preceding wording names “Your kindnesses and the abundance of Your gifts.”"
+        ]
+      ],
+      "overlap": [
+        4,
+        6
+      ]
+    },
+    "A4FF71": {
+      "batch": "rise-words",
+      "case": "explore/word/08d31c3d35b7d9408cd60308c5cccea6baffb29be94e48f77eed73c714c89a18",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH09870",
+          2,
+          65,
+          73,
+          73,
+          "مواهبك"
+        ],
+        [
+          "BH09029",
+          4,
+          17,
+          18,
+          18,
+          "عنايتك"
+        ],
+        [
+          "BH06583",
+          4,
+          25,
+          28,
+          28,
+          "اله"
+        ],
+        [
+          "BH05269",
+          3,
+          32,
+          34,
+          34,
+          "اله"
+        ],
+        [
+          "BH04427",
+          3,
+          55,
+          62,
+          62,
+          "اله"
+        ],
+        [
+          "BH02282",
+          7,
+          31,
+          34,
+          35,
+          "وتمنع"
+        ]
+      ],
+      "text": "مواهبك عنايتك اله اله اله وتمنع",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "“Your gifts,” “Your care,” repeated “god,” and “and You prevent.” The two possessive nouns have no overt link, and the repeated nouns do not supply a coherent object for the final verb."
+        ],
+        [
+          1,
+          0,
+          0,
+          "“Your gifts,” “Your care,” repeated “god,” and an isolated “and You withhold,” with no secure connected multiword phrase."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "567C18": {
+      "batch": "rise-words",
+      "case": "explore/word/fd73dae9a6c9a6c9e0b0398544fc15bbfb5b126005a775e8512aee3e684b4869",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH10283",
+          2,
+          62,
+          68,
+          68,
+          "تشاء"
+        ],
+        [
+          "BH09029",
+          4,
+          17,
+          18,
+          18,
+          "عنايتك"
+        ],
+        [
+          "BH06583",
+          4,
+          25,
+          28,
+          28,
+          "اله"
+        ],
+        [
+          "BH05269",
+          3,
+          32,
+          34,
+          34,
+          "اله"
+        ],
+        [
+          "BH04427",
+          3,
+          55,
+          62,
+          62,
+          "اله"
+        ],
+        [
+          "BH02282",
+          7,
+          31,
+          34,
+          35,
+          "وتمنع"
+        ]
+      ],
+      "text": "تشاء عنايتك اله اله اله وتمنع",
+      "judgments": [
+        [
+          3,
+          1,
+          2,
+          "Your care wills, reading the first word as a feminine verb and the second as its subject. Alternatively “You will” ends a clipped clause and “Your care” stands loose. Repeated “god” and “and You prevent” follow."
+        ],
+        [
+          3,
+          1,
+          2,
+          "“Your care wills.” The explicit feminine noun “Your care” can be a delayed subject of the unvocalled verb. Another reading is “You will Your care.” Repeated “god” intervenes before the final verb."
+        ]
+      ],
+      "overlap": [
+        1,
+        2
+      ]
+    },
+    "363598": {
+      "batch": "rise-words",
+      "case": "explore/word/fd73dae9a6c9a6c9e0b0398544fc15bbfb5b126005a775e8512aee3e684b4869",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH10283",
+          2,
+          63,
+          69,
+          70,
+          "وانك"
+        ],
+        [
+          "BH09029",
+          4,
+          18,
+          19,
+          19,
+          "انك"
+        ],
+        [
+          "BH06583",
+          4,
+          26,
+          29,
+          29,
+          "الا"
+        ],
+        [
+          "BH05269",
+          3,
+          33,
+          35,
+          35,
+          "الا"
+        ],
+        [
+          "BH04427",
+          3,
+          56,
+          63,
+          63,
+          "الا"
+        ],
+        [
+          "BH02282",
+          7,
+          32,
+          36,
+          37,
+          "وانك"
+        ]
+      ],
+      "text": "وانك انك الا الا الا وانك",
+      "judgments": [
+        [
+          0,
+          0,
+          0,
+          "“And indeed You” and “indeed You” alternate with repeated “except/lo,” with no resolved predicate or exception."
+        ],
+        [
+          0,
+          0,
+          0,
+          "Repeated “indeed you” openings and exceptive or attention particles lack predicates or complements."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "1B2DCB": {
+      "batch": "rise-words",
+      "case": "explore/word/1b75258e132606a96a8ced7d62c8d9bb4b5574839923112df79f0743fee54a53",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH05269",
+          3,
+          33,
+          35,
+          35,
+          "الا"
+        ],
+        [
+          "BH09029",
+          4,
+          18,
+          19,
+          19,
+          "انك"
+        ],
+        [
+          "BH02282",
+          7,
+          32,
+          36,
+          37,
+          "وانك"
+        ],
+        [
+          "BH06583",
+          4,
+          26,
+          29,
+          29,
+          "الا"
+        ],
+        [
+          "BH01753",
+          4,
+          74,
+          86,
+          86,
+          "الا"
+        ],
+        [
+          "BH04427",
+          3,
+          56,
+          63,
+          63,
+          "الا"
+        ]
+      ],
+      "text": "الا انك وانك الا الا الا",
+      "judgments": [
+        [
+          0,
+          0,
+          0,
+          "“Indeed You” and “and indeed You” amid repeated “except/lo,” with no resolved predicate or exception."
+        ],
+        [
+          0,
+          0,
+          0,
+          "“Except,” “indeed you,” and “and indeed you” followed by repeated particles supply no connected predication."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "BCB1BD": {
+      "batch": "rise-words",
+      "case": "reserve/word/2ce36a460f557621f87f2543583ca876b26da7be6020310ec6599cc6c2329a84",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH08249",
+          2,
+          89,
+          97,
+          97,
+          "انك"
+        ],
+        [
+          "BH09505",
+          2,
+          35,
+          35,
+          35,
+          "الا"
+        ],
+        [
+          "BH05073",
+          5,
+          30,
+          31,
+          31,
+          "الا"
+        ],
+        [
+          "BH08243",
+          1,
+          73,
+          87,
+          87,
+          "الا"
+        ],
+        [
+          "BH02101",
+          6,
+          46,
+          50,
+          50,
+          "فانك"
+        ],
+        [
+          "BH07663",
+          2,
+          71,
+          79,
+          79,
+          "الا"
+        ]
+      ],
+      "text": "انك الا الا الا فانك الا",
+      "judgments": [
+        [
+          0,
+          0,
+          0,
+          "“Indeed You” and “so indeed You” amid repeated “except/lo,” with no resolved predicate or exception."
+        ],
+        [
+          0,
+          0,
+          0,
+          "“Indeed you” and “for indeed you” lack predicates amid repeated exceptives or attention particles."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "137743": {
+      "batch": "rise-words",
+      "case": "reserve/word/2ce36a460f557621f87f2543583ca876b26da7be6020310ec6599cc6c2329a84",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH09505",
+          2,
+          35,
+          35,
+          35,
+          "الا"
+        ],
+        [
+          "BH08243",
+          1,
+          73,
+          87,
+          87,
+          "الا"
+        ],
+        [
+          "BH08249",
+          2,
+          89,
+          97,
+          97,
+          "انك"
+        ],
+        [
+          "BH07663",
+          2,
+          71,
+          79,
+          79,
+          "الا"
+        ],
+        [
+          "BH05073",
+          5,
+          30,
+          31,
+          31,
+          "الا"
+        ],
+        [
+          "BH02101",
+          6,
+          46,
+          50,
+          50,
+          "فانك"
+        ]
+      ],
+      "text": "الا الا انك الا الا فانك",
+      "judgments": [
+        [
+          0,
+          0,
+          0,
+          "“Indeed You” and “so indeed You” amid repeated “except/lo,” with no resolved predicate or exception."
+        ],
+        [
+          0,
+          0,
+          0,
+          "Repeated exceptives or attention particles leave both “indeed you” openings without a predicate."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "2AD93A": {
+      "batch": "rise-words",
+      "case": "explore/word/1b75258e132606a96a8ced7d62c8d9bb4b5574839923112df79f0743fee54a53",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH09029",
+          4,
+          18,
+          19,
+          19,
+          "انك"
+        ],
+        [
+          "BH06583",
+          4,
+          26,
+          29,
+          29,
+          "الا"
+        ],
+        [
+          "BH05269",
+          3,
+          33,
+          35,
+          35,
+          "الا"
+        ],
+        [
+          "BH04427",
+          3,
+          56,
+          63,
+          63,
+          "الا"
+        ],
+        [
+          "BH02282",
+          7,
+          32,
+          36,
+          37,
+          "وانك"
+        ],
+        [
+          "BH01753",
+          4,
+          74,
+          86,
+          86,
+          "الا"
+        ]
+      ],
+      "text": "انك الا الا الا وانك الا",
+      "judgments": [
+        [
+          0,
+          0,
+          0,
+          "“Indeed You” and “and indeed You” with repeated “except/lo,” but no resolved predicate or exception."
+        ],
+        [
+          0,
+          0,
+          0,
+          "“Indeed you,” repeated exceptives or attention particles, and “and indeed you” lack predicates or complements."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "7C1D11": {
+      "batch": "rise-words",
+      "case": "explore/word/08d31c3d35b7d9408cd60308c5cccea6baffb29be94e48f77eed73c714c89a18",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH09870",
+          2,
+          66,
+          74,
+          75,
+          "وانك"
+        ],
+        [
+          "BH09029",
+          4,
+          18,
+          19,
+          19,
+          "انك"
+        ],
+        [
+          "BH06583",
+          4,
+          26,
+          29,
+          29,
+          "الا"
+        ],
+        [
+          "BH05269",
+          3,
+          33,
+          35,
+          35,
+          "الا"
+        ],
+        [
+          "BH04427",
+          3,
+          56,
+          63,
+          63,
+          "الا"
+        ],
+        [
+          "BH02282",
+          7,
+          32,
+          36,
+          37,
+          "وانك"
+        ]
+      ],
+      "text": "وانك انك الا الا الا وانك",
+      "judgments": [
+        [
+          0,
+          0,
+          0,
+          "“And indeed You” and “indeed You” alternate with repeated “except/lo,” with no resolved predicate or exception."
+        ],
+        [
+          0,
+          0,
+          0,
+          "Repeated “indeed you” openings and exceptive or attention particles lack predicates or complements."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "64AA9E": {
+      "batch": "rise-words",
+      "case": "explore/word/fd73dae9a6c9a6c9e0b0398544fc15bbfb5b126005a775e8512aee3e684b4869",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH06583",
+          4,
+          26,
+          29,
+          29,
+          "الا"
+        ],
+        [
+          "BH10283",
+          2,
+          63,
+          69,
+          70,
+          "وانك"
+        ],
+        [
+          "BH04427",
+          3,
+          56,
+          63,
+          63,
+          "الا"
+        ],
+        [
+          "BH09029",
+          4,
+          18,
+          19,
+          19,
+          "انك"
+        ],
+        [
+          "BH02282",
+          7,
+          32,
+          36,
+          37,
+          "وانك"
+        ],
+        [
+          "BH05269",
+          3,
+          33,
+          35,
+          35,
+          "الا"
+        ]
+      ],
+      "text": "الا وانك الا انك وانك الا",
+      "judgments": [
+        [
+          0,
+          0,
+          0,
+          "Repeated “except/lo,” “and indeed You,” and “indeed You,” with no resolved predicate or exception."
+        ],
+        [
+          0,
+          0,
+          0,
+          "Repeated “except” and “indeed you” fragments lack complements or predicates."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "62F209": {
+      "batch": "rise-words",
+      "case": "reserve/word/5ff2df1ea568b33decf0b4b143892a37a14012669d4681b71530472f96943a17",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH09396",
+          2,
+          76,
+          84,
+          84,
+          "الا"
+        ],
+        [
+          "BH09505",
+          2,
+          35,
+          35,
+          35,
+          "الا"
+        ],
+        [
+          "BH08243",
+          1,
+          73,
+          87,
+          87,
+          "الا"
+        ],
+        [
+          "BH08249",
+          2,
+          89,
+          97,
+          97,
+          "انك"
+        ],
+        [
+          "BH07663",
+          2,
+          71,
+          79,
+          79,
+          "الا"
+        ],
+        [
+          "BH05073",
+          5,
+          30,
+          31,
+          31,
+          "الا"
+        ]
+      ],
+      "text": "الا الا الا انك الا الا",
+      "judgments": [
+        [
+          0,
+          0,
+          0,
+          "Repeated “except/lo” around “indeed You,” with no resolved predicate or exception."
+        ],
+        [
+          0,
+          0,
+          0,
+          "Repeated exceptive or attention particles surround a predicate-less “indeed you.”"
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "0DDD89": {
+      "batch": "rise-words",
+      "case": "reserve/word/2ce36a460f557621f87f2543583ca876b26da7be6020310ec6599cc6c2329a84",
+      "role": "prose",
+      "loci": [
+        [
+          "BH09505",
+          2,
+          32,
+          32,
+          32,
+          "تشاء"
+        ],
+        [
+          "BH09505",
+          2,
+          33,
+          33,
+          33,
+          "لا"
+        ],
+        [
+          "BH09505",
+          2,
+          34,
+          34,
+          34,
+          "اله"
+        ],
+        [
+          "BH09505",
+          2,
+          35,
+          35,
+          35,
+          "الا"
+        ],
+        [
+          "BH09505",
+          2,
+          36,
+          36,
+          36,
+          "انت"
+        ],
+        [
+          "BH09505",
+          2,
+          37,
+          37,
+          37,
+          "العزيز"
+        ]
+      ],
+      "text": "تشاء لا اله الا انت العزيز",
+      "judgments": [
+        [
+          3,
+          2,
+          6,
+          "There is no god except You, the Mighty. Initial “You will” is clipped from separate material."
+        ],
+        [
+          3,
+          2,
+          6,
+          "“There is no god except You, the Mighty.” A complete profession with a final divine epithet. The opening “You will” is separate."
+        ]
+      ],
+      "overlap": [
+        2,
+        6
+      ]
+    },
+    "035708": {
+      "batch": "rise-words",
+      "case": "reserve/word/2ce36a460f557621f87f2543583ca876b26da7be6020310ec6599cc6c2329a84",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH09505",
+          2,
+          34,
+          34,
+          34,
+          "اله"
+        ],
+        [
+          "BH08243",
+          1,
+          72,
+          86,
+          86,
+          "اله"
+        ],
+        [
+          "BH08249",
+          2,
+          88,
+          96,
+          96,
+          "الفجار"
+        ],
+        [
+          "BH07663",
+          2,
+          70,
+          78,
+          78,
+          "اله"
+        ],
+        [
+          "BH05073",
+          5,
+          29,
+          30,
+          30,
+          "اله"
+        ],
+        [
+          "BH02101",
+          6,
+          45,
+          49,
+          49,
+          "تعذبني"
+        ]
+      ],
+      "text": "اله اله الفجار اله اله تعذبني",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Repeated “god,” including the possible isolated construct “god of the profligate,” and the stray verb “You torment me.”"
+        ],
+        [
+          1,
+          0,
+          0,
+          "Isolated “god of the wicked” at 2–3. Final “You torment me” stands alone unless the preceding “god” is read as a bare vocative, an uncertain shift amid repetitions."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "F3316F": {
+      "batch": "rise-words",
+      "case": "explore/word/1b75258e132606a96a8ced7d62c8d9bb4b5574839923112df79f0743fee54a53",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH09029",
+          4,
+          17,
+          18,
+          18,
+          "عنايتك"
+        ],
+        [
+          "BH06583",
+          4,
+          25,
+          28,
+          28,
+          "اله"
+        ],
+        [
+          "BH05269",
+          3,
+          32,
+          34,
+          34,
+          "اله"
+        ],
+        [
+          "BH04427",
+          3,
+          55,
+          62,
+          62,
+          "اله"
+        ],
+        [
+          "BH02282",
+          7,
+          31,
+          34,
+          35,
+          "وتمنع"
+        ],
+        [
+          "BH01753",
+          4,
+          73,
+          85,
+          85,
+          "اله"
+        ]
+      ],
+      "text": "عنايتك اله اله اله وتمنع اله",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "“Your care,” repeated “god,” and “and You prevent.” The last “god” could serve as an object in isolation, but “You restrain a god” is an uncertain reading here."
+        ],
+        [
+          3,
+          5,
+          6,
+          "“And You bar a god,” with “a god” as the direct object. The wording is unusual, and the preceding isolated title repetitions supply no syntax for the clause."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "91EECE": {
+      "batch": "rise-words",
+      "case": "reserve/word/5ff2df1ea568b33decf0b4b143892a37a14012669d4681b71530472f96943a17",
+      "role": "neighbor",
+      "loci": [
+        [
+          "BH09396",
+          2,
+          75,
+          83,
+          83,
+          "اله"
+        ],
+        [
+          "BH09505",
+          2,
+          34,
+          34,
+          34,
+          "اله"
+        ],
+        [
+          "BH08243",
+          1,
+          72,
+          86,
+          86,
+          "اله"
+        ],
+        [
+          "BH08249",
+          2,
+          88,
+          96,
+          96,
+          "الفجار"
+        ],
+        [
+          "BH07663",
+          2,
+          70,
+          78,
+          78,
+          "اله"
+        ],
+        [
+          "BH05073",
+          5,
+          29,
+          30,
+          30,
+          "اله"
+        ]
+      ],
+      "text": "اله اله اله الفجار اله اله",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "Repeated “god” around the possible isolated construct “god of the profligate.”"
+        ],
+        [
+          1,
+          0,
+          0,
+          "Isolated construct “god of the wicked” at 3–4 among repeated “god.”"
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "5DF599": {
+      "batch": "rise-words",
+      "case": "explore/word/fd73dae9a6c9a6c9e0b0398544fc15bbfb5b126005a775e8512aee3e684b4869",
+      "role": "prose",
+      "loci": [
+        [
+          "BH10283",
+          2,
+          60,
+          66,
+          66,
+          "علي"
+        ],
+        [
+          "BH10283",
+          2,
+          61,
+          67,
+          67,
+          "ما"
+        ],
+        [
+          "BH10283",
+          2,
+          62,
+          68,
+          68,
+          "تشاء"
+        ],
+        [
+          "BH10283",
+          2,
+          63,
+          69,
+          70,
+          "وانك"
+        ],
+        [
+          "BH10283",
+          2,
+          64,
+          71,
+          71,
+          "انت"
+        ],
+        [
+          "BH10283",
+          2,
+          65,
+          72,
+          72,
+          "الغفور"
+        ]
+      ],
+      "text": "علي ما تشاء وانك انت الغفور",
+      "judgments": [
+        [
+          3,
+          4,
+          6,
+          "And indeed You are the Forgiving. Words 1–3 separately say “according to what You will.”"
+        ],
+        [
+          3,
+          4,
+          6,
+          "“And indeed You are the Forgiving.” The preceding “over what You will” is a clipped prepositional fragment without a governing expression here."
+        ]
+      ],
+      "overlap": [
+        4,
+        6
+      ]
+    }
+  }
+}
