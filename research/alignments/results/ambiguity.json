@@ -1,0 +1,5901 @@
+{
+  "dimensions": {
+    "all": {
+      "n": 12154,
+      "total": {
+        "unique": 512,
+        "groups": 2663,
+        "max": 17,
+        "ambiguous": 11642,
+        "pairs": 34056
+      },
+      "positions": {
+        "unique": 2077,
+        "groups": 3801,
+        "max": 146,
+        "ambiguous": 10077,
+        "pairs": 92343
+      },
+      "both": {
+        "unique": 12080,
+        "groups": 12117,
+        "max": 2,
+        "ambiguous": 74,
+        "pairs": 37
+      },
+      "word_count": {
+        "unique": 12134,
+        "groups": 12144,
+        "max": 2,
+        "ambiguous": 20,
+        "pairs": 10
+      },
+      "spaces": {
+        "unique": 12154,
+        "groups": 12154,
+        "max": 1,
+        "ambiguous": 0,
+        "pairs": 0
+      },
+      "fourth": {
+        "2": {
+          "unique": 12124,
+          "groups": 12139,
+          "max": 2,
+          "ambiguous": 30,
+          "pairs": 15
+        },
+        "3": {
+          "unique": 12140,
+          "groups": 12147,
+          "max": 2,
+          "ambiguous": 14,
+          "pairs": 7
+        },
+        "4": {
+          "unique": 12142,
+          "groups": 12148,
+          "max": 2,
+          "ambiguous": 12,
+          "pairs": 6
+        },
+        "5": {
+          "unique": 12144,
+          "groups": 12149,
+          "max": 2,
+          "ambiguous": 10,
+          "pairs": 5
+        },
+        "6": {
+          "unique": 12146,
+          "groups": 12150,
+          "max": 2,
+          "ambiguous": 8,
+          "pairs": 4
+        },
+        "7": {
+          "unique": 12146,
+          "groups": 12150,
+          "max": 2,
+          "ambiguous": 8,
+          "pairs": 4
+        },
+        "8": {
+          "unique": 12144,
+          "groups": 12149,
+          "max": 2,
+          "ambiguous": 10,
+          "pairs": 5
+        },
+        "9": {
+          "unique": 12140,
+          "groups": 12147,
+          "max": 2,
+          "ambiguous": 14,
+          "pairs": 7
+        },
+        "11": {
+          "unique": 12144,
+          "groups": 12149,
+          "max": 2,
+          "ambiguous": 10,
+          "pairs": 5
+        },
+        "12": {
+          "unique": 12146,
+          "groups": 12150,
+          "max": 2,
+          "ambiguous": 8,
+          "pairs": 4
+        },
+        "13": {
+          "unique": 12146,
+          "groups": 12150,
+          "max": 2,
+          "ambiguous": 8,
+          "pairs": 4
+        },
+        "14": {
+          "unique": 12148,
+          "groups": 12151,
+          "max": 2,
+          "ambiguous": 6,
+          "pairs": 3
+        },
+        "15": {
+          "unique": 12146,
+          "groups": 12150,
+          "max": 2,
+          "ambiguous": 8,
+          "pairs": 4
+        },
+        "16": {
+          "unique": 12144,
+          "groups": 12149,
+          "max": 2,
+          "ambiguous": 10,
+          "pairs": 5
+        },
+        "17": {
+          "unique": 12144,
+          "groups": 12149,
+          "max": 2,
+          "ambiguous": 10,
+          "pairs": 5
+        },
+        "18": {
+          "unique": 12134,
+          "groups": 12144,
+          "max": 2,
+          "ambiguous": 20,
+          "pairs": 10
+        }
+      }
+    },
+    "verses": {
+      "n": 128,
+      "total": {
+        "unique": 116,
+        "groups": 122,
+        "max": 2,
+        "ambiguous": 12,
+        "pairs": 6
+      },
+      "positions": {
+        "unique": 88,
+        "groups": 106,
+        "max": 4,
+        "ambiguous": 40,
+        "pairs": 27
+      },
+      "both": {
+        "unique": 128,
+        "groups": 128,
+        "max": 1,
+        "ambiguous": 0,
+        "pairs": 0
+      },
+      "word_count": {
+        "unique": 128,
+        "groups": 128,
+        "max": 1,
+        "ambiguous": 0,
+        "pairs": 0
+      },
+      "spaces": {
+        "unique": 128,
+        "groups": 128,
+        "max": 1,
+        "ambiguous": 0,
+        "pairs": 0
+      },
+      "fourth": {
+        "2": {
+          "unique": 128,
+          "groups": 128,
+          "max": 1,
+          "ambiguous": 0,
+          "pairs": 0
+        },
+        "3": {
+          "unique": 128,
+          "groups": 128,
+          "max": 1,
+          "ambiguous": 0,
+          "pairs": 0
+        },
+        "4": {
+          "unique": 128,
+          "groups": 128,
+          "max": 1,
+          "ambiguous": 0,
+          "pairs": 0
+        },
+        "5": {
+          "unique": 128,
+          "groups": 128,
+          "max": 1,
+          "ambiguous": 0,
+          "pairs": 0
+        },
+        "6": {
+          "unique": 128,
+          "groups": 128,
+          "max": 1,
+          "ambiguous": 0,
+          "pairs": 0
+        },
+        "7": {
+          "unique": 128,
+          "groups": 128,
+          "max": 1,
+          "ambiguous": 0,
+          "pairs": 0
+        },
+        "8": {
+          "unique": 128,
+          "groups": 128,
+          "max": 1,
+          "ambiguous": 0,
+          "pairs": 0
+        },
+        "9": {
+          "unique": 128,
+          "groups": 128,
+          "max": 1,
+          "ambiguous": 0,
+          "pairs": 0
+        },
+        "11": {
+          "unique": 128,
+          "groups": 128,
+          "max": 1,
+          "ambiguous": 0,
+          "pairs": 0
+        },
+        "12": {
+          "unique": 128,
+          "groups": 128,
+          "max": 1,
+          "ambiguous": 0,
+          "pairs": 0
+        },
+        "13": {
+          "unique": 128,
+          "groups": 128,
+          "max": 1,
+          "ambiguous": 0,
+          "pairs": 0
+        },
+        "14": {
+          "unique": 128,
+          "groups": 128,
+          "max": 1,
+          "ambiguous": 0,
+          "pairs": 0
+        },
+        "15": {
+          "unique": 128,
+          "groups": 128,
+          "max": 1,
+          "ambiguous": 0,
+          "pairs": 0
+        },
+        "16": {
+          "unique": 128,
+          "groups": 128,
+          "max": 1,
+          "ambiguous": 0,
+          "pairs": 0
+        },
+        "17": {
+          "unique": 128,
+          "groups": 128,
+          "max": 1,
+          "ambiguous": 0,
+          "pairs": 0
+        },
+        "18": {
+          "unique": 128,
+          "groups": 128,
+          "max": 1,
+          "ambiguous": 0,
+          "pairs": 0
+        }
+      }
+    },
+    "marked": {
+      "n": 11808,
+      "total": {
+        "unique": 569,
+        "groups": 2686,
+        "max": 16,
+        "ambiguous": 11239,
+        "pairs": 31808
+      },
+      "positions": {
+        "unique": 2037,
+        "groups": 3727,
+        "max": 98,
+        "ambiguous": 9771,
+        "pairs": 81472
+      },
+      "both": {
+        "unique": 11725,
+        "groups": 11766,
+        "max": 3,
+        "ambiguous": 83,
+        "pairs": 43
+      },
+      "word_count": {
+        "unique": 11772,
+        "groups": 11790,
+        "max": 2,
+        "ambiguous": 36,
+        "pairs": 18
+      },
+      "spaces": {
+        "unique": 11800,
+        "groups": 11804,
+        "max": 2,
+        "ambiguous": 8,
+        "pairs": 4
+      },
+      "fourth": {
+        "2": {
+          "unique": 11776,
+          "groups": 11792,
+          "max": 2,
+          "ambiguous": 32,
+          "pairs": 16
+        },
+        "3": {
+          "unique": 11790,
+          "groups": 11799,
+          "max": 2,
+          "ambiguous": 18,
+          "pairs": 9
+        },
+        "4": {
+          "unique": 11792,
+          "groups": 11800,
+          "max": 2,
+          "ambiguous": 16,
+          "pairs": 8
+        },
+        "5": {
+          "unique": 11796,
+          "groups": 11802,
+          "max": 2,
+          "ambiguous": 12,
+          "pairs": 6
+        },
+        "6": {
+          "unique": 11790,
+          "groups": 11799,
+          "max": 2,
+          "ambiguous": 18,
+          "pairs": 9
+        },
+        "7": {
+          "unique": 11792,
+          "groups": 11800,
+          "max": 2,
+          "ambiguous": 16,
+          "pairs": 8
+        },
+        "8": {
+          "unique": 11792,
+          "groups": 11800,
+          "max": 2,
+          "ambiguous": 16,
+          "pairs": 8
+        },
+        "9": {
+          "unique": 11784,
+          "groups": 11796,
+          "max": 2,
+          "ambiguous": 24,
+          "pairs": 12
+        },
+        "11": {
+          "unique": 11780,
+          "groups": 11794,
+          "max": 2,
+          "ambiguous": 28,
+          "pairs": 14
+        },
+        "12": {
+          "unique": 11792,
+          "groups": 11800,
+          "max": 2,
+          "ambiguous": 16,
+          "pairs": 8
+        },
+        "13": {
+          "unique": 11796,
+          "groups": 11802,
+          "max": 2,
+          "ambiguous": 12,
+          "pairs": 6
+        },
+        "14": {
+          "unique": 11796,
+          "groups": 11802,
+          "max": 2,
+          "ambiguous": 12,
+          "pairs": 6
+        },
+        "15": {
+          "unique": 11792,
+          "groups": 11800,
+          "max": 2,
+          "ambiguous": 16,
+          "pairs": 8
+        },
+        "16": {
+          "unique": 11798,
+          "groups": 11803,
+          "max": 2,
+          "ambiguous": 10,
+          "pairs": 5
+        },
+        "17": {
+          "unique": 11795,
+          "groups": 11801,
+          "max": 3,
+          "ambiguous": 13,
+          "pairs": 8
+        },
+        "18": {
+          "unique": 11786,
+          "groups": 11797,
+          "max": 2,
+          "ambiguous": 22,
+          "pairs": 11
+        }
+      }
+    }
+  },
+  "collisions": {
+    "written": [
+      {
+        "total": 1073,
+        "signature": "اما",
+        "locations": [
+          [
+            [
+              1,
+              6,
+              1,
+              3,
+              true
+            ]
+          ],
+          [
+            [
+              49,
+              13,
+              14,
+              17,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1480,
+        "signature": "فنف",
+        "locations": [
+          [
+            [
+              2,
+              113,
+              28,
+              31,
+              false
+            ],
+            [
+              10,
+              93,
+              21,
+              24,
+              false
+            ],
+            [
+              16,
+              124,
+              14,
+              17,
+              false
+            ],
+            [
+              32,
+              25,
+              8,
+              11,
+              false
+            ],
+            [
+              45,
+              17,
+              21,
+              24,
+              false
+            ]
+          ],
+          [
+            [
+              39,
+              46,
+              13,
+              17,
+              false
+            ]
+          ]
+        ],
+        "wrong": [],
+        "anagram": true
+      },
+      {
+        "total": 765,
+        "signature": "انح",
+        "locations": [
+          [
+            [
+              2,
+              213,
+              12,
+              15,
+              false
+            ]
+          ],
+          [
+            [
+              6,
+              81,
+              17,
+              20,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 683,
+        "signature": "جيف",
+        "locations": [
+          [
+            [
+              2,
+              234,
+              15,
+              19,
+              false
+            ]
+          ],
+          [
+            [
+              2,
+              240,
+              16,
+              21,
+              false
+            ]
+          ]
+        ],
+        "wrong": [],
+        "anagram": true
+      },
+      {
+        "total": 959,
+        "signature": "قال",
+        "locations": [
+          [
+            [
+              2,
+              246,
+              12,
+              16,
+              false
+            ]
+          ],
+          [
+            [
+              36,
+              52,
+              1,
+              5,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          6,
+          7,
+          8,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "anagram": false
+      },
+      {
+        "total": 594,
+        "signature": "انا",
+        "locations": [
+          [
+            [
+              2,
+              285,
+              2,
+              6,
+              false
+            ]
+          ],
+          [
+            [
+              6,
+              93,
+              11,
+              16,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1144,
+        "signature": "ااا",
+        "locations": [
+          [
+            [
+              2,
+              286,
+              16,
+              20,
+              false
+            ]
+          ],
+          [
+            [
+              27,
+              92,
+              3,
+              6,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1427,
+        "signature": "عان",
+        "locations": [
+          [
+            [
+              2,
+              286,
+              27,
+              31,
+              false
+            ]
+          ],
+          [
+            [
+              4,
+              72,
+              12,
+              17,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 966,
+        "signature": "لاا",
+        "locations": [
+          [
+            [
+              2,
+              286,
+              42,
+              45,
+              false
+            ]
+          ],
+          [
+            [
+              22,
+              37,
+              13,
+              17,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1039,
+        "signature": "ينا",
+        "locations": [
+          [
+            [
+              3,
+              65,
+              1,
+              5,
+              false
+            ]
+          ],
+          [
+            [
+              5,
+              104,
+              21,
+              24,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "anagram": false
+      },
+      {
+        "total": 2110,
+        "signature": "ااا",
+        "locations": [
+          [
+            [
+              3,
+              118,
+              18,
+              21,
+              false
+            ]
+          ],
+          [
+            [
+              73,
+              20,
+              68,
+              72,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 942,
+        "signature": "اهش",
+        "locations": [
+          [
+            [
+              3,
+              151,
+              6,
+              9,
+              false
+            ]
+          ],
+          [
+            [
+              28,
+              82,
+              10,
+              14,
+              false
+            ],
+            [
+              29,
+              62,
+              3,
+              7,
+              false
+            ],
+            [
+              34,
+              39,
+              5,
+              9,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          4,
+          5,
+          6,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 733,
+        "signature": "ااو",
+        "locations": [
+          [
+            [
+              4,
+              47,
+              5,
+              8,
+              false
+            ]
+          ],
+          [
+            [
+              59,
+              6,
+              3,
+              7,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 806,
+        "signature": "اها",
+        "locations": [
+          [
+            [
+              4,
+              54,
+              3,
+              7,
+              false
+            ]
+          ],
+          [
+            [
+              40,
+              37,
+              2,
+              5,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1316,
+        "signature": "وهم",
+        "locations": [
+          [
+            [
+              4,
+              73,
+              1,
+              5,
+              false
+            ]
+          ],
+          [
+            [
+              18,
+              80,
+              1,
+              4,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1177,
+        "signature": "ونا",
+        "locations": [
+          [
+            [
+              4,
+              85,
+              9,
+              13,
+              false
+            ]
+          ],
+          [
+            [
+              27,
+              91,
+              10,
+              15,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 662,
+        "signature": "انل",
+        "locations": [
+          [
+            [
+              4,
+              172,
+              9,
+              11,
+              false
+            ]
+          ],
+          [
+            [
+              5,
+              45,
+              4,
+              7,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 825,
+        "signature": "وال",
+        "locations": [
+          [
+            [
+              6,
+              88,
+              10,
+              14,
+              false
+            ]
+          ],
+          [
+            [
+              12,
+              8,
+              4,
+              8,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          11,
+          12,
+          13,
+          14,
+          16,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 924,
+        "signature": "انا",
+        "locations": [
+          [
+            [
+              7,
+              115,
+              5,
+              10,
+              false
+            ]
+          ],
+          [
+            [
+              19,
+              44,
+              5,
+              8,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1493,
+        "signature": "للل",
+        "locations": [
+          [
+            [
+              8,
+              27,
+              5,
+              8,
+              false
+            ]
+          ],
+          [
+            [
+              65,
+              4,
+              13,
+              16,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 748,
+        "signature": "ااك",
+        "locations": [
+          [
+            [
+              8,
+              72,
+              33,
+              36,
+              false
+            ]
+          ],
+          [
+            [
+              28,
+              86,
+              4,
+              8,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1764,
+        "signature": "اام",
+        "locations": [
+          [
+            [
+              9,
+              36,
+              20,
+              23,
+              false
+            ]
+          ],
+          [
+            [
+              39,
+              8,
+              10,
+              15,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 402,
+        "signature": "ايم",
+        "locations": [
+          [
+            [
+              9,
+              51,
+              7,
+              11,
+              false
+            ]
+          ],
+          [
+            [
+              49,
+              7,
+              16,
+              19,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1246,
+        "signature": "ااك",
+        "locations": [
+          [
+            [
+              10,
+              104,
+              5,
+              11,
+              false
+            ]
+          ],
+          [
+            [
+              12,
+              21,
+              27,
+              31,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1125,
+        "signature": "انن",
+        "locations": [
+          [
+            [
+              12,
+              24,
+              16,
+              19,
+              false
+            ]
+          ],
+          [
+            [
+              27,
+              43,
+              8,
+              12,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "anagram": false
+      },
+      {
+        "total": 759,
+        "signature": "اهه",
+        "locations": [
+          [
+            [
+              12,
+              83,
+              11,
+              15,
+              false
+            ]
+          ],
+          [
+            [
+              13,
+              36,
+              16,
+              21,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1564,
+        "signature": "اهم",
+        "locations": [
+          [
+            [
+              14,
+              18,
+              5,
+              8,
+              false
+            ]
+          ],
+          [
+            [
+              34,
+              22,
+              3,
+              7,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 455,
+        "signature": "انا",
+        "locations": [
+          [
+            [
+              17,
+              61,
+              7,
+              11,
+              false
+            ]
+          ],
+          [
+            [
+              34,
+              14,
+              17,
+              21,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1256,
+        "signature": "اين",
+        "locations": [
+          [
+            [
+              17,
+              88,
+              3,
+              6,
+              false
+            ]
+          ],
+          [
+            [
+              89,
+              23,
+              6,
+              9,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 2095,
+        "signature": "اما",
+        "locations": [
+          [
+            [
+              18,
+              17,
+              3,
+              7,
+              false
+            ]
+          ],
+          [
+            [
+              58,
+              12,
+              3,
+              6,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1446,
+        "signature": "فاا",
+        "locations": [
+          [
+            [
+              18,
+              19,
+              27,
+              30,
+              false
+            ]
+          ],
+          [
+            [
+              78,
+              18,
+              3,
+              6,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1324,
+        "signature": "فاا",
+        "locations": [
+          [
+            [
+              20,
+              6,
+              6,
+              10,
+              false
+            ]
+          ],
+          [
+            [
+              57,
+              15,
+              5,
+              9,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 885,
+        "signature": "انل",
+        "locations": [
+          [
+            [
+              22,
+              31,
+              15,
+              20,
+              false
+            ]
+          ],
+          [
+            [
+              68,
+              28,
+              3,
+              7,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 436,
+        "signature": "ودن",
+        "locations": [
+          [
+            [
+              34,
+              10,
+              10,
+              13,
+              false
+            ]
+          ],
+          [
+            [
+              47,
+              2,
+              5,
+              9,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1281,
+        "signature": "ايل",
+        "locations": [
+          [
+            [
+              35,
+              15,
+              6,
+              10,
+              false
+            ]
+          ],
+          [
+            [
+              38,
+              71,
+              1,
+              5,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "anagram": false
+      },
+      {
+        "total": 431,
+        "signature": "اهي",
+        "locations": [
+          [
+            [
+              37,
+              97,
+              2,
+              5,
+              false
+            ]
+          ],
+          [
+            [
+              48,
+              4,
+              9,
+              12,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1037,
+        "signature": "ااا",
+        "locations": [
+          [
+            [
+              42,
+              23,
+              4,
+              7,
+              false
+            ]
+          ],
+          [
+            [
+              71,
+              4,
+              7,
+              12,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      }
+    ],
+    "marked": [
+      {
+        "total": 920,
+        "signature": "امم",
+        "locations": [
+          [
+            [
+              2,
+              83,
+              25,
+              28,
+              false
+            ]
+          ],
+          [
+            [
+              7,
+              198,
+              4,
+              7,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1480,
+        "signature": "فنف",
+        "locations": [
+          [
+            [
+              2,
+              113,
+              28,
+              31,
+              false
+            ],
+            [
+              10,
+              93,
+              21,
+              24,
+              false
+            ],
+            [
+              16,
+              124,
+              14,
+              17,
+              false
+            ],
+            [
+              32,
+              25,
+              8,
+              11,
+              false
+            ],
+            [
+              45,
+              17,
+              21,
+              24,
+              false
+            ]
+          ],
+          [
+            [
+              39,
+              46,
+              13,
+              17,
+              false
+            ]
+          ]
+        ],
+        "wrong": [],
+        "anagram": true
+      },
+      {
+        "total": 683,
+        "signature": "جيف",
+        "locations": [
+          [
+            [
+              2,
+              234,
+              15,
+              19,
+              false
+            ]
+          ],
+          [
+            [
+              2,
+              240,
+              16,
+              21,
+              false
+            ]
+          ]
+        ],
+        "wrong": [],
+        "anagram": true
+      },
+      {
+        "total": 1947,
+        "signature": "اال",
+        "locations": [
+          [
+            [
+              3,
+              23,
+              1,
+              5,
+              false
+            ],
+            [
+              4,
+              44,
+              1,
+              5,
+              false
+            ],
+            [
+              4,
+              51,
+              1,
+              5,
+              false
+            ]
+          ],
+          [
+            [
+              39,
+              54,
+              8,
+              12,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 3300,
+        "signature": "ينا",
+        "locations": [
+          [
+            [
+              3,
+              129,
+              8,
+              12,
+              false
+            ],
+            [
+              5,
+              18,
+              17,
+              21,
+              false
+            ],
+            [
+              48,
+              14,
+              5,
+              9,
+              false
+            ]
+          ],
+          [
+            [
+              5,
+              40,
+              9,
+              13,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          14,
+          15,
+          16,
+          17
+        ],
+        "anagram": true
+      },
+      {
+        "total": 725,
+        "signature": "انا",
+        "locations": [
+          [
+            [
+              3,
+              159,
+              28,
+              30,
+              false
+            ]
+          ],
+          [
+            [
+              5,
+              98,
+              3,
+              6,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          6,
+          7,
+          8,
+          9,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 606,
+        "signature": "اال",
+        "locations": [
+          [
+            [
+              4,
+              6,
+              31,
+              33,
+              false
+            ]
+          ],
+          [
+            [
+              12,
+              108,
+              5,
+              9,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 704,
+        "signature": "واا",
+        "locations": [
+          [
+            [
+              4,
+              63,
+              11,
+              15,
+              false
+            ]
+          ],
+          [
+            [
+              7,
+              193,
+              1,
+              5,
+              false
+            ],
+            [
+              7,
+              198,
+              1,
+              5,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "anagram": false
+      },
+      {
+        "total": 420,
+        "signature": "ااا",
+        "locations": [
+          [
+            [
+              4,
+              92,
+              56,
+              59,
+              false
+            ]
+          ],
+          [
+            [
+              35,
+              45,
+              3,
+              6,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          6,
+          7,
+          8,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1170,
+        "signature": "عنا",
+        "locations": [
+          [
+            [
+              4,
+              101,
+              6,
+              10,
+              false
+            ]
+          ],
+          [
+            [
+              43,
+              20,
+              6,
+              10,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1453,
+        "signature": "وهن",
+        "locations": [
+          [
+            [
+              4,
+              133,
+              6,
+              9,
+              false
+            ]
+          ],
+          [
+            [
+              18,
+              14,
+              10,
+              14,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 2145,
+        "signature": "ثمم",
+        "locations": [
+          [
+            [
+              4,
+              137,
+              4,
+              8,
+              false
+            ]
+          ],
+          [
+            [
+              4,
+              137,
+              6,
+              10,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          4,
+          5,
+          6,
+          12,
+          13,
+          14
+        ],
+        "anagram": true
+      },
+      {
+        "total": 410,
+        "signature": "انو",
+        "locations": [
+          [
+            [
+              5,
+              17,
+              5,
+              9,
+              false
+            ],
+            [
+              5,
+              72,
+              5,
+              9,
+              false
+            ]
+          ],
+          [
+            [
+              11,
+              20,
+              1,
+              4,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 859,
+        "signature": "منل",
+        "locations": [
+          [
+            [
+              5,
+              27,
+              11,
+              15,
+              false
+            ]
+          ],
+          [
+            [
+              5,
+              114,
+              9,
+              12,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 754,
+        "signature": "منل",
+        "locations": [
+          [
+            [
+              5,
+              106,
+              30,
+              33,
+              false
+            ]
+          ],
+          [
+            [
+              48,
+              11,
+              13,
+              18,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 774,
+        "signature": "اال",
+        "locations": [
+          [
+            [
+              5,
+              114,
+              3,
+              6,
+              false
+            ]
+          ],
+          [
+            [
+              21,
+              22,
+              4,
+              7,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 706,
+        "signature": "انو",
+        "locations": [
+          [
+            [
+              6,
+              70,
+              21,
+              25,
+              false
+            ]
+          ],
+          [
+            [
+              35,
+              11,
+              17,
+              21,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          4,
+          5,
+          6,
+          8,
+          9,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1461,
+        "signature": "انم",
+        "locations": [
+          [
+            [
+              6,
+              78,
+              15,
+              18,
+              false
+            ],
+            [
+              11,
+              54,
+              13,
+              16,
+              false
+            ]
+          ],
+          [
+            [
+              28,
+              27,
+              10,
+              14,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1774,
+        "signature": "واا",
+        "locations": [
+          [
+            [
+              6,
+              153,
+              1,
+              4,
+              false
+            ]
+          ],
+          [
+            [
+              41,
+              22,
+              12,
+              16,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 624,
+        "signature": "انا",
+        "locations": [
+          [
+            [
+              7,
+              44,
+              3,
+              6,
+              false
+            ]
+          ],
+          [
+            [
+              7,
+              50,
+              3,
+              6,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          3,
+          5,
+          6,
+          14,
+          16,
+          17
+        ],
+        "anagram": true
+      },
+      {
+        "total": 441,
+        "signature": "انل",
+        "locations": [
+          [
+            [
+              7,
+              59,
+              9,
+              13,
+              false
+            ],
+            [
+              7,
+              65,
+              8,
+              12,
+              false
+            ],
+            [
+              7,
+              73,
+              8,
+              12,
+              false
+            ],
+            [
+              7,
+              85,
+              8,
+              12,
+              false
+            ],
+            [
+              11,
+              50,
+              8,
+              12,
+              false
+            ],
+            [
+              11,
+              61,
+              8,
+              12,
+              false
+            ],
+            [
+              11,
+              84,
+              8,
+              12,
+              false
+            ],
+            [
+              23,
+              23,
+              9,
+              13,
+              false
+            ],
+            [
+              23,
+              32,
+              6,
+              10,
+              false
+            ]
+          ],
+          [
+            [
+              41,
+              10,
+              13,
+              15,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 942,
+        "signature": "انل",
+        "locations": [
+          [
+            [
+              8,
+              63,
+              11,
+              14,
+              false
+            ]
+          ],
+          [
+            [
+              12,
+              50,
+              15,
+              17,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 602,
+        "signature": "ونل",
+        "locations": [
+          [
+            [
+              9,
+              16,
+              16,
+              19,
+              false
+            ]
+          ],
+          [
+            [
+              16,
+              62,
+              1,
+              4,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 560,
+        "signature": "انن",
+        "locations": [
+          [
+            [
+              9,
+              100,
+              2,
+              4,
+              false
+            ]
+          ],
+          [
+            [
+              58,
+              16,
+              2,
+              5,
+              false
+            ],
+            [
+              63,
+              2,
+              2,
+              5,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1619,
+        "signature": "ممم",
+        "locations": [
+          [
+            [
+              10,
+              18,
+              5,
+              9,
+              false
+            ]
+          ],
+          [
+            [
+              25,
+              55,
+              5,
+              9,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          6,
+          7,
+          8,
+          15,
+          16,
+          17
+        ],
+        "anagram": true
+      },
+      {
+        "total": 634,
+        "signature": "اها",
+        "locations": [
+          [
+            [
+              12,
+              40,
+              21,
+              24,
+              false
+            ],
+            [
+              17,
+              23,
+              3,
+              6,
+              false
+            ]
+          ],
+          [
+            [
+              70,
+              4,
+              2,
+              4,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 554,
+        "signature": "انك",
+        "locations": [
+          [
+            [
+              13,
+              30,
+              13,
+              16,
+              false
+            ]
+          ],
+          [
+            [
+              19,
+              29,
+              2,
+              6,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 432,
+        "signature": "انل",
+        "locations": [
+          [
+            [
+              15,
+              30,
+              2,
+              4,
+              false
+            ],
+            [
+              38,
+              73,
+              2,
+              4,
+              false
+            ]
+          ],
+          [
+            [
+              33,
+              28,
+              3,
+              6,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 900,
+        "signature": "امل",
+        "locations": [
+          [
+            [
+              16,
+              28,
+              14,
+              18,
+              false
+            ]
+          ],
+          [
+            [
+              23,
+              90,
+              2,
+              4,
+              false
+            ]
+          ],
+          [
+            [
+              29,
+              58,
+              4,
+              5,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1473,
+        "signature": "وتن",
+        "locations": [
+          [
+            [
+              16,
+              111,
+              8,
+              12,
+              false
+            ]
+          ],
+          [
+            [
+              39,
+              70,
+              1,
+              5,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          5,
+          6
+        ],
+        "anagram": true
+      },
+      {
+        "total": 968,
+        "signature": "اان",
+        "locations": [
+          [
+            [
+              16,
+              120,
+              2,
+              5,
+              false
+            ]
+          ],
+          [
+            [
+              40,
+              48,
+              3,
+              6,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 912,
+        "signature": "اال",
+        "locations": [
+          [
+            [
+              16,
+              120,
+              4,
+              7,
+              false
+            ]
+          ],
+          [
+            [
+              33,
+              27,
+              9,
+              13,
+              false
+            ],
+            [
+              48,
+              21,
+              10,
+              14,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 428,
+        "signature": "ااج",
+        "locations": [
+          [
+            [
+              17,
+              18,
+              4,
+              7,
+              false
+            ]
+          ],
+          [
+            [
+              18,
+              93,
+              5,
+              8,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 813,
+        "signature": "امو",
+        "locations": [
+          [
+            [
+              17,
+              97,
+              11,
+              14,
+              false
+            ]
+          ],
+          [
+            [
+              53,
+              32,
+              21,
+              24,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 944,
+        "signature": "اما",
+        "locations": [
+          [
+            [
+              23,
+              69,
+              1,
+              5,
+              false
+            ]
+          ],
+          [
+            [
+              41,
+              10,
+              10,
+              13,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 826,
+        "signature": "اال",
+        "locations": [
+          [
+            [
+              27,
+              64,
+              11,
+              15,
+              false
+            ]
+          ],
+          [
+            [
+              72,
+              18,
+              2,
+              5,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "anagram": false
+      },
+      {
+        "total": 892,
+        "signature": "ملا",
+        "locations": [
+          [
+            [
+              31,
+              10,
+              21,
+              25,
+              false
+            ]
+          ],
+          [
+            [
+              33,
+              4,
+              14,
+              17,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 771,
+        "signature": "ونا",
+        "locations": [
+          [
+            [
+              32,
+              24,
+              8,
+              10,
+              false
+            ]
+          ],
+          [
+            [
+              40,
+              28,
+              15,
+              18,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1231,
+        "signature": "انل",
+        "locations": [
+          [
+            [
+              37,
+              91,
+              3,
+              6,
+              false
+            ]
+          ],
+          [
+            [
+              65,
+              4,
+              16,
+              19,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1089,
+        "signature": "اهي",
+        "locations": [
+          [
+            [
+              40,
+              25,
+              8,
+              11,
+              false
+            ]
+          ],
+          [
+            [
+              66,
+              3,
+              3,
+              6,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      },
+      {
+        "total": 1264,
+        "signature": "وال",
+        "locations": [
+          [
+            [
+              40,
+              58,
+              4,
+              6,
+              false
+            ]
+          ],
+          [
+            [
+              58,
+              13,
+              20,
+              23,
+              false
+            ]
+          ]
+        ],
+        "wrong": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "anagram": false
+      }
+    ]
+  },
+  "choices": {
+    "examples": {
+      "pi02": {
+        "sum": 836,
+        "letters": "انا",
+        "verse": true,
+        "q_source": [
+          [
+            [
+              1,
+              5,
+              1,
+              4,
+              true
+            ]
+          ]
+        ],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 1,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1
+                ],
+                [
+                  19
+                ],
+                [
+                  10
+                ]
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 127,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1,
+                  19
+                ],
+                [
+                  1,
+                  10
+                ],
+                [
+                  19,
+                  10
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "pi04": {
+        "sum": 3197,
+        "letters": "تءو",
+        "verse": false,
+        "q_source": [],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                []
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1,
+                  19,
+                  10
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1
+                ],
+                [
+                  19
+                ],
+                [
+                  10
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "pi05": {
+        "sum": 836,
+        "letters": "عمل",
+        "verse": false,
+        "q_source": [],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1
+                ],
+                [
+                  19
+                ],
+                [
+                  10
+                ]
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 4,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "pi06": {
+        "sum": 426,
+        "letters": "اكس",
+        "verse": false,
+        "q_source": [],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1,
+                  19
+                ],
+                [
+                  1,
+                  10
+                ],
+                [
+                  19,
+                  10
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                []
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 2,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  19
+                ],
+                [
+                  10
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "pi07": {
+        "sum": 916,
+        "letters": "ساب",
+        "verse": false,
+        "q_source": [
+          [
+            [
+              65,
+              7,
+              21,
+              25,
+              false
+            ]
+          ]
+        ],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1
+                ],
+                [
+                  10
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                []
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 2,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "pi08": {
+        "sum": 1160,
+        "letters": "ونو",
+        "verse": false,
+        "q_source": [
+          [
+            [
+              14,
+              17,
+              5,
+              9,
+              false
+            ]
+          ]
+        ],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1,
+                  10
+                ],
+                [
+                  19,
+                  10
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                []
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 19,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  10
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "pi10": {
+        "sum": 1378,
+        "letters": "قكق",
+        "verse": false,
+        "q_source": [
+          [
+            [
+              18,
+              78,
+              1,
+              5,
+              false
+            ]
+          ]
+        ],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1
+                ],
+                [
+                  10
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                []
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 2,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1
+                ],
+                [
+                  19
+                ],
+                [
+                  10
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "pi11": {
+        "sum": 917,
+        "letters": "فقه",
+        "verse": false,
+        "q_source": [
+          [
+            [
+              20,
+              114,
+              1,
+              4,
+              false
+            ],
+            [
+              23,
+              116,
+              1,
+              4,
+              false
+            ]
+          ]
+        ],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1,
+                  19
+                ],
+                [
+                  1,
+                  10
+                ],
+                [
+                  19,
+                  10
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                []
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1,
+                  19,
+                  10
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1
+                ],
+                [
+                  19
+                ],
+                [
+                  10
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "pi12": {
+        "sum": 1734,
+        "letters": "ااغ",
+        "verse": false,
+        "q_source": [
+          [
+            [
+              4,
+              23,
+              50,
+              54,
+              false
+            ],
+            [
+              4,
+              106,
+              3,
+              7,
+              false
+            ],
+            [
+              33,
+              24,
+              12,
+              16,
+              false
+            ]
+          ]
+        ],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  10
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                []
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 2,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1
+                ],
+                [
+                  10
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "pi13": {
+        "sum": 362,
+        "letters": "ااع",
+        "verse": false,
+        "q_source": [
+          [
+            [
+              4,
+              56,
+              16,
+              20,
+              false
+            ]
+          ]
+        ],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  10
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                []
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 25,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  19
+                ],
+                [
+                  10
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "pi14": {
+        "sum": 1523,
+        "letters": "لرل",
+        "verse": false,
+        "q_source": [],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 1,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                []
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 4,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1
+                ],
+                [
+                  19
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "pi16": {
+        "sum": 1233,
+        "letters": "ااك",
+        "verse": true,
+        "q_source": [
+          [
+            [
+              48,
+              1,
+              5,
+              9,
+              true
+            ]
+          ]
+        ],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  10
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                []
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 24,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  10
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "pi17": {
+        "sum": 878,
+        "letters": "واه",
+        "verse": true,
+        "q_source": [
+          [
+            [
+              48,
+              3,
+              1,
+              4,
+              true
+            ]
+          ]
+        ],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1,
+                  19
+                ],
+                [
+                  19,
+                  10
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                []
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 15,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  10
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "pi18": {
+        "sum": 1360,
+        "letters": "ونه",
+        "verse": true,
+        "q_source": [
+          [
+            [
+              37,
+              173,
+              1,
+              4,
+              true
+            ]
+          ]
+        ],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  19,
+                  10
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                []
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 21,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "pi19": {
+        "sum": 774,
+        "letters": "يةت",
+        "verse": false,
+        "q_source": [],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1
+                ],
+                [
+                  19
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                []
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1,
+                  19,
+                  10
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  19
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "alt03": {
+        "sum": 1073,
+        "letters": "اما",
+        "verse": true,
+        "q_source": [
+          [
+            [
+              1,
+              6,
+              1,
+              3,
+              true
+            ]
+          ]
+        ],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1,
+                  19
+                ],
+                [
+                  19,
+                  10
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                []
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 86,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 1,
+              "shortest": []
+            }
+          }
+        }
+      },
+      "alt09": {
+        "sum": 1680,
+        "letters": "مءس",
+        "verse": false,
+        "q_source": [
+          [
+            [
+              2,
+              214,
+              13,
+              15,
+              false
+            ]
+          ]
+        ],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                []
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 1,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1
+                ],
+                [
+                  19
+                ],
+                [
+                  10
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "alt14": {
+        "sum": 593,
+        "letters": "لرل",
+        "verse": false,
+        "q_source": [
+          [
+            [
+              21,
+              103,
+              1,
+              4,
+              false
+            ]
+          ]
+        ],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 1,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                []
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 3,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  19
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "alt15": {
+        "sum": 1852,
+        "letters": "فهت",
+        "verse": false,
+        "q_source": [],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  19
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                []
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 4,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1
+                ],
+                [
+                  19
+                ],
+                [
+                  10
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "plate01": {
+        "sum": 362,
+        "letters": "ااع",
+        "verse": false,
+        "q_source": [
+          [
+            [
+              4,
+              56,
+              16,
+              20,
+              false
+            ]
+          ]
+        ],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  10
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                []
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 25,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  19
+                ],
+                [
+                  10
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "plate04": {
+        "sum": 450,
+        "letters": "حلو",
+        "verse": false,
+        "q_source": [
+          [
+            [
+              3,
+              173,
+              14,
+              17,
+              false
+            ]
+          ]
+        ],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1
+                ],
+                [
+                  19
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                []
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1,
+                  19,
+                  10
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1
+                ],
+                [
+                  19
+                ],
+                [
+                  10
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "plate09": {
+        "sum": 836,
+        "letters": "انا",
+        "verse": true,
+        "q_source": [
+          [
+            [
+              1,
+              5,
+              1,
+              4,
+              true
+            ]
+          ]
+        ],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 1,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1
+                ],
+                [
+                  19
+                ],
+                [
+                  10
+                ]
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 127,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1,
+                  19
+                ],
+                [
+                  1,
+                  10
+                ],
+                [
+                  19,
+                  10
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "plate10": {
+        "sum": 788,
+        "letters": "هقا",
+        "verse": false,
+        "q_source": [],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                []
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 1,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1
+                ],
+                [
+                  19
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "plate11": {
+        "sum": 1374,
+        "letters": "انا",
+        "verse": false,
+        "q_source": [],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 1,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                []
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 128,
+              "shortest": []
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  10
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "plate12": {
+        "sum": 1731,
+        "letters": "لضم",
+        "verse": false,
+        "q_source": [],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  19
+                ],
+                [
+                  10
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                []
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1,
+                  19,
+                  10
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  19
+                ],
+                [
+                  10
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "plate15": {
+        "sum": 917,
+        "letters": "فقه",
+        "verse": false,
+        "q_source": [
+          [
+            [
+              20,
+              114,
+              1,
+              4,
+              false
+            ],
+            [
+              23,
+              116,
+              1,
+              4,
+              false
+            ]
+          ]
+        ],
+        "resolution": {
+          "choice": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1,
+                  19
+                ],
+                [
+                  1,
+                  10
+                ],
+                [
+                  19,
+                  10
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                []
+              ]
+            }
+          },
+          "quran": {
+            "slots": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1,
+                  19,
+                  10
+                ]
+              ]
+            },
+            "both": {
+              "rivals": 0,
+              "shortest": [
+                [
+                  1
+                ],
+                [
+                  19
+                ],
+                [
+                  10
+                ]
+              ]
+            }
+          }
+        }
+      }
+    },
+    "all_triples": {
+      "primary": {
+        "choice": {
+          "n": 19,
+          "slots": {
+            "chosen": 17,
+            "best": 19,
+            "histogram": [
+              [
+                11,
+                1
+              ],
+              [
+                12,
+                3
+              ],
+              [
+                13,
+                16
+              ],
+              [
+                14,
+                34
+              ],
+              [
+                15,
+                298
+              ],
+              [
+                16,
+                3
+              ],
+              [
+                17,
+                476
+              ],
+              [
+                19,
+                138
+              ]
+            ],
+            "at_least": 614,
+            "denominator": 969
+          },
+          "both": {
+            "chosen": 19,
+            "best": 19,
+            "histogram": [
+              [
+                19,
+                969
+              ]
+            ],
+            "at_least": 969,
+            "denominator": 969
+          }
+        },
+        "quran": {
+          "n": 13,
+          "slots": {
+            "chosen": 1,
+            "best": 8,
+            "histogram": [
+              [
+                0,
+                47
+              ],
+              [
+                1,
+                150
+              ],
+              [
+                2,
+                235
+              ],
+              [
+                3,
+                237
+              ],
+              [
+                4,
+                145
+              ],
+              [
+                5,
+                98
+              ],
+              [
+                6,
+                34
+              ],
+              [
+                7,
+                20
+              ],
+              [
+                8,
+                3
+              ]
+            ],
+            "at_least": 922,
+            "denominator": 969
+          },
+          "both": {
+            "chosen": 12,
+            "best": 13,
+            "histogram": [
+              [
+                12,
+                35
+              ],
+              [
+                13,
+                934
+              ]
+            ],
+            "at_least": 969,
+            "denominator": 969
+          }
+        }
+      },
+      "plates": {
+        "choice": {
+          "n": 7,
+          "slots": {
+            "chosen": 5,
+            "best": 7,
+            "histogram": [
+              [
+                5,
+                29
+              ],
+              [
+                7,
+                940
+              ]
+            ],
+            "at_least": 969,
+            "denominator": 969
+          },
+          "both": {
+            "chosen": 7,
+            "best": 7,
+            "histogram": [
+              [
+                7,
+                969
+              ]
+            ],
+            "at_least": 969,
+            "denominator": 969
+          }
+        },
+        "quran": {
+          "n": 4,
+          "slots": {
+            "chosen": 2,
+            "best": 3,
+            "histogram": [
+              [
+                0,
+                497
+              ],
+              [
+                1,
+                379
+              ],
+              [
+                2,
+                91
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            "at_least": 93,
+            "denominator": 969
+          },
+          "both": {
+            "chosen": 4,
+            "best": 4,
+            "histogram": [
+              [
+                3,
+                6
+              ],
+              [
+                4,
+                963
+              ]
+            ],
+            "at_least": 963,
+            "denominator": 969
+          }
+        }
+      },
+      "both": {
+        "choice": {
+          "n": 23,
+          "slots": {
+            "chosen": 19,
+            "best": 23,
+            "histogram": [
+              [
+                13,
+                1
+              ],
+              [
+                15,
+                6
+              ],
+              [
+                16,
+                6
+              ],
+              [
+                17,
+                44
+              ],
+              [
+                18,
+                36
+              ],
+              [
+                19,
+                298
+              ],
+              [
+                20,
+                1
+              ],
+              [
+                21,
+                449
+              ],
+              [
+                23,
+                128
+              ]
+            ],
+            "at_least": 876,
+            "denominator": 969
+          },
+          "both": {
+            "chosen": 23,
+            "best": 23,
+            "histogram": [
+              [
+                23,
+                969
+              ]
+            ],
+            "at_least": 969,
+            "denominator": 969
+          }
+        },
+        "quran": {
+          "n": 14,
+          "slots": {
+            "chosen": 2,
+            "best": 8,
+            "histogram": [
+              [
+                0,
+                44
+              ],
+              [
+                1,
+                126
+              ],
+              [
+                2,
+                218
+              ],
+              [
+                3,
+                245
+              ],
+              [
+                4,
+                151
+              ],
+              [
+                5,
+                118
+              ],
+              [
+                6,
+                39
+              ],
+              [
+                7,
+                24
+              ],
+              [
+                8,
+                4
+              ]
+            ],
+            "at_least": 799,
+            "denominator": 969
+          },
+          "both": {
+            "chosen": 13,
+            "best": 14,
+            "histogram": [
+              [
+                13,
+                37
+              ],
+              [
+                14,
+                932
+              ]
+            ],
+            "at_least": 969,
+            "denominator": 969
+          }
+        }
+      }
+    }
+  },
+  "uses": {
+    "primary": {
+      "guide": [
+        {
+          "id": "BB00677",
+          "paragraph": 15,
+          "first": 18,
+          "last": 20,
+          "attached": "",
+          "words": true,
+          "terms": []
+        },
+        {
+          "id": "BB00441",
+          "paragraph": 2,
+          "first": 15,
+          "last": 17,
+          "attached": "",
+          "words": true,
+          "terms": []
+        },
+        {
+          "id": "BB00455",
+          "paragraph": 1,
+          "first": 19,
+          "last": 21,
+          "attached": "",
+          "words": true,
+          "terms": []
+        },
+        {
+          "id": "BB00654",
+          "paragraph": 4,
+          "first": 18,
+          "last": 20,
+          "attached": "",
+          "words": true,
+          "terms": []
+        },
+        {
+          "id": "BB00381",
+          "paragraph": 10,
+          "first": 1,
+          "last": 19,
+          "attached": "",
+          "words": false,
+          "terms": []
+        },
+        {
+          "id": "BB00381",
+          "paragraph": 10,
+          "first": 20,
+          "last": 22,
+          "attached": "",
+          "words": true,
+          "terms": []
+        },
+        {
+          "id": "BH00047",
+          "paragraph": 39,
+          "first": 20,
+          "last": 22,
+          "attached": "",
+          "words": true,
+          "terms": []
+        }
+      ],
+      "honour": [
+        {
+          "id": "BH02026",
+          "paragraph": 5,
+          "first": 84,
+          "last": 87,
+          "attached": "",
+          "words": true,
+          "terms": [
+            "inscription"
+          ],
+          "before": true,
+          "after": false,
+          "continues": false
+        },
+        {
+          "id": "BH07424",
+          "paragraph": 4,
+          "first": 17,
+          "last": 20,
+          "attached": "",
+          "words": true,
+          "terms": [],
+          "before": true,
+          "after": false,
+          "continues": false
+        }
+      ],
+      "title": [
+        {
+          "id": "BB00381",
+          "paragraph": 3,
+          "first": 1,
+          "last": 2,
+          "attached": "",
+          "words": true,
+          "terms": [
+            "protection"
+          ]
+        }
+      ]
+    },
+    "comparison": {
+      "honour": [
+        {
+          "id": "AB03615",
+          "paragraph": 1,
+          "first": 32,
+          "last": 34,
+          "attached": "",
+          "words": false,
+          "terms": [],
+          "before": true,
+          "after": false,
+          "continues": false
+        }
+      ],
+      "guide": [
+        {
+          "id": "AB01505",
+          "paragraph": 4,
+          "first": 48,
+          "last": 50,
+          "attached": "",
+          "words": true,
+          "terms": [
+            "guidance"
+          ]
+        },
+        {
+          "id": "AB00241",
+          "paragraph": 14,
+          "first": 37,
+          "last": 39,
+          "attached": "",
+          "words": true,
+          "terms": [
+            "guidance"
+          ]
+        }
+      ]
+    }
+  },
+  "permutations": {
+    "goal": 37,
+    "comparisons": 92343,
+    "seed": 491306,
+    "n": 99999,
+    "mean": 27.456844568445685,
+    "histogram": [
+      [
+        7,
+        2
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        9,
+        14
+      ],
+      [
+        10,
+        44
+      ],
+      [
+        11,
+        69
+      ],
+      [
+        12,
+        152
+      ],
+      [
+        13,
+        308
+      ],
+      [
+        14,
+        517
+      ],
+      [
+        15,
+        847
+      ],
+      [
+        16,
+        1214
+      ],
+      [
+        17,
+        1805
+      ],
+      [
+        18,
+        2450
+      ],
+      [
+        19,
+        3082
+      ],
+      [
+        20,
+        3941
+      ],
+      [
+        21,
+        4557
+      ],
+      [
+        22,
+        5150
+      ],
+      [
+        23,
+        5669
+      ],
+      [
+        24,
+        5981
+      ],
+      [
+        25,
+        6230
+      ],
+      [
+        26,
+        6178
+      ],
+      [
+        27,
+        6041
+      ],
+      [
+        28,
+        5833
+      ],
+      [
+        29,
+        5315
+      ],
+      [
+        30,
+        4911
+      ],
+      [
+        31,
+        4549
+      ],
+      [
+        32,
+        3933
+      ],
+      [
+        33,
+        3528
+      ],
+      [
+        34,
+        3086
+      ],
+      [
+        35,
+        2683
+      ],
+      [
+        36,
+        2132
+      ],
+      [
+        37,
+        1828
+      ],
+      [
+        38,
+        1457
+      ],
+      [
+        39,
+        1321
+      ],
+      [
+        40,
+        1066
+      ],
+      [
+        41,
+        798
+      ],
+      [
+        42,
+        673
+      ],
+      [
+        43,
+        588
+      ],
+      [
+        44,
+        430
+      ],
+      [
+        45,
+        324
+      ],
+      [
+        46,
+        254
+      ],
+      [
+        47,
+        216
+      ],
+      [
+        48,
+        181
+      ],
+      [
+        49,
+        111
+      ],
+      [
+        50,
+        122
+      ],
+      [
+        51,
+        95
+      ],
+      [
+        52,
+        75
+      ],
+      [
+        53,
+        50
+      ],
+      [
+        54,
+        48
+      ],
+      [
+        55,
+        30
+      ],
+      [
+        56,
+        19
+      ],
+      [
+        57,
+        23
+      ],
+      [
+        58,
+        8
+      ],
+      [
+        59,
+        11
+      ],
+      [
+        60,
+        9
+      ],
+      [
+        61,
+        6
+      ],
+      [
+        62,
+        6
+      ],
+      [
+        63,
+        11
+      ],
+      [
+        64,
+        5
+      ],
+      [
+        65,
+        1
+      ],
+      [
+        67,
+        2
+      ],
+      [
+        70,
+        1
+      ],
+      [
+        71,
+        1
+      ],
+      [
+        74,
+        1
+      ]
+    ],
+    "at_least": 0.09772,
+    "at_most": 0.92057
+  }
+}
