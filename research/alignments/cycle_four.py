@@ -27,11 +27,7 @@ def parse(n, t):
         yield w.removeprefix("و"), n, i
 
 
-def cut(row, kind):
-    return [(z[0], z[1:3]) for z in row if z[0] != "" and z[0] in kind]
-
-
-def groups(row):
+def groups(row, nouns=K):
     # و by itself becomes the empty string, and attached و has been removed.
     w = [z for z in row if z[0]]
     for mode in ("noun_title", "title_noun"):
@@ -40,8 +36,8 @@ def groups(row):
             a, b = w[j][0], w[j + 1][0]
             if mode == "title_noun":
                 a, b = b, a
-            if a in K and TITLE.get(b) == K[a]:
-                links[j] = K[a]
+            if a in nouns and TITLE.get(b) == nouns[a]:
+                links[j] = nouns[a]
         for i in links:
             if i - 2 in links:
                 continue
