@@ -1,0 +1,2093 @@
+{
+  "unchanged": {
+    "edits": {},
+    "19-32/full": {
+      "tests": {
+        "correct": {
+          "observed": 1.0,
+          "null": 0.43264326432643263,
+          "sd": 0.7286230939338161,
+          "p": 0.3171,
+          "ties": 2258
+        },
+        "equations": {
+          "observed": 1.0,
+          "null": 1.165116511651165,
+          "sd": 1.1559294447389572,
+          "p": 0.6585,
+          "ties": 3382
+        }
+      },
+      "hits": {
+        "BH00777": "BH04548"
+      },
+      "stats": {
+        "positive": 229,
+        "multiple": 3,
+        "triple": 0,
+        "maximum": 2,
+        "unique": 69,
+        "strong": 3,
+        "longest": 2,
+        "correct": 1,
+        "equations": 1,
+        "connections": 1
+      },
+      "eligible": 186,
+      "steps": {
+        "BH00777": [
+          {
+            "expected": "BH04548",
+            "source": "BH00777",
+            "winner": "BH04548",
+            "alternatives": {
+              "BH04548": [
+                [
+                  "الامر",
+                  12,
+                  16,
+                  3,
+                  23,
+                  199,
+                  73,
+                  272
+                ]
+              ]
+            }
+          },
+          {
+            "expected": "BH09852",
+            "source": "BH04548",
+            "winner": null,
+            "alternatives": {
+              "BH02472": [
+                [
+                  "العزيز",
+                  5,
+                  28,
+                  2,
+                  58,
+                  30,
+                  95,
+                  125
+                ]
+              ],
+              "BH03536": [
+                [
+                  "القيوم",
+                  1,
+                  15,
+                  1,
+                  20,
+                  168,
+                  19,
+                  187
+                ]
+              ]
+            }
+          },
+          {
+            "expected": "BH11035",
+            "source": "BH09852",
+            "winner": null,
+            "alternatives": {}
+          }
+        ]
+      }
+    },
+    "19-32/outside": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.42674267426742674,
+          "sd": 0.7215684076972797,
+          "p": 1.0,
+          "ties": 6858
+        },
+        "equations": {
+          "observed": 0.0,
+          "null": 1.148914891489149,
+          "sd": 1.1488509731523568,
+          "p": 1.0,
+          "ties": 3471
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 229,
+        "multiple": 3,
+        "triple": 0,
+        "maximum": 2,
+        "unique": 69,
+        "strong": 3,
+        "longest": 2,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "eligible": 185
+    },
+    "36-71/full": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.2903290329032903,
+          "sd": 0.5743260979572966,
+          "p": 1.0,
+          "ties": 7669
+        },
+        "equations": {
+          "observed": 0.0,
+          "null": 1.3638363836383638,
+          "sd": 1.1333864213543299,
+          "p": 1.0,
+          "ties": 2678
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 137,
+        "multiple": 0,
+        "triple": 0,
+        "maximum": 1,
+        "unique": 32,
+        "strong": 0,
+        "longest": 0,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "eligible": 113,
+      "steps": {}
+    },
+    "36-71/outside": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.2903290329032903,
+          "sd": 0.5743260979572966,
+          "p": 1.0,
+          "ties": 7669
+        },
+        "equations": {
+          "observed": 0.0,
+          "null": 1.3638363836383638,
+          "sd": 1.1333864213543299,
+          "p": 1.0,
+          "ties": 2678
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 137,
+        "multiple": 0,
+        "triple": 0,
+        "maximum": 1,
+        "unique": 32,
+        "strong": 0,
+        "longest": 0,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "eligible": 113
+    },
+    "15-26/full": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.38823882388238823,
+          "sd": 0.6150800930943456,
+          "p": 1.0,
+          "ties": 6759
+        },
+        "equations": {
+          "observed": 1.0,
+          "null": 1.5311531153115312,
+          "sd": 1.142337548172799,
+          "p": 0.8141,
+          "ties": 3484
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 255,
+        "multiple": 2,
+        "triple": 0,
+        "maximum": 2,
+        "unique": 64,
+        "strong": 2,
+        "longest": 2,
+        "correct": 0,
+        "equations": 1,
+        "connections": 1
+      },
+      "eligible": 180,
+      "steps": {
+        "BH08334": [
+          {
+            "expected": "BH00177",
+            "source": "BH08334",
+            "winner": null,
+            "alternatives": {
+              "BH02704": [
+                [
+                  "الحكيم",
+                  3,
+                  44,
+                  1,
+                  57,
+                  53,
+                  56,
+                  109
+                ]
+              ],
+              "BH06143": [
+                [
+                  "العزيز",
+                  3,
+                  95,
+                  4,
+                  39,
+                  2,
+                  123,
+                  125
+                ]
+              ],
+              "BH08021": [
+                [
+                  "العزيز",
+                  3,
+                  74,
+                  2,
+                  100,
+                  23,
+                  102,
+                  125
+                ]
+              ]
+            }
+          },
+          {
+            "expected": "BH00157",
+            "source": "BH00177",
+            "winner": "BH02443",
+            "alternatives": {
+              "BH02443": [
+                [
+                  "الحكيم",
+                  39,
+                  129,
+                  3,
+                  31,
+                  6,
+                  103,
+                  109
+                ]
+              ]
+            }
+          },
+          {
+            "expected": "BH00726",
+            "source": "BH00157",
+            "winner": null,
+            "alternatives": {}
+          }
+        ]
+      }
+    },
+    "15-26/outside": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.384038403840384,
+          "sd": 0.6120185533104794,
+          "p": 1.0,
+          "ties": 6787
+        },
+        "equations": {
+          "observed": 1.0,
+          "null": 1.487948794879488,
+          "sd": 1.1309101108161392,
+          "p": 0.8037,
+          "ties": 3549
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 255,
+        "multiple": 2,
+        "triple": 0,
+        "maximum": 2,
+        "unique": 64,
+        "strong": 2,
+        "longest": 2,
+        "correct": 0,
+        "equations": 1,
+        "connections": 1
+      },
+      "eligible": 179
+    },
+    "49-92/full": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.014601460146014602,
+          "sd": 0.1199510629699418,
+          "p": 1.0,
+          "ties": 9853
+        },
+        "equations": {
+          "observed": 0.0,
+          "null": 0.0166016601660166,
+          "sd": 0.1277734129063973,
+          "p": 1.0,
+          "ties": 9833
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 0,
+        "multiple": 0,
+        "triple": 0,
+        "maximum": 0,
+        "unique": 0,
+        "strong": 0,
+        "longest": 0,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "eligible": 11,
+      "steps": {}
+    },
+    "49-92/outside": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.014601460146014602,
+          "sd": 0.1199510629699418,
+          "p": 1.0,
+          "ties": 9853
+        },
+        "equations": {
+          "observed": 0.0,
+          "null": 0.0166016601660166,
+          "sd": 0.1277734129063973,
+          "p": 1.0,
+          "ties": 9833
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 0,
+        "multiple": 0,
+        "triple": 0,
+        "maximum": 0,
+        "unique": 0,
+        "strong": 0,
+        "longest": 0,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "eligible": 11
+    },
+    "known/full": {
+      "correct": {
+        "observed": 1.0,
+        "null": 0.722972297229723,
+        "sd": 0.9689980505939311,
+        "p": 0.4594,
+        "ties": 2761
+      },
+      "equations": {
+        "observed": 1.0,
+        "null": 2.528952895289529,
+        "sd": 1.672966435811222,
+        "p": 0.8924,
+        "ties": 1906
+      }
+    },
+    "known/outside": {
+      "correct": {
+        "observed": 0.0,
+        "null": 0.7170717071707171,
+        "sd": 0.9634066644977685,
+        "p": 1.0,
+        "ties": 5426
+      },
+      "equations": {
+        "observed": 0.0,
+        "null": 2.512751275127513,
+        "sd": 1.6679600205955643,
+        "p": 1.0,
+        "ties": 1101
+      }
+    },
+    "global": {
+      "pool": 10613,
+      "gold": 0,
+      "stats": {
+        "positive": 684946,
+        "multiple": 2784,
+        "triple": 9,
+        "maximum": 3,
+        "unique": 1370,
+        "strong": 1232,
+        "longest": 6,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "accepted": {},
+      "near_n": 0,
+      "near_only": 0,
+      "tests": {
+        "multiple": {
+          "observed": 2784.0,
+          "null": 2388.948948948949,
+          "sd": 406.19947613310285,
+          "p": 0.15,
+          "ties": 1
+        },
+        "longest": {
+          "observed": 6.0,
+          "null": 6.069069069069069,
+          "sd": 0.9138212645467231,
+          "p": 0.734,
+          "ties": 475
+        }
+      }
+    },
+    "unchanged/-1": {
+      "info": {
+        "all": {
+          "longest": 6,
+          "paths": 1,
+          "histogram": {
+            "1": 10288,
+            "2": 1059,
+            "3": 240,
+            "4": 60,
+            "5": 10,
+            "6": 1
+          }
+        },
+        "multiple": {
+          "longest": 6,
+          "paths": 1,
+          "histogram": {
+            "1": 10426,
+            "2": 939,
+            "3": 223,
+            "4": 59,
+            "5": 10,
+            "6": 1
+          }
+        }
+      },
+      "original_path": true,
+      "addresses_and_words": true
+    },
+    "unchanged/1": {
+      "info": {
+        "all": {
+          "longest": 6,
+          "paths": 1,
+          "histogram": {
+            "1": 10288,
+            "2": 1059,
+            "3": 240,
+            "4": 60,
+            "5": 10,
+            "6": 1
+          }
+        },
+        "multiple": {
+          "longest": 6,
+          "paths": 1,
+          "histogram": {
+            "1": 10426,
+            "2": 939,
+            "3": 223,
+            "4": 59,
+            "5": 10,
+            "6": 1
+          }
+        }
+      }
+    }
+  },
+  "fa": {
+    "edits": {
+      "works": 2,
+      "changes": 2
+    },
+    "19-32/full": {
+      "tests": {
+        "correct": {
+          "observed": 1.0,
+          "null": 0.43264326432643263,
+          "sd": 0.7286230939338161,
+          "p": 0.3171,
+          "ties": 2258
+        },
+        "equations": {
+          "observed": 1.0,
+          "null": 1.165116511651165,
+          "sd": 1.1559294447389572,
+          "p": 0.6585,
+          "ties": 3382
+        }
+      },
+      "hits": {
+        "BH00777": "BH04548"
+      },
+      "stats": {
+        "positive": 229,
+        "multiple": 3,
+        "triple": 0,
+        "maximum": 2,
+        "unique": 69,
+        "strong": 3,
+        "longest": 2,
+        "correct": 1,
+        "equations": 1,
+        "connections": 1
+      },
+      "eligible": 186,
+      "steps": {
+        "BH00777": [
+          {
+            "expected": "BH04548",
+            "source": "BH00777",
+            "winner": "BH04548",
+            "alternatives": {
+              "BH04548": [
+                [
+                  "الامر",
+                  12,
+                  16,
+                  3,
+                  23,
+                  199,
+                  73,
+                  272
+                ]
+              ]
+            }
+          },
+          {
+            "expected": "BH09852",
+            "source": "BH04548",
+            "winner": null,
+            "alternatives": {
+              "BH02472": [
+                [
+                  "العزيز",
+                  5,
+                  28,
+                  2,
+                  58,
+                  30,
+                  95,
+                  125
+                ]
+              ],
+              "BH03536": [
+                [
+                  "القيوم",
+                  1,
+                  15,
+                  1,
+                  20,
+                  168,
+                  19,
+                  187
+                ]
+              ]
+            }
+          },
+          {
+            "expected": "BH11035",
+            "source": "BH09852",
+            "winner": null,
+            "alternatives": {}
+          }
+        ]
+      }
+    },
+    "19-32/outside": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.42674267426742674,
+          "sd": 0.7215684076972797,
+          "p": 1.0,
+          "ties": 6858
+        },
+        "equations": {
+          "observed": 0.0,
+          "null": 1.148914891489149,
+          "sd": 1.1488509731523568,
+          "p": 1.0,
+          "ties": 3471
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 229,
+        "multiple": 3,
+        "triple": 0,
+        "maximum": 2,
+        "unique": 69,
+        "strong": 3,
+        "longest": 2,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "eligible": 185
+    },
+    "36-71/full": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.2903290329032903,
+          "sd": 0.5743260979572966,
+          "p": 1.0,
+          "ties": 7669
+        },
+        "equations": {
+          "observed": 0.0,
+          "null": 1.3638363836383638,
+          "sd": 1.1333864213543299,
+          "p": 1.0,
+          "ties": 2678
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 137,
+        "multiple": 0,
+        "triple": 0,
+        "maximum": 1,
+        "unique": 32,
+        "strong": 0,
+        "longest": 0,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "eligible": 113,
+      "steps": {}
+    },
+    "36-71/outside": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.2903290329032903,
+          "sd": 0.5743260979572966,
+          "p": 1.0,
+          "ties": 7669
+        },
+        "equations": {
+          "observed": 0.0,
+          "null": 1.3638363836383638,
+          "sd": 1.1333864213543299,
+          "p": 1.0,
+          "ties": 2678
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 137,
+        "multiple": 0,
+        "triple": 0,
+        "maximum": 1,
+        "unique": 32,
+        "strong": 0,
+        "longest": 0,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "eligible": 113
+    },
+    "15-26/full": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.39013901390139016,
+          "sd": 0.616558825381312,
+          "p": 1.0,
+          "ties": 6745
+        },
+        "equations": {
+          "observed": 2.0,
+          "null": 1.5524552455245524,
+          "sd": 1.1573062075950562,
+          "p": 0.475,
+          "ties": 2848
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 256,
+        "multiple": 2,
+        "triple": 0,
+        "maximum": 2,
+        "unique": 63,
+        "strong": 2,
+        "longest": 2,
+        "correct": 0,
+        "equations": 2,
+        "connections": 2
+      },
+      "eligible": 180,
+      "steps": {
+        "BH08334": [
+          {
+            "expected": "BH00177",
+            "source": "BH08334",
+            "winner": null,
+            "alternatives": {
+              "BH00177": [
+                [
+                  "العزيز",
+                  3,
+                  43,
+                  2,
+                  66,
+                  54,
+                  71,
+                  125
+                ]
+              ],
+              "BH02704": [
+                [
+                  "الحكيم",
+                  3,
+                  44,
+                  1,
+                  57,
+                  53,
+                  56,
+                  109
+                ]
+              ],
+              "BH06143": [
+                [
+                  "العزيز",
+                  3,
+                  95,
+                  4,
+                  39,
+                  2,
+                  123,
+                  125
+                ]
+              ],
+              "BH08021": [
+                [
+                  "العزيز",
+                  3,
+                  74,
+                  2,
+                  100,
+                  23,
+                  102,
+                  125
+                ]
+              ]
+            }
+          },
+          {
+            "expected": "BH00157",
+            "source": "BH00177",
+            "winner": "BH02443",
+            "alternatives": {
+              "BH02443": [
+                [
+                  "الحكيم",
+                  39,
+                  129,
+                  3,
+                  31,
+                  6,
+                  103,
+                  109
+                ]
+              ]
+            }
+          },
+          {
+            "expected": "BH00726",
+            "source": "BH00157",
+            "winner": null,
+            "alternatives": {}
+          }
+        ]
+      }
+    },
+    "15-26/outside": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.3852385238523852,
+          "sd": 0.612734579551831,
+          "p": 1.0,
+          "ties": 6778
+        },
+        "equations": {
+          "observed": 1.0,
+          "null": 1.487948794879488,
+          "sd": 1.1309101108161392,
+          "p": 0.8037,
+          "ties": 3549
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 256,
+        "multiple": 2,
+        "triple": 0,
+        "maximum": 2,
+        "unique": 63,
+        "strong": 2,
+        "longest": 2,
+        "correct": 0,
+        "equations": 1,
+        "connections": 1
+      },
+      "eligible": 179
+    },
+    "49-92/full": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.014601460146014602,
+          "sd": 0.1199510629699418,
+          "p": 1.0,
+          "ties": 9853
+        },
+        "equations": {
+          "observed": 0.0,
+          "null": 0.0166016601660166,
+          "sd": 0.1277734129063973,
+          "p": 1.0,
+          "ties": 9833
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 0,
+        "multiple": 0,
+        "triple": 0,
+        "maximum": 0,
+        "unique": 0,
+        "strong": 0,
+        "longest": 0,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "eligible": 11,
+      "steps": {}
+    },
+    "49-92/outside": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.014601460146014602,
+          "sd": 0.1199510629699418,
+          "p": 1.0,
+          "ties": 9853
+        },
+        "equations": {
+          "observed": 0.0,
+          "null": 0.0166016601660166,
+          "sd": 0.1277734129063973,
+          "p": 1.0,
+          "ties": 9833
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 0,
+        "multiple": 0,
+        "triple": 0,
+        "maximum": 0,
+        "unique": 0,
+        "strong": 0,
+        "longest": 0,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "eligible": 11
+    },
+    "known/full": {
+      "correct": {
+        "observed": 1.0,
+        "null": 0.722972297229723,
+        "sd": 0.9689980505939311,
+        "p": 0.4594,
+        "ties": 2761
+      },
+      "equations": {
+        "observed": 1.0,
+        "null": 2.528952895289529,
+        "sd": 1.672966435811222,
+        "p": 0.8924,
+        "ties": 1906
+      }
+    },
+    "known/outside": {
+      "correct": {
+        "observed": 0.0,
+        "null": 0.7170717071707171,
+        "sd": 0.9634066644977685,
+        "p": 1.0,
+        "ties": 5426
+      },
+      "equations": {
+        "observed": 0.0,
+        "null": 2.512751275127513,
+        "sd": 1.6679600205955643,
+        "p": 1.0,
+        "ties": 1101
+      }
+    },
+    "global": {
+      "pool": 10613,
+      "gold": 0,
+      "stats": {
+        "positive": 684946,
+        "multiple": 2786,
+        "triple": 9,
+        "maximum": 3,
+        "unique": 1370,
+        "strong": 1232,
+        "longest": 6,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "accepted": {},
+      "near_n": 0,
+      "near_only": 0,
+      "tests": {
+        "multiple": {
+          "observed": 2786.0,
+          "null": 2388.893893893894,
+          "sd": 406.154751831353,
+          "p": 0.15,
+          "ties": 0
+        },
+        "longest": {
+          "observed": 6.0,
+          "null": 6.067067067067067,
+          "sd": 0.9117772997562822,
+          "p": 0.734,
+          "ties": 476
+        }
+      }
+    },
+    "fa/-1": {
+      "info": {
+        "all": {
+          "longest": 6,
+          "paths": 1,
+          "histogram": {
+            "1": 10288,
+            "2": 1059,
+            "3": 240,
+            "4": 60,
+            "5": 10,
+            "6": 1
+          }
+        },
+        "multiple": {
+          "longest": 6,
+          "paths": 1,
+          "histogram": {
+            "1": 10426,
+            "2": 939,
+            "3": 223,
+            "4": 59,
+            "5": 10,
+            "6": 1
+          }
+        }
+      },
+      "original_path": true,
+      "addresses_and_words": true
+    },
+    "fa/1": {
+      "info": {
+        "all": {
+          "longest": 6,
+          "paths": 1,
+          "histogram": {
+            "1": 10288,
+            "2": 1059,
+            "3": 240,
+            "4": 60,
+            "5": 10,
+            "6": 1
+          }
+        },
+        "multiple": {
+          "longest": 6,
+          "paths": 1,
+          "histogram": {
+            "1": 10426,
+            "2": 939,
+            "3": 223,
+            "4": 59,
+            "5": 10,
+            "6": 1
+          }
+        }
+      }
+    }
+  },
+  "ar": {
+    "edits": {
+      "works": 849,
+      "changes": 2160
+    },
+    "19-32/full": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.41984198419841984,
+          "sd": 0.7029934245844723,
+          "p": 1.0,
+          "ties": 6855
+        },
+        "equations": {
+          "observed": 0.0,
+          "null": 1.1305130513051305,
+          "sd": 1.1228508922458502,
+          "p": 1.0,
+          "ties": 3502
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 232,
+        "multiple": 2,
+        "triple": 0,
+        "maximum": 2,
+        "unique": 63,
+        "strong": 2,
+        "longest": 2,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "eligible": 186,
+      "steps": {
+        "BH00777": [
+          {
+            "expected": "BH04548",
+            "source": "BH00777",
+            "winner": null,
+            "alternatives": {}
+          },
+          {
+            "expected": "BH09852",
+            "source": "BH04548",
+            "winner": "BH08196",
+            "alternatives": {
+              "BH08196": [
+                [
+                  "العزيز",
+                  5,
+                  28,
+                  3,
+                  59,
+                  31,
+                  94,
+                  125
+                ]
+              ]
+            }
+          },
+          {
+            "expected": "BH11035",
+            "source": "BH09852",
+            "winner": null,
+            "alternatives": {}
+          }
+        ]
+      }
+    },
+    "19-32/outside": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.41984198419841984,
+          "sd": 0.7029934245844723,
+          "p": 1.0,
+          "ties": 6855
+        },
+        "equations": {
+          "observed": 0.0,
+          "null": 1.1167116711671168,
+          "sd": 1.1178571950144802,
+          "p": 1.0,
+          "ties": 3560
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 232,
+        "multiple": 2,
+        "triple": 0,
+        "maximum": 2,
+        "unique": 63,
+        "strong": 2,
+        "longest": 2,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "eligible": 185
+    },
+    "36-71/full": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.31153115311531154,
+          "sd": 0.626496045904628,
+          "p": 1.0,
+          "ties": 7586
+        },
+        "equations": {
+          "observed": 0.0,
+          "null": 1.314031403140314,
+          "sd": 1.2436031498405635,
+          "p": 1.0,
+          "ties": 3019
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 147,
+        "multiple": 0,
+        "triple": 0,
+        "maximum": 1,
+        "unique": 32,
+        "strong": 0,
+        "longest": 0,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "eligible": 113,
+      "steps": {}
+    },
+    "36-71/outside": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.31153115311531154,
+          "sd": 0.626496045904628,
+          "p": 1.0,
+          "ties": 7586
+        },
+        "equations": {
+          "observed": 0.0,
+          "null": 1.314031403140314,
+          "sd": 1.2436031498405635,
+          "p": 1.0,
+          "ties": 3019
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 147,
+        "multiple": 0,
+        "triple": 0,
+        "maximum": 1,
+        "unique": 32,
+        "strong": 0,
+        "longest": 0,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "eligible": 113
+    },
+    "15-26/full": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.36793679367936794,
+          "sd": 0.6006430977031555,
+          "p": 1.0,
+          "ties": 6895
+        },
+        "equations": {
+          "observed": 1.0,
+          "null": 1.560856085608561,
+          "sd": 1.147084777834434,
+          "p": 0.8228,
+          "ties": 3470
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 254,
+        "multiple": 2,
+        "triple": 0,
+        "maximum": 2,
+        "unique": 67,
+        "strong": 2,
+        "longest": 2,
+        "correct": 0,
+        "equations": 1,
+        "connections": 1
+      },
+      "eligible": 180,
+      "steps": {
+        "BH08334": [
+          {
+            "expected": "BH00177",
+            "source": "BH08334",
+            "winner": null,
+            "alternatives": {
+              "BH02704": [
+                [
+                  "الحكيم",
+                  3,
+                  44,
+                  1,
+                  57,
+                  53,
+                  56,
+                  109
+                ]
+              ],
+              "BH06143": [
+                [
+                  "العزيز",
+                  3,
+                  95,
+                  4,
+                  39,
+                  2,
+                  123,
+                  125
+                ]
+              ],
+              "BH08021": [
+                [
+                  "العزيز",
+                  3,
+                  74,
+                  2,
+                  100,
+                  23,
+                  102,
+                  125
+                ]
+              ]
+            }
+          },
+          {
+            "expected": "BH00157",
+            "source": "BH00177",
+            "winner": "BH02443",
+            "alternatives": {
+              "BH02443": [
+                [
+                  "الحكيم",
+                  39,
+                  129,
+                  3,
+                  31,
+                  6,
+                  103,
+                  109
+                ]
+              ]
+            }
+          },
+          {
+            "expected": "BH00726",
+            "source": "BH00157",
+            "winner": null,
+            "alternatives": {}
+          }
+        ]
+      }
+    },
+    "15-26/outside": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.3639363936393639,
+          "sd": 0.5974104420566009,
+          "p": 1.0,
+          "ties": 6922
+        },
+        "equations": {
+          "observed": 1.0,
+          "null": 1.5176517651765176,
+          "sd": 1.1362185289807565,
+          "p": 0.8121,
+          "ties": 3523
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 254,
+        "multiple": 2,
+        "triple": 0,
+        "maximum": 2,
+        "unique": 67,
+        "strong": 2,
+        "longest": 2,
+        "correct": 0,
+        "equations": 1,
+        "connections": 1
+      },
+      "eligible": 179
+    },
+    "49-92/full": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.014601460146014602,
+          "sd": 0.1199510629699418,
+          "p": 1.0,
+          "ties": 9853
+        },
+        "equations": {
+          "observed": 0.0,
+          "null": 0.0166016601660166,
+          "sd": 0.1277734129063973,
+          "p": 1.0,
+          "ties": 9833
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 0,
+        "multiple": 0,
+        "triple": 0,
+        "maximum": 0,
+        "unique": 0,
+        "strong": 0,
+        "longest": 0,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "eligible": 11,
+      "steps": {}
+    },
+    "49-92/outside": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.014601460146014602,
+          "sd": 0.1199510629699418,
+          "p": 1.0,
+          "ties": 9853
+        },
+        "equations": {
+          "observed": 0.0,
+          "null": 0.0166016601660166,
+          "sd": 0.1277734129063973,
+          "p": 1.0,
+          "ties": 9833
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 0,
+        "multiple": 0,
+        "triple": 0,
+        "maximum": 0,
+        "unique": 0,
+        "strong": 0,
+        "longest": 0,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "eligible": 11
+    },
+    "known/full": {
+      "correct": {
+        "observed": 0.0,
+        "null": 0.7313731373137313,
+        "sd": 0.9797667166036845,
+        "p": 1.0,
+        "ties": 5318
+      },
+      "equations": {
+        "observed": 0.0,
+        "null": 2.4445444544454444,
+        "sd": 1.689847788575603,
+        "p": 1.0,
+        "ties": 1087
+      }
+    },
+    "known/outside": {
+      "correct": {
+        "observed": 0.0,
+        "null": 0.7313731373137313,
+        "sd": 0.9797667166036845,
+        "p": 1.0,
+        "ties": 5318
+      },
+      "equations": {
+        "observed": 0.0,
+        "null": 2.4307430743074305,
+        "sd": 1.6899895160480212,
+        "p": 1.0,
+        "ties": 1114
+      }
+    },
+    "global": {
+      "pool": 10613,
+      "gold": 0,
+      "stats": {
+        "positive": 679441,
+        "multiple": 2750,
+        "triple": 8,
+        "maximum": 3,
+        "unique": 1366,
+        "strong": 1207,
+        "longest": 6,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "accepted": {},
+      "near_n": 0,
+      "near_only": 0,
+      "tests": {
+        "multiple": {
+          "observed": 2750.0,
+          "null": 2385.974974974975,
+          "sd": 405.6130697311307,
+          "p": 0.165,
+          "ties": 0
+        },
+        "longest": {
+          "observed": 6.0,
+          "null": 6.07007007007007,
+          "sd": 0.8751348216424406,
+          "p": 0.741,
+          "ties": 479
+        }
+      }
+    },
+    "ar/-1": {
+      "info": {
+        "all": {
+          "longest": 6,
+          "paths": 1,
+          "histogram": {
+            "1": 10292,
+            "2": 1045,
+            "3": 264,
+            "4": 50,
+            "5": 6,
+            "6": 1
+          }
+        },
+        "multiple": {
+          "longest": 6,
+          "paths": 1,
+          "histogram": {
+            "1": 10451,
+            "2": 938,
+            "3": 216,
+            "4": 46,
+            "5": 6,
+            "6": 1
+          }
+        }
+      },
+      "original_path": false,
+      "addresses_and_words": false
+    },
+    "ar/1": {
+      "info": {
+        "all": {
+          "longest": 6,
+          "paths": 1,
+          "histogram": {
+            "1": 10292,
+            "2": 1045,
+            "3": 264,
+            "4": 50,
+            "5": 6,
+            "6": 1
+          }
+        },
+        "multiple": {
+          "longest": 6,
+          "paths": 1,
+          "histogram": {
+            "1": 10451,
+            "2": 938,
+            "3": 216,
+            "4": 46,
+            "5": 6,
+            "6": 1
+          }
+        }
+      }
+    }
+  },
+  "both": {
+    "edits": {
+      "works": 851,
+      "changes": 2162
+    },
+    "19-32/full": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.41984198419841984,
+          "sd": 0.7029934245844723,
+          "p": 1.0,
+          "ties": 6855
+        },
+        "equations": {
+          "observed": 0.0,
+          "null": 1.1305130513051305,
+          "sd": 1.1228508922458502,
+          "p": 1.0,
+          "ties": 3502
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 232,
+        "multiple": 2,
+        "triple": 0,
+        "maximum": 2,
+        "unique": 63,
+        "strong": 2,
+        "longest": 2,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "eligible": 186,
+      "steps": {
+        "BH00777": [
+          {
+            "expected": "BH04548",
+            "source": "BH00777",
+            "winner": null,
+            "alternatives": {}
+          },
+          {
+            "expected": "BH09852",
+            "source": "BH04548",
+            "winner": "BH08196",
+            "alternatives": {
+              "BH08196": [
+                [
+                  "العزيز",
+                  5,
+                  28,
+                  3,
+                  59,
+                  31,
+                  94,
+                  125
+                ]
+              ]
+            }
+          },
+          {
+            "expected": "BH11035",
+            "source": "BH09852",
+            "winner": null,
+            "alternatives": {}
+          }
+        ]
+      }
+    },
+    "19-32/outside": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.41984198419841984,
+          "sd": 0.7029934245844723,
+          "p": 1.0,
+          "ties": 6855
+        },
+        "equations": {
+          "observed": 0.0,
+          "null": 1.1167116711671168,
+          "sd": 1.1178571950144802,
+          "p": 1.0,
+          "ties": 3560
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 232,
+        "multiple": 2,
+        "triple": 0,
+        "maximum": 2,
+        "unique": 63,
+        "strong": 2,
+        "longest": 2,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "eligible": 185
+    },
+    "36-71/full": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.31153115311531154,
+          "sd": 0.626496045904628,
+          "p": 1.0,
+          "ties": 7586
+        },
+        "equations": {
+          "observed": 0.0,
+          "null": 1.314031403140314,
+          "sd": 1.2436031498405635,
+          "p": 1.0,
+          "ties": 3019
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 147,
+        "multiple": 0,
+        "triple": 0,
+        "maximum": 1,
+        "unique": 32,
+        "strong": 0,
+        "longest": 0,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "eligible": 113,
+      "steps": {}
+    },
+    "36-71/outside": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.31153115311531154,
+          "sd": 0.626496045904628,
+          "p": 1.0,
+          "ties": 7586
+        },
+        "equations": {
+          "observed": 0.0,
+          "null": 1.314031403140314,
+          "sd": 1.2436031498405635,
+          "p": 1.0,
+          "ties": 3019
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 147,
+        "multiple": 0,
+        "triple": 0,
+        "maximum": 1,
+        "unique": 32,
+        "strong": 0,
+        "longest": 0,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "eligible": 113
+    },
+    "15-26/full": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.3702370237023702,
+          "sd": 0.6023076716085479,
+          "p": 1.0,
+          "ties": 6879
+        },
+        "equations": {
+          "observed": 2.0,
+          "null": 1.5821582158215821,
+          "sd": 1.1604138738424827,
+          "p": 0.4853,
+          "ties": 2881
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 255,
+        "multiple": 2,
+        "triple": 0,
+        "maximum": 2,
+        "unique": 66,
+        "strong": 2,
+        "longest": 2,
+        "correct": 0,
+        "equations": 2,
+        "connections": 2
+      },
+      "eligible": 180,
+      "steps": {
+        "BH08334": [
+          {
+            "expected": "BH00177",
+            "source": "BH08334",
+            "winner": null,
+            "alternatives": {
+              "BH00177": [
+                [
+                  "العزيز",
+                  3,
+                  43,
+                  2,
+                  66,
+                  54,
+                  71,
+                  125
+                ]
+              ],
+              "BH02704": [
+                [
+                  "الحكيم",
+                  3,
+                  44,
+                  1,
+                  57,
+                  53,
+                  56,
+                  109
+                ]
+              ],
+              "BH06143": [
+                [
+                  "العزيز",
+                  3,
+                  95,
+                  4,
+                  39,
+                  2,
+                  123,
+                  125
+                ]
+              ],
+              "BH08021": [
+                [
+                  "العزيز",
+                  3,
+                  74,
+                  2,
+                  100,
+                  23,
+                  102,
+                  125
+                ]
+              ]
+            }
+          },
+          {
+            "expected": "BH00157",
+            "source": "BH00177",
+            "winner": "BH02443",
+            "alternatives": {
+              "BH02443": [
+                [
+                  "الحكيم",
+                  39,
+                  129,
+                  3,
+                  31,
+                  6,
+                  103,
+                  109
+                ]
+              ]
+            }
+          },
+          {
+            "expected": "BH00726",
+            "source": "BH00157",
+            "winner": null,
+            "alternatives": {}
+          }
+        ]
+      }
+    },
+    "15-26/outside": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.36543654365436545,
+          "sd": 0.5985860986361469,
+          "p": 1.0,
+          "ties": 6913
+        },
+        "equations": {
+          "observed": 1.0,
+          "null": 1.5176517651765176,
+          "sd": 1.1362185289807565,
+          "p": 0.8121,
+          "ties": 3523
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 255,
+        "multiple": 2,
+        "triple": 0,
+        "maximum": 2,
+        "unique": 66,
+        "strong": 2,
+        "longest": 2,
+        "correct": 0,
+        "equations": 1,
+        "connections": 1
+      },
+      "eligible": 179
+    },
+    "49-92/full": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.014601460146014602,
+          "sd": 0.1199510629699418,
+          "p": 1.0,
+          "ties": 9853
+        },
+        "equations": {
+          "observed": 0.0,
+          "null": 0.0166016601660166,
+          "sd": 0.1277734129063973,
+          "p": 1.0,
+          "ties": 9833
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 0,
+        "multiple": 0,
+        "triple": 0,
+        "maximum": 0,
+        "unique": 0,
+        "strong": 0,
+        "longest": 0,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "eligible": 11,
+      "steps": {}
+    },
+    "49-92/outside": {
+      "tests": {
+        "correct": {
+          "observed": 0.0,
+          "null": 0.014601460146014602,
+          "sd": 0.1199510629699418,
+          "p": 1.0,
+          "ties": 9853
+        },
+        "equations": {
+          "observed": 0.0,
+          "null": 0.0166016601660166,
+          "sd": 0.1277734129063973,
+          "p": 1.0,
+          "ties": 9833
+        }
+      },
+      "hits": {},
+      "stats": {
+        "positive": 0,
+        "multiple": 0,
+        "triple": 0,
+        "maximum": 0,
+        "unique": 0,
+        "strong": 0,
+        "longest": 0,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "eligible": 11
+    },
+    "known/full": {
+      "correct": {
+        "observed": 0.0,
+        "null": 0.7313731373137313,
+        "sd": 0.9797667166036845,
+        "p": 1.0,
+        "ties": 5318
+      },
+      "equations": {
+        "observed": 0.0,
+        "null": 2.4445444544454444,
+        "sd": 1.689847788575603,
+        "p": 1.0,
+        "ties": 1087
+      }
+    },
+    "known/outside": {
+      "correct": {
+        "observed": 0.0,
+        "null": 0.7313731373137313,
+        "sd": 0.9797667166036845,
+        "p": 1.0,
+        "ties": 5318
+      },
+      "equations": {
+        "observed": 0.0,
+        "null": 2.4307430743074305,
+        "sd": 1.6899895160480212,
+        "p": 1.0,
+        "ties": 1114
+      }
+    },
+    "global": {
+      "pool": 10613,
+      "gold": 0,
+      "stats": {
+        "positive": 679444,
+        "multiple": 2752,
+        "triple": 8,
+        "maximum": 3,
+        "unique": 1366,
+        "strong": 1207,
+        "longest": 6,
+        "correct": 0,
+        "equations": 0,
+        "connections": 0
+      },
+      "accepted": {},
+      "near_n": 0,
+      "near_only": 0,
+      "tests": {
+        "multiple": {
+          "observed": 2752.0,
+          "null": 2385.922922922923,
+          "sd": 405.5593093722342,
+          "p": 0.163,
+          "ties": 1
+        },
+        "longest": {
+          "observed": 6.0,
+          "null": 6.07007007007007,
+          "sd": 0.8739902482574645,
+          "p": 0.742,
+          "ties": 481
+        }
+      }
+    },
+    "both/-1": {
+      "info": {
+        "all": {
+          "longest": 6,
+          "paths": 1,
+          "histogram": {
+            "1": 10292,
+            "2": 1045,
+            "3": 264,
+            "4": 50,
+            "5": 6,
+            "6": 1
+          }
+        },
+        "multiple": {
+          "longest": 6,
+          "paths": 1,
+          "histogram": {
+            "1": 10451,
+            "2": 938,
+            "3": 216,
+            "4": 46,
+            "5": 6,
+            "6": 1
+          }
+        }
+      },
+      "original_path": false,
+      "addresses_and_words": false
+    },
+    "both/1": {
+      "info": {
+        "all": {
+          "longest": 6,
+          "paths": 1,
+          "histogram": {
+            "1": 10292,
+            "2": 1045,
+            "3": 264,
+            "4": 50,
+            "5": 6,
+            "6": 1
+          }
+        },
+        "multiple": {
+          "longest": 6,
+          "paths": 1,
+          "histogram": {
+            "1": 10451,
+            "2": 938,
+            "3": 216,
+            "4": 46,
+            "5": 6,
+            "6": 1
+          }
+        }
+      }
+    }
+  },
+  "blind": {
+    "count": 8,
+    "sheets": {
+      "1": {
+        "sha": "e8550e9d257ef7ba9f9f0f273285f7791c5db96a37822a661f1237b86132e139",
+        "order": [
+          "ADA025",
+          "27AABA",
+          "76E21F",
+          "F0B502",
+          "9A828B",
+          "1C97F3",
+          "B12060",
+          "D62363"
+        ]
+      },
+      "2": {
+        "sha": "dc98231dc327df18e2e74fad16ee4959dc117854ea75a5651de03d21aa13a14d",
+        "order": [
+          "D62363",
+          "F0B502",
+          "ADA025",
+          "B12060",
+          "76E21F",
+          "1C97F3",
+          "9A828B",
+          "27AABA"
+        ]
+      }
+    },
+    "commitment": "94a11002734c0c20e4bbc4bcc5869f10c3ca1355436947e29a45df7b26291f58"
+  }
+}
