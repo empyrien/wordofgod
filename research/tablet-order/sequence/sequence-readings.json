@@ -1,0 +1,2224 @@
+{
+  "results": {
+    "shift": {
+      "total": 6,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "previous": {
+      "total": 3,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "permutation": {
+      "total": 6,
+      "full1": 1,
+      "full2": 1,
+      "full_both": 1,
+      "one_short_both": 0,
+      "minimum_2_each_side": 1
+    },
+    "prose": {
+      "total": 7,
+      "full1": 3,
+      "full2": 3,
+      "full_both": 3,
+      "one_short_both": 1,
+      "minimum_2_each_side": 4
+    },
+    "selected": {
+      "total": 3,
+      "full1": 1,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "shuffled": {
+      "total": 1,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "ordered": {
+      "total": 1,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "outward": {
+      "total": 1,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    },
+    "reversed": {
+      "total": 1,
+      "full1": 0,
+      "full2": 0,
+      "full_both": 0,
+      "one_short_both": 0,
+      "minimum_2_each_side": 0
+    }
+  },
+  "items": {
+    "DA4D16": {
+      "batch": "sections",
+      "case": "first-14-previous",
+      "role": "shift",
+      "loci": [
+        [
+          "BH00308",
+          "219009228",
+          3,
+          3,
+          3,
+          "معاشرت"
+        ],
+        [
+          "BH00308",
+          "125019281",
+          3,
+          3,
+          3,
+          "في"
+        ],
+        [
+          "BH00308",
+          "125019285",
+          3,
+          3,
+          3,
+          "في"
+        ],
+        [
+          "BH00053",
+          "642255932",
+          3,
+          3,
+          3,
+          "اينفقره"
+        ],
+        [
+          "BH00053",
+          "642255935",
+          3,
+          3,
+          3,
+          "دين"
+        ],
+        [
+          "BH00308",
+          "219009226",
+          3,
+          3,
+          4,
+          "وتجلي"
+        ]
+      ],
+      "text": "معاشرت في في اينفقره دين وتجلي",
+      "judgments": [
+        [
+          2,
+          3,
+          4,
+          "“In this passage” is a usable prepositional phrase. One “in” is duplicated, and “religion and manifestation” leaves the larger thought open."
+        ],
+        [
+          2,
+          4,
+          5,
+          "This point of religion, reading the unmarked Persian ezafe. The repeated prepositions and final coordinated noun stay open."
+        ]
+      ],
+      "overlap": [
+        4,
+        4
+      ]
+    },
+    "7865D6": {
+      "batch": "sections",
+      "case": "first-14-previous",
+      "role": "previous",
+      "loci": [
+        [
+          "BH00053",
+          "642255932",
+          3,
+          3,
+          3,
+          "اينفقره"
+        ],
+        [
+          "BH00053",
+          "642255935",
+          3,
+          3,
+          3,
+          "دين"
+        ],
+        [
+          "BH00308",
+          "219009226",
+          3,
+          3,
+          4,
+          "وتجلي"
+        ],
+        [
+          "BH00308",
+          "219009228",
+          3,
+          3,
+          3,
+          "معاشرت"
+        ],
+        [
+          "BH00308",
+          "125019281",
+          3,
+          3,
+          3,
+          "في"
+        ],
+        [
+          "BH00308",
+          "125019285",
+          3,
+          3,
+          3,
+          "في"
+        ]
+      ],
+      "text": "اينفقره دين وتجلي معاشرت في في",
+      "judgments": [
+        [
+          2,
+          1,
+          4,
+          "“This portion of religion and the manifestation of fellowship” is a possible coordination. The two final prepositions leave it open."
+        ],
+        [
+          2,
+          1,
+          4,
+          "This point of religion and the manifestation of social interaction, reading consecutive Persian noun phrases. The two final prepositions have no complement."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "F63790": {
+      "batch": "sections",
+      "case": "last-13-selected",
+      "role": "permutation",
+      "loci": [
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00308",
+          "958164551",
+          50,
+          54,
+          54,
+          "است"
+        ],
+        [
+          "BH00308",
+          "958164553",
+          62,
+          73,
+          74,
+          "وبنگارد"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00308",
+          "125019288",
+          16,
+          17,
+          17,
+          "خبير"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ]
+      ],
+      "text": "وانكر است وبنگارد الاصباح خبير العظيم",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "The verbal forms and the words for “dawn,” “aware,” and “great” have no clear syntactic relation in this order."
+        ],
+        [
+          2,
+          2,
+          3,
+          "… is, and may he write. The copula lacks a clear predicate, and the Arabic words on either side do not join cleanly."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "30E60E": {
+      "batch": "sections",
+      "case": "ordinal-12-previous",
+      "role": "previous",
+      "loci": [
+        [
+          "BH00053",
+          "526940690",
+          8,
+          9,
+          9,
+          "باتفاق"
+        ],
+        [
+          "BH00053",
+          "642255931",
+          9,
+          9,
+          9,
+          "بتعليم"
+        ],
+        [
+          "BH00053",
+          "642255932",
+          10,
+          10,
+          10,
+          "مسطور"
+        ],
+        [
+          "BH00053",
+          "642255935",
+          11,
+          13,
+          13,
+          "عالم"
+        ],
+        [
+          "BH00308",
+          "219009226",
+          3,
+          3,
+          4,
+          "وتجلي"
+        ],
+        [
+          "BH00308",
+          "219009228",
+          4,
+          4,
+          4,
+          "با"
+        ]
+      ],
+      "text": "باتفاق بتعليم مسطور عالم وتجلي با",
+      "judgments": [
+        [
+          2,
+          2,
+          5,
+          "“Through a scholar’s written teaching and manifestation” is a possible coordinated phrase. The outer prepositions have unclear attachments."
+        ],
+        [
+          2,
+          2,
+          3,
+          "By written instruction. The words for world and manifestation and the trailing preposition do not attach cleanly."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "C3A864": {
+      "batch": "sections",
+      "case": "ordinal-12-selected",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00308",
+          "125019281",
+          2,
+          2,
+          2,
+          "سوم"
+        ],
+        [
+          "BH00308",
+          "125019281",
+          3,
+          3,
+          3,
+          "في"
+        ],
+        [
+          "BH00308",
+          "125019281",
+          4,
+          4,
+          4,
+          "الخلق"
+        ],
+        [
+          "BH00308",
+          "125019281",
+          5,
+          5,
+          5,
+          "انه"
+        ],
+        [
+          "BH00308",
+          "125019281",
+          6,
+          6,
+          6,
+          "احسن"
+        ],
+        [
+          "BH00308",
+          "125019281",
+          7,
+          7,
+          7,
+          "طراز"
+        ]
+      ],
+      "text": "سوم في الخلق انه احسن طراز",
+      "judgments": [
+        [
+          3,
+          4,
+          6,
+          "“Indeed, it is the finest ornament” is a complete Arabic nominal sentence. The first three words read as a heading, “Third, on creation.”"
+        ],
+        [
+          3,
+          4,
+          6,
+          "Indeed, it is the finest adornment. The preceding words can be read as “third in creation.”"
+        ]
+      ],
+      "overlap": [
+        4,
+        6
+      ]
+    },
+    "4ACC41": {
+      "batch": "sections",
+      "case": "ordinal-12-previous",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00053",
+          "526940690",
+          5,
+          6,
+          6,
+          "عباد"
+        ],
+        [
+          "BH00053",
+          "526940690",
+          6,
+          7,
+          7,
+          "است"
+        ],
+        [
+          "BH00053",
+          "526940690",
+          7,
+          8,
+          8,
+          "لازال"
+        ],
+        [
+          "BH00053",
+          "526940690",
+          8,
+          9,
+          9,
+          "باتفاق"
+        ],
+        [
+          "BH00053",
+          "526940690",
+          9,
+          10,
+          10,
+          "افاق"
+        ],
+        [
+          "BH00053",
+          "526940690",
+          10,
+          11,
+          11,
+          "عالم"
+        ]
+      ],
+      "text": "عباد است لازال باتفاق افاق عالم",
+      "judgments": [
+        [
+          2,
+          3,
+          6,
+          "“Always in concert with the regions of the world” can be read as an open adverbial phrase. The initial words look like the end of a separate predicate."
+        ],
+        [
+          2,
+          3,
+          6,
+          "Ever by agreement of the regions of the world. This adverbial phrase follows a separate predicate ending."
+        ]
+      ],
+      "overlap": [
+        3,
+        6
+      ]
+    },
+    "35C219": {
+      "batch": "sections",
+      "case": "ordinal-12-previous",
+      "role": "shift",
+      "loci": [
+        [
+          "BH00053",
+          "642255935",
+          11,
+          13,
+          13,
+          "عالم"
+        ],
+        [
+          "BH00308",
+          "219009226",
+          3,
+          3,
+          4,
+          "وتجلي"
+        ],
+        [
+          "BH00308",
+          "219009228",
+          4,
+          4,
+          4,
+          "با"
+        ],
+        [
+          "BH00053",
+          "526940690",
+          8,
+          9,
+          9,
+          "باتفاق"
+        ],
+        [
+          "BH00053",
+          "642255931",
+          9,
+          9,
+          9,
+          "بتعليم"
+        ],
+        [
+          "BH00053",
+          "642255932",
+          10,
+          10,
+          10,
+          "مسطور"
+        ]
+      ],
+      "text": "عالم وتجلي با باتفاق بتعليم مسطور",
+      "judgments": [
+        [
+          2,
+          5,
+          6,
+          "“Through written instruction” is a connected phrase. The sequence of prepositions immediately before it has no clear attachment."
+        ],
+        [
+          2,
+          5,
+          6,
+          "By written instruction. The preceding prepositions do not attach cleanly."
+        ]
+      ],
+      "overlap": [
+        5,
+        6
+      ]
+    },
+    "3B37A6": {
+      "batch": "sections",
+      "case": "last-13-selected",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00308",
+          "125019288",
+          11,
+          12,
+          12,
+          "خذوها"
+        ],
+        [
+          "BH00308",
+          "125019288",
+          12,
+          13,
+          13,
+          "امرا"
+        ],
+        [
+          "BH00308",
+          "125019288",
+          13,
+          14,
+          14,
+          "من"
+        ],
+        [
+          "BH00308",
+          "125019288",
+          14,
+          15,
+          15,
+          "لدن"
+        ],
+        [
+          "BH00308",
+          "125019288",
+          15,
+          16,
+          16,
+          "امر"
+        ],
+        [
+          "BH00308",
+          "125019288",
+          16,
+          17,
+          17,
+          "خبير"
+        ]
+      ],
+      "text": "خذوها امرا من لدن امر خبير",
+      "judgments": [
+        [
+          3,
+          1,
+          6,
+          "“Take it as a command from an informed commander” is a complete Arabic imperative with a source phrase."
+        ],
+        [
+          3,
+          1,
+          6,
+          "Take it as a command from the command of someone well informed. The object, its description, and the source all fit."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "20D056": {
+      "batch": "sections",
+      "case": "last-13-previous",
+      "role": "previous",
+      "loci": [
+        [
+          "BH00053",
+          "642255931",
+          87,
+          96,
+          96,
+          "العالمين"
+        ],
+        [
+          "BH00053",
+          "642255934",
+          73,
+          80,
+          80,
+          "يكبحر"
+        ],
+        [
+          "BH00053",
+          "642255936",
+          36,
+          44,
+          44,
+          "نازل"
+        ],
+        [
+          "BH00308",
+          "219009227",
+          62,
+          66,
+          66,
+          "سازند"
+        ],
+        [
+          "BH00308",
+          "219009220",
+          28,
+          31,
+          31,
+          "للغافلين"
+        ],
+        [
+          "BH00308",
+          "125019284",
+          28,
+          33,
+          33,
+          "نمانند"
+        ]
+      ],
+      "text": "العالمين يكبحر نازل سازند للغافلين نمانند",
+      "judgments": [
+        [
+          3,
+          2,
+          4,
+          "“May they send down a sea” is a Persian clause. The first word is a separate Arabic genitive form, and the closing words begin another thought."
+        ],
+        [
+          3,
+          2,
+          5,
+          "Let them send down a sea for the heedless. The Persian verb takes a preceding object and an Arabic beneficiary. The next verb changes the construction."
+        ]
+      ],
+      "overlap": [
+        2,
+        4
+      ]
+    },
+    "976167": {
+      "batch": "sections",
+      "case": "ordinal-12-previous",
+      "role": "permutation",
+      "loci": [
+        [
+          "BH00053",
+          "526940690",
+          8,
+          9,
+          9,
+          "باتفاق"
+        ],
+        [
+          "BH00308",
+          "219009228",
+          4,
+          4,
+          4,
+          "با"
+        ],
+        [
+          "BH00308",
+          "219009226",
+          3,
+          3,
+          4,
+          "وتجلي"
+        ],
+        [
+          "BH00053",
+          "642255932",
+          10,
+          10,
+          10,
+          "مسطور"
+        ],
+        [
+          "BH00053",
+          "642255931",
+          9,
+          9,
+          9,
+          "بتعليم"
+        ],
+        [
+          "BH00053",
+          "642255935",
+          11,
+          13,
+          13,
+          "عالم"
+        ]
+      ],
+      "text": "باتفاق با وتجلي مسطور بتعليم عالم",
+      "judgments": [
+        [
+          2,
+          5,
+          6,
+          "“Through a scholar’s teaching” forms a prepositional phrase. The preceding prepositions and the words for “manifestation” and “written” have unclear attachments."
+        ],
+        [
+          2,
+          3,
+          6,
+          "And a manifestation written down through a scholar’s instruction. The two initial prepositions do not attach cleanly."
+        ]
+      ],
+      "overlap": [
+        5,
+        6
+      ]
+    },
+    "693B12": {
+      "batch": "sections",
+      "case": "last-13-previous",
+      "role": "permutation",
+      "loci": [
+        [
+          "BH00053",
+          "642255931",
+          87,
+          96,
+          96,
+          "العالمين"
+        ],
+        [
+          "BH00053",
+          "642255934",
+          73,
+          80,
+          80,
+          "يكبحر"
+        ],
+        [
+          "BH00308",
+          "125019284",
+          28,
+          33,
+          33,
+          "نمانند"
+        ],
+        [
+          "BH00308",
+          "219009220",
+          28,
+          31,
+          31,
+          "للغافلين"
+        ],
+        [
+          "BH00053",
+          "642255936",
+          36,
+          44,
+          44,
+          "نازل"
+        ],
+        [
+          "BH00308",
+          "219009227",
+          62,
+          66,
+          66,
+          "سازند"
+        ]
+      ],
+      "text": "العالمين يكبحر نمانند للغافلين نازل سازند",
+      "judgments": [
+        [
+          3,
+          4,
+          6,
+          "“May they send it down for the heedless” reads as a Persian clause with an Arabic prepositional phrase. The earlier words do not join it clearly."
+        ],
+        [
+          3,
+          4,
+          6,
+          "Let them send it down for the heedless. The beneficiary is in Arabic and the verb in Persian. The opening words have no clear role in the clause."
+        ]
+      ],
+      "overlap": [
+        4,
+        6
+      ]
+    },
+    "1706EE": {
+      "batch": "sections",
+      "case": "first-14-selected",
+      "role": "shift",
+      "loci": [
+        [
+          "BH00668",
+          "163821561",
+          3,
+          3,
+          3,
+          "استقامت"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          3,
+          3,
+          3,
+          "علوم"
+        ],
+        [
+          "BH00668",
+          "163821564",
+          3,
+          3,
+          3,
+          "در"
+        ],
+        [
+          "BH00308",
+          "125019289",
+          3,
+          3,
+          3,
+          "در"
+        ],
+        [
+          "BH00308",
+          "958164552",
+          3,
+          3,
+          3,
+          "دانائي"
+        ],
+        [
+          "BH00668",
+          "453944469",
+          3,
+          3,
+          3,
+          "كه"
+        ]
+      ],
+      "text": "استقامت علوم در در دانائي كه",
+      "judgments": [
+        [
+          2,
+          1,
+          3,
+          "“The steadfastness of the sciences in …” opens a phrase. The repeated preposition interrupts it, and what follows opens another phrase."
+        ],
+        [
+          2,
+          4,
+          6,
+          "In wisdom, which … The dependent thought remains open, and the doubled preposition disrupts the preceding phrase."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "18AFA2": {
+      "batch": "sections",
+      "case": "first-14-selected",
+      "role": "permutation",
+      "loci": [
+        [
+          "BH00668",
+          "453944469",
+          3,
+          3,
+          3,
+          "كه"
+        ],
+        [
+          "BH00668",
+          "163821564",
+          3,
+          3,
+          3,
+          "در"
+        ],
+        [
+          "BH00668",
+          "163821561",
+          3,
+          3,
+          3,
+          "استقامت"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          3,
+          3,
+          3,
+          "علوم"
+        ],
+        [
+          "BH00308",
+          "125019289",
+          3,
+          3,
+          3,
+          "در"
+        ],
+        [
+          "BH00308",
+          "958164552",
+          3,
+          3,
+          3,
+          "دانائي"
+        ]
+      ],
+      "text": "كه در استقامت علوم در دانائي",
+      "judgments": [
+        [
+          2,
+          1,
+          6,
+          "“That in the steadfastness of the sciences in wisdom …” can be read as nested prepositional phrases inside an unfinished dependent clause."
+        ],
+        [
+          2,
+          1,
+          6,
+          "That, in the soundness of the sciences, in wisdom … The phrases can modify a predicate that is still missing."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "E1DE75": {
+      "batch": "sections",
+      "case": "last-13-selected",
+      "role": "selected",
+      "loci": [
+        [
+          "BH00308",
+          "125019288",
+          16,
+          17,
+          17,
+          "خبير"
+        ],
+        [
+          "BH00308",
+          "958164551",
+          50,
+          54,
+          54,
+          "است"
+        ],
+        [
+          "BH00308",
+          "958164553",
+          62,
+          73,
+          74,
+          "وبنگارد"
+        ],
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ]
+      ],
+      "text": "خبير است وبنگارد وانكر الاصباح العظيم",
+      "judgments": [
+        [
+          3,
+          4,
+          6,
+          "“And he denied the great dawn” is an Arabic clause. The preceding Persian words have their own predicates."
+        ],
+        [
+          3,
+          4,
+          6,
+          "And he denied the great dawn. The preceding Persian words give a separate predicate and an instruction to write."
+        ]
+      ],
+      "overlap": [
+        4,
+        6
+      ]
+    },
+    "E589A0": {
+      "batch": "sections",
+      "case": "first-14-selected",
+      "role": "selected",
+      "loci": [
+        [
+          "BH00308",
+          "125019289",
+          3,
+          3,
+          3,
+          "در"
+        ],
+        [
+          "BH00308",
+          "958164552",
+          3,
+          3,
+          3,
+          "دانائي"
+        ],
+        [
+          "BH00668",
+          "453944469",
+          3,
+          3,
+          3,
+          "كه"
+        ],
+        [
+          "BH00668",
+          "163821561",
+          3,
+          3,
+          3,
+          "استقامت"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          3,
+          3,
+          3,
+          "علوم"
+        ],
+        [
+          "BH00668",
+          "163821564",
+          3,
+          3,
+          3,
+          "در"
+        ]
+      ],
+      "text": "در دانائي كه استقامت علوم در",
+      "judgments": [
+        [
+          2,
+          1,
+          6,
+          "“In wisdom, that the steadfastness of the sciences in …” opens a dependent thought. The final preposition still needs a complement."
+        ],
+        [
+          2,
+          3,
+          6,
+          "That the soundness of the sciences is in … The last preposition requires a complement."
+        ]
+      ],
+      "overlap": [
+        3,
+        6
+      ]
+    },
+    "920B3C": {
+      "batch": "sections",
+      "case": "ordinal-12-selected",
+      "role": "selected",
+      "loci": [
+        [
+          "BH00308",
+          "125019281",
+          5,
+          5,
+          5,
+          "انه"
+        ],
+        [
+          "BH00308",
+          "125019285",
+          6,
+          6,
+          6,
+          "باب"
+        ],
+        [
+          "BH00308",
+          "125019289",
+          7,
+          8,
+          8,
+          "عباد"
+        ],
+        [
+          "BH00308",
+          "958164552",
+          8,
+          8,
+          8,
+          "است"
+        ],
+        [
+          "BH00668",
+          "453944469",
+          3,
+          3,
+          3,
+          "كه"
+        ],
+        [
+          "BH00668",
+          "163821561",
+          4,
+          4,
+          4,
+          "بر"
+        ]
+      ],
+      "text": "انه باب عباد است كه بر",
+      "judgments": [
+        [
+          3,
+          1,
+          4,
+          "“It is the gate of the servants,” with an Arabic opening and a Persian copula. The last two words begin an unfinished relative clause."
+        ],
+        [
+          3,
+          1,
+          3,
+          "Indeed, it is a gate of servants. The remaining Persian words end on a preposition."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "24CD07": {
+      "batch": "sections",
+      "case": "last-13-selected",
+      "role": "shift",
+      "loci": [
+        [
+          "BH00668",
+          "453944460",
+          30,
+          34,
+          35,
+          "وانكر"
+        ],
+        [
+          "BH00668",
+          "163821562",
+          68,
+          70,
+          70,
+          "الاصباح"
+        ],
+        [
+          "BH00668",
+          "163821563",
+          80,
+          91,
+          91,
+          "العظيم"
+        ],
+        [
+          "BH00308",
+          "125019288",
+          16,
+          17,
+          17,
+          "خبير"
+        ],
+        [
+          "BH00308",
+          "958164551",
+          50,
+          54,
+          54,
+          "است"
+        ],
+        [
+          "BH00308",
+          "958164553",
+          62,
+          73,
+          74,
+          "وبنگارد"
+        ]
+      ],
+      "text": "وانكر الاصباح العظيم خبير است وبنگارد",
+      "judgments": [
+        [
+          3,
+          1,
+          3,
+          "“And he denied the great dawn” is an Arabic clause. The following Persian words open a separate thought."
+        ],
+        [
+          3,
+          1,
+          3,
+          "And he denied the great dawn. The remaining Persian words give a separate predicate and an instruction to write."
+        ]
+      ],
+      "overlap": [
+        1,
+        3
+      ]
+    },
+    "8E1566": {
+      "batch": "sections",
+      "case": "first-14-previous",
+      "role": "permutation",
+      "loci": [
+        [
+          "BH00308",
+          "219009228",
+          3,
+          3,
+          3,
+          "معاشرت"
+        ],
+        [
+          "BH00308",
+          "125019285",
+          3,
+          3,
+          3,
+          "في"
+        ],
+        [
+          "BH00308",
+          "125019281",
+          3,
+          3,
+          3,
+          "في"
+        ],
+        [
+          "BH00308",
+          "219009226",
+          3,
+          3,
+          4,
+          "وتجلي"
+        ],
+        [
+          "BH00053",
+          "642255932",
+          3,
+          3,
+          3,
+          "اينفقره"
+        ],
+        [
+          "BH00053",
+          "642255935",
+          3,
+          3,
+          3,
+          "دين"
+        ]
+      ],
+      "text": "معاشرت في في وتجلي اينفقره دين",
+      "judgments": [
+        [
+          2,
+          4,
+          6,
+          "“And the manifestation of this portion of religion” is a possible Persian noun phrase. The doubled preposition before it breaks the opening."
+        ],
+        [
+          2,
+          4,
+          6,
+          "And the manifestation of this point of religion, reading the unmarked Persian ezafes. The repeated Arabic prepositions break the opening."
+        ]
+      ],
+      "overlap": [
+        4,
+        6
+      ]
+    },
+    "426E44": {
+      "batch": "sections",
+      "case": "ordinal-12-selected",
+      "role": "shift",
+      "loci": [
+        [
+          "BH00308",
+          "958164552",
+          8,
+          8,
+          8,
+          "است"
+        ],
+        [
+          "BH00668",
+          "453944469",
+          3,
+          3,
+          3,
+          "كه"
+        ],
+        [
+          "BH00668",
+          "163821561",
+          4,
+          4,
+          4,
+          "بر"
+        ],
+        [
+          "BH00308",
+          "125019281",
+          5,
+          5,
+          5,
+          "انه"
+        ],
+        [
+          "BH00308",
+          "125019285",
+          6,
+          6,
+          6,
+          "باب"
+        ],
+        [
+          "BH00308",
+          "125019289",
+          7,
+          8,
+          8,
+          "عباد"
+        ]
+      ],
+      "text": "است كه بر انه باب عباد",
+      "judgments": [
+        [
+          3,
+          4,
+          6,
+          "“Indeed, it is the gate of the servants” is an Arabic nominal sentence. The first three words form a dangling Persian opening."
+        ],
+        [
+          3,
+          4,
+          6,
+          "Indeed, it is a gate of servants. The opening Persian words end on a preposition."
+        ]
+      ],
+      "overlap": [
+        4,
+        6
+      ]
+    },
+    "D1BA9E": {
+      "batch": "sections",
+      "case": "first-14-selected",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00308",
+          "125019289",
+          1,
+          1,
+          1,
+          "طراز"
+        ],
+        [
+          "BH00308",
+          "125019289",
+          2,
+          2,
+          2,
+          "پنجم"
+        ],
+        [
+          "BH00308",
+          "125019289",
+          3,
+          3,
+          3,
+          "در"
+        ],
+        [
+          "BH00308",
+          "125019289",
+          4,
+          4,
+          4,
+          "حفظ"
+        ],
+        [
+          "BH00308",
+          "125019289",
+          5,
+          5,
+          6,
+          "وصيانت"
+        ],
+        [
+          "BH00308",
+          "125019289",
+          6,
+          7,
+          7,
+          "مقامات"
+        ]
+      ],
+      "text": "طراز پنجم در حفظ وصيانت مقامات",
+      "judgments": [
+        [
+          2,
+          1,
+          6,
+          "“The fifth ornament, on safeguarding and preserving the stations” forms a connected heading."
+        ],
+        [
+          2,
+          1,
+          6,
+          "Fifth adornment, on preserving and safeguarding the stations. The subject of the heading is clear."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "AC829B": {
+      "batch": "sections",
+      "case": "last-13-previous",
+      "role": "shift",
+      "loci": [
+        [
+          "BH00308",
+          "219009227",
+          62,
+          66,
+          66,
+          "سازند"
+        ],
+        [
+          "BH00308",
+          "219009220",
+          28,
+          31,
+          31,
+          "للغافلين"
+        ],
+        [
+          "BH00308",
+          "125019284",
+          28,
+          33,
+          33,
+          "نمانند"
+        ],
+        [
+          "BH00053",
+          "642255931",
+          87,
+          96,
+          96,
+          "العالمين"
+        ],
+        [
+          "BH00053",
+          "642255934",
+          73,
+          80,
+          80,
+          "يكبحر"
+        ],
+        [
+          "BH00053",
+          "642255936",
+          36,
+          44,
+          44,
+          "نازل"
+        ]
+      ],
+      "text": "سازند للغافلين نمانند العالمين يكبحر نازل",
+      "judgments": [
+        [
+          2,
+          5,
+          6,
+          "“A sea sent down” can be read as a Persian noun phrase. The opening verbs and the Arabic genitive form fail to attach to it."
+        ],
+        [
+          2,
+          1,
+          2,
+          "… let them make it for the heedless. The opening verb takes the Arabic beneficiary, while the remaining words do not form a clear continuation."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "94CB6B": {
+      "batch": "sections",
+      "case": "ordinal-12-selected",
+      "role": "permutation",
+      "loci": [
+        [
+          "BH00668",
+          "453944469",
+          3,
+          3,
+          3,
+          "كه"
+        ],
+        [
+          "BH00308",
+          "125019289",
+          7,
+          8,
+          8,
+          "عباد"
+        ],
+        [
+          "BH00308",
+          "125019285",
+          6,
+          6,
+          6,
+          "باب"
+        ],
+        [
+          "BH00308",
+          "958164552",
+          8,
+          8,
+          8,
+          "است"
+        ],
+        [
+          "BH00308",
+          "125019281",
+          5,
+          5,
+          5,
+          "انه"
+        ],
+        [
+          "BH00668",
+          "163821561",
+          4,
+          4,
+          4,
+          "بر"
+        ]
+      ],
+      "text": "كه عباد باب است انه بر",
+      "judgments": [
+        [
+          2,
+          1,
+          4,
+          "“That the servants are a gate” is an open Persian subordinate clause, albeit an unusual predication. The last two words begin an unattached expression."
+        ],
+        [
+          2,
+          1,
+          4,
+          "That the servants are the gate, taking “servants” collectively with the singular verb. The following words remain unattached."
+        ]
+      ],
+      "overlap": [
+        1,
+        4
+      ]
+    },
+    "8C4B08": {
+      "batch": "sections",
+      "case": "first-14-previous",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00053",
+          "642255932",
+          1,
+          1,
+          1,
+          "اشراق"
+        ],
+        [
+          "BH00053",
+          "642255932",
+          2,
+          2,
+          2,
+          "هشتم"
+        ],
+        [
+          "BH00053",
+          "642255932",
+          3,
+          3,
+          3,
+          "اينفقره"
+        ],
+        [
+          "BH00053",
+          "642255932",
+          4,
+          4,
+          4,
+          "از"
+        ],
+        [
+          "BH00053",
+          "642255932",
+          5,
+          5,
+          5,
+          "قلم"
+        ],
+        [
+          "BH00053",
+          "642255932",
+          6,
+          6,
+          6,
+          "اعلي"
+        ]
+      ],
+      "text": "اشراق هشتم اينفقره از قلم اعلي",
+      "judgments": [
+        [
+          2,
+          3,
+          6,
+          "“This passage from the Most Exalted Pen” is a connected expression with its verb unstated. The opening two words read as a heading."
+        ],
+        [
+          2,
+          3,
+          6,
+          "This passage from the Most Exalted Pen. It follows the heading “Eighth Illumination” and gives the source without a finite verb."
+        ]
+      ],
+      "overlap": [
+        3,
+        6
+      ]
+    },
+    "8A2CCC": {
+      "batch": "sections",
+      "case": "last-13-previous",
+      "role": "prose",
+      "loci": [
+        [
+          "BH00053",
+          "642255931",
+          82,
+          89,
+          89,
+          "بهائي"
+        ],
+        [
+          "BH00053",
+          "642255931",
+          83,
+          90,
+          91,
+          "وعنايتي"
+        ],
+        [
+          "BH00053",
+          "642255931",
+          84,
+          92,
+          93,
+          "ورحمتي"
+        ],
+        [
+          "BH00053",
+          "642255931",
+          85,
+          94,
+          94,
+          "التي"
+        ],
+        [
+          "BH00053",
+          "642255931",
+          86,
+          95,
+          95,
+          "سبقت"
+        ],
+        [
+          "BH00053",
+          "642255931",
+          87,
+          96,
+          96,
+          "العالمين"
+        ]
+      ],
+      "text": "بهائي وعنايتي ورحمتي التي سبقت العالمين",
+      "judgments": [
+        [
+          2,
+          1,
+          6,
+          "“My splendor, my care, and my mercy, which preceded all worlds” is a coordinated expression with a relative clause. There is no main predicate."
+        ],
+        [
+          2,
+          1,
+          6,
+          "My splendor, my care, and my mercy that preceded all the worlds. The relative clause completes a coordinated noun phrase."
+        ]
+      ],
+      "overlap": [
+        1,
+        6
+      ]
+    },
+    "3D413B": {
+      "batch": "chains",
+      "case": "b1016d17ba30bd70094882c566828e559d8bb4113e390e36929eda93a4d76a8c",
+      "role": "shuffled",
+      "loci": [
+        [
+          "BH09920",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH03361",
+          3,
+          47,
+          53,
+          53,
+          "العلي"
+        ],
+        [
+          "BH08853",
+          1,
+          14,
+          14,
+          14,
+          "رضوانك"
+        ],
+        [
+          "BH04746",
+          2,
+          71,
+          79,
+          79,
+          "العلي"
+        ],
+        [
+          "BH07689",
+          3,
+          2,
+          3,
+          3,
+          "انت"
+        ],
+        [
+          "BH09870",
+          2,
+          30,
+          32,
+          32,
+          "العلي"
+        ]
+      ],
+      "text": "الاقدس العلي رضوانك العلي انت العلي",
+      "judgments": [
+        [
+          3,
+          5,
+          6,
+          "“You are the Exalted.” The earlier titles and “your exalted good pleasure” are separate expressions."
+        ],
+        [
+          3,
+          5,
+          6,
+          "You are the Most High. The preceding words are epithets and a phrase about Your good pleasure."
+        ]
+      ],
+      "overlap": [
+        5,
+        6
+      ]
+    },
+    "6614DA": {
+      "batch": "chains",
+      "case": "b1016d17ba30bd70094882c566828e559d8bb4113e390e36929eda93a4d76a8c",
+      "role": "ordered",
+      "loci": [
+        [
+          "BH03361",
+          3,
+          47,
+          53,
+          53,
+          "العلي"
+        ],
+        [
+          "BH04746",
+          2,
+          71,
+          79,
+          79,
+          "العلي"
+        ],
+        [
+          "BH09920",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH09870",
+          2,
+          30,
+          32,
+          32,
+          "العلي"
+        ],
+        [
+          "BH08853",
+          1,
+          14,
+          14,
+          14,
+          "رضوانك"
+        ],
+        [
+          "BH07689",
+          3,
+          2,
+          3,
+          3,
+          "انت"
+        ]
+      ],
+      "text": "العلي العلي الاقدس العلي رضوانك انت",
+      "judgments": [
+        [
+          1,
+          0,
+          0,
+          "The repeated exalted and holy titles and the closing words “your good pleasure” and “you” have no clear shared predication."
+        ],
+        [
+          1,
+          0,
+          0,
+          "Repeated exalted and holy epithets, plus “Your good pleasure” and “You.” Their ordering leaves no clear clause."
+        ]
+      ],
+      "overlap": [
+        0,
+        0
+      ]
+    },
+    "165FE7": {
+      "batch": "chains",
+      "case": "b1016d17ba30bd70094882c566828e559d8bb4113e390e36929eda93a4d76a8c",
+      "role": "prose",
+      "loci": [
+        [
+          "BH03361",
+          3,
+          44,
+          50,
+          50,
+          "بما"
+        ],
+        [
+          "BH03361",
+          3,
+          45,
+          51,
+          51,
+          "عرفتنا"
+        ],
+        [
+          "BH03361",
+          3,
+          46,
+          52,
+          52,
+          "نفسك"
+        ],
+        [
+          "BH03361",
+          3,
+          47,
+          53,
+          53,
+          "العلي"
+        ],
+        [
+          "BH03361",
+          3,
+          48,
+          54,
+          54,
+          "الابهي"
+        ],
+        [
+          "BH03361",
+          3,
+          49,
+          55,
+          55,
+          "نحن"
+        ]
+      ],
+      "text": "بما عرفتنا نفسك العلي الابهي نحن",
+      "judgments": [
+        [
+          2,
+          1,
+          5,
+          "“For having made known to us your exalted, most glorious Self” is a dependent clause. The final “we” opens a further thought."
+        ],
+        [
+          2,
+          1,
+          5,
+          "Because You made Yourself known to us, the Most High, the Most Glorious. The phrase is dependent, and the final “we” starts another thought."
+        ]
+      ],
+      "overlap": [
+        1,
+        5
+      ]
+    },
+    "07A1B2": {
+      "batch": "chains",
+      "case": "b1016d17ba30bd70094882c566828e559d8bb4113e390e36929eda93a4d76a8c",
+      "role": "outward",
+      "loci": [
+        [
+          "BH03361",
+          3,
+          46,
+          52,
+          52,
+          "نفسك"
+        ],
+        [
+          "BH04746",
+          2,
+          70,
+          78,
+          78,
+          "ربي"
+        ],
+        [
+          "BH09920",
+          1,
+          2,
+          2,
+          2,
+          "الله"
+        ],
+        [
+          "BH09870",
+          2,
+          29,
+          31,
+          31,
+          "نفسك"
+        ],
+        [
+          "BH08853",
+          1,
+          13,
+          13,
+          13,
+          "في"
+        ],
+        [
+          "BH07689",
+          3,
+          1,
+          1,
+          2,
+          "وانك"
+        ]
+      ],
+      "text": "نفسك ربي الله نفسك في وانك",
+      "judgments": [
+        [
+          3,
+          2,
+          3,
+          "“My Lord is God” is an Arabic nominal sentence. The surrounding words for “your self” and the trailing particles remain unattached."
+        ],
+        [
+          3,
+          2,
+          3,
+          "My Lord is God. The surrounding words for “yourself” and the final particles do not fit that sentence."
+        ]
+      ],
+      "overlap": [
+        2,
+        3
+      ]
+    },
+    "73F8F2": {
+      "batch": "chains",
+      "case": "b1016d17ba30bd70094882c566828e559d8bb4113e390e36929eda93a4d76a8c",
+      "role": "reversed",
+      "loci": [
+        [
+          "BH07689",
+          3,
+          2,
+          3,
+          3,
+          "انت"
+        ],
+        [
+          "BH08853",
+          1,
+          14,
+          14,
+          14,
+          "رضوانك"
+        ],
+        [
+          "BH09870",
+          2,
+          30,
+          32,
+          32,
+          "العلي"
+        ],
+        [
+          "BH09920",
+          1,
+          3,
+          3,
+          3,
+          "الاقدس"
+        ],
+        [
+          "BH04746",
+          2,
+          71,
+          79,
+          79,
+          "العلي"
+        ],
+        [
+          "BH03361",
+          3,
+          47,
+          53,
+          53,
+          "العلي"
+        ]
+      ],
+      "text": "انت رضوانك العلي الاقدس العلي العلي",
+      "judgments": [
+        [
+          2,
+          2,
+          4,
+          "“Your exalted, most holy good pleasure” is a noun phrase. The initial pronoun and the repeated titles leave the larger predication unclear."
+        ],
+        [
+          2,
+          2,
+          4,
+          "Your exalted, most holy good pleasure. The initial pronoun and repeated final epithets leave the larger thought unclear."
+        ]
+      ],
+      "overlap": [
+        2,
+        4
+      ]
+    }
+  }
+}
