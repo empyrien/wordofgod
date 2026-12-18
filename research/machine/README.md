@@ -2,6 +2,8 @@
 
 17 December 2026 · [Fixed plan](https://github.com/empyrien/wordofgod/blob/f003630c4bcb8808b3c303fcf51224f2e8f38a20/research/machine/plan.md) · [Supplementary checks](checks-plan.md) · [Measurements](screen.json) · [Source audit](audit.json)
 
+**Taking stock.** [How one repeated name connects three figures](stock.md). The shifts of −4 and +20 can be reconstructed from the placements of identical names. A separate test of seven word distances yielded no connected reading.
+
 **Follow-up on the counting rule.** [When does “all things” become nineteen?](switches.md) The tradition quoted in BB00045 ¶21 does say “without repetition.” I missed that wording in the first report. The worked example uses four different letters, so it leaves open whether to omit repeated groups or repeated letters. The new study separates the two and checks the proposed switches in Bahá’u’lláh’s Writings.
 
 The Báb gives readers instructions that change what counts as a number. A particularly revealing one asks the reader to disregard repeated letters. In a pair of Qur’ánic openings cited together by Bahá’u’lláh, this changes the contribution of the second from **271 to 200**. The two together then give **361**. This is a proposed reading of a known tradition. The source does not explicitly apply the instruction there.

@@ -9,6 +9,8 @@
 * [The nineteen places selected by the nine interior numbers](#following-the-nine-numbers)
 * [All eleven sets of nineteen](#all-eleven-lines)
 
+**Later test.** [Can repeated names recover the two numerical changes when the values beside the words are hidden?](stock.md) The line changes were recovered and the return to nineteen was checked both with and without figure 5.
+
 ## The two directions
 
 In [BB00005 ¶1151](https://portlandiator.github.io/PI_browser/?id=BB00005&paragraph=1151&lang=original) the Báb names the first line of hāʾ by the number of العلم, and the last line of wāw by the number of المقت. He continues **ما بينهما تسعة عشر أسماء**. A plain working gloss is “between them are nineteen names.” Compare the opening lines on [printed p. 351](https://bayanic.com/lib/scan/sacred/Point/PanjModes/panj354.jpg), [H-Bahai’s scan of the same page](https://www.h-net.org/~bahai/areprint/bab/M-R/panj/ps351.gif) and [Ocean of Lights](https://oceanoflights.org/bab-japa-11-11-fa/). We retain nineteen. We do not silently reduce it to nine.
