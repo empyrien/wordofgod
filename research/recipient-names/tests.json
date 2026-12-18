@@ -1,0 +1,118 @@
+{
+ "texts": 6869,
+ "by_author": {
+  "BB": 194,
+  "BH": 6675
+ },
+ "names": 231,
+ "deals": 9999,
+ "results": {
+  "1": {
+   "texts_that_hit": 0,
+   "hits": 0,
+   "different_recipients": 0,
+   "score": 0.0,
+   "chance_mean": 1.14,
+   "chance_sd": 2.96,
+   "p": 1.0,
+   "adjusted_p": 1
+  },
+  "2": {
+   "texts_that_hit": 2,
+   "hits": 2,
+   "different_recipients": 2,
+   "score": 15.59,
+   "chance_mean": 5.36,
+   "chance_sd": 6.15,
+   "p": 0.1271,
+   "adjusted_p": 0.8897
+  },
+  "3": {
+   "texts_that_hit": 54,
+   "hits": 56,
+   "different_recipients": 20,
+   "score": 222.83,
+   "chance_mean": 218.64,
+   "chance_sd": 27.43,
+   "p": 0.4317,
+   "adjusted_p": 1
+  },
+  "4": {
+   "texts_that_hit": 83,
+   "hits": 83,
+   "different_recipients": 31,
+   "score": 294.64,
+   "chance_mean": 268.34,
+   "chance_sd": 28.91,
+   "p": 0.1802,
+   "adjusted_p": 1
+  },
+  "5": {
+   "texts_that_hit": 0,
+   "hits": 0,
+   "different_recipients": 0,
+   "score": 0.0,
+   "chance_mean": 0.44,
+   "chance_sd": 1.95,
+   "p": 1.0,
+   "adjusted_p": 1
+  },
+  "6": {
+   "texts_that_hit": 41,
+   "hits": 41,
+   "different_recipients": 24,
+   "score": 162.46,
+   "chance_mean": 177.85,
+   "chance_sd": 26.68,
+   "p": 0.714,
+   "adjusted_p": 1
+  },
+  "7": {
+   "texts_that_hit": 3,
+   "hits": 3,
+   "different_recipients": 2,
+   "score": 24.42,
+   "chance_mean": 11.78,
+   "chance_sd": 5.3,
+   "p": 0.0684,
+   "adjusted_p": 0.5472
+  },
+  "8": {
+   "texts_that_hit": 0,
+   "hits": 0,
+   "different_recipients": 0,
+   "score": 0,
+   "chance_mean": 0.0,
+   "chance_sd": 0.0,
+   "p": 1.0,
+   "adjusted_p": 1
+  }
+ },
+ "sensitivity": {
+  "1": {
+   "texts_long_enough": 4088,
+   "planted_needed": 2,
+   "share": 0.0005
+  },
+  "2": {
+   "texts_long_enough": 4088,
+   "planted_needed": 3,
+   "share": 0.0007
+  },
+  "3": {
+   "texts_long_enough": 6852,
+   "planted_needed": 14,
+   "share": 0.002
+  },
+  "4": {
+   "texts_long_enough": 6844,
+   "planted_needed": 14,
+   "share": 0.002
+  },
+  "5": {
+   "texts_long_enough": 6869,
+   "planted_needed": 2,
+   "share": 0.0003
+  }
+ }
+}

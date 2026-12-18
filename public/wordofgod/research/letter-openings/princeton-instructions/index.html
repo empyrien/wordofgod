@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/letter-openings/princeton-instructions/">
+<meta name="description" content="The instructions and twelve places given to the two readers of Princeton 41.">
+<title>Reading task: twelve groups of detached letters in Princeton 41 · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Reading task: twelve groups of detached letters in Princeton 41</h1>
+<p>You are an independent reader. The manuscript is a long Arabic work in chapters. Each chapter opens with a heading, often in red, the invocation «بسم الله الرحمن الرحيم», a verse from the Qur&#39;an&#39;s Sura of Joseph, and then a short group of detached letters like those that open some suras of the Qur&#39;an. Find that group at the head of each chapter below and write down the letters the scribe wrote. No reading is offered. A group may be missing. Nobody needs a particular answer.</p>
+<h2>Looking</h2>
+<p>Use the app&#39;s browser pane (<code>mcp__Claude_Browser__*</code> tools). Open your own tab once with <code>tabs_create</code> and pass its <code>tabId</code> in every call, because another reader uses the same browser. Do not download or save images, and open no other website.</p>
+<ol>
+<li>Go to <code>https://figgy.princeton.edu/iiif/lookup/ark:/88435/m613n2720</code>. It is a list of 200 images. With <code>javascript_tool</code> read the address of image N (counted from 1): <code>JSON.parse(document.body.innerText).sequences[0].canvases[N-1].images[0].resource.service[&#39;@id&#39;]</code>. Read all the addresses you need at once.</li>
+<li>Each image is an open spread with the right-hand page first. Any part can be enlarged by the address: <code>&lt;address&gt;/pct:&lt;x&gt;,&lt;y&gt;,&lt;w&gt;,&lt;h&gt;/&lt;pixels wide&gt;,/0/default.jpg</code>, with x, y, w and h in percent from the top-left corner. <code>/pct:50,0,50,100/1000,/0/default.jpg</code> is the right-hand page, <code>/pct:0,0,50,100/1000,/0/default.jpg</code> the left-hand page, <code>/pct:50,30,30,12/1400,/0/default.jpg</code> a band of two or three lines. Take a screenshot after each address loads.</li>
+</ol>
+<p>The image numbers below are estimates and can be off by several images. Find the chapter by the words before and after the letters. Then enlarge the letters tightly, and decide from the enlargement.</p>
+<h2>Judging the letters</h2>
+<p>Dots matter. A stroke or madda above the group is not a letter, and neither is a divider between verses. For the last letter, compare the same letter in ordinary words on the page: a final <em>ṣād</em> has a closed loop before its bowl, a final <em>sīn</em> has teeth or a flat stroke, and a final <em>mīm</em> can end in a long tail that looks like <em>rāʾ</em>. Do not decide from what the Qur&#39;an has, or from what another chapter has.</p>
+<p>Look only at these instructions and the photographs. Do not read other files and do not search the web.</p>
+<h2>Output</h2>
+<p>One JSON file at the path you were given: <code>{&quot;reader&quot;: &quot;label&quot;, &quot;places&quot;: [{&quot;id&quot;: &quot;q01&quot;, &quot;letters&quot;: &quot;ا ل م&quot;, &quot;signs&quot;: &quot;...&quot;, &quot;where&quot;: &quot;image 13, right page, line 4&quot;, &quot;confidence&quot;: &quot;high&quot;, &quot;note&quot;: &quot;&quot;}]}</code>. Letters in order with spaces, <code>?</code> for one you cannot identify, empty if there are none, <code>&quot;unread&quot;</code> if you did not find the place. Every id once. Reply with a two-line summary.</p>
+<h2>Places</h2>
+<ul>
+<li><strong>q01</strong>: near image 13. The words before end «وَ الشَّمْسَ وَ الْقَمَرَ رَأَيْتُهُمْ لِي سَاجِدِينَ». The words after begin «إِنَّا نحن قد أَريناه في الرّؤيا تلك»</li>
+<li><strong>q02</strong>: near image 27. The words before end «لَتُنَبِّئَنَّهُمْ بِأَمْرِهِمْ هَذَا وَ هُمْ لَا يَشْعُرُونَ». The words after begin «اللّه قد أَنزل الكتاب فيه تبيان كلّ»</li>
+<li><strong>q03</strong>: near image 29. The words before end «وَ جَاءُوا أَبَاهُمْ عِشَاءً يَبْكُونَ». The words after begin «ذَلِكَ الكِتَابُ لَا رَيْبَ فِيْهِ هُديً من»</li>
+<li><strong>q04</strong>: near image 34. The words before end «دَرَاهِمَ مَعْدُودَةٍ وَ كَانُواْ فِيهِ مِنَ الزَّاهِدِينَ». The words after begin «اللّه الّذي لا إِله إِلَّا هو ذو»</li>
+<li><strong>q05</strong>: near image 38. The words before end «رَبِّي أَحْسَنَ مَثْوَايَ إِنَّهُ لَا يُفْلِحُ الظَّالِمُونَ». The words after begin «اللّه قد أَنزل البيّنات في هذا الكتاب»</li>
+<li><strong>q06</strong>: near image 44. The words before end «مِنْ قُبُلٍ فَصَدَقَتْ وَ هُوَ مِنَ الْكَاذِبِينَ». The words after begin «ذكر اللّه العليّ في السّرّ المسطّر حول»</li>
+<li><strong>q07</strong>: near image 92. The words before end «مَا رَحِمَ رَبِّي إِنَّ رَبِّي غَفُورٌ رَحِيمٌ». The words after begin «قل إِنَّ اللهَ قد أَوْحَي إِلَي حجّته»</li>
+<li><strong>q08</strong>: near image 113. The words before end «فَاللَّهُ خَيْرٌ حَافِظًا وَ هُوَ أَرْحَمُ الرَّاحِمِينَ». The words after begin «فَاتَّبِعْ لِمَا يُوحي إِليك من ربّك إِنِّي»</li>
+<li><strong>q09</strong>: near image 137. The words before end «شَرٌّ مَكَانًا وَ اللَّهُ أَعْلَمُ بِمَا تَصِفُونَ». The words after begin «اللّه الّذي لا إِله إِلَّا هو البديع»</li>
+<li><strong>q10</strong>: near image 161. The words before end «يَغْفِرُ اللَّهُ لَكُمْ وَ هُوَ أَرْحَمُ الرَّاحِمِينَ». The words after begin «يا أَهل الرّضوان اسمعوا ندآئي مِن هذا»</li>
+<li><strong>q11</strong>: near image 169. The words before end «جَاءَ الْبَشِيرُ أَلْقَاهُ عَلَي وَجْهِهِ فَارْتَدَّ بَصِيرًا». The words after begin «يا أَيُّها المؤمنون إِنَّ اللهَ قد كتب»</li>
+<li><strong>q12</strong>: near image 187. The words before end «الأَرض يَمُرُّونَ عَلَيْهَا وَ هُمْ عَنْهَا مُعْرِضُونَ». The words after begin «يا عباد الرّحمن استغفروا ربّكم الرّحمن الّذي»</li>
+</ul>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

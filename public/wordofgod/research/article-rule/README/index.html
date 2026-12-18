@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/article-rule/README/">
+<meta name="description" content="Test on new places whether a number stated for a word with «ال» leaves the article out, and read what the Báb says about counting it.">
+<title>Is a stated number taken without the article? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Is a stated number taken without the article?</h1>
+<p>The <a href="../../counted-words/README/">study of counted words</a> noticed afterwards that where the Báb gives the number of a word written with «ال», “the”, the number fits the word without it, in eight of nine cases. If that is a rule, a test on a name should use the shorter number first. This study tried to test it on places not used before, including numbers written out in words, which the earlier study did not search.</p>
+<p><strong>Result: the planned test could not be run, because stated numbers of this kind are rare. Every one found fits the word without the article. And the Báb says so himself in one place.</strong></p>
+<ul>
+<li><strong>Too few to test.</strong> In about 13,000 windows, in all texts, around «عدد», «حساب» and «اسم», two readers found only two numbers in new places that the text states for a word with the article. Five were needed. Bahá’u’lláh has none in new places.</li>
+<li><strong>All four stated numbers fit without the article</strong>, the two new ones and two in places cited before: الوجه 14, البهاء 9, البهي 17 and, in Bahá’u’lláh, الهو 11. None fits with it.</li>
+<li><strong>The Báb names the article when he counts it.</strong> In BB00005 ¶1151 he fixes a number “without your counting the alif and lám”. In three other places he says that he counts them. This was noticed afterwards.</li>
+<li><strong>Counting coincidences cannot decide this.</strong> In these windows a number near a word fits the shorter value about 12 times as often as the longer one by chance alone. Only numbers that a text states can show which form an author meant.</li>
+</ul>
+<p>Nothing here points to a hidden text.</p>
+<h2>The planned test</h2>
+<p>The <a href="../protocol/">protocol</a> was written and its hashes kept (<a href="../frozen.sha256"><code>frozen.sha256</code></a>) before anything was searched. A script, <a href="../run.py"><code>run.py</code></a>, took every word containing «عدد» in all texts of both authors, and the ten words on each side. In that window it read every number, in figures or in Arabic or Persian words, and every word with «ال». A vote is a number that equals a word’s value without the article or with it. Paragraphs that any earlier study of the project links to were left out, so that the main sample is new. So was «الله», whose article cannot be dropped.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th align="right">Windows</th>
+<th align="right">With a number</th>
+<th align="right">Votes without</th>
+<th align="right">Votes with</th>
+<th align="right">Chance share for “without”</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The Báb, new places</td>
+<td align="right">556</td>
+<td align="right">185</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">.93</td>
+</tr>
+<tr>
+<td>Bahá’u’lláh, new places</td>
+<td align="right">353</td>
+<td align="right">101</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">.95</td>
+</tr>
+<tr>
+<td>The Báb, places cited before</td>
+<td align="right">134</td>
+<td align="right">46</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">.83</td>
+</tr>
+<tr>
+<td>Bahá’u’lláh, places cited before</td>
+<td align="right">58</td>
+<td align="right">32</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">.96</td>
+</tr>
+</tbody></table></div>
+<p>The test needed five votes for an author, so neither could be tested (<a href="../result.json"><code>result.json</code></a>, <a href="../votes.csv"><code>votes.csv</code></a>). The last column is the share that the chance control gives the shorter form. It comes from the same windows with each value moved by 1 to 15. The shorter value is often a small number, and small numbers stand in many windows. So a run of votes without the article is what chance gives, and the planned binomial test could hardly have passed on this collection.</p>
+<p>Two readers then read the 11 votes without being told the hypothesis (<a href="../readings/"><code>readings.md</code></a>). They agreed on 10. Three votes are numbers the text states for the word. The rest are chance: a fine of five beside “the eighth chapter”, a count of camels for alms beside “God”, and so on.</p>
+<h2>A second, wider stage</h2>
+<p>Since stage 1 was too small, the protocol was extended before a second run. <a href="../stage2.py"><code>stage2.py</code></a> added the anchors «حساب» and «اسم», and the readers were to decide which votes were stated. A test against one half needed five stated votes. It found two new votes, and the readers agreed that one is stated (<a href="../stage2-votes.csv"><code>stage2-votes.csv</code></a>). The other is the Persian «نه», “not”, read as “nine”.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Word</th>
+<th align="right">Without “the”</th>
+<th align="right">With it</th>
+<th align="right">Stated number</th>
+<th>Place</th>
+<th>Sample</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>الوجه</td>
+<td align="right">14</td>
+<td align="right">45</td>
+<td align="right">14, “the number of the letters of al-wajh, four and ten”</td>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BB00008&amp;paragraph=649&amp;lang=original">BB00008 ¶649</a></td>
+<td>new</td>
+</tr>
+<tr>
+<td>البهاء</td>
+<td align="right">9</td>
+<td align="right">40</td>
+<td align="right">9, “the name of the unseen is al-Bahá’, because it is nine”</td>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BB00047&amp;paragraph=9&amp;lang=original">BB00047 ¶9</a></td>
+<td>new</td>
+</tr>
+<tr>
+<td>البهي</td>
+<td align="right">17</td>
+<td align="right">48</td>
+<td align="right">17, “and that is the name al-Bahí”</td>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BB00047&amp;paragraph=44&amp;lang=original">BB00047 ¶44</a></td>
+<td>cited before</td>
+</tr>
+<tr>
+<td>الهو</td>
+<td align="right">11</td>
+<td align="right">42</td>
+<td align="right">11, “eleven, the number of al-Huw”</td>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BH01228&amp;paragraph=2&amp;lang=original">BH01228 ¶2</a>, Bahá’u’lláh</td>
+<td>cited before</td>
+</tr>
+</tbody></table></div>
+<p>So the planned test is <strong>not testable</strong>: two stated votes in new places where five were needed (<a href="../readings.json"><code>readings.json</code></a>). The four stated numbers agree with the rule. None goes against it.</p>
+<h2>What the Báb says about the article</h2>
+<p>Reading the votes, I found that BB00005 ¶1151 has «من غير ان تحسبن الالف واللام», “without your counting the alif and the lám”. I then searched all texts for the article named as letters near a word of counting (<a href="../statements.py"><code>statements.py</code></a>, <a href="../statements.json"><code>statements.json</code></a>). This search was written afterwards and is a description.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Place</th>
+<th>What he says</th>
+<th>Counts the article?</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BB00005&amp;paragraph=1151&amp;lang=original">BB00005 ¶1151</a></td>
+<td>the letters are fixed “in the number of al-Bahháj, without your counting the alif and the lám”</td>
+<td>no</td>
+</tr>
+<tr>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BB00005&amp;paragraph=1421&amp;lang=original">BB00005 ¶1421</a></td>
+<td>“the name al-Mutakabbir, with the alif and the lám”, 693</td>
+<td>yes</td>
+</tr>
+<tr>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BB00005&amp;paragraph=1424&amp;lang=original">BB00005 ¶1424</a></td>
+<td>“count the name al-Mustaghíth with the alif and the lám”, 2041</td>
+<td>yes</td>
+</tr>
+<tr>
+<td><a href="https://portlandiator.github.io/PI_browser/?id=BB00001&amp;paragraph=1277&amp;lang=original">BB00001 ¶1277</a></td>
+<td>Persian: “if you count the name Mustagháth with alif and lám”, it exceeds by the number of Ḥayy</td>
+<td>yes, as one of two ways</td>
+</tr>
+</tbody></table></div>
+<p>A fifth place, BB00016 ¶13, speaks of the alif and lám as standing over all the names, and is not about counting. Bahá’u’lláh has no such statement in the collection.</p>
+<p>So when the Báb counts the article, he says so. Every unmarked statement found so far, here and in the earlier study, leaves it out. Without the article, البهاج is 11, and the paragraph before it, ¶1150, speaks of letters “in eleven degrees”. That link is my reading, made afterwards. Of these four places, only ¶1151 had not been cited by an earlier study. The <a href="../../letter-instructions/README/">study of letter instructions</a> missed it.</p>
+<h2>What this is good for</h2>
+<p>A planned test on a name should take the number without «ال» first. The Báb’s own words in BB00005 ¶1151 now support that, beside the earlier count. A test should also count the article where the text says so.</p>
+<p>A hit for the shorter value is weaker evidence than it looks. The shorter value is smaller, and a small number is more often found by chance. A test should compare each form with its own chance rate, as the control here does.</p>
+<h2>Limits</h2>
+<ul>
+<li><strong>The sieve sees only numbers near a few anchor words.</strong> A number stated farther away, or with other words, such as «يعدل», is missed. The figures that scribes wrote over words are not in the typed texts.</li>
+<li><strong>The number parser is simple.</strong> It reads «نه» as nine and «ست» as six wherever they stand. The readers caught these. It may miss unusual spellings of numbers.</li>
+<li><strong>Model readers.</strong> Both readers and the investigator are the same model, Claude Opus 5.5. No person has checked the readings.</li>
+<li><strong>Typed texts only.</strong> No manuscript was opened for this study.</li>
+</ul>
+<h2>What to check next</h2>
+<ol>
+<li>A manuscript of BB00005 ¶1151 for «من غير ان تحسبن الالف واللام», and of ¶1150 for “eleven degrees”.</li>
+<li>The figures written over words in the Qismatí facsimiles, the fresh sample the earlier study proposed. That remains the best way to reach five stated numbers.</li>
+<li>Bahá’u’lláh’s commentaries on letters, such as his explanations of «هو», for numbers stated in words. He has one such case here, and it agrees.</li>
+</ol>
+<h2>Rerun</h2>
+<p>Python 3.9 or later, no packages. <code>COLLECTION</code> is the pinned Partial Inventory folder described in the <a href="../../partial-inventory/README/">source guide</a>.</p>
+<pre><code class="language-sh">python3 run.py COLLECTION
+python3 stage2.py COLLECTION
+python3 statements.py COLLECTION
+</code></pre>
+<p><code>run.py</code> writes <a href="../result.json"><code>result.json</code></a> and <a href="../votes.csv"><code>votes.csv</code></a>. <code>stage2.py</code> writes <a href="../stage2-votes.csv"><code>stage2-votes.csv</code></a> and the readers’ sheet <a href="../stage2-items.txt"><code>stage2-items.txt</code></a>. The readers’ answers are in <a href="../readings/"><code>readings.md</code></a> and their totals in <a href="../readings.json"><code>readings.json</code></a>.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

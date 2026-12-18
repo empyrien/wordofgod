@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/letter-objects/protocol/">
+<meta name="description" content="The frame, the two planned tests and the decision rule, written before any passage of the sample was read.">
+<title>Protocol: whose words does Bahá’u’lláh take apart by letters? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Protocol: whose words does Bahá’u’lláh take apart by letters?</h1>
+<p>Written on 15 December 2026, before any passage of the sample was read and before any count in this protocol was made.</p>
+<h2>The question</h2>
+<p>The <a href="../../marked-quotes/README/">study of marked quotations</a> found that Bahá’u’lláh applies the Báb’s words as they stand, even where they name a letter or a number. It proposed to start from the other end: take the places where Bahá’u’lláh himself works with letters, and ask whose words he is working on. If a reading rule of the Báb’s were at work in Bahá’u’lláh’s texts, the Báb’s words should be among the things he takes apart. So far the known cases are the Qur’an’s, a tradition’s or Shaykh Aḥmad’s.</p>
+<h2>What was seen before this was written</h2>
+<ul>
+<li>The frame below and its size, 546 passages of Bahá’u’lláh, from the <a href="../../letter-meanings/README/">letter-meanings study</a>. That study read them for what a letter stands for, not for whose words they are. Its readers and its findings are known to me: 26 letter meanings by Bahá’u’lláh, three of them Shaykh Aḥmad’s saying, and the الم passage on the Báb’s name.</li>
+<li>One passage of the frame, its first row (BH02788, “O people of Ṣád”), seen while checking the file’s columns.</li>
+<li>The project’s earlier findings: the Wáw riddle of Shaykh Aḥmad in six texts of Bahá’u’lláh, the number the Báb gives for Quddús that Bahá’u’lláh quotes (<a href="../../hidden-claims/README/">hidden claims</a>), and the code names of persons (<a href="../../name-code/README/">name code</a>).</li>
+<li>The quotation matcher of the <a href="../../short-quotes/README/">short-quotation study</a> and its rules. No count of its matches against this frame has been made.</li>
+</ul>
+<h2>Frame</h2>
+<p>All 546 passages of Bahá’u’lláh in <a href="../../letter-meanings/passages.csv"><code>../letter-meanings/passages.csv</code></a>: a letter is named (الباء and so on) within eight words of another letter’s name, a word for “letter” or a word for “meaning” or “sign”, with 12 words before and 25 after. The frame finds named letters only. A number value given without naming a letter, and separated letters written as single characters, are outside it.</p>
+<h2>Test 1, by machine, on the whole frame</h2>
+<p>A <strong>match</strong> is a run of five or more words shared with a text of the Báb, found by the matcher of the <a href="../../marked-quotes/extract.py">marked-quotation study</a> with its rules unchanged: not in the Qur’an, not a formula found in more than 12 of Bahá’u’lláh’s texts or more than 4 of the Báb’s, and not in a text of Bahá’u’lláh more than half made of such runs.</p>
+<p>A passage <strong>touches the Báb</strong> if any match overlaps its words. The score is the number of the 546 passages that touch the Báb.</p>
+<p><strong>Chance.</strong> For each passage, the share of all windows of the same length in the same text of Bahá’u’lláh that touch a match, leaving out windows that overlap any passage of the frame. The expected score is the sum of these shares. The p-value comes from 100,000 draws of independent Bernoulli trials with these shares. A one-sided p for more than chance, and a one-sided p for fewer, are both reported. The first is the test. Passages in texts where no window is left are dropped from the test and counted.</p>
+<h2>Test 2, by readers, on a sample</h2>
+<p><code>extract.py</code> draws 100 of the 546 at random (seed 20261215) and writes them as a reading sheet, each with about 40 words of further context on either side. Two model readers read every passage separately. They are not told the author, the question or that the Báb is of interest. Their categories put the Báb among other sources.</p>
+<p>For each passage they give:</p>
+<ul>
+<li><strong>step</strong>: Y if the writer takes a word, a name or a phrase apart into its letters, says what a letter of a particular word stands for, or works with a letter’s number value or position. N if letters are only mentioned, for example as a title of a person (“the Letter of …”), a call to a place (“O land of Ṭá”), a general praise of letters, or the alphabet in general.</li>
+<li><strong>object</strong>: for Y, the word or words taken apart, copied from the passage.</li>
+<li><strong>source</strong>: whose words the object is, as the passage presents it, or as the reader recognises it. Q = the Qur’an. T = a tradition of the Prophet or the Imams, or a saying of an earlier saint or scholar. S = Shaykh Aḥmad or Siyyid Káẓim. A = the Báb under any title (the Point, the Primal Point, the Bayán, the Most Exalted, the Herald). W = the writer’s own words, or a name of God or a word he chooses himself. N = the name of a person or place. U = cannot tell.</li>
+<li><strong>note</strong>: up to 25 words.</li>
+</ul>
+<p><strong>Agreed step</strong>: both readers say Y. <strong>Agreed source</strong>: both readers give the same source on an agreed step.</p>
+<p><strong>Decision.</strong> Let k be the number of agreed steps whose agreed source is A, out of n agreed steps. If at least a third of them are A, the Báb’s words are a usual object of Bahá’u’lláh’s letter steps. If the one-sided 95% upper bound of k/n (Clopper–Pearson) is below a third, they are not. Otherwise the test cannot decide. If n is below 10 the test cannot decide. A one-sided binomial p for k/n below a third is reported.</p>
+<p><strong>Multiple tests.</strong> Holm over the p of test 1 (more than chance) and the binomial p of test 2.</p>
+<h2>Checks reported without a test</h2>
+<ul>
+<li>Each agreed step with a source other than A: is its object, with the five words around it, a match against the Báb? This finds a Báb source that the readers missed.</li>
+<li>Whose words the agreed steps take apart, by source.</li>
+<li>Kappa between readers on step and on source.</li>
+<li>I read every agreed step with source A or with a match, and say whether I agree.</li>
+</ul>
+<h2>What this cannot show</h2>
+<p>A miss would mean that, among the letter passages this frame catches, Bahá’u’lláh does not take the Báb’s words apart. It would not cover number values without letter names, or texts outside the pinned collection. A hit would show that he works on the Báb’s words by letters. It would not by itself show a hidden passage. The readers are models and know the literature; their sources come in part from memory, and the machine check is there to correct the A they miss.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/badi-print/protocol/">
+<meta name="description" content="The six target words, the one prediction and the scoring rule fixed before the pages were read.">
+<title>Protocol: the printed *Kitáb-i-Badí‘* at the places where the Báb’s numbers are quoted · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Protocol: the printed <em>Kitáb-i-Badí‘</em> at the places where the Báb’s numbers are quoted</h1>
+<p>Written on 15 December 2026, before any page of the edition that holds one of the places below was viewed.</p>
+<h2>The question</h2>
+<p>Two open points of the project rest on single words of the typed <em>Kitáb-i-Badí‘</em> (BH00004) in the pinned Partial Inventory collection:</p>
+<ol>
+<li>The <a href="../../number-objects/README/">number-objects study</a> found that in BH00004 ¶346 Bahá’u’lláh gives the years of the Qur’an as «عدد غريس», a phrase the Báb writes as «عدد الغريس» in the Book of Names. Its two readers differed on the value: 1270 with ي as typed, or 1260 for غرس. It asked for another witness.</li>
+<li>The <a href="../../lost-words/README/">lost-words study</a> found that Bahá’u’lláh quotes the Báb’s sentence “this is what We promised you before the moment when We answered you (اجبناك)” in four texts, while the typed Book of Five Modes, BB00005 ¶855, has «احببناك». The typed BH00004 ¶224 has «اجبناك». It did not ask what a printed or written copy of Bahá’u’lláh’s text has.</li>
+</ol>
+<p>The <em>Kitáb-i-Badí‘</em> also gives four other number steps on the Báb’s words (number-objects <code>checks.csv</code>). Their words are checked at the same time.</p>
+<h2>The witness</h2>
+<p><code>badi-print.pdf</code> in the project’s local sources: a typeset edition of 225 PDF pages, one book page to a PDF page, with an index at the end and, in its front matter, a photograph of the last two pages of a manuscript in the hand of Zayn al-Muqarrabín, which a caption names as its source. What was seen before this was written: PDF pages 1, 10, 14 and 220, at low resolution. None of them holds a place below. The edition is a print, not the manuscript. Its readings show what its editors printed, and any footnote shows what they say about their source.</p>
+<h2>The places, fixed now</h2>
+<p>Each place is a stretch of the typed text with one or two target words. Paragraph numbers are those of the pinned collection.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Place</th>
+<th>Paragraph</th>
+<th>Target as typed</th>
+<th>What would count</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>G1</td>
+<td>¶346</td>
+<td>«غريس» after «عدد»</td>
+<td>Report the form. No direction is predicted.</td>
+</tr>
+<tr>
+<td>G2</td>
+<td>¶224</td>
+<td>«اجبناك» after «الّذى»</td>
+<td>Prediction: «اجبناك». A miss is any other form agreed by both readers, such as «احببناك».</td>
+</tr>
+<tr>
+<td>G3</td>
+<td>¶224</td>
+<td>«تسعة» after «فرق القائم و القيّوم عدد»</td>
+<td>As typed.</td>
+</tr>
+<tr>
+<td>G4</td>
+<td>¶532</td>
+<td>«واحد» after «بعدد»</td>
+<td>As typed.</td>
+</tr>
+<tr>
+<td>G5</td>
+<td>¶608</td>
+<td>«المستغاث» after «الى عدد»</td>
+<td>As typed.</td>
+</tr>
+<tr>
+<td>G6</td>
+<td>¶608</td>
+<td>«واحد» after «عدد» and before «از بلّور»</td>
+<td>As typed.</td>
+</tr>
+</tbody></table></div>
+<p>For G3 to G6 the prediction is that the print has the typed word. For G1 the result is descriptive.</p>
+<h2>Locating</h2>
+<p>The investigator finds the PDF page of each place from the share of characters before the paragraph in the typed text, checks the first lines of candidate pages against the typed text, and crops the part of the page that holds the place, with at least two lines before and after. The investigator sees the crop while cutting it. That cannot steer the readers, who are not told the target words or what is in question. Any footnote on the page is cropped as well.</p>
+<h2>Readers</h2>
+<p>Two fresh model readers per place (Claude Opus 5.5 subagents), at most four at a time. Each reader gets the crop images and is told only that this is a page of a printed Persian and Arabic book. For each crop the reader:</p>
+<ul>
+<li>transcribes, letter by letter with any marks that are printed, the whole sentence or clause that begins at a start phrase and ends at an end phrase given to them. The start and end phrases are chosen at least four words away from the target word, and do not contain it;</li>
+<li>transcribes every footnote on the crop;</li>
+<li>marks any letter they are unsure of with [?].</li>
+</ul>
+<p>Readers are not given the typed text, the target word, the alternatives, the paragraph number, the study or its purpose.</p>
+<h2>Scoring</h2>
+<ul>
+<li>A place is <strong>read</strong> when both readers give the same form of the target word, letters and dots, ignoring vowel marks and shadda. The form is then compared with the typed text and with the alternatives above.</li>
+<li>If the readers differ on the target, the investigator reads the crop at a higher resolution and says so; that reading is reported as the investigator’s and not counted as blind.</li>
+<li><strong>Calibration.</strong> For every other word of the transcribed stretches, the investigator counts the words where both readers agree with each other and differ from the typed text, ignoring vowel marks, shadda, hamza seats, final yá’ and alif maqṣúra, and the joining of words. These differences are reported in full. They show how close the typed text is to this print in the neighbourhood of the places.</li>
+<li>There is no test of significance. Six places is a check of a transcription, not a sample.</li>
+</ul>
+<h2>What would change earlier results</h2>
+<ul>
+<li>G1: «غرس» in the print would make the value 1260, the year of the Báb’s declaration; «غريس» would keep 1270. Either way, the number-objects study’s count of steps on the Báb’s words is unchanged, since both readers took the number from the Báb’s phrase.</li>
+<li>G2: «احببناك» in the print would make the typed BH00004 the odd one, and weaken the lost-words study’s claim of a steady wording in Bahá’u’lláh’s quotations. «اجبناك» leaves BB00005 ¶855 as the place where the two authors’ texts differ.</li>
+<li>G3 to G6: a different word would change the number of that step.</li>
+</ul>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

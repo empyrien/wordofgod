@@ -1,5 +1,7 @@
 # Six letter openings in the Báb’s Qayyúmu’l-Asmá’
 
+**Later result, 12 December 2026.** Two blind readers of the photographs give «الميس» (141) in chapter 21 of INBA 3, not «الميص» (171), and Princeton 41 has «المعر» (341) in chapters 17 and 105. Only المق is a multiple of 171 in both manuscripts. The page below is the earlier count, kept as it was. [All openings in INBA 3 and twelve in Princeton 41](letter-openings/README.md)
+
 Six chapters in INBA 3 have opening letter strings whose Eastern abjad values are divisible by 19. All six values are also divisible by **171**, or 9 × 19. Three distinct strings account for the six occurrences. Each begins with **الم**, the letters alif, lām and mīm, worth 1 + 30 + 40 = 71. A fresh count from the Afnan Library transcription reproduces the earlier notebook’s observation. The corresponding letter groups are visible in the manuscript copy. [Afnan Library catalogue](https://afnanlibrary.org/qayyum-al-asma/) · [Downloadable transcription](https://www.datocms-assets.com/74307/1662988390-inba-typed-bwc-003.doc)
 
 | Transcribed string | Arithmetic | Chapters | Manuscript pages and scan links |

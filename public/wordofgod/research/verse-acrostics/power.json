@@ -1,0 +1,185 @@
+{
+ "letters": {
+  "VF": 4269,
+  "VF-control": 4269,
+  "VW": 4269,
+  "VW-control": 4269,
+  "VL": 4269,
+  "VL-control": 4269
+ },
+ "book_threshold": 19.89,
+ "book_null_mean": {
+  "VF": 14.48,
+  "VF-control": 16.63,
+  "VW": 14.13,
+  "VW-control": 17.07,
+  "VL": 3.03,
+  "VL-control": 18.4
+ },
+ "rows": [
+  {
+   "test": 1,
+   "length": 12,
+   "noise": 0,
+   "found": 137,
+   "runs": 200
+  },
+  {
+   "test": 1,
+   "length": 12,
+   "noise": 0.1,
+   "found": 81,
+   "runs": 200
+  },
+  {
+   "test": 1,
+   "length": 16,
+   "noise": 0,
+   "found": 184,
+   "runs": 200
+  },
+  {
+   "test": 1,
+   "length": 16,
+   "noise": 0.1,
+   "found": 115,
+   "runs": 200
+  },
+  {
+   "test": 1,
+   "length": 20,
+   "noise": 0,
+   "found": 197,
+   "runs": 200
+  },
+  {
+   "test": 1,
+   "length": 20,
+   "noise": 0.1,
+   "found": 156,
+   "runs": 200
+  },
+  {
+   "test": 1,
+   "length": 25,
+   "noise": 0,
+   "found": 200,
+   "runs": 200
+  },
+  {
+   "test": 1,
+   "length": 25,
+   "noise": 0.1,
+   "found": 168,
+   "runs": 200
+  },
+  {
+   "test": 1,
+   "length": 30,
+   "noise": 0,
+   "found": 200,
+   "runs": 200
+  },
+  {
+   "test": 1,
+   "length": 30,
+   "noise": 0.1,
+   "found": 181,
+   "runs": 200
+  },
+  {
+   "test": 1,
+   "length": 40,
+   "noise": 0,
+   "found": 200,
+   "runs": 200
+  },
+  {
+   "test": 1,
+   "length": 40,
+   "noise": 0.1,
+   "found": 197,
+   "runs": 200
+  },
+  {
+   "test": 2,
+   "length": 12,
+   "noise": 0,
+   "found": 182,
+   "runs": 200,
+   "chapters": 111
+  },
+  {
+   "test": 2,
+   "length": 12,
+   "noise": 0.1,
+   "found": 152,
+   "runs": 200,
+   "chapters": 111
+  },
+  {
+   "test": 2,
+   "length": 16,
+   "noise": 0,
+   "found": 195,
+   "runs": 200,
+   "chapters": 111
+  },
+  {
+   "test": 2,
+   "length": 16,
+   "noise": 0.1,
+   "found": 180,
+   "runs": 200,
+   "chapters": 111
+  },
+  {
+   "test": 2,
+   "length": 20,
+   "noise": 0,
+   "found": 198,
+   "runs": 200,
+   "chapters": 111
+  },
+  {
+   "test": 2,
+   "length": 20,
+   "noise": 0.1,
+   "found": 188,
+   "runs": 200,
+   "chapters": 111
+  },
+  {
+   "test": 2,
+   "length": 25,
+   "noise": 0,
+   "found": 200,
+   "runs": 200,
+   "chapters": 111
+  },
+  {
+   "test": 2,
+   "length": 25,
+   "noise": 0.1,
+   "found": 193,
+   "runs": 200,
+   "chapters": 111
+  },
+  {
+   "test": 2,
+   "length": 30,
+   "noise": 0,
+   "found": 200,
+   "runs": 200,
+   "chapters": 111
+  },
+  {
+   "test": 2,
+   "length": 30,
+   "noise": 0.1,
+   "found": 197,
+   "runs": 200,
+   "chapters": 111
+  }
+ ]
+}

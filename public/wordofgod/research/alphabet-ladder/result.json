@@ -1,0 +1,194 @@
+{
+ "ranks": [
+  "moon",
+  "fire",
+  "air",
+  "water",
+  "earth",
+  "mineral",
+  "plant",
+  "animal",
+  "jinn",
+  "angel",
+  "man"
+ ],
+ "ladders": {
+  "PI": [
+   "ف",
+   "ص",
+   null,
+   null,
+   null,
+   "ت",
+   "ث",
+   "خ",
+   "ذ",
+   "ض",
+   "ظ"
+  ],
+  "INBA 53": [
+   "ف",
+   "ص",
+   null,
+   null,
+   null,
+   "ت",
+   "ث",
+   "خ",
+   "ذ",
+   null,
+   "ظ"
+  ],
+  "INBA 67": [
+   "ف",
+   "ق",
+   "ر",
+   "ش",
+   "ت",
+   "ث",
+   "ث",
+   "خ",
+   "ذ",
+   "ض",
+   "ظ"
+  ],
+  "INBA 86": [
+   "ف",
+   "ص",
+   null,
+   null,
+   null,
+   "ب",
+   null,
+   "خ",
+   "د",
+   "ض",
+   "ظ"
+  ]
+ },
+ "restoration": [
+  "ف",
+  "ص",
+  "ق",
+  "ر",
+  "ش",
+  "ت",
+  "ث",
+  "خ",
+  "ذ",
+  "ض",
+  "ظ"
+ ],
+ "abjad_if_unbroken": [
+  "ف",
+  "ص",
+  "ق",
+  "ر",
+  "ش",
+  "ت",
+  "ث",
+  "خ",
+  "ذ",
+  "ض",
+  "ظ"
+ ],
+ "restoration_matches_abjad": true,
+ "witnesses_matching_restoration_at_air_water_earth": [],
+ "witnesses_with_qaf_ra_shin_in_order": [
+  "INBA 67"
+ ],
+ "upper_ladder": {
+  "PI": {
+   "letters": "ابجدهوزحطيكلمنسعف",
+   "station_word": "ابجد"
+  },
+  "INBA 53": {
+   "letters": "ابجدهوزحطيكلمنسعف",
+   "station_word": "الحد"
+  },
+  "INBA 67": {
+   "letters": "ابجدهوزحطيكلمنسعف",
+   "station_word": "الحد"
+  },
+  "INBA 86": {
+   "letters": "ابجدهوزحطيكلمنسعف",
+   "station_word": "الحد"
+  }
+ },
+ "whole_commentary_agreement": {
+  "PI / INBA 53": {
+   "words_a": 7196,
+   "words_b": 7407,
+   "matching_words": 6722,
+   "share_of_shorter": 0.9341
+  },
+  "PI / INBA 67": {
+   "words_a": 7196,
+   "words_b": 7323,
+   "matching_words": 6401,
+   "share_of_shorter": 0.8895
+  },
+  "PI / INBA 86": {
+   "words_a": 7196,
+   "words_b": 7398,
+   "matching_words": 6653,
+   "share_of_shorter": 0.9245
+  },
+  "INBA 53 / INBA 67": {
+   "words_a": 7407,
+   "words_b": 7323,
+   "matching_words": 6399,
+   "share_of_shorter": 0.8738
+  },
+  "INBA 53 / INBA 86": {
+   "words_a": 7407,
+   "words_b": 7398,
+   "matching_words": 6747,
+   "share_of_shorter": 0.912
+  },
+  "INBA 67 / INBA 86": {
+   "words_a": 7323,
+   "words_b": 7398,
+   "matching_words": 6399,
+   "share_of_shorter": 0.8738
+  }
+ },
+ "ladder_window_agreement": {
+  "PI / INBA 53": {
+   "words_a": 74,
+   "words_b": 73,
+   "matching_words": 70,
+   "share_of_shorter": 0.9589
+  },
+  "PI / INBA 67": {
+   "words_a": 74,
+   "words_b": 71,
+   "matching_words": 60,
+   "share_of_shorter": 0.8451
+  },
+  "PI / INBA 86": {
+   "words_a": 74,
+   "words_b": 74,
+   "matching_words": 70,
+   "share_of_shorter": 0.9459
+  },
+  "INBA 53 / INBA 67": {
+   "words_a": 73,
+   "words_b": 71,
+   "matching_words": 57,
+   "share_of_shorter": 0.8028
+  },
+  "INBA 53 / INBA 86": {
+   "words_a": 73,
+   "words_b": 74,
+   "matching_words": 66,
+   "share_of_shorter": 0.9041
+  },
+  "INBA 67 / INBA 86": {
+   "words_a": 71,
+   "words_b": 74,
+   "matching_words": 58,
+   "share_of_shorter": 0.8169
+  }
+ }
+}

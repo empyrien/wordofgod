@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/letter-openings/reader-instructions/">
+<meta name="description" content="The instructions given to the readers of 87 chapter openings in INBA 3.">
+<title>Reading task: the detached letters at the head of chapters in an Arabic manuscript · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Reading task: the detached letters at the head of chapters in an Arabic manuscript</h1>
+<p>You are an independent reader. The manuscript is a long Arabic work in 111 chapters. Each chapter opens the same way: a heading with the chapter&#39;s name; the invocation «بسم الله الرحمن الرحيم» (often in the heading line); one verse quoted from the Qur&#39;an&#39;s Sura of Joseph; then, in most chapters, a short group of detached letters like those that open some suras of the Qur&#39;an; then the chapter&#39;s own rhymed prose. Write down which detached letters the scribe wrote, if any. No reading is offered to you. Some chapters may have no letters.</p>
+<h2>The manuscript</h2>
+<ul>
+<li>A clear naskh hand, about 25 lines to a page, right to left, with few vowel signs.</li>
+<li>Verses end with a small divider like a tiny «ه» or ring. The letters usually stand between two dividers. The divider is not a letter.</li>
+<li>The letters are written joined, like a word, and often have a horizontal stroke or a wavy madda above them. Note such a sign, but do not count it as a letter.</li>
+<li>Dots matter: ع / غ, ف / ق, ص / ض, ط / ظ, ر / ز, س / ش, ح / خ / ج. Look closely above and below, and say when you cannot tell.</li>
+<li>The scribe sometimes adds a written alif at the end of a group (for example «را»). Report the alif if it is written.</li>
+</ul>
+<h2>How to look</h2>
+<ul>
+<li>From the folder you were given, render part of a page with
+<code>./render inba3-facsimile.pdf &lt;PDF page&gt; &lt;out.png&gt; &lt;scale&gt; &lt;x0&gt; &lt;y0&gt; &lt;x1&gt; &lt;y1&gt;</code>
+where the last four are fractions of the page from its top-left corner. Scale 14 gives an overview, 30 a band of several lines, 60–80 a tight crop of one or two lines. On even PDF pages the text block is on the right (x about 0.40–0.87), on odd pages on the left (x about 0.12–0.68), y about 0.05 to 0.92. PDF pages above 238 are copies added at the end and may sit differently.</li>
+<li>The page given can be off by one. Find the heading first. It begins with «سورة» and may share a line with the end of the chapter before it.</li>
+<li>Then find the last words before the letters, make a tight crop with a little text on both sides, and decide from that crop.</li>
+<li>If a place is illegible on that page, say so. Do not guess.</li>
+</ul>
+<p>Do not decide from what the Qur&#39;an has. This work has groups that the Qur&#39;an does not have. Look only at these instructions, your list and images you render yourself. Other files may hold other readers&#39; answers. Do not use the web. Write your images in your own folder.</p>
+<h2>Output</h2>
+<p>Write one JSON file to the path you were given:</p>
+<p><code>{&quot;reader&quot;: &quot;label&quot;, &quot;places&quot;: [{&quot;id&quot;: &quot;c005&quot;, &quot;letters&quot;: &quot;ا ل م&quot;, &quot;signs&quot;: &quot;stroke above; no dots&quot;, &quot;where&quot;: &quot;PDF page 239, line 3&quot;, &quot;confidence&quot;: &quot;high&quot;, &quot;note&quot;: &quot;&quot;}]}</code></p>
+<p><code>letters</code> has the letters in order with spaces between them, <code>?</code> for one you cannot identify, and is empty if there are no detached letters. Use <code>&quot;unread&quot;</code> if you could not find or read the place. <code>confidence</code> is <code>high</code>, <code>medium</code> or <code>low</code>. Include every id once. Reply with a two-line summary.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

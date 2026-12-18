@@ -162,7 +162,7 @@ At 14 of the 16 places the scribe of INBA 3 wrote what the transcription has. Th
 
 The pattern suggests that the copy which Bahá’u’lláh’s quotations follow was closer to the second text than to INBA 3. It is not a test of that. The places are few, several stand in the same sentence, and most are small words. The printed or typed texts of the quotations have their own history too. An earlier study had found the first of these differences in [chapter 4](../text-families/witnesses.md).
 
-A further test is possible. The second text goes with two photographed copies, Princeton 41 and the Bayanic scan, and against INBA 3 in the [large doubled passages of chapters 50, 53 and 58](../text-families/endings.md). If the quotations follow that branch, those two copies should have the quotation’s wording at the places above where the second text does. This study did not look at them there.
+A [later study](../quotation-copies/README.md) looked up these places in two photographed copies, Princeton 41 and the Bayanic scan. Both have the quotation’s wording at all eleven places where the second text does. The same study read the quoted passages of Princeton 41 in full and found other differences there, so that copy is not shown to be the one the quotations follow either.
 
 ## A second text of the commentary
 
@@ -269,7 +269,7 @@ Page 10 of the manuscript, which holds three of the places, is out of order in t
 
 ## Limits
 
-- The main run used one typed transcription of one manuscript, INBA 3. The transcription has slips. In chapter 101 it reads *nazaʿa* where Qur’án 12:100 has *nazagha*, and the photographs have *nazagha*. At the places listed above it has the Qur’án’s wording where the manuscript does not. Places where the typed transcription and the second text agree on the Qur’án’s wording were not checked.
+- The main run used one typed transcription of one manuscript, INBA 3. The transcription has slips. In chapter 101 it reads *nazaʿa* where Qur’án 12:100 has *nazagha*, and the photographs have *nazagha*. At the places listed above it has the Qur’án’s wording where the manuscript does not. Places where the typed transcription and the second text agree on the Qur’án’s wording were checked later in a [sample of 36](../restored-runs/README.md), and none departs from the Qur’án in the photographs.
 - The [verse-mark study](../forty-two-verses/README.md) found that the manuscript lacks some of the typed verse marks. A span rule that depends on typed verse ends inherits that.
 - The rule sees only runs with at least four equal words in a row on one side of a change, or two on each side. Looser paraphrase is invisible to it. The reworking of Qur’án 17:42 in chapter 27, where several words change, is an example.
 - The readers were language models. Claude Opus 5.5 read the photographs, except that Claude Fable 5.2 was one of the two readers for the first wording list. Two readers of the same family may make the same mistake. A person who reads Arabic manuscripts should confirm the corrections.

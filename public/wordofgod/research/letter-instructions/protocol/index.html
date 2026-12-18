@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/letter-instructions/protocol/">
+<meta name="description" content="The sample, the reading and three planned checks on instructions to read letters or numbers.">
+<title>Protocol: instructions to read letters or numbers · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Protocol: instructions to read letters or numbers</h1>
+<p>Written on 13 December 2026, after the places had been found and counted and before any of them was read.</p>
+<h2>Question</h2>
+<p>The <a href="../../hidden-claims/README/">study of hidden things</a> found that the authors almost never say that a hidden meaning is to be found by letters. It asked for a wider search. Does the Báb or Bahá’u’lláh anywhere tell a reader to take letters or numbers out of a text? If so, out of what, by which steps, and is the result given? Only an instruction that can be used on an ordinary passage, and whose result is not already stated, would give a reading rule for the project’s question.</p>
+<h2>What I knew before</h2>
+<p>I have seen counts of places and of the words that matched, and no place. I know the passages of earlier studies: the <a href="../../number-riddles/README/">number riddles</a>, the <a href="../../letter-recipes/README/">recipes of the elements</a>, the <a href="../../name-code/README/">called letters</a>, the verses of Akhláṭí and the Báb’s <a href="../../bab-answers/README/">letter answers</a>.</p>
+<h2>Sample</h2>
+<p><a href="../extract.py"><code>extract.py</code></a> takes two kinds of place from the Partial Inventory collection.</p>
+<ul>
+<li><strong>Command.</strong> One of a fixed list of Arabic or Persian commands and conditionals for taking, counting, adding, dropping, multiplying, reversing, writing or looking, with a letter, a number, a dot or a letter’s name within four words after it. In Persian the letter may also stand before.</li>
+<li><strong>Place.</strong> “First”, “last”, “head” or “middle” next to a word for a letter, or “the beginnings” or “the ends” of words, verses or lines.</li>
+</ul>
+<p>A new place must be at least 40 words after the last, and repeated wording is dropped. This gives 263 places: 216 in 83 texts of the Báb, 47 in 34 of Bahá’u’lláh. The order is shuffled and the author is not named. The list was widened once after the first count and before any place was read, to leave out words that only look like letters, such as “eye”, and to add the second kind.</p>
+<p><strong>How much does it catch?</strong> <a href="../recall.py"><code>recall.py</code></a> counts how many paragraphs that earlier studies cite for a letter or number reading hold a place of this sample. It is run before the readers’ files exist.</p>
+<h2>Reading</h2>
+<p>Four readers, two for each half, follow the <a href="../reader-instructions/">instructions</a>. They are not told the author or the tests. They are the same language model as the investigator. A code counts when both give it. I read in its context every place that either reader calls an instruction.</p>
+<h2>Counts and tests</h2>
+<ol>
+<li><strong>The two authors.</strong> Share of texts in the sample with at least one instruction, Fisher’s exact test, two-sided. The texts are few and of different kinds, so this says little about the authors’ intentions.</li>
+<li><strong>Does the sum come out?</strong> For every instruction with a stated result, the steps are carried out with the standard abjad. It is a count without a p-value.</li>
+<li><strong>A trial of any rule found.</strong> A rule qualifies when both readers code the source <code>passage</code> and the reach <code>general</code>, and I can state it without a choice of my own. It is run on Bahá’u’lláh’s <a href="../../asked-sentences/answers.csv">39 sentences</a> with known answers. A hit is the key term of his answer in the output. The comparison gives each sentence the key terms of the others, 9,999 times, one-sided. Holm’s correction is made over test 1 and all rules tried.</li>
+</ol>
+<h2>What counts</h2>
+<ul>
+<li><strong>A hit</strong> is a qualifying rule with adjusted p &lt; .05 in the trial. It would then be tried on fresh texts.</li>
+<li><strong>No qualifying rule</strong> is a miss for the idea that the authors teach a reader to draw a further text out of an ordinary one. The list of what they do teach is then the result.</li>
+</ul>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

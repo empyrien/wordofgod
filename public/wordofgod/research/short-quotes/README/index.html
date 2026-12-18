@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/short-quotes/README/">
+<meta name="description" content="See whether Bahá’u’lláh explains any short quotation of the Báb by letters or numbers, and how many short matches are quotations at all.">
+<title>Short quotations of the Báb in Bahá’u’lláh’s texts · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Short quotations of the Báb in Bahá’u’lláh’s texts</h1>
+<p>The <a href="../../bab-quoted/README/">study of quoted passages</a> found Bahá’u’lláh’s quotations of the Báb by ten or more shared words. Shorter ones were left for later, after the <a href="../../joseph-name/README/">study of the name Joseph</a> found a comment on the commentary on Joseph that had only a few words in common. This study searched for quotations of five to nine words and asked whether Bahá’u’lláh ever explains one by letters or numbers.</p>
+<p><strong>Result: he does not, in 51 short quotations that he explains. He applies the words as they stand at 49 places and gives a word a new sense at two.</strong></p>
+<ul>
+<li><strong>No step by letters or numbers.</strong> Neither reader found one at any of the 51 places. An earlier finding was that such steps come only where the words themselves name a letter or a number. This fresh sample agrees with it, but only 4 of the 51 name one, so it cannot show the difference.</li>
+<li><strong>Most short matches are not quotations.</strong> Where a common word of saying stands before them, both readers took 116 of 150 matches for Bahá’u’lláh’s own wording. Where a title of the Báb, “the Point” or “the Herald”, stands before them, 45 of 98 are quotations.</li>
+<li><strong>A list of 51 places with a known answer.</strong> <a href="../answers.csv"><code>answers.csv</code></a> gives each short quotation with the Báb’s place, Bahá’u’lláh’s place and whom he applies it to. A future reading rule can be tried on them first.</li>
+</ul>
+<p>Nothing here points to a hidden text.</p>
+<h2>How the places were found</h2>
+<p>The <a href="../protocol/">protocol</a> was written before anything was read, and its hashes kept (<a href="../frozen.sha256"><code>frozen.sha256</code></a>). Stage 2 was added after stage 1 was scored and before it was drawn. The stage-1 part of the protocol is its first 57 lines, whose hash <code>14059a3b…</code> was kept before stage 1 was read.</p>
+<p><a href="../extract.py"><code>extract.py</code></a> compares all 11,661 of Bahá’u’lláh’s texts in the collection with all 651 of the Báb’s, under the spelling rule of the <a href="../../changed-word-reading/README/">changed-word study</a>. A match is a run of five or more words shared with the Báb, where the five words are not in the Qur’an, not in more than four of the Báb’s texts and not in more than twelve of Bahá’u’lláh’s. A match of 5 to 9 words is short. Places that the earlier study had sampled, and texts that are mostly copies of the Báb, were left out. That leaves 6,029 short matches.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Stage 1</th>
+<th>Stage 2</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>What stands among the 40 words before</td>
+<td>a word of saying or sending down, or a title</td>
+<td>«نقطه» or «مبشر», the Point or the Herald</td>
+</tr>
+<tr>
+<td>Matches with that cue</td>
+<td>2,197</td>
+<td>115</td>
+</tr>
+<tr>
+<td>Places, one for each paragraph of the Báb</td>
+<td>150, drawn from 1,333</td>
+<td>98</td>
+</tr>
+<tr>
+<td>Matched words name a letter, a number or a count</td>
+<td>8</td>
+<td>7</td>
+</tr>
+</tbody></table></div>
+<p>Two model readers read each stage, four in all. They were not told the author, the question or what was counted (<a href="../reader-instructions/">instructions</a>). For each place they said whether the marked words are quoted and from whom, whether the writer explains them, and how: P for the words as they stand, M for a word given another sense, L for letters or numbers.</p>
+<h2>What the readers found</h2>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th align="right">Stage 1</th>
+<th align="right">Stage 2</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Both readers: the writer’s own flow</td>
+<td align="right">116</td>
+<td align="right">51</td>
+</tr>
+<tr>
+<td>Both readers: quoted from the Báb</td>
+<td align="right">10</td>
+<td align="right">40</td>
+</tr>
+<tr>
+<td>Both readers: quoted from the Báb, a tradition or someone unnamed</td>
+<td align="right">18</td>
+<td align="right">45</td>
+</tr>
+<tr>
+<td>Of these, explained by both</td>
+<td align="right">10</td>
+<td align="right">41</td>
+</tr>
+<tr>
+<td>Explained by letters or numbers</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>Explained by a word given another sense</td>
+<td align="right">1</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td>Agreement (kappa) on quoted / explains / means</td>
+<td align="right">.87 / .89 / .89</td>
+<td align="right">.94 / .98 / .98</td>
+</tr>
+</tbody></table></div>
+<p>(<a href="../result.json"><code>result.json</code></a>, <a href="../stage2-result.json"><code>stage2-result.json</code></a>, every code in <a href="../explained.csv"><code>explained.csv</code></a> and <a href="../stage2-explained.csv"><code>stage2-explained.csv</code></a>)</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Planned test</th>
+<th>Result</th>
+<th align="right">p</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1. Stage 1: unmarked explained quotations given L, summed, at most 1</td>
+<td>0 of 10</td>
+<td align="right">holds</td>
+</tr>
+<tr>
+<td>2. Stage 1: marked against unmarked</td>
+<td>no marked place explained</td>
+<td align="right">not decided</td>
+</tr>
+<tr>
+<td>3. Stage 2: unmarked explained quotations given L, summed, at most 1</td>
+<td>0 of 37</td>
+<td align="right">holds</td>
+</tr>
+<tr>
+<td>4. Stage 2: marked against unmarked</td>
+<td>0 of 4 against 0 of 37</td>
+<td align="right">1, adjusted 1</td>
+</tr>
+</tbody></table></div>
+<p>The prediction held twice. It is a weak test. If he read one unmarked quotation in twenty by letters, stage 2 would still have passed about 44 times in 100. And with so few marked places, the comparison of tests 2 and 4 could not show a difference.</p>
+<h2>The two places with another sense</h2>
+<p>Neither is a step by letters.</p>
+<ul>
+<li><a href="https://portlandiator.github.io/PI_browser/?id=BH00035&amp;paragraph=40&amp;lang=original">BH00035 ¶40</a> quotes the Point of the Bayán that the one-year-old embryos of that Manifestation are “stronger than all the Bayán”, and adds «یعنی», “that is”, from the people who cling to the Bayán. The source is <a href="https://portlandiator.github.io/PI_browser/?id=BB00551&amp;paragraph=8&amp;lang=original">BB00551 ¶8</a>.</li>
+<li><a href="https://portlandiator.github.io/PI_browser/?id=BH05278&amp;paragraph=2&amp;lang=original">BH05278 ¶2</a> quotes the opening of the dawn prayer, «اللّهمّ انّی اسئلک من بهائک بأبهاه», and says that this is the Greatest Name. Both readers took it for a tradition and not the Báb. The Báb quotes it too, in <a href="https://portlandiator.github.io/PI_browser/?id=BB00181&amp;paragraph=3&amp;lang=original">BB00181 ¶3</a>.</li>
+</ul>
+<h2>Whom he applies the words to</h2>
+<p>Among the 51, both readers give the Manifestation now present or promised at 25 places, believers at 8, opponents at 6, and scripture or law at 3. The two readers part at 4. The <em>Persian Bayán</em> (BB00001) supplies 14 places and the <em>Book of the Five Modes</em> (BB00005) 7. The commentary on Joseph (BB00002) supplies four. Two of the four are in <a href="https://portlandiator.github.io/PI_browser/?id=BH00135&amp;paragraph=22&amp;lang=original">BH00135</a>, the answer about the parable of the two men, which the <a href="../../two-men/README/">study of that parable</a> has read. The others are <a href="https://portlandiator.github.io/PI_browser/?id=BH06412&amp;paragraph=3&amp;lang=original">BH06412 ¶3</a>, where the Báb’s words of longing for “a soul slain in His path” are applied to the steadfast believer addressed, and <a href="https://portlandiator.github.io/PI_browser/?id=BH00004&amp;paragraph=720&amp;lang=original">BH00004 ¶720</a>, where the people of Sinai who die at “a drop of that crimson light” are his opponents. Neither uses letters.</p>
+<h2>Noticed afterwards</h2>
+<ul>
+<li>The title «نقطه» also catches “the Point of the Qur’an”, Muḥammad. Some of the 51 places of stage 2 that both readers took for the writer’s own flow stand after it, such as R003.</li>
+<li>The low precision of stage 1 matters for other studies. A shared run of five to nine words, even after a word of saying, is far more often common idiom than quotation. A test that counts such runs as the Báb’s words would mostly count Bahá’u’lláh’s own.</li>
+</ul>
+<h2>Limits</h2>
+<ul>
+<li><strong>Model readers.</strong> All four readers and the investigator are the same model, Claude Opus 5.5. No person checked the codes. I read nine of the places myself and agree with the codes there.</li>
+<li><strong>Context of 150 words.</strong> A comment that comes more than 90 words after the quotation is missed.</li>
+<li><strong>Only runs of five words.</strong> Paraphrase and quotations with changed words are not found. Quotations by title only, with no shared run, are not found either.</li>
+<li><strong>Typed texts only.</strong> No manuscript was opened.</li>
+</ul>
+<h2>What to check next</h2>
+<ol>
+<li>Try any new reading rule on <a href="../answers.csv"><code>answers.csv</code></a> and on the earlier lists of <a href="../../asked-sentences/answers.csv">asked sentences</a> and <a href="../../bab-answers/answers.csv">the Báb’s answers</a> before using it on unexplained text.</li>
+<li>Places where Bahá’u’lláh quotes words that name a letter or number. There are 15 such matches here, and he explains only four. A search aimed at them, such as all short matches containing «حرف» or a number word, without a cue, would give a better test of the earlier finding.</li>
+<li>The comments at BH06412 ¶3 and BH00004 ¶720, read with the whole chapter of the commentary on Joseph that they quote.</li>
+</ol>
+<h2>Rerun</h2>
+<p>Python 3.9 or later, no packages. <code>COLLECTION</code> is the pinned Partial Inventory folder described in the <a href="../../partial-inventory/README/">source guide</a>, and <code>QURAN_JSON</code> the file used in the <a href="../../changed-word-reading/README/">changed-word study</a>.</p>
+<pre><code class="language-sh">python3 extract.py COLLECTION QURAN_JSON --write FOLDER
+python3 stage2.py COLLECTION QURAN_JSON --write FOLDER
+python3 score.py
+python3 score.py stage2
+python3 answers.py
+</code></pre>
+<p><code>extract.py</code> and <code>stage2.py</code> write the reading sheets to <code>FOLDER</code>. The readers’ codes are in <code>reader-1.jsonl</code>, <code>reader-2.jsonl</code>, <code>stage2-reader-1.jsonl</code> and <code>stage2-reader-2.jsonl</code>.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

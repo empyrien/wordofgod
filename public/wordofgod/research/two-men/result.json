@@ -1,0 +1,138 @@
+{
+ "agreement": {
+  "any meaning": {
+   "same": 0.957,
+   "kappa": 0.9
+  },
+  "six": {
+   "same": 0.944,
+   "kappa": 0.62
+  },
+  "guardianship": {
+   "same": 1.0,
+   "kappa": 1.0
+  }
+ },
+ "authors": {
+  "BH": {
+   "places": 49,
+   "texts": 40,
+   "texts_with_a_meaning": [
+    "BH00073",
+    "BH00135",
+    "BH00151",
+    "BH00415",
+    "BH01252",
+    "BH01412",
+    "BH09241"
+   ],
+   "six": [
+    "BH00135",
+    "BH00151",
+    "BH00415",
+    "BH01252",
+    "BH01412"
+   ],
+   "guardianship": [],
+   "alif_between": [
+    "BH00135",
+    "BH00151",
+    "BH00415",
+    "BH01252",
+    "BH01412",
+    "BH08161"
+   ],
+   "six_by_either_reader": [
+    "BH00135",
+    "BH00151",
+    "BH00415",
+    "BH01228",
+    "BH01252",
+    "BH01412",
+    "BH09241"
+   ],
+   "meaning_by_either_reader": 8
+  },
+  "BB": {
+   "places": 185,
+   "texts": 68,
+   "texts_with_a_meaning": [
+    "BB00001",
+    "BB00002",
+    "BB00003",
+    "BB00004",
+    "BB00005",
+    "BB00006",
+    "BB00007",
+    "BB00008",
+    "BB00010",
+    "BB00012",
+    "BB00014",
+    "BB00016",
+    "BB00021",
+    "BB00022",
+    "BB00029",
+    "BB00031",
+    "BB00032",
+    "BB00036",
+    "BB00044",
+    "BB00046",
+    "BB00047",
+    "BB00205",
+    "BB00206",
+    "BB00237",
+    "BB00305",
+    "BB00504",
+    "BB00506",
+    "BB00677"
+   ],
+   "six": [
+    "BB00003",
+    "BB00004",
+    "BB00008",
+    "BB00206"
+   ],
+   "guardianship": [
+    "BB00007",
+    "BB00010",
+    "BB00012",
+    "BB00032",
+    "BB00047",
+    "BB00504"
+   ],
+   "alif_between": [],
+   "six_by_either_reader": [
+    "BB00003",
+    "BB00004",
+    "BB00005",
+    "BB00006",
+    "BB00008",
+    "BB00010",
+    "BB00032",
+    "BB00044",
+    "BB00206",
+    "BB00454",
+    "BB00677"
+   ],
+   "meaning_by_either_reader": 30
+  }
+ },
+ "prediction_A": {
+  "six": 5,
+  "of": 7,
+  "holds": true
+ },
+ "prediction_B": {
+  "six": 4,
+  "needed": 3,
+  "holds": true
+ },
+ "comparison": {
+  "p": 0.006419789070446664,
+  "parable_p": 0.6454,
+  "adjusted": {
+   "smaller": 0.012839578140893327,
+   "larger": 0.6454
+  }
+ }
+}

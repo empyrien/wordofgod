@@ -1,0 +1,31 @@
+{
+ "names_written_in_full_with_qabl_found_again": {
+  "codes": 266,
+  "found": 47,
+  "expected": 18.6,
+  "excess_rate": 0.115
+ },
+ "nabil": {
+  "power_at_that_excess": 0.41,
+  "power_at_30_percent": 0.98
+ },
+ "initial": {
+  "power_at_that_excess": 0.22,
+  "power_at_30_percent": 0.85
+ },
+ "letters": {
+  "power_at_that_excess": 0.3,
+  "power_at_30_percent": 0.95
+ },
+ "both_halves_all_three_coded_kinds": {
+  "codes": 181,
+  "found": 27,
+  "expected": 15.8,
+  "note": "not a test, the development half had been seen"
+ },
+ "catalogue_recipient_fits": {
+  "letters": "6 of 16",
+  "initial": "1 of 7",
+  "nabil": "10 of 13"
+ }
+}

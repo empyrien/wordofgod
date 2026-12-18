@@ -1,0 +1,71 @@
+{
+ "half": "test",
+ "texts": 294,
+ "nabil": {
+  "codes": 30,
+  "with_any_plain_name": 15,
+  "found": 3,
+  "expected": 1.93,
+  "p": 0.29634202151823713,
+  "one_vote_per_form": {
+   "forms": 8,
+   "found": 2,
+   "expected": 1.17,
+   "p": 0.24206991788230006
+  },
+  "adjusted_p": 1
+ },
+ "initial": {
+  "codes": 21,
+  "with_any_plain_name": 19,
+  "found": 3,
+  "expected": 2.04,
+  "p": 0.328456031645469,
+  "one_vote_per_form": {
+   "forms": 13,
+   "found": 2,
+   "expected": 1.82,
+   "p": 0.6059396394393137
+  },
+  "adjusted_p": 1
+ },
+ "letters": {
+  "codes": 33,
+  "with_any_plain_name": 31,
+  "found": 2,
+  "expected": 2.98,
+  "p": 0.8470808941665028,
+  "one_vote_per_form": {
+   "forms": 21,
+   "found": 2,
+   "expected": 2.06,
+   "p": 0.6898324593374204
+  },
+  "adjusted_p": 1
+ },
+ "plain": {
+  "codes": 266,
+  "with_any_plain_name": 147,
+  "found": 47,
+  "expected": 18.57,
+  "p": 1.414039477763517e-10,
+  "one_vote_per_form": {
+   "forms": 5,
+   "found": 4,
+   "expected": 3.09,
+   "p": 0.20913934523858543
+  },
+  "reversed": {
+   "found": 14,
+   "expected": 5.73,
+   "p": 0.0015836584969763454
+  },
+  "order": {
+   "texts_with_one_order": 51,
+   "coded_order": 42,
+   "expected": 40.22,
+   "p": 0.32809914357915304
+  },
+  "adjusted_p": 1
+ }
+}

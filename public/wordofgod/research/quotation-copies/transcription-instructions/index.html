@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/quotation-copies/transcription-instructions/">
+<meta name="description" content="The instructions for transcribing eleven quoted stretches of Princeton 41.">
+<title>Transcription task: eleven stretches of an Arabic manuscript · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Transcription task: eleven stretches of an Arabic manuscript</h1>
+<p>You are an independent reader. Write out, word for word, eleven stretches of a handwritten Arabic work from photographs of one copy, Princeton 41.</p>
+<h2>Looking at the photographs</h2>
+<p>Use the app&#39;s browser pane (<code>mcp__Claude_Browser__*</code> tools). Open your own tab once with <code>tabs_create</code> and pass its <code>tabId</code> in every call, because another reader is using the same browser. Do not save images and do not open any other website. Each image is an open spread, 3600 pixels wide, with the right-hand page first. The addresses are in <code>princeton-images.txt</code>. Enlarge any part by the address: <code>&lt;address&gt;/pct:&lt;x&gt;,&lt;y&gt;,&lt;w&gt;,&lt;h&gt;/&lt;pixels wide&gt;,/0/default.jpg</code>, with x, y, w and h in percent of the spread from its top-left corner. For example <code>/pct:50,0,50,100/1000,/0/default.jpg</code> is the right-hand page, and <code>/pct:56,28,42,10/1400,/0/default.jpg</code> shows two or three lines. Look at every line of a stretch in such an enlargement.</p>
+<p>The scribe squeezes the last word or syllables of a line above the line end. Read them in their place. Corrections and additions above the line or in the margin count as part of the text; put them where they belong and mention them in the note. The image numbers are estimates; try the neighbours if the words are not there.</p>
+<h2>How to transcribe</h2>
+<ul>
+<li>Write what the scribe wrote, including anything odd, repeated or ungrammatical. Plain letters with their dots, no vowel signs. Keep the scribe&#39;s own spelling where it is clear.</li>
+<li>Do not complete or correct from memory, from the sense, or from other texts you may know. Small words such as قد, في, من, على, و and the article are the ones most easily supplied by habit. Check each in the ink.</li>
+<li>If a word cannot be read, write <code>[?]</code>. If you are unsure of it, write it and add <code>[?]</code> after it.</li>
+<li>Do not read any file except this one and <code>princeton-images.txt</code>. Do not search the web.</li>
+</ul>
+<h2>The stretches</h2>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>id</th>
+<th>chapter</th>
+<th>images</th>
+<th>first words</th>
+<th>last words</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>s01</td>
+<td>4</td>
+<td>10, 11</td>
+<td>يا قرة العين فاضرب</td>
+<td>حول النار محمودا</td>
+</tr>
+<tr>
+<td>s02</td>
+<td>24</td>
+<td>37 to 41</td>
+<td>من الزوال في حول الماء</td>
+<td>قد كان مرئيا</td>
+</tr>
+<tr>
+<td>s03</td>
+<td>28</td>
+<td>45 to 48</td>
+<td>يا قرة العين لا تجعل</td>
+<td>the word حفيظا, before the next يا قرة العين</td>
+</tr>
+<tr>
+<td>s04</td>
+<td>29</td>
+<td>47 to 49</td>
+<td>تالله الحق إني لحورية</td>
+<td>في قصر من</td>
+</tr>
+<tr>
+<td>s05</td>
+<td>29</td>
+<td>48, 49</td>
+<td>فإني ومن في الفردوس</td>
+<td>في سبيله</td>
+</tr>
+<tr>
+<td>s06</td>
+<td>30</td>
+<td>50 to 52</td>
+<td>يوسف أيها الباب</td>
+<td>بغير الحق</td>
+</tr>
+<tr>
+<td>s07</td>
+<td>54</td>
+<td>92, 93</td>
+<td>أما الغلام فهو من نار</td>
+<td>بلا علما</td>
+</tr>
+<tr>
+<td>s08</td>
+<td>57</td>
+<td>97 to 99</td>
+<td>يا ملأ الأنوار إنا نحن</td>
+<td>the word before فما من نفس</td>
+</tr>
+<tr>
+<td>s09</td>
+<td>58</td>
+<td>100, 101</td>
+<td>يا سيد الأكبر ما أنا</td>
+<td>أنت الكافي بالحق</td>
+</tr>
+<tr>
+<td>s10</td>
+<td>58</td>
+<td>101, 102</td>
+<td>يا بقية الله قد</td>
+<td>معتصما قديما</td>
+</tr>
+<tr>
+<td>s11</td>
+<td>93</td>
+<td>162 to 166</td>
+<td>البهاء بالحق الأكبر قد كنت</td>
+<td>فوق الطور</td>
+</tr>
+</tbody></table></div>
+<h2>Output</h2>
+<p>Write one JSON file to the path in your assignment:</p>
+<pre><code class="language-json">{&quot;reader&quot;: &quot;&lt;label&gt;&quot;, &quot;stretches&quot;: [{&quot;id&quot;: &quot;s01&quot;, &quot;text&quot;: &quot;…&quot;, &quot;where&quot;: &quot;image 11, right page, lines 1-9&quot;, &quot;note&quot;: &quot;&quot;}]}
+</code></pre>
+<p>Every id appears exactly once. Use an empty text if a stretch cannot be found. Then reply with a short summary.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

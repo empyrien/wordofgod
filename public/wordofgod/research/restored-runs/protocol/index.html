@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/restored-runs/protocol/">
+<meta name="description" content="The population, sample, positive controls and decision rules fixed before the photographs were read.">
+<title>Protocol: does the typed INBA 3 restore the Qur’án where both typed texts agree? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Protocol: does the typed INBA 3 restore the Qur’án where both typed texts agree?</h1>
+<p>Written on 15 December 2026, before the sample was drawn and before any photograph of a sampled place was opened.</p>
+<h2>Question</h2>
+<p>The <a href="../../changed-word-reading/README/">changed-word reading</a> found that the typed transcription of INBA 3 has the Qur’án’s wording at three places where the scribe wrote a changed word. All three were found where the typed text and a second text of the commentary (BB00002) disagree. Its Limits say that places where the two typed texts agree on the Qur’án’s wording were not checked. This study checks a random sample of them, to estimate how many changed words a search of the typed text cannot see.</p>
+<h2>Population and sample</h2>
+<ul>
+<li><strong>Population.</strong> The 1,683 runs in <a href="../../changed-word-reading/concordance.csv"><code>concordance.csv</code></a> where INBA 3 as typed repeats the Qur’án word for word (<code>different_words</code> = 0), restricted to those that <a href="../../changed-word-reading/second_text.py"><code>second_text.py</code></a> classes as “same wording” in BB00002. The count is expected to be 1,604.</li>
+<li><strong>Sample.</strong> 36 runs drawn without replacement with Python’s <code>random.Random(20261215)</code> from that list in file order. No run is replaced after it is drawn, except a run whose page cannot be identified, which is recorded and replaced by the next draw.</li>
+<li><strong>Page.</strong> The BB00002 paragraph of each run is mapped to written pages with <a href="../../text-families/folios.csv"><code>folios.csv</code></a>. Where the paragraph crosses a page boundary, both pages are given. Images come from the standard Afnan Library PDF (the local copy of <code>inba_v003.pdf</code>), using <code>standard_pdf</code>.</li>
+<li><strong>Positive controls.</strong> The three places where the photographs already showed the scribe’s changed word under a typed Qur’ánic wording: chapter 97 (Qur’án 9:5, <em>al-ḥurum</em> / “known”), chapter 97 (2:190, <em>Allāh</em> / “the Remembrance of God”) and chapter 110 (20:14, <em>Allāh</em> / <em>al-Ḥaqq</em>). They are shuffled in among the sample with the same seed and given to readers in the same form.</li>
+</ul>
+<h2>Reading</h2>
+<ul>
+<li>Two readers per place, language models without access to this repository, the typed texts, the Qur’án file or each other. Each place is presented by page image(s), the typed words just before the run and just after it (four words on each side, taken from INBA 3 as typed), and the number of words to expect. The run itself is not shown, and the reader is not told that the passage is Qur’ánic.</li>
+<li>Readers are told that this scribe often departs from familiar texts, that the task is to report the ink and not what the words “should” be, and to mark letters they cannot read.</li>
+<li>Readers return the words between the two anchors as written, a confidence, and a note on any uncertain letter.</li>
+</ul>
+<h2>What counts</h2>
+<p>The readers’ transcriptions are compared with the Qur’án’s words under the spelling rules of the earlier study’s <code>text.py</code> (vowel marks, hamza forms, alif, final <em>tā’ marbūṭa</em> and the article are not counted).</p>
+<ul>
+<li><strong>Departure (hit).</strong> Both readers give a word, or an added or missing word, that differs from the Qur’án at the same place in the same way, and I confirm it on the image.</li>
+<li><strong>Agreement (miss).</strong> Both readers’ transcriptions equal the Qur’án under those rules.</li>
+<li><strong>Unresolved.</strong> The readers differ, or one cannot read the place. Reported separately and counted both ways in a bound.</li>
+</ul>
+<h2>Decision rules fixed now</h2>
+<ul>
+<li><strong>Sensitivity.</strong> If both readers report the changed word at fewer than two of the three controls, the audit is declared insensitive and no rate is reported as a bound.</li>
+<li><strong>Estimate.</strong> Report hits out of resolved sample places with an exact 95% (Clopper–Pearson) interval, and the implied number among the 1,604 runs.</li>
+<li><strong>Prediction.</strong> The earlier study found three restorations among sixteen places where the two typed texts disagree. Where they agree, a restoration needs the scribe of INBA 3 alone to depart from the Qur’án and the typist to restore it. I predict 0 or 1 hits in 36 (under 3%). Three or more would mean the typed census of changed words is materially incomplete, and the full set of agreeing runs should be read in the photographs before the changed-word rule is used again.</li>
+<li><strong>No new extraction.</strong> Any departure found is listed with its place. It is not added to the 28 held-out words, and no reading of the departures as a sequence is attempted here.</li>
+</ul>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>
