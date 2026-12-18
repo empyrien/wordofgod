@@ -1,0 +1,244 @@
+{
+  "method": "12 masked reading calls by two fresh-context AI readers (same model), in separate orders. Selected readings only. Question mark signals doubt. No candidate word supplied. Crops use pdftoppm -png -singlefile -f page -l page -scale-to scale -x x -y y -W w -H h source dest. Pixel hashes may depend on the renderer.",
+  "renderer": "pdftoppm version 26.11.0",
+  "documents": {
+    "mk4494": {
+      "url": "http://bluefin.live/wp-content/uploads/2024/08/MKI-34-Ae-Arabi-4494.pdf",
+      "sha256": "d870fa894ac8882a52e0a31c2f938e126e2af99ff7d695cb0b3b9aaf1ec9f200"
+    },
+    "mk4515": {
+      "url": "http://bluefin.live/wp-content/uploads/2024/08/MKI-34-Ae-Arabi-4515.pdf",
+      "sha256": "817103b60539dcbc2bd7e7b47bed3fdbc65dcb0e5d1ed94f24f202dc639d11e0"
+    },
+    "mk4517": {
+      "url": "http://bluefin.live/wp-content/uploads/2024/08/MKI-34-Ae-Arabi-4517.pdf",
+      "sha256": "9166434950b88c70d45b595e48b19070ab5566aee280facf9969f4cedf4b4c35"
+    },
+    "v015": {
+      "url": "https://www.datocms-assets.com/74307/1659043742-inba_v015.pdf",
+      "sha256": "f24e6f90c1579037169452f0c099337f9c6d440b79a6f2a99a18bbd98e411384"
+    },
+    "v026": {
+      "url": "https://www.datocms-assets.com/74307/1659038242-inba_v026.pdf",
+      "sha256": "edff7f63667ea3506b6ec70a2f5dc659d59bbc2d200420ef4d19fbdeb186b3b6"
+    },
+    "v035": {
+      "url": "https://www.datocms-assets.com/74307/1659043003-inba_v035.pdf",
+      "sha256": "e8879b4d18f744d42aacaa8cc5ab319d7b0ae9541463ebda4ea48c7610635715"
+    },
+    "v036": {
+      "url": "https://www.datocms-assets.com/74307/1670590472-inba_v036.pdf",
+      "sha256": "3439f138322e84670372e1b33e05262e15b32e4357625e5292a3fc5c9bece9c1"
+    },
+    "v038": {
+      "url": "https://www.datocms-assets.com/74307/1659043383-inba_v038.pdf",
+      "sha256": "f423da4e3f5b07a2d713997e18d2f25c290717eab88145d15d901eb86a940b67"
+    },
+    "v065a": {
+      "url": "https://www.datocms-assets.com/74307/1665087368-inba_v065a.pdf",
+      "sha256": "f65e1daf5e3eb3c537f17c6d29323036b005309a09d266ca0374e188080969ec"
+    },
+    "pr23i44-cut": {
+      "url": "https://iiif-cloud.princeton.edu/iiif/2/0a%2F75%2Fce%2F0a75ce9c75f445e5b13357516da6907d%2Fintermediate_file/1540,902,960,350/full/0/default.jpg",
+      "sha256": "19098cb4c2c4a8e3991f84f520fee160321a30bbad7b8e81dbd895e7a0b407f6"
+    },
+    "pr23i53-cut": {
+      "url": "https://iiif-cloud.princeton.edu/iiif/2/44%2Fee%2F0d%2F44ee0d7d7dc04dbfb8947cceeb55bef1%2Fintermediate_file/1540,807,960,420/full/0/default.jpg",
+      "sha256": "2a580c8e44888d5c2fe587824ea9c8b6a44eb9b6b79c7f0d2ce05979331eef1c"
+    }
+  },
+  "calls": [
+    {
+      "reader": "a",
+      "id": "A7",
+      "document": "v036",
+      "pdf_page": 397,
+      "scale": 3500,
+      "xywh": [
+        693,
+        593,
+        1290,
+        350
+      ],
+      "sha256": "cfd44297b4934cb450af100478c728cb3c92e085e807a8edae8c562711ad4f7f",
+      "confidence": "low",
+      "excerpt_or_description": "incomplete, tentative final الابهى"
+    },
+    {
+      "reader": "a",
+      "id": "E9",
+      "document": "mk4494",
+      "pdf_page": 99,
+      "scale": 2650,
+      "xywh": [
+        400,
+        884,
+        776,
+        261
+      ],
+      "sha256": "91b94c3854d4e213bbe71136a7d86fccd75a11e10a7dc6dfb1612974dd4221ce",
+      "confidence": "medium",
+      "excerpt_or_description": "اسمك العلي الاعلى وذكر؟ البهي؟ الابهى؟"
+    },
+    {
+      "reader": "a",
+      "id": "C1",
+      "document": "v026",
+      "pdf_page": 114,
+      "scale": 2130,
+      "xywh": [
+        160,
+        988,
+        809,
+        334
+      ],
+      "sha256": "b00bed3e0b47d081ce95b4b0983677d1d670728ae93ef19f095721fa312d7878",
+      "confidence": "high",
+      "excerpt_or_description": "انه هو الجواد الكريم ثم اعلم"
+    },
+    {
+      "reader": "a",
+      "id": "D3",
+      "document": "v036",
+      "pdf_page": 352,
+      "scale": 3500,
+      "xywh": [
+        412,
+        1692,
+        1290,
+        350
+      ],
+      "sha256": "1a82edb83fd9e304eb9e4e88c4721d2278fdd68bb5060b98003fe21caaeb3301",
+      "confidence": "low",
+      "excerpt_or_description": "هو المنيع؟ [؟] الاعلى؟"
+    },
+    {
+      "reader": "a",
+      "id": "Q6",
+      "document": "mk4517",
+      "pdf_page": 13,
+      "scale": 2260,
+      "xywh": [
+        1265,
+        1475,
+        742,
+        256
+      ],
+      "sha256": "b961f97058ddef03f4c52882404d8bc0fb9bd88df8e52860ae50d18c25103039",
+      "confidence": "high on target",
+      "excerpt_or_description": "وكان الله جوادا كريما ولله خط؟"
+    },
+    {
+      "reader": "a",
+      "id": "P4",
+      "document": "v036",
+      "pdf_page": 366,
+      "scale": 3500,
+      "xywh": [
+        448,
+        1116,
+        1290,
+        350
+      ],
+      "sha256": "783c8c805e407c882e2f9b2600dda789b4460cfc6637eeaad6d7ba9698265a85",
+      "confidence": "low",
+      "excerpt_or_description": "هو العلي؟ [؟] الامنع؟"
+    },
+    {
+      "reader": "b",
+      "id": "U2",
+      "document": "mk4494",
+      "pdf_page": 99,
+      "scale": 2650,
+      "xywh": [
+        400,
+        884,
+        776,
+        261
+      ],
+      "sha256": "91b94c3854d4e213bbe71136a7d86fccd75a11e10a7dc6dfb1612974dd4221ce",
+      "confidence": "high",
+      "excerpt_or_description": "اسمك العلي الاعلى وذكرك البهي الابهى"
+    },
+    {
+      "reader": "b",
+      "id": "M8",
+      "document": "v035",
+      "pdf_page": 24,
+      "scale": 3910,
+      "xywh": [
+        1990,
+        1980,
+        1180,
+        282
+      ],
+      "sha256": "df40eedd2231f02bf0dd1198d0e3b24f7219be42a21e2c0f1001ec1926f9ca97",
+      "confidence": "high",
+      "excerpt_or_description": "هو العلي العالي الاعلى"
+    },
+    {
+      "reader": "b",
+      "id": "B2",
+      "document": "v035",
+      "pdf_page": 32,
+      "scale": 3890,
+      "xywh": [
+        655,
+        894,
+        1175,
+        245
+      ],
+      "sha256": "20fb6799b128c8c12f675be08c19807bcd5535b4cc791d710a21795e8d47ebf8",
+      "confidence": "medium",
+      "excerpt_or_description": "هو البهي البا؟ي الابهى, probable ق or ه, leans ق"
+    },
+    {
+      "reader": "b",
+      "id": "R4",
+      "document": "mk4517",
+      "pdf_page": 117,
+      "scale": 2370,
+      "xywh": [
+        330,
+        357,
+        742,
+        183
+      ],
+      "sha256": "994c84a60f3f8130a5566cd3bc6568f56b0b703d0d57f523d524da4a3c322e8c",
+      "confidence": "high",
+      "excerpt_or_description": "وكان الله عاليا عليا ولله الامر"
+    },
+    {
+      "reader": "b",
+      "id": "S3",
+      "document": "v038",
+      "pdf_page": 14,
+      "scale": 2860,
+      "xywh": [
+        248,
+        1336,
+        1106,
+        288
+      ],
+      "sha256": "3b8912568aa1d7320f819ba351439812d8dc259ec9e0deb7fd694e4a84517a8f",
+      "confidence": "medium-high",
+      "excerpt_or_description": "هو البهي الباقي الابهى, ق faint but likely"
+    },
+    {
+      "reader": "b",
+      "id": "E5",
+      "document": "v038",
+      "pdf_page": 66,
+      "scale": 2700,
+      "xywh": [
+        422,
+        684,
+        1002,
+        251
+      ],
+      "sha256": "ad87a66c042c5bca9a86457b2c1565dcb04b96a7df103ca8c81e5a0a3a3b6c66",
+      "confidence": "medium",
+      "excerpt_or_description": "هو العلي العالي الاعلى"
+    }
+  ]
+}

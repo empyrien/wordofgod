@@ -8,7 +8,7 @@ Run from this directory. All locations use the 18 December 2026 research snapsho
 python3 -B -S quick.py
 ```
 
-This reads the published tables and raw reader assignments. It independently recounts the two names, letter inventory of the fifteen-letter answer, Fāṭima alternatives, the Ankara scores from all 48 original calls, and the ten line sums of each of seven other squares. It independently checks the sentence pair and triple counts, the readable-span tally, all shuffled assignments, the supplied letters, sums and overlap intervals. It does not re-read a photograph or replace the full source check.
+This reads the published tables and raw reader assignments. It independently recounts the paired invocations, the 93-point continuation counts, the ordinary pair-order probability, the two names, letter inventory of the fifteen-letter answer, Fāṭima alternatives, the Ankara scores from all 48 original calls, and the ten line sums of each of seven other squares. It independently checks the sentence pair and triple counts, the readable-span tally, all shuffled assignments, the supplied letters, sums and overlap intervals. It does not re-read a photograph or replace the full source check.
 
 ## See the sentences in numerical order
 
@@ -39,7 +39,7 @@ Use the [Tanzil Project](https://tanzil.net/download/) **Simple 1.1** Arabic Qur
 python3.12 -B verify.py "$WORK/volumes" "$WORK/original.tsv" "$WORK/related.tsv" "$PI" "$WORK/simple-full.txt" "$WORK/legacy" "$WORK/scans" --images
 ```
 
-The verifier builds in a separate temporary directory. It validates the known [Bell](geometry.md) and artificial examples, checks the two regenerated masked reading sheets by hash before applying stored judgments, recomputes the original [spoke test](../order-clues/spokes.json), and checks data equality for **60 files** including decompressed JSON and byte-identical TSVs. Original-language corpora, full editions, scans and temporary packets stay with their source or the local reader. The recorded AI judgments, manual image classifications and user-supplied research question are inputs, not independently regenerated observations.
+The verifier builds in a separate temporary directory. It validates the known [Bell](geometry.md) and artificial examples, checks the two regenerated masked reading sheets by hash before applying stored judgments, recomputes the original [spoke test](../order-clues/spokes.json), and checks data equality for **71 files** including decompressed JSON and byte-identical TSVs. Original-language corpora, full editions, scans and temporary packets stay with their source or the local reader. The recorded AI judgments, manual image classifications and user-supplied research question are inputs, not independently regenerated observations.
 
 ## Reader assignments and source checks
 
@@ -87,3 +87,18 @@ python3.12 -B witr.py "$WORK/original.tsv" "$WORK/related.tsv" "$PI" "$WORK/mask
 ```
 
 In the exported index, rows are numbered from one in display order. Offsets in the masks are one-based token numbers. The digest is SHA-256 of up to 40 following normalized tokens separated by a single space, encoded as UTF-8. Row 104 is the check in [the recorded forecast](six-plan.md). As with the images, keep local source text out of a public commit.
+
+## Recreate the proposed readings
+
+The [fifteen-letter challenge](orders.md) does not prescribe a topic or an answer. To inspect the 24 anonymized strings locally use the same inputs as the full run, with a fresh output directory and the prior question record. The last argument of unseen.py writes the blinded text. Do not inspect its JSON key before independent scoring.
+
+```sh
+out=$(mktemp -d)
+cp results/fifteen.json "$out/"
+python3.12 -B unseen.py "$WORK/volumes" "$WORK/original.tsv" "$WORK/related.tsv" "$out" "$out/blind-letters.tsv"
+python3.12 -B judgments.py "$out"
+```
+
+The stored [anonymous calls](letter-divisions.json) record a yes or no and a list of proposed word lengths. Joining the unaltered strings to the two recorded orders must recreate the shown SHA-256 digests. The joint check counts a continuous sequence of at least four agreed words across the midpoint when both readers accept a connection. A rerun with different readers should be recorded separately.
+
+For the [word forms](patterns.md), [alif sequence](openings.md) and edition comparison, follow the last eight calls of [verify.py](verify.py) from triples through alternatives, with the question data and unseen.json.gz already present. Explicitly keep the same paths for the two staged inventory files, the fourteen volumes, the PI collection and Tanzil Simple. [Opening scans](opening-images.json) are separately recorded inputs for the textual discussion. Their hashes identify the copies read and the crops shown to readers. They are outside the 71-file computation. No calculation transcribes a scan by itself.

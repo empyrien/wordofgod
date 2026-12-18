@@ -2,12 +2,15 @@
 
 [Ranked project findings](../landscape/README.md) · [Sentence index](results/units.tsv) · [All nineteen sectors](sectors.md) · [Known overlap](results/overlap.tsv) · [Replay](replay.md)
 
-**The clearest evidence for order comes from drawings.** Varying signs in one band stay in sequence when another band is added and every letter in a row of names changes. With the fifteen less distinctive signs shuffled, three readers matched 13, 15 and 13 of them to their counterparts. Once the existing letters were supplied, one mapping restored three nineteen-letter inscriptions. Neither the signs nor the abjad totals have supplied unknown prose.
+**Two new results concern order.** The [invocations](openings.md) give an example of how one written letter can supply a third word in a visible sequence. The [image comparisons](circles.md) show how a complete order can survive changes of content. Varying signs in one band stay in sequence when another band is added and every letter in a row of names changes. With the fifteen less distinctive signs shuffled, three readers matched 13, 15 and 13 of them to their counterparts. Once the existing letters were supplied, one mapping restored three nineteen-letter inscriptions. Neither the signs nor the abjad totals have supplied unknown prose.
 
 ### More recent tests
 
 | Question | Main result |
 |---|---|
+| [Why do two invocations have the same shape?](openings.md) | The Báb places two pairs in one clause. Bahá’u’lláh uses both pairs together and expands them in separate invocations. One rule for the third word works on a second family. The difference of 93 stops there. |
+| [Do matching letter groups fix the order of the next pair of names?](patterns.md) | Ordinary phrase order accounts for 14 of 15. The reversal leads to a third name. Five links across different works make a chain only after selecting the vocabulary. |
+| [Does the order of the Báb’s fifteen-letter answer transfer?](orders.md) | Neither the other works nor masked readings support the proposed transfer. Matching the intact pieces of source words removes an apparent signal in both parts of the Hidden Words. |
 | [Can two works clarify each other?](witr.md) | One Arabic address and one Persian passage both subtract dāl from the number of witr. The second passage helps identify the starting word. |
 | [Can a clue supply an actual letter?](remainder.md) | Ten times thirteen reaches the end of فاطم. The passage specifies the remaining ه. Another masked test got the named letter right, with the numerical premise still uncertain. |
 | [What else does a name need?](two-scales.md) | Total and two endpoints identify عظيم in three vocabularies. The same constraints uniquely specify most four-letter spellings. |

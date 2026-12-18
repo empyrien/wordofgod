@@ -158,6 +158,102 @@ def later_checks():
     def packed(n):
         return json.loads(gzip.decompress((ROOT / (n + ".json.gz")).read_bytes()))
 
+    # Recount the new tests from the archived positions and primitive calls.
+    anywhere = packed("anywhere")
+    assert sum(anywhere["eligible"].values()) == 2 * 6996 and not anywhere["cases"]
+    group = packed("consistency")
+    assert len(group["locations"]) == 2794 and not group["extensions"]["hits"]
+    assert len(group["events"]) == 85 and not any(d["words"] for d in group["events"])
+    common = packed("triples")
+    tests = [
+        v for k, v in common["experiments"].items() if k.startswith(("ar_", "fa_"))
+    ]
+    assert len(tests) == 8 and common["n"] == 11974
+    assert sum(t["unrestricted"]["p"] < 0.05 for t in tests) == 7
+    assert all(t["matched"]["p"] > 0.42 for t in tests)
+    panel = read("divisions.json")["results"]
+    assert sum(p["accepted"] for p in panel.values()) == 5
+    assert all(p["group"] == "ordinary" for p in panel.values() if p["accepted"])
+    assert len(panel) == len(packed("unseen")["packet"]) == 24
+
+    def frame(x, y):
+        lhs, rhs = x + "ا" + y + "اولله", "هوال" + x + "ال" + y
+        assert Counter(lhs) == Counter(rhs)
+        assert val(lhs) == val(rhs) == val(x + y) + 73
+        return val(lhs)
+
+    assert frame("جواد", "كريم") == 357
+    pattern = packed("patterns")["directions"]["BB-BH"]["B"]["new"]
+    assert len(pattern["found"]) == 15 and len(pattern["reverse"]) == 2
+    for x, y in pattern["found"]:
+        frame(x, y)
+    usage = packed("usage")
+    oriented = usage["pairs"]
+    assert sum(q["same"] for q in oriented) == 14 and len(oriented) == 15
+    # Recompute the full ordinary-usage tail by polynomial multiplication.
+    probabilities = [1.0]
+    for row in oriented:
+        p, q = usage["exact"]["BB"]["counts"][" ".join(row["words"])]
+        assert p > q
+        chance = (p if row["same"] else q) / (p + q)
+        probabilities = [
+            a * (1 - chance) + b * chance
+            for a, b in zip(probabilities + [0.0], [0.0] + probabilities)
+        ]
+    assert abs(sum(probabilities[14:]) - 0.8310041581772678) < 1e-10
+    paths = packed("paths")["tests"]["new"]
+    (chain,) = paths["paths"]
+    assert len(chain) == len(set(chain)) == 6
+    assert set(zip(chain, chain[1:])) == {tuple(r["pair"]) for r in paths["common"]}
+    assert sum(r["unique"] for r in paths["withheld"].values()) == 4
+    print(
+        "Same 15 letters",
+        group["count"],
+        "cross-author pairs. Blind calls",
+        5,
+        len(panel),
+    )
+
+    triples = packed("alif")["sources"]["BH"]["test"]["short_hu"]["matches"]
+    assert list(sorted(triples)) == ["بهي", "علي"]
+    assert len(triples["بهي"]) == 1 and triples["بهي"][0][3] == "الابهي"
+    join = packed("joined")
+    events = join["sets"]["articles"]["tables"]
+    src = events["BB"]["events"]["pair"]
+    assert (len(src), sum(map(len, src.values()))) == (18, 93)
+    close = [e for e in events["BB"]["connections"] if e[8] == 1]
+    assert len(close) == 1 and close[0][:6] == ["BB00052", 11, 7, 10, "علي", "بهي"]
+    filled = events["BH"]["events"]["slot1"]
+    assert set(filled) == {"علي", "بهي"}
+    for base, n in (("علي", 110), ("بهي", 17)):
+        mid = base[0] + "ا" + base[1:]
+        final = "ا" + base
+        assert Counter(mid) == Counter(final) and val(base) == n and val(final) == n + 1
+        assert all(v[3] == "ال" + mid for v in filled[base])
+    plain = events["BH"]["events"]["pair"]
+    assert (
+        sum(len(plain[k]) for k in filled) == 733
+        and sum(map(len, plain.values())) == 740
+    )
+    assert list(map(val, join["years"]["labels"])) == list(range(1, 20))
+
+    def offsets(grps):
+        diffs = [
+            a - b
+            for g in grps
+            for block in g["blocks"]
+            for a, b in zip(block["value"]["first"], block["value"]["second"])
+        ]
+        return diffs.count(93), len(diffs)
+
+    assert offsets(join["continuation"]["comparisons"]) == (2, 380)
+    assert offsets(packed("alternatives")["editions"]["scores"]) == (0, 228)
+    print(
+        "Short forms",
+        len(src),
+        "and completed forms",
+        {k: len(v) for k, v in filled.items()},
+    )
     v = packed("name-band")["versions"]
     assert (
         "".join(s[0] for s in v["names"])
