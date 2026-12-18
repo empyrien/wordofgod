@@ -4311,3 +4311,603 @@ The subtraction helps choose the starting word while leaving the historical refe
 - **Both resume local syntax.** انكنت and بوده belong to their own clauses. No next-word instruction links them.
 - **Statistical significance** · Does not test any other offset. Two words, one after each expression.
 - **Previously known?** The Book of Names address was already studied. The second use emerged in a broad search for subtractions. BB00003 ¶4093 and BB00242 ¶9. INBA 29 p. 332 and Princeton 3 folio 157r.
+
+## A second example of the same letter order
+
+Compare complete words in the Báb and Bahá’u’lláh. A shared ordering is a weaker requirement than a fixed reading rule.
+
+### [Do any of the 96 orders reproduce a different whole-word example of fifteen letters?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/orders.md)
+
+- **No second exact example passed.** Require at least three words per side, different works, a changed letter order and no shared word. All possible locations within paragraphs were eligible.
+- **Statistical significance** · A null result is very likely under relabeling and has little power against rare alternatives. 0 of 13,992 directions across 6,996 pairs. Expected total under relabeling 0.000274.
+- **Previously known?** The Báb’s known question and answer admit 96 mappings. The comparison was specified before the new search. BB00506 supplied the example. The inventory search excludes that work. Plans and all totals are linked in the report.
+
+### [Would replacing just one letter rescue a fifteen-letter transfer?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/orders.md)
+
+- **No one-letter case survived verification.** Two disjoint sets of exact letter groups screen for a single substitution, including pairs with differing inventories.
+- **Statistical significance** · A sparse screen in a finite transcription. Different lengths, insertions and losses are outside this test. 77,125 and 1,245 preliminary comparisons with possible overlap. Zero at distance one.
+- **Previously known?** The Báb’s known question and answer admit 96 mappings. The comparison was specified before the new search. BB00506 supplied the example. The inventory search excludes that work. Plans and all totals are linked in the report.
+
+### [Does the repeated-letter group method give the same decision as enumerating the orders?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/orders.md)
+
+- **The checks agree.** The supplied example, planted examples and artificial replacements exercise positive and negative cases.
+- **Statistical significance** · Computational control. 96 explicit maps and a check at every distance from 0 through 15.
+- **Previously known?** The Báb’s known question and answer admit 96 mappings. The comparison was specified before the new search. BB00506 supplied the example. The inventory search excludes that work. Plans and all totals are linked in the report.
+
+### [After a cross-author anagram do the next fifteen or nineteen letters still match as a collection?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/orders.md)
+
+- **Neither length gave another match.** Both continuations must end at a word boundary and contain three whole words. The test allows every rearrangement.
+- **Statistical significance** · 203 and 198 distinct starting pairs respectively. Repeated sites are dependent. 2,794 initial types give 7,039 occurrence combinations. Zero of 327 eligible continuations at 15, zero of 318 at 19.
+- **Previously known?** The Báb’s known question and answer admit 96 mappings. The comparison was specified before the new search. BB00506 supplied the example. The inventory search excludes that work. Plans and all totals are linked in the report.
+
+### [Can any single permutation move two different pairs of fifteen-letter extracts at once?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/orders.md)
+
+- **All possible shared orders required some word reuse.** Compare columns of two letters at a time. Keep distinct works, changed sides, disjoint words and at least seven distinct letters in each example.
+- **Statistical significance** · Exact compatibility check with many shared inputs. 85 of 3,901,821 before restrictions. Zero of 2,097,800 strictly eligible comparisons. The planted case passed.
+- **Previously known?** Expanded after testing the 96 orders. The five looser cases with enough distinct letters and changed sides led to new spelling checks. BB00506 supplied the example. The inventory search excludes that work. Plans and all totals are linked in the report.
+
+## Unknown words from two blocks of fifteen letters
+
+The readers could supply their own word divisions. Success did not require matching a published answer.
+
+### [Does the strongest individual rearrangement of a Persian question beat reoptimized alternatives?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/orders.md)
+
+- **Neither scorer found a clear advantage.** Read consecutive blocks of fifteen from the first letter. The weaker block determines the 30-letter score. No expected answer or topic enters.
+- **Statistical significance** · 999 shuffles repeated the search over questions and orders. Holm correction over four tests. 6,624 candidates from 69 questions and 96 orders. Raw p = .666 and .823. Both adjusted p = 1.
+- **Previously known?** The order plan specified the choices, score and comparisons. A second plan froze the matched alternatives after seeing two winning orders. Kitáb-i-Aqdas, 103 Persian questions without the answers. Character scores use the Báb or ‘Abdu’l-Bahá. The second test uses both languages of the Hidden Words.
+
+### [Is one order consistently more readable across the Persian questions?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/orders.md)
+
+- **The lower raw tail did not survive adjustment.** Use one map for both halves and all questions. The strongest orders keep two three-letter runs intact.
+- **Statistical significance** · 999 shuffles repeated the search over questions and orders. Holm correction over four tests. Raw p = .049 and .176. Adjusted p = .196 and .528.
+- **Previously known?** The order plan specified the choices, score and comparisons. A second plan froze the matched alternatives after seeing two winning orders. Kitáb-i-Aqdas, 103 Persian questions without the answers. Character scores use the Báb or ‘Abdu’l-Bahá. The second test uses both languages of the Hidden Words.
+
+### [Can the two scorers find a planted order when the input is especially readable?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/orders.md)
+
+- **Both retrieved their own intact text.** Invert the first map on each scorer’s strongest original question and rank the 96 outputs.
+- **Statistical significance** · Favorable positive control. It cannot estimate sensitivity to a difficult passage. Rank 1 twice, questions 21 and 54. Intact questions beat the best tested output in 19 and 34 of 69 cases.
+- **Previously known?** The order plan specified the choices, score and comparisons. A second plan froze the matched alternatives after seeing two winning orders. Kitáb-i-Aqdas, 103 Persian questions without the answers. Character scores use the Báb or ‘Abdu’l-Bahá. The second test uses both languages of the Hidden Words.
+
+### [Can two masked readers agree on four connected words across the midpoint of the rearranged questions?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/orders.md)
+
+- **None of the proposed passages passed.** Both readers had to identify the same consecutive words and a syntactic connection. The source words, spelling and topic were hidden. Fragments were allowed.
+- **Statistical significance** · Two fresh contexts of the same model. Six intact samples give a limited check on reading ability. 0 of 4 proposed openings, 0 of 2 continuations, 0 of 12 distinct alternatives, 5 of 6 intact controls.
+- **Previously known?** The order plan specified the choices, score and comparisons. A second plan froze the matched alternatives after seeing two winning orders. Kitáb-i-Aqdas, 103 Persian questions without the answers. Character scores use the Báb or ‘Abdu’l-Bahá. The second test uses both languages of the Hidden Words.
+
+### [Do the winning orders still stand out in the Hidden Words against equally intact fragments?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/orders.md)
+
+- **Matching the preserved pieces removes the apparent advantage.** Keep letter six and the two runs of three. Compare both languages, offsets 1 and 31 and two scorers. At the two starts there were 71 and 42 eligible Arabic bodies, 82 and 79 Persian.
+- **Statistical significance** · The matched comparison controls preservation of letter sequences. The original questions were used to choose the orders. 7 of 8 raw p below .05 against 9,999 unrestricted shuffles. Zero against 11,974 matched orders, p from .4224 to .8304, all Holm values 1.
+- **Previously known?** The order plan specified the choices, score and comparisons. A second plan froze the matched alternatives after seeing two winning orders. Kitáb-i-Aqdas, 103 Persian questions without the answers. Character scores use the Báb or ‘Abdu’l-Bahá. The second test uses both languages of the Hidden Words.
+
+## Two titles and the grammar of a six-letter match
+
+Drawing on ordinary uses of the words matters more than comparison to an arbitrary order.
+
+### [Does the same three-consonant transformation supply further full expressions?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/patterns.md)
+
+- **Individual words recur, the full frame stops.** Keep الله العلي and لهو with العليم in their specified positions. Compare the distinct changes of form in BB and BH.
+- **Statistical significance** · Repeated formulas, overlapping vocabularies and selection from the same materials restrict inference. Two previously noticed matches. Zero of six more even with the three letters permuted. Seven of eight component forms occur.
+- **Previously known?** The two examples in each frame were already visible when extending the comparison. The project noticed two word frames in a wider letter search. The texts, scans, earlier work and plans are linked in the study.
+
+### [Why do the letter inventories match across the two title constructions?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/patterns.md)
+
+- **The grammatical additions supply exactly the same six letters.** The words attached to the two bases supply two alifs, two lāms, one hāʾ and a wāw on either side. One construction crosses a clause boundary.
+- **Statistical significance** · An algebraic identity for any choices of the bases. 73 points common to either construction. With جواد and كريم the total on each side is 357.
+- **Previously known?** The two examples in each frame were already visible when extending the comparison. The project noticed two word frames in a wider letter search. The texts, scans, earlier work and plans are linked in the study.
+
+### [Do other lengths preserve the order of the two titles across constructions?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/patterns.md)
+
+- **Most decisive cases agree.** Keep lengths other than fifteen and count possible orders both ways. One matched pair appears in both orders.
+- **Statistical significance** · A fair-coin tail of .000488 is a poor comparison because these names have preferred orders. 81 candidate types among 205 occurrences. Fifteen in direct order, two in reverse. Fourteen of 15 decisive types agree.
+- **Previously known?** The two examples in each frame were already visible when extending the comparison. The project noticed two word frames in a wider letter search. The texts, scans, earlier work and plans are linked in the study.
+
+### [Does the marked construction improve the order over ordinary uses of these two names?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/patterns.md)
+
+- **The ordinary order makes the same single error.** Omit paragraphs containing either construction and compute the distribution from empirical pair frequencies.
+- **Statistical significance** · Pairs are treated as independent draws conditional on observed vocabulary. 14 of 15, expectation 13.90. Conditional upper tail .8310.
+- **Previously known?** The two examples in each frame were already visible when extending the comparison. The project noticed two word frames in a wider letter search. The texts, scans, earlier work and plans are linked in the study.
+
+### [Can other corpora supply the preferred order without the construction?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/patterns.md)
+
+- **The preferred order often agrees elsewhere too.** Only pairs with a decisive majority in the comparison corpus count. The shared forms can be conventional.
+- **Statistical significance** · Repeated formulas, overlapping vocabularies and selection from the same materials restrict inference. Qur’án 8/8, BH 14/14, AB 10/13. Holding out whole marked families gives BB 11/11, BH 12/12, AB 8/12.
+- **Previously known?** The two examples in each frame were already visible when extending the comparison. The project noticed two word frames in a wider letter search. The texts, scans, earlier work and plans are linked in the study.
+
+### [Does a following ولله distinguish the pairs after matching vocabulary?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/patterns.md)
+
+- **The apparent excess weakens under the matched comparison.** Keep both words on the 191-title list and require each individually possible in its position.
+- **Statistical significance** · Repeated formulas, overlapping vocabularies and selection from the same materials restrict inference. Before conditioning, 15/81 versus 59/5,966. After conditioning, 15/37 versus 51/183. One-sided descriptive tail .0923.
+- **Previously known?** The two examples in each frame were already visible when extending the comparison. The project noticed two word frames in a wider letter search. The texts, scans, earlier work and plans are linked in the study.
+
+### [Does a matching title pair specify the next pair across works?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/patterns.md)
+
+- **Successive matches do not exceed the controls.** Compare both the full transition lists and the lists restricted to common vocabulary.
+- **Statistical significance** · Repeated formulas, overlapping vocabularies and selection from the same materials restrict inference. 1 of 170 with .730 expected, tail .5489. Filtered 5 of 31, 4.635 expected, tail .5380. No three-pair link. All four Holm values 1.
+- **Previously known?** The two examples in each frame were already visible when extending the comparison. The project noticed two word frames in a wider letter search. The texts, scans, earlier work and plans are linked in the study.
+
+### [Can all five shared two-pair transitions form a single route?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/patterns.md)
+
+- **A chain can be assembled by changing works.** The links only join after the vocabulary has been selected. Works may contain other material between the selected pairs.
+- **Statistical significance** · The path and its length were noticed in the results. 99,999 shuffles per condition. Upper tails .0830, .0341 and .0238 varying which side is shuffled.
+- **Previously known?** The two examples in each frame were already visible when extending the comparison. The project noticed two word frames in a wider letter search. The texts, scans, earlier work and plans are linked in the study.
+
+### [Is the chain stable to removing its sources or restoring excluded cases?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/patterns.md)
+
+- **The endpoints depend on the choice of inputs.** Give the vocabulary and one chain as constraints. Mask one source record at a time and compare with keeping the fifteen-letter examples.
+- **Statistical significance** · Repeated formulas, overlapping vocabularies and selection from the same materials restrict inference. Four of five links restorable. Both ends change on restoring the examples. Without BB00004 one edge remains.
+- **Previously known?** The two examples in each frame were already visible when extending the comparison. The project noticed two word frames in a wider letter search. The texts, scans, earlier work and plans are linked in the study.
+
+### [Does the one decisive reversal continue beyond two titles?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/patterns.md)
+
+- **Every reversed opening leads into a third title.** Compare paragraph ends with the cases followed by a further word with the article.
+- **Statistical significance** · Boundary differences were noticed retrospectively. Six occurrences continue. Order agrees in 13/13 decisive paragraph endings, 7/7 complete paragraphs and 6/7 before another article.
+- **Previously known?** The two examples in each frame were already visible when extending the comparison. The project noticed two word frames in a wider letter search. The texts, scans, earlier work and plans are linked in the study.
+
+## An inserted alif and the third word of an invocation
+
+A concrete next-word test extends from one family to one other. The continuation is a separate question.
+
+### [Does moving an inserted alif supply the next word after another هو opening?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/openings.md)
+
+- **One additional family gives the third word exactly.** The word with the definite article is followed by its longer form with inserted alif. Move that alif to the front of the base for the third word.
+- **Statistical significance** · A single new family does not provide a reliable rate. Known علي 5/6. In BH00512 the single new eligible opening gave الأبهى, 1/1.
+- **Previously known?** The six invocations beginning with the first pair were already known. The alif rule was written before looking for a second family. The two invocations, the initial paired clause and a comparison with published calendar forms are linked in the report.
+
+### [Does the alif rule extend beyond those two families?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/openings.md)
+
+- **Another opening confirms the second family but the third family fails.** Remove the requirement for هو and check the longer candidate before the final letter as well.
+- **Statistical significance** · Very small numbers of distinct word families and overlapping quotations limit transfer. Two of three additional sites in BH, both بهي. الطهر الطاهر gives zero of one in BH and zero of five in BB. Longer variant zero of three.
+- **Previously known?** The six invocations beginning with the first pair were already known. The alif rule was written before looking for a second family. The two invocations, the initial paired clause and a comparison with published calendar forms are linked in the report.
+
+### [Which short pairs from the Báb occur as completed triples in Bahá’u’lláh?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/openings.md)
+
+- **Only the two most frequent target pairs complete.** Enumerate every definite three-letter base with its prefixed-alif form. Do not require a dictionary word.
+- **Statistical significance** · Very small numbers of distinct word families and overlapping quotations limit transfer. 18 bases in 93 BB occurrences. Of those, two complete in BH, five علي and two بهي. Their endpoints account for 733/740 BH occurrences.
+- **Previously known?** This reverse search followed the identification of both successful families. The two invocations, the initial paired clause and a comparison with published calendar forms are linked in the report.
+
+### [Do the two short pairs occur in a common clause before expansion?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/openings.md)
+
+- **Both pairings appear together in the two inventories.** BB00052 has a single intervening word. BH01828 has the same order. Other BH paragraphs can put the pairs in reverse.
+- **Statistical significance** · The spacing and first example were already known. 44 pair combinations in six BB paragraphs, one at the noticed spacing. Three of five BH paragraphs agree in order.
+- **Previously known?** The six invocations beginning with the first pair were already known. The alif rule was written before looking for a second family. The two invocations, the initial paired clause and a comparison with published calendar forms are linked in the report.
+
+### [Can other insertions or rearrangements expand the set of triples?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/openings.md)
+
+- **No additional family passed.** Compare the other alif positions, arbitrary rearrangements of the interior letters, and bare forms. A third base ending in yāʾ lacks its required ending in BH.
+- **Statistical significance** · Very small numbers of distinct word families and overlapping quotations limit transfer. Zero extra completed families. Other words between البهي and الابهي show the endpoints do not force one middle.
+- **Previously known?** The six invocations beginning with the first pair were already known. The alif rule was written before looking for a second family. The two invocations, the initial paired clause and a comparison with published calendar forms are linked in the report.
+
+### [Does the short-pair spelling occur at neighboring years?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/openings.md)
+
+- **The seventeenth and eighteenth years give the same endpoints.** The published names are بهي and ابهي. The year list itself supplies no intermediate form.
+- **Statistical significance** · A known calendar with a retrospective alignment. One of eighteen consecutive steps fits the three-letter rule.
+- **Previously known?** The names of the years and their values are published. The two invocations, the initial paired clause and a comparison with published calendar forms are linked in the report.
+
+### [Why is there a difference of 93 in every aligned column of two invocations?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/openings.md)
+
+- **Only the first difference is free.** Moving the extra alif changes neither of the last two totals relative to one another.
+- **Statistical significance** · The second and third equalities follow from spelling. 141, 142, 142 against 48, 49, 49. Each column differs by 93.
+- **Previously known?** The six invocations beginning with the first pair were already known. The alif rule was written before looking for a second family. The two invocations, the initial paired clause and a comparison with published calendar forms are linked in the report.
+
+### [Does the 93-point difference continue beyond the two invocations?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/openings.md)
+
+- **No sustained sequence in either edition.** Compare every pairing of the five and two works through two blocks of nineteen words. Check overlapping Library volumes separately.
+- **Statistical significance** · The ten pairings reuse the same works. Placement of the couplet differs across editions. Two isolated hits in 380 comparisons, neither repeated at the next position. Zero of 228 in the Library.
+- **Previously known?** The six invocations beginning with the first pair were already known. The alif rule was written before looking for a second family. The two invocations, the initial paired clause and a comparison with published calendar forms are linked in the report.
+
+## Which invocations appear in the copies?
+
+Read the heading and following line separately when transferring a numerical position.
+
+### [Do both cited manuscript locations confirm the Báb’s paired clause?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/opening-copies.md)
+
+- **One does and the other diverges.** The target fragment in MKI 4494 is present. One masked reading is complete and the other is less certain. MKI 4515 diverges after a shared opening.
+- **Statistical significance** · A visual reading is an observation of the available copy. Copy relationships remain open. MKI 4494 scan 99 and 4515 scans 23–27. One clear location.
+- **Previously known?** The digital readings were known before inspecting the copies. The opening images are linked by page, with hashes and masked calls. Two reading contexts use the same AI model.
+
+### [Do the headings always precede the same bodies in the other copies?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/opening-copies.md)
+
+- **An invocation can be omitted.** Compare BH00232 in INBA 36, the Reference Library and Princeton 23 image 53.
+- **Statistical significance** · A visual reading is an observation of the available copy. Copy relationships remain open. The Princeton body begins without the visible three-title heading.
+- **Previously known?** The digital readings were known before inspecting the copies. The opening images are linked by page, with hashes and masked calls. Two reading contexts use the same AI model.
+
+### [Do the copies discriminate الباهي from الباقي in the second invocation?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/opening-copies.md)
+
+- **The published form has support with some readings uncertain.** INBA 65A and Princeton 23 favor hāʾ. A masked reading of INBA 38 favors qāf. The other published occurrence has no separate manuscript link here.
+- **Statistical significance** · A visual reading is an observation of the available copy. Copy relationships remain open. Two published invocations, several copies of one work. Some points remain uncertain.
+- **Previously known?** The digital readings were known before inspecting the copies. The opening images are linked by page, with hashes and masked calls. Two reading contexts use the same AI model.
+
+### [Can moving the opening verse change the word-by-word comparison?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/opening-copies.md)
+
+- **Nearly every position changes.** In BH00746 the two half-lines change sides of the invocation across editions. The opening in INBA 38 leads directly to prose.
+- **Statistical significance** · A deterministic editorial boundary effect. 37 of 38 positions differ between the two following blocks.
+- **Previously known?** The digital readings were known before inspecting the copies. The opening images are linked by page, with hashes and masked calls. Two reading contexts use the same AI model.
+
+## The order of three words and the longer list around them
+
+A change of order led to a longer list and a quotation. Its numerical placement depends on how an interlinear word is read.
+
+### [Do the same three forms occur in another order?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/six-orders.md)
+
+- **The first two terms exchange places.** Test all permutations of XYZ, XاYZ and اXYZ with the article and first consonant different from alif.
+- **Statistical significance** · Counts concern consecutive forms and marked boundaries. A few formulas cannot establish usage by author. BB has two nominal 213 strings for علي, one disputed. BH has five 123 for علي and two for بهي. AB and Qur’án zero. Five overlapping Library sites.
+- **Previously known?** The reversed order in BB00011 and the two regular families in BH were noticed before the six-order test. Comparison of the Arabic inventory, fourteen Library volumes and Princeton 3 and 7. Reading notes and images are linked.
+
+### [Does the Báb also give الباهي البهي الأبهى in that order?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/six-orders.md)
+
+- **No such triple occurred.** Allowing an initial attached conjunction left the full result unchanged.
+- **Statistical significance** · Counts concern consecutive forms and marked boundaries. A few formulas cannot establish usage by author. Zero in the pinned BB texts.
+- **Previously known?** The reversed order in BB00011 and the two regular families in BH were noticed before the six-order test. Comparison of the Arabic inventory, fourteen Library volumes and Princeton 3 and 7. Reading notes and images are linked.
+
+### [Are all the two-word reversals confined to complete triples?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/six-orders.md)
+
+- **Reversed pairs can occur without a third title.** For علي compare the short form with the one having alif inserted, away from triples.
+- **Statistical significance** · Counts concern consecutive forms and marked boundaries. A few formulas cannot establish usage by author. One forward in BB, five in BH, with one reversed in BH. For بهي a reversed pair occurs in BB00003 paragraph 5361.
+- **Previously known?** The reversed order in BB00011 and the two regular families in BH were noticed before the six-order test. Comparison of the Arabic inventory, fourteen Library volumes and Princeton 3 and 7. Reading notes and images are linked.
+
+### [Can any of the full invocations supply an adjoining triple of the same form?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/six-orders.md)
+
+- **The three-word pattern stops.** Allow all six orders of any eligible base immediately before or after the three.
+- **Statistical significance** · Counts concern consecutive forms and marked boundaries. A few formulas cannot establish usage by author. No adjoining triple across the inventory, Qur’án or overlapping volumes.
+- **Previously known?** The reversed order in BB00011 and the two regular families in BH were noticed before the six-order test. Comparison of the Arabic inventory, fourteen Library volumes and Princeton 3 and 7. Reading notes and images are linked.
+
+### [Does Abhá occupy the eighteenth place in another list of nineteen?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/six-orders.md)
+
+- **The other sequences lack Abhá altogether.** Using a fixed stop list, BB00011 places Abhá at eighteen. Its word sum and its year name agree by construction. The list length changes under two plausible conventions.
+- **Statistical significance** · The grammatical quality of the two other runs is weak. Three BB runs of nineteen among 4,028. None in BH, AB, Qur’án or the Library. Zero of two other cases, zero possible by rotation.
+- **Previously known?** The interlinear word and the marked position were observed before testing the other lists. Comparison of the Arabic inventory, fourteen Library volumes and Princeton 3 and 7. Reading notes and images are linked.
+
+### [Do other calendar positions or letter values identify a position in the remaining two long runs?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/six-orders.md)
+
+- **Neither test matched.** Use all nineteen calendar entries and all unarticled word values in their actual positions.
+- **Statistical significance** · Counts concern consecutive forms and marked boundaries. A few formulas cannot establish usage by author. Zero of 38 positions on each measure.
+- **Previously known?** Position eighteen was noticed in the first example. Comparison of the Arabic inventory, fourteen Library volumes and Princeton 3 and 7. Reading notes and images are linked.
+
+### [Can the first three titles of the longer prayer predict the following six?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/six-orders.md)
+
+- **Both attempts diverged in the first additional triple.** BB00076 matched five from the start, BH02031 only three. The second series ends after its fourth word.
+- **Statistical significance** · Counts concern consecutive forms and marked boundaries. A few formulas cannot establish usage by author. Zero of two continuations.
+- **Previously known?** The full BB00011 list fixed the following six words. Comparison of the Arabic inventory, fourteen Library volumes and Princeton 3 and 7. Reading notes and images are linked.
+
+### [How far does the last pair in reverse carry across works?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/six-orders.md)
+
+- **A third word isolates one explicit quotation.** The order الأعلى الأبهى is common in BH. Requiring الأجمل just before it leaves the Báb’s prayer and its known quotation.
+- **Statistical significance** · Counts concern consecutive forms and marked boundaries. A few formulas cannot establish usage by author. BB 1, BH 21, AB 2 with the pair. BB 1, BH 1, AB 0 with the triple. No further independent five-word ending.
+- **Previously known?** The earlier alignment already linked these records. Comparison of the Arabic inventory, fourteen Library volumes and Princeton 3 and 7. Reading notes and images are linked.
+
+## Seven titles in the prayer and six in the quotation
+
+Image readings distinguish a real textual variant from a difference confined to one digital input. The cause is unknown.
+
+### [Does the standalone prayer contain both الأرفع and الأمنع in the manuscript lines?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-copies.md)
+
+- **Both copies have the seven titles.** Princeton 3 folio 4r changes line after الأرفع. MKI 4511 folio 14r changes line after الأمنع.
+- **Statistical significance** · The copies may share exemplars. Printed versions and a transcription of the same text are dependent. Two of two inspected copies give seven and end in الأعلى الأبهى.
+- **Previously known?** The digitized verses were known. The seven and six readings were recorded before the image checks. Source images, page locations, reader limitations and variant spellings appear in the report.
+
+### [Does the shorter quotation lack الأمنع in an image of the text?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-copies.md)
+
+- **The quoted passage has six.** INBA 31 printed page 43 moves directly from الأرفع to الأعزّ. The printed edition and Library have the same title sequence.
+- **Statistical significance** · The copies may share exemplars. Printed versions and a transcription of the same text are dependent. One manuscript image and two agreeing editions. INBA 19 and 32 show another Tablet.
+- **Previously known?** The digitized verses were known. The seven and six readings were recorded before the image checks. Source images, page locations, reader limitations and variant spellings appear in the report.
+
+### [Is the one title the only textual difference in this part of the prayer?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-copies.md)
+
+- **Other words also differ.** The comparison includes مثله versus أعلى منه. A longer stretch present in the standalone inventory transcription was absent from both inspected standalone lines.
+- **Statistical significance** · Neither intention nor responsibility for an omission can be assigned from this comparison. At least two other variants in the immediate comparison.
+- **Previously known?** The digitized verses were known. The seven and six readings were recorded before the image checks. Source images, page locations, reader limitations and variant spellings appear in the report.
+
+### [Does the passage instruct a reader to replace letters?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-copies.md)
+
+- **The Arabic request is addressed to God.** The Persian frame mentions the Greatest Name, quotes a prayer of the Báb and resumes in another voice. No averaging or grid operation is specified.
+- **Statistical significance** · Interpretation of explicit context only. BH00033 paragraphs 78–79 in a composite Tablet.
+- **Previously known?** The composite nature of this Tablet is described by Stephen Lambden. Source images, page locations, reader limitations and variant spellings appear in the report.
+
+### [Do the longer Book of Names headings independently check the seven addresses and both possible square corners?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-copies.md)
+
+- **Only one coordinate overlaps the indexed comparisons.** All 361 entries reproduce from the summary transcription. The available comparison in the larger text is II.10 أرفع. The manuscript of the summary itself was unavailable.
+- **Statistical significance** · The other eight are untested. 1/1 position present agrees, eight missing.
+- **Previously known?** The relation between the summary and the work was already catalogued. Source images, page locations, reader limitations and variant spellings appear in the report.
+
+### [How secure are the two nominal reversed triples in Princeton?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-copies.md)
+
+- **Only the first is clear.** Two masked AI contexts saw the first reversal, an uncertain interlinear title and a variant in the continuation. Both preferred العظيم at the end of the second example.
+- **Statistical significance** · The copies may share exemplars. Printed versions and a transcription of the same text are dependent. Four fragments including a positive control, read twice. The script changes in Princeton 7.
+- **Previously known?** The digitized verses were known. The seven and six readings were recorded before the image checks. Source images, page locations, reader limitations and variant spellings appear in the report.
+
+### [Do the copies preserve the first word needed for the other six-word mean?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-copies.md)
+
+- **The five epithets can survive without the same beginning.** BH00778 in INBA 48 has الله. INBA 92 appears to omit it, INBA 49 is less clear and the Library starts with the body.
+- **Statistical significance** · The copies may share exemplars. Printed versions and a transcription of the same text are dependent. Three image checks plus the body in the Library.
+- **Previously known?** The repeated invocation emerged from the six-word comparison. Source images, page locations, reader limitations and variant spellings appear in the report.
+
+### [Does the outside example in AB10854 keep its equality across spelling variants?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-copies.md)
+
+- **One written alif changes the verdict.** The printed page gives الرحمان and INBA 84 appears to read الرحمن. The change affects both the sum and its target.
+- **Statistical significance** · A sensitivity check on one example. In print 1,980 equals six times 330. In the other spelling 1,979 differs from six times 329 by five.
+- **Previously known?** The match was found in the inventory and prompted the copy check. Source images, page locations, reader limitations and variant spellings appear in the report.
+
+## A repeated title and the six names in a quotation
+
+Use the numbered units and gates of the Báb’s summary. The geometry and arithmetic both arose from seeing the readings.
+
+### [What happens if every exact title at the end of the long list is placed at its numbered gate?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/six-titles.md)
+
+- **The component of six is exactly the six names in the quotation.** The last eleven words with a unique address begin and end with الأعلى. Adjacency means successive gates in one unit or the same gate in successive units.
+- **Statistical significance** · Reconstruction of a known family, with rules chosen after reading the quotation. No inference of intention. Ten different addresses. One group of six and four isolates. The same group remains with either alternate reading at the disputed position.
+- **Previously known?** The original parallel was known. The grid, mean and first candidate omission were noticed with both readings visible. The source texts are BB00011, BB00171 and an embedded quotation in BH00033. The indexed units and gates come from BB00016.
+
+### [Does a number computed from those six identify a name already singled out in the longer list?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/six-titles.md)
+
+- **The average equals the repeated name.** Count written letters once with the final yāʾ form valued at ten. Adding the article to every word preserves equality automatically.
+- **Statistical significance** · Reconstruction of a known family, with rules chosen after reading the quotation. No inference of intention. 666 divided by 6 gives 111, the value of أعلى. With articles 852 divided by 6 gives 142.
+- **Previously known?** The original parallel was known. The grid, mean and first candidate omission were noticed with both readings visible. The source texts are BB00011, BB00171 and an embedded quotation in BH00033. The indexed units and gates come from BB00016.
+
+### [Which one of the seven omissions gives a connected group?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/six-titles.md)
+
+- **Only the actual difference, الأمنع.** Remove one title at every possible position including either end. The isolated cell is II.4.
+- **Statistical significance** · Reconstruction of a known family, with rules chosen after reading the quotation. No inference of intention. One connected choice in seven. The six addresses are I.6–9 and II.9–10.
+- **Previously known?** The textual difference and touching positions were already known. The source texts are BB00011, BB00171 and an embedded quotation in BH00033. The indexed units and gates come from BB00016.
+
+### [Can the average select the same omitted name without requiring contact?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/six-titles.md)
+
+- **The arithmetic makes the same single selection.** Try every removal and allow any retained word to be at the mean.
+- **Statistical significance** · The mean and the grid use the same selected names. Their apparent probabilities cannot be multiplied. Only removing the second title works. The value equals that of the next-to-last name.
+- **Previously known?** The original parallel was known. The grid, mean and first candidate omission were noticed with both readings visible. The source texts are BB00011, BB00171 and an embedded quotation in BH00033. The indexed units and gates come from BB00016.
+
+### [How many of the six names are recoverable given only a length and one designated word?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/six-titles.md)
+
+- **One connected group contains أعلى and has it at the mean.** Keep length six and all unambiguous addresses. Ignore shape, row preference, word length and the known last word.
+- **Statistical significance** · The size, mean and position are fitted to the known passage. 658 of 50,986 connected groups contain أعلى. Exactly one qualifies. With the fixed position there are 120 possible orders.
+- **Previously known?** The original parallel was known. The grid, mean and first candidate omission were noticed with both readings visible. The source texts are BB00011, BB00171 and an embedded quotation in BH00033. The indexed units and gates come from BB00016.
+
+### [Are the other five names in their quoted order within the longer prayer?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/six-titles.md)
+
+- **The five agree after setting the repeated title aside.** The two possible selections of a supplied occurrence place the repeated title at the start or the end. Neither places it next to last.
+- **Statistical significance** · The order of the other five does not locate the sixth word. Five in order, six possible insertion positions. One gives the known text.
+- **Previously known?** The original parallel was known. The grid, mean and first candidate omission were noticed with both readings visible. The source texts are BB00011, BB00171 and an embedded quotation in BH00033. The indexed units and gates come from BB00016.
+
+## Alternative groups and the role of the title spellings
+
+Reassign every name the role of the starting word and permit competing spellings and geometries.
+
+### [Which spellings preserve the numerical average?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md)
+
+- **Changing the two final readings or counting the doubled consonants breaks exact equality.** Keep the written and article conventions separate. Recompute after omitting every title under all 32 variants.
+- **Statistical significance** · Descriptive comparisons conditional on known titles and access to the answer. Doubling adds 37 to the residual, the two alif readings add 36, both add 73. The penultimate criterion stays closest after omitting the second title.
+- **Previously known?** All central coordinates were seen before this calculation. The original length filter was corrected before enumeration. Independent counts on the BB00016 transcription, spelling sensitivities, enumerations and null comparisons are documented together.
+
+### [Can another implementation reproduce the six-cell enumeration?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md)
+
+- **Both counts agree.** Build the connected groups, then compare against direct enumeration in a small rectangle and across all first-two-row choices.
+- **Statistical significance** · Reproducibility control using the same numerical index. 50,986 connected on 349 cells, 19,169 simple paths. The restricted comparisons check 496 and 81 connected sets.
+- **Previously known?** All central coordinates were seen before this calculation. The original length filter was corrected before enumeration. Independent counts on the BB00016 transcription, spelling sensitivities, enumerations and null comparisons are documented together.
+
+### [How many connected sets could be selected by the total alone?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md)
+
+- **The total admits alternatives.** Consider all uniquely addressed cells before matching spelling lengths.
+- **Statistical significance** · Descriptive comparisons conditional on known titles and access to the answer. Five groups at 666 with the primary hamza convention, two with the same shape, three retaining a word worth 111. Alternative hamza readings give up to six.
+- **Previously known?** All central coordinates were seen before this calculation. The original length filter was corrected before enumeration. Independent counts on the BB00016 transcription, spelling sensitivities, enumerations and null comparisons are documented together.
+
+### [How does matching the lengths of the six constrain a search on the chart?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md)
+
+- **The actual group is unique among a small subset.** Keep two three-letter and four four-letter titles beginning with alif. The original all-four restriction is ineligible.
+- **Statistical significance** · Descriptive comparisons conditional on known titles and access to the answer. 95 groups. 55 simple paths, seven of the same shape, one at 666. That one alone has a member at its mean.
+- **Previously known?** All central coordinates were seen before this calculation. The original length filter was corrected before enumeration. Independent counts on the BB00016 transcription, spelling sensitivities, enumerations and null comparisons are documented together.
+
+### [How often does one qualifying word select a single set of six?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md)
+
+- **Uniqueness is common among words with an answer.** Give every uniquely addressed name the same opportunity to set the mean and count the possible connected groups.
+- **Statistical significance** · Descriptive comparisons conditional on known titles and access to the answer. 295 of 349 yield none. Of 54 yielding any, 41 give one, ten give two, two give three and one gives four.
+- **Previously known?** All central coordinates were seen before this calculation. The original length filter was corrected before enumeration. Independent counts on the BB00016 transcription, spelling sensitivities, enumerations and null comparisons are documented together.
+
+### [Does the one-word reconstruction survive ambiguous places, near sums and diagonal contact?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md)
+
+- **Robust to duplicate places, sensitive to diagonal steps.** Keep the same anchor across variants. Check changes within five points of 666 separately.
+- **Statistical significance** · Descriptive comparisons conditional on known titles and access to the answer. One answer even among 60,068 connected groups allowing repeated names. One within five points in the primary test, five exact if corner contact is allowed.
+- **Previously known?** All central coordinates were seen before this calculation. The original length filter was corrected before enumeration. Independent counts on the BB00016 transcription, spelling sensitivities, enumerations and null comparisons are documented together.
+
+### [How much does preserving the two occupied rows change the geometric comparison?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md)
+
+- **Keeping the blocks in place relative to one another makes contact common.** Contrast exact choices of names with shifting the two observed rows independently or together.
+- **Statistical significance** · Descriptive comparisons conditional on known titles and access to the answer. 81 of 278,460 unfiltered four-plus-two selections connect. Under separate rotations 78/361, under a common shift 15/19.
+- **Previously known?** All central coordinates were seen before this calculation. The original length filter was corrected before enumeration. Independent counts on the BB00016 transcription, spelling sensitivities, enumerations and null comparisons are documented together.
+
+### [How many groups satisfy both criteria with the same row and length counts?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md)
+
+- **The same six pass in every successful extension.** Fix length within row and presence of initial alif. Compare retaining the last pair and starting with seven then omitting one.
+- **Statistical significance** · Descriptive comparisons conditional on known titles and access to the answer. 1 of 53,856, or 1 of 1,056 retaining the pair. Starting with seven, 15 of 269,280 yield the six and 15 of 7,920 retaining the pair.
+- **Previously known?** All central coordinates were seen before this calculation. The original length filter was corrected before enumeration. Independent counts on the BB00016 transcription, spelling sensitivities, enumerations and null comparisons are documented together.
+
+### [Does completing a corner specify the word greatest?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md)
+
+- **Two different completions fit.** I.10 أعظم matches a word in the Persian frame. II.8 أكثر also completes a square.
+- **Statistical significance** · Descriptive comparisons conditional on known titles and access to the answer. Two choices. Neither is required by a rule in the passage.
+- **Previously known?** All central coordinates were seen before this calculation. The original length filter was corrected before enumeration. Independent counts on the BB00016 transcription, spelling sensitivities, enumerations and null comparisons are documented together.
+
+### [Do the last two names and the total identify the other four in the index?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md)
+
+- **Over a thousand different groups work.** Preserve the measured lengths and leading alif. Arithmetic gives no order among the four.
+- **Statistical significance** · Descriptive comparisons conditional on known titles and access to the answer. 1,089 of 1,246,140 combinations in the summary. With one fixed word 68,846 of 143,721,480.
+- **Previously known?** All central coordinates were seen before this calculation. The original length filter was corrected before enumeration. Independent counts on the BB00016 transcription, spelling sensitivities, enumerations and null comparisons are documented together.
+
+### [Can a narrower or wider vocabulary give unique numerical recovery of the four?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md)
+
+- **The small list excludes two actual words and the other inventories have many hits.** Repeat on the 191 earlier titles and on inventory words with and without the article-run requirement.
+- **Statistical significance** · Descriptive comparisons conditional on known titles and access to the answer. Two wrong sets on the short list. Restricting to runs still gives 12,974 sets in BB and 513 in BH.
+- **Previously known?** All central coordinates were seen before this calculation. The original length filter was corrected before enumeration. Independent counts on the BB00016 transcription, spelling sensitivities, enumerations and null comparisons are documented together.
+
+### [Can we restore a single covered title after holding the other five fixed?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md)
+
+- **The index leaves a tie at two places before adding adjacency.** The first name could also be أعرف. Requiring connected positions as well restores each covered word in this example.
+- **Statistical significance** · Six overlapping reconstructions of one example. Candidate counts by position 2, 1, 1, 1, 6, 1. One at every position under both rules.
+- **Previously known?** All central coordinates were seen before this calculation. The original length filter was corrected before enumeration. Independent counts on the BB00016 transcription, spelling sensitivities, enumerations and null comparisons are documented together.
+
+## Which title disappears from a shorter expression?
+
+Examine omission at varied lengths and require an unchanged next-to-last arithmetic rule.
+
+### [Is there another entire seven-title run in BB which becomes an entire six in BH after one interior omission?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md)
+
+- **The direct comparison has no opportunity.** Exclude the two known readings, their families and the summary. Keep maximal distinct-word sequences only.
+- **Statistical significance** · No fresh pair at the specified lengths. 43 cross-inventory links, 37 from four words and six from five. None from seven.
+- **Previously known?** The mean with the penultimate word was first noticed in a known quotation. The plans fix the transfer tests and exclusions. The omission and invocation studies use maximal sequences across original-language inventories. Each comparison and witness is linked.
+
+### [Where the shorter form is unambiguous, does the mean choose the missing word?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md)
+
+- **Only one selection and it missed.** Use both directions within and between BB and BH and permit all lengths four through nineteen. Select only a unique position.
+- **Statistical significance** · The upper tail for two hits with fixed 111 is .5. 2,357 comparisons, 1,225 unambiguous longer lists. Penultimate 0/1, fixed 111 gives 2/3, any retained value 0/3. The other inventories give 420 unambiguous cases with no calls.
+- **Previously known?** The mean with the penultimate word was first noticed in a known quotation. The plans fix the transfer tests and exclusions. The omission and invocation studies use maximal sequences across original-language inventories. Each comparison and witness is linked.
+
+### [Can contact or contact plus the mean choose an interior omission elsewhere?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md)
+
+- **Neither rule makes a selection.** All words need unique places on the chart, and only one admissible omission may work.
+- **Statistical significance** · No direct measurement of accuracy is possible. 20 of the 1,225 can be mapped. Zero decisions under either rule.
+- **Previously known?** The mean with the penultimate word was first noticed in a known quotation. The plans fix the transfer tests and exclusions. The omission and invocation studies use maximal sequences across original-language inventories. Each comparison and witness is linked.
+
+### [Do other windows of six or seven consecutive titles yield the same result?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md)
+
+- **No connected or balanced six and no successful projection from seven.** Include internal windows of larger lists. Keep all six or seven words distinct with unambiguous addresses.
+- **Statistical significance** · These are spelling comparisons among conventional formulas. Direction of composition and genealogy are unknown. 22 additional sixes and 15 additional sevens. The second-position rule projected 15 shorter sequences but none appeared as an independent whole list.
+- **Previously known?** The mean with the penultimate word was first noticed in a known quotation. The plans fix the transfer tests and exclusions. The omission and invocation studies use maximal sequences across original-language inventories. Each comparison and witness is linked.
+
+### [Does separating الله from epithets restore the predictive average?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md)
+
+- **One right and one wrong, both settled by position alone.** BH03453 gives الملك العزيز المحمود with totals 121, 125, 129. BH00402 calls for the wrong omission.
+- **Statistical significance** · These are spelling comparisons among conventional formulas. Direction of composition and genealogy are unknown. 1,017 cases, two calls. Always dropping the second word gets both and 678 overall. The earlier vocabulary and initial و controls give the same two calls.
+- **Previously known?** The earlier comparison showed a pronoun-like remainder when الله was stripped mechanically. The omission and invocation studies use maximal sequences across original-language inventories. Each comparison and witness is linked.
+
+### [If differences at either end are permitted, where is الأمنع absent?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md)
+
+- **Two other comparisons with the same final pair differ at the first epithet.** Include all positions. Distinguish an alternative spelling pair from a single observed shorter counterpart.
+- **Statistical significance** · These are spelling comparisons among conventional formulas. Direction of composition and genealogy are unknown. 51 pairs differing by الأمنع, seven with only one attested omission. Two share the ending الأعلى الأبهى.
+- **Previously known?** The mean with the penultimate word was first noticed in a known quotation. The plans fix the transfer tests and exclusions. The omission and invocation studies use maximal sequences across original-language inventories. Each comparison and witness is linked.
+
+### [Does choosing the more familiar closing pair improve omission forecasts beyond familiar answers?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md)
+
+- **The advantage disappears when both possible answers are withheld.** Split related BH records together. Compare choosing a more common ending with dropping the second word on the same trials.
+- **Statistical significance** · The split tests a diagnosis on previously processed texts. 156 versus 139 of 173 at first. On unseen alternatives six versus six of eight. The beginning scored four of nine.
+- **Previously known?** The mean with the penultimate word was first noticed in a known quotation. The plans fix the transfer tests and exclusions. The omission and invocation studies use maximal sequences across original-language inventories. Each comparison and witness is linked.
+
+### [Is the chosen mean special to the regular letter values?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md)
+
+- **Most alternate alphabets miss this chosen comparison.** Preserve the original words and relative magnitude groups. Assign one common alternative alphabet at a time.
+- **Statistical significance** · The criterion and position were chosen after the quotation was known. 102 of 100,000 tables including the regular one give the quoted mean at the penultimate word.
+- **Previously known?** The mean with the penultimate word was first noticed in a known quotation. The plans fix the transfer tests and exclusions. The omission and invocation studies use maximal sequences across original-language inventories. Each comparison and witness is linked.
+
+### [Do four six-word mean matches amount to four distinct examples?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md)
+
+- **Three are permutations of the same invocation.** Count distinct sets paired with their penultimate word, retaining one vote per combination.
+- **Statistical significance** · These comparisons include the example which prompted the question and cannot support an overall discovery probability. 4/256 before collapsing, 2/252 after. Grouped reassignment upper tails .00006 and .00038. Excluding الله gives 1/177 and .01437.
+- **Previously known?** The mean with the penultimate word was first noticed in a known quotation. The plans fix the transfer tests and exclusions. The omission and invocation studies use maximal sequences across original-language inventories. Each comparison and witness is linked.
+
+### [Which permutations of the second invocation occur?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md)
+
+- **Three orders of the same three middle epithets appear.** BH00778, BH00696 and BH05930 preserve العلي الأعلى as the final pair. Count complete words after بسم.
+- **Statistical significance** · These are spelling comparisons among conventional formulas. Direction of composition and genealogy are unknown. Three of six permutations. With الله the total is 846, six times 141. Five epithets alone total 780 and seven words with بسم total 948.
+- **Previously known?** The mean with the penultimate word was first noticed in a known quotation. The plans fix the transfer tests and exclusions. The omission and invocation studies use maximal sequences across original-language inventories. Each comparison and witness is linked.
+
+### [Does the next distinct invocation with those boundaries also average to its penultimate word?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md)
+
+- **The sole fresh invocation fails the rule.** Keep the first word الله and the specified final pair. Keep بسم or باسم immediately before the series.
+- **Statistical significance** · These are spelling comparisons among conventional formulas. Direction of composition and genealogy are unknown. BH01036 gives 1,840 versus 846. No other qualifying ending or reserve example.
+- **Previously known?** The other three permutations had already been counted. The omission and invocation studies use maximal sequences across original-language inventories. Each comparison and witness is linked.
+
+## An order for the five names and a place for the sixth
+
+Walking the grid, retaining an occurrence from the list and inferring the last pair from a nearby expression are different procedures.
+
+### [Does walking the six touching positions reproduce their order in the quotation?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-order.md)
+
+- **The endpoints agree but the interior order is wrong.** Follow either direction along the path. The quotation uses only two of the five edges in successive steps.
+- **Statistical significance** · A known failure of this traversal. Neither of the two side-contact paths gives the quotation. Addresses 29, 28, 9, 8, 7, 6 versus 29, 8, 7, 9, 28, 6. No constant step modulo 361 either.
+- **Previously known?** The path and difference of order were seen in the known case. The following search used fixed positions on other works. Known sequences in BB00011 and BB00171, the text of BH00033, and the index and introduction of BB00016. All steps are located in the linked report.
+
+### [Do the same two endpoint reversals and interior selection reproduce whole lists elsewhere?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-order.md)
+
+- **No further ordered example, even allowing one substitution.** From ten take positions 2, 1, 6, 7, 8, 10, 9, or omit position 1. Also search internal windows and any other order of the same set.
+- **Statistical significance** · The test concerns one very specific order and has limited power. 28, 5 and 2 distinct final tens in BB, BH and AB, or 222, 16 and 3 under the window test. Zero exact, near or rearranged matches.
+- **Previously known?** The path and difference of order were seen in the known case. The following search used fixed positions on other works. Known sequences in BB00011 and BB00171, the text of BH00033, and the index and introduction of BB00016. All steps are located in the linked report.
+
+### [Do the three positions skipped in the long list fix the middle of another invocation?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-order.md)
+
+- **The third word disagrees.** The earlier list contains الأبدع الأظهر الأقدر in the inventory. Another reading favors الأنور. BH01036 gives الأطهر.
+- **Statistical significance** · Near match seen before the comparison. Only the last form stood directly before العلي الأعلى.
+- **Previously known?** The path and difference of order were seen in the known case. The following search used fixed positions on other works. Known sequences in BB00011 and BB00171, the text of BH00033, and the index and introduction of BB00016. All steps are located in the linked report.
+
+### [Does the summary provide the final two words in their relative order?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-order.md)
+
+- **The relative order occurs, with a word between them.** BB00016 paragraph 20 gives أعلى before أبهى. This preference alone still permits five insertion positions. No nearby pair among the other five occurs in that work.
+- **Statistical significance** · A common order cannot independently select adjacency. One forward, zero reverse. The larger work gives 3:1. Other BB and BH uses within six steps favor this order 40:8 and 328:128.
+- **Previously known?** The summary phrase was seen before counting both directions. Known sequences in BB00011 and BB00171, the text of BH00033, and the index and introduction of BB00016. All steps are located in the linked report.
+
+### [Can the preceding words supply the same name that the longer list repeats?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-order.md)
+
+- **The same title precedes both forms.** The nearest title with a unique chart address before اسمك is الأعلى in both readings.
+- **Statistical significance** · An available cue does not uniquely specify the operation. Five positions before the cue in BB00171 and BH00033. The two readings have different lengths.
+- **Previously known?** The path and difference of order were seen in the known case. The following search used fixed positions on other works. Known sequences in BB00011 and BB00171, the text of BH00033, and the index and introduction of BB00016. All steps are located in the linked report.
+
+### [Do the two prayers share the image of fire becoming light?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-order.md)
+
+- **The image recurs in both and in other works.** Keep only النار followed by نورا within five word steps. BB00011 paragraph 129 has it in the same paragraph and BB00171 two paragraphs later.
+- **Statistical significance** · A thematic parallel without a source instruction to substitute any letters. BB 11, BH 7 and AB 1. No reverse. The occurrence at BH00696 concerns Abraham.
+- **Previously known?** The two BB occurrences were known when the search was set. Known sequences in BB00011 and BB00171, the text of BH00033, and the index and introduction of BB00016. All steps are located in the linked report.
+
+## Testing a repeated name outside the known prayers
+
+The evidence for a structure in the original list is much stronger than the evidence for a portable reading rule.
+
+### [Which connected subsets survive without choosing six or specifying 111?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-order.md)
+
+- **The repeated name is enough to locate the same group in the long list.** Enumerate every connected subset of at least three different addresses in the final eleven. Check for any member whose value equals the mean.
+- **Statistical significance** · The answer was already known and these are related passages. Exactly one balanced subset in the long list, unchanged by either alternative reading. The shorter prayer and its quotation give the same group.
+- **Previously known?** The three related passages had been explored. Tests elsewhere exclude named records, families and observed answers. The tests of order, repetition and broader intervals link to the fixed plans, source locations and complete results.
+
+### [How often do comparable shuffles preserve some connected and balanced subset in the longer list?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-order.md)
+
+- **The result is sensitive to what is shuffled.** Within unit and length change the chart positions. Separately keep those positions and change the grouped abjad assignments.
+- **Statistical significance** · Conditional comparisons on a passage selected for this property. A connected subset of at least three with its mean present survives 6/9,999 chart shuffles and 514/9,999 alphabet shuffles.
+- **Previously known?** The three related passages had been explored. Tests elsewhere exclude named records, families and observed answers. The tests of order, repetition and broader intervals link to the fixed plans, source locations and complete results.
+
+### [Is there another uninterrupted run to test with a repeated endpoint and three different titles?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-order.md)
+
+- **No other eligible run contains any repeated title.** Require consecutive titles with unique addresses in the summary. Keep only runs with three or more distinct words.
+- **Statistical significance** · A required condition is absent, leaving the proposed placement untested. After exclusions 21 BB, 196 BH and 3 AB distinct runs. None repeats a word. No other group satisfies contact and mean.
+- **Previously known?** The three related passages had been explored. Tests elsewhere exclude named records, families and observed answers. The tests of order, repetition and broader intervals link to the fixed plans, source locations and complete results.
+
+### [Does retaining the source order inside a smaller component yield a second complete list?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-order.md)
+
+- **No separate target of that size is available.** Include each connected component of at least three titles within a longer run and compare with other complete runs.
+- **Statistical significance** · No ordering trial. Seven smaller groups, zero other matching whole runs.
+- **Previously known?** The three related passages had been explored. Tests elsewhere exclude named records, families and observed answers. The tests of order, repetition and broader intervals link to the fixed plans, source locations and complete results.
+
+### [Do repeated names separated by prose let the rule select a fresh reading?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-order.md)
+
+- **Neither other eligible group meets the required mean.** Allow up to nineteen chart words in the same paragraph. Require the component of the repeated title to contain at least three. A nineteen-token span gives no trials.
+- **Statistical significance** · Neither miss is close to one point. Zero new sequences for the reading test. Two BB intervals meet the relaxed structure. Total less size times endpoint is +84 in BB00058 and −290 in BB00040.
+- **Previously known?** The three related passages had been explored. Tests elsewhere exclude named records, families and observed answers. The tests of order, repetition and broader intervals link to the fixed plans, source locations and complete results.
+
+### [Do common alternate letter forms change the earlier title and suffix counts?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-order.md)
+
+- **The run and suffix counts are stable.** Fold alternate heh and yāʾ shapes and the variant tāʾ marbūṭa. Preserve the chart and all other spelling rules.
+- **Statistical significance** · Sensitivity check of specified counts only. Unchanged counts in BB, BH, AB, Qur’án and overlapping Library texts.
+- **Previously known?** The three related passages had been explored. Tests elsewhere exclude named records, families and observed answers. The tests of order, repetition and broader intervals link to the fixed plans, source locations and complete results.
+
+### [Does a penultimate word at the mean recur more than expected outside length six?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-order.md)
+
+- **No excess under either matched alternative.** Count each set of words and penultimate spelling once. Compare grouped changes of the numerical alphabet and changes within each word set.
+- **Statistical significance** · Holm .5042 for the two specified tests, without correction for discovery. Four of 8,090 against 3.4 expected. Upper tail .4383. Within-set comparison .768. Remaining six-word readings zero of 246.
+- **Previously known?** The three related passages had been explored. Tests elsewhere exclude named records, families and observed answers. The tests of order, repetition and broader intervals link to the fixed plans, source locations and complete results.
+
+### [Are other consecutive titles in Bahá’u’lláh’s Writings unusually often neighbors in the index?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-order.md)
+
+- **The distinct-pair comparison gives no reliable excess.** Change placements within unit and spelling length. Count each unordered pair only once after removing the pairs in the original examples.
+- **Statistical significance** · Holm .5042 for the two specified tests. Five of 59 versus 3.54 expected. Raw upper tail .2521. One pair accounts for 29 of 35 touching steps when repetitions within different lists count.
+- **Previously known?** The three related passages had been explored. Tests elsewhere exclude named records, families and observed answers. The tests of order, repetition and broader intervals link to the fixed plans, source locations and complete results.
+
+### [Is the secondary adjacency result in the Báb stable under removing examples?](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-order.md)
+
+- **One contact changes the inference.** Rerun omitting each pair and then the words of the three original lists.
+- **Statistical significance** · An exploratory comparison in the same corpus that supplies the chart. Four of 23 touching, raw .0313. Leave out one touching pair and the tail becomes at least .1031. Removing example words gives one of eight, .3273.
+- **Previously known?** The three related passages had been explored. Tests elsewhere exclude named records, families and observed answers. The tests of order, repetition and broader intervals link to the fixed plans, source locations and complete results.

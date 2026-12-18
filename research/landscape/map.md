@@ -2,18 +2,18 @@
 
 [Ranked summary](README.md) · [Study plans](plans.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)
 
-**67 series · 685 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
+**79 series · 777 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
 
 These counts include controls, inherited reports, repeated measurements and eligibility checks. An observation can be a known reading or a planted example. Dividing the observations by the total would give a misleading success rate.
 
 | Register assessment | Records |
 |---|---:|
-| Exact prediction missed | 81 |
-| No reliable support | 213 |
-| Inconclusive | 113 |
-| Could not test | 37 |
+| Exact prediction missed | 84 |
+| No reliable support | 244 |
+| Inconclusive | 140 |
+| Could not test | 41 |
 | Reported only | 5 |
-| Observed | 236 |
+| Observed | 263 |
 
 ## Where do letters and recurring words carry an order?
 
@@ -31,6 +31,8 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [57](../test-register.md#the-nineteen-signs-in-two-circular-designs) | 14 | After four landmarks were removed, readers placed 13, 15 and 13 of the remaining 15 signs correctly. Zero of 19 letters stayed fixed in the six-name line. | [57.5](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/circles.md) |
 | [59](../test-register.md#nineteen-checks-on-a-row-of-names) | 5 | The letter names and the initials of the accompanying words check all nineteen positions. A second list varies across copies. | [59.1](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/names.md) |
 | [64](../test-register.md#fifteen-letters-in-the-question-and-answer) | 5 | The question and answer use exactly the same letters. None of 20,160 binary linear orders produces the answer. | [64.2](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/question.md) |
+| [71](../test-register.md#an-inserted-alif-and-the-third-word-of-an-invocation) | 8 | An alif rule from العلي العالي gave الأبهى after البهي الباهي in another invocation. Other families and the following prose did not sustain the pattern. | [71.1](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/openings.md) |
+| [73](../test-register.md#the-order-of-three-words-and-the-longer-list-around-them) | 8 | The Báb’s longer list puts العالي before العلي. One clear reversed triple survives inspection. None of the triples supplies a second one alongside it. | [73.1](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/six-orders.md) |
 
 ## What does a passage explicitly tell a reader to do?
 
@@ -64,6 +66,8 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [58](../test-register.md#letter-pairs-and-numerical-addresses-in-the-circles) | 13 | Two nineteen-letter passages give 1,073 and match at exactly positions 1, 10 and 19. The number and those letters leave two answers. | [58.7](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/numbers.md) |
 | [62](../test-register.md#reconstructing-the-ankara-line-sum) | 4 | One of 18,752 squares best fits the masked digits on three scores. Two ways to use its sum of 2,370 still give two different verses. | [62.2](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/square.md) |
 | [65](../test-register.md#a-repeated-ten-and-the-ends-of-a-title) | 5 | The total and endpoints select عظيم in each vocabulary. About four out of five ordinary four-letter types are likewise identifiable. | [65.3](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/two-scales.md) |
+| [75](../test-register.md#a-repeated-title-and-the-six-names-in-a-quotation) | 6 | The ten different names at the end of a prayer split into four isolated positions and a group of six. These are the six in a quotation, and their mean equals the repeated name. | [75.1](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/six-titles.md) |
+| [76](../test-register.md#alternative-groups-and-the-role-of-the-title-spellings) | 12 | Of the 54 words on the chart that can be the mean of a connected group of six containing them, 41 select just one such group. | [76.5](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md) |
 
 ## What do related works, copies and page layouts settle?
 
@@ -82,6 +86,8 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [55](../test-register.md#refrains-and-their-transmission) | 10 | A related copy preserved all 47 forecast responses. None of six manuscript scans preserved the three modern exceptions. | [55.8](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/refrains.md) |
 | [56](../test-register.md#citations-and-one-letter-changes) | 9 | The surrounding document predicted 12 of 16 spellings of Kull-i-Shay’ and abstained on four. Different editions print the same passage both ways. | [56.8](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/passages.md) |
 | [60](../test-register.md#comparing-nineteen-signs-with-an-iranian-medical-book) | 3 | The same order is recognizable in an 1853 medical book. Nine or ten of fifteen shuffled signs could be paired by sight. | [60.2](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/savuj.md) |
+| [72](../test-register.md#which-invocations-appear-in-the-copies) | 4 | The same couplet falls on different sides of an invocation in two editions. This changes 37 of the next 38 word positions. | [72.4](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/opening-copies.md) |
+| [74](../test-register.md#seven-titles-in-the-prayer-and-six-in-the-quotation) | 8 | Two copies of the standalone prayer have seven titles. The quotation in INBA 31 has six. Nearby differences make intentional omission uncertain. | [74.2](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-copies.md) |
 
 ## How well do the tests recognize real or planted text?
 
@@ -92,6 +98,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [14](../test-register.md#names-total-values-and-permitted-letters) | 4 | On 120 planted triples, adding letter and distinctness clues improved recovery from 55 to 106. | [14.3](../name-fragments/README.md) |
 | [39](../test-register.md#unknown-language-repeated-clauses-and-manuscript-evidence) | 17 | Four of eight highly ranked alternative orders passed the reading test. A random swap alone is too easy a comparison. | [39.16](https://github.com/empyrien/wordofgod/blob/59734e456d86ed00a3b087a8a3aeeea359509b81/research/order-clues/two-streams.md) |
 | [61](../test-register.md#the-innermost-line-in-three-comparison-figures) | 5 | Tehran’s inner line strongly favors Qurʾān 6:122. Neither new photograph yielded the full forecast. Three Bahá’u’lláh passages continue the known quotation. | [61.1](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/an-am.md) |
+| [69](../test-register.md#unknown-words-from-two-blocks-of-fifteen-letters) | 5 | Seven of eight scores looked unusual against unrestricted shuffles of the Hidden Words. None did when the comparisons retained the same pieces of words. | [69.5](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/orders.md) |
 
 ## Which attractive routes weakened or stopped?
 
@@ -111,6 +118,11 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [53](../test-register.md#equal-sentences-and-the-order-of-their-words) | 15 | Of twelve readings in sentence-value order, none gave both masked readers six words in common. All twelve ordinary prose controls did. | [53.7](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/sentences.md) |
 | [54](../test-register.md#neighboring-works-and-rectangular-readings) | 9 | The Bell’s four parts change places as predicted. None of 16,582 compact windows of six to 36 phrases formed a larger rectangle. | [54.6](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/geometry.md) |
 | [63](../test-register.md#which-other-centres-and-inscriptions-follow-suit) | 6 | Seven clear squares give four matches to the last phrase alone and none to the three-ring sum. In one restricted list a forecast from 1,233 succeeded. | [63.1](https://github.com/empyrien/wordofgod/blob/a15f8312023ebfdea04aa82aa53e097fa03bf0cf/research/alignments/centres.md) |
+| [68](../test-register.md#a-second-example-of-the-same-letter-order) | 5 | Two examples can share a fifteen-letter permutation in 85 ways. All 85 reuse words. None of 2,097,800 stricter combinations works. | [68.5](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/orders.md) |
+| [70](../test-register.md#two-titles-and-the-grammar-of-a-six-letter-match) | 10 | The order of two names agreed 14 times out of 15. Ordinary use of the same words predicted all the same decisions, including the error. | [70.4](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/patterns.md) |
+| [77](../test-register.md#which-title-disappears-from-a-shorter-expression) | 11 | After separating الله from its epithets the average made just two choices across 1,017 comparisons. It got one right. Dropping the second word got both. | [77.5](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-tests.md) |
+| [78](../test-register.md#an-order-for-the-five-names-and-a-place-for-the-sixth) | 6 | The path through the six cells has the right endpoints. In the quotation only two of the five steps join neighboring cells. | [78.1](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-order.md) |
+| [79](../test-register.md#testing-a-repeated-name-outside-the-known-prayers) | 9 | Permitting intervening prose leaves two fresh intervals with a repeated title and enough connected names. Both fail the arithmetic test. | [79.5](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/title-order.md) |
 
 ## Scope and updates
 

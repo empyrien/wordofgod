@@ -467,5 +467,89 @@
     "topic": "Instructions",
     "test": "Does another text give the same operand and subtraction without the intervening place name?",
     "takeaway": "The Persian text says to count the name witr and deduct dāl. This clarifies the Arabic address, where a place name intervenes."
+  },
+  {
+    "series": "A second example of the same letter order",
+    "reviewed": 5,
+    "topic": "Limits",
+    "test": "Can any single permutation move two different pairs of fifteen-letter extracts at once?",
+    "takeaway": "Two examples can share a fifteen-letter permutation in 85 ways. All 85 reuse words. None of 2,097,800 stricter combinations works."
+  },
+  {
+    "series": "Unknown words from two blocks of fifteen letters",
+    "reviewed": 5,
+    "topic": "Tools",
+    "test": "Do the winning orders still stand out in the Hidden Words against equally intact fragments?",
+    "takeaway": "Seven of eight scores looked unusual against unrestricted shuffles of the Hidden Words. None did when the comparisons retained the same pieces of words."
+  },
+  {
+    "series": "Two titles and the grammar of a six-letter match",
+    "reviewed": 10,
+    "topic": "Limits",
+    "test": "Does the marked construction improve the order over ordinary uses of these two names?",
+    "takeaway": "The order of two names agreed 14 times out of 15. Ordinary use of the same words predicted all the same decisions, including the error."
+  },
+  {
+    "series": "An inserted alif and the third word of an invocation",
+    "reviewed": 8,
+    "topic": "Letters",
+    "test": "Does moving an inserted alif supply the next word after another هو opening?",
+    "takeaway": "An alif rule from العلي العالي gave الأبهى after البهي الباهي in another invocation. Other families and the following prose did not sustain the pattern."
+  },
+  {
+    "series": "Which invocations appear in the copies?",
+    "reviewed": 4,
+    "topic": "Witnesses",
+    "test": "Can moving the opening verse change the word-by-word comparison?",
+    "takeaway": "The same couplet falls on different sides of an invocation in two editions. This changes 37 of the next 38 word positions."
+  },
+  {
+    "series": "The order of three words and the longer list around them",
+    "reviewed": 8,
+    "topic": "Letters",
+    "test": "Do the same three forms occur in another order?",
+    "takeaway": "The Báb’s longer list puts العالي before العلي. One clear reversed triple survives inspection. None of the triples supplies a second one alongside it."
+  },
+  {
+    "series": "Seven titles in the prayer and six in the quotation",
+    "reviewed": 8,
+    "topic": "Witnesses",
+    "test": "Does the shorter quotation lack الأمنع in an image of the text?",
+    "takeaway": "Two copies of the standalone prayer have seven titles. The quotation in INBA 31 has six. Nearby differences make intentional omission uncertain."
+  },
+  {
+    "series": "A repeated title and the six names in a quotation",
+    "reviewed": 6,
+    "topic": "Counts",
+    "test": "What happens if every exact title at the end of the long list is placed at its numbered gate?",
+    "takeaway": "The ten different names at the end of a prayer split into four isolated positions and a group of six. These are the six in a quotation, and their mean equals the repeated name."
+  },
+  {
+    "series": "Alternative groups and the role of the title spellings",
+    "reviewed": 12,
+    "topic": "Counts",
+    "test": "How often does one qualifying word select a single set of six?",
+    "takeaway": "Of the 54 words on the chart that can be the mean of a connected group of six containing them, 41 select just one such group."
+  },
+  {
+    "series": "Which title disappears from a shorter expression?",
+    "reviewed": 11,
+    "topic": "Limits",
+    "test": "Does separating الله from epithets restore the predictive average?",
+    "takeaway": "After separating الله from its epithets the average made just two choices across 1,017 comparisons. It got one right. Dropping the second word got both."
+  },
+  {
+    "series": "An order for the five names and a place for the sixth",
+    "reviewed": 6,
+    "topic": "Limits",
+    "test": "Does walking the six touching positions reproduce their order in the quotation?",
+    "takeaway": "The path through the six cells has the right endpoints. In the quotation only two of the five steps join neighboring cells."
+  },
+  {
+    "series": "Testing a repeated name outside the known prayers",
+    "reviewed": 9,
+    "topic": "Limits",
+    "test": "Do repeated names separated by prose let the rule select a fresh reading?",
+    "takeaway": "Permitting intervening prose leaves two fresh intervals with a repeated title and enough connected names. Both fail the arithmetic test."
   }
 ]
