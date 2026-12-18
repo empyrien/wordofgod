@@ -92,7 +92,7 @@ def ranks(D, items, alphabet):
     return out, size
 
 
-def measure(D, items, side, order, n, models):
+def measure(D, items, side, order, n, models, width=6):
     # Each original occurrence keeps a fixed outside word. No token participates in its rank.
     words = [D[k].at(j, side)[-1] for k, j in items]
     use = np.unique(order[order >= 0])
@@ -103,7 +103,7 @@ def measure(D, items, side, order, n, models):
                 scores[z, i, j] = m.weight(words[i], words[j])
     w = scores[:, order[:, :-1], order[:, 1:]]
     assert w.shape == (2, len(order), order.shape[1] - 1)
-    a = w[:, :, :5].sum(axis=2).max(axis=0)
+    a = w[:, :, : width - 1].sum(axis=2).max(axis=0)
     b = w.sum(axis=2).max(axis=0)
     return a, b
 

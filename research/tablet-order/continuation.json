@@ -1,0 +1,173 @@
+{
+  "explore": {
+    "highest": "5afb3070ef9a83d6319d872c63e2ac4375b53171e3f7d1aca4f733c198a1f660",
+    "value": -4983947,
+    "tail": 0.8133,
+    "count": 32,
+    "cases": {
+      "04579f25cb98651acd1ed3b32c2be51fc263fbfc50a8184b6fc1815eb108a2f6": {
+        "earlier": true,
+        "same": {
+          "raw": -43927226,
+          "reverse": -43927226,
+          "rank": 7537,
+          "ties": 7537,
+          "count": 10000,
+          "mode": "sample"
+        },
+        "comparison": "neighbor",
+        "frame": [
+          "name",
+          -1,
+          "mixed",
+          "لهو",
+          "الحكيم"
+        ]
+      },
+      "5afb3070ef9a83d6319d872c63e2ac4375b53171e3f7d1aca4f733c198a1f660": {
+        "earlier": true,
+        "same": {
+          "raw": -4983947,
+          "reverse": -16669190,
+          "rank": 3432,
+          "ties": 3432,
+          "count": 10000,
+          "mode": "sample"
+        },
+        "comparison": "neighbor",
+        "frame": [
+          "name",
+          -1,
+          "mixed",
+          "انت",
+          "الرحيم"
+        ]
+      }
+    }
+  },
+  "reserve": {
+    "highest": "bf8f95b65baddbbdbd1adbc8fe89e0159aed0584c704334315e9866975396609",
+    "value": 1656963,
+    "tail": 0.2988,
+    "count": 29,
+    "cases": {
+      "1d0c2af0d3b94d6a10a35ed62060e005eef8291b872f4fb2f73c411b942b417f": {
+        "earlier": true,
+        "same": {
+          "raw": -12777129,
+          "reverse": -27462684,
+          "rank": 2659,
+          "ties": 1,
+          "count": 10000,
+          "mode": "sample"
+        },
+        "comparison": "neighbor",
+        "frame": [
+          "name",
+          1,
+          "Ara",
+          "هو",
+          "الفرد"
+        ]
+      },
+      "bf8f95b65baddbbdbd1adbc8fe89e0159aed0584c704334315e9866975396609": {
+        "earlier": false,
+        "same": {
+          "raw": 1656963,
+          "reverse": -5845886,
+          "rank": 2873,
+          "ties": 1629,
+          "count": 10000,
+          "mode": "sample"
+        },
+        "comparison": "neighbor",
+        "frame": [
+          "name",
+          -1,
+          "Ara",
+          "انت",
+          "الحكيم"
+        ]
+      },
+      "e1303770f32df57ac949bb6096e426f0cf38be1db3a96fa94b19547a82cbfdef": {
+        "earlier": true,
+        "same": {
+          "raw": -35007432,
+          "reverse": -44732474,
+          "rank": 4224,
+          "ties": 302,
+          "count": 10000,
+          "mode": "sample"
+        },
+        "comparison": "neighbor",
+        "frame": [
+          "name",
+          -1,
+          "mixed",
+          "لهو",
+          "الكريم"
+        ]
+      }
+    }
+  },
+  "holm": {
+    "reserve": 0.5976,
+    "explore": 0.8133
+  },
+  "blind": {
+    "count": 20,
+    "sheets": {
+      "1": {
+        "sha": "260f8a74b48287eef308ba33176a1fc1423910f8aa5ab83e464934757ba65ab0",
+        "order": [
+          "755724",
+          "F5028E",
+          "4FB52D",
+          "040678",
+          "A62636",
+          "31819A",
+          "E81992",
+          "274ACE",
+          "AC0A3B",
+          "5266BF",
+          "02E4EE",
+          "5480E7",
+          "3F4D4E",
+          "F9F5E7",
+          "C0260D",
+          "4F31EA",
+          "12E959",
+          "36D676",
+          "27D48F",
+          "B6E162"
+        ]
+      },
+      "2": {
+        "sha": "dc5d4a6c379424b8ee3f55814b5143520ee31b6e4173046a7b1518f965d0f816",
+        "order": [
+          "02E4EE",
+          "27D48F",
+          "B6E162",
+          "F5028E",
+          "A62636",
+          "AC0A3B",
+          "12E959",
+          "C0260D",
+          "31819A",
+          "4FB52D",
+          "36D676",
+          "E81992",
+          "040678",
+          "5266BF",
+          "F9F5E7",
+          "755724",
+          "4F31EA",
+          "3F4D4E",
+          "5480E7",
+          "274ACE"
+        ]
+      }
+    },
+    "commitment": "f6ad6508dabe63367aa796704ae11b384929ba6f09c303e573d84f803d9dc1c5"
+  }
+}
