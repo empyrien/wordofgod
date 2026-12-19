@@ -80,8 +80,8 @@ def costs(tr,te):
             if variant in ('ه','ن','ك','net'):
                 d=simple(s,variant)
             else:
-                v=score(s if all(s) else [s[2],s[3],*s[2:]],probs,variant)
-                d=v[2][2]-v[2][3]-v[3][2]+v[3][3]
+                third,fourth=score(s[2:],probs,variant)
+                d=third[2]-third[3]-fourth[2]+fourth[3]
             measures[m]=d
         results[variant]=dict(margins=measures,
                               retained=[sum(len(b[i]) for b in target.values()) for i in range(4)])
