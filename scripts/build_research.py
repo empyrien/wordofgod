@@ -131,6 +131,9 @@ PAGE_DESCRIPTIONS = {
     "recipient-names/README.md": "Test whether the letters or number values of 6,869 texts give the recipient’s name, and count openings that play on it.",
     "recipient-names/protocol.md": "The sample, rules, controls and three addenda fixed before each part of the study of recipients’ names.",
     "recipient-names/reader-instructions.md": "The instructions given to two readers of twelve openings in photographed INBA volumes.",
+    "recipient-clues/README.md": "Read the recipient’s name from the call in a tablet of Bahá’u’lláh, test the rule on a held-out half, apply it where the catalogue is silent and check scribal headings in the manuscripts.",
+    "recipient-clues/protocol.md": "The rule, scoring, predictions and three addenda fixed before the held-out test and before the manuscript check.",
+    "recipient-clues/reader-instructions.md": "The instructions given to two readers of the headings at 34 places in photographed INBA volumes.",
     "letter-openings/README.md": "Read the chapter openings of the commentary on Joseph in two manuscripts and test the multiples of 171 on the Báb’s other works.",
     "letter-openings/protocol.md": "The sample, rules, predictions and two addenda fixed before each part of the study.",
     "letter-openings/judge-instructions.md": "The instructions for telling detached letters from ordinary words after the invocation.",
@@ -645,6 +648,9 @@ day-letters/key.json day-letters/packets.json day-letters/readings.json day-lett
 recipient-names/README.md recipient-names/protocol.md recipient-names/reader-instructions.md recipient-names/common.py recipient-names/run.py recipient-names/control_b.py recipient-names/plant.py recipient-names/after.py recipient-names/roots.py recipient-names/roots_after.py recipient-names/habit.py recipient-names/make_names.py
 recipient-names/frozen.sha256 recipient-names/names.json recipient-names/roots.json recipient-names/controls.json recipient-names/controls-hits.csv recipient-names/control-b.json recipient-names/planted.json recipient-names/tests.json recipient-names/tests-hits.csv recipient-names/after.json recipient-names/equal-values.csv
 recipient-names/roots-result.json recipient-names/roots-hits.csv recipient-names/roots-after.json recipient-names/roots-after-hits.csv recipient-names/divine-names.csv recipient-names/formula.json recipient-names/reader-1.json recipient-names/reader-2.json
+recipient-clues/README.md recipient-clues/protocol.md recipient-clues/reader-instructions.md recipient-clues/clues.py recipient-clues/score.py recipient-clues/companion.py recipient-clues/apply.py recipient-clues/sample.py recipient-clues/kit.py recipient-clues/check.py recipient-clues/frozen.sha256
+recipient-clues/dev.csv recipient-clues/dev.json recipient-clues/test.csv recipient-clues/test.json recipient-clues/misses-sample.csv recipient-clues/misses.csv recipient-clues/companion-dev.csv recipient-clues/companion-dev.json recipient-clues/companion-test.csv recipient-clues/companion-test.json
+recipient-clues/predictions.csv recipient-clues/silent.json recipient-clues/manuscript-sample.csv recipient-clues/manuscript-kit.json recipient-clues/manuscript-key.json recipient-clues/manuscript-kit-2.json recipient-clues/reader-1.json recipient-clues/reader-2.json recipient-clues/manuscript-results.csv recipient-clues/manuscript-results.json
 letter-openings/README.md letter-openings/protocol.md letter-openings/judge-instructions.md letter-openings/wider-judge-instructions.md
 letter-openings/reader-instructions.md letter-openings/princeton-instructions.md letter-openings/extract.py letter-openings/score.py
 letter-openings/wider.py letter-openings/kit.py letter-openings/compare.py letter-openings/princeton.py
@@ -1005,6 +1011,26 @@ DATASETS = {
     "recipient-names/formula.json": ("Last words of one opening formula and recipients named Akbar", "recipient-names/README.md"),
     "recipient-names/reader-1.json": ("First blind reading of twelve openings in INBA volumes", "recipient-names/README.md"),
     "recipient-names/reader-2.json": ("Second blind reading of twelve openings in INBA volumes", "recipient-names/README.md"),
+    "recipient-clues/dev.csv": ("The 844 predictions on the development half with the catalogue’s names and the score", "recipient-clues/README.md"),
+    "recipient-clues/dev.json": ("Totals of the rule on the development half, by cue and language", "recipient-clues/README.md"),
+    "recipient-clues/test.csv": ("The 847 predictions on the held-out half with the catalogue’s names and the score", "recipient-clues/README.md"),
+    "recipient-clues/test.json": ("Totals of the held-out test, with the shuffled comparison", "recipient-clues/README.md"),
+    "recipient-clues/misses-sample.csv": ("Thirty held-out predictions that are not exact, drawn at random", "recipient-clues/README.md"),
+    "recipient-clues/misses.csv": ("The same thirty misses with the class given to each", "recipient-clues/README.md"),
+    "recipient-clues/companion-dev.csv": ("Development tablets with the tablet that greets the most of the same people", "recipient-clues/README.md"),
+    "recipient-clues/companion-dev.json": ("Totals of the greeting-list match on the development half", "recipient-clues/README.md"),
+    "recipient-clues/companion-test.csv": ("Held-out tablets with the tablet that greets the most of the same people", "recipient-clues/README.md"),
+    "recipient-clues/companion-test.json": ("Totals of the greeting-list match on the held-out half", "recipient-clues/README.md"),
+    "recipient-clues/predictions.csv": ("The 127 tablets with an empty Recipient field for which the rule names someone", "recipient-clues/README.md"),
+    "recipient-clues/silent.json": ("Totals of the rule on the tablets with an empty Recipient field", "recipient-clues/README.md"),
+    "recipient-clues/manuscript-sample.csv": ("The 22 predictions for silent tablets that have a photographed copy", "recipient-clues/README.md"),
+    "recipient-clues/manuscript-kit.json": ("The 34 places given to the first reader of headings", "recipient-clues/README.md"),
+    "recipient-clues/manuscript-key.json": ("Which tablet each place is, with the prediction and the catalogue’s names", "recipient-clues/README.md"),
+    "recipient-clues/manuscript-kit-2.json": ("The 18 places given to the second reader of headings", "recipient-clues/README.md"),
+    "recipient-clues/reader-1.json": ("First blind reading of the headings at 34 places in INBA volumes", "recipient-clues/README.md"),
+    "recipient-clues/reader-2.json": ("Second blind reading of the headings at 18 places", "recipient-clues/README.md"),
+    "recipient-clues/manuscript-results.csv": ("Both readings of each place with the verdict", "recipient-clues/README.md"),
+    "recipient-clues/manuscript-results.json": ("Totals of the manuscript check for silent tablets and controls", "recipient-clues/README.md"),
     "letter-openings/candidates.json": ("The 81 words that follow the full invocation in the Báb’s other works", "letter-openings/README.md"),
     "letter-openings/judge-1.json": ("First reader’s sorting of the 81 words", "letter-openings/README.md"),
     "letter-openings/judge-2.json": ("Second reader’s sorting of the 81 words", "letter-openings/README.md"),

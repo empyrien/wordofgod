@@ -2302,6 +2302,38 @@ These checks ask what a translation preserves. Their results do not measure the 
 - **Statistical significance** · Yes, adjusted p = .0002. One of two tests with Holm correction. 9,999 deals of names among recipients, one vote for each. Rule fixed after three examples had been seen, which were left out.
 - **Previously known?** Play on names is familiar. The count with a control is new.. The rule passed, but the catalogue may have inferred recipients from openings, and one person can be listed several times. A lead.
 
+## Reading the recipient’s name from the call in a tablet
+
+### [Does the first call by name in a tablet of Bahá’u’lláh give the catalogue’s recipient?](recipient-clues/README.md)
+
+- **671 of 847 held-out predictions exact (79.2%), 806 share a name (95.2%).** The rule predicts for 847 of 3,336 held-out tablets (25.4%). Of 30 misses read, 21 give one name of the catalogue’s two or a title, such as «یا رضا» for Muḥammad-Riḍá.
+- **Statistical significance** · Yes, p = .0001 for exact and partial. 10,000 deals of the catalogue’s names among the tablets with a prediction give 2.4% exact and 9.4% partial. Rule and predicted ranges fixed on the even-numbered half.
+- **Previously known?** Calling the recipient by name is familiar. The held-out count against the catalogue is new. Typed texts and catalogue recipients of the Partial Inventory collection, read with a fixed script by Claude Opus 5.5. Not checked by a person.
+
+### [When the call gives two names, as in «یا علی قبل حیدر», is the prediction exact more often?](recipient-clues/README.md)
+
+- **128 of 139 exact (92.1%).** 4.2% of the held-out tablets. 136 of 139 share a name. Of these, the codes with قبل or بعد: 109 of 116 exact.
+- **Statistical significance** · Yes, p = .0001. The same 10,000 deals give 7.1% exact and 58.3% partial. Subset fixed in advance.
+- **Previously known?** The code «X قبل Y» was read in research/name-code/README/. Typed texts and catalogue recipients of the Partial Inventory collection, read with a fixed script by Claude Opus 5.5. Not checked by a person.
+
+### [Does the attributed tablet that greets the most of the same people have the same Recipient?](recipient-clues/README.md)
+
+- **14 of 172 held-out tablets (8.1%), against 1.3% by chance.** Real but too weak to use. With four or more shared names none of 54 has the same Recipient. No column was added to the predictions.
+- **Statistical significance** · p = .0001, but below the one in four fixed in advance. 10,000 deals of the nearest tablets’ Recipients among the targets. Development half 16 of 173 (9.2%).
+- **Previously known?** Borrows the greeting lists of research/name-code/README/. Typed texts and catalogue recipients of the Partial Inventory collection, read with a fixed script by Claude Opus 5.5. Not checked by a person.
+
+### [How often does the rule name someone where the catalogue’s Recipient field is empty?](recipient-clues/README.md)
+
+- **127 of 2,539 silent tablets (5.0%), against 25.4% in the held-out half.** Only 8.2% of the silent tablets call anyone with «یا» or «ای», against 36.4%. About nine of the 127 predictions are plainly not a person, such as «ای جمال جود».
+- **Statistical significance** · Not tested. Descriptive. The rule applied unchanged. Its precision on these tablets is not measured.
+- **Previously known?** Lower coverage was predicted. Typed texts and catalogue recipients of the Partial Inventory collection, read with a fixed script by Claude Opus 5.5. Not checked by a person.
+
+### [Do the scribal headings in the manuscripts name the person predicted for a silent tablet?](recipient-clues/README.md)
+
+- **3 of 22 headings name someone: 1 hit, 2 misses.** Ḥasan agrees. A visitation prayer for three people and a copy sent to Muḥammad-Javád disagree with «هادی» and «جمال», which are not a person. BH10417 reads «سمیع» where «اسمعیل» was predicted, not settled. At 12 controls 6 of 6 named headings agree with the catalogue.
+- **Statistical significance** · Too small to judge. The protocol asked for four named headings. Predictions written down before any page was opened. A name counts only where two blind readers agree. The scoring script was written after the readings.
+- **Previously known?** New comparison. research/name-code/README/ found named headings before three of eleven texts. INBA volumes photographed by the Afnan Library, read by two model readers (Claude Opus 5.5). No person has read the pages.
+
 ## The Báb’s daily register and the Book of Five Modes
 
 ### [Is the figure that the Báb’s register gives for a day named in that day’s text?](day-register/README.md)

@@ -1,6 +1,6 @@
 # Which methods have been tested?
 
-The register covers 559 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 564 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -13,7 +13,7 @@ The register covers 559 distinct questions or screening decisions in 14 method f
 | Name forms, letter changes and order | 7 | 19 | 10 | 8 | 0 | 31 |
 | Calendar order and groups of nineteen | 2 | 5 | 2 | 0 | 0 | 2 |
 | Quotation, vocabulary and passage retrieval | 26 | 42 | 21 | 4 | 0 | 75 |
-| Initials and personal identifications | 1 | 2 | 4 | 1 | 0 | 11 |
+| Initials and personal identifications | 1 | 3 | 5 | 1 | 0 | 14 |
 | Author-stated numbers, names and units | 7 | 4 | 8 | 6 | 0 | 24 |
 | Abjad tables as model weights | 1 | 1 | 0 | 0 | 0 | 3 |
 | Transfer of original features into English | 1 | 3 | 0 | 0 | 1 | 1 |
@@ -1008,6 +1008,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Can blind readers name the figure that the register gives for days 3 to 9 from the passages on “that Letter”?](day-letters/README.md) No: 1 of 12 control readings named the register’s figure; the protocol required 9. Book of Five Modes, BB00005, typed text in the pinned Partial Inventory collection; every paragraph with a word containing «حرف» and the paragraph after it, up to 16 per day, for days 3, 4, 5, 6, 7, 9, 11, 12 and 14
 
+- **No reliable support.** [Does the attributed tablet that greets the most of the same people have the same Recipient?](recipient-clues/README.md) 14 of 172 held-out tablets (8.1%), against 1.3% by chance. Real but too weak to use. With four or more shared names none of 54 has the same Recipient. No column was added to the predictions. p = .0001, but below the one in four fixed in advance. 10,000 deals of the nearest tablets’ Recipients among the targets. Development half 16 of 173 (9.2%).
+
 - **No reliable support.** [Does the Báb’s key “Joseph means Ḥusayn” explain Bahá’u’lláh’s use of the name better than the story of the prophet does?](joseph-name/README.md) Better at 1 of 68 places and worse at 28. Both readers see a part of the story beside the name at 65 of the 68. A place could favour the key only without one, so the test mainly shows that he hardly ever uses the name without the story. No, p = 1. One-sided sign-flip test, 99,999 draws. Figures by both readers, without BH00367 ¶14, which suggested the question.
 
 - **No reliable support.** [Does Bahá’u’lláh say anywhere besides BH00367 that Joseph means Ḥusayn, or explain one name by the other?](joseph-name/README.md) In no text, where at least three were predicted. Two passages come near. In BH00032 ¶15 he is “this Joseph” and “this Ḥusayn” in one prayer, and in BH00358 ¶¶9–10 the dying Ḥusayn speaks of Joseph’s shirt. The protocol did not say how to count these. Prediction missed. No p-value. All 69 figures were read by the investigator, and every Ḥusayn within 300 words of them. Counted as widely as possible, the threshold would be reached.
@@ -1018,6 +1020,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Inconclusive.** [Can the Báb’s use of an initial identify the Temple?](bab-clue/README.md) Two of four initials match. In the Arabic Súriy-i-Haykal, Bahá’u’lláh addresses four letters and names their attributes. The letters of Haykal occur at positions 1, 3, 1 and 3 in the four words.
 
+- **Inconclusive.** [Do the scribal headings in the manuscripts name the person predicted for a silent tablet?](recipient-clues/README.md) 3 of 22 headings name someone: 1 hit, 2 misses. Ḥasan agrees. A visitation prayer for three people and a copy sent to Muḥammad-Javád disagree with «هادی» and «جمال», which are not a person. BH10417 reads «سمیع» where «اسمعیل» was predicted, not settled. At 12 controls 6 of 6 named headings agree with the catalogue.
+
 - **Inconclusive.** [Who is “that Letter” on days 11, 12 and 14, if the order of the Fourteen goes on (Músá, ‘Alí al-Riḍá, ‘Alí al-Hádí)?](day-letters/README.md) Unresolved on all three days: day 11 Ḥusayn by both readers, day 12 cannot tell by both, day 14 cannot tell and ‘Alí. Book of Five Modes, BB00005, typed text in the pinned Partial Inventory collection; every paragraph with a word containing «حرف» and the paragraph after it, up to 16 per day, for days 3, 4, 5, 6, 7, 9, 11, 12 and 14
 
 - **Could not test.** [Is the name Joseph tied to the Manifestation more than the names Moses, Abraham, Noah and Jesus are?](joseph-name/README.md) 8 comparison figures, where the protocol asked for 10. 24 of the 40 places drawn for Noah have the word for wailing, or no name, and 38 of the 40 for Abraham are people of that name.
@@ -1027,6 +1031,12 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Which two letters are spoken in Persian Hidden Word 77?](hidden-word-clues.md) Known name identified. The account releases two letters of a name before a voice calls a halt. ‘Abdu’l‑Bahá identifies them as B and H of Bahá.
 
 - **Observed.** [Does the typed transcription of INBA 3 have what the scribe wrote where two texts disagree?](changed-word-reading/README.md) As typed at 45 of 56 places. At three places the typist restored the Qur’án’s wording where the scribe wrote a changed word. Four groups of detached letters also need correcting.
+
+- **Observed.** [Does the first call by name in a tablet of Bahá’u’lláh give the catalogue’s recipient?](recipient-clues/README.md) 671 of 847 held-out predictions exact (79.2%), 806 share a name (95.2%). The rule predicts for 847 of 3,336 held-out tablets (25.4%). Of 30 misses read, 21 give one name of the catalogue’s two or a title, such as «یا رضا» for Muḥammad-Riḍá.
+
+- **Observed.** [When the call gives two names, as in «یا علی قبل حیدر», is the prediction exact more often?](recipient-clues/README.md) 128 of 139 exact (92.1%). 4.2% of the held-out tablets. 136 of 139 share a name. Of these, the codes with قبل or بعد: 109 of 116 exact.
+
+- **Observed.** [How often does the rule name someone where the catalogue’s Recipient field is empty?](recipient-clues/README.md) 127 of 2,539 silent tablets (5.0%), against 25.4% in the held-out half. Only 8.2% of the silent tablets call anyone with «یا» or «ای», against 36.4%. About nine of the 127 predictions are plainly not a person, such as «ای جمال جود».
 
 - **Observed.** [Does a separate letter by the Báb give the same recipients as the register and index?](day-register/README.md) Yes for seven days, with one divine name that differs. BB00334, to ‘Abdu’l-Karím of Qazvín, pairs names with recipients for days 3 to 9. It has «الجليل» where the register has «الأجمل» for ‘Aẓím.
 

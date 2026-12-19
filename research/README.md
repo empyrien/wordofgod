@@ -64,6 +64,8 @@
 
 [The recipient’s name in a tablet](recipient-names/README.md) · [Protocol](recipient-names/protocol.md)
 
+[Reading the recipient’s name from the tablet](recipient-clues/README.md) · [Protocol](recipient-clues/protocol.md)
+
 [Chapter openings and the number 171](letter-openings/README.md) · [Protocol](letter-openings/protocol.md)
 
 [The two ring passages](products/README.md) · [Five gates](products/five.md) · [Manuscript readings](products/readings.md) · [Thirteen shared passages](products/route.md) · [The lists about an ant](products/earlier.md) · [Reproduction](products/results.md)
