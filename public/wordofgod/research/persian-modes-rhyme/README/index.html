@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/persian-modes-rhyme/README/">
+<meta name="description" content="Test whether Bahá’u’lláh’s Persian and mixed prayers and tablets, sorted by their openings, end their paragraphs in letters of their own.">
+<title>Do Bahá’u’lláh’s Persian prayers and tablets end in letters of their own? · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Do Bahá’u’lláh’s Persian prayers and tablets end in letters of their own?</h1>
+<p><strong>Short answer.</strong> Mostly no. In his Persian and mixed texts the last letter of a paragraph follows the language of the sentence more than the kind of text. Persian verbs give د: it is the most common last letter of 52% of his Persian tablets and 45% of his mixed ones, against 12% of his Arabic tablets. Prayers in the mixed texts still end in ك more often than tablets (17% against 4%, p = .00025), because they are Arabic prayers. Neither prediction for Persian grammar held: prayers do not end in ي, and tablets do not end in د more than prayers. His Persian prayers are too few and too short to test: 11 by their openings, 2 with three paragraphs.</p>
+<p>This study follows the <a href="../../baha-modes-rhyme/README/">Arabic study</a>, which found that his Arabic prayers end in ك (71%) and his tablets in ن (49%). It answers that study’s second open question: what a reader of last letters should expect in his Persian.</p>
+<h2>What was tested</h2>
+<p>The <a href="../protocol/">protocol</a> was written and hashed (<a href="../frozen.sha256"><code>frozen.sha256</code></a>) before any ending of a Persian or mixed text was counted. One addendum, after a classification run that computed no endings, added praise openings such as «حمد مالك» and the heading «بنام خداوند …» to the rule.</p>
+<ul>
+<li><strong>Sample A:</strong> Bahá’u’lláh’s texts catalogued as Persian, not extracts, duplicates left out: 856 texts, 11 prayers, 86 praise texts and 759 tablets by their openings.</li>
+<li><strong>Sample B:</strong> his texts catalogued as mixed Arabic and Persian: 4,183 texts, 60 prayers, 741 praise texts and 3,382 tablets.</li>
+<li><strong>Described only:</strong> the Báb’s Persian and mixed texts, 53.</li>
+<li><strong>Measure:</strong> as in the Arabic study, the last letter of each paragraph, the most common one in each text (modal letter), with three or more retained paragraphs.</li>
+<li><strong>Tests,</strong> in each sample, by permuting the labels prayer and tablet within groups of paragraph count, 20,000 permutations, α = .05 / 6 = .0083:<ol>
+<li>prayers end in ك more than tablets (carried over from the Arabic);</li>
+<li>prayers end in ي more than tablets (the Persian second person, «توئي», «هستي»);</li>
+<li>tablets end in د more than prayers (the Persian verb, «شد», «باشد», «نمايد»).</li>
+</ol>
+</li>
+</ul>
+<h2>Results</h2>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Sample</th>
+<th>Test</th>
+<th>Prayers</th>
+<th>Tablets</th>
+<th>p</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A, Persian</td>
+<td>1, ك in prayers</td>
+<td>0 of 2</td>
+<td>14 of 290</td>
+<td>1</td>
+<td>no power</td>
+</tr>
+<tr>
+<td>A, Persian</td>
+<td>2, ي in prayers</td>
+<td>0 of 2</td>
+<td>27 of 290</td>
+<td>1</td>
+<td>no power</td>
+</tr>
+<tr>
+<td>A, Persian</td>
+<td>3, د in tablets</td>
+<td>1 of 2</td>
+<td>150 of 290</td>
+<td>.73</td>
+<td>no power</td>
+</tr>
+<tr>
+<td>B, mixed</td>
+<td>1, ك in prayers</td>
+<td>8 of 47 (17%)</td>
+<td>82 of 2,325 (4%)</td>
+<td>.00025</td>
+<td><strong>hit</strong></td>
+</tr>
+<tr>
+<td>B, mixed</td>
+<td>2, ي in prayers</td>
+<td>8 of 47 (17%)</td>
+<td>256 of 2,325 (11%)</td>
+<td>.19</td>
+<td>miss</td>
+</tr>
+<tr>
+<td>B, mixed</td>
+<td>3, د in tablets</td>
+<td>17 of 47 (36%)</td>
+<td>1,024 of 2,325 (44%)</td>
+<td>.21</td>
+<td>miss</td>
+</tr>
+</tbody></table></div>
+<p>Counts are texts with the letter among their modal letters. Full figures are in <a href="../result.json"><code>result.json</code></a>, text by text in <a href="../texts.csv"><code>texts.csv</code></a>, and the most common last words in <a href="../words.csv"><code>words.csv</code></a>.</p>
+<p><strong>Modal letters by kind</strong> (texts, ties shared):</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Sample, kind</th>
+<th>Texts measured</th>
+<th>First</th>
+<th>Second</th>
+<th>Third</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A, tablets</td>
+<td>290</td>
+<td>د 112</td>
+<td>م 45</td>
+<td>ن 44</td>
+</tr>
+<tr>
+<td>A, praise</td>
+<td>64</td>
+<td>د 17</td>
+<td>ن 14</td>
+<td>م 13</td>
+</tr>
+<tr>
+<td>B, tablets</td>
+<td>2,325</td>
+<td>د 677</td>
+<td>م 478</td>
+<td>ن 473</td>
+</tr>
+<tr>
+<td>B, praise</td>
+<td>679</td>
+<td>د 172</td>
+<td>م 130</td>
+<td>ي 129</td>
+</tr>
+<tr>
+<td>B, prayers</td>
+<td>47</td>
+<td>د 12</td>
+<td>ن 9</td>
+<td>ي 6</td>
+</tr>
+<tr>
+<td>Báb, Persian and mixed tablets</td>
+<td>33</td>
+<td>د 15</td>
+<td>ن 7</td>
+<td>ه 6</td>
+</tr>
+</tbody></table></div>
+<h2>Checks made after the result, labelled as such</h2>
+<p><strong>The editor’s end mark.</strong> The commonest last word in every kind is «انتهى» (“it ends”), a copyist’s or compiler’s mark that the Arabic study had already noticed. It alone ends 1,379 paragraphs of mixed praise texts, and gives much of their ي. With paragraphs ending in it dropped (<a href="../sensitivity.py"><code>sensitivity.py</code></a>, <a href="../sensitivity.json"><code>sensitivity.json</code></a>) test 1 in B still hits (p = .0001), and tests 2 and 3 still miss (p = .77 and .33).</p>
+<p><strong>A fault in my opening rule.</strong> Reading the openings of the 60 mixed “prayers” after the tests showed that about 18 are tablets. After a heading such as «بنام خداوند يكتا», the rule looked for a prayer opening in the first 15 words and found the word «الهي», which in running Persian means “divine” («محبت الهي», “divine love”), not “my God”. The repair in the addendum caused this. With the single words الهي, رب and ربي no longer counted inside an opening, and «انتهى» dropped, 42 prayers remain in B (30 measurable): ك in 8 of 30 (27%) against 82 of 2,331 tablets (4%), p = .00005; ي in 1 of 30, p = .77; د in tablets 45% against 30%, p = .088. The conclusions do not change. In A the corrected rule leaves 7 prayers, none with three paragraphs, so no test can be run. Two of the 42, BH02361 and BH11706 (a curse opening «اللهم العن»), are doubtful prayers by their content.</p>
+<p><strong>Language rather than kind (noticed afterwards, not tested).</strong> Among tablets, د is a modal letter in 150 of 289 Persian texts (52%), 1,049 of 2,314 mixed (45%) and 355 of 3,083 Arabic, as measured in the earlier study (12%). The difference is large, but it was not a planned test.</p>
+<p><strong>What the endings are.</strong> In Persian tablets the commonest last words are «است», «بود», «شود», «شد», the verb that ends a Persian sentence, beside the Arabic close «العالمين», «الحكيم», «الكريم», «القدير», which ends many paragraphs of his Persian too. A Persian paragraph of his therefore ends either on a Persian verb (د, ت) or on an Arabic epithet (م, ن, ر). The Báb’s Persian texts end on «است» most of all.</p>
+<h2>What this means for a reader of last letters</h2>
+<ul>
+<li>In Bahá’u’lláh’s Persian, a run of د or ت is the verb at the end of the sentence, and a run of م, ن or ر is a closing Arabic epithet. Neither is evidence of a hidden message.</li>
+<li>The baseline should be taken by the language of the paragraph first, then by kind. The ك of his prayers carries over only where the prayer itself is in Arabic.</li>
+<li>His Persian prayers in this collection, such as BH09284 «اي خدا در شبهاي تار …» and BH11652 «الها معبودا محبوبا مقصودا …», are one or two paragraphs long. No baseline of paragraph endings can be built for them from this collection.</li>
+</ul>
+<h2>Limits</h2>
+<ul>
+<li><strong>Kind is judged for a whole text from its opening.</strong> Mixed texts change language within a text, often within a paragraph. The tests do not see the language of each paragraph.</li>
+<li><strong>The opening rule had a fault,</strong> found after the tests and corrected in a labelled rerun. The planned result is reported as planned.</li>
+<li><strong>Persian prayers are too few.</strong> Sample A cannot test anything about prayers. A miss there is no evidence either way.</li>
+<li><strong>One digital witness, no manuscript read.</strong> Paragraph breaks are the typists’ and editors’. The end mark «انتهى» shows that some paragraphs end where an editor closed an extract.</li>
+<li><strong>The Báb’s Persian is described only,</strong> 53 texts.</li>
+</ul>
+<h2>What to check next</h2>
+<ol>
+<li>A measure by paragraph language rather than by text: mark each paragraph Arabic or Persian by its function words, fixed beforehand, and compare its last letter with the paragraph’s language and the text’s kind.</li>
+<li>Any proposed reading of last letters in a Persian passage of Bahá’u’lláh should first be compared with the Persian table here.</li>
+<li>Persian prayers from a larger source, for a baseline of their endings at the level of the sentence rather than the paragraph.</li>
+</ol>
+<h2>Rerun</h2>
+<p>Python 3.9 or later, no packages. <code>COLLECTION</code> is the pinned Partial Inventory folder described in the <a href="../../partial-inventory/README/">source guide</a>.</p>
+<pre><code class="language-sh">python3 measure.py COLLECTION --structure   # classification only, no endings
+python3 measure.py COLLECTION               # the six planned tests
+python3 sensitivity.py COLLECTION           # checks made after the result
+</code></pre>
+<p>Measurement by script by the investigator (Claude Opus 5.5). The openings of all 71 texts classified as prayers and of 20 random tablets were read after the tests. No manuscript was read.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

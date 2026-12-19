@@ -1,0 +1,209 @@
+{
+ "protocol_sha256": "a39c344f61b1c7a468462fb57088771d18b398d42cbc1d8786b9e0803254b6a1",
+ "alpha": 0.008333333333333333,
+ "permutations": 20000,
+ "seed": 20261216,
+ "A_bahaullah_persian": {
+  "tests": {
+   "1_prayers_end_in_kaf": {
+    "texts": 292,
+    "P": 2,
+    "V": 290,
+    "observed": -0.0483,
+    "p": 1.0,
+    "hit": false
+   },
+   "2_prayers_end_in_ya": {
+    "texts": 292,
+    "P": 2,
+    "V": 290,
+    "observed": -0.0931,
+    "p": 1.0,
+    "hit": false
+   },
+   "3_tablets_end_in_dal": {
+    "texts": 292,
+    "P": 2,
+    "V": 290,
+    "observed": 0.0172,
+    "p": 0.72621,
+    "hit": false
+   }
+  },
+  "by_kind": {
+   "P": {
+    "texts": 11,
+    "with_modal": 2,
+    "with_R": 1,
+    "modal_letters": {
+     "ن": 1.0,
+     "د": 1.0
+    },
+    "mean_R": 0.667,
+    "words_per_paragraph": 52.2
+   },
+   "H": {
+    "texts": 86,
+    "with_modal": 64,
+    "with_R": 52,
+    "modal_letters": {
+     "د": 16.7,
+     "ن": 13.7,
+     "م": 13.2,
+     "ه": 5.7,
+     "ي": 4.6,
+     "ر": 3.2,
+     "ب": 2.4,
+     "ل": 1.6
+    },
+    "mean_R": 0.138,
+    "words_per_paragraph": 76.8
+   },
+   "V": {
+    "texts": 759,
+    "with_modal": 290,
+    "with_R": 213,
+    "modal_letters": {
+     "د": 111.8,
+     "م": 44.9,
+     "ن": 44.1,
+     "ر": 17.1,
+     "ه": 16.2,
+     "ي": 13.2,
+     "ت": 9.1,
+     "ا": 8.1
+    },
+    "mean_R": 0.202,
+    "words_per_paragraph": 59.4
+   }
+  }
+ },
+ "B_bahaullah_mixed": {
+  "tests": {
+   "1_prayers_end_in_kaf": {
+    "texts": 2372,
+    "P": 47,
+    "V": 2325,
+    "observed": 0.1349,
+    "p": 0.00025,
+    "hit": true
+   },
+   "2_prayers_end_in_ya": {
+    "texts": 2372,
+    "P": 47,
+    "V": 2325,
+    "observed": 0.0601,
+    "p": 0.19264,
+    "hit": false
+   },
+   "3_tablets_end_in_dal": {
+    "texts": 2372,
+    "P": 47,
+    "V": 2325,
+    "observed": 0.0787,
+    "p": 0.20994,
+    "hit": false
+   }
+  },
+  "by_kind": {
+   "P": {
+    "texts": 60,
+    "with_modal": 47,
+    "with_R": 40,
+    "modal_letters": {
+     "د": 12.4,
+     "ن": 9.4,
+     "ي": 6.1,
+     "م": 5.7,
+     "ك": 5.5,
+     "ر": 3.3,
+     "ه": 1.8,
+     "ا": 1.0
+    },
+    "mean_R": 0.2,
+    "words_per_paragraph": 73.7
+   },
+   "H": {
+    "texts": 741,
+    "with_modal": 679,
+    "with_R": 626,
+    "modal_letters": {
+     "د": 171.5,
+     "م": 129.9,
+     "ي": 129.4,
+     "ن": 105.5,
+     "ه": 50.1,
+     "ر": 44.6,
+     "ل": 15.6,
+     "ت": 9.4
+    },
+    "mean_R": 0.127,
+    "words_per_paragraph": 77.4
+   },
+   "V": {
+    "texts": 3382,
+    "with_modal": 2325,
+    "with_R": 1888,
+    "modal_letters": {
+     "د": 676.7,
+     "م": 478.4,
+     "ن": 472.7,
+     "ر": 197.0,
+     "ي": 136.8,
+     "ه": 76.4,
+     "ت": 68.5,
+     "ا": 46.5
+    },
+    "mean_R": 0.175,
+    "words_per_paragraph": 68.4
+   }
+  }
+ },
+ "C_bab_persian_and_mixed": {
+  "by_kind": {
+   "P": {
+    "texts": 3,
+    "with_modal": 3,
+    "with_R": 3,
+    "modal_letters": {
+     "د": 1.5,
+     "ن": 1.0,
+     "ا": 0.5
+    },
+    "mean_R": 0.344,
+    "words_per_paragraph": 62.9
+   },
+   "H": {
+    "texts": 9,
+    "with_modal": 8,
+    "with_R": 8,
+    "modal_letters": {
+     "م": 3.0,
+     "د": 2.0,
+     "ه": 1.0,
+     "ن": 1.0,
+     "ت": 1.0
+    },
+    "mean_R": 0.192,
+    "words_per_paragraph": 80.9
+   },
+   "V": {
+    "texts": 41,
+    "with_modal": 33,
+    "with_R": 33,
+    "modal_letters": {
+     "د": 15.3,
+     "ن": 7.4,
+     "ه": 6.0,
+     "ا": 2.6,
+     "ت": 0.7,
+     "م": 0.3,
+     "ز": 0.2,
+     "ب": 0.1
+    },
+    "mean_R": 0.219,
+    "words_per_paragraph": 63.5
+   }
+  }
+ }
+}

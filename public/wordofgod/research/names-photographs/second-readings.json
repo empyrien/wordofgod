@@ -1,0 +1,243 @@
+{
+ "note": "Answers of the two second-round readers (C and D), as returned. Tasks are described in second-round-instructions.md. The image given for page 68 turned out to show page 60.",
+ "readers": [
+  {
+   "reader": "C",
+   "answers": [
+    {
+     "task": 1,
+     "page": 301,
+     "line": 17,
+     "word_before": "بامره",
+     "w1": "سماقا",
+     "w2": "سامقا",
+     "w3": "سميقا",
+     "word_after": "سبحان",
+     "confidence": "medium",
+     "note": "Line 17 counts the heading «ولا ربع مرتب الاول في الاول» as line 13 and the bismillah as line 14. The first «انه كان» after the bismillah falls on page 301, so page 302 is not needed. In w2 I see no yāʾ between the mīm and the qāf. The first two words are clear; w3 is the least certain."
+    },
+    {
+     "task": 2,
+     "line_text": "ما بينهما يخلق ما يشاء بامره انه كان ... سبحان الذى",
+     "w1": {
+      "reading": "فطارا",
+      "count": 5,
+      "letters": [
+       "ف",
+       "ط",
+       "ا",
+       "ر",
+       "ا"
+      ],
+      "confidence": "medium"
+     },
+     "w2": {
+      "reading": "فاطرا",
+      "count": 5,
+      "letters": [
+       "ف",
+       "ا",
+       "ط",
+       "ر",
+       "ا"
+      ],
+      "confidence": "medium"
+     },
+     "w3": {
+      "reading": "فطيرا",
+      "count": 5,
+      "letters": [
+       "ف",
+       "ط",
+       "ي",
+       "ر",
+       "ا"
+      ],
+      "confidence": "low"
+     },
+     "note": "w1 and w2 run close together, and the split between them, mostly the place of the alif, is uncertain. In w3 the yāʾ is a small tooth, and I cannot rule out «فطرا» with 4 letters."
+    },
+    {
+     "task": 3,
+     "line_text": "ولا ما بينهما يخلق ما يشاء بامره انه كان ... سبحان",
+     "w1": {
+      "reading": "ذراعا",
+      "count": 5,
+      "letters": [
+       "ذ",
+       "ر",
+       "ا",
+       "ع",
+       "ا"
+      ],
+      "first_letter_dot": "one dot above",
+      "confidence": "medium"
+     },
+     "w2": {
+      "reading": "ذارعا",
+      "count": 5,
+      "letters": [
+       "ذ",
+       "ا",
+       "ر",
+       "ع",
+       "ا"
+      ],
+      "first_letter_dot": "one dot above",
+      "confidence": "medium"
+     },
+     "w3": {
+      "reading": "ذريعا",
+      "count": 5,
+      "letters": [
+       "ذ",
+       "ر",
+       "ي",
+       "ع",
+       "ا"
+      ],
+      "first_letter_dot": "cannot tell",
+      "confidence": "low"
+     },
+     "note": "w1 seems to carry a shadda over the rāʾ. In w3 the first stroke could also be read as a rāʾ or zāy joined to the next letter, which would give «ز?يعا»."
+    },
+    {
+     "task": 4,
+     "lines": [
+      "1 وكانوا فوق الارض مثلما ترى كيف ?علكوا من خيره ماتوا وصاروا",
+      "2 طينا ودخلوا فى النار وهم فيها لا ينصرون",
+      "3 ولا ربع مرتب الاول فى الاول",
+      "4 [bismillah line] بسم الله الاكثن الاكثن",
+      "5 الله لا اله الا هو الاكثن الاكثن قل الله اكثن فوق كل ذى اكثان لن",
+      "6 يقدر ان يمتنع عن مليك سلطان اكثانه من احد لا فى السموت",
+      "7 ولا فى الارض ولا ما بينهما يخلق ما يشاء بامره انه كان كثانا كا??",
+      "8 ك?ينا سبحان الذى يسجد له من فى السموت ومن فى الارض وما",
+      "9 بينهما قل كل له ساجدون والحمد لله الذى يسبح له من فى السمو?",
+      "10 ومن فى الارض قل كل له قانتون شهد الله انه لا اله الا هو له"
+     ]
+    }
+   ]
+  },
+  {
+   "reader": "D",
+   "answers": [
+    {
+     "task": 1,
+     "page": 301,
+     "line": 17,
+     "before": "بامره",
+     "anchor": "انه كان",
+     "w1": "سماقا",
+     "w2": "سامقا",
+     "w3": "سميقا",
+     "after": "سبحان",
+     "confidence": {
+      "before": "high",
+      "w1": "medium",
+      "w2": "low",
+      "w3": "low",
+      "after": "high"
+     },
+     "note": "Page 301, line 14 is «بســـ الله الاسمق الاسمق». «بامره» and «انه» are joined in the ink. In w2 and w3 the middle letters are unclear and could be split as «ساما فا سمقا»."
+    },
+    {
+     "task": 2,
+     "page": 170,
+     "line": 1,
+     "before": "بامره",
+     "w1": {
+      "text": "وتّاف",
+      "letters": 4,
+      "list": [
+       "و (could be ف)",
+       "ت (with shadda; could be ط)",
+       "ا",
+       "ف"
+      ]
+     },
+     "w2": {
+      "text": "طرا",
+      "letters": 3,
+      "list": [
+       "ط",
+       "ر",
+       "ا"
+      ]
+     },
+     "w3": {
+      "text": "فطرا",
+      "letters": 4,
+      "list": [
+       "ف",
+       "ط",
+       "ر",
+       "ا"
+      ]
+     },
+     "after": "سبحان",
+     "confidence": "low",
+     "note": "The ink runs on as «وتّافطرافطرا». Where the word breaks fall is uncertain, and w1 could end in alif and so take some letters from w2."
+    },
+    {
+     "task": 3,
+     "page": 383,
+     "line": 4,
+     "before": "بامره",
+     "w1": {
+      "text": "ذرّاعا",
+      "letters": 5,
+      "list": [
+       "ذ",
+       "ر (with shadda)",
+       "ا",
+       "ع",
+       "ا"
+      ],
+      "first_letter_dot": "one dot above"
+     },
+     "w2": {
+      "text": "ذارعا",
+      "letters": 5,
+      "list": [
+       "ذ",
+       "ا",
+       "ر",
+       "ع",
+       "ا"
+      ],
+      "first_letter_dot": "one dot above (medium confidence)"
+     },
+     "w3": {
+      "text": "د?يعا",
+      "letters": 5,
+      "list": [
+       "د or ذ",
+       "? (ر or ز)",
+       "ي (two dots below)",
+       "ع",
+       "ا"
+      ],
+      "first_letter_dot": "cannot tell"
+     },
+     "after": "سبحان",
+     "confidence": "medium for w1, low for w2 and w3"
+    },
+    {
+     "task": 4,
+     "lines": [
+      "1 وكانوا فوق الارض مثلما ترى كيف زعلوا امن خيرهم ماتوا وصاروا",
+      "2 طينا ودخلوا في النار وهم فيها لا ينصرون",
+      "3 والرابع مراتب الاول في الاول",
+      "4 [بسم الله] بســـــــ الله الاكنز الاكنز",
+      "5 الله لا اله الا هو الاكنز الاكنز قل الله اكنز فوق كل ذا اكناز لن",
+      "6 يقدر ان يمتنع عن مليك سلطان اكناز من احد لا في السموت",
+      "7 ولا في الارض ولا ما بينهما يخلق ما يشاء بامره انه كان كنّازا كا",
+      "8 كنزا سبحان الذي يسجد له من في السموت ومن في الارض وما",
+      "9 بينهما قل كل له ساجدون والحمد لله الذي يسبح له من في السمو[ت]",
+      "10 ومن في الارض قل كل له قانتون شهد الله انه لا اله الا هو له"
+     ]
+    }
+   ]
+  }
+ ]
+}

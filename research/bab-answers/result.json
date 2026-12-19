@@ -1,0 +1,174 @@
+{
+ "places": 134,
+ "true for reader 1": 27,
+ "true for reader 2": 28,
+ "agreement": 0.978,
+ "kappa": 0.931,
+ "the Báb": {
+  "cases": 26,
+  "unnamed": [
+   "B006",
+   "B009",
+   "B011",
+   "B012",
+   "B013",
+   "B015",
+   "B022",
+   "B030",
+   "B037",
+   "B045",
+   "B077",
+   "B080",
+   "B084",
+   "B086",
+   "B087",
+   "B091",
+   "B101",
+   "B102",
+   "B103",
+   "B109",
+   "B123",
+   "B129",
+   "B130",
+   "B134"
+  ],
+  "unnamed letters": [
+   "B011"
+  ],
+  "named": [
+   "B029",
+   "B090"
+  ],
+  "named letters": [
+   "B029"
+  ],
+  "letters by one reader only": []
+ },
+ "Bahá’u’lláh": {
+  "cases": 39,
+  "unnamed": [
+   "A004",
+   "A043",
+   "A059",
+   "A062",
+   "A066",
+   "A069",
+   "A081",
+   "A083",
+   "A084",
+   "A098",
+   "A100",
+   "A102",
+   "A103",
+   "A104",
+   "A119",
+   "A120",
+   "A138",
+   "A154",
+   "A168",
+   "A175",
+   "A180",
+   "A185",
+   "A188",
+   "A190",
+   "A192",
+   "A195",
+   "A201",
+   "A218",
+   "A219",
+   "A221",
+   "A226"
+  ],
+  "unnamed letters": [
+   "A218"
+  ],
+  "named": [
+   "A023",
+   "A077",
+   "A128",
+   "A137",
+   "A156",
+   "A169",
+   "A191",
+   "A217"
+  ],
+  "named letters": [
+   "A077",
+   "A169"
+  ],
+  "letters by one reader only": [
+   "A156"
+  ]
+ },
+ "upper bound for the Báb’s unnamed share": 0.183,
+ "reader 1": {
+  "letters": {
+   "cases": 26,
+   "fit": 0,
+   "expected": 0.35,
+   "p": 1.0,
+   "which": [],
+   "adjusted": 1
+  },
+  "numbers": {
+   "cases": 26,
+   "fit": 1,
+   "expected": 0.86,
+   "p": 0.6302,
+   "which": [
+    "B134"
+   ],
+   "adjusted": 1
+  },
+  "surroundings": {
+   "cases": 12,
+   "mean rank": 0.779,
+   "mean share": 0.397,
+   "other texts": 0.193,
+   "p": 0.0002,
+   "adjusted": 0.0008
+  },
+  "authors": {
+   "the Báb": "1 of 24",
+   "Bahá’u’lláh": "1 of 31",
+   "p": 1,
+   "adjusted": 1
+  }
+ },
+ "reader 2": {
+  "letters": {
+   "cases": 26,
+   "fit": 1,
+   "expected": 0.62,
+   "p": 0.5037,
+   "which": [
+    "B045"
+   ],
+   "adjusted": 1
+  },
+  "numbers": {
+   "cases": 26,
+   "fit": 1,
+   "expected": 1.07,
+   "p": 0.7133,
+   "which": [
+    "B134"
+   ],
+   "adjusted": 1
+  },
+  "surroundings": {
+   "cases": 12,
+   "mean rank": 0.783,
+   "mean share": 0.376,
+   "other texts": 0.193,
+   "p": 0.0001,
+   "adjusted": 0.0004
+  },
+  "authors": {
+   "the Báb": "1 of 24",
+   "Bahá’u’lláh": "1 of 31",
+   "p": 1,
+   "adjusted": 1
+  }
+ }
+}

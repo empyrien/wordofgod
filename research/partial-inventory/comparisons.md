@@ -40,7 +40,7 @@ The known pair appears at [¶19](https://portlandiator.github.io/PI_browser/?id=
 
 The [earlier eligibility review](../abjad-transfer/eligibility.md) had no pinned original-language text of the *Kitāb al-Rūḥ*. We now have a searchable text for **BB00009**. Of 620 PI paragraphs, 309 consist of the opening formula **بسم الله الرحمن الرحيم** under our spelling normalization. In 40 cases the first token of the following paragraph begins with **الم** and has at least one additional letter. The [list of candidates](results.json) includes locations and links. Compare [¶16](https://portlandiator.github.io/PI_browser/?id=BB00009&paragraph=16&lang=original) and [¶96](https://portlandiator.github.io/PI_browser/?id=BB00009&paragraph=96&lang=original).
 
-These are transcription locations. Determining which represent detached groups at actual chapter boundaries requires collation. The candidates have now been inspected, so any blind confirmation requires a documented assessment of prior exposure. The divisibility test remains **unscored**. [INBA 78, manuscript p. 69](https://afnanlibrary.org/d/inba_v078/?page=71)
+These are transcription locations. Determining which represent detached groups at actual chapter boundaries requires collation. The candidates have now been inspected, so any blind confirmation requires a documented assessment of prior exposure. The divisibility test was **unscored** when this page was written. A [later search](../letter-openings/README.md) found that the 40 places come down to a few groups, most of them also in the commentary on Joseph, which leaves too few for the test. [INBA 78, manuscript p. 69](https://afnanlibrary.org/d/inba_v078/?page=71)
 
 ## Coverage and limits
 

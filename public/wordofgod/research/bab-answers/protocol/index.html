@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/bab-answers/protocol/">
+<meta name="description" content="The sample, the splitting and four planned tests on the Báb’s answers, with an addendum on the second reading.">
+<title>Protocol: the Báb’s answers about sentences · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Protocol: the Báb’s answers about sentences</h1>
+<p>Written on 13 December 2026, after the places had been found and counted and before any of them was read for its answer.</p>
+<h2>Question</h2>
+<p>The <a href="../../asked-sentences/README/">study of Bahá’u’lláh’s answers</a> found that he seldom explains a sentence through its letters or numbers. Every answer of his that does so concerns a passage that names a letter or a number itself. That was noticed afterwards. Does it hold for the Báb as well? And is the meaning that he gives hidden in the letters or numbers of the sentence?</p>
+<h2>What I knew before</h2>
+<p>I knew that the Báb explains some texts letter by letter, such as the Basmala and Súrah 108. So I expect the regularity to fail for him. While choosing the search words I saw about forty fragments of fifteen words around words for asking, and the passage on <em>jafr</em> in BB00506 ¶11, which an <a href="../../order/anagram/">earlier study</a> covers. I had not read the answers in the sample.</p>
+<h2>Sample</h2>
+<p><a href="../extract.py"><code>extract.py</code></a> takes every place in the Báb’s texts of the Partial Inventory collection where a word for asking stands within ten words of a word for a text or its meaning. The words are those of the earlier study, with «السؤال» and «سأل عن» added. A new place must be at least 40 words after the last. The extract runs for 260 words after the word for asking, against 170 before, because the earlier extracts were too short for long answers. This gives 134 places in 71 texts.</p>
+<h2>Splitting</h2>
+<p>Two readers split every place by the <a href="../reader-instructions/">instructions</a> of the earlier study. They are not told the tests. One thing is added: where only a title is given, such as a chapter of the Qur’an, they mark it <code>title-only</code> and still say how the answer works. A place is a case when both readers call it one. Repeats are merged as before. The readers and the investigator are the same language model.</p>
+<h2>Does the sentence name a letter or a number?</h2>
+<p><a href="../names.py"><code>names.py</code></a> decides this from a fixed list of words: names of letters, words for letter, point and number, numbers from two upwards, single letters standing alone and the separate letters of the Qur’an. The list was adjusted on Bahá’u’lláh’s 39 sentences only. “One” is left out, since it is usually said of God.</p>
+<h2>Tests</h2>
+<ol>
+<li><strong>The two authors.</strong> Among cases whose sentence names no letter or number, how many answers do both readers code <code>letters</code>? The share is compared with that in Bahá’u’lláh’s 39 cases, by Fisher’s exact test, two-sided.</li>
+<li><strong>Letters</strong>, 3. <strong>Numbers</strong> and 4. <strong>Surroundings</strong> are the three tests of the earlier study, with its code unchanged, one-sided, 9,999 random deals.</li>
+</ol>
+<p>Reader 1’s copies are the main ones and reader 2’s are a check. A hit needs p &lt; .05 after Holm’s correction over the four and p &lt; .05 with the second reader’s copies. With fewer than 20 cases tests 2 to 4 are not scored. The power of 2 and 3 is measured with planted readings as before.</p>
+<h2>The regularity</h2>
+<p>It <strong>fails</strong> for the Báb if there is at least one case, read in full by me, where he draws letters or numbers out of a sentence that names none in its own words or in the clause after them. It <strong>stands</strong> if there is no such case among at least 20 sentences that name none. Otherwise it stays open. Places with only a title are counted apart.</p>
+<h2>What would follow</h2>
+<p>If it fails, the rule by which he draws the letters is written down for each such case, and only then is it tried on Bahá’u’lláh’s 39 sentences with known answers. Such a trial is exploratory.</p>
+<h2>Addendum, after scoring and before the second reading</h2>
+<p><strong>Result so far.</strong> One answer of the Báb’s 24 works by letters where the sentence names none (B011), against one of Bahá’u’lláh’s 31. Test 1 finds no difference (p = 1).</p>
+<p><strong>What I noticed.</strong> I then looked through the rest of the answers for words about letters. In several the Báb first explains the sentence plainly and later turns to its letters, sometimes after the extract ends. I had found about five such answers (B011, B015, B030, B090, B134) and none of Bahá’u’lláh’s that the earlier study does not mention. The single code for an answer hides this. So the reading needs to be repeated by readers who do not know what I saw.</p>
+<p><strong>Second reading.</strong> <a href="../longer.py"><code>longer.py</code></a> takes the 65 cases of both authors and follows each answer for up to 1,760 words after the word for asking, or to the next question. It keeps 45 words on each side of every word for a letter, a number or a point, from one list for both authors. The cases are shuffled and the author is not named. Two new readers say whether the writer reads the letters of the sentence asked about, or of the verse, chapter or saying it belongs to (<a href="../longer-instructions/">instructions</a>).</p>
+<p><strong>Count.</strong> Cases that both readers mark, by author, among sentences that name no letter or number (<code>names.py</code>, with B090 put right, where «الها», “a god”, was taken for the letter Há’). Fisher’s exact test, two-sided. Because I had already seen most of the material, this p-value describes the difference and does not confirm a prediction. Cases without any such word count as “no”.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

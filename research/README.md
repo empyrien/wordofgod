@@ -1,5 +1,73 @@
 # Reading and reproducing the research
 
+[Whose words Bahá’u’lláh counts by number](number-objects/README.md) · [Protocol](number-objects/protocol.md)
+
+[The three derived names of the Book of Names, read in the photographs](names-photographs/README.md) · [Protocol](names-photographs/protocol.md)
+
+[Whose words Bahá’u’lláh takes apart by letters](letter-objects/README.md) · [Protocol](letter-objects/protocol.md) · [Second protocol](letter-objects/protocol-2.md)
+
+[The Báb’s words that name a letter or number, as Bahá’u’lláh takes them up](marked-quotes/README.md) · [Protocol](marked-quotes/protocol.md)
+
+[Short quotations of the Báb in Bahá’u’lláh’s texts](short-quotes/README.md) · [Protocol](short-quotes/protocol.md)
+
+[Numbers stated for words with the article](article-rule/README.md) · [Protocol](article-rule/protocol.md)
+
+[Doubled letters in stated numbers](doubled-letters/README.md) · [Protocol](doubled-letters/protocol.md)
+
+[Years in the words of dated texts, and “after a while”](year-words/README.md) · [Protocol](year-words/protocol.md)
+
+[Names in the lines of poems and the paragraphs of tablets](name-acrostics/README.md) · [Protocol](name-acrostics/protocol.md)
+
+[First and last letters of manuscript lines and pages](line-acrostics/README.md) · [Protocol](line-acrostics/protocol.md)
+
+[First letters of the verses of the commentary on Joseph](verse-acrostics/README.md) · [Protocol](verse-acrostics/protocol.md)
+
+[Acrostics in all texts of both authors](acrostics/README.md) · [Protocol](acrostics/protocol.md)
+
+[Words of the Báb’s known only from Bahá’u’lláh](lost-words/README.md) · [Protocol](lost-words/protocol.md)
+
+[The parable of the two men, explained by its author](two-men/README.md) · [Protocol](two-men/protocol.md)
+
+[Whom the authors call Joseph](joseph-name/README.md) · [Protocol](joseph-name/protocol.md)
+
+[How Bahá’u’lláh reads the Báb’s words when he quotes them](bab-quoted/README.md) · [Protocol](bab-quoted/protocol.md)
+
+[Figures written beside words](counted-words/README.md) · [Protocol](counted-words/protocol.md)
+
+[Instructions to take letters out of a text](letter-instructions/README.md) · [Protocol](letter-instructions/protocol.md)
+
+[What the authors say is hidden in words](hidden-claims/README.md) · [Protocol](hidden-claims/protocol.md)
+
+[The Báb’s answers about sentences](bab-answers/README.md) · [Protocol](bab-answers/protocol.md)
+
+[Sentences that believers asked about](asked-sentences/README.md) · [Protocol](asked-sentences/protocol.md)
+
+[Places named by a letter](place-letters/README.md) · [Protocol](place-letters/protocol.md)
+
+[The order of letters and the order of rank](letter-rank/README.md) · [Protocol](letter-rank/protocol.md)
+
+[Letters as amounts of fire, air, water and earth](letter-recipes/README.md) · [Protocol](letter-recipes/protocol.md)
+
+[The Báb’s number riddles](number-riddles/README.md) · [Protocol](number-riddles/protocol.md)
+
+[Names spelled by called letters](name-code/README.md) · [Protocol](name-code/protocol.md)
+
+[The Báb’s letter meanings as a key](letter-meanings/README.md) · [Protocol](letter-meanings/protocol.md)
+
+[The rule of two oceans and Bahá’u’lláh’s explanations](two-oceans/README.md) · [Protocol](two-oceans/protocol.md)
+
+[A search for the missing days, and the Báb’s rule of two oceans](missing-days/README.md) · [Protocol](missing-days/protocol.md)
+
+[The Báb’s register of his own book](day-register/README.md) · [Protocol](day-register/protocol.md)
+
+[Who “that Letter” is on days 11, 12 and 14](day-letters/README.md) · [Protocol](day-letters/protocol.md)
+
+[The recipient’s name in a tablet](recipient-names/README.md) · [Protocol](recipient-names/protocol.md)
+
+[Reading the recipient’s name from the tablet](recipient-clues/README.md) · [Protocol](recipient-clues/protocol.md)
+
+[Chapter openings and the number 171](letter-openings/README.md) · [Protocol](letter-openings/protocol.md)
+
 [The two ring passages](products/README.md) · [Five gates](products/five.md) · [Manuscript readings](products/readings.md) · [Thirteen shared passages](products/route.md) · [The lists about an ant](products/earlier.md) · [Reproduction](products/results.md)
 
 [Sixteen introductions in one letter](weekday/README.md) · [When “I” and “He” change places](weekday/voices.md) · [Seven days and a name](weekday/days.md) · [The letter sermon](weekday/letters-results.md) · [Reproduction](weekday/results.md)
@@ -74,7 +142,7 @@ The [Book of Names collation](names-order/README.md) documents a recurring Arabi
 
 Persian Hidden Word 77 speaks explicitly of two letters of an undisclosed name. Read the [documented identification and the Báb’s use of His own initial](hidden-word-clues.md), [the evidence on why the authors used Arabic and Persian](languages.md), and the [test of the switch into Arabic](switches/README.md). The [shared-address](bilingual/README.md) and [sun-and-mirrors](mirrors/README.md) trials include every candidate word and gap.
 
-The [changed-word test](changed-words/README.md) follows up on the Báb’s six ordered Qur’ánic parallels. It searched for the Báb’s altered phrases and their Qur’ánic counterparts in Bahá’u’lláh’s published Additional Tablets.
+The [changed-word test](changed-words/README.md) follows up on the Báb’s six ordered Qur’ánic parallels. It searched for the Báb’s altered phrases and their Qur’ánic counterparts in Bahá’u’lláh’s published Additional Tablets. The [full-scale reading](changed-word-reading/README.md) then aligned all 111 chapters with the whole Qur’án. On 54 chapters held out in advance, the 28 replacement words were no more connected than shuffled orders, and none of the 55 changed phrases occurs in 11,661 texts of Bahá’u’lláh. The same study lists where His writings quote the commentary word for word, compares a second text of the commentary, and checks 56 disputed places in photographs of the manuscript. A [further check](quotation-copies/README.md) finds that two other copies have the quotations’ wording at eleven places where INBA 3 does not, and that no copy examined is shown to be the one the quotations follow. A [count of verse marks](forty-two-verses/README.md) finds that six sampled chapters of that manuscript do not each have the forty-two verses their headings state.
 
 For the cross-author cipher hypothesis, start with [what would count as a decipherment](decipherment.md), the [ring passage](ring-passage.md) and the [plaintext pilot](plaintext/README.md). The [reviewed contributor handoff](handoff-review.md) maps 13 previous experiment families to evidence and open work.
 

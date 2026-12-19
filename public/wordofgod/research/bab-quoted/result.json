@@ -1,0 +1,191 @@
+{
+ "agreement": {
+  "source_about": {
+   "n": 124,
+   "agree": 0.871,
+   "kappa": 0.848
+  },
+  "source_tone": {
+   "n": 124,
+   "agree": 0.952,
+   "kappa": 0.904
+  },
+  "use_quoted": {
+   "n": 192,
+   "agree": 0.974,
+   "kappa": 0.962
+  },
+  "use_about": {
+   "n": 192,
+   "agree": 0.906,
+   "kappa": 0.881
+  },
+  "use_means": {
+   "n": 192,
+   "agree": 0.786,
+   "kappa": 0.347
+  }
+ },
+ "quoted": {
+  "bab": {
+   "Q/Q": 9,
+   "T/T": 8,
+   "W/W": 18,
+   "A/A": 80,
+   "U/U": 5,
+   "A/U": 4
+  },
+  "quran": {
+   "Q/Q": 36,
+   "W/W": 28,
+   "A/A": 3,
+   "A/W": 1
+  }
+ },
+ "test_1_and_2": {
+  "label": "all usable places",
+  "places": 81,
+  "decided": 47,
+  "rule_better": 28,
+  "plain_better": 19,
+  "margin": 9.75,
+  "p_better": 0.05966,
+  "rule_right": 48.25,
+  "rule_right_by_chance": 35.38,
+  "p_specific": 2e-05,
+  "wider_rule_right": 58.0
+ },
+ "test_3": {
+  "bab": 89,
+  "quran": 36,
+  "share_bab": 0.702,
+  "share_quran": 0.542,
+  "texts_with_both": 10,
+  "difference": 1.31,
+  "p": 0.51489
+ },
+ "adjusted": {
+  "specific": 6e-05,
+  "better": 0.11932,
+  "quran": 0.51489
+ },
+ "decided_enough": true,
+ "without_badi": {
+  "label": "without BH00004",
+  "places": 55,
+  "decided": 35,
+  "rule_better": 21,
+  "plain_better": 14,
+  "margin": 8.5,
+  "p_better": 0.07276,
+  "rule_right": 33.75,
+  "rule_right_by_chance": 25.76,
+  "p_specific": 0.00018,
+  "wider_rule_right": 40.25
+ },
+ "one_per_text": {
+  "label": "first listed place of each text",
+  "places": 27,
+  "decided": 15,
+  "rule_better": 8,
+  "plain_better": 7,
+  "margin": 2.0,
+  "p_better": 0.33409,
+  "rule_right": 14.5,
+  "rule_right_by_chance": 12.5,
+  "p_specific": 0.12544,
+  "wider_rule_right": 19.0
+ },
+ "uses_bab": [
+  {
+   "K": 4,
+   "D": 47,
+   "G": 3,
+   "V": 13,
+   "E": 15,
+   "X": 3,
+   "B": 2,
+   "O": 2
+  },
+  {
+   "K": 4,
+   "D": 46,
+   "G": 3,
+   "V": 12,
+   "E": 17,
+   "X": 4,
+   "B": 2,
+   "O": 1
+  }
+ ],
+ "uses_quran": [
+  {
+   "V": 5,
+   "B": 1,
+   "G": 3,
+   "D": 9,
+   "E": 11,
+   "X": 3,
+   "K": 1,
+   "O": 3
+  },
+  {
+   "V": 6,
+   "B": 2,
+   "X": 3,
+   "D": 8,
+   "E": 11,
+   "G": 2,
+   "K": 1,
+   "O": 3
+  }
+ ],
+ "means_bab": [
+  {
+   "P": 96,
+   "0": 20,
+   "M": 6,
+   "L": 2
+  },
+  {
+   "P": 115,
+   "0": 1,
+   "M": 5,
+   "L": 3
+  }
+ ],
+ "source_about": [
+  {
+   "X": 13,
+   "O": 7,
+   "V": 23,
+   "K": 12,
+   "G": 29,
+   "E": 7,
+   "B": 11,
+   "D": 22
+  },
+  {
+   "X": 15,
+   "O": 8,
+   "V": 21,
+   "K": 14,
+   "G": 27,
+   "E": 6,
+   "B": 10,
+   "D": 23
+  }
+ ],
+ "source_tone": [
+  {
+   "0": 20,
+   "+": 82,
+   "-": 22
+  },
+  {
+   "0": 19,
+   "+": 82,
+   "-": 23
+  }
+ ]
+}
