@@ -174,6 +174,7 @@ PAGE_DESCRIPTIONS = {
     "loose-paraphrase/README.md": "Read in manuscript order the words the Báb puts into Qur’ánic sentences when he changes two or more of their words.",
     "loose-paraphrase/protocol.md": "The gapped alignment, sequences, join score, power check and readers fixed before the held-out chapters were aligned.",
     "loose-paraphrase/readers.md": "The answers of two model readers to five unlabelled word lists.",
+    "doubled-letters/replay.md": "Replay the doubled-letter study with a fixed list of earlier paragraph references.",
     "doubled-letters/README.md": "Find whether the Báb and Bahá’u’lláh count a doubled letter once or twice when they state a word’s number.",
     "doubled-letters/protocol.md": "The searches, readers and planned test of both stages, written before each was run.",
     "doubled-letters/reader-instructions.md": "The instructions given to the four blind readers of votes and named places.",
@@ -308,6 +309,10 @@ PAGE_DESCRIPTIONS = {
 # Review each addition. No directory-wide copy from working files, and no original
 # editions, facsimiles, photograph crops, notebooks, dependency trees or dotfiles.
 MANIFEST = """
+standing-orders/reproductions/word-bank-root-recurrence-benchmark.md
+standing-orders/reproductions/word_bank_root_recurrence_benchmark.py
+standing-orders/reproductions/word_bank_root_recurrence_benchmark.expected.txt
+book-of-talismans.md
 number-objects/README.md number-objects/protocol.md number-objects/reader-instructions.md number-objects/extract.py number-objects/score.py number-objects/frozen.sha256 number-objects/places.csv number-objects/readers-A.jsonl number-objects/readers-B.jsonl number-objects/codes.csv number-objects/test1.json number-objects/result.json number-objects/checks.csv
 names-photographs/README.md names-photographs/protocol.md names-photographs/reader-instructions.md names-photographs/reader-places.txt names-photographs/second-round-instructions.md names-photographs/geminate-prediction.md names-photographs/select.py names-photographs/score.py names-photographs/geminate.py names-photographs/frozen.sha256 names-photographs/places.json names-photographs/readings.json names-photographs/results.csv names-photographs/results.json names-photographs/second-readings.json names-photographs/geminate-readings.json names-photographs/geminate-result.json
 letter-objects/README.md letter-objects/protocol.md letter-objects/reader-instructions.md letter-objects/extract.py letter-objects/score.py letter-objects/touching.py letter-objects/frozen.sha256 letter-objects/protocol-2.md letter-objects/extract2.py letter-objects/score2.py letter-objects/frozen-2.sha256 letter-objects/places-2.csv letter-objects/readers-5.jsonl letter-objects/readers-6.jsonl letter-objects/readers-7.jsonl letter-objects/readers-8.jsonl letter-objects/readers-9.jsonl letter-objects/readers-10.jsonl letter-objects/readers-11.jsonl letter-objects/readers-12.jsonl letter-objects/codes-2.csv letter-objects/result-2.json letter-objects/places.csv letter-objects/readers-1.jsonl letter-objects/readers-2.jsonl letter-objects/readers-3.jsonl letter-objects/readers-4.jsonl letter-objects/codes.csv letter-objects/test1.json letter-objects/result.json letter-objects/touching.csv
@@ -590,7 +595,7 @@ opening-pointers/README.md opening-pointers/protocol.md opening-pointers/score.p
 bayan-reply/README.md bayan-reply/protocol.md bayan-reply/scan.py bayan-reply/results.json bayan-reply/names.py bayan-reply/names.json
 bayan-boundaries/README.md bayan-boundaries/score.py bayan-boundaries/passages.json bayan-boundaries/results.json
 book-pointers/README.md book-pointers/protocol.md book-pointers/score.py book-pointers/results.json
-word-bags/README.md word-bags/protocol.md word-bags/make_challenge.py word-bags/challenges.json
+word-bags/README.md word-bags/protocol.md word-bags/check_decoy_ranks.py word-bags/make_challenge.py word-bags/challenges.json
 word-bags/predict.py word-bags/predictions.json word-bags/check_answers.py word-bags/answers.json word-bags/results.json word-bags/dispersed.py word-bags/dispersed.json
 five-attributes/README.md five-attributes/score.py five-attributes/results.json
 attribute-pointers/README.md attribute-pointers/protocol.md attribute-pointers/score.py attribute-pointers/results.json attribute-pointers/inba61-page72.txt
@@ -675,6 +680,7 @@ disputed-runs/chapter-57/key.json disputed-runs/chapter-57/kit-A.json disputed-r
 loose-paraphrase/README.md loose-paraphrase/protocol.md loose-paraphrase/readers.md loose-paraphrase/loose.py loose-paraphrase/score.py loose-paraphrase/tables.py
 loose-paraphrase/frozen.sha256 loose-paraphrase/dev.json loose-paraphrase/held.json loose-paraphrase/held-score.json loose-paraphrase/changed-words.csv
 loose-paraphrase/reader-lists.txt loose-paraphrase/reader-key.json
+doubled-letters/replay.py doubled-letters/replay.md doubled-letters/prior.json
 doubled-letters/README.md doubled-letters/protocol.md doubled-letters/reader-instructions.md doubled-letters/reader-items.md doubled-letters/stage2-items.md
 doubled-letters/doubled.py doubled-letters/stage2.py doubled-letters/make_kit.py doubled-letters/census.py doubled-letters/score.py
 doubled-letters/frozen.sha256 doubled-letters/frozen-stage2.sha256 doubled-letters/votes.csv doubled-letters/stage2-votes.csv doubled-letters/named.csv
@@ -1097,6 +1103,7 @@ DATASETS = {
     "doubled-letters/census.csv": ("Numbers collected by earlier studies for words with a doubled consonant, valued both ways", "doubled-letters/README.md"),
     "doubled-letters/census.json": ("Tally of the census by author and fit", "doubled-letters/README.md"),
     "doubled-letters/result.json": ("Planned test outcome, stated votes, named places and the overall tally", "doubled-letters/README.md"),
+    "doubled-letters/prior.json": ("Reconstructed earlier paragraph addresses for both searches", "doubled-letters/replay.md"),
     "doubled-letters/search.json": ("Window counts, votes and chance means of stage 1", "doubled-letters/README.md"),
     "doubled-letters/stage2.json": ("Window counts, votes and chance means of stage 2", "doubled-letters/README.md"),
     "doubled-letters/lexicon.json": ("The 4,918 stems typed with a doubled letter in at least half their occurrences", "doubled-letters/README.md"),
