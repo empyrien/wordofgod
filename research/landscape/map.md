@@ -2,18 +2,18 @@
 
 [Ranked summary](README.md) · [Study plans](plans.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)
 
-**140 series · 1,105 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
+**157 series · 1,218 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
 
 These counts include controls, inherited reports, repeated measurements and eligibility checks. An observation can be a known reading or a planted example. Dividing the observations by the total would give a misleading success rate.
 
 | Register assessment | Records |
 |---|---:|
-| Exact prediction missed | 105 |
-| No reliable support | 352 |
-| Inconclusive | 183 |
-| Could not test | 71 |
+| Exact prediction missed | 128 |
+| No reliable support | 385 |
+| Inconclusive | 196 |
+| Could not test | 73 |
 | Reported only | 5 |
-| Observed | 389 |
+| Observed | 431 |
 
 ## Where do letters and recurring words carry an order?
 
@@ -40,6 +40,9 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [132](../test-register.md#do-baháulláhs-prayers-and-tablets-end-in-the-letters-of-the-bábs-modes) | 4 | In Bahá’u’lláh’s Arabic, ك was a most frequent ending in 217 of 307 texts classified as prayers and 190 of 3,083 other texts. | [132.1](../baha-modes-rhyme/README.md) |
 | [136](../test-register.md#word-endings-and-the-four-literary-modes) | 8 | Final letters of individual words put four supplied sections in order in 96/112 gates. They miss every exact cut between the last two. | [136.3](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/voice-order/README.md) |
 | [139](../test-register.md#a-prayer-on-the-opening-formula-and-three-lists-of-four) | 10 | Seven initials spell بسم الله. Seven further named letters favor the Qur’ánic opening, with an unfilled position for rāʾ. | [139.1](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/prayer.md) |
+| [146](../test-register.md#when-then-introduces-the-same-verbs-in-reverse) | 10 | After gives life and causes death followed by then, 19 of 26 BH starts reverse the verbs. Most successful endings were seen before counting the misses. | [146.1](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/turn.md) |
+| [148](../test-register.md#completing-the-four-names-in-the-order-of-the-verse) | 6 | The completion phrase locates a familiar saying four times. All 44 compact BH examples already preserve the verse order. | [148.3](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/saying.md) |
+| [156](../test-register.md#reversed-letters-and-four-expressions-worth-222) | 4 | Two longer constructions reverse four selected expressions worth 222. The extra case skips an endpoint and one of two word predictions misses. | [156.2](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/palindromes.md) |
 
 ## What does a passage explicitly tell a reader to do?
 
@@ -61,6 +64,10 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [116](../test-register.md#short-quotations-of-the-báb-in-baháulláhs-texts) | 4 | No letter or number step was identified at ten short quotations without a cue of that kind. | [116.1](../short-quotes/README.md) |
 | [119](../test-register.md#whose-words-baháulláh-takes-apart-by-letters-the-whole-frame) | 1 | Six of 86 agreed letter operations concerned the Báb’s words, far below the proposed third. | [119.1](../letter-objects/README.md) |
 | [140](../test-register.md#when-the-first-becomes-last) | 12 | The Báb reverses heart, intellect, soul and body but keeps the devotions in order. No matching two-way assignment was established in a BH Tablet. | [140.1](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/README.md) |
+| [141](../test-register.md#what-turns-when-the-first-becomes-last) | 8 | At the transition to ascent the four faculties reverse. The order of the four devotions stays fixed. | [141.1](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/ranks.md) |
+| [142](../test-register.md#hearing-and-sight-after-the-numerical-ascent) | 9 | The same example of hearing and seeing accompanies numerical points in both authors. The order of the senses on repetition differs. | [142.1](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/echo.md) |
+| [149](../test-register.md#two-letters-and-two-directions-in-he) | 8 | The forecast ه for inward and و for outward was right in the Commentary on He. The proposed later exchange of these assignments failed. | [149.1](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/pronouns.md) |
+| [150](../test-register.md#three-named-stations-in-the-commentary-on-wāw) | 6 | The Báb names the rise and return. The second increase from 170 to 1,780 includes eighty. Seven separate BH transition calls failed. | [150.1](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/ladder.md) |
 
 ## Which arithmetic and tables can we reconstruct?
 
@@ -88,6 +95,10 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [104](../test-register.md#instructions-to-take-letters-out-of-a-text) | 6 | Twenty-one of 22 specified numerical steps worked, including the 693 of the distinct Qur’anic initials. | [104.4](../letter-instructions/README.md) |
 | [125](../test-register.md#doubled-letters-in-stated-numbers) | 4 | All three new stated totals counted a doubled letter once. That sample fell short of the minimum for a general rule. | [125.1](../doubled-letters/README.md) |
 | [135](../test-register.md#áminah-a-title-and-fourteen-letters) | 5 | Áminah gives 96. Adding fourteen gives 110, the value of ‘Alí. The title in the passage still needs identification. | [135.1](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/aminah/README.md) |
+| [145](../test-register.md#rivers-endpoints-and-an-exact-quotient) | 7 | The endpoints give 1,000 by addition and 20 by division with a counted hamza. The fourth noun is free and the order has an earlier precedent. | [145.1](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/rivers.md) |
+| [151](../test-register.md#a-five-word-rise-from-nine-to-nine-hundred-and-back) | 5 | BH04088 fits 9, 90, 900, 90, 9 under a particular rule for articles. Changing how the central contraction is counted breaks it. | [151.1](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/nine.md) |
+| [152](../test-register.md#two-occurrences-of-a-doubling-sequence-around-thy-life) | 6 | The same five spellings yield 111, 222, 444, 222, 111 in two passages. The surrounding directions change and the larger comparison does not pass. | [152.1](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/life.md) |
+| [154](../test-register.md#the-tears-of-my-eye-and-the-yearning-of-my-heart) | 7 | Two parallel objects in prayer 257 each give 260, matching مكر nearby. The later الكرم gives 291 with its article. The proposed continuation failed. | [154.2](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/tears.md) |
 
 ## What do related works, copies and page layouts settle?
 
@@ -120,6 +131,9 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [128](../test-register.md#the-printed-kitáb-i-badí-at-the-places-where-baháulláh-quotes-the-bábs-numbers) | 3 | Two readings of the printed Kitáb-i-Badí‘ agree on أجبنا without a final kāf. | [128.1](../badi-print/README.md) |
 | [129](../test-register.md#the-letters-for-the-four-elements-in-bb00029-69-in-four-typed-texts) | 2 | INBA 67 preserves the sequence of three letters, but one rank is missing and another repeats. | [129.1](../alphabet-ladder/README.md) |
 | [138](../test-register.md#arithmetic-mirrors-and-the-first-nineteen-gates) | 8 | Both manuscript checks keep 228 and 1,567. The proposed products are still off by four and at least one. | [138.1](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/witnesses.md) |
+| [144](../test-register.md#an-elemental-chain-at-the-gate-of-shíráz) | 11 | One copy joins dust, water, air and fire. The air link appears absent in another. The grammar supplies a direction within this passage. | [144.1](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/gate.md) |
+| [147](../test-register.md#two-reciprocal-pairs-and-the-missing-persian-word) | 5 | A local parallel predicts دنو where PI reads باطن. Four witnesses support دنو. Only one preserves the full sixteen positions. | [147.2](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/names.md) |
+| [153](../test-register.md#a-doubtful-third-word-worth-170) | 5 | Two readings can be connected by doubling the last letter and exchanging the ends. The manuscript does not establish that operation. | [153.1](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/staff.md) |
 
 ## How well do the tests recognize real or planted text?
 
@@ -133,6 +147,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [69](../test-register.md#unknown-words-from-two-blocks-of-fifteen-letters) | 5 | Seven of eight scores looked unusual against unrestricted shuffles of the Hidden Words. None did when the comparisons retained the same pieces of words. | [69.5](https://github.com/empyrien/wordofgod/blob/c43e950e8ba4ffb2c56726ec3130c6de63acb805/research/alignments/orders.md) |
 | [91](../test-register.md#reading-the-recipients-name-from-the-call-in-a-tablet) | 5 | Among 847 predictions on the reserved tablets, the opening call gave the exact catalogued recipient 671 times. Unnamed tablets lack that check. | [91.1](../recipient-clues/README.md) |
 | [134](../test-register.md#checks-on-the-six-submitted-studies-and-collections) | 5 | The doubled-letter search changed its own set of known passages. Freezing the earlier evidence list restored the submitted outputs. | [134.4](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/doubled-letters/replay.md) |
+| [157](../test-register.md#sources-and-reproducibility-of-the-direction-tests) | 2 | A newer inventory adds eighteen BH records and no new chance to test the life and death turn. The rerun preserves all recorded outputs. | [157.1](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/reproduction.md) |
 
 ## Which attractive routes weakened or stopped?
 
@@ -184,6 +199,8 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [127](../test-register.md#who-is-that-letter-on-days-11-12-and-14-of-the-book-of-five-modes) | 2 | Readers matched a register figure in one of twelve controls, far short of the nine needed to apply the rule. | [127.1](../day-letters/README.md) |
 | [133](../test-register.md#do-baháulláhs-persian-prayers-and-tablets-end-in-letters-of-their-own) | 4 | Only two of eleven Persian prayers had three or more paragraphs. This left the proposed comparison underpowered. | [133.1](../persian-modes-rhyme/README.md) |
 | [137](../test-register.md#four-numerical-addresses-and-intelligibility) | 5 | Four words selected by letter values give no more attested Arabic pairs than shuffles. A promising boundary count lacks enough fresh joins. | [137.1](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/four-amounts/README.md) |
+| [143](../test-register.md#testing-repeated-lists-without-choosing-the-nouns) | 6 | Seventy-four of 79 repeated lists in Bahá’u’lláh retain the same order. Two reverse completely, both in discussions of conduct. | [143.1](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/lists.md) |
+| [155](../test-register.md#how-much-of-the-260-result-survives-other-reasonable-choices) | 8 | With the motivating values fixed, including short words changes the comparison frequency from 3.6% to 47.3%. The design was selected after reading. | [155.4](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/controls.md) |
 
 ## Scope and updates
 

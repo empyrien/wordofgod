@@ -4,9 +4,15 @@
 
 [Every series in one line](map.md) · [Study plans](plans.md) · [Method ledger](../methods.md) · [Detailed tests](../test-register.md) · [How to judge a new reading](../../READING.md)
 
+## When the first becomes last
+
+* **The Báb supplies both a condition and an example.** When descent is complete and ascent is intended, the four faculties reverse while the devotions keep their order. [Read the two assignments](../points-and-direction/ranks.md).
+* **Bahá’u’lláh also distinguishes an order from the things it describes.** In the Commentary on He, ه indicates the inward and و the outward as forecast. The next predicted exchange fails. In a different work, [the related numerical example](../points-and-direction/echo.md) leads to the same person hearing and seeing. [Compare the two letters](../points-and-direction/pronouns.md).
+* **One numerical lead remains exploratory.** Two objects in a prayer each total 260. The accompanying rotation requires dropping an article from a later word, and the arithmetic does not continue as predicted. [Read the prayer and variants](../points-and-direction/tears.md) · [Check how often the test succeeds under altered counts](../points-and-direction/controls.md).
+
 ## What the six pull requests changed
 
-[What was rerun and retained](../review-december/README.md) · [All 140 series](map.md)
+[What was rerun and retained](../review-december/README.md) · [All 157 series](map.md)
 
 * **A usable check on order.** Learn the distribution of word endings in the Báb’s *Five Modes*. Given four unlabeled sections of a gate in the *Book of Names*, the model restores all four in [96 of 112 cases](../voice-order/README.md). With the boundary removed it finds the exact cut between sections three and four in **zero**. The predicted change of voice occurs at 169 of 200 prayer openings in Arabic works by Bahá’u’lláh. Kāf alone does as well or better.
 * **A warning about numerical matches.** [Four letter values used as word positions](../four-amounts/README.md) give 35 attested Arabic word pairs against 35.27 expected by shuffling. A promising result between neighboring gates was isolated afterwards and still lacks enough independent material to retest.
