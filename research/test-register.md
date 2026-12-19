@@ -6683,3 +6683,349 @@ Compare position in the work, position in a list and the unit heading.
 - **No: 1,024 of 2,325 tablets (44%) against 17 of 47 prayers (36%); difference .079, one-sided p = .21.** د is the first letter of every kind in his Persian and mixed texts, prayers and praise included, so it marks the language and not the kind. With the corrected opening rule, p = .088.
 - **Statistical significance** · Permutation of the labels prayer and tablet within four groups of retained paragraph count, 20,000 permutations, seed 20261216; Bonferroni over six planned tests, α = .0083. Share of tablets with د among their most common last letters minus the same share among prayers
 - **Previously known?** Baha-modes-rhyme found that Bahá’u’lláh’s Arabic prayers end in ك and his tablets in ن, and named his Persian as untested. Protocol written and hashed before any Persian or mixed ending was computed; one addendum, after a classification run without endings, added praise openings beginning «حمد» and the headings «بنام …», «بسمه …», «هوالله» before an inline search for a prayer opening.. Script measurement by the investigator (Claude Opus 5.5); openings of all 71 texts classified as prayers and 20 random tablets read after the tests; no manuscript read.
+
+## Checks on the six submitted studies and collections
+
+The 227 contributed records above retain their original wording. These rows cover additional checks, including the three draft submissions.
+
+### [Does the synthetic word-root benchmark reproduce its planted result?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/review-december/README.md)
+
+- **Yes, on the planted text.** A gapped example retains more forward adjacency than any shuffled target. Queue coverage is not evidence of a message.
+- **Statistical significance** · Descriptive comparison. 6/7 forward steps vs at most 3/7 across 128 shuffles.
+- **Previously known?** Synthetic benchmark supplied in PR 5. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Do the scrambled word sets preserve their sorted ranks?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/review-december/README.md)
+
+- **The pooled values agree but the rank distributions change.** The original comparison cannot isolate everything except order. Keep the earlier finding with this limitation.
+- **Statistical significance** · Descriptive comparison. 12/19 decoys reordered. Mean spread rose from 627.63 to 693.42.
+- **Previously known?** The contributor in PR 6 identified the problem. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Do the two talisman calculations in PR 7 check out?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/review-december/README.md)
+
+- **Yes for the stated inputs.** The article supplies the difference between the two sums. This checks arithmetic in an explicit construction.
+- **Statistical significance** · Descriptive comparison. 693 − 662 = 31. Separately, 2,052 − 2,041 = 11.
+- **Previously known?** Previously observed in the project and restated by the contributor. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Can adding a report change a past doubled-letter search?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/doubled-letters/replay.md)
+
+- **Yes, and freezing the earlier index restores the run.** Rerunning the submitted search counts its own evidence links as previous knowledge. The historical replay preserves the original scoring.
+- **Statistical significance** · Descriptive comparison. 5 initially eligible passages became 1. Freezing the input index restored all 11 tracked outputs.
+- **Previously known?** The original claim and the later reproduction are distinct. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Are the selected PR 8–10 reruns stable across two clean checkouts?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/review-december/README.md)
+
+- **The same eight files differed from the submission twice.** Fourteen PR 8 calls left their outputs unchanged. Three numerical files and five doubled-letter files differed in the other studies.
+- **Statistical significance** · Descriptive comparison. 56 entry-point calls per run. This audit covers a selection of studies.
+- **Previously known?** The submitted scripts and outcomes were known before the rerun. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+## Áminah, a title and fourteen letters
+
+The title hypothesis was proposed after the arithmetic was known. A good sum is only one part of the reading.
+
+### [Is the name fourteen above Áminah’s actually ‘Alí?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/aminah/README.md)
+
+- **A supported candidate.** The title precedes two men named ‘Alí elsewhere, and another passage relates ‘Alí to 110. Neither supplies the entire substitution in BB00014 ¶93.
+- **Statistical significance** · Descriptive comparison. 96 + 14 = 110. Counting the initial alif twice gives 111 and an alternative reading.
+- **Previously known?** Earlier literal and doubled-letter attempts left the discrepancy unresolved. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does a copy change the formula counted opposite Áminah?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/aminah/README.md)
+
+- **The article varies.** A title can introduce a personal name. Reading the printed formula literally still leaves the wrong difference with either article choice.
+- **Statistical significance** · Descriptive comparison. 289 − 14 = 275 and 320 − 14 = 306. Neither is 96.
+- **Previously known?** The formula and proposed deficit were known. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Do two prayers explicitly enumerate the same fourteen letters as people?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/aminah/README.md)
+
+- **The ordered names agree.** The Báb lists fourteen people with seven distinct given names. In a further copy of the second prayer the list survives and key wording is marginal.
+- **Statistical significance** · Descriptive comparison. 14/14 in BB00011 ¶16 and BB00171 ¶13 after the stated conventions.
+- **Previously known?** The traditional group is known. Order was specified before another image was checked. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Do three title forms in Bahá’u’lláh supply an independent named or numerical comparison?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/aminah/README.md)
+
+- **No qualifying comparison.** The two title hits do not introduce an explicit name or equation. BH00097 separately explains the traditional group of fourteen and four.
+- **Statistical significance** · Descriptive comparison. 11,661 BH records. Two title locations, zero eligible comparators.
+- **Previously known?** Forms fixed from the Báb study. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Do 110 repetitions by night and 92 by day explicitly name ‘Alí and Muḥammad?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/aminah/README.md)
+
+- **The required pair is absent.** The ruled note gives a longer expression and does not state the two proposed names. The related count of five gates also retains its own gap.
+- **Statistical significance** · Descriptive comparison. One timed pair, no reversed timed counterpart.
+- **Previously known?** The two abjad values are conventional. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+## Word endings and the four literary modes
+
+The first model uses paragraph endings. A later test keeps word endings when paragraph breaks are removed. The pieces themselves still have to be supplied.
+
+### [Can paragraph endings learned in the Five Modes restore four sections of a Book of Names gate?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/voice-order/README.md)
+
+- **Yes in the longer group.** All 24 arrangements compete. Related gates are relabeled together in ten groups. Integer arithmetic reproduces the model decisions.
+- **Statistical significance** · Two primary outcomes, Holm p = 6.36 × 10⁻¹¹ and .00586. 36/56 complete vs 2.33 expected. 42/56 last pairs vs 28.
+- **Previously known?** PR 9 studied the characteristic endings. This test scores orders across books. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Can the paragraph model reliably distinguish the shorter last pairs?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/voice-order/README.md)
+
+- **Little separation.** Nineteen complete orders are correct but the two final sections are hard to distinguish by paragraph endings alone.
+- **Statistical significance** · One-sided grouped p = .339. 30/56 last pairs vs 27.5 expected.
+- **Previously known?** Secondary group of shorter examples. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Can all word endings place supplied sections after removing paragraph breaks?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/voice-order/README.md)
+
+- **96/112 full orders.** The correct last pair wins 56/56 longer and 53/56 shorter gates. The simpler fraction of words ending in kāf alone also scores 109/112 with different errors.
+- **Statistical significance** · Shorter last pairs under grouped relabeling, one-sided p = 1/1,024. 48/56 full orders in each group. The sum is descriptive.
+- **Previously known?** The longer-set diagnostic preceded the specific shorter-set test. These gates had been seen in another analysis. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Can the same evidence locate an exact 3 to 4 boundary in continuous text?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/voice-order/README.md)
+
+- **Zero exact cuts.** The median error is worse than guessing halfway. The earlier 1 to 2 cut fares better but a simple opening cue does better still.
+- **Statistical significance** · Descriptive comparison. 3 to 4 median error 99 words vs 37.5. Exact cuts at the first two transitions 72/112 and 9/112.
+- **Previously known?** Planned removal of supplied boundaries. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Can ending patterns flag missing or damaged section labels in the Book of Names?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/voice-order/collation.md)
+
+- **Partial check in eight difficult cases.** Three paragraph starts and one 3 then 4 ordering are corroborated. The transcription repeats 3 in that case. Three other starts miss and a physical gap prevents one check.
+- **Statistical significance** · Descriptive comparison. Four corroborations, three misses, one unavailable.
+- **Previously known?** Selected irregular cases with forecasts before inspecting the relevant headings. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Do known prayer openings in Arabic rank higher by endings within a Tablet?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/voice-order/README.md)
+
+- **Yes in the Arabic group.** Rank around the opening exceeds matched positions in the same work. Removing kāf weakens the result.
+- **Statistical significance** · Holm p = .00088. 58 works. Mean 0.634 vs 0.539, with 11 first places.
+- **Previously known?** Transfer from the Báb. This measures a change of voice. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does the matched prayer comparison also hold in mixed-language Tablets?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/voice-order/README.md)
+
+- **No support.** The mixed group gives no evidence for the predicted increase. It is not a Persian-only test.
+- **Statistical significance** · Holm p = .93424. 166 works. Mean 0.456 vs 0.491.
+- **Previously known?** Mixed-language comparison accompanying the Arabic one. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does a shift in word endings hold in other Arabic writings of Bahá’u’lláh away from the opening words?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/voice-order/README.md)
+
+- **Both comparisons pass.** Compare 60 words on each side after skipping the nearest 15. Ordinarily changing the addressee can create this signal.
+- **Statistical significance** · One-sided sign tails 1.71 × 10⁻²⁴ and 3.06 × 10⁻⁷ under independent work orientations. Both required. 169/200 in the expected direction. 59/75 exceed a nonoverlapping comparison in the same work. Kāf alone gives 172 and 59.
+- **Previously known?** Fixed before testing additional works, excluding all 81 with sufficient paragraph flanks. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+## Four numerical addresses and intelligibility
+
+These studies test ordinary language in the given order without requiring advance knowledge of a sentence.
+
+### [Do the four letters of a gate name locate a readable sequence in its four modes?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/four-amounts/README.md)
+
+- **The planned two comparisons fail.** Keep each selected word, in order. The number of attested adjacent pairs in BH Arabic is close to the shuffle expectation.
+- **Statistical significance** · 19,999 draws, one-sided p = .5903 and .80795. 37 eligible gates. 35/111 attested vs 35.27 shuffled and 39.46 for nearby positions.
+- **Previously known?** Word indices are an experimental interpretation of four amounts. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does a masked reading recognize connected language across two consecutive selections?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/four-amounts/README.md)
+
+- **No extraction judged connected.** One masked AI reader identified two intact prose controls. No selected eight-word row was judged connected.
+- **Statistical significance** · Descriptive comparison. Three panels. 0/3 selected readings and 2/3 intact passages.
+- **Previously known?** A small qualitative check on the same choices. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Are the selected last and first words across neighboring gates unusually often attested together?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/four-amounts/README.md)
+
+- **A possible lead only.** This comparison was isolated after examining the failed primary result. Gates are shared.
+- **Statistical significance** · Exact tail .02554, unadjusted and exploratory. 10/17 vs 7.43 under permutations in the same váḥid. Both reversals give six.
+- **Previously known?** Post hoc choice of boundary pairs. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Can the shorter index supply missing endpoints for a replication?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/four-amounts/README.md)
+
+- **Calibration failed.** The check outside the known displacement fell short of 80 percent. No new words were selected.
+- **Statistical significance** · Descriptive comparison. 19/26 outside VI and 19/32 overall.
+- **Previously known?** Threshold fixed before this comparison. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Can manuscript headings in VIII–XI supply enough independent joins?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/four-amounts/README.md)
+
+- **Too few usable neighbors.** The 53 readings were recorded before extraction. Only 15 usable gates remained and the sample minimum was ten joins.
+- **Statistical significance** · Descriptive comparison. Three joins, two in IX and one in X. No new words selected.
+- **Previously known?** Eligibility required two units with at least two joins each. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+## Arithmetic, mirrors and the first nineteen gates
+
+PR 9 proposed the first two checks. The follow-up distinguishes a manuscript word from a proposed correction.
+
+### [Does a manuscript restore 224 in the seven by four by eight calculation?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/witnesses.md)
+
+- **Both copies read 228.** Princeton 7 and Collection 3 agree with the inventory at the disputed digit. No modern transcription repair is justified.
+- **Statistical significance** · Descriptive comparison. 7 × 4 × 8 = 224. The difference is four.
+- **Previously known?** PR 9 identified the discrepancy. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does multiplying either proposed first result by seven give the later written number?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/witnesses.md)
+
+- **Both copies read 1,567.** The referent of the later operation remains uncertain. A preview already suggested a seven in the units place.
+- **Statistical significance** · Descriptive comparison. 1,568 or 1,596 predicted, discrepancies of 1 or 29.
+- **Previously known?** Two possible products fixed after the partial preview. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does the Book of Names tell the reader to make the Living mirrors of the One?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/witnesses.md)
+
+- **A singular mirror looks more likely than the proposed plural.** The two forms on the right of Princeton 30 image 221 differ from the spelling of ranks on the opposite page. A second copy is needed.
+- **Statistical significance** · Descriptive comparison. Two compared forms at BB00003 ¶1733. Comparison at ¶1737.
+- **Previously known?** Mirrors proposed in the instructions study. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does the Báb give all parts of the unbounded mirror analogy found in BH00097?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/witnesses.md)
+
+- **Close parallel, no complete change of orientation.** BB00506 ¶104 and BB00575 discuss innumerable mirrors and the effect of facing the sun. The same mirror turning away after reflecting was not established.
+- **Statistical significance** · Descriptive comparison. 1,196 candidates in 28,125 paragraphs, 42 with both cues and 88 more in adjoining pairs. The excerpt shares 73/94 words in order.
+- **Previously known?** BH00097 and four Báb locations were already known. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does the order of the fourteen in the prayers agree with the first Persian Bayán unit?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/witnesses.md)
+
+- **Thirteen names and one title.** After the Point, the names and patronymics match. The last four Gates are given as ordinals. The Arabic Bayán gives a collective account.
+- **Statistical significance** · Descriptive comparison. 19 positions. Gates 2–14 name thirteen, gate 15 uses Ḥujjat.
+- **Previously known?** A traditional ordering, with the first positions already known. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Can a named person at one of eight disputed positions settle which opening formula to use?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/witnesses.md)
+
+- **No secure assignment.** The formulas share eleven of nineteen positions. A final mīm can identify an invocation without identifying a person at a gate.
+- **Statistical significance** · Descriptive comparison. 189 locations with a second cue. Eighteen with the targeted letter-name forms, all BB.
+- **Previously known?** Two nineteen-letter formulas known before the comparison. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does the text support one Point plus eighteen apart from the arithmetic?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/witnesses.md)
+
+- **Yes in a calendar example.** The Persian Bayán ¶1154 distinguishes one day of the Point from eighteen of the Living. A difference of one by itself cannot dictate article handling.
+- **Statistical significance** · Descriptive comparison. حي and واحد give 18 and 19, or 49 and 50 with the article.
+- **Previously known?** Established counting of the Living and a single unit. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [In the Persian Bayán does mīm turn to sīn in the broken line?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/witnesses.md)
+
+- **The predicted sīn is legible.** Sīn turns to bāʾ and mīm to sīn. The passage goes on letter by letter in a discussion of repentance.
+- **Statistical significance** · Descriptive comparison. Two named steps. See BB00001 ¶1313 and INBA 62 p. 259.
+- **Previously known?** The first link was visible. The second was predicted before the image. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+## A prayer on the opening formula and three lists of four
+
+The Báb’s prayer for Niʿma names the opening formula. The full rule must account for interruptions as well as exact initials.
+
+### [Do the opening initials in the Niʿma prayer continue past the first six?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/prayer.md)
+
+- **The seventh fits and the eighth breaks.** Seven parallel expressions spell بسم الله. The next standalone conjunction introduces a word starting with shīn.
+- **Statistical significance** · Descriptive comparison. Six already visible. One new initial confirmed before the first mismatch.
+- **Previously known?** Located through the letter screen in BB00041 ¶54. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does the same procedure provide the entire nineteen-letter opening?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/prayer.md)
+
+- **It stops short.** The later explicit names favor the Qur’ánic formula in seven distinctive positions. The missing rāʾ is only the initial of the next noun.
+- **Statistical significance** · Descriptive comparison. Seven of eight discriminating positions have corresponding names. The mathematical rule does not fill positions 8–19.
+- **Previously known?** Two possible continuations fixed after six initials. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does the copy give bāʾ, sīn and mīm where the early petition has gaps?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/prayer.md)
+
+- **Probable for the beginning only.** The image appears to support the early letter names. The doubled lām and hāʾ positions lack secure explicit names.
+- **Statistical significance** · Descriptive comparison. Bayanic Tablets pp. 32–33, one small reproduction.
+- **Previously known?** Fixed before reading the copy. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Are alif before lastness and rāʾ before inbisāṭ both written in the copy?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/prayer.md)
+
+- **No secure alif and no inserted rāʾ.** The unambiguous later yāʾ and mīm do not resolve those gaps.
+- **Statistical significance** · Descriptive comparison. Two forecast restorations, neither established.
+- **Previously known?** The PI gaps and later words were known. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Do the unbroken conjunction and letter-name streams recover another complete invocation?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/prayer.md)
+
+- **No second case.** With no choice of nouns the shortened form identified only the source. The full eight-letter continuation did not occur.
+- **Statistical significance** · Descriptive comparison. 6,155,977 tokens. The shortened string spans 288 words and passes over two other ثم expressions.
+- **Previously known?** The filters were fitted to a known example. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Is the same fourteen-name roster followed by the four corners elsewhere?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/prayer.md)
+
+- **One case in the Niʿma prayer.** The given names match the prior order. No other hit immediately introduces the first corner. Four Gates are not identified as the four corners by this result.
+- **Statistical significance** · Descriptive comparison. Four full lists and three lists of given names in six BB records. No BH list.
+- **Previously known?** The ¶65 example was already visible. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Are all four rivers explicitly linked to their expected devotions in a different work?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/prayer.md)
+
+- **All four in the Commentary on All Food.** The four rows implied by separate lists in the prayer appear as actual pairs in BB00247 ¶¶66–69.
+- **Statistical significance** · Descriptive comparison. Water, milk, wine and honey. Four contextually linked pairs, checked in Berlin 3655.
+- **Previously known?** Conventional river order. Associations specified before this cross-text scan. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Are these devotions linked to all four colors in the same order?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/prayer.md)
+
+- **A published parallel with a variant.** Lawson presents the expected sequence. BB00008 ¶708 appears to have tamjīd in place of taḥmīd at the second position.
+- **Statistical significance** · Descriptive comparison. Four color positions. No exact four-term match in that transcription.
+- **Previously known?** Published by Todd Lawson with manuscript differences. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Can we assign colors to the four rivers simply by position?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/prayer.md)
+
+- **Honey and wine exchange places.** In the commentary on Q 2.25 the green river is honey and the red river wine.
+- **Statistical significance** · Descriptive comparison. Two of four predicted positions agree.
+- **Previously known?** The difference in the river lists was known elsewhere. The relation was fixed before consulting Lawson. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Can all four row assignments be compared across two complete lists in a BH text?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/prayer.md)
+
+- **No pair met the screen.** Neither lexical pass found two complete lists in a BH span. Single lists occur and can be quoted language.
+- **Statistical significance** · Descriptive comparison. 11,661 originals, spans up to five paragraphs, two vocabularies.
+- **Previously known?** Known BH river parallels included. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+## When the first becomes last
+
+Reversing a set of assignments differs from reversing a sentence. Source checks, pattern comparisons and unseen words are distinguished.
+
+### [In the Commentary on All Food what becomes last on ascent?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/README.md)
+
+- **The faculty order reverses.** The same four faculties from the opening list occur in reverse, paired with the same devotional acts expressed as words to say.
+- **Statistical significance** · Descriptive comparison. Four of four positions change assignment. BB00247 ¶¶66–71 and Berlin 3655 f. 165r–v.
+- **Previously known?** The four words in ¶¶70–71 were known. Comparison made during inspection, without a priority claim. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does the nearest ascent or descent stem predict the order of four faculties?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/order.md)
+
+- **No transferable direction rule.** Even the source descent list comes before the explicit label. The BH forward match crosses a change of subject.
+- **Statistical significance** · Descriptive comparison. Within 180 words outside the source, BB 1/4 cued windows and BH 1/5. With 500 words, 1/7 and 1/9.
+- **Previously known?** Rule motivated by the inspected Berlin passage. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Is there a second two-way devotional assignment or a matching reversal command?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/order.md)
+
+- **No comparable case established.** Full reversed pairs are absent with the primary vocabulary. Adding qalb gives two long incidental reversals. Neither has the required parallel assignments.
+- **Statistical significance** · Descriptive comparison. 122 candidate first and last expressions. The contiguous instruction occurs at the original site alone.
+- **Previously known?** Literal first-last instruction already known. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Do two Arabic covenant lists reverse their faculties while retaining the religious themes?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/order.md)
+
+- **Reversed faculties and three close thematic positions.** The noun for bodies differs and the fourth explanations are not identical. INBA 69 and 98 confirm the two orders.
+- **Statistical significance** · Descriptive comparison. Four semantic positions in opposite order. BB00008 ¶207 and BB00026 ¶3.
+- **Previously known?** Comparison located in the transfer scan. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Do the surrounding words name a direction in the three covenant comparisons?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/order.md)
+
+- **No explicit direction cue.** The one matching stem concerns what befell the speaker. It does not tell readers to reverse the list.
+- **Statistical significance** · Descriptive comparison. Up to 250 words on either side of BB00008 ¶207, BB00023 ¶66 and BB00026 ¶3.
+- **Previously known?** Prediction derived from the explicit ascent instruction. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Can the Arabic order restore four unseen tokens in the Persian Bayán?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/order.md)
+
+- **The middle two words match.** Acknowledgement of prophethood is correct. Spirits appears where intellects was predicted. The image appears to retain a conjunction absent in PI.
+- **Statistical significance** · Descriptive comparison. 2/4 in the transcription at ¶1192. The alternative noun was named before inspection.
+- **Previously known?** The surrounding three terms and structure were already visible. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does adding spirits find another four-member covenant series?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/order.md)
+
+- **It fills the known gap alone.** The broader form adds BB00001 ¶1192. No further list in the BH records.
+- **Statistical significance** · Descriptive comparison. 16 original hits across five BB works. One additional spirit construction.
+- **Previously known?** Added form after reading the held gap. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Do two regularly spaced word columns recur with just one in reverse?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/paired.md)
+
+- **No independent case.** All five changed-spacing candidates reuse the same eight-word phrase inside one longer span. No BH reversal.
+- **Statistical significance** · Descriptive comparison. 24 orders, steps 2–16. Twelve BH rotations preserve the entire aligned core of 7–22 words.
+- **Previously known?** The model is a stricter surface analogue of a semantic pattern. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Do the three evenly spaced nouns in BH01697 form the predicted four-faculty paragraph?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/parallel.md)
+
+- **The heart belongs to the earlier sentence.** Two of seven preceding tokens agree, below the threshold of four. The series continues to bones. The spacing changes when the conjunction is joined.
+- **Statistical significance** · Descriptive comparison. Positions 69, 77 and 85 become 64, 71 and 78.
+- **Previously known?** The noun positions were visible before checking their surrounding words. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Do six alternating عند and لدى markers recur in another Tablet?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/parallel.md)
+
+- **A filtered recurrence only.** The official BH00305 wording includes an intervening clause with في. The six-clause frame of the original does not recur.
+- **Statistical significance** · Descriptive comparison. One other six at gap 18. Gap 12 breaks it.
+- **Previously known?** The two markers were noticed in BH01697, which was then excluded. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Is there an excess of switching between the two prepositions in the Báb?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/parallel.md)
+
+- **Too few informative cases.** Counts and marker positions remain fixed in each first block. Only two blocks have variable scores.
+- **Statistical significance** · Exact Holm-adjusted p = .556. 3 changes vs 2.67 conditional mean across 28 works.
+- **Previously known?** Fixed particle test with a separate BH origin. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Is there an excess of switching in Bahá’u’lláh outside the discovery passage?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/parallel.md)
+
+- **The comparison does not pass.** The first mixed block and duplicate-context checks also fail to establish an excess.
+- **Statistical significance** · Exact p = .103, Holm-adjusted p = .206. 60 changes vs 55.13 conditional mean across 57 works.
+- **Previously known?** BH01697 held out before testing other records. Codex, December 2026. The linked report identifies the sources, earlier work and limits.

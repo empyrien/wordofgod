@@ -1,5 +1,7 @@
 # What to use from pull requests 5 through 10
 
+**A new result from the manuscript questions.** In the [Commentary on “All Food”](../reading-checks/README.md), the order of the faculties reverses while the devotions stay in sequence. Compare the [Persian gap](../reading-checks/order.md), the [two Arabic passages by Bahá’u’lláh](../reading-checks/parallel.md) and the [exact two-column search](../reading-checks/paired.md). The combined register holds 825 earlier rows, 227 submissions and 53 follow-up checks.
+
 **Best next reading.** Start with [a possible solution for Áminah](../aminah/README.md), [how much of a gate can be restored](../voice-order/README.md), and [the difference between arithmetic and readable words](../four-amounts/README.md). These follow up questions in the submitted studies. The results concern the original Arabic and Persian. No additional connected guidance has been demonstrated.
 
 The six submitted heads are in the history of this research branch. The [cumulative submitted tree](https://github.com/empyrien/wordofgod/tree/1bad006e697cffd7b3c22550dea96a5582e57e5e) already includes 8 and 9. We integrated that chain once, plus the three drafts. We kept the earlier 825 register entries and added the 227 submitted entries in 47 series without recounting the shared ancestor. Those include negative results and stopped attempts. The integration retains the existing public homepage. Inclusion in the research record does not endorse every interpretation or publish the work to the main site.

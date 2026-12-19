@@ -4,6 +4,14 @@
 
 [Every series in one line](map.md) · [Study plans](plans.md) · [Method ledger](../methods.md) · [Detailed tests](../test-register.md) · [How to judge a new reading](../../READING.md)
 
+## What the six pull requests changed
+
+[What was rerun and retained](../review-december/README.md) · [All 140 series](map.md)
+
+* **A usable check on order.** Learn the distribution of word endings in the Báb’s *Five Modes*. Given four unlabeled sections of a gate in the *Book of Names*, the model restores all four in [96 of 112 cases](../voice-order/README.md). With the boundary removed it finds the exact cut between sections three and four in **zero**. The predicted change of voice occurs at 169 of 200 prayer openings in Arabic works by Bahá’u’lláh. Kāf alone does as well or better.
+* **A warning about numerical matches.** [Four letter values used as word positions](../four-amounts/README.md) give 35 attested Arabic word pairs against 35.27 expected by shuffling. A promising result between neighboring gates was isolated afterwards and still lacks enough independent material to retest.
+* **A source for changing direction.** [The Báb specifies when the first becomes last](../reading-checks/README.md). The four devotions retain their order, while the faculties reverse. The nearest apparent parallel in Bahá’u’lláh crosses a change of subject. The [larger comparison](../reading-checks/parallel.md) did not support a general rule.
+
 ## Strongest findings, in order
 
 | Rank | What survives checking | How much it tells us |
@@ -21,6 +29,8 @@
 | 11 | [A shift by one locates a break in the Book of Names](../last-gate/README.md) | A second witness preserves the heading. |
 | 12 | [The Tablet of the Bell admits two printed orders](../bell/README.md) | A page layout explains a swap in the middle. |
 | 13 | [Friday prayers preserve initials across a reversal](../nineteen/friday.md) | Most initials and some words can be anticipated. |
+| 14 | [A command reverses one list but leaves another in order](../reading-checks/README.md) | Both assignments can be checked on one manuscript leaf. |
+| 15 | [Fourteen more than Áminah gives the value of ‘Alí](../aminah/README.md) | The title is plausible. The final identification is open. |
 
 ## Evidence and limits
 
@@ -39,6 +49,8 @@ This is an editorial ranking for the task of recovering language. It favors a ru
 11. **The 19 × 19 index in the Book of Names locates a real break.** At 176 longer headings, 119 names match their numbered addresses. Thirteen further matches are one place late, all in unit VI. A second copy preserves VI.2, including the expected name **الوكيل**, at the break inside one inventory paragraph. The catalogued relation between the works is known. The cause of the break is open. [Alignment and images](../last-gate/README.md) · [Other copy](https://bayanic.com/lib/scan/sacred/Point/Asma/three/ASMA-D-007.jpg)
 12. **The four corners of the Tablet of the Bell allow two orders that actually occur in print.** Starting at the upper right, read across the rows or down the columns. The middle two clauses exchange places. The original prediction for a circuit around the circle missed. A second layout differs, so the history of either edition remains open. [Page 466](https://www.datocms-assets.com/74307/1670590472-inba_v036.pdf#page=467) · [Trace both routes](../bell/README.md)
 13. **Two Friday prayers keep the alphabet in order while the two parts of each petition trade places.** The day prayer predicts 26 of 28 attribute initials in the eve prayer and 17 complete words. The Báb names the letters explicitly. The numbers attached to them are unnecessary here. [Side by side](../nineteen/friday.md)
+14. **The Báb supplies a reversal with its scope.** The [descent and ascent](../reading-checks/README.md) differ at every assignment. Two [covenant lists](../reading-checks/order.md) show opposing orders with similar themes, but no nearby direction instruction. This gives us a test case for distinguishing an ordered relationship from a string read backwards.
+15. **Áminah’s 96 and the fourteen letters point to 110.** [Two named bearers](../aminah/README.md) make ‘Alí a serious reading of a title. A doubled initial alif would give another total. The title also occurs in other settings and no copy yet examined explicitly states the entire calculation with ‘Alí substituted.
 
 ## How one test led to the next
 

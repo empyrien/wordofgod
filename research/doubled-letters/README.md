@@ -1,5 +1,7 @@
 # Is a doubled letter counted once or twice?
 
+**Reproduction note.** [Freeze the earlier source index](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/doubled-letters/replay.md) when rerunning the two searches. Otherwise the evidence links in newer files change which examples are treated as new. For the unresolved name calculation see [the later title comparison](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/aminah/README.md). The historical scores below are retained.
+
 Before a number is computed for a word, a reader has to decide how to count a letter that is written once and pronounced twice. The mark for this is the shadda, as in محمّد, Muḥammad, or حقّ, truth. [Frontier 7](../frontiers.md) asks that the choice be fixed before any decoding rule is tried. The Báb names it himself twice. In the *Persian Bayán* VI.7 he gives للّه as 95, which [needs a third lām](../persian-bayan-vi-7.md). In BB00043 ¶4 he gives the number of «لله» “if the doubled Lám is not counted” as 65. This study asks which count the two authors use when they do not say.
 
 **Result: the doubled letter counts once, as written. This holds at 25 of the 26 places where a stated number decides it. The planned test could not be run, because new stated numbers are rare.**
