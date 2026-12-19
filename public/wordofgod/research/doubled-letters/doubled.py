@@ -132,7 +132,7 @@ def named(row):
 
 
 def main(folder):
-    seen = seen_places()
+    seen = seen_places("doubled-letters")
     votes = defaultdict(list)
     chance = defaultdict(set)
     counts = defaultdict(int)

@@ -67,6 +67,10 @@ A hit for the shorter value is weaker evidence than it looks. The shorter value 
 - **Model readers.** Both readers and the investigator are the same model, Claude Opus 5.5. No person has checked the readings.
 - **Typed texts only.** No manuscript was opened for this study.
 
+## Correction of 18 December 2026
+
+Until this date the script collected the “places cited before” from whatever the repository held when it was run. Each new study made that list longer, and the first two columns of the table could no longer be reproduced: a rerun gave 550, 341, 140 and 70 windows in place of 556, 353, 134 and 58. The votes did not change. The original list has been recovered from the repository’s history and saved as [`seen-places.csv`](seen-places.csv), and the scripts now read that file. All numbers on this page come out again exactly, and no conclusion is affected. The [protocol’s addendum](protocol.md) tells how the list was recovered and checked.
+
 ## What to check next
 
 1. A manuscript of BB00005 ¶1151 for «من غير ان تحسبن الالف واللام», and of ¶1150 for “eleven degrees”.
@@ -83,4 +87,4 @@ python3 stage2.py COLLECTION
 python3 statements.py COLLECTION
 ```
 
-`run.py` writes [`result.json`](result.json) and [`votes.csv`](votes.csv). `stage2.py` writes [`stage2-votes.csv`](stage2-votes.csv) and the readers’ sheet [`stage2-items.txt`](stage2-items.txt). The readers’ answers are in [`readings.md`](readings.md) and their totals in [`readings.json`](readings.json).
+`run.py` writes [`result.json`](result.json) and [`votes.csv`](votes.csv). `stage2.py` writes [`stage2-votes.csv`](stage2-votes.csv) and the readers’ sheet [`stage2-items.txt`](stage2-items.txt). The readers’ answers are in [`readings.md`](readings.md) and their totals in [`readings.json`](readings.json). [`seen-places.csv`](seen-places.csv) is the list of places cited before. [`recover_seen.py`](recover_seen.py) built it from exports of two commits and is not needed for a rerun.

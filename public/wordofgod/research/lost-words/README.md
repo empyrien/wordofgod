@@ -127,3 +127,10 @@ python3 fragments.py COLLECTION OTHER_TYPED_TEXTS
 ```
 
 [`frozen.sha256`](frozen.sha256) has the hashes from before each reading. The typed texts given to `others.py` and `fragments.py` are INBA 1 (its part of the Book of Five Modes), 3, 29, 53, 62, 67, 69, 82, 86 and 91, as listed in an [earlier coverage table](../ya-source/coverage.csv).
+
+*Added 18 December 2026.*
+
+- **The order of the typed texts matters.** The search looks closely at only the 60 most promising places, and near ties depend on the order. [`fragments.json`](fragments.json) comes out exactly with the ten volumes in this order: INBA 29, 3, 62, 69, 53, 67, 82, 86, 91, 1. In the order of their numbers one score differs, .23 in place of .27 for “suns of the mirrors”. Neither is near a match.
+- **`others.py` was given two more texts**, the printed *Selections from the Writings of the Báb* and the *Tablet of Letters*, as [`others.csv`](others.csv) shows. Their order was not recorded and could not be found again. In the order above, with these two last, 22 of its 94 rows have another score or another nearest text. No number on this page comes from that file.
+- **`list-1.txt` and `list-2.txt`** in `frozen.sha256` are the sheets the first two readers were given. They hold long passages of the texts and are not kept here. `python3 extract.py COLLECTION QURAN_JSON --write FOLDER` makes them again with the same hashes.
+- `sources.py` now writes one list in a fixed order. No value changed.

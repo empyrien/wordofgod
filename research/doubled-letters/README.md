@@ -83,6 +83,10 @@ The search for «تشديد», «مشدّد», «شدّة» after a letter name,
 - Every text here is a typed one, and none of these figures was checked in a manuscript. In BB00067 ¶19 the typed text has 921 for Muḥammad, and the census takes 92 from a second typed text.
 - The study shows how the authors count when they state a number. It cannot show that any number hides a word, and it recovers no text.
 
+## Correction of 18 December 2026
+
+Until this date both searches collected the “seen” places from whatever the repository held when they were run. A rerun after later studies, or after this study’s own files had been added, gave other counts and moved votes from the new sample to the seen one. The original lists have been recovered and saved in [`seen-places.csv`](../article-rule/seen-places.csv) of the article rule, and the scripts now read that file. Every number on this page and the kit the readers saw come out again exactly. No conclusion is affected. The [protocol’s addendum](protocol.md) has the details, and a slip it brought to light: eight places cited only by the article rule stood in the new sample of stage 1. No vote depends on them.
+
 ## Files
 
 [`protocol.md`](protocol.md) · [`doubled.py`](doubled.py) and [`stage2.py`](stage2.py), the two searches · [`make_kit.py`](make_kit.py) and [`reader-instructions.md`](reader-instructions.md), the readers’ kit · [`reader-items.md`](reader-items.md), [`reader-key.json`](reader-key.json), [`stage2-items.md`](stage2-items.md) and [`stage2-key.json`](stage2-key.json), what the readers saw and the key · [`readings.csv`](readings.csv) and [`stage2-readings.csv`](stage2-readings.csv), every answer of the four readers · [`census.py`](census.py), [`census.csv`](census.csv) · [`score.py`](score.py), [`result.json`](result.json) · [`lexicon.json`](lexicon.json), the doubled stems of stage 2.

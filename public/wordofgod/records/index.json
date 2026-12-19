@@ -5,8 +5,8 @@
   "repository": "https://github.com/empyrien/wordofgod",
   "archive": {
     "url": "../research.zip",
-    "sha256": "1546a4585c4c82ba3e4026efa355eca98a8e2a72b4320194d14f46c2caea423e",
-    "bytes": 7787204
+    "sha256": "acaf1b11b830d7cd1b42a5131bdaded5a01fa9c929aad9a4007b61e0a687b38b",
+    "bytes": 7838643
   },
   "usage": "Resolve relative URLs against this index. Public locators in data tables refer to the cited editions.",
   "datasets": [
@@ -901,6 +901,21 @@
       "sha256": "193791c61db9233c03443d47ec1a038ef0b654e93961356f32a7e5d44f96dcc2",
       "bytes": 1160,
       "methodology": "../research/article-rule/README/"
+    },
+    {
+      "title": "Places that earlier studies had cited when the article and doubled-letter searches were run",
+      "path": "article-rule/seen-places.csv",
+      "format": "csv",
+      "url": "../research/article-rule/seen-places.csv",
+      "sha256": "65f839eb5d9f8e23d7ea90f1347a7afc6932a9abbcfae886e0f54b802c56d6aa",
+      "bytes": 387280,
+      "methodology": "../research/article-rule/README/",
+      "columns": [
+        "pin",
+        "paragraph",
+        "seen_from"
+      ],
+      "row_count": 16016
     },
     {
       "title": "Places where the article is named as letters near a word of counting",
@@ -1801,7 +1816,7 @@
       "path": "lost-words/sources.json",
       "format": "json",
       "url": "../research/lost-words/sources.json",
-      "sha256": "ea579dc351a99246488c2d2b07444e5a2d51bb7a09344dbc27b15384f7c5f539",
+      "sha256": "754847f8ef66468f179681b7042b78889ce53306fe39d02649405ebaaf1100c8",
       "bytes": 611,
       "methodology": "../research/lost-words/README/"
     },
@@ -2859,7 +2874,7 @@
       "path": "place-letters/after.json",
       "format": "json",
       "url": "../research/place-letters/after.json",
-      "sha256": "db9f1681095fe1a0fb3ed542518eca27346cd4276cac7d9735c3ab62e8e83d31",
+      "sha256": "d34d9783ac6491b41e9b80069eeefbc889cbef116f03b6abb97cd5ce95d5620f",
       "bytes": 2101,
       "methodology": "../research/place-letters/README/"
     },

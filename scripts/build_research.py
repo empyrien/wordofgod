@@ -311,6 +311,7 @@ letter-objects/README.md letter-objects/protocol.md letter-objects/reader-instru
 marked-quotes/README.md marked-quotes/protocol.md marked-quotes/reader-instructions.md marked-quotes/extract.py marked-quotes/score.py marked-quotes/answers.py marked-quotes/frozen.sha256 marked-quotes/places.csv marked-quotes/reader-1.jsonl marked-quotes/reader-2.jsonl marked-quotes/explained.csv marked-quotes/result.json marked-quotes/answers.csv
 short-quotes/README.md short-quotes/protocol.md short-quotes/reader-instructions.md short-quotes/extract.py short-quotes/stage2.py short-quotes/score.py short-quotes/answers.py short-quotes/frozen.sha256 short-quotes/places.csv short-quotes/stage2-places.csv short-quotes/reader-1.jsonl short-quotes/reader-2.jsonl short-quotes/stage2-reader-1.jsonl short-quotes/stage2-reader-2.jsonl short-quotes/result.json short-quotes/stage2-result.json short-quotes/explained.csv short-quotes/stage2-explained.csv short-quotes/answers.csv
 article-rule/README.md article-rule/protocol.md article-rule/readings.md article-rule/run.py article-rule/stage2.py article-rule/statements.py article-rule/frozen.sha256 article-rule/result.json article-rule/votes.csv article-rule/stage2-votes.csv article-rule/stage2-items.txt article-rule/readings.json article-rule/statements.json
+article-rule/seen-places.csv article-rule/recover_seen.py
 two-names/README.md two-names/protocol.md two-names/reserve.md
 two-names/predict_pairs.py two-names/score.py two-names/reserve.py two-names/read_reserve.py
 two-names/names.csv two-names/exposed.txt two-names/predictions.json two-names/outcome.json
@@ -748,6 +749,7 @@ DATASETS = {
     "article-rule/votes.csv": ("Every stage-1 number that equals a nearby word with or without «ال»", "article-rule/README.md"),
     "article-rule/stage2-votes.csv": ("The new votes of the wider second stage", "article-rule/README.md"),
     "article-rule/readings.json": ("The stated numbers that both readers agreed on, and the outcome of each test", "article-rule/README.md"),
+    "article-rule/seen-places.csv": ("Places that earlier studies had cited when the article and doubled-letter searches were run", "article-rule/README.md"),
     "article-rule/statements.json": ("Places where the article is named as letters near a word of counting", "article-rule/README.md"),
     "acrostics/power.json": ("How often planted phrases of each length were found", "acrostics/README.md"),
     "acrostics/result.json": ("Best stretch and number passing in each group, real and control", "acrostics/README.md"),
