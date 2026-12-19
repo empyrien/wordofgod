@@ -32,8 +32,6 @@ def main(folder,inspect=False):
     rows=[]
     for pin,_,raw in sorted(inv.records(folder),key=lambda r:r[0]):
         for num,p in enumerate(inv.paragraphs(raw),1):
-            if not any(s in p for s in ['ح','حـ']):
-                continue
             for pos,label,distance,word,clip in find(p):
                 rows.append([pin,num,pos,label,distance,word])
                 if inspect:
