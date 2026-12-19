@@ -78,8 +78,9 @@ correction over the two authors.
 
 Only two BB blocks have variable scores. Taking the first mixed block
 gives 4 and 37 works respectively, with raw p of .407 and .123.
-Removing identical seven-token context tuples leaves the main
-comparison unchanged. At gap 24, and with single wāw joined, there is
+Removing identical seven-token context tuples leaves the BB
+comparison unchanged and reduces BH to 56 works with raw p = .085.
+At gap 24, and with single wāw joined, there is
 still one other six in BH. No six appears in BB. These nulls model
 permutations of words, not an author's full grammar. The exact
 comparisons give **no reliable general excess** of switching.
