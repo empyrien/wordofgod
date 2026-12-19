@@ -1,0 +1,271 @@
+{
+  "Ara": {
+    "all": {
+      "end": {
+        "n": 81,
+        "positive": 53,
+        "zero": 2,
+        "with_choice": 76,
+        "top": 12,
+        "uniform_top_expectation": 7.6412523487031745,
+        "mean_rank": 0.5985399445105838,
+        "mean_change": 0.6248911020868325
+      },
+      "interior": {
+        "n": 81,
+        "positive": 41,
+        "zero": 1,
+        "with_choice": 76,
+        "top": 8,
+        "uniform_top_expectation": 8.01286319399823,
+        "mean_rank": 0.5167861709466353,
+        "mean_change": 0.14951935279941955
+      },
+      "no_k": {
+        "n": 81,
+        "positive": 44,
+        "zero": 2,
+        "with_choice": 76,
+        "top": 7,
+        "uniform_top_expectation": 7.482919015369841,
+        "mean_rank": 0.49365276536498975,
+        "mean_change": 0.06006188121573398
+      },
+      "no_kn": {
+        "n": 81,
+        "positive": 36,
+        "zero": 2,
+        "with_choice": 76,
+        "top": 6,
+        "uniform_top_expectation": 7.700293060076543,
+        "mean_rank": 0.4588651968612987,
+        "mean_change": -0.09052423110449866
+      }
+    },
+    "matched": {
+      "end": {
+        "n": 58,
+        "positive": 41,
+        "zero": 2,
+        "with_choice": 58,
+        "top": 11,
+        "uniform_top_expectation": 7.024867440369864,
+        "mean_rank": 0.6336429847018418,
+        "mean_change": 0.7553382871347377
+      },
+      "interior": {
+        "n": 58,
+        "positive": 27,
+        "zero": 0,
+        "with_choice": 58,
+        "top": 6,
+        "uniform_top_expectation": 7.368700507887142,
+        "mean_rank": 0.4660106461054981,
+        "mean_change": 0.035087486121910726
+      },
+      "no_k": {
+        "n": 58,
+        "positive": 33,
+        "zero": 2,
+        "with_choice": 58,
+        "top": 7,
+        "uniform_top_expectation": 6.880422995925419,
+        "mean_rank": 0.5142104771680445,
+        "mean_change": 0.15524014007690712
+      },
+      "no_kn": {
+        "n": 58,
+        "positive": 24,
+        "zero": 2,
+        "with_choice": 58,
+        "top": 6,
+        "uniform_top_expectation": 7.118390910363922,
+        "mean_rank": 0.45290195218614715,
+        "mean_change": -0.07907704331793762
+      }
+    },
+    "test": {
+      "groups": {
+        "8": 4,
+        "10": 6,
+        "11": 4,
+        "12": 2,
+        "14": 4,
+        "15": 3,
+        "16": 2,
+        "17": 2,
+        "20": 4,
+        "21": 5,
+        "22": 3,
+        "24": 3,
+        "25": 2,
+        "26": 3,
+        "29": 2,
+        "30": 2,
+        "31": 2,
+        "32": 2,
+        "57": 3
+      },
+      "rank": 0.6336429847018418,
+      "exact_null_mean": 0.5392065778493386,
+      "expected_unique_top": 7.2,
+      "trials": 49999,
+      "at_least": 21,
+      "p": 0.00044,
+      "seed": 20261219,
+      "sampled_mean": 0.5392460125725234,
+      "holm": 0.00088
+    }
+  },
+  "mixed": {
+    "all": {
+      "end": {
+        "n": 207,
+        "positive": 79,
+        "zero": 1,
+        "with_choice": 202,
+        "top": 14,
+        "uniform_top_expectation": 18.041781976758717,
+        "mean_rank": 0.45178834573361515,
+        "mean_change": -0.1389271266302886
+      },
+      "interior": {
+        "n": 207,
+        "positive": 93,
+        "zero": 0,
+        "with_choice": 202,
+        "top": 18,
+        "uniform_top_expectation": 18.3945017647107,
+        "mean_rank": 0.46720703814105735,
+        "mean_change": -0.09250158073486238
+      },
+      "no_k": {
+        "n": 207,
+        "positive": 73,
+        "zero": 1,
+        "with_choice": 202,
+        "top": 13,
+        "uniform_top_expectation": 17.832226142729198,
+        "mean_rank": 0.43765441925689696,
+        "mean_change": -0.20210577643604702
+      },
+      "no_kn": {
+        "n": 207,
+        "positive": 65,
+        "zero": 1,
+        "with_choice": 202,
+        "top": 14,
+        "uniform_top_expectation": 17.69592923710526,
+        "mean_rank": 0.4205524024848043,
+        "mean_change": -0.1879417361683024
+      }
+    },
+    "matched": {
+      "end": {
+        "n": 166,
+        "positive": 66,
+        "zero": 1,
+        "with_choice": 166,
+        "top": 14,
+        "uniform_top_expectation": 17.234646351995163,
+        "mean_rank": 0.45593180809573175,
+        "mean_change": -0.1467315493756851
+      },
+      "interior": {
+        "n": 166,
+        "positive": 73,
+        "zero": 0,
+        "with_choice": 166,
+        "top": 17,
+        "uniform_top_expectation": 17.64247851982733,
+        "mean_rank": 0.46680008326406847,
+        "mean_change": -0.09504399385514832
+      },
+      "no_k": {
+        "n": 166,
+        "positive": 59,
+        "zero": 1,
+        "with_choice": 166,
+        "top": 13,
+        "uniform_top_expectation": 17.032609314958126,
+        "mean_rank": 0.4400946377365986,
+        "mean_change": -0.202644308458985
+      },
+      "no_kn": {
+        "n": 166,
+        "positive": 53,
+        "zero": 1,
+        "with_choice": 166,
+        "top": 13,
+        "uniform_top_expectation": 16.945811853160663,
+        "mean_rank": 0.42636307236603094,
+        "mean_change": -0.185408548615103
+      }
+    },
+    "test": {
+      "groups": {
+        "8": 6,
+        "9": 8,
+        "10": 6,
+        "11": 6,
+        "12": 12,
+        "14": 7,
+        "15": 9,
+        "16": 4,
+        "17": 6,
+        "18": 4,
+        "19": 6,
+        "20": 5,
+        "21": 11,
+        "22": 7,
+        "24": 2,
+        "25": 6,
+        "26": 6,
+        "27": 4,
+        "29": 2,
+        "30": 4,
+        "31": 5,
+        "32": 2,
+        "33": 4,
+        "36": 2,
+        "38": 3,
+        "41": 2,
+        "43": 2,
+        "46": 2,
+        "50": 3,
+        "53": 2,
+        "54": 2,
+        "56": 4,
+        "69": 2,
+        "70": 2,
+        "71": 3,
+        "81": 3,
+        "91": 2
+      },
+      "rank": 0.45593180809573175,
+      "exact_null_mean": 0.49149310759712894,
+      "expected_unique_top": 16.488023088023088,
+      "trials": 49999,
+      "at_least": 46711,
+      "p": 0.93424,
+      "seed": 20261219,
+      "sampled_mean": 0.4916330610880042,
+      "holm": 0.93424
+    }
+  },
+  "excluded": {
+    "Ara": {
+      "no cue": 4597,
+      "insufficient flanks": 622,
+      "opening prayer": 779,
+      "duplicate opening": 169,
+      "no eligible paragraphs": 4
+    },
+    "mixed": {
+      "no cue": 3424,
+      "insufficient flanks": 518,
+      "opening prayer": 36,
+      "duplicate opening": 49
+    }
+  }
+}
