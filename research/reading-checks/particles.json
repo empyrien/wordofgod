@@ -1,0 +1,128 @@
+{
+  "BB-18": {
+    "blocks": 78,
+    "max_run": 3,
+    "at_least_six": 0,
+    "exact_six": 0,
+    "framed_six": 0,
+    "mixed": 5,
+    "first": {
+      "works": 28,
+      "constant_blocks": 26,
+      "variable_score": 2,
+      "edges": 67,
+      "observed": 3,
+      "conditional_mean": 2.6666666666666665,
+      "upper": 0.5555555555555556,
+      "exact": "5/9",
+      "holm": 0.5555555555555556
+    },
+    "first_mixed": {
+      "works": 4,
+      "constant_blocks": 0,
+      "variable_score": 4,
+      "edges": 8,
+      "observed": 6,
+      "conditional_mean": 5.333333333333333,
+      "upper": 0.4074074074074074,
+      "exact": "11/27"
+    },
+    "distinct_contexts": {
+      "works": 28,
+      "constant_blocks": 26,
+      "variable_score": 2,
+      "edges": 67,
+      "observed": 3,
+      "conditional_mean": 2.6666666666666665,
+      "upper": 0.5555555555555556,
+      "exact": "5/9"
+    }
+  },
+  "BH-18": {
+    "blocks": 61,
+    "max_run": 6,
+    "at_least_six": 1,
+    "exact_six": 1,
+    "framed_six": 0,
+    "mixed": 39,
+    "first": {
+      "works": 57,
+      "constant_blocks": 21,
+      "variable_score": 36,
+      "edges": 133,
+      "observed": 60,
+      "conditional_mean": 55.13333333333333,
+      "upper": 0.10280293910122539,
+      "exact": "32663909744149/317733228541125",
+      "holm": 0.20560587820245077
+    },
+    "first_mixed": {
+      "works": 37,
+      "constant_blocks": 0,
+      "variable_score": 37,
+      "edges": 91,
+      "observed": 61,
+      "conditional_mean": 56.46666666666667,
+      "upper": 0.12322289861555538,
+      "exact": "587280141109742/4765998428116875"
+    },
+    "distinct_contexts": {
+      "works": 56,
+      "constant_blocks": 21,
+      "variable_score": 35,
+      "edges": 131,
+      "observed": 59,
+      "conditional_mean": 53.8,
+      "upper": 0.08461046668389194,
+      "exact": "224029639565369/2647776904509375"
+    }
+  },
+  "BB-12": {
+    "blocks": 53,
+    "max_run": 2,
+    "at_least_six": 0,
+    "exact_six": 0,
+    "framed_six": 0,
+    "mixed": 2
+  },
+  "BH-12": {
+    "blocks": 42,
+    "max_run": 4,
+    "at_least_six": 0,
+    "exact_six": 0,
+    "framed_six": 0,
+    "mixed": 28
+  },
+  "BB-24": {
+    "blocks": 96,
+    "max_run": 3,
+    "at_least_six": 0,
+    "exact_six": 0,
+    "framed_six": 0,
+    "mixed": 8
+  },
+  "BH-24": {
+    "blocks": 79,
+    "max_run": 6,
+    "at_least_six": 1,
+    "exact_six": 1,
+    "framed_six": 0,
+    "mixed": 48
+  },
+  "BB-18-joined": {
+    "blocks": 83,
+    "max_run": 3,
+    "at_least_six": 0,
+    "exact_six": 0,
+    "framed_six": 0,
+    "mixed": 5
+  },
+  "BH-18-joined": {
+    "blocks": 67,
+    "max_run": 6,
+    "at_least_six": 1,
+    "exact_six": 1,
+    "framed_six": 0,
+    "mixed": 42
+  }
+}
