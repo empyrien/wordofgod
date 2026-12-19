@@ -92,7 +92,7 @@ sequence or universal bound was established from the indexed passages.
 
 The [two prayers](../aminah/README.md) and Bahá’u’lláh's Persian account
 suggest a particular ordering. The identity of the group is well
-known. See also [‘Abdu’l-Bahá, Twelve Table Talks, talk 12](https://www.bahai.org/library/authoritative-texts/abdul-baha/twelve-table-talks-abdul-baha/4).
+known. See also [‘Abdu’l-Bahá, Twelve Table Talks, paragraph 12 on Ṭáhirih](https://www.bahai.org/library/authoritative-texts/abdul-baha/twelve-table-talks-abdul-baha/4).
 We compared the persons against the first nineteen gates of the
 [Persian Bayán](https://portlandiator.github.io/PI_browser/?id=BB00001&paragraph=24&lang=original).
 
