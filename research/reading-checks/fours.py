@@ -21,11 +21,18 @@ EXTRAS = {'توحيد','توحيدا'}
 AMBIG = set('ما اب شير مي شراب وحدت زرد سرخ'.split())
 
 
-def forms():
+def forms(broad=False):
     out = defaultdict(set)
     for group,items in GROUPS.items():
         for no,variants in enumerate(items,1):
-            for base in variants.split()+ (sorted(EXTRAS) if group=='act' and no==3 else []):
+            expanded = variants.split()
+            if broad:
+                expanded += {('river',1):['ماءا','ماا'], ('river',2):['لبنا'],
+                             ('river',3):['خمرا','شرابا'], ('river',4):['عسلا'],
+                             ('act',2):['تمجيد','تمجيدا'], ('color',1):['تبييض'],
+                             ('color',2):['تصفير'], ('color',3):['تخضير'],
+                             ('color',4):['تحمير']}.get((group,no),[])
+            for base in expanded + (sorted(EXTRAS) if group=='act' and no==3 else []):
                 for prefix in AR_PREFIXES:
                     for art in ('','ال'):
                         pad = 'ل' if art and prefix.endswith('ل') else art
@@ -34,6 +41,7 @@ def forms():
 
 
 LEX = forms()
+BROAD = forms(True)
 FORMULAS = {
     ('سبحان','الله'):'1',('الحمد','لله'):'2',('لا','اله','الا','الله'):'3',
     ('الله','اكبر'):'4'
@@ -41,11 +49,14 @@ FORMULAS = {
 FORMHEAD = {x+k[0]:(k[1:],v) for x in ('','و','ف') for k,v in FORMULAS.items()}
 
 
-def markers(ps):
+def markers(ps, broad=False):
+    lookup = BROAD if broad else LEX
     for p,words in enumerate(ps,1):
         for n,w in enumerate(words):
-            for g,d,b in sorted(LEX.get(w,())):
+            for g,d,b in sorted(lookup.get(w,())):
                 yield p,n+1,g,d,w,b
+            if broad and w in {'سبحانك','وسبحانك','فسبحانك'} and words[n+1:n+2]==['اللهم']:
+                yield p,n+1,'act','1',w+' اللهم','fixed'
             if w in FORMHEAD:
                 tail,d = FORMHEAD[w]
                 if tuple(words[n+1:n+1+len(tail)])==tail:
@@ -118,14 +129,14 @@ def check():
     assert not list(rosters([(' و '.join(EXPECTED)).replace('موسي','جعفر').split()]))
 
 
-def main(folder):
+def main(folder,broad=False):
     check()
     rows,names_found=[],[]
     groups = [(g,) for g in GROUPS]+list(combinations(GROUPS,2))+[tuple(GROUPS)]
     for pin,_,raw in sorted(inv.records(folder),key=lambda x:x[0]):
         ps=[inv.normalize(p).split() for p in inv.paragraphs(raw)]
         names_found.extend([pin,*x] for x in rosters(ps))
-        marks=list(markers(ps))
+        marks=list(markers(ps,broad))
         possible={g for g in GROUPS if len({m[3] for m in marks if m[2]==g})==4}
         for tup in groups:
             if not possible.issuperset(tup):
@@ -137,7 +148,7 @@ def main(folder):
                                  *(''.join(m[3] for m in used if m[2]==g) for g in GROUPS),
                                  int(any(m[-1] in AMBIG for m in used)),detail])
     for name,header,data in [
-        ('fours','PIN first last group allow_tawhid river color act ambiguous keys',rows),
+        ('fours-expanded' if broad else 'fours','PIN first last group allow_tawhid river color act ambiguous keys',rows),
         ('name-lists','PIN list start end next_six_words',names_found)]:
         with (HERE/(name+'.csv')).open('w',encoding='utf-8',newline='') as f:
             w=csv.writer(f,lineterminator='\n')
@@ -150,4 +161,4 @@ def main(folder):
 
 
 if __name__=='__main__':
-    main(Path(sys.argv[1]))
+    main(Path(sys.argv[1]),"--expand" in sys.argv)
