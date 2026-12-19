@@ -1,0 +1,984 @@
+{
+  "summary": {
+    "unclear": 22,
+    "gap": 1,
+    "eligible": 15,
+    "index outside section": 14,
+    "not four valued letters": 1
+  },
+  "edges": 3,
+  "by_vahid": {
+    "9": 2,
+    "10": 1
+  },
+  "gates": [
+    {
+      "unit_index": 80,
+      "marker": 2822,
+      "vahid": 8,
+      "gate": 1,
+      "scan": "3",
+      "stop": "unclear"
+    },
+    {
+      "unit_index": 81,
+      "marker": 2858,
+      "vahid": 8,
+      "gate": 2,
+      "scan": "7-8",
+      "stop": "gap"
+    },
+    {
+      "unit_index": 83,
+      "marker": 2913,
+      "vahid": 8,
+      "gate": 4,
+      "scan": "17",
+      "invocations": [
+        [
+          2916,
+          "الاشهد"
+        ]
+      ],
+      "key": "شهيد",
+      "indices": [
+        300,
+        5,
+        10,
+        4
+      ],
+      "sizes": [
+        1212,
+        672,
+        305,
+        256
+      ]
+    },
+    {
+      "unit_index": 84,
+      "marker": 2951,
+      "vahid": 8,
+      "gate": 5,
+      "scan": "24",
+      "invocations": [
+        [
+          2954,
+          "الابشر"
+        ]
+      ],
+      "key": "بشير",
+      "indices": [
+        2,
+        300,
+        10,
+        200
+      ],
+      "sizes": [
+        809,
+        537,
+        299,
+        162
+      ],
+      "stop": "index outside section"
+    },
+    {
+      "unit_index": 85,
+      "marker": 2982,
+      "vahid": 8,
+      "gate": 6,
+      "scan": "30",
+      "invocations": [
+        [
+          2984,
+          "الانذر"
+        ]
+      ],
+      "key": "نذير",
+      "indices": [
+        50,
+        700,
+        10,
+        200
+      ],
+      "sizes": [
+        1007,
+        423,
+        188,
+        414
+      ],
+      "stop": "index outside section"
+    },
+    {
+      "unit_index": 86,
+      "marker": 3018,
+      "vahid": 8,
+      "gate": 7,
+      "scan": "36",
+      "stop": "unclear"
+    },
+    {
+      "unit_index": 87,
+      "marker": 3064,
+      "vahid": 8,
+      "gate": 8,
+      "scan": "43",
+      "stop": "unclear"
+    },
+    {
+      "unit_index": 88,
+      "marker": 3101,
+      "vahid": 8,
+      "gate": 9,
+      "scan": "49",
+      "invocations": [
+        [
+          3103,
+          "الاعظم"
+        ]
+      ],
+      "key": "عظيم",
+      "indices": [
+        70,
+        900,
+        10,
+        40
+      ],
+      "sizes": [
+        1107,
+        323,
+        293,
+        284
+      ],
+      "stop": "index outside section"
+    },
+    {
+      "unit_index": 89,
+      "marker": 3137,
+      "vahid": 8,
+      "gate": 10,
+      "scan": "55",
+      "stop": "unclear"
+    },
+    {
+      "unit_index": 91,
+      "marker": 3199,
+      "vahid": 8,
+      "gate": 12,
+      "scan": "68",
+      "stop": "unclear"
+    },
+    {
+      "unit_index": 92,
+      "marker": 3228,
+      "vahid": 8,
+      "gate": 13,
+      "scan": "74",
+      "stop": "unclear"
+    },
+    {
+      "unit_index": 93,
+      "marker": 3259,
+      "vahid": 8,
+      "gate": 14,
+      "scan": "81",
+      "invocations": [
+        [
+          3261,
+          "الاضرر"
+        ]
+      ],
+      "key": "مضرر",
+      "indices": [
+        40,
+        800,
+        200,
+        200
+      ],
+      "sizes": [
+        972,
+        524,
+        214,
+        116
+      ],
+      "stop": "index outside section"
+    },
+    {
+      "unit_index": 94,
+      "marker": 3292,
+      "vahid": 8,
+      "gate": 15,
+      "scan": "87",
+      "stop": "unclear"
+    },
+    {
+      "unit_index": 95,
+      "marker": 3321,
+      "vahid": 8,
+      "gate": 16,
+      "scan": "92",
+      "invocations": [
+        [
+          3323,
+          "الابعد"
+        ]
+      ],
+      "key": "مبعد",
+      "indices": [
+        40,
+        2,
+        70,
+        4
+      ],
+      "sizes": [
+        1032,
+        444,
+        291,
+        248
+      ]
+    },
+    {
+      "unit_index": 96,
+      "marker": 3356,
+      "vahid": 8,
+      "gate": 17,
+      "scan": "98",
+      "invocations": [
+        [
+          3358,
+          "الاشرف"
+        ]
+      ],
+      "key": "مشرف",
+      "indices": [
+        40,
+        300,
+        200,
+        80
+      ],
+      "sizes": [
+        1028,
+        236,
+        233,
+        252
+      ],
+      "stop": "index outside section"
+    },
+    {
+      "unit_index": 97,
+      "marker": 3384,
+      "vahid": 8,
+      "gate": 18,
+      "scan": "103",
+      "invocations": [
+        [
+          3386,
+          "الاكفي"
+        ]
+      ],
+      "key": "كافي",
+      "indices": [
+        20,
+        1,
+        80,
+        10
+      ],
+      "sizes": [
+        941,
+        441,
+        319,
+        220
+      ]
+    },
+    {
+      "unit_index": 99,
+      "marker": 3438,
+      "vahid": 9,
+      "gate": 1,
+      "scan": "115",
+      "invocations": [
+        [
+          3440,
+          "الارهب"
+        ]
+      ],
+      "key": "مرهب",
+      "indices": [
+        40,
+        200,
+        5,
+        2
+      ],
+      "sizes": [
+        820,
+        462,
+        181,
+        168
+      ]
+    },
+    {
+      "unit_index": 101,
+      "marker": 3498,
+      "vahid": 9,
+      "gate": 3,
+      "scan": "126",
+      "invocations": [
+        [
+          3500,
+          "الافطر"
+        ]
+      ],
+      "key": "فاطر",
+      "indices": [
+        80,
+        1,
+        9,
+        200
+      ],
+      "sizes": [
+        867,
+        316,
+        205,
+        328
+      ]
+    },
+    {
+      "unit_index": 102,
+      "marker": 3528,
+      "vahid": 9,
+      "gate": 4,
+      "scan": "132",
+      "invocations": [
+        [
+          3530,
+          "الاسخر"
+        ]
+      ],
+      "key": "مسخر",
+      "indices": [
+        40,
+        60,
+        600,
+        200
+      ],
+      "sizes": [
+        840,
+        417,
+        245,
+        292
+      ],
+      "stop": "index outside section"
+    },
+    {
+      "unit_index": 103,
+      "marker": 3559,
+      "vahid": 9,
+      "gate": 5,
+      "scan": "137",
+      "stop": "unclear"
+    },
+    {
+      "unit_index": 104,
+      "marker": 3594,
+      "vahid": 9,
+      "gate": 6,
+      "scan": "143",
+      "invocations": [
+        [
+          3596,
+          "الاجبر"
+        ]
+      ],
+      "key": "جبار",
+      "indices": [
+        3,
+        2,
+        1,
+        200
+      ],
+      "sizes": [
+        797,
+        414,
+        236,
+        160
+      ],
+      "stop": "index outside section"
+    },
+    {
+      "unit_index": 105,
+      "marker": 3624,
+      "vahid": 9,
+      "gate": 7,
+      "scan": "149",
+      "invocations": [
+        [
+          3626,
+          "الامهل"
+        ]
+      ],
+      "key": "ممهل",
+      "indices": [
+        40,
+        40,
+        5,
+        30
+      ],
+      "sizes": [
+        812,
+        432,
+        165,
+        199
+      ]
+    },
+    {
+      "unit_index": 106,
+      "marker": 3653,
+      "vahid": 9,
+      "gate": 8,
+      "scan": "154",
+      "invocations": [
+        [
+          3655,
+          "الارسل"
+        ]
+      ],
+      "key": "مرسل",
+      "indices": [
+        40,
+        200,
+        60,
+        30
+      ],
+      "sizes": [
+        668,
+        365,
+        339,
+        161
+      ]
+    },
+    {
+      "unit_index": 107,
+      "marker": 3678,
+      "vahid": 9,
+      "gate": 9,
+      "scan": "159",
+      "stop": "unclear"
+    },
+    {
+      "unit_index": 109,
+      "marker": 3741,
+      "vahid": 9,
+      "gate": 11,
+      "scan": "170",
+      "invocations": [
+        [
+          3743,
+          "الاودد"
+        ]
+      ],
+      "key": "ودود",
+      "indices": [
+        6,
+        4,
+        6,
+        4
+      ],
+      "sizes": [
+        976,
+        369,
+        188,
+        173
+      ]
+    },
+    {
+      "unit_index": 110,
+      "marker": 3767,
+      "vahid": 9,
+      "gate": 12,
+      "scan": "175",
+      "invocations": [
+        [
+          3769,
+          "الاشفق"
+        ]
+      ],
+      "key": "مشفق",
+      "indices": [
+        40,
+        300,
+        80,
+        100
+      ],
+      "sizes": [
+        983,
+        463,
+        363,
+        295
+      ]
+    },
+    {
+      "unit_index": 111,
+      "marker": 3798,
+      "vahid": 9,
+      "gate": 13,
+      "scan": "182",
+      "stop": "unclear"
+    },
+    {
+      "unit_index": 115,
+      "marker": 3913,
+      "vahid": 9,
+      "gate": 18,
+      "scan": "205",
+      "invocations": [
+        [
+          3915,
+          "الافتق"
+        ]
+      ],
+      "key": "فاتق",
+      "indices": [
+        80,
+        1,
+        400,
+        100
+      ],
+      "sizes": [
+        1742,
+        273,
+        83,
+        134
+      ],
+      "stop": "index outside section"
+    },
+    {
+      "unit_index": 119,
+      "marker": 4029,
+      "vahid": 10,
+      "gate": 3,
+      "scan": "229",
+      "stop": "unclear"
+    },
+    {
+      "unit_index": 120,
+      "marker": 4061,
+      "vahid": 10,
+      "gate": 4,
+      "scan": "234",
+      "stop": "unclear"
+    },
+    {
+      "unit_index": 121,
+      "marker": 4094,
+      "vahid": 10,
+      "gate": 5,
+      "scan": "241",
+      "invocations": [
+        [
+          4096,
+          "الانقم"
+        ]
+      ],
+      "key": "منتقم",
+      "stop": "not four valued letters"
+    },
+    {
+      "unit_index": 124,
+      "marker": 4157,
+      "vahid": 10,
+      "gate": 8,
+      "scan": "256",
+      "invocations": [
+        [
+          4159,
+          "الالهم"
+        ]
+      ],
+      "key": "ملهم",
+      "indices": [
+        40,
+        30,
+        5,
+        40
+      ],
+      "sizes": [
+        842,
+        469,
+        149,
+        251
+      ]
+    },
+    {
+      "unit_index": 125,
+      "marker": 4190,
+      "vahid": 10,
+      "gate": 9,
+      "scan": "261",
+      "invocations": [
+        [
+          4192,
+          "الاعرف"
+        ]
+      ],
+      "key": "معرف",
+      "indices": [
+        40,
+        70,
+        200,
+        80
+      ],
+      "sizes": [
+        882,
+        434,
+        218,
+        305
+      ]
+    },
+    {
+      "unit_index": 126,
+      "marker": 4221,
+      "vahid": 10,
+      "gate": 10,
+      "scan": "267",
+      "stop": "unclear"
+    },
+    {
+      "unit_index": 127,
+      "marker": 4252,
+      "vahid": 10,
+      "gate": 11,
+      "scan": "272",
+      "invocations": [
+        [
+          4254,
+          "الانعت"
+        ]
+      ],
+      "key": "منعت",
+      "indices": [
+        40,
+        50,
+        70,
+        400
+      ],
+      "sizes": [
+        985,
+        422,
+        163,
+        307
+      ],
+      "stop": "index outside section"
+    },
+    {
+      "unit_index": 128,
+      "marker": 4286,
+      "vahid": 10,
+      "gate": 12,
+      "scan": "278",
+      "invocations": [
+        [
+          4288,
+          "الازرع"
+        ]
+      ],
+      "key": "زارع",
+      "indices": [
+        7,
+        1,
+        200,
+        70
+      ],
+      "sizes": [
+        888,
+        418,
+        161,
+        206
+      ],
+      "stop": "index outside section"
+    },
+    {
+      "unit_index": 129,
+      "marker": 4317,
+      "vahid": 10,
+      "gate": 13,
+      "scan": "283",
+      "stop": "unclear"
+    },
+    {
+      "unit_index": 130,
+      "marker": 4346,
+      "vahid": 10,
+      "gate": 14,
+      "scan": "289",
+      "stop": "unclear"
+    },
+    {
+      "unit_index": 131,
+      "marker": 4380,
+      "vahid": 10,
+      "gate": 15,
+      "scan": "295",
+      "invocations": [
+        [
+          4382,
+          "الاكبر"
+        ]
+      ],
+      "key": "كبير",
+      "indices": [
+        20,
+        2,
+        10,
+        200
+      ],
+      "sizes": [
+        969,
+        434,
+        224,
+        362
+      ]
+    },
+    {
+      "unit_index": 132,
+      "marker": 4411,
+      "vahid": 10,
+      "gate": 16,
+      "scan": "300",
+      "invocations": [
+        [
+          4413,
+          "الابذخ"
+        ]
+      ],
+      "key": "باذخ",
+      "indices": [
+        2,
+        1,
+        700,
+        600
+      ],
+      "sizes": [
+        966,
+        488,
+        298,
+        148
+      ],
+      "stop": "index outside section"
+    },
+    {
+      "unit_index": 133,
+      "marker": 4447,
+      "vahid": 10,
+      "gate": 17,
+      "scan": "306",
+      "invocations": [
+        [
+          4449,
+          "الاضمن"
+        ]
+      ],
+      "key": "ضامن",
+      "indices": [
+        800,
+        1,
+        40,
+        50
+      ],
+      "sizes": [
+        897,
+        388,
+        249,
+        284
+      ]
+    },
+    {
+      "unit_index": 135,
+      "marker": 4514,
+      "vahid": 10,
+      "gate": 19,
+      "scan": "323",
+      "stop": "unclear"
+    },
+    {
+      "unit_index": 136,
+      "marker": 4545,
+      "vahid": 11,
+      "gate": 1,
+      "scan": "328",
+      "invocations": [
+        [
+          4547,
+          "الاقسط"
+        ]
+      ],
+      "key": "مقسط",
+      "indices": [
+        40,
+        100,
+        60,
+        9
+      ],
+      "sizes": [
+        1061,
+        303,
+        134,
+        302
+      ]
+    },
+    {
+      "unit_index": 137,
+      "marker": 4576,
+      "vahid": 11,
+      "gate": 2,
+      "scan": "333",
+      "stop": "unclear"
+    },
+    {
+      "unit_index": 138,
+      "marker": 4606,
+      "vahid": 11,
+      "gate": 3,
+      "scan": "338",
+      "stop": "unclear"
+    },
+    {
+      "unit_index": 139,
+      "marker": 4640,
+      "vahid": 11,
+      "gate": 4,
+      "scan": "345",
+      "stop": "unclear"
+    },
+    {
+      "unit_index": 141,
+      "marker": 4698,
+      "vahid": 11,
+      "gate": 6,
+      "scan": "356",
+      "stop": "unclear"
+    },
+    {
+      "unit_index": 144,
+      "marker": 4810,
+      "vahid": 11,
+      "gate": 10,
+      "scan": "376",
+      "invocations": [
+        [
+          4812,
+          "الانظم"
+        ]
+      ],
+      "key": "منظم",
+      "indices": [
+        40,
+        50,
+        900,
+        40
+      ],
+      "sizes": [
+        1209,
+        421,
+        227,
+        331
+      ],
+      "stop": "index outside section"
+    },
+    {
+      "unit_index": 145,
+      "marker": 4848,
+      "vahid": 11,
+      "gate": 11,
+      "scan": "382",
+      "stop": "unclear"
+    },
+    {
+      "unit_index": 146,
+      "marker": 4884,
+      "vahid": 11,
+      "gate": 12,
+      "scan": "387",
+      "invocations": [
+        [
+          4886,
+          "الاذهب"
+        ]
+      ],
+      "key": "مذهب",
+      "indices": [
+        40,
+        700,
+        5,
+        2
+      ],
+      "sizes": [
+        765,
+        462,
+        212,
+        280
+      ],
+      "stop": "index outside section"
+    },
+    {
+      "unit_index": 148,
+      "marker": 4930,
+      "vahid": 11,
+      "gate": 14,
+      "scan": "397",
+      "invocations": [
+        [
+          4932,
+          "الاظلل"
+        ]
+      ],
+      "key": "مظلل",
+      "indices": [
+        40,
+        900,
+        30,
+        30
+      ],
+      "sizes": [
+        759,
+        337,
+        134,
+        201
+      ],
+      "stop": "index outside section"
+    },
+    {
+      "unit_index": 149,
+      "marker": 4959,
+      "vahid": 11,
+      "gate": 15,
+      "scan": "402",
+      "stop": "unclear"
+    },
+    {
+      "unit_index": 150,
+      "marker": 4987,
+      "vahid": 11,
+      "gate": 16,
+      "scan": "406",
+      "invocations": [
+        [
+          4989,
+          "الاتوب"
+        ]
+      ],
+      "key": "تواب",
+      "indices": [
+        400,
+        6,
+        1,
+        2
+      ],
+      "sizes": [
+        924,
+        452,
+        142,
+        225
+      ]
+    }
+  ],
+  "stop": "insufficient consecutive gates"
+}
