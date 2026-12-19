@@ -47,3 +47,5 @@ The only BH run of four or more of these literal numerals under the stated scree
 3. **A removal in Bahá’u’lláh.** The [first Tablet to Salmán](https://www.bahai.org/r/110840112) explains the precedence of negation. In the next part He says حرف نفی را از اوّل اثبات برداشتم, approximately “I removed the letter of negation from the beginning of affirmation.” The [test of the next lines](salman-plan.md) failed for a literal inversion and for a prescribed replacement formula هو الله. A change is explicitly described. The two halves are not printed in reversed order. [Close word pairs](negation.csv) · [Letter references](letters.csv).
 
 A usable rule needs four pieces of information. Establish which things are ranked, what is paired with them, what event changes the viewpoint, and which order the text preserves. [The closest BH counterpart](echo.md) supplies some of these. Applying reversal on every mention of a point or a revelation loses the distinction.
+
+[The second reported lām](spelling-plan.md)

@@ -33,3 +33,5 @@ In the Tablet the match at 900 comes just after للمتوسمين (666), in par
 * **Could the word have fallen elsewhere?** In this 217-token text 146 of the 213 free positions are inside. Among positions ending ين the fraction becomes 12/13. Restriction by word length already makes it certain. [Word-placement comparison](nine-within.csv).
 
 The paper trail supports a particular numerical coincidence and a connection to Qur’ānic interpretation. Neither the location of the center nor a decision to reverse could be recovered from the Báb’s instruction alone.
+
+[The wording around discernment](discernment-plan.md) · [The outer words in the other order](other-frame-plan.md)

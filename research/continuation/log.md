@@ -202,7 +202,7 @@ The register tracks a question at the level of the tested rules. Failure of any 
 
 ## 19 December 2026 · What changes when the first becomes last?
 
-[Study and limits](../points-and-direction/README.md) · [Source versions, all replays and checks](../points-and-direction/reproduction.md) · [Initial plan](../points-and-direction/plan.md)
+[Study and limits](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/README.md) · [Source versions, all replays and checks](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/reproduction.md) · [Initial plan](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/plan.md)
 
 **Decision.** Keep the distinction between the thing that moves and the thing held fixed. In the Báb’s worked example the four faculties reverse when descent is complete and ascent is intended. The devotional functions keep their order. Four place values alone leave two different alphabet rules indistinguishable. Bahá’u’lláh’s own decimal ascent shares a comparison with hearing and seeing. The repeated hearing and sight terms do not change places there. The assignment of ه to inward and و to outward in BH00073 ¶33 was correctly anticipated. The ensuing reassignment within a hundred tokens was not found.
 

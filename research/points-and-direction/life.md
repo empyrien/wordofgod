@@ -33,3 +33,5 @@ The [tens search](nine.md) also tried every integer multiplier from 2 to 19. We 
 | Same triple, ascent then descent in two records | 0 | 999 | 0 | 999 |
 
 [Full summary](return-summary.csv) · [Draws](return-draws.csv) · [Code](return_search.cpp). There were 175 matches using the first choices. The one with ascent before and descent after the center was the starting point of this follow-up. The controls already cover the opportunity to vary the base and multiplier. They do not cover all the different questions we have asked of these texts. There is no statistical case here for a common numerical signal to turn around.
+
+[Checking the spelling against another copy](parallel-life-plan.md)

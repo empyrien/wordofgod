@@ -44,3 +44,5 @@ A [separate survey of three-clause openings](quotations-plan.md) excluding the c
 * In the **previous** paragraph نقطة البدء سرّ الختم begins 97 tokens before the first ما. Taking that as an ordering signal would be retrospective. [The extension](origin-plan.md) found no other BH sequence with this exact verb set under the 45-token rule. [BH01106 ¶5](https://portlandiator.github.io/PI_browser/?id=BH01106&paragraph=5&lang=original) gives the ordinary order in a different image with different verbs. Visitors enter and leave, tears descend and sighs rise.
 
 [All matches](quotations.csv) · [Counts](quotations.json) · [Motion quartets](motions-four.csv) · [Point and beginning](origins.csv) · [A second 3 2 1 4](rivers.md). The most portable lesson is to identify the subject of each clause. A point, a mirrored triple and a nearby word for ascent still did not tell us where to place the fourth member.
+
+[Following the three clauses](three-plan.md)

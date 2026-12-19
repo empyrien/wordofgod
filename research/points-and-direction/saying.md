@@ -71,3 +71,5 @@ BH05789 ¶1 first draws attention to انا and راجعون, then to the letter
 * The only BH or BB instance matching the exact رجوع / عود / عود / رجوع family rule was this very example. There is no second test. The looser انا … راجعون cue is followed within 100 tokens by a compact quartet at only one of 239 BH positions and none of 89 BB. The looser word-in-word marker leads to the quartet at 2 of 216 BH and 1 of 277 BB. Only BH05789 repeats the intermediate four in 1234 order as well. [Plan](two-returns-plan.md) · [All triggers](completion.json) · [Positions](return.csv) · [Code](complete.py).
 
 The observation worth keeping is that the *relation* can be reversed in one clause while a received formula stays fixed in the next. Inferring a single switch for a whole Tablet would erase that distinction.
+
+[Testing the four names at two scales](joined-titles-plan.md)
