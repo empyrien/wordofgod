@@ -1,0 +1,826 @@
+{
+  "hamza": {
+    "0": {
+      "fixed_hamza": {
+        "any_pair": 316224,
+        "fixed": 20736,
+        "original_slots": 1728,
+        "ratio": 155520,
+        "sum": 1296000,
+        "total": 39916800
+      },
+      "orders": {
+        "1234": {
+          "disjoint": false,
+          "endpoint_sum": 201,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            41,
+            840
+          ]
+        },
+        "1243": {
+          "disjoint": false,
+          "endpoint_sum": 881,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            41,
+            160
+          ]
+        },
+        "1324": {
+          "disjoint": false,
+          "endpoint_sum": 201,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            41,
+            82
+          ]
+        },
+        "1342": {
+          "disjoint": false,
+          "endpoint_sum": 123,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            41,
+            160
+          ]
+        },
+        "1423": {
+          "disjoint": false,
+          "endpoint_sum": 881,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            41,
+            82
+          ]
+        },
+        "1432": {
+          "disjoint": false,
+          "endpoint_sum": 123,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            41,
+            840
+          ]
+        },
+        "2134": {
+          "disjoint": false,
+          "endpoint_sum": 242,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            82,
+            840
+          ]
+        },
+        "2143": {
+          "disjoint": false,
+          "endpoint_sum": 922,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            82,
+            160
+          ]
+        },
+        "2314": {
+          "disjoint": false,
+          "endpoint_sum": 242,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            82,
+            41
+          ]
+        },
+        "2341": {
+          "disjoint": false,
+          "endpoint_sum": 123,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            82,
+            160
+          ]
+        },
+        "2413": {
+          "disjoint": false,
+          "endpoint_sum": 922,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            82,
+            41
+          ]
+        },
+        "2431": {
+          "disjoint": false,
+          "endpoint_sum": 123,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            82,
+            840
+          ]
+        },
+        "3124": {
+          "disjoint": false,
+          "endpoint_sum": 1000,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            840,
+            82
+          ]
+        },
+        "3142": {
+          "disjoint": false,
+          "endpoint_sum": 922,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            840,
+            160
+          ]
+        },
+        "3214": {
+          "disjoint": false,
+          "endpoint_sum": 1000,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            840,
+            41
+          ]
+        },
+        "3241": {
+          "disjoint": false,
+          "endpoint_sum": 881,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            840,
+            160
+          ]
+        },
+        "3412": {
+          "disjoint": false,
+          "endpoint_sum": 922,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            840,
+            41
+          ]
+        },
+        "3421": {
+          "disjoint": false,
+          "endpoint_sum": 881,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            840,
+            82
+          ]
+        },
+        "4123": {
+          "disjoint": false,
+          "endpoint_sum": 1000,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            160,
+            82
+          ]
+        },
+        "4132": {
+          "disjoint": false,
+          "endpoint_sum": 242,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            160,
+            840
+          ]
+        },
+        "4213": {
+          "disjoint": false,
+          "endpoint_sum": 1000,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            160,
+            41
+          ]
+        },
+        "4231": {
+          "disjoint": false,
+          "endpoint_sum": 201,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            160,
+            840
+          ]
+        },
+        "4312": {
+          "disjoint": false,
+          "endpoint_sum": 242,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            160,
+            41
+          ]
+        },
+        "4321": {
+          "disjoint": false,
+          "endpoint_sum": 201,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            160,
+            82
+          ]
+        }
+      },
+      "partition": {
+        "any_pair": 3794688,
+        "fixed": 248832,
+        "original_slots": 10368,
+        "ratio": 1866240,
+        "sum": 15552000,
+        "total": 479001600
+      },
+      "permutations_within_words": {
+        "any_pair": 0,
+        "fixed": 0,
+        "original_slots": 0,
+        "ratio": 0,
+        "sum": 1296,
+        "total": 1296
+      },
+      "permuted_weights": {
+        "any_pair": 193,
+        "fixed": 2,
+        "original_slots": 0,
+        "ratio": 419,
+        "sum": 492,
+        "total": 100000
+      },
+      "slot_deals": {
+        "ءبم الن خرم سعل": 4,
+        "ابم ءلن خرس علم": 4
+      },
+      "values": {
+        "خمر": 840,
+        "عسل": 160,
+        "لبن": 82,
+        "ماء": 41
+      }
+    },
+    "1": {
+      "fixed_hamza": {
+        "any_pair": 165888,
+        "fixed": 31104,
+        "original_slots": 3456,
+        "ratio": 155520,
+        "sum": 1296000,
+        "total": 39916800
+      },
+      "orders": {
+        "1234": {
+          "disjoint": false,
+          "endpoint_sum": 202,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            42,
+            840
+          ]
+        },
+        "1243": {
+          "disjoint": false,
+          "endpoint_sum": 882,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            42,
+            160
+          ]
+        },
+        "1324": {
+          "disjoint": false,
+          "endpoint_sum": 202,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            42,
+            82
+          ]
+        },
+        "1342": {
+          "disjoint": false,
+          "endpoint_sum": 124,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            42,
+            160
+          ]
+        },
+        "1423": {
+          "disjoint": false,
+          "endpoint_sum": 882,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            42,
+            82
+          ]
+        },
+        "1432": {
+          "disjoint": false,
+          "endpoint_sum": 124,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            42,
+            840
+          ]
+        },
+        "2134": {
+          "disjoint": false,
+          "endpoint_sum": 242,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            82,
+            840
+          ]
+        },
+        "2143": {
+          "disjoint": false,
+          "endpoint_sum": 922,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            82,
+            160
+          ]
+        },
+        "2314": {
+          "disjoint": false,
+          "endpoint_sum": 242,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            82,
+            42
+          ]
+        },
+        "2341": {
+          "disjoint": false,
+          "endpoint_sum": 124,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            82,
+            160
+          ]
+        },
+        "2413": {
+          "disjoint": false,
+          "endpoint_sum": 922,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            82,
+            42
+          ]
+        },
+        "2431": {
+          "disjoint": false,
+          "endpoint_sum": 124,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            82,
+            840
+          ]
+        },
+        "3124": {
+          "disjoint": false,
+          "endpoint_sum": 1000,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            840,
+            82
+          ]
+        },
+        "3142": {
+          "disjoint": false,
+          "endpoint_sum": 922,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            840,
+            160
+          ]
+        },
+        "3214": {
+          "disjoint": false,
+          "endpoint_sum": 1000,
+          "first_ratio": false,
+          "first_sum": true,
+          "next_ratio": [
+            840,
+            42
+          ]
+        },
+        "3241": {
+          "disjoint": false,
+          "endpoint_sum": 882,
+          "first_ratio": true,
+          "first_sum": false,
+          "next_ratio": [
+            840,
+            160
+          ]
+        },
+        "3412": {
+          "disjoint": false,
+          "endpoint_sum": 922,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            840,
+            42
+          ]
+        },
+        "3421": {
+          "disjoint": false,
+          "endpoint_sum": 882,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            840,
+            82
+          ]
+        },
+        "4123": {
+          "disjoint": false,
+          "endpoint_sum": 1000,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            160,
+            82
+          ]
+        },
+        "4132": {
+          "disjoint": false,
+          "endpoint_sum": 242,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            160,
+            840
+          ]
+        },
+        "4213": {
+          "disjoint": false,
+          "endpoint_sum": 1000,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            160,
+            42
+          ]
+        },
+        "4231": {
+          "disjoint": false,
+          "endpoint_sum": 202,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            160,
+            840
+          ]
+        },
+        "4312": {
+          "disjoint": false,
+          "endpoint_sum": 242,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            160,
+            42
+          ]
+        },
+        "4321": {
+          "disjoint": false,
+          "endpoint_sum": 202,
+          "first_ratio": false,
+          "first_sum": false,
+          "next_ratio": [
+            160,
+            82
+          ]
+        }
+      },
+      "partition": {
+        "any_pair": 1990656,
+        "fixed": 373248,
+        "original_slots": 15552,
+        "ratio": 1866240,
+        "sum": 15552000,
+        "total": 479001600
+      },
+      "permutations_within_words": {
+        "any_pair": 1296,
+        "fixed": 1296,
+        "original_slots": 1296,
+        "ratio": 1296,
+        "sum": 1296,
+        "total": 1296
+      },
+      "permuted_weights": {
+        "any_pair": 98,
+        "fixed": 0,
+        "original_slots": 0,
+        "ratio": 297,
+        "sum": 346,
+        "total": 100000
+      },
+      "slot_deals": {
+        "ءام بلن خرم سعل": 4,
+        "ءبم الن خرس علم": 4,
+        "ابم ءلن خرس علم": 4
+      },
+      "values": {
+        "خمر": 840,
+        "عسل": 160,
+        "لبن": 82,
+        "ماء": 42
+      }
+    }
+  },
+  "iterations": 100000,
+  "seed": 20261219,
+  "solutions": [
+    [
+      20,
+      980,
+      1
+    ],
+    [
+      40,
+      960,
+      2
+    ],
+    [
+      60,
+      940,
+      3
+    ],
+    [
+      80,
+      920,
+      4
+    ],
+    [
+      100,
+      900,
+      5
+    ],
+    [
+      120,
+      880,
+      6
+    ],
+    [
+      140,
+      860,
+      7
+    ],
+    [
+      160,
+      840,
+      8
+    ],
+    [
+      180,
+      820,
+      9
+    ],
+    [
+      200,
+      800,
+      10
+    ],
+    [
+      220,
+      780,
+      11
+    ],
+    [
+      240,
+      760,
+      12
+    ],
+    [
+      260,
+      740,
+      13
+    ],
+    [
+      280,
+      720,
+      14
+    ],
+    [
+      300,
+      700,
+      15
+    ],
+    [
+      320,
+      680,
+      16
+    ],
+    [
+      340,
+      660,
+      17
+    ],
+    [
+      360,
+      640,
+      18
+    ],
+    [
+      380,
+      620,
+      19
+    ],
+    [
+      400,
+      600,
+      20
+    ],
+    [
+      420,
+      580,
+      21
+    ],
+    [
+      440,
+      560,
+      22
+    ],
+    [
+      460,
+      540,
+      23
+    ],
+    [
+      480,
+      520,
+      24
+    ],
+    [
+      500,
+      500,
+      25
+    ],
+    [
+      520,
+      480,
+      26
+    ],
+    [
+      540,
+      460,
+      27
+    ],
+    [
+      560,
+      440,
+      28
+    ],
+    [
+      580,
+      420,
+      29
+    ],
+    [
+      600,
+      400,
+      30
+    ],
+    [
+      620,
+      380,
+      31
+    ],
+    [
+      640,
+      360,
+      32
+    ],
+    [
+      660,
+      340,
+      33
+    ],
+    [
+      680,
+      320,
+      34
+    ],
+    [
+      700,
+      300,
+      35
+    ],
+    [
+      720,
+      280,
+      36
+    ],
+    [
+      740,
+      260,
+      37
+    ],
+    [
+      760,
+      240,
+      38
+    ],
+    [
+      780,
+      220,
+      39
+    ],
+    [
+      800,
+      200,
+      40
+    ],
+    [
+      820,
+      180,
+      41
+    ],
+    [
+      840,
+      160,
+      42
+    ],
+    [
+      860,
+      140,
+      43
+    ],
+    [
+      880,
+      120,
+      44
+    ],
+    [
+      900,
+      100,
+      45
+    ],
+    [
+      920,
+      80,
+      46
+    ],
+    [
+      940,
+      60,
+      47
+    ],
+    [
+      960,
+      40,
+      48
+    ],
+    [
+      980,
+      20,
+      49
+    ]
+  ]
+}
