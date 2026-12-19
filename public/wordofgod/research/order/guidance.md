@@ -90,3 +90,5 @@ The [inventory transcription](https://portlandiator.github.io/PI_browser/?id=BB0
 **A question for testing.** Given a named word or saying, can we predict how a passage divides it, which way to read it and what role a repeated letter or word takes, before seeing the explanation? A prediction of order should be scored separately from a prediction of the exact words. In the examples above, one can often recover an order while the wording remains open.
 
 [Previous ordering study](README.md) · [The Báb’s seven stages](stages.md) · [The nineteen temples](../constraints/commentary.md) · [Research index](../README.md)
+
+**Later manuscript comparison.** [Two more images and a numerical check](https://github.com/empyrien/wordofgod/blob/d8103797a1fc5923e8a86581302fe62c45f2a383/research/alignments/question.md) make الايقغية a possible reading in one hand. The readers did not agree. The tests of letter order failed to reproduce the example, and the transcription remains unsettled.

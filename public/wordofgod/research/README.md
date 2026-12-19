@@ -1,5 +1,15 @@
 # Reading and reproducing the research
 
+**December 2026 research review** · [Six pull requests, what we kept and how to rerun them](https://github.com/empyrien/wordofgod/blob/399ce0378658341417815b94a99157a01545ae32/research/review-december/README.md) · [1,105 register entries](https://github.com/empyrien/wordofgod/blob/399ce0378658341417815b94a99157a01545ae32/research/test-register.md)
+
+[When the first becomes last](https://github.com/empyrien/wordofgod/blob/399ce0378658341417815b94a99157a01545ae32/research/reading-checks/README.md) · [Fourteen more than Áminah](https://github.com/empyrien/wordofgod/blob/399ce0378658341417815b94a99157a01545ae32/research/aminah/README.md) · [Restoring order by word endings](https://github.com/empyrien/wordofgod/blob/399ce0378658341417815b94a99157a01545ae32/research/voice-order/README.md) · [Testing four numerical addresses for language](https://github.com/empyrien/wordofgod/blob/399ce0378658341417815b94a99157a01545ae32/research/four-amounts/README.md)
+
+[Ranked findings](https://github.com/empyrien/wordofgod/blob/399ce0378658341417815b94a99157a01545ae32/research/landscape/README.md) · [One result per study series](https://github.com/empyrien/wordofgod/blob/399ce0378658341417815b94a99157a01545ae32/research/landscape/map.md) · [Test plans](https://github.com/empyrien/wordofgod/blob/399ce0378658341417815b94a99157a01545ae32/research/landscape/plans.md) · [Sentence alignments](https://github.com/empyrien/wordofgod/blob/399ce0378658341417815b94a99157a01545ae32/research/alignments/README.md) · [Six titles and a repeated name](https://github.com/empyrien/wordofgod/blob/399ce0378658341417815b94a99157a01545ae32/research/alignments/six-titles.md)
+
+[Nineteen sections and two spellings of dawn](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/nineteen.md) · [Conserved sequences and the test of 176](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/sequence.md) · [Reproduction](https://github.com/empyrien/wordofgod/blob/2ff5e601f7b525edd7d7d3f63b3dee80e0493ffa/research/tablet-order/sequence.md#reproduction)
+
+[Repeated names across Tablets](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/README.md) · [Two six-work paths](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/paths.md) · [Manuscript sequences](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/witnesses.md) · [Equal invocations](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/arithmetic.md) · [Reproduction](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/reproduction.md)
+
 [Whose words Bahá’u’lláh counts by number](number-objects/README.md) · [Protocol](number-objects/protocol.md)
 
 [The three derived names of the Book of Names, read in the photographs](names-photographs/README.md) · [Protocol](names-photographs/protocol.md)

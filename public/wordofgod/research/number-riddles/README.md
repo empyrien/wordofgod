@@ -1,5 +1,7 @@
 # The Báb’s number riddles
 
+**Follow-up.** [A possible reading of the calculation about Áminah](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/aminah/README.md) distinguishes a title from the name it may designate. The name ‘Alí fits the numbers. The substitution is still a hypothesis. The earlier results below are preserved.
+
 The Báb sometimes leaves a person or a substance unnamed and says that its name “equals” another word. He means that the letters of both add up to the same number. This study collects these riddles, checks the ones with a known answer, and tests whether four unsolved ones in a passage on gold can be solved.
 
 **Result: the riddles are real, but the number alone seldom solves them.**
