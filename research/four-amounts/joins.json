@@ -1,0 +1,234 @@
+{
+  "observed": 10,
+  "reverse_words": 6,
+  "reverse_gates": 6,
+  "groups": {
+    "2": 3,
+    "3": 1,
+    "4": 1,
+    "5": 7,
+    "6": 5
+  },
+  "within": {
+    "mean": 7.431088621772435,
+    "p": 0.02522,
+    "hist": {
+      "3": 4,
+      "4": 130,
+      "5": 1626,
+      "6": 7730,
+      "7": 16775,
+      "8": 15856,
+      "9": 6618,
+      "10": 1190,
+      "11": 70
+    }
+  },
+  "unrestricted": {
+    "mean": 7.006080121602432,
+    "p": 0.03042,
+    "hist": {
+      "2": 16,
+      "3": 205,
+      "4": 1336,
+      "5": 5101,
+      "6": 10950,
+      "7": 14509,
+      "8": 11157,
+      "9": 5205,
+      "10": 1302,
+      "11": 200,
+      "12": 17,
+      "13": 1
+    }
+  },
+  "pairs": [
+    {
+      "left": 2,
+      "right": 81,
+      "pair": [
+        "جلال",
+        "كرمه"
+      ],
+      "hit": false,
+      "reverse_words": false,
+      "reverse_gates": true
+    },
+    {
+      "left": 236,
+      "right": 278,
+      "pair": [
+        "لله",
+        "لا"
+      ],
+      "hit": true,
+      "reverse_words": false,
+      "reverse_gates": false
+    },
+    {
+      "left": 370,
+      "right": 418,
+      "pair": [
+        "لا",
+        "تحزنون"
+      ],
+      "hit": true,
+      "reverse_words": false,
+      "reverse_gates": false
+    },
+    {
+      "left": 468,
+      "right": 504,
+      "pair": [
+        "كيوم",
+        "له"
+      ],
+      "hit": false,
+      "reverse_words": false,
+      "reverse_gates": false
+    },
+    {
+      "left": 1555,
+      "right": 1665,
+      "pair": [
+        "كل",
+        "بينهما"
+      ],
+      "hit": false,
+      "reverse_words": false,
+      "reverse_gates": true
+    },
+    {
+      "left": 1848,
+      "right": 1885,
+      "pair": [
+        "بالذكر",
+        "اله"
+      ],
+      "hit": false,
+      "reverse_words": false,
+      "reverse_gates": false
+    },
+    {
+      "left": 1885,
+      "right": 1921,
+      "pair": [
+        "موت",
+        "و"
+      ],
+      "hit": true,
+      "reverse_words": true,
+      "reverse_gates": true
+    },
+    {
+      "left": 1921,
+      "right": 1960,
+      "pair": [
+        "و",
+        "قل"
+      ],
+      "hit": true,
+      "reverse_words": true,
+      "reverse_gates": true
+    },
+    {
+      "left": 1960,
+      "right": 1999,
+      "pair": [
+        "مثل",
+        "ما"
+      ],
+      "hit": true,
+      "reverse_words": false,
+      "reverse_gates": false
+    },
+    {
+      "left": 2187,
+      "right": 2220,
+      "pair": [
+        "و",
+        "بامره"
+      ],
+      "hit": true,
+      "reverse_words": true,
+      "reverse_gates": false
+    },
+    {
+      "left": 2220,
+      "right": 2253,
+      "pair": [
+        "لله",
+        "الذي"
+      ],
+      "hit": true,
+      "reverse_words": false,
+      "reverse_gates": false
+    },
+    {
+      "left": 2253,
+      "right": 2286,
+      "pair": [
+        "لله",
+        "نفيسا"
+      ],
+      "hit": false,
+      "reverse_words": false,
+      "reverse_gates": true
+    },
+    {
+      "left": 2385,
+      "right": 2416,
+      "pair": [
+        "هو",
+        "و"
+      ],
+      "hit": true,
+      "reverse_words": true,
+      "reverse_gates": true
+    },
+    {
+      "left": 2470,
+      "right": 2501,
+      "pair": [
+        "كل",
+        "انه"
+      ],
+      "hit": true,
+      "reverse_words": true,
+      "reverse_gates": false
+    },
+    {
+      "left": 2598,
+      "right": 2627,
+      "pair": [
+        "الا",
+        "يسجدله"
+      ],
+      "hit": false,
+      "reverse_words": false,
+      "reverse_gates": false
+    },
+    {
+      "left": 2705,
+      "right": 2740,
+      "pair": [
+        "هو",
+        "كان"
+      ],
+      "hit": true,
+      "reverse_words": true,
+      "reverse_gates": false
+    },
+    {
+      "left": 2740,
+      "right": 2770,
+      "pair": [
+        "يسرن",
+        "انه"
+      ],
+      "hit": false,
+      "reverse_words": false,
+      "reverse_gates": false
+    }
+  ]
+}
