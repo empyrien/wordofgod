@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/letter-objects/reader-instructions/">
+<meta name="description" content="The instructions given to the four blind readers of the 100 sampled letter passages.">
+<title>Instructions given to the readers · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Instructions given to the readers</h1>
+<p>Both readers were language-model agents (Claude Opus 5.5), started afresh. They saw only the reading sheet and the text below. They were not told the author, the question or what was being counted.</p>
+<hr>
+<p>You will read 100 items in a file. Each item starts with an id such as P001, then a passage. The text is Arabic, Persian or both. A run of words is marked between ⟦ and ⟧, with text before and after it. ¶ marks a new paragraph.</p>
+<p>The marked words name one or more letters of the alphabet. Answer from what stands in the passage. Do not open any other file and do not search the web.</p>
+<p>For every item give:</p>
+<ul>
+<li><strong>step</strong>: Y if, in or around the marked words, the writer takes a word, a name or a phrase apart into its letters, says what a letter of a particular word stands for, or works with a letter’s number value (abjad) or its position in a word. N if letters are only mentioned: as a title of a person (“the Letter of …”), as a call to a place or person (“O land of Ṭá”, “O people of Ṣád”), as praise of letters or of the alphabet in general, or in any other way that does not work on a particular word.</li>
+<li><strong>object</strong>: for Y, the word or words that are taken apart, copied from the passage. Empty for N.</li>
+<li><strong>source</strong>: for Y, whose words the object is, as the passage presents it or as you recognise it. Q = the Qur’an. T = a tradition of the Prophet or the Imams, or a saying of an earlier saint, poet or scholar. S = Shaykh Aḥmad al-Aḥsá’í or Siyyid Káẓim Rashtí. A = the Báb under any title (the Point, the Primal Point, the Point of the Bayán, the Bayán, the Most Exalted, the Herald, “My Forerunner”). W = the writer’s own words, or a name of God or a word he chooses himself. N = the name of a person or place. U = cannot tell. Empty for N.</li>
+<li><strong>note</strong>: up to 25 words on what the writer does with the letters.</li>
+</ul>
+<p>Write one JSON object per line, in item order, with the keys id, step, object, source, note.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

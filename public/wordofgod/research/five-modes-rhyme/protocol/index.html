@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/five-modes-rhyme/protocol/">
+<meta name="description" content="The segmentation, the measure and the two planned tests, written before any ending was counted, with one addendum.">
+<title>Protocol: rhyme at paragraph ends across the five modes · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Protocol: rhyme at paragraph ends across the five modes</h1>
+<p>Written on 16 December 2026, before any paragraph ending of BB00005 was counted or read for this study.</p>
+<h2>What I had seen before writing this</h2>
+<p>To fix the segmentation I listed the short paragraphs of BB00005 (the Partial Inventory text of the Book of Five Modes), the paragraphs that begin «بسم الله», the first 45 characters of the paragraph after each heading, and the first 60 characters of ¶¶1561–1584. I did not print or count any paragraph&#39;s last word. Earlier studies of this work (<a href="../../panj-forms/README/">panj-forms</a>, <a href="../../word-chains/README/">word-chains</a>, <a href="../../day-register/README/">day-register</a>) read parts of ¶¶1194–1304 and the register in ¶¶1576–1584; none measured endings by mode.</p>
+<h2>Question</h2>
+<p><a href="../../frontiers/">Frontier 2</a> asks for a catalogue of the groups of five in each accessible witness and for a fixed measure, such as rhyme at the ends of verses, compared across the modes within each group. The practical point for the project is a baseline: before anyone reads a pattern in line endings or rhyme letters as a code, it should be known how much of that pattern the mode alone accounts for.</p>
+<h2>Text and segmentation</h2>
+<ul>
+<li>Text: BB00005 as pinned in the Partial Inventory collection, split into paragraphs as the <a href="../../partial-inventory/inventory.py">inventory reader</a> does.</li>
+<li>A <strong>day</strong> begins at a paragraph of the form «( name )». There are twelve: الإله, الاوحد, الإحد, الاحیی, الاقوم, الابهی, الاجلل, الاجمل, الانور, الاقدم, الاقرب, الاعلم.</li>
+<li>Within a day, a <strong>section</strong> begins at a heading paragraph «بسم الله X X» (one word repeated), or «بسم اله X X». Each day has five such headings. The section runs to the next heading, the next day, or ¶1566.</li>
+<li>Sections are numbered 1 to 5 in order. By their openings they are: 1 verses (formulas and «اننی انا الله»), 2 prayers («سبحانک اللهم»), 3 homilies («الحمد لله الذی قد …»), 4 the fourth mode («الحمد لله الذی لا اله الا هو X X وانما …»), 5 Persian. In day 1 the third heading names الارفع instead of الإله, and the fourth section opens with «اننی انا الله … وانما»; the sections are still taken in order.</li>
+<li>Section 1 of a day starts at the paragraph after the day marker. In days 2–12 that paragraph is a bare heading; in day 1 it is ¶2, which carries text after the formula. Each later bare heading starts the next section. Heading paragraphs that are only the formula are not measured.</li>
+<li>Excluded: ¶¶1567–1584 (a fragment headed الاظهر, an editor&#39;s Persian afterword on missing days, and the register), which belong to no complete day.</li>
+</ul>
+<h2>Measure</h2>
+<p>For every paragraph, normalize with the project&#39;s <code>normalize</code> (marks removed, Persian kāf and yā&#39; folded), fold ة to ه and ى to ي, and take the last letter of the last word. Paragraphs of one word or fewer than 15 letters are dropped.</p>
+<ul>
+<li><strong>R</strong> for a section: the share of adjacent pairs of retained paragraphs whose last letters agree. This is the plain sense of rhyme in sajʿ: consecutive verses ending alike.</li>
+<li><strong>R2</strong>, secondary: the same with the last two letters.</li>
+<li>Descriptive only: the entropy of the last letters, the most common last letter and its share, paragraph count, words per paragraph.</li>
+</ul>
+<p>Paragraph breaks are the editor&#39;s, not necessarily verse ends. This is a limit of the measure and is reported, not repaired.</p>
+<h2>Planned tests</h2>
+<p>Within each day rank the five sections by R, 1 = highest, ties at average rank.</p>
+<ol>
+<li><strong>Verses rhyme most.</strong> The mean rank of section 1 over the twelve days is lower than chance gives. The null shuffles the five R values among the five sections within each day, independently across days (100,000 shuffles, seed 20261216), which keeps ties as observed. One-sided p.</li>
+<li><strong>Persian rhymes least.</strong> The mean rank of section 5 is higher than chance gives, same null.</li>
+</ol>
+<p>Each test is judged at α = .025 (Bonferroni over two). A test that misses is reported as a miss. R2 and the overall Friedman statistic (with the same within-day permutation) are reported as description, not as tests.</p>
+<h2>Catalogue</h2>
+<p>For each day and section record the paragraph range, paragraph count, word count and the first words, and compare the number of complete days with the 12 groups (60 sections) of the printed compilation and the 17 groups (85) described by MacEoin and Lambden. The editor&#39;s afterword is summarized only for what it says about missing days and copies.</p>
+<h2>What would count against the use of rhyme as a signal</h2>
+<p>If the mode accounts for most of the variation in R (section 1 high, section 5 low in nearly every day), then a run of like endings in a passage is first evidence of its mode and genre, and any claim that rhyme letters carry a message must compare against the same mode in other days.</p>
+<h2>Addendum, written after the first run stopped on an empty section and before any ending was printed</h2>
+<p>The first run stopped because day 1 did not fall into five sections. Two repairs to the segmentation were made, and nothing else was changed:</p>
+<ul>
+<li>¶55 «بسم الله الإله الإله» and ¶56 «بسم الله الارفع الارفع» are consecutive headings with no text between them. They start one section, the third.</li>
+<li>¶107 «بسم الله الإله الإل» is a heading cut short in the typed text. It starts the fifth section, which is Persian.</li>
+</ul>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

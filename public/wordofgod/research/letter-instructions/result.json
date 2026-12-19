@@ -1,0 +1,97 @@
+{
+ "places": 263,
+ "agreement_and_kappa": [
+  0.92,
+  0.844
+ ],
+ "yes_or_not": [
+  0.985,
+  0.953
+ ],
+ "codes": {
+  "no/no": 168,
+  "yes/yes": 51,
+  "writer/writer": 20,
+  "writer/no": 4,
+  "unsure/no": 4,
+  "unsure/yes": 3,
+  "writer/unsure": 3,
+  "unsure/unsure": 3,
+  "unsure/writer": 2,
+  "no/unsure": 2,
+  "no/writer": 2,
+  "yes/writer": 1
+ },
+ "both_yes": 51,
+ "either_yes": 55,
+ "BB": {
+  "instructions": 49,
+  "texts": 26,
+  "source": {
+   "passage": 9,
+   "word": 22,
+   "alphabet": 14,
+   "person": 1,
+   "readers differ": 3
+  },
+  "result": {
+   "stated": 31,
+   "readers differ": 6,
+   "open": 4,
+   "hinted": 8
+  },
+  "reach": {
+   "single": 34,
+   "general": 11,
+   "readers differ": 4
+  },
+  "purpose": {
+   "date": 2,
+   "readers differ": 6,
+   "other": 6,
+   "meaning": 30,
+   "talisman": 2,
+   "law": 2,
+   "name": 1
+  }
+ },
+ "BH": {
+  "instructions": 2,
+  "texts": 1,
+  "source": {
+   "alphabet": 2
+  },
+  "result": {
+   "hinted": 1,
+   "stated": 1
+  },
+  "reach": {
+   "single": 2
+  },
+  "purpose": {
+   "other": 1,
+   "meaning": 1
+  }
+ },
+ "test_1": {
+  "BB": [
+   26,
+   83
+  ],
+  "BH": [
+   1,
+   34
+  ],
+  "p": 0.00053
+ },
+ "qualifying_rules_both": [
+  "P256"
+ ],
+ "qualifying_rules_either": [
+  "P033",
+  "P165",
+  "P176",
+  "P235",
+  "P256"
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "rule": "protocol.md",
+ "counts": {
+  "main / BB / windows": 556,
+  "main / BB / windows with a number": 185,
+  "main / BH / windows": 353,
+  "main / BH / windows with a number": 101,
+  "seen / BB / windows": 134,
+  "seen / BB / windows with a number": 46,
+  "seen / BH / windows": 58,
+  "seen / BH / windows with a number": 32
+ },
+ "main": {
+  "BB": {
+   "without": 4,
+   "with_": 0,
+   "votes": 4,
+   "chance_mean_without": 2.07,
+   "chance_mean_with": 0.17,
+   "p0": 0.925,
+   "p": null,
+   "ratio_without": 1.94
+  },
+  "BH": {
+   "without": 0,
+   "with_": 0,
+   "votes": 0,
+   "chance_mean_without": 0.63,
+   "chance_mean_with": 0.03,
+   "p0": 0.95,
+   "p": null,
+   "ratio_without": 0.0
+  }
+ },
+ "seen": {
+  "BB": {
+   "without": 4,
+   "with_": 0,
+   "votes": 4,
+   "chance_mean_without": 1.33,
+   "chance_mean_with": 0.27,
+   "p0": 0.833,
+   "p": null,
+   "ratio_without": 3.0
+  },
+  "BH": {
+   "without": 1,
+   "with_": 0,
+   "votes": 1,
+   "chance_mean_without": 0.77,
+   "chance_mean_with": 0.03,
+   "p0": 0.958,
+   "p": null,
+   "ratio_without": 1.3
+  }
+ },
+ "allah": {
+  "BB": {
+   "without": 1,
+   "with_": 0,
+   "votes": 1,
+   "chance_mean_without": 0.23,
+   "chance_mean_with": 0.17,
+   "p0": 0.583,
+   "p": null,
+   "ratio_without": 4.29
+  },
+  "BH": {
+   "without": 0,
+   "with_": 1,
+   "votes": 1,
+   "chance_mean_without": 0.1,
+   "chance_mean_with": 0.0,
+   "p0": 1.0,
+   "p": null,
+   "ratio_without": 0.0
+  }
+ }
+}

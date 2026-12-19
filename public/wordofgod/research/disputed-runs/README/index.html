@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/disputed-runs/README/">
+<meta name="description" content="Read in the photographs of INBA 3 every Qur’ánic run where the two typed texts of the commentary disagree and that was not read before.">
+<title>What INBA 3 has where the two typed texts of the commentary disagree · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>What INBA 3 has where the two typed texts of the commentary disagree</h1>
+<p>The <a href="../../changed-word-reading/README/">changed-word reading</a> found 56 Qur’ánic runs where INBA 3 as typed repeats the Qur’án word for word and the second typed text of the commentary on Joseph (BB00002) does not. Fourteen were read in the photographs of INBA 3 then, and at four of them the typist had restored the Qur’án’s wording where the scribe wrote something else. The <a href="../../restored-runs/README/">study of agreeing runs</a> found no such restoration in 36 places where the two typed texts agree, and named these disagreements as the place to look. This study reads the other 42.</p>
+<p><strong>Result: the typist restored the Qur’án at six more places, and every one agrees with the second text.</strong> Of 41 places that could be found on a page, both readers and my own check of the image show the scribe departing from the Qur’án at 6. At 26 both readers have the typed wording, and at 7 more they have it once a lone verse mark is set aside. Two places in chapter 57 were not found, and one place could not be put on a page. The prediction fixed in advance (1 to 6) held, at its upper edge. With the fourteen read before, the typed text hides the scribe’s wording at 10 of 53 resolved disagreements (19%, 95% interval 9–32%), against 0 of 36 where the two typed texts agree. The frozen changed-word rule finds no new span in the corrected text, so its registered result is unchanged.</p>
+<h2>What was fixed in advance</h2>
+<p>The <a href="../protocol/">protocol</a> was written before the kit was built and before any photograph of an unread place was opened. It fixes the places (all 42, no sampling), six controls, what counts as a departure, a reliability rule, the prediction, and a rerun of the frozen rule on a corrected text.</p>
+<ul>
+<li><strong>Places.</strong> <a href="../sample.py"><code>sample.py</code></a> takes the 56 runs of <a href="../../changed-word-reading/second-text-runs.csv"><code>second-text-runs.csv</code></a> by the collation of the earlier study, leaves out the 14 read before, and maps each to written pages with the <a href="../../text-families/folios.csv">page concordance</a>. The one run whose surroundings the collation could not find (chapter 57, Qur’án 4:34) took the pages of the nearest run in its chapter, as the protocol allowed. One run (chapter 63, Qur’án 4:33) has no matching paragraph in the second text and no other run in its chapter, so it was not placed. That leaves 41 (<a href="../key.json"><code>key.json</code></a>).</li>
+<li><strong>Controls.</strong> Four places where the earlier check had found the scribe’s departure (chapter 56 on 2:165, chapter 97 on 9:5 and 2:190, chapter 110 on 20:14) and two where the ink is as typed (chapter 84 on 4:105, chapter 107 on 5:3) were shuffled in without a label.</li>
+<li><strong>A first draft of the place list</strong> counted 78 differing runs, because it took every run the collation marks as different, including 23 that differ only in spelling or an ending, and it let a second run of a controlled verse in as a control. Both were corrected before any image was opened, by restricting the list to the rows of <code>second-text-runs.csv</code> and dropping runs of the same verse that the second text repeats.</li>
+</ul>
+<h2>Reading</h2>
+<p>Four readers had 23 or 24 places each, and every place was read by two of them, in opposite order. Each was given the page images, up to four typed words on each side and the number of words to expect (<a href="../kit.json"><code>kit.json</code></a>). They were not shown the run, the Qur’án, the second text or which places were controls. The <a href="../reader-instructions/">instructions</a> are those of the study of agreeing runs, word for word. The readers were Claude Opus 5.5 subagents.</p>
+<p>The images were meant to be cut into three horizontal bands, as in the earlier study. Because of a shell quoting error the crop was not applied, and each reader was given the whole page three times, at the same scale (14) from the Afnan Library’s standard PDF of INBA 3. The page is legible at that size, as my own checks below show, but this is a departure from the protocol and may explain the three places that a reader did not find.</p>
+<p><a href="../score.py"><code>score.py</code></a> compares each transcription with the typed run under the spelling rules of the earlier studies (vowel marks, hamza, alif, a leading conjunction, the article, dots, a final <em>tā’</em> or <em>yā’</em> and word division are not counted).</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Places</th>
+<th>Number</th>
+<th>As typed</th>
+<th>Both readers: the same departure, confirmed on the image</th>
+<th>Readers differ</th>
+<th>Not found by a reader</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Unread runs</td>
+<td>41</td>
+<td>26</td>
+<td>6</td>
+<td>7</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Positive controls</td>
+<td>4</td>
+<td>0</td>
+<td>4</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Negative controls</td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+</tbody></table></div>
+<p>All four positive controls were reported by both readers, and neither negative control drew a departure, so the reading meets the reliability rule fixed in advance. The control departures had already been confirmed on the image by the <a href="../../changed-word-reading/manuscript-check/results.csv">earlier check</a>, and I did not look at them again.</p>
+<h2>The six departures</h2>
+<p>I looked at each on the image (<a href="../confirmations.json"><code>confirmations.json</code></a>). At all six the ink has what the second text has.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Chapter, typed verse</th>
+<th>Qur’án</th>
+<th>INBA 3 as typed</th>
+<th>INBA 3 in the photographs</th>
+<th>Written page</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>7, 2</td>
+<td>12:6</td>
+<td>إنّ ربّك <strong>عليم حكيم</strong></td>
+<td>ان ربك <strong>حكيم عليم</strong></td>
+<td>13</td>
+</tr>
+<tr>
+<td>8, 18</td>
+<td>20:98</td>
+<td>فسبحان <strong>الله</strong> الذي لا إله إلا هو</td>
+<td>فسبحان الذي لا اله الا هو</td>
+<td>15</td>
+</tr>
+<tr>
+<td>9, 23</td>
+<td>6:108</td>
+<td>الذين يدعون <strong>من دون</strong> الله</td>
+<td>الذين يدعون <strong>من</strong> الله</td>
+<td>16 (PDF image 242, a leaf out of order in the scan that bears «٢٣٨» at its head)</td>
+</tr>
+<tr>
+<td>61, 25</td>
+<td>2:231</td>
+<td>ولكن الله بكلّ شيء عليماً</td>
+<td>ولكن الله <strong>كان</strong> بكل شيء عليما</td>
+<td>121</td>
+</tr>
+<tr>
+<td>64, 10</td>
+<td>4:126</td>
+<td>وإنّ الله بكلّ شيء محيطاً</td>
+<td>وان الله <strong>كان</strong> بكل شيء محيطا</td>
+<td>127</td>
+</tr>
+<tr>
+<td>76, 5</td>
+<td>20:14</td>
+<td><strong>إنّني</strong> أنا الله لا إله إلا أنا فاعبدني</td>
+<td><strong>اني</strong> انا الله لا اله الا انا فاعبدني</td>
+<td>153</td>
+</tr>
+</tbody></table></div>
+<p>None of these is a changed noun or verb of the kind the changed-word rule looks for. Two add «كان», as the commentary does throughout in its refrain «وهو الله كان…». One reverses a pair of divine names. One drops «الله» after «سبحان». One drops «دون», which reverses the sense: those who call <em>on</em> God rather than <em>besides</em> God. One has the shorter form <em>innī</em> for <em>innanī</em>. In every case the typed text has the familiar verse and the scribe does not.</p>
+<h2>The frozen rule on the corrected text</h2>
+<p><a href="../rerun.py"><code>rerun.py</code></a> imports the earlier study’s <code>align.py</code> and <code>extract.py</code> unchanged and runs them on a copy of the typed text corrected at the six earlier places and at these six (<a href="../rerun.json"><code>rerun.json</code></a>). As typed, 55 spans qualify. With the earlier six corrections, 56, as the earlier study reported (the extra one is «المعلومات» in chapter 97). With all twelve, still 56: no span is added and none is lost. The new departures are insertions, omissions, a reversal and one change of form inside a word that the rule sets aside, so none is a single substituted word in a gapless run. The 28 held-out words and their score stand as registered.</p>
+<h2>Not resolved</h2>
+<ul>
+<li><strong>Lone verse marks.</strong> At seven places one reader wrote a «ه» or «و» standing alone at the edge of the place and the other did not. The «ه» is the scribe’s small circle that ends a verse, which the earlier study also met. Set aside, all seven read as typed. This rule was made after the readings were seen; the protocol’s count treats the seven as unresolved, and the 6 of 32 interval above uses it. Counted as read, the share is 6 of 39 (95% interval 6–31%).</li>
+<li><strong>Chapter 57.</strong> Neither reader found Qur’án 16:51 or 4:34 in chapter 57 on written page 112. The second text and INBA 3 differ widely in this chapter (86% of words matched), and the page lookup for 4:34 was borrowed from a neighbouring run, so the page may be wrong. <em>Since read:</em> both stand on written page 114 and are as typed, and neither is a real disagreement (<a href="../chapter-57/README/">follow-up</a>).</li>
+<li><strong>Chapter 63, Qur’án 4:33.</strong> Not placed on a page. <em>Since read:</em> it stands on written page 125 and is as typed (<a href="../chapter-57/README/">follow-up</a>).</li>
+<li><strong>The negative control in chapter 107</strong> was not found by one reader. The other read it as typed, as the earlier check had.</li>
+</ul>
+<h2>Noticed afterwards</h2>
+<ul>
+<li>The comparison with the agreeing runs was not fixed in advance. Ten departures in 53 resolved disagreements against none in 36 agreements gives a one-sided Fisher p of .004. The two typed texts agreeing is good evidence that the typed wording is the scribe’s; their disagreeing is a strong signal that it may not be.</li>
+<li>At 33 of the 39 resolved places the second text differs from the ink of INBA 3, so it is not a copy of this manuscript; where the two typed texts disagree, INBA 3’s typist and the second text’s source are both candidates for the change. At the six places above the source of the second text and the scribe of INBA 3 agree against the typed text.</li>
+</ul>
+<h2>Limits</h2>
+<ul>
+<li>The readers were language models of one family, and I am the only check on the six departures. A person who reads Arabic manuscripts has not seen them.</li>
+<li>Each reader saw whole pages rather than the bands the protocol named.</li>
+<li>The places are runs of four or more equal words, the unit of the changed-word rule. Restorations inside looser paraphrase are outside them.</li>
+<li>Only the standard Afnan Library scan of INBA 3 was read.</li>
+</ul>
+<h2>What this changes</h2>
+<p>All 56 disagreements between the two typed texts at Qur’ánic runs are now read, except three. Those three have <a href="../chapter-57/README/">since been read</a>: all are as typed, two of them were not real disagreements, and the total is 10 of 54 resolved disagreements. The typist restored the Qur’án at ten. Any count of the scribe’s departures from the Qur’án made on the typed text of INBA 3 will miss about one in five of the places where the second text disagrees, and very few where it agrees. For the changed-word rule this makes no difference, because none of the six new places is a single substituted word. A future rule that also counts added, dropped or reordered words should be run on the corrected text in <a href="../rerun.py"><code>rerun.py</code></a>, not on the transcription as typed. The <a href="../../frontiers/">frontier on Qur’ánic allusions</a> is updated.</p>
+<h2>Rerun</h2>
+<p>Python 3.9 or later, no packages. <code>inba3.txt</code> and <code>quran.json</code> are the files named in the <a href="../../changed-word-reading/README/">changed-word reading</a>, and <code>COLLECTION</code> is the pinned Partial Inventory folder. Images were rendered from the Afnan Library’s standard PDF of INBA 3 with <a href="../../forty-two-verses/render.swift"><code>render.swift</code></a> at scale 14, whole page.</p>
+<pre><code class="language-sh">python3 sample.py inba3.txt COLLECTION ../partial-inventory .
+python3 score.py key.json readings.json confirmations.json results.csv results.json
+python3 rerun.py inba3.txt quran.json results.csv rerun.json
+</code></pre>
+<p><a href="../results.csv"><code>results.csv</code></a> has every place with both readings, the verdicts and my notes; <a href="../results.json"><code>results.json</code></a> has the totals.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

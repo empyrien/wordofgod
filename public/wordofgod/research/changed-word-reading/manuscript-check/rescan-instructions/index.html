@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/changed-word-reading/manuscript-check/rescan-instructions/">
+<meta name="description" content="The instructions for three places read in the library’s rescan of INBA 3.">
+<title>Reading task: which of two wordings stands in an Arabic manuscript? · Word of God</title><link rel="stylesheet" href="../../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../../">Study home</a><a href="../../../../report/">Full report</a><a href="../../../../records/index.json">Data index</a><a href="../../../../research.zip">Download research</a></nav></header><main><h1>Reading task: which of two wordings stands in an Arabic manuscript?</h1>
+<p>You are an independent reader. Three places in a handwritten Arabic manuscript are listed below. At each place two wordings are offered, labelled A and B in random order. One or both come from printed or typed texts; you are not told which, and it does not matter. Your job is to report which wording the scribe wrote at each place: A, B, neither, or cannot tell. Report only what you see in the ink. Nobody needs a particular answer.</p>
+<h2>The manuscript</h2>
+<ul>
+<li>A clear naskh hand, written right to left, with few vowel signs. Words are sometimes squeezed at line ends, raised above the line, or inserted above the line as corrections; an inserted word counts as written.</li>
+<li>The text is rhymed Arabic prose. Verses end with a small divider mark like a tiny «ه»; ignore it for this task.</li>
+<li>The &quot;words before&quot; and &quot;words after&quot; given for each place are a crib taken from a typed edition, to help you find the place. The manuscript may differ from the crib by a word or a letter here and there.</li>
+</ul>
+<h2>The images</h2>
+<p>Eight photographs of parts of one page are in the folder <code>rescan/</code>. Look at them with the Read tool.</p>
+<ul>
+<li><code>overview.jpg</code>: the upper lines of the page.</li>
+<li><code>place1-wide.jpg</code> and <code>place1-close.jpg</code>: the lines around the first place, at two enlargements.</li>
+<li><code>place2-wide.jpg</code> and <code>place2-close.jpg</code>: the lines around the second place, at two enlargements.</li>
+<li><code>place3-wide.jpg</code> and <code>place3-close.jpg</code>: the lines around the third place, at two enlargements. The place is at the beginning (right end) of a line; <code>place3-line-before.jpg</code> shows the end (left end) of the line before it.</li>
+</ul>
+<p>Find the place by its surrounding words in the wide image, then decide from the close image. Count letter strokes (teeth) and dots; look above the line for inserted words.</p>
+<h2>What to record</h2>
+<p>For each place:</p>
+<ul>
+<li><code>A</code> or <code>B</code>: the manuscript has that wording at this place (small spelling habits of the scribe aside, such as a missing hamza or missing dots);</li>
+<li><code>neither</code>: the manuscript has something else there; say what;</li>
+<li><code>unclear</code>: you found the place but cannot decide, or you could not find the place.</li>
+</ul>
+<p>Always give your own transcription of the few words the manuscript has at the place, as you read them, including one word before and after.</p>
+<p>Do not use the meaning, the grammar or what would be &quot;correct&quot; Arabic to decide: scribes write ungrammatical things. Decide from the ink. Do not look at any file other than these instructions and the eight images; other files in that work folder hold other people&#39;s answers, and looking at them would spoil the study. Do not use the web.</p>
+<h2>Output</h2>
+<p>Write one JSON file to the path given in your assignment, in this form, and nothing else in that file:</p>
+<pre><code class="language-json">{
+  &quot;reader&quot;: &quot;your reader label&quot;,
+  &quot;places&quot;: [
+    {&quot;id&quot;: &quot;v01&quot;, &quot;reading&quot;: &quot;A&quot;, &quot;as_read&quot;: &quot;the few words as you read them in the manuscript&quot;, &quot;where&quot;: &quot;which image, which line&quot;, &quot;confidence&quot;: &quot;high&quot;, &quot;note&quot;: &quot;&quot;}
+  ]
+}
+</code></pre>
+<p><code>places</code> must contain all three ids exactly once. <code>confidence</code> is <code>high</code>, <code>medium</code> or <code>low</code>. Then reply with a short plain-text summary: your answer for each place and what made you decide.</p>
+<h2>The places</h2>
+<ul>
+<li><strong>v01</strong>: chapter 4.
+Words before: «قد قدّر الله لأحدهما حول الباب جنّتين من الشجرين»
+Reading A: «مرتفعين»
+Reading B: «المرتفعين»
+Words after: «أحدهما يسقى الماء في الحوضين»</li>
+<li><strong>v02</strong>: chapter 4.
+Words before: «و قد كان له حيتان في إحدى الخليجين فقال»
+Reading A: «لصاحبه»
+Reading B: «لصاحبيه»
+Words after: «الأوّلين إنّكما على الأمر في الآخرين»</li>
+<li><strong>v32</strong>: chapter 4, some lines above the first place.
+Words before: «من دون اللّه الحقّ بشيء و كان اللّه»
+Reading A: «على كلّ شيء شهيداً»
+Reading B: «على كلّ شيء محيطاً»
+Words after: «يا قرّة العين فاضرب علي أهل المدينة»</li>
+</ul>
+</main>
+<footer><a href="../../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

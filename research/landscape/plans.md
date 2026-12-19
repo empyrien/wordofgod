@@ -2,11 +2,11 @@
 
 [Shortlist](README.md) · [Findings by series](map.md) · [Register](../test-register.md)
 
-440 Markdown files under research have **plan** or **protocol** as a separate part of the filename. Other research notes link directly to 351 of them. These are documents, not a count of experiments. One test can have several plans, or a plan can contain several questions.
+490 Markdown files under research have **plan** or **protocol** as a separate part of the filename. Other research notes link directly to 399 of them. These are documents, not a count of experiments. One test can have several plans, or a plan can contain several questions.
 
 The middle column shows explicit local links from other Markdown documents, excluding plans and generated ledgers. Numbers in the last column link to register series whose evidence cites that plan or a document in the middle column. This checks paths, including paths from earlier revisions. It does not establish that the particular question is covered. The last column also lists files sharing the plan’s base name. A dash means no link of that kind was found. Read the evidence before treating a test as completed, omitted or replicated.
 
-[abjad-weights (2)](#abjad-weights) · [alignments (68)](#alignments) · [aqdas (1)](#aqdas) · [aqdas-question-links (1)](#aqdas-question-links) · [attestations (1)](#attestations) · [attribute-pointers (1)](#attribute-pointers) · [bab-clue (1)](#bab-clue) · [bab-sequences (1)](#bab-sequences) · [bab-structure (2)](#bab-structure) · [bayan-gate-retrieval (1)](#bayan-gate-retrieval) · [bayan-reply (1)](#bayan-reply) · [bilingual (1)](#bilingual) · [blind (1)](#blind) · [book-pointers (1)](#book-pointers) · [calendar-poem (1)](#calendar-poem) · [calendar-turn (3)](#calendar-turn) · [changed-words (1)](#changed-words) · [choice (1)](#choice) · [constraints (4)](#constraints) · [continuation (2)](#continuation) · [copy-orders (4)](#copy-orders) · [dotted-verse (1)](#dotted-verse) · [equal-names (1)](#equal-names) · [fourteen (6)](#fourteen) · [fragments (1)](#fragments) · [geometry (1)](#geometry) · [groups-of-ten (1)](#groups-of-ten) · [hidden-words-order (1)](#hidden-words-order) · [imagery (1)](#imagery) · [letter-points (2)](#letter-points) · [letter-streams (6)](#letter-streams) · [machine (19)](#machine) · [mirrors (1)](#mirrors) · [name-fragments (1)](#name-fragments) · [names-transfer (1)](#names-transfer) · [nineteen (9)](#nineteen) · [opening-pointers (1)](#opening-pointers) · [order (4)](#order) · [order-clues (200)](#order-clues) · [paired-invocations (4)](#paired-invocations) · [panj-forms (3)](#panj-forms) · [parallel-composition (1)](#parallel-composition) · [parallel-gaps (1)](#parallel-gaps) · [parallel-tablets (5)](#parallel-tablets) · [plaintext (2)](#plaintext) · [products (1)](#products) · [quotation-windows (1)](#quotation-windows) · [reordered-sets (2)](#reordered-sets) · [second-alphabet (1)](#second-alphabet) · [semantics (1)](#semantics) · [sequence-echo (1)](#sequence-echo) · [shadow-words (1)](#shadow-words) · [switches (1)](#switches) · [tablet-order (40)](#tablet-order) · [text-families (7)](#text-families) · [third-letter (1)](#third-letter) · [three-sources (1)](#three-sources) · [two-counts (1)](#two-counts) · [two-names (1)](#two-names) · [unfinished-verses (2)](#unfinished-verses) · [value-pointers (1)](#value-pointers) · [verse-spans (1)](#verse-spans) · [weekday (1)](#weekday) · [word-bags (1)](#word-bags) · [word-chains (1)](#word-chains) · [word-steps (1)](#word-steps)
+[abjad-weights (2)](#abjad-weights) · [acrostics (1)](#acrostics) · [alignments (68)](#alignments) · [alphabet-ladder (1)](#alphabet-ladder) · [aminah (1)](#aminah) · [aqdas (1)](#aqdas) · [aqdas-question-links (1)](#aqdas-question-links) · [article-rule (1)](#article-rule) · [asked-sentences (1)](#asked-sentences) · [attestations (1)](#attestations) · [attribute-pointers (1)](#attribute-pointers) · [bab-answers (1)](#bab-answers) · [bab-clue (1)](#bab-clue) · [bab-quoted (1)](#bab-quoted) · [bab-sequences (1)](#bab-sequences) · [bab-structure (2)](#bab-structure) · [badi-print (1)](#badi-print) · [baha-modes-rhyme (1)](#baha-modes-rhyme) · [bayan-gate-retrieval (1)](#bayan-gate-retrieval) · [bayan-reply (1)](#bayan-reply) · [bilingual (1)](#bilingual) · [blind (1)](#blind) · [book-pointers (1)](#book-pointers) · [calendar-poem (1)](#calendar-poem) · [calendar-turn (3)](#calendar-turn) · [changed-word-reading (1)](#changed-word-reading) · [changed-words (1)](#changed-words) · [choice (1)](#choice) · [constraints (4)](#constraints) · [continuation (2)](#continuation) · [copy-orders (4)](#copy-orders) · [counted-words (1)](#counted-words) · [day-letters (1)](#day-letters) · [day-register (1)](#day-register) · [disputed-runs/chapter-57 (1)](#disputed-runschapter-57) · [disputed-runs (1)](#disputed-runs) · [dotted-verse (1)](#dotted-verse) · [doubled-letters (1)](#doubled-letters) · [equal-names (1)](#equal-names) · [five-modes-rhyme (1)](#five-modes-rhyme) · [forty-two-verses (1)](#forty-two-verses) · [fourteen (6)](#fourteen) · [fragments (1)](#fragments) · [geometry (1)](#geometry) · [groups-of-ten (1)](#groups-of-ten) · [hidden-claims (1)](#hidden-claims) · [hidden-words-order (1)](#hidden-words-order) · [imagery (1)](#imagery) · [joseph-name (1)](#joseph-name) · [letter-instructions (1)](#letter-instructions) · [letter-meanings (1)](#letter-meanings) · [letter-objects (2)](#letter-objects) · [letter-openings (1)](#letter-openings) · [letter-points (2)](#letter-points) · [letter-rank (1)](#letter-rank) · [letter-recipes (1)](#letter-recipes) · [letter-streams (6)](#letter-streams) · [line-acrostics (1)](#line-acrostics) · [loose-paraphrase (1)](#loose-paraphrase) · [lost-words (1)](#lost-words) · [machine (19)](#machine) · [marked-quotes (1)](#marked-quotes) · [mirrors (1)](#mirrors) · [missing-days (1)](#missing-days) · [name-acrostics (1)](#name-acrostics) · [name-code (1)](#name-code) · [name-fragments (1)](#name-fragments) · [names-modes-rhyme (1)](#names-modes-rhyme) · [names-photographs (1)](#names-photographs) · [names-transfer (1)](#names-transfer) · [nineteen (9)](#nineteen) · [number-objects (1)](#number-objects) · [number-riddles (1)](#number-riddles) · [opening-pointers (1)](#opening-pointers) · [order (4)](#order) · [order-clues (200)](#order-clues) · [paired-invocations (4)](#paired-invocations) · [panj-forms (3)](#panj-forms) · [parallel-composition (1)](#parallel-composition) · [parallel-gaps (1)](#parallel-gaps) · [parallel-tablets (5)](#parallel-tablets) · [persian-modes-rhyme (1)](#persian-modes-rhyme) · [place-letters (1)](#place-letters) · [plaintext (2)](#plaintext) · [products (1)](#products) · [quotation-copies (1)](#quotation-copies) · [quotation-windows (1)](#quotation-windows) · [recipient-clues (1)](#recipient-clues) · [recipient-names (1)](#recipient-names) · [reordered-sets (2)](#reordered-sets) · [restored-runs (1)](#restored-runs) · [second-alphabet (1)](#second-alphabet) · [semantics (1)](#semantics) · [sequence-echo (1)](#sequence-echo) · [shadow-words (1)](#shadow-words) · [short-quotes (1)](#short-quotes) · [switches (1)](#switches) · [tablet-order (40)](#tablet-order) · [text-families (7)](#text-families) · [third-letter (1)](#third-letter) · [three-sources (1)](#three-sources) · [two-counts (1)](#two-counts) · [two-men (1)](#two-men) · [two-names (1)](#two-names) · [two-oceans (1)](#two-oceans) · [unfinished-verses (2)](#unfinished-verses) · [value-pointers (1)](#value-pointers) · [verse-acrostics (1)](#verse-acrostics) · [verse-spans (1)](#verse-spans) · [voice-order (1)](#voice-order) · [weekday (1)](#weekday) · [word-bags (1)](#word-bags) · [word-chains (1)](#word-chains) · [word-steps (1)](#word-steps) · [year-words (1)](#year-words)
 
 ## abjad-weights
 
@@ -14,6 +14,12 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [Can a name retrieve its own numerical entry?](../abjad-weights/name-protocol.md) | [README.md](../abjad-weights/README.md) · [table.md](../fourteen/table.md) · [README.md](../letter-points/README.md) | [1](../test-register.md#original-language-and-manuscript-tests) · [9](../test-register.md#fourteen-stages-of-alif-and-the-recovery-of-names) · [25](../test-register.md#numerical-readings-letter-points-and-an-explicit-comparison-of-two-names) |
 | [Can abjad values serve directly as queryable model weights?](../abjad-weights/protocol.md) | [README.md](../abjad-weights/README.md) | [1](../test-register.md#original-language-and-manuscript-tests) |
+
+## acrostics
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: is there readable language in the first or last letters of any text?](../acrostics/protocol.md) | [README.md](../README.md) · [README.md](../acrostics/README.md) | [110](../test-register.md#acrostics-in-all-texts) |
 
 ## alignments
 
@@ -88,6 +94,18 @@ The middle column shows explicit local links from other Markdown documents, excl
 | [Checking the same passages in another transcription](../alignments/witness-plan.md) | [sentences.md](../alignments/sentences.md) | [53](../test-register.md#equal-sentences-and-the-order-of-their-words) · [witness.py](../alignments/witness.py) |
 | [Is this a repeated instruction or an overlap?](../alignments/witr-plan.md) | [witr.md](../alignments/witr.md) | [67](../test-register.md#the-same-subtraction-in-persian-and-arabic) · [witr.py](../alignments/witr.py) |
 
+## alphabet-ladder
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: the letters for the elements in BB00029 ¶69](../alphabet-ladder/protocol.md) | [README.md](../alphabet-ladder/README.md) | [129](../test-register.md#the-letters-for-the-four-elements-in-bb00029-69-in-four-typed-texts) |
+
+## aminah
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Which name is fourteen more?](../aminah/plan.md) | — | — |
+
 ## aqdas
 
 | Plan or protocol | Linked from | Series and files with the same base name |
@@ -99,6 +117,18 @@ The middle column shows explicit local links from other Markdown documents, excl
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
 | [Can a question locate the Aqdas paragraph cited by its editors?](../aqdas-question-links/protocol.md) | [README.md](../aqdas-question-links/README.md) | [1](../test-register.md#original-language-and-manuscript-tests) |
+
+## article-rule
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: is a stated number taken without the article?](../article-rule/protocol.md) | [README.md](../README.md) · [README.md](../article-rule/README.md) | [115](../test-register.md#numbers-stated-for-words-with-the-article) |
+
+## asked-sentences
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: sentences that were asked about](../asked-sentences/protocol.md) | [README.md](../README.md) · [README.md](../asked-sentences/README.md) | [101](../test-register.md#sentences-that-believers-asked-about) |
 
 ## attestations
 
@@ -112,11 +142,23 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [Five names in the Báb’s description of Him Whom God shall make manifest](../attribute-pointers/protocol.md) | [README.md](../attribute-pointers/README.md) | [1](../test-register.md#original-language-and-manuscript-tests) |
 
+## bab-answers
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: the Báb’s answers about sentences](../bab-answers/protocol.md) | [README.md](../README.md) · [README.md](../bab-answers/README.md) | [102](../test-register.md#the-bábs-answers-about-sentences) |
+
 ## bab-clue
 
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
 | [Can the Báb’s initial-letter device recover the Temple?](../bab-clue/protocol.md) | [README.md](../bab-clue/README.md) | [1](../test-register.md#original-language-and-manuscript-tests) |
+
+## bab-quoted
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: whom does Bahá’u’lláh find in the Báb’s words?](../bab-quoted/protocol.md) | [README.md](../README.md) · [README.md](../bab-quoted/README.md) | [106](../test-register.md#how-baháulláh-reads-the-bábs-words-when-he-quotes-them) |
 
 ## bab-sequences
 
@@ -130,6 +172,18 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [BB00678 proposed diagonal, conditional test](../bab-structure/matrix-plan.md) | [README.md](../bab-structure/README.md) | [19](../test-register.md#six-prayer-headings-alphabetic-visitations-and-word-predictions) |
 | [witness-plan](../bab-structure/witness-plan.md) | [README.md](../bab-structure/README.md) | [19](../test-register.md#six-prayer-headings-alphabetic-visitations-and-word-predictions) |
+
+## badi-print
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: the printed *Kitáb-i-Badí‘* at the places where the Báb’s numbers are quoted](../badi-print/protocol.md) | [README.md](../badi-print/README.md) | [128](../test-register.md#the-printed-kitáb-i-badí-at-the-places-where-baháulláh-quotes-the-bábs-numbers) |
+
+## baha-modes-rhyme
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: do Bahá’u’lláh’s prayers and tablets end in the letters of the Báb’s modes?](../baha-modes-rhyme/protocol.md) | [README.md](../baha-modes-rhyme/README.md) | [132](../test-register.md#do-baháulláhs-prayers-and-tablets-end-in-the-letters-of-the-bábs-modes) |
 
 ## bayan-gate-retrieval
 
@@ -175,6 +229,12 @@ The middle column shows explicit local links from other Markdown documents, excl
 | [Control for an apparent hit in the manuscript](../calendar-turn/formula-plan.md) | [additional.md](../calendar-turn/additional.md) · [counts.md](../calendar-turn/counts.md) · [review.md](../calendar-turn/review.md) | [84](../test-register.md#calendar-divisions-and-a-turn-at-the-third-month) · [85](../test-register.md#blind-title-forecasts-on-manuscript-pages) · [86](../test-register.md#testing-the-position-of-a-calendar-turn) |
 | [Does a division in the year tell us when to change direction?](../calendar-turn/plan.md) | [counts.md](../calendar-turn/counts.md) · [review.md](../calendar-turn/review.md) · [screening.md](../calendar-turn/screening.md) | [84](../test-register.md#calendar-divisions-and-a-turn-at-the-third-month) · [85](../test-register.md#blind-title-forecasts-on-manuscript-pages) · [86](../test-register.md#testing-the-position-of-a-calendar-turn) |
 
+## changed-word-reading
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: the changed-word reading at full scale (fixed before the held-out chapters were aligned)](../changed-word-reading/protocol.md) | [README.md](../changed-word-reading/README.md) | [87](../test-register.md#changed-words-two-texts-and-forty-two-verses-in-the-commentary-on-joseph) |
+
 ## changed-words
 
 | Plan or protocol | Linked from | Series and files with the same base name |
@@ -212,17 +272,65 @@ The middle column shows explicit local links from other Markdown documents, excl
 | [Who was to copy the book?](../copy-orders/plan.md) | [README.md](../copy-orders/README.md) · [two-ends.md](../index-table/two-ends.md) | [32](../test-register.md#the-two-copying-directions-the-travellers-and-the-order-of-names) |
 | [Does a reference from one gate to its neighbour reflect an older sentence?](../copy-orders/roots-plan.md) | [roots.md](../copy-orders/roots.md) | [32](../test-register.md#the-two-copying-directions-the-travellers-and-the-order-of-names) · [roots.json](../copy-orders/roots.json) · [roots.py](../copy-orders/roots.py) |
 
+## counted-words
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: which words carry a figure?](../counted-words/protocol.md) | [README.md](../README.md) · [README.md](../counted-words/README.md) | [105](../test-register.md#which-words-carry-a-figure) |
+
+## day-letters
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: who is “that Letter” on days 11, 12 and 14 of the Book of Five Modes?](../day-letters/protocol.md) | [README.md](../README.md) · [README.md](../day-letters/README.md) | [127](../test-register.md#who-is-that-letter-on-days-11-12-and-14-of-the-book-of-five-modes) |
+
+## day-register
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: does the Báb’s register for each day describe the text of that day?](../day-register/protocol.md) | [README.md](../README.md) · [README.md](../day-register/README.md) | [92](../test-register.md#the-bábs-daily-register-and-the-book-of-five-modes) |
+
+## disputed-runs/chapter-57
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: the two places in chapter 57](../disputed-runs/chapter-57/protocol.md) | [README.md](../disputed-runs/chapter-57/README.md) | [126](../test-register.md#the-three-disputed-runs-of-the-commentary-on-joseph-that-were-not-found-or-placed) |
+
+## disputed-runs
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: what INBA 3 has where the two typed texts of the commentary disagree](../disputed-runs/protocol.md) | [README.md](../disputed-runs/README.md) | [123](../test-register.md#typed-restorations-of-the-qurán-where-the-two-texts-of-the-commentary-on-joseph-disagree) |
+
 ## dotted-verse
 
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
 | [Can the devices named in a tablet be detected in running text?](../dotted-verse/plan.md) | [README.md](../dotted-verse/README.md) | [22](../test-register.md#scriptural-echoes-literary-devices-and-parallel-readings) |
 
+## doubled-letters
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: is a doubled letter counted once or twice?](../doubled-letters/protocol.md) | [README.md](../README.md) · [README.md](../doubled-letters/README.md) | [125](../test-register.md#doubled-letters-in-stated-numbers) |
+
 ## equal-names
 
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
 | [Does a first word supply the number of the second?](../equal-names/protocol.md) | [evidence.md](../equal-names/evidence.md) · [reproduce.md](../equal-names/reproduce.md) | [37](../test-register.md#equal-numbers-the-square-of-eleven-and-the-next-word) |
+
+## five-modes-rhyme
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: rhyme at paragraph ends across the five modes](../five-modes-rhyme/protocol.md) | [README.md](../five-modes-rhyme/README.md) | [130](../test-register.md#rhyme-at-paragraph-ends-across-the-five-modes-of-the-book-of-five-modes) |
+
+## forty-two-verses
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: do the manuscript’s verse marks give forty-two verses to a chapter?](../forty-two-verses/protocol.md) | [README.md](../forty-two-verses/README.md) | [87](../test-register.md#changed-words-two-texts-and-forty-two-verses-in-the-commentary-on-joseph) |
 
 ## fourteen
 
@@ -253,6 +361,12 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [A test of the Báb’s “head of each ten” in three original-language passages](../groups-of-ten/protocol.md) | [README.md](../README.md) · [README.md](../groups-of-ten/README.md) · [follow-up.md](../groups-of-ten/follow-up.md) | [8](../test-register.md#groups-of-ten-and-decimal-letters) |
 
+## hidden-claims
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: what the authors say is hidden in words](../hidden-claims/protocol.md) | [README.md](../README.md) · [README.md](../hidden-claims/README.md) | [103](../test-register.md#what-the-authors-say-is-hidden-in-words) |
+
 ## hidden-words-order
 
 | Plan or protocol | Linked from | Series and files with the same base name |
@@ -265,12 +379,55 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [A blind test of imagery, vocabulary and order](../imagery/protocol.md) | [README.md](../imagery/README.md) · [reproduce.md](../imagery/reproduce.md) · [second.md](../imagery/second.md) · [selected.md](../imagery/selected.md) | [11](../test-register.md#reading-order-in-marked-letters-anagrams-and-stages) |
 
+## joseph-name
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: who is Joseph?](../joseph-name/protocol.md) | [README.md](../README.md) · [README.md](../joseph-name/README.md) | [107](../test-register.md#whom-the-authors-call-joseph) |
+
+## letter-instructions
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: instructions to read letters or numbers](../letter-instructions/protocol.md) | [README.md](../README.md) · [README.md](../letter-instructions/README.md) | [104](../test-register.md#instructions-to-take-letters-out-of-a-text) |
+
+## letter-meanings
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: are the Báb’s letter meanings the key to Bahá’u’lláh’s?](../letter-meanings/protocol.md) | [README.md](../README.md) · [README.md](../letter-meanings/README.md) | [95](../test-register.md#the-bábs-letter-meanings-as-a-key-to-baháulláhs) |
+
+## letter-objects
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol, second part: the other 446 passages](../letter-objects/protocol-2.md) | [README.md](../README.md) · [README.md](../letter-objects/README.md) | [118](../test-register.md#whose-words-baháulláh-takes-apart-by-letters) · [119](../test-register.md#whose-words-baháulláh-takes-apart-by-letters-the-whole-frame) |
+| [Protocol: whose words does Bahá’u’lláh take apart by letters?](../letter-objects/protocol.md) | [README.md](../README.md) · [README.md](../letter-objects/README.md) | [118](../test-register.md#whose-words-baháulláh-takes-apart-by-letters) · [119](../test-register.md#whose-words-baháulláh-takes-apart-by-letters-the-whole-frame) |
+
+## letter-openings
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: the multiples of 171 on openings that were not used to find them](../letter-openings/protocol.md) | [README.md](../README.md) · [README.md](../letter-openings/README.md) | [89](../test-register.md#chapter-openings-and-the-number-171-in-two-manuscripts) |
+
 ## letter-points
 
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
 | [When a number constrains the points of a letter](../letter-points/plan.md) | [README.md](../letter-points/README.md) | [25](../test-register.md#numerical-readings-letter-points-and-an-explicit-comparison-of-two-names) |
 | [Before reading the other grids](../letter-points/witness-plan.md) | [README.md](../letter-points/README.md) · [witnesses.md](../letter-points/witnesses.md) | [25](../test-register.md#numerical-readings-letter-points-and-an-explicit-comparison-of-two-names) |
+
+## letter-rank
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: does the order of letters follow the order of rank?](../letter-rank/protocol.md) | [README.md](../README.md) · [README.md](../letter-rank/README.md) | [99](../test-register.md#the-order-of-letters-and-the-order-of-rank) |
+
+## letter-recipes
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: do the letters of a name give the four elements in order?](../letter-recipes/protocol.md) | [README.md](../README.md) · [README.md](../letter-recipes/README.md) | [98](../test-register.md#letters-as-amounts-of-the-four-elements) |
 
 ## letter-streams
 
@@ -282,6 +439,24 @@ The middle column shows explicit local links from other Markdown documents, excl
 | [Alphabetic rhyme without a repeated marker](../letter-streams/rhyme-plan.md) | [visits.md](../letter-streams/visits.md) | [19](../test-register.md#six-prayer-headings-alphabetic-visitations-and-word-predictions) · [rhyme.json](../letter-streams/rhyme.json) · [rhyme.py](../letter-streams/rhyme.py) |
 | [Does the third prayer spell out the headings of all six?](../letter-streams/six-plan.md) | [six.md](../letter-streams/six.md) | [19](../test-register.md#six-prayer-headings-alphabetic-visitations-and-word-predictions) · [six.json](../letter-streams/six.json) · [six.py](../letter-streams/six.py) |
 | [Can the Báb’s visitations supply the words as well as the order?](../letter-streams/visits-plan.md) | [visits.md](../letter-streams/visits.md) | [19](../test-register.md#six-prayer-headings-alphabetic-visitations-and-word-predictions) · [visits.json](../letter-streams/visits.json) · [visits.py](../letter-streams/visits.py) |
+
+## line-acrostics
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: do the first or last letters of manuscript lines spell anything?](../line-acrostics/protocol.md) | [README.md](../README.md) · [README.md](../line-acrostics/README.md) | [112](../test-register.md#acrostics-in-the-lines-and-pages-of-manuscripts) |
+
+## loose-paraphrase
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: the Báb’s changed words in looser Qur’ánic paraphrase](../loose-paraphrase/protocol.md) | [README.md](../loose-paraphrase/README.md) | [124](../test-register.md#the-bábs-changed-words-in-looser-quránic-paraphrase) |
+
+## lost-words
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: does Bahá’u’lláh quote words of the Báb that no known text has?](../lost-words/protocol.md) | [README.md](../README.md) · [README.md](../lost-words/README.md) | [109](../test-register.md#words-of-the-bábs-known-only-from-baháulláh) |
 
 ## machine
 
@@ -307,17 +482,53 @@ The middle column shows explicit local links from other Markdown documents, excl
 | [Does the ordinary written count survive a broader check?](../machine/switch-benchmark-plan.md) | [switches.md](../machine/switches.md) | [46](../test-register.md#which-instructions-change-how-all-things-are-counted) · [switch-benchmark.json](../machine/switch-benchmark.json) |
 | [What actually changes a count?](../machine/switch-plan.md) | — | — |
 
+## marked-quotes
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: the Báb’s words that name a letter or number, as Bahá’u’lláh takes them up](../marked-quotes/protocol.md) | [README.md](../README.md) · [README.md](../marked-quotes/README.md) | [117](../test-register.md#the-bábs-words-that-name-a-letter-or-number-as-baháulláh-takes-them-up) |
+
 ## mirrors
 
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
 | [Can the first of nineteen passages serve as a word key?](../mirrors/protocol.md) | [README.md](../mirrors/README.md) | [2](../test-register.md#more-tests-in-the-original-writings) |
 
+## missing-days
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: is a piece of a missing day among the Báb’s other texts?](../missing-days/protocol.md) | [README.md](../README.md) · [README.md](../missing-days/README.md) | [93](../test-register.md#the-missing-days-of-the-book-of-five-modes-and-the-rule-of-two-oceans) |
+
+## name-acrostics
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: do the lines of a poem or the paragraphs of a tablet spell a name?](../name-acrostics/protocol.md) | [README.md](../README.md) · [README.md](../name-acrostics/README.md) | [113](../test-register.md#names-in-the-lines-of-poems-and-the-paragraphs-of-tablets) |
+
+## name-code
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: names written with “before” and “after”](../name-code/protocol.md) | [README.md](../README.md) · [README.md](../name-code/README.md) | [96](../test-register.md#names-spelled-by-called-letters) |
+
 ## name-fragments
 
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
 | [Can a divine name select a fragment?](../name-fragments/protocol.md) | [README.md](../name-fragments/README.md) · [reproduce.md](../name-fragments/reproduce.md) · [wide.md](../name-fragments/wide.md) | [14](../test-register.md#names-total-values-and-permitted-letters) |
+
+## names-modes-rhyme
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: do the endings of the Five Modes carry over to the Book of Names?](../names-modes-rhyme/protocol.md) | [README.md](../names-modes-rhyme/README.md) | [131](../test-register.md#do-the-endings-of-the-five-modes-carry-over-to-the-book-of-names) |
+
+## names-photographs
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: the three derived names in the photographs of INBA 29](../names-photographs/protocol.md) | [README.md](../README.md) · [README.md](../names-photographs/README.md) | [120](../test-register.md#the-three-derived-names-of-the-book-of-names-read-in-the-photographs) |
 
 ## names-transfer
 
@@ -339,6 +550,18 @@ The middle column shows explicit local links from other Markdown documents, excl
 | [Do the bodies of nineteen prayers preserve the named letters?](../nineteen/protocol.md) | [other.md](../nineteen/other.md) · [reproduce.md](../nineteen/reproduce.md) | [16](../test-register.md#letter-prayers-distance-and-word-choice) |
 | [A test of the structure found in BB00116](../nineteen/square-plan.md) | [reproduce.md](../nineteen/reproduce.md) | [square.json](../nineteen/square.json) · [square.py](../nineteen/square.py) |
 
+## number-objects
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: whose words does Bahá’u’lláh count by number?](../number-objects/protocol.md) | [README.md](../README.md) · [README.md](../number-objects/README.md) | [121](../test-register.md#whose-words-baháulláh-counts-by-number) |
+
+## number-riddles
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: the Báb’s number riddles](../number-riddles/protocol.md) | [README.md](../README.md) · [README.md](../number-riddles/README.md) | [97](../test-register.md#the-bábs-number-riddles) |
+
 ## opening-pointers
 
 | Plan or protocol | Linked from | Series and files with the same base name |
@@ -352,7 +575,7 @@ The middle column shows explicit local links from other Markdown documents, excl
 | [Can the Temple order words without the labels?](../order/letters-plan.md) | [README.md](../order/README.md) · [reproduce.md](../order/reproduce.md) | [11](../test-register.md#reading-order-in-marked-letters-anagrams-and-stages) |
 | [What do the four letters in the other record identify?](../order/mahdi-plan.md) | [README.md](../order/README.md) · [reproduce.md](../order/reproduce.md) | [11](../test-register.md#reading-order-in-marked-letters-anagrams-and-stages) · [mahdi.json](../order/mahdi.json) · [mahdi.py](../order/mahdi.py) |
 | [Which order would another passage predict?](../order/protocol.md) | [README.md](../order/README.md) · [anagram.md](../order/anagram.md) · [reproduce.md](../order/reproduce.md) · [stages.md](../order/stages.md) | [11](../test-register.md#reading-order-in-marked-letters-anagrams-and-stages) |
-| [Can the title order four attributes?](../order/temple-plan.md) | [README.md](../order/README.md) · [reproduce.md](../order/reproduce.md) | [11](../test-register.md#reading-order-in-marked-letters-anagrams-and-stages) · [temple.json](../order/temple.json) · [temple.py](../order/temple.py) |
+| [Can the title order four attributes?](../order/temple-plan.md) | [README.md](../letter-meanings/README.md) · [README.md](../order/README.md) · [reproduce.md](../order/reproduce.md) | [11](../test-register.md#reading-order-in-marked-letters-anagrams-and-stages) · [95](../test-register.md#the-bábs-letter-meanings-as-a-key-to-baháulláhs) · [temple.json](../order/temple.json) · [temple.py](../order/temple.py) |
 
 ## order-clues
 
@@ -598,6 +821,18 @@ The middle column shows explicit local links from other Markdown documents, excl
 | [Do other addresses to rulers have a second form?](../parallel-tablets/royal-plan.md) | [controls.md](../parallel-tablets/controls.md) | [30](../test-register.md#two-forms-of-the-address-from-prison-and-parallel-answers-on-assistance) |
 | [Could a copyist lose the alternating passages?](../parallel-tablets/skip-plan.md) | [skips.md](../parallel-tablets/skips.md) | [30](../test-register.md#two-forms-of-the-address-from-prison-and-parallel-answers-on-assistance) |
 
+## persian-modes-rhyme
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: do Bahá’u’lláh’s Persian prayers and tablets end in letters of their own?](../persian-modes-rhyme/protocol.md) | [README.md](../persian-modes-rhyme/README.md) | [133](../test-register.md#do-baháulláhs-persian-prayers-and-tablets-end-in-letters-of-their-own) |
+
+## place-letters
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: places named by a letter](../place-letters/protocol.md) | [README.md](../README.md) · [README.md](../place-letters/README.md) | [100](../test-register.md#places-named-by-a-letter) |
+
 ## plaintext
 
 | Plan or protocol | Linked from | Series and files with the same base name |
@@ -611,11 +846,29 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [Whole-word products before interpretation](../products/plan.md) | [earlier.md](../products/earlier.md) · [results.md](../products/results.md) | [36](../test-register.md#the-two-ring-passages-five-gates-and-the-order-of-quotations) |
 
+## quotation-copies
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Which copy do the quotations follow? Rules fixed in advance](../quotation-copies/protocol.md) | [README.md](../quotation-copies/README.md) | [88](../test-register.md#which-copy-of-the-commentary-on-joseph-the-quotations-follow) |
+
 ## quotation-windows
 
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
 | [Before testing the words around a Qur’ánic quotation](../quotation-windows/plan.md) | [README.md](../quotation-windows/README.md) · [rules.md](../quotation-windows/rules.md) | [22](../test-register.md#scriptural-echoes-literary-devices-and-parallel-readings) |
+
+## recipient-clues
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: reading the recipient’s name from the tablet](../recipient-clues/protocol.md) | [README.md](../README.md) · [README.md](../recipient-clues/README.md) | [91](../test-register.md#reading-the-recipients-name-from-the-call-in-a-tablet) |
+
+## recipient-names
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: is the recipient’s name spelled in the letters of a tablet?](../recipient-names/protocol.md) | [README.md](../README.md) · [README.md](../recipient-names/README.md) | [90](../test-register.md#the-recipients-name-in-the-letters-values-and-opening-words-of-a-text) |
 
 ## reordered-sets
 
@@ -623,6 +876,12 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [Calibrate the one positive screen before opening the reserve](../reordered-sets/control-plan.md) | [README.md](../reordered-sets/README.md) | [22](../test-register.md#scriptural-echoes-literary-devices-and-parallel-readings) |
 | [Do the writings systematically cycle through the possible orders of a set?](../reordered-sets/plan.md) | [README.md](../reordered-sets/README.md) | [22](../test-register.md#scriptural-echoes-literary-devices-and-parallel-readings) |
+
+## restored-runs
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: does the typed INBA 3 restore the Qur’án where both typed texts agree?](../restored-runs/protocol.md) | [README.md](../restored-runs/README.md) | [122](../test-register.md#typed-restorations-of-the-qurán-where-both-texts-of-the-commentary-on-joseph-agree) |
 
 ## second-alphabet
 
@@ -647,6 +906,12 @@ The middle column shows explicit local links from other Markdown documents, excl
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
 | [Predict a word the Báb leaves unnamed](../shadow-words/plan.md) | [README.md](../shadow-words/README.md) | [23](../test-register.md#two-alphabets-an-unnamed-epithet-and-a-quotation-in-the-seven-valleys) |
+
+## short-quotes
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: short quotations of the Báb in Bahá’u’lláh’s texts](../short-quotes/protocol.md) | [README.md](../README.md) · [README.md](../short-quotes/README.md) | [116](../test-register.md#short-quotations-of-the-báb-in-baháulláhs-texts) |
 
 ## switches
 
@@ -729,11 +994,23 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [Two operations in an answer to Shaykh Náṣir](../two-counts/plan.md) | [README.md](../two-counts/README.md) | [25](../test-register.md#numerical-readings-letter-points-and-an-explicit-comparison-of-two-names) |
 
+## two-men
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: the parable of the two men and the letter Wáw](../two-men/protocol.md) | [README.md](../README.md) · [README.md](../two-men/README.md) · [addendum.md](../two-men/addendum.md) | [108](../test-register.md#the-parable-of-the-two-men) |
+
 ## two-names
 
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
 | [Can the Báb's list supply two words in order?](../two-names/protocol.md) | [README.md](../two-names/README.md) | [36](../test-register.md#the-two-ring-passages-five-gates-and-the-order-of-quotations) |
+
+## two-oceans
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: does the Báb’s rule of two oceans predict how Bahá’u’lláh explains a word?](../two-oceans/protocol.md) | [README.md](../README.md) · [README.md](../two-oceans/README.md) | [94](../test-register.md#the-rule-of-two-oceans-and-baháulláhs-explanations) |
 
 ## unfinished-verses
 
@@ -748,11 +1025,23 @@ The middle column shows explicit local links from other Markdown documents, excl
 |---|---|---|
 | [Fixed scoring procedure](../value-pointers/protocol.md) | [README.md](../value-pointers/README.md) | [1](../test-register.md#original-language-and-manuscript-tests) |
 
+## verse-acrostics
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: do the first letters of the verses of the commentary on Joseph spell anything?](../verse-acrostics/protocol.md) | [README.md](../README.md) · [README.md](../verse-acrostics/README.md) | [111](../test-register.md#verse-acrostics-in-the-commentary-on-joseph) |
+
 ## verse-spans
 
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
 | [A second check on the recitations](../verse-spans/witness-plan.md) | [witnesses.md](../verse-spans/witnesses.md) | [29](../test-register.md#three-passages-in-the-commentary-on-joseph) |
+
+## voice-order
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Could a reader restore all four sections from their endings alone?](../voice-order/plan.md) | — | — |
 
 ## weekday
 
@@ -777,3 +1066,9 @@ The middle column shows explicit local links from other Markdown documents, excl
 | Plan or protocol | Linked from | Series and files with the same base name |
 |---|---|---|
 | [Does the word just read point to the next word?](../word-steps/protocol.md) | [README.md](../word-steps/README.md) · [reproduce.md](../word-steps/reproduce.md) | [13](../test-register.md#using-the-current-word-to-choose-the-next-word) |
+
+## year-words
+
+| Plan or protocol | Linked from | Series and files with the same base name |
+|---|---|---|
+| [Protocol: do words in a tablet add up to its year?](../year-words/protocol.md) | [README.md](../README.md) · [README.md](../year-words/README.md) | [114](../test-register.md#years-in-the-words-of-dated-texts-and-after-a-while) |

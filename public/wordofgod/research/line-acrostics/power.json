@@ -1,0 +1,264 @@
+{
+ "volumes": [
+  {
+   "volume": "INBA 1",
+   "sha256": "e60c48795c18d7f87ee474d74e05880fff81a6ec0e17b16e61fcd085faf850a6",
+   "pages": 88,
+   "lines": 1583
+  },
+  {
+   "volume": "INBA 3",
+   "sha256": "7d3ac420bb478e3b39873c6dc12775dc2e10483b033e9c26f6d737d093937189",
+   "pages": 232,
+   "lines": 5958
+  },
+  {
+   "volume": "INBA 29",
+   "sha256": "4b66895c7ad2398447f46a7b99255b798ff3dc0b430d50fd559dceb993862bcc",
+   "pages": 657,
+   "lines": 12539
+  },
+  {
+   "volume": "INBA 49",
+   "sha256": "da3cf6ed09568b121896f1beea530f6324a5d02ec180054a60e7b7caed200192",
+   "pages": 363,
+   "lines": 5206
+  },
+  {
+   "volume": "INBA 53",
+   "sha256": "304e81e0bd0b517aa965032f13d7b36dacfbaf64cabb728fe6c40746f67fac4a",
+   "pages": 428,
+   "lines": 9367
+  },
+  {
+   "volume": "INBA 62",
+   "sha256": "1a9a5f093ed47f4655da50ab9362791f864c505181340743e1ef269348bd29cd",
+   "pages": 328,
+   "lines": 7087
+  },
+  {
+   "volume": "INBA 67",
+   "sha256": "775b05e49154970888e5153289e235785abfa1a2805ea242fd876f776edb3498",
+   "pages": 272,
+   "lines": 4480
+  },
+  {
+   "volume": "INBA 69",
+   "sha256": "78722371b0463d991702fefebd2a49abc0b1dd3048f236162ea8bc541850a1c5",
+   "pages": 415,
+   "lines": 7015
+  },
+  {
+   "volume": "INBA 82",
+   "sha256": "160344bd96ec3cbc797c0feb820461b0031578a4394275a3bd06f12360dafad3",
+   "pages": 202,
+   "lines": 2637
+  },
+  {
+   "volume": "INBA 86",
+   "sha256": "7ede624c77c9ca15eae87feed716ec09f3b2d569f11c3cbef9d3eb9444621bc2",
+   "pages": 195,
+   "lines": 2738
+  },
+  {
+   "volume": "INBA 91",
+   "sha256": "f2a110264b62b3ab745e5c53a9f316702d2b5fa8b3c6f791bb2caed4045a5a32",
+   "pages": 199,
+   "lines": 2477
+  }
+ ],
+ "thresholds": {
+  "INBA 1 LF": 20.44,
+  "INBA 1 PF": 21.32,
+  "INBA 3 LF": 23.46,
+  "INBA 3 PF": 23.78,
+  "INBA 29 LF": 25.51,
+  "INBA 29 PF": 22.37,
+  "INBA 49 LF": 23.5,
+  "INBA 49 PF": 22.21,
+  "INBA 53 LF": 23.3,
+  "INBA 53 PF": 22.16,
+  "INBA 62 LF": 23.34,
+  "INBA 62 PF": 20.54,
+  "INBA 67 LF": 24.9,
+  "INBA 67 PF": 23.03,
+  "INBA 69 LF": 25.35,
+  "INBA 69 PF": 22.4,
+  "INBA 82 LF": 24.8,
+  "INBA 82 PF": 18.91,
+  "INBA 86 LF": 24.94,
+  "INBA 86 PF": 22.78,
+  "INBA 91 LF": 26.73,
+  "INBA 91 PF": 20.08
+ },
+ "rows": [
+  {
+   "family": "LF",
+   "length": 12,
+   "noise": 0,
+   "found": 56,
+   "runs": 400
+  },
+  {
+   "family": "LF",
+   "length": 12,
+   "noise": 0.1,
+   "found": 20,
+   "runs": 400
+  },
+  {
+   "family": "LF",
+   "length": 16,
+   "noise": 0,
+   "found": 174,
+   "runs": 400
+  },
+  {
+   "family": "LF",
+   "length": 16,
+   "noise": 0.1,
+   "found": 74,
+   "runs": 400
+  },
+  {
+   "family": "LF",
+   "length": 20,
+   "noise": 0,
+   "found": 297,
+   "runs": 400
+  },
+  {
+   "family": "LF",
+   "length": 20,
+   "noise": 0.1,
+   "found": 123,
+   "runs": 400
+  },
+  {
+   "family": "LF",
+   "length": 25,
+   "noise": 0,
+   "found": 350,
+   "runs": 400
+  },
+  {
+   "family": "LF",
+   "length": 25,
+   "noise": 0.1,
+   "found": 162,
+   "runs": 400
+  },
+  {
+   "family": "LF",
+   "length": 30,
+   "noise": 0,
+   "found": 379,
+   "runs": 400
+  },
+  {
+   "family": "LF",
+   "length": 30,
+   "noise": 0.1,
+   "found": 218,
+   "runs": 400
+  },
+  {
+   "family": "LF",
+   "length": 40,
+   "noise": 0,
+   "found": 390,
+   "runs": 400
+  },
+  {
+   "family": "LF",
+   "length": 40,
+   "noise": 0.1,
+   "found": 269,
+   "runs": 400
+  },
+  {
+   "family": "PF",
+   "length": 12,
+   "noise": 0,
+   "found": 150,
+   "runs": 400
+  },
+  {
+   "family": "PF",
+   "length": 12,
+   "noise": 0.1,
+   "found": 77,
+   "runs": 400
+  },
+  {
+   "family": "PF",
+   "length": 16,
+   "noise": 0,
+   "found": 292,
+   "runs": 400
+  },
+  {
+   "family": "PF",
+   "length": 16,
+   "noise": 0.1,
+   "found": 147,
+   "runs": 400
+  },
+  {
+   "family": "PF",
+   "length": 20,
+   "noise": 0,
+   "found": 361,
+   "runs": 400
+  },
+  {
+   "family": "PF",
+   "length": 20,
+   "noise": 0.1,
+   "found": 221,
+   "runs": 400
+  },
+  {
+   "family": "PF",
+   "length": 25,
+   "noise": 0,
+   "found": 379,
+   "runs": 400
+  },
+  {
+   "family": "PF",
+   "length": 25,
+   "noise": 0.1,
+   "found": 279,
+   "runs": 400
+  },
+  {
+   "family": "PF",
+   "length": 30,
+   "noise": 0,
+   "found": 396,
+   "runs": 400
+  },
+  {
+   "family": "PF",
+   "length": 30,
+   "noise": 0.1,
+   "found": 306,
+   "runs": 400
+  },
+  {
+   "family": "PF",
+   "length": 40,
+   "noise": 0,
+   "found": 397,
+   "runs": 400
+  },
+  {
+   "family": "PF",
+   "length": 40,
+   "noise": 0.1,
+   "found": 345,
+   "runs": 400
+  }
+ ]
+}

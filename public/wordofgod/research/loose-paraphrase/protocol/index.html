@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/loose-paraphrase/protocol/">
+<meta name="description" content="The gapped alignment, sequences, join score, power check and readers fixed before the held-out chapters were aligned.">
+<title>Protocol: the Báb’s changed words in looser Qur’ánic paraphrase · Word of God</title><link rel="stylesheet" href="../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../">Study home</a><a href="../../../report/">Full report</a><a href="../../../records/index.json">Data index</a><a href="../../../research.zip">Download research</a></nav></header><main><h1>Protocol: the Báb’s changed words in looser Qur’ánic paraphrase</h1>
+<p>Written on 15 December 2026, after tuning the aligner on the development chapters (odd-numbered chapters and chapter 14) and before any held-out chapter (the other even-numbered chapters) was aligned with it. <a href="../frozen.sha256"><code>frozen.sha256</code></a> holds the hashes of <code>loose.py</code> and <code>score.py</code> as they stood when this protocol was written.</p>
+<h2>Question</h2>
+<p>The <a href="../../changed-word-reading/README/">changed-word reading</a> kept only Qur’ánic runs with exactly one substituted word and no gap. Its replacement words did not form a sentence. It named “looser paraphrase that an alignment of exact runs cannot see” as still open, with the reworking of Qur’án 17:42 in chapter 27 as the example. This study asks the same question of the looser paraphrase: read in manuscript order, do the words that the Báb puts into a Qur’ánic sentence when he changes two or more of its words form connected Arabic?</p>
+<h2>Text</h2>
+<p>INBA 3 as typed, corrected at the twelve places that the photographs showed the typist had restored (the corrections of <a href="../../disputed-runs/rerun.py"><code>rerun.py</code></a>), as the <a href="../../disputed-runs/README/">disputed-runs study</a> asks of any rule that counts added or dropped words. The Qur’án file and the spelling rules are those of the changed-word reading.</p>
+<h2>Alignment (frozen in <code>loose.py</code>)</h2>
+<ul>
+<li>Seeds as in the earlier study: three equal words in a row, or four equal words round one free position.</li>
+<li>From each seed, gapped extension in both directions within three diagonals: +1 for an equal word, −1 for a different word, −1.5 for a word on one side only. A direction stops when a whole row falls more than 4 below its best; ties go to the longer path if it ends on an equal word.</li>
+<li>A segment is kept when it has at least six equal words holding at least sixteen letters, at least two differences (substituted, inserted or dropped words), and equal words make up at least 60% of its commentary words. Best score first; no commentary word in two segments.</li>
+<li><strong>Changed words</strong> are the substituted and inserted commentary words of a kept segment. One is set aside when it differs from its Qur’ánic word only by spelling (the earlier rule, or equal once a leading conjunction, <em>lām</em> or article and the long vowels are removed), when it is one Qur’ánic word that the Qur’án file splits in two, or when the five commentary words centred on it stand three or more times in the commentary.</li>
+</ul>
+<p>Development check: the rule finds 17:42 in chapter 27 («باباً … لابتغيتم») and 60 segments in the 57 development chapters, with 111 changed words kept.</p>
+<h2>Sequences and scores (frozen in <code>score.py</code>)</h2>
+<ul>
+<li><strong>Primary:</strong> the kept changed words of the held-out chapters, substituted and inserted, in manuscript order.</li>
+<li><strong>Secondary:</strong> the substituted words only.</li>
+<li><strong>Comparison:</strong> the Qur’ánic words that the substituted words replace, in the same order.</li>
+<li><strong>Join score.</strong> Each segment gives a block of one or more changed words in their own order. Neighbouring words inside a block are the Báb’s own inserted phrase and stand in the commentary by construction, so only the joins between places count: the last word of one block and the first of the next, scored as attested when the pair stands side by side anywhere in the Qur’án or the commentary (the reference pairs of the earlier study). The null shuffles whole blocks 9,999 times (seed 4662). One-sided p. Two sequences are tested (primary, secondary), so the threshold is .025 each (Bonferroni).</li>
+<li><strong>Power.</strong> The same score on contiguous runs of the Arabic <em>Kitáb-i-Aqdas</em>, which is outside the reference pairs, cut into blocks of the observed sizes, at 200 random starting points (seed 4662, 999 shuffles each). A second check puts a 16-word run of the <em>Aqdas</em>, one word per place, at a random point in the primary blocks.</li>
+</ul>
+<p><strong>Changed on the development data before freezing.</strong> A first draft scored every neighbouring pair, as the earlier study did with one word per place. On the development chapters it gave p = .0001 for the primary sequence and for the comparison list too, because words inside one paraphrase are adjacent in the commentary or the Qur’án. That draft was replaced by the join score above, which gives p = .57 on the development chapters. Power there: .82 for a whole sequence of Arabic prose, .06 for a planted 16-place run.</p>
+<h2>Readers</h2>
+<p>Two Claude Opus 5.5 subagents with no tools, no access to this repository and no labels each get five unlabelled lists in a random order fixed by <code>score.py</code>: the primary sequence, three shuffles of it (whole places shuffled, so an inserted phrase stays together) and the comparison list. Each rates each list 0–3 for connectedness, names the most connected, translates the one it names and says whether any list states an action and its object.</p>
+<h2>What counts</h2>
+<ul>
+<li><strong>For a hidden sentence:</strong> the primary or secondary join score passes .025, <strong>and</strong> both readers name the primary list as the most connected. Either one alone is reported as a lead, not a result.</li>
+<li><strong>Against:</strong> neither score passes and neither reader names the primary list. This is reported with the power figure, which says how large a sentence the test could have missed.</li>
+<li>Anything noticed in the words after the scores are run is labelled as noticed afterwards.</li>
+</ul>
+<h2>Not part of this test</h2>
+<p>A search of Bahá’u’lláh’s writings for the changed phrases, and readers who are people. The development chapters’ words were seen while tuning and are not scored.</p>
+</main>
+<footer><a href="../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>

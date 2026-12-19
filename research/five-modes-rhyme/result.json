@@ -1,0 +1,96 @@
+{
+  "days": 12,
+  "sections": 60,
+  "mean_rank_by_R": {
+    "verses": 1.25,
+    "prayers": 2.917,
+    "homilies": 3.375,
+    "fourth mode": 3.75,
+    "Persian": 3.708
+  },
+  "mean_rank_by_R2": {
+    "verses": 1.167,
+    "prayers": 3.458,
+    "homilies": 3.208,
+    "fourth mode": 3.75,
+    "Persian": 3.417
+  },
+  "test_1_verses_rhyme_most": {
+    "mean_rank": 1.25,
+    "p_one_sided": 1.999980000199998e-05,
+    "alpha": 0.025
+  },
+  "test_2_persian_rhymes_least": {
+    "mean_rank": 3.708,
+    "p_one_sided": 0.04367956320436796,
+    "alpha": 0.025
+  },
+  "friedman": {
+    "statistic": 20.517,
+    "p_permutation": 9.99990000099999e-05
+  },
+  "days_where_section_is_highest": {
+    "1": 11,
+    "5": 1
+  },
+  "days_where_section_is_lowest": {
+    "2": 1,
+    "3": 2,
+    "4": 5,
+    "5": 4
+  },
+  "by_mode": {
+    "verses": {
+      "median_R": [
+        0.5513,
+        0.5517
+      ],
+      "mean_R": 0.5177,
+      "mean_R2": 0.2831,
+      "paragraphs": 489,
+      "words": 27014
+    },
+    "prayers": {
+      "median_R": [
+        0.2308,
+        0.2609
+      ],
+      "mean_R": 0.2516,
+      "mean_R2": 0.0731,
+      "paragraphs": 233,
+      "words": 15405
+    },
+    "homilies": {
+      "median_R": [
+        0.1765,
+        0.2
+      ],
+      "mean_R": 0.1872,
+      "mean_R2": 0.077,
+      "paragraphs": 249,
+      "words": 16598
+    },
+    "fourth mode": {
+      "median_R": [
+        0.1667,
+        0.2174
+      ],
+      "mean_R": 0.1792,
+      "mean_R2": 0.042,
+      "paragraphs": 279,
+      "words": 18089
+    },
+    "Persian": {
+      "median_R": [
+        0.1667,
+        0.1667
+      ],
+      "mean_R": 0.1756,
+      "mean_R2": 0.0582,
+      "paragraphs": 244,
+      "words": 19051
+    }
+  },
+  "shuffles": 100000,
+  "seed": 20261216
+}

@@ -1,0 +1,82 @@
+{
+ "BB: invocations": {
+  "recipients": 87,
+  "texts": 110,
+  "texts_that_hit": 15,
+  "recipients_that_hit": 9,
+  "texts_that_also_name_them": 7,
+  "score": 21.45,
+  "chance_mean": 6.66,
+  "p": 0.0003
+ },
+ "BB: not the name with its article": {
+  "recipients": 87,
+  "texts": 110,
+  "texts_that_hit": 8,
+  "recipients_that_hit": 7,
+  "texts_that_also_name_them": 3,
+  "score": 17.08,
+  "chance_mean": 4.46,
+  "p": 0.0003
+ },
+ "BB: without the name Ali": {
+  "recipients": 84,
+  "texts": 107,
+  "texts_that_hit": 13,
+  "recipients_that_hit": 7,
+  "texts_that_also_name_them": 5,
+  "score": 17.12,
+  "chance_mean": 3.65,
+  "p": 0.0001
+ },
+ "BB: without Ali and Amin": {
+  "recipients": 84,
+  "texts": 107,
+  "texts_that_hit": 13,
+  "recipients_that_hit": 7,
+  "texts_that_also_name_them": 5,
+  "score": 17.12,
+  "chance_mean": 3.65,
+  "p": 0.0001
+ },
+ "BH: invocations": {
+  "recipients": 1507,
+  "texts": 3828,
+  "texts_that_hit": 313,
+  "recipients_that_hit": 163,
+  "texts_that_also_name_them": 301,
+  "score": 173.46,
+  "chance_mean": 132.81,
+  "p": 0.0006
+ },
+ "BH: not the name with its article": {
+  "recipients": 1507,
+  "texts": 3828,
+  "texts_that_hit": 198,
+  "recipients_that_hit": 114,
+  "texts_that_also_name_them": 189,
+  "score": 131.36,
+  "chance_mean": 114.87,
+  "p": 0.0723
+ },
+ "BH: without the name Ali": {
+  "recipients": 1327,
+  "texts": 3461,
+  "texts_that_hit": 36,
+  "recipients_that_hit": 33,
+  "texts_that_also_name_them": 25,
+  "score": 67.47,
+  "chance_mean": 20.72,
+  "p": 0.0001
+ },
+ "BH: without Ali and Amin": {
+  "recipients": 1323,
+  "texts": 3454,
+  "texts_that_hit": 33,
+  "recipients_that_hit": 31,
+  "texts_that_also_name_them": 22,
+  "score": 64.31,
+  "chance_mean": 19.87,
+  "p": 0.0001
+ }
+}

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://www.empyrien.com/wordofgod/research/changed-word-reading/manuscript-check/wording-instructions-1/">
+<meta name="description" content="The instructions for reading the first fifteen disputed wordings in photographs of INBA 3.">
+<title>Reading task: which of two wordings stands in an Arabic manuscript? · Word of God</title><link rel="stylesheet" href="../../../../report/report.css"></head>
+<body><header><nav aria-label="Study navigation"><a href="../../../../">Study home</a><a href="../../../../report/">Full report</a><a href="../../../../records/index.json">Data index</a><a href="../../../../research.zip">Download research</a></nav></header><main><h1>Reading task: which of two wordings stands in an Arabic manuscript?</h1>
+<p>You are an independent reader. Fifteen places in a handwritten Arabic manuscript are listed below. At each place two wordings are offered, labelled A and B in random order. One or both come from printed or typed texts; you are not told which, and it does not matter. Your job is to find each place in the photographs of the manuscript and report which wording the scribe wrote: A, B, neither, or cannot tell. Report only what you see in the ink. Nobody needs a particular answer.</p>
+<h2>The manuscript</h2>
+<ul>
+<li>A clear naskh hand, about 22 to 25 lines to a page, written right to left, with few vowel signs. Words are sometimes squeezed at line ends, raised above the line, or inserted above the line as corrections; an inserted word counts as written.</li>
+<li>The text is rhymed Arabic prose. Verses end with a small divider mark like a tiny «ه»; ignore it for this task.</li>
+<li>The &quot;words before&quot; and &quot;words after&quot; given for each place are a crib taken from a typed edition, to help you find the place. The manuscript may differ from the crib by a word or a letter here and there.</li>
+</ul>
+<h2>How to look</h2>
+<ul>
+<li>Render pages or parts of pages with this command (one line):
+<code>render inba3-facsimile.pdf &lt;PDF page&gt; &lt;out.png&gt; &lt;scale&gt; &lt;x0&gt; &lt;y0&gt; &lt;x1&gt; &lt;y1&gt;</code>
+where x0 y0 x1 y1 are fractions of the page from its top-left corner. Scale 14 gives an overview of a whole text block; scale 30 a readable band of several lines; scale 50–70 a tight crop of two lines. On even PDF pages the text block is on the right half of the photograph (x about 0.40–0.87), on odd PDF pages on the left (x about 0.12–0.68); the block runs from about y 0.05 to y 0.92.</li>
+<li>PDF page = written page + 4, except written pages 56–61 are PDF pages 62–67 and written pages 62–63 are PDF pages 60–61. The written page number given for each place comes from the typed edition&#39;s page marks and can be off by a few lines, so the place may be at the foot of the page before or the head of the page after.</li>
+<li>Write your images under the zoom folder named in your assignment (create it if needed). Use the Read tool to look at images.</li>
+<li>First find the line by its surrounding words, then make a tight crop (scale 50–70) of that line with the lines above and below, and decide from the tight crop. Count letter strokes and dots; look above the line for inserted words.</li>
+</ul>
+<h2>What to record</h2>
+<p>For every place:</p>
+<ul>
+<li><code>A</code> or <code>B</code>: the manuscript has that wording at this place (small spelling habits of the scribe aside, such as a missing hamza or missing dots);</li>
+<li><code>neither</code>: the manuscript has something else there; say what;</li>
+<li><code>unclear</code>: you found the place but cannot decide, or you could not find the place.</li>
+</ul>
+<p>Always give your own transcription of the few words the manuscript has at the place, as you read them, including one word before and after.</p>
+<p>Do not use the meaning, the grammar or what would be &quot;correct&quot; Arabic to decide: scribes write ungrammatical things. Decide from the ink. Do not look at any file other than these instructions and manuscript images you render yourself; other files in that work folder hold other people&#39;s answers, and looking at them would spoil the study. Do not use the web.</p>
+<h2>Output</h2>
+<p>Write one JSON file to the path given in your assignment, in this form, and nothing else in that file:</p>
+<pre><code class="language-json">{
+  &quot;reader&quot;: &quot;your reader label&quot;,
+  &quot;places&quot;: [
+    {&quot;id&quot;: &quot;v01&quot;, &quot;reading&quot;: &quot;A&quot;, &quot;as_read&quot;: &quot;the few words as you read them in the manuscript&quot;, &quot;where&quot;: &quot;written page 10, line 14, middle&quot;, &quot;confidence&quot;: &quot;high&quot;, &quot;note&quot;: &quot;&quot;}
+  ]
+}
+</code></pre>
+<p><code>places</code> must contain every id exactly once. <code>confidence</code> is <code>high</code>, <code>medium</code> or <code>low</code>. Then reply with a short plain-text summary: your answer for each place and which were hardest.</p>
+<h2>The places</h2>
+<ul>
+<li><strong>v01</strong>: chapter 4, written page 10 (PDF page 14; the place may run on to the next page or stand on the one before).
+Words before: «قد قدّر الله لأحدهما حول الباب جنّتين من الشجرين»
+Reading A: «مرتفعين»
+Reading B: «المرتفعين»
+Words after: «أحدهما يسقى الماء في الحوضين»</li>
+<li><strong>v02</strong>: chapter 4, written page 10 (PDF page 14; the place may run on to the next page or stand on the one before).
+Words before: «و قد كان له حيتان في إحدى الخليجين فقال»
+Reading A: «لصاحبه»
+Reading B: «لصاحبيه»
+Words after: «الأوّلين إنّكما على الأمر في الآخرين»</li>
+<li><strong>v03</strong>: chapter 28, written page 50 (PDF page 54; the place may run on to the next page or stand on the one before).
+Words before: «و إنّ لك الكرّة بعد هذه الدورة»
+Reading A: «بالحقّ هنالك»
+Reading B: «بالحقّ الأكبر هنالك»
+Words after: «فأظهر من السرّ سرّاً على قدر»</li>
+<li><strong>v04</strong>: chapter 28, written page 50 (PDF page 54; the place may run on to the next page or stand on the one before).
+Words before: «فأظهر من السرّ سرّاً على قدر»
+Reading A: «سمّ الإبرة»
+Reading B: «سمّ من الإبرة»
+Words after: «في الطور الأكبر ليموتنّ الطوريّون في السيناء»</li>
+<li><strong>v05</strong>: chapter 29, written page 53 (PDF page 57; the place may run on to the next page or stand on the one before).
+Words before: «فإنّي و من في الفردوس بالحقّ الأكبر»
+Reading A: «لمشتاقة لنفس»
+Reading B: «لمشتاقة على نفس»
+Words after: «قد قتلت في سبيله»</li>
+<li><strong>v06</strong>: chapter 30, written page 56 (PDF page 62; the place may run on to the next page or stand on the one before).
+Words before: «يوسف أيّها الباب الأكبر أعرض عن»
+Reading A: «هذه الشجرة»
+Reading B: «هذا الشجرة»
+Words after: «المخرجة في الباب على الأرض بغير الحقّ»</li>
+<li><strong>v07</strong>: chapter 54, written page 106 (PDF page 110; the place may run on to the next page or stand on the one before).
+Words before: «هذا العين الصفراء قد قتلناه في هيكل المرئي»
+Reading A: «لما قد قدّر»
+Reading B: «لما قدّر»
+Words after: «الله في الكتاب حظّاً من»</li>
+<li><strong>v08</strong>: chapter 54, written page 106 (PDF page 110; the place may run on to the next page or stand on the one before).
+Words before: «الله في الكتاب حظّاً من»
+Reading A: «أبواه»
+Reading B: «أبويه»
+Words after: «فخشينا أن يرهقهما خلال النار في جمال البهاء»</li>
+<li><strong>v09</strong>: chapter 57, written page 112 (PDF page 116; the place may run on to the next page or stand on the one before).
+Words before: «إنّا نحن تالله الحقّ ما ننطق عن الهوى و ما ننزّل»
+Reading A: «حرفاً في»
+Reading B: «حرفاً من»
+Words after: «ذلك الكتاب إلّا بإذن»</li>
+<li><strong>v10</strong>: chapter 57, written page 112 (PDF page 116; the place may run on to the next page or stand on the one before).
+Words before: «فإنّ سرّ هذا الباب مستور تحت عماء السطر و»
+Reading A: «مرقوم فوق»
+Reading B: «مرقوم ما فوق»
+Words after: «حجاب الستر بأيدي الله»</li>
+<li><strong>v11</strong>: chapter 57, written page 112 (PDF page 116; the place may run on to the next page or stand on the one before).
+Words before: «حجاب الستر بأيدي الله»
+Reading A: «ربّ السرّ و السطر»
+Reading B: «ربّ الستر السطر»
+Words after: «و لقد خلق الله في حول ذلك الباب»</li>
+<li><strong>v12</strong>: chapter 57, written page 113 (PDF page 117; the place may run on to the next page or stand on the one before).
+Words before: «هنالك يحمل عرش الله ملائكة العماء»
+Reading A: «في الأنفس»
+Reading B: «الأنفس في»
+Words after: «الثمان و قد كان الحكم في أمّ الكتاب»</li>
+<li><strong>v13</strong>: chapter 57, written page 113 (PDF page 117; the place may run on to the next page or stand on the one before).
+Words before: «و قد كان الحكم في أمّ الكتاب مشهوداً»
+Reading A: «فسوف»
+Reading B: «فيومئذ»
+Words after: «يعرضون المجرمون على الرحمن في حول العرش»</li>
+<li><strong>v14</strong>: chapter 58, written page 116 (PDF page 120; the place may run on to the next page or stand on the one before).
+Words before: «نصيراً يا بقيّة الله قد»
+Reading A: «فديت»
+Reading B: «أفديت»
+Words after: «بكلّي لك و أرضيت السبّ في سبيلك»</li>
+<li><strong>v15</strong>: chapter 57, written page 112 (PDF page 116; the place may run on to the next page or stand on the one before).
+Words before: «و قدّر الله له سفناً من ياقوتة الرطبة الحمراء»
+Reading A: «و لا يركب»
+Reading B: «لا يركب»
+Words after: «فيها إلّا أهل البهاء بإذن الله العليّ»</li>
+</ul>
+</main>
+<footer><a href="../../../Reproduce/">Reproduction instructions</a> · <a href="https://github.com/empyrien/wordofgod">Source repository</a></footer></body></html>
