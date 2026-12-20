@@ -39,6 +39,14 @@ PROGRAMS = (
         6,
         "middle-answers.csv.gz middle-results.json middle-pairs.csv.gz middle-heads.csv.gz",
     ),
+    ("bounty", 3, "bounty-guesses.csv.gz bounty-sources.json"),
+    (
+        "bounty_score",
+        3,
+        "bounty-answers.csv.gz bounty-results.json bounty-pairs.csv.gz",
+    ),
+    ("reckon", 6, "reckon-guesses.csv.gz reckon-sources.json"),
+    ("reckon_score", 6, "reckon-answers.csv.gz reckon-results.json"),
 )
 
 
