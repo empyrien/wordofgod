@@ -1,0 +1,530 @@
+{
+  "seed_positions": [
+    [
+      "additional-tablets-bahaullah",
+      2337,
+      194,
+      "للئالي"
+    ],
+    [
+      "additional-tablets-bahaullah",
+      2337,
+      203,
+      "بحر"
+    ],
+    [
+      "kitab-i-aqdas",
+      412,
+      3,
+      "بحر"
+    ],
+    [
+      "kitab-i-aqdas",
+      412,
+      10,
+      "لاليٴ"
+    ]
+  ],
+  "totals": {
+    "BRL": {
+      "records": 14,
+      "sea": 1523,
+      "در": 42,
+      "از": 201,
+      "من": 65,
+      "في": 61
+    },
+    "BB": {
+      "records": 651,
+      "sea": 742,
+      "في": 190,
+      "در": 32,
+      "من": 23,
+      "از": 20
+    },
+    "BH": {
+      "records": 11661,
+      "sea": 6104,
+      "از": 779,
+      "در": 117,
+      "في": 215,
+      "من": 292
+    }
+  },
+  "comparisons": {
+    "BRL": {
+      "fixed": {
+        "من": {
+          "after": 1,
+          "before": 2,
+          "pivot": 0
+        },
+        "في": {
+          "after": 2,
+          "before": 1,
+          "pivot": 0
+        },
+        "در": {
+          "after": 1,
+          "before": 0,
+          "pivot": 0
+        },
+        "از": {
+          "after": 0,
+          "before": 2,
+          "pivot": 0
+        },
+        "other": {
+          "after": 6,
+          "before": 2,
+          "pivot": 0
+        },
+        "ar": {
+          "total": 6,
+          "works": 4,
+          "right": 4,
+          "common": 3
+        },
+        "fa": {
+          "total": 3,
+          "works": 2,
+          "right": 3,
+          "common": 2
+        }
+      },
+      "strict": {
+        "من": {
+          "after": 1,
+          "before": 2,
+          "pivot": 0
+        },
+        "في": {
+          "after": 2,
+          "before": 1,
+          "pivot": 0
+        },
+        "در": {
+          "after": 1,
+          "before": 0,
+          "pivot": 0
+        },
+        "از": {
+          "after": 0,
+          "before": 2,
+          "pivot": 0
+        },
+        "other": {
+          "after": 6,
+          "before": 2,
+          "pivot": 0
+        },
+        "ar": {
+          "total": 6,
+          "works": 4,
+          "right": 4,
+          "common": 3
+        },
+        "fa": {
+          "total": 3,
+          "works": 2,
+          "right": 3,
+          "common": 2
+        }
+      },
+      "far": {
+        "من": {
+          "after": 0,
+          "before": 0,
+          "pivot": 0
+        },
+        "في": {
+          "after": 1,
+          "before": 0,
+          "pivot": 0
+        },
+        "در": {
+          "after": 1,
+          "before": 0,
+          "pivot": 0
+        },
+        "از": {
+          "after": 0,
+          "before": 2,
+          "pivot": 0
+        },
+        "other": {
+          "after": 6,
+          "before": 1,
+          "pivot": 0
+        },
+        "ar": {
+          "total": 1,
+          "works": 1,
+          "right": 1,
+          "common": 1
+        },
+        "fa": {
+          "total": 3,
+          "works": 2,
+          "right": 3,
+          "common": 2
+        }
+      },
+      "unique": {
+        "من": {
+          "after": 0,
+          "before": 0,
+          "pivot": 0
+        },
+        "في": {
+          "after": 1,
+          "before": 0,
+          "pivot": 0
+        },
+        "در": {
+          "after": 1,
+          "before": 0,
+          "pivot": 0
+        },
+        "از": {
+          "after": 0,
+          "before": 2,
+          "pivot": 0
+        },
+        "other": {
+          "after": 6,
+          "before": 1,
+          "pivot": 0
+        },
+        "ar": {
+          "total": 1,
+          "works": 1,
+          "right": 1,
+          "common": 1
+        },
+        "fa": {
+          "total": 3,
+          "works": 2,
+          "right": 3,
+          "common": 2
+        }
+      }
+    },
+    "BH": {
+      "fixed": {
+        "من": {
+          "after": 12,
+          "before": 4,
+          "pivot": 0
+        },
+        "في": {
+          "after": 4,
+          "before": 3,
+          "pivot": 0
+        },
+        "در": {
+          "after": 2,
+          "before": 2,
+          "pivot": 0
+        },
+        "از": {
+          "after": 6,
+          "before": 5,
+          "pivot": 0
+        },
+        "other": {
+          "after": 95,
+          "before": 120,
+          "pivot": 0
+        },
+        "ar": {
+          "total": 23,
+          "works": 23,
+          "right": 8,
+          "common": 16
+        },
+        "fa": {
+          "total": 15,
+          "works": 15,
+          "right": 7,
+          "common": 8
+        }
+      },
+      "strict": {
+        "من": {
+          "after": 12,
+          "before": 4,
+          "pivot": 0
+        },
+        "في": {
+          "after": 4,
+          "before": 3,
+          "pivot": 0
+        },
+        "در": {
+          "after": 2,
+          "before": 2,
+          "pivot": 0
+        },
+        "از": {
+          "after": 6,
+          "before": 5,
+          "pivot": 0
+        },
+        "other": {
+          "after": 95,
+          "before": 120,
+          "pivot": 0
+        },
+        "ar": {
+          "total": 23,
+          "works": 23,
+          "right": 8,
+          "common": 16
+        },
+        "fa": {
+          "total": 15,
+          "works": 15,
+          "right": 7,
+          "common": 8
+        }
+      },
+      "far": {
+        "من": {
+          "after": 1,
+          "before": 2,
+          "pivot": 0
+        },
+        "في": {
+          "after": 4,
+          "before": 0,
+          "pivot": 0
+        },
+        "در": {
+          "after": 2,
+          "before": 2,
+          "pivot": 0
+        },
+        "از": {
+          "after": 3,
+          "before": 3,
+          "pivot": 0
+        },
+        "other": {
+          "after": 73,
+          "before": 29,
+          "pivot": 0
+        },
+        "ar": {
+          "total": 7,
+          "works": 7,
+          "right": 6,
+          "common": 5
+        },
+        "fa": {
+          "total": 10,
+          "works": 10,
+          "right": 5,
+          "common": 5
+        }
+      },
+      "unique": {
+        "من": {
+          "after": 1,
+          "before": 2,
+          "pivot": 0
+        },
+        "في": {
+          "after": 3,
+          "before": 0,
+          "pivot": 0
+        },
+        "در": {
+          "after": 1,
+          "before": 2,
+          "pivot": 0
+        },
+        "از": {
+          "after": 2,
+          "before": 3,
+          "pivot": 0
+        },
+        "other": {
+          "after": 68,
+          "before": 28,
+          "pivot": 0
+        },
+        "ar": {
+          "total": 6,
+          "works": 6,
+          "right": 5,
+          "common": 4
+        },
+        "fa": {
+          "total": 8,
+          "works": 8,
+          "right": 4,
+          "common": 5
+        }
+      }
+    },
+    "BB": {
+      "fixed": {
+        "من": {
+          "after": 0,
+          "before": 0,
+          "pivot": 0
+        },
+        "في": {
+          "after": 0,
+          "before": 0,
+          "pivot": 0
+        },
+        "در": {
+          "after": 0,
+          "before": 0,
+          "pivot": 0
+        },
+        "از": {
+          "after": 0,
+          "before": 0,
+          "pivot": 0
+        },
+        "other": {
+          "after": 2,
+          "before": 2,
+          "pivot": 0
+        },
+        "ar": {
+          "total": 0,
+          "works": 0,
+          "right": 0,
+          "common": 0
+        },
+        "fa": {
+          "total": 0,
+          "works": 0,
+          "right": 0,
+          "common": 0
+        }
+      },
+      "strict": {
+        "من": {
+          "after": 0,
+          "before": 0,
+          "pivot": 0
+        },
+        "في": {
+          "after": 0,
+          "before": 0,
+          "pivot": 0
+        },
+        "در": {
+          "after": 0,
+          "before": 0,
+          "pivot": 0
+        },
+        "از": {
+          "after": 0,
+          "before": 0,
+          "pivot": 0
+        },
+        "other": {
+          "after": 2,
+          "before": 2,
+          "pivot": 0
+        },
+        "ar": {
+          "total": 0,
+          "works": 0,
+          "right": 0,
+          "common": 0
+        },
+        "fa": {
+          "total": 0,
+          "works": 0,
+          "right": 0,
+          "common": 0
+        }
+      },
+      "far": {
+        "من": {
+          "after": 0,
+          "before": 0,
+          "pivot": 0
+        },
+        "في": {
+          "after": 0,
+          "before": 0,
+          "pivot": 0
+        },
+        "در": {
+          "after": 0,
+          "before": 0,
+          "pivot": 0
+        },
+        "از": {
+          "after": 0,
+          "before": 0,
+          "pivot": 0
+        },
+        "other": {
+          "after": 2,
+          "before": 1,
+          "pivot": 0
+        },
+        "ar": {
+          "total": 0,
+          "works": 0,
+          "right": 0,
+          "common": 0
+        },
+        "fa": {
+          "total": 0,
+          "works": 0,
+          "right": 0,
+          "common": 0
+        }
+      },
+      "unique": {
+        "من": {
+          "after": 0,
+          "before": 0,
+          "pivot": 0
+        },
+        "في": {
+          "after": 0,
+          "before": 0,
+          "pivot": 0
+        },
+        "در": {
+          "after": 0,
+          "before": 0,
+          "pivot": 0
+        },
+        "از": {
+          "after": 0,
+          "before": 0,
+          "pivot": 0
+        },
+        "other": {
+          "after": 2,
+          "before": 1,
+          "pivot": 0
+        },
+        "ar": {
+          "total": 0,
+          "works": 0,
+          "right": 0,
+          "common": 0
+        },
+        "fa": {
+          "total": 0,
+          "works": 0,
+          "right": 0,
+          "common": 0
+        }
+      }
+    }
+  }
+}
