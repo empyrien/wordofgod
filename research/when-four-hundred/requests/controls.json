@@ -1,0 +1,466 @@
+{
+  "bracketed": 311,
+  "counts": {
+    "AB": {
+      "all": {
+        "correct_after_negation": 3,
+        "corrected": 333,
+        "literal": 330,
+        "missing": 0,
+        "n": 339,
+        "negated": 3
+      },
+      "direct": {
+        "correct_after_negation": 3,
+        "corrected": 100,
+        "literal": 97,
+        "missing": 0,
+        "n": 102,
+        "negated": 3
+      },
+      "indirect": {
+        "correct_after_negation": 0,
+        "corrected": 233,
+        "literal": 233,
+        "missing": 0,
+        "n": 237,
+        "negated": 0
+      }
+    },
+    "BB": {
+      "all": {
+        "correct_after_negation": 9,
+        "corrected": 697,
+        "literal": 688,
+        "missing": 0,
+        "n": 735,
+        "negated": 33
+      },
+      "direct": {
+        "correct_after_negation": 9,
+        "corrected": 664,
+        "literal": 655,
+        "missing": 0,
+        "n": 700,
+        "negated": 33
+      },
+      "indirect": {
+        "correct_after_negation": 0,
+        "corrected": 33,
+        "literal": 33,
+        "missing": 0,
+        "n": 35,
+        "negated": 0
+      }
+    },
+    "BH": {
+      "all": {
+        "correct_after_negation": 623,
+        "corrected": 8520,
+        "literal": 7897,
+        "missing": 0,
+        "n": 8582,
+        "negated": 624
+      },
+      "direct": {
+        "correct_after_negation": 609,
+        "corrected": 5399,
+        "literal": 4790,
+        "missing": 0,
+        "n": 5440,
+        "negated": 609
+      },
+      "indirect": {
+        "correct_after_negation": 14,
+        "corrected": 3121,
+        "literal": 3107,
+        "missing": 0,
+        "n": 3142,
+        "negated": 15
+      }
+    },
+    "BRL": {
+      "all": {
+        "correct_after_negation": 114,
+        "corrected": 1502,
+        "literal": 1388,
+        "missing": 0,
+        "n": 1515,
+        "negated": 116
+      },
+      "direct": {
+        "correct_after_negation": 112,
+        "corrected": 978,
+        "literal": 866,
+        "missing": 0,
+        "n": 986,
+        "negated": 112
+      },
+      "indirect": {
+        "correct_after_negation": 2,
+        "corrected": 524,
+        "literal": 522,
+        "missing": 0,
+        "n": 529,
+        "negated": 4
+      }
+    },
+    "ET": {
+      "all": {
+        "correct_after_negation": 53,
+        "corrected": 1228,
+        "literal": 1175,
+        "missing": 0,
+        "n": 1695,
+        "negated": 70
+      },
+      "direct": {
+        "correct_after_negation": 39,
+        "corrected": 1074,
+        "literal": 1035,
+        "missing": 0,
+        "n": 1510,
+        "negated": 56
+      },
+      "indirect": {
+        "correct_after_negation": 14,
+        "corrected": 154,
+        "literal": 140,
+        "missing": 0,
+        "n": 185,
+        "negated": 14
+      }
+    },
+    "INBA": {
+      "all": {
+        "correct_after_negation": 89,
+        "corrected": 1508,
+        "literal": 1419,
+        "missing": 4,
+        "n": 1570,
+        "negated": 94
+      },
+      "direct": {
+        "correct_after_negation": 86,
+        "corrected": 922,
+        "literal": 836,
+        "missing": 4,
+        "n": 969,
+        "negated": 91
+      },
+      "indirect": {
+        "correct_after_negation": 3,
+        "corrected": 586,
+        "literal": 583,
+        "missing": 0,
+        "n": 601,
+        "negated": 3
+      }
+    },
+    "SA": {
+      "all": {
+        "correct_after_negation": 0,
+        "corrected": 46,
+        "literal": 46,
+        "missing": 0,
+        "n": 67,
+        "negated": 0
+      },
+      "direct": {
+        "correct_after_negation": 0,
+        "corrected": 22,
+        "literal": 22,
+        "missing": 0,
+        "n": 42,
+        "negated": 0
+      },
+      "indirect": {
+        "correct_after_negation": 0,
+        "corrected": 24,
+        "literal": 24,
+        "missing": 0,
+        "n": 25,
+        "negated": 0
+      }
+    },
+    "SK": {
+      "all": {
+        "correct_after_negation": 1,
+        "corrected": 37,
+        "literal": 36,
+        "missing": 0,
+        "n": 80,
+        "negated": 1
+      },
+      "direct": {
+        "correct_after_negation": 0,
+        "corrected": 10,
+        "literal": 10,
+        "missing": 0,
+        "n": 47,
+        "negated": 0
+      },
+      "indirect": {
+        "correct_after_negation": 1,
+        "corrected": 27,
+        "literal": 26,
+        "missing": 0,
+        "n": 33,
+        "negated": 1
+      }
+    },
+    "request_trial": {
+      "all": {
+        "correct_after_negation": 250,
+        "corrected": 2935,
+        "literal": 2685,
+        "missing": 0,
+        "n": 2941,
+        "negated": 250
+      },
+      "direct": {
+        "correct_after_negation": 243,
+        "corrected": 2023,
+        "literal": 1780,
+        "missing": 0,
+        "n": 2026,
+        "negated": 243
+      },
+      "indirect": {
+        "correct_after_negation": 7,
+        "corrected": 912,
+        "literal": 905,
+        "missing": 0,
+        "n": 915,
+        "negated": 7
+      }
+    }
+  },
+  "exceptions": [
+    {
+      "at": "7.4",
+      "cue": "بان",
+      "expected": "ي",
+      "first": "تكفي",
+      "id": "BH02060",
+      "negated": 0,
+      "request": "نسئل"
+    },
+    {
+      "at": "2.58",
+      "cue": "ان",
+      "expected": "ي",
+      "first": "تنبت",
+      "id": "BH01857",
+      "negated": 0,
+      "request": "نسئل"
+    },
+    {
+      "at": "4.49",
+      "cue": "بان",
+      "expected": "ي",
+      "first": "تحفظ",
+      "id": "BH03950",
+      "negated": 0,
+      "request": "نسئل"
+    },
+    {
+      "at": "2.18",
+      "cue": "بان",
+      "expected": "ت",
+      "first": "ينزل",
+      "id": "BH01439",
+      "negated": 0,
+      "request": "اسئلك"
+    },
+    {
+      "at": "2.94",
+      "cue": "ان",
+      "expected": "ت",
+      "first": "كان",
+      "id": "BH06625",
+      "negated": 0,
+      "request": "اسئلك"
+    },
+    {
+      "at": "3.14",
+      "cue": "بان",
+      "expected": "ت",
+      "first": "يقدس",
+      "id": "BH11893",
+      "negated": 0,
+      "request": "اسئلك"
+    }
+  ],
+  "gaps": {
+    "BB": [
+      {
+        "base": "كتب",
+        "both": 46,
+        "id": "BB00002",
+        "long": "1498.21",
+        "paragraphs": 50,
+        "short": "1448.27",
+        "tail": "علي نفس",
+        "tokens": 1484,
+        "without_bracketed": 50,
+        "without_short": 46
+      },
+      {
+        "base": "كتب",
+        "both": 187,
+        "id": "BB00002",
+        "long": "1498.21",
+        "paragraphs": 199,
+        "short": "1697.42",
+        "tail": "علي نفس",
+        "tokens": 6244,
+        "without_bracketed": 199,
+        "without_short": 187
+      },
+      {
+        "base": "كتب",
+        "both": 974,
+        "id": "BB00002",
+        "long": "1498.21",
+        "paragraphs": 1045,
+        "short": "2543.15",
+        "tail": "علي نفس",
+        "tokens": 33484,
+        "without_bracketed": 1045,
+        "without_short": 974
+      },
+      {
+        "base": "نزل",
+        "both": 321,
+        "id": "BB00003",
+        "long": "828.91",
+        "paragraphs": 425,
+        "short": "403.99",
+        "tail": "من عند",
+        "tokens": 27232,
+        "without_bracketed": 395,
+        "without_short": 340
+      },
+      {
+        "base": "نزل",
+        "both": 807,
+        "id": "BB00003",
+        "long": "828.91",
+        "paragraphs": 1006,
+        "short": "1834.27",
+        "tail": "من عند",
+        "tokens": 62608,
+        "without_bracketed": 947,
+        "without_short": 836
+      },
+      {
+        "base": "خلق",
+        "both": 37,
+        "id": "BB00003",
+        "long": "552.25",
+        "paragraphs": 50,
+        "short": "602.2",
+        "tail": "كل شييء بقدرت",
+        "tokens": 3380,
+        "without_bracketed": 46,
+        "without_short": 40
+      },
+      {
+        "base": "خلق",
+        "both": 2044,
+        "id": "BB00003",
+        "long": "3278.49",
+        "paragraphs": 2676,
+        "short": "602.2",
+        "tail": "كل شييء بقدرت",
+        "tokens": 165890,
+        "without_bracketed": 2510,
+        "without_short": 2128
+      },
+      {
+        "base": "خلق",
+        "both": 2135,
+        "id": "BB00003",
+        "long": "3400.57",
+        "paragraphs": 2798,
+        "short": "602.2",
+        "tail": "كل شييء بقدرت",
+        "tokens": 173289,
+        "without_bracketed": 2628,
+        "without_short": 2219
+      },
+      {
+        "base": "خلق",
+        "both": 3075,
+        "id": "BB00003",
+        "long": "4623.47",
+        "paragraphs": 4021,
+        "short": "602.2",
+        "tail": "كل شييء بقدرت",
+        "tokens": 251193,
+        "without_bracketed": 3810,
+        "without_short": 3159
+      },
+      {
+        "base": "بشر",
+        "both": 7,
+        "id": "BB00003",
+        "long": "2968.18",
+        "paragraphs": 9,
+        "short": "2977.75",
+        "tail": "كل خلق",
+        "tokens": 694,
+        "without_bracketed": 9,
+        "without_short": 7
+      },
+      {
+        "base": "خلق",
+        "both": 363,
+        "id": "BB00003",
+        "long": "4871.52",
+        "paragraphs": 451,
+        "short": "5322.54",
+        "tail": "في ملك",
+        "tokens": 29670,
+        "without_bracketed": 423,
+        "without_short": 363
+      }
+    ],
+    "BH": []
+  },
+  "sizes": {
+    "AB": {
+      "tokens": 2104133,
+      "works": 10902
+    },
+    "BB": {
+      "tokens": 1639670,
+      "works": 651
+    },
+    "BH": {
+      "tokens": 4522204,
+      "works": 11677
+    },
+    "BRL": {
+      "tokens": 1289042,
+      "works": 14
+    },
+    "ET": {
+      "tokens": 16275290,
+      "works": 164
+    },
+    "INBA": {
+      "tokens": 1436956,
+      "works": 27
+    },
+    "SA": {
+      "tokens": 1952797,
+      "works": 150
+    },
+    "SK": {
+      "tokens": 2429979,
+      "works": 149
+    }
+  }
+}
