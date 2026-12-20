@@ -9421,3 +9421,169 @@ These counts measure the archived decisions and their reproduction. Source criti
 - **All additional files match.** The follow-up checks earlier output before further reuse. The separate standard-library audit checks arithmetic and principal scores.
 - **Statistical significance** · Descriptive comparison. 17 steps and 46 outputs. Independent reading of 28 tables with 821,185 rows and 18 JSON files.
 - **Previously known?** The reports distinguish open guesses, supplied alternatives and earlier exposure.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+## The table and the two spellings of 888
+
+The Báb’s table contains 888. No instruction was found to supply the missing value of a word in a different text.
+
+### [Does the Báb’s numerical table contain both 488 and 888?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/specificity/README.md)
+
+- **Only the higher amount.** The line with 88 adds 800 across four places. The halfway amount 488 would require an extra operation.
+- **Statistical significance** · Descriptive comparison. One explicit 888 in 107,163 inventory paragraphs. No 488 using the listed spellings.
+- **Previously known?** The manuscript page and the Báb’s instructions precede the test.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does a total of 888 specify the verb for opening?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/specificity/README.md)
+
+- **Sixteen spellings.** Two opening forms share a total with the ornaments of sovereignty. Even the preceding particle can agree.
+- **Statistical significance** · Descriptive comparison. 342/673 instances are one of the opening forms. There are 221 instances of زخارف.
+- **Previously known?** The letter values and competing spellings are checked in the report.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [If 888 is supplied, does the choice of opening work with joined particles?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/specificity/README.md)
+
+- **One miss in 32.** The joined group tests one side only. Three exceptions in the Báb also restrict the separate-particle generalization.
+- **Statistical significance** · Descriptive comparison. 31/32 BH joined, 70/70 separate. Báb 2/2 and 10/13. Earlier Arabic 11/27 and 24/36.
+- **Previously known?** The value comes from the answer in each comparison.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Is the perfect conditional result unique among the bases?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/specificity/README.md)
+
+- **A second perfect total.** With 1,388 the particle distinguishes تحفظ and حفظت exactly. Another sum can correspond to several different bases.
+- **Statistical significance** · Descriptive comparison. 2/45 eligible bases perfect on both particles. 34/34 for 1,388.
+- **Previously known?** 55 bases specified. The repeated letters were noticed after scoring.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Without the amount, do joined cues recover the opening forms on the strict screen?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/specificity/README.md)
+
+- **Every forecast missed.** In a less restricted group the key helped supply تفتح once. The other tested words do not have to have the predicted sum.
+- **Statistical significance** · Descriptive comparison. 0/15 strict forecasts. Fourteen share the same two surrounding words.
+- **Previously known?** Predictions stored before opening. The same context can recur.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Can two visible following words select a Báb base for the joined construction?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/specificity/README.md)
+
+- **Ordinary continuations win.** The twelve full hits all move the letter without changing the sum. The proposed gains and losses miss.
+- **Statistical significance** · Descriptive comparison. First per work 11/389 versus 162/389. Strict 0/8. Full signed 0/14.
+- **Previously known?** All proposals including non-verbs were retained.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Can the Báb’s base with one following word recover the four stricter signed changes?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/specificity/README.md)
+
+- **No exact word.** One answer began with the right letter. It was a different verb.
+- **Statistical significance** · Descriptive comparison. 0/4 signed within 0/35 strict forecasts.
+- **Previously known?** All four answers are listed with witnesses.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+## Whom does the speaker ask?
+
+The Báb discusses kāf and tāʾ in addressing God. These particular forecasts are a research proposal.
+
+### [Do the three opening verbs before a key differ by 400?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/requests/README.md)
+
+- **Only one comparison adds 400.** The sequence of readings is فتح, يفتح, تفتح. Address also changes the last letter of اسمه.
+- **Statistical significance** · Descriptive comparison. 488, 498 and 888. A change of 390 between the two requests and 15 between the two possessives.
+- **Previously known?** Three known positions in different Tablets verified in print.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does asking Thee or asking God predict the first letter after the particle?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/requests/README.md)
+
+- **The distinction helps.** The expected initials agree with the learned ordinary BH model at every position.
+- **Statistical significance** · Six gains and no losses against particle alone on first strict positions give a one-sided paired tail of .015625. No disagreement with the address control.. 19/22 strict. First 19/21 versus 13/21 by particle alone and 19/21 by ordinary address. All 2,685/2,941.
+- **Previously known?** The comparison was fixed from the Báb before testing.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Do the Báb’s common complete responses also supply the words of those strict requests?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/requests/README.md)
+
+- **No complete response.** The initial was usually right. The vocabulary and continuation varied.
+- **Statistical significance** · Descriptive comparison. 0/22 for one word and 0/22 for three. Whole panel 1/2,941 and 0/2,941.
+- **Previously known?** Direction and particle selected the most frequent response. No later words visible.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does skipping exactly one written negation explain the initial errors?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/requests/README.md)
+
+- **Most in BH, fewer in the Báb.** All 24 remaining BB examples with that negation introduce the declaration of divine unity. This was noticed after scoring.
+- **Statistical significance** · Descriptive comparison. 250/256 BH trial misses recovered. Full BH 623/624 after لا, BB 9/33 and older works 53/70.
+- **Previously known?** Exploratory exception on the first panel. The wider check was specified before running.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Can another witness account for any of the six other failures?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/requests/README.md)
+
+- **One plausible variant.** A printed edition gives يكفى where the test has تكفي. At another location إن introduces a condition. All six errors remain.
+- **Statistical significance** · Descriptive comparison. Six readings inspected individually. The initial and post hoc scores stay unchanged.
+- **Previously known?** The report distinguishes the transcriptions and the alternative print.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does transfer from a bare verb to a request or back give the missing word across the two authors?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/requests/README.md)
+
+- **One exact loss.** The one reading was سمع after الذي where the Báb supplied تسمع. Every target had already been tested in a different proposal.
+- **Statistical significance** · Descriptive comparison. 0/56 additions and 1/22 subtractions. First 1/77 versus 45/77 ordinary.
+- **Previously known?** Two following words and the specified 55 bases. No new-position result here.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does a single following word make an exact gain or loss possible on unmarked BH locations?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/requests/README.md)
+
+- **No exact answer.** The BH donor rule added in one case and subtracted in 29. The ordinary comparator succeeded eight times.
+- **Statistical significance** · Descriptive comparison. 0/30 versus 8/30 at positions without earlier target or start flags.
+- **Previously known?** No strict paragraph qualified.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [If the initial changes by 390, can the object ending be copied?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/requests/README.md)
+
+- **The object differs.** The guesses end in kāf or hāʾ. The actual words all mean make me.
+- **Statistical significance** · Descriptive comparison. 0/3 versus 3/3 strict. In the wider unmarked group 6/108 versus 84/108.
+- **Previously known?** The missing verbs and controls were stored before opening.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+## The later pronoun and the earlier verb
+
+The same earlier word and different later possessive ending supplied a direction. The subject can change independently.
+
+### [Does the Báb have the same change of 400 and 15 at opposite ends of one phrase?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/requests/paired.md)
+
+- **Two visible changes.** Princeton 30 confirms the creation example. Another pair concerns mercy. The added tāʾ can have different grammatical functions.
+- **Statistical significance** · Descriptive comparison. خلق to خلقت adds 400. His to Thy in the later word adds 15. The whole difference is 415.
+- **Previously known?** Selected for the pattern in the Báb. No probability of discovery assigned.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [After the same قد does the later pronoun recover a whole word from the Báb?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/requests/paired.md)
+
+- **No direct transfer.** The phrase for everything by Thy power admits both creation and testimony. In the actual prayer everything is the subject.
+- **Statistical significance** · Descriptive comparison. 0/10 gains and 0/4 losses. The four selected frames overlap these. Ordinary control 3/14.
+- **Previously known?** None of the 14 is new to the target lists.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Can the same marked phrase be found independently in two Tablets of Bahá’u’lláh?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/requests/paired.md)
+
+- **One reciprocal parallel.** BH00487 and BH08635 express creation as a manifestation of bounty. The two directions use each other. Three manuscript copies support the longer reading.
+- **Statistical significance** · Descriptive comparison. Two correct words in five cross-validation positions and two ordinary successes. One paired example.
+- **Previously known?** Both targets were used earlier. Not two independent successful tests.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does the pronoun trigger work after قد with previously studied BH donors?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/requests/paired.md)
+
+- **The actor can stay the same.** The servant coming with your letter is still the one who came. In nine new positions the forecast added a letter needlessly.
+- **Statistical significance** · Descriptive comparison. 0/23 full and 0/10 without earlier targets, versus 14 and 9 ordinary hits.
+- **Previously known?** The other BH works supplied the candidate form.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [If the preceding word must match but can be any word, are there strict successes from the Báb?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/requests/paired.md)
+
+- **Three misses.** One proposal has the correct root but differs by alif and final hāʾ. Another is an apparent nonword.
+- **Statistical significance** · Descriptive comparison. 0/3 strict, 17/490 full versus 192/490 ordinary.
+- **Previously known?** Retained all spelling errors.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Can the later pronoun give the missing word if the preceding word is ignored?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/requests/paired.md)
+
+- **Two gains and two losses with poor overall recovery.** The four correct words are two forms each repeated twice. The two gains share a donor. Conditioning on the correct base would leave only the four hits.
+- **Statistical significance** · Descriptive comparison. 4/101 strict versus 41/101 ordinary. Against the unrestricted opposite context 4 gains and 2 losses, paired tail .344.
+- **Previously known?** All four hits were verified against source pages.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Were any strict readings printed as context elsewhere in the project?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/requests/paired.md)
+
+- **One success repeated verbatim.** An older study quoted eleven words around one successful position. Removing all exact local matches still leaves both signs.
+- **Statistical significance** · Descriptive comparison. 4,963 older texts and nine later files. 3/90 versus 32/90 ordinary on the filtered sample. Initials 17/20.
+- **Previously known?** The additional context search occurred after scoring. No original forecast was changed.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Can the name after the key supply the opening verb and the next two words?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/requests/paired.md)
+
+- **No full reading on the trial works.** Four known examples gave three joint successes. Another known work is the single extra success by both rules.
+- **Statistical significance** · Descriptive comparison. 0/9 trial with supplied name including 0/5 unmarked. No new preceding-frame case.
+- **Previously known?** Singular door received no credit for the plural.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Do two gaps of fifty in the Báb provide a stable reading distance?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/requests/paired.md)
+
+- **The gaps depend on editorial divisions.** The distances in normalized words differ. Removing short paragraphs changes both gaps.
+- **Statistical significance** · Descriptive comparison. 2/11 pairs at 50 paragraphs. After removing short paragraphs 40 and 46. Word distances 3,380 and 1,484.
+- **Previously known?** The two examples suggested the question. None replicated the gap elsewhere.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+## Replaying the request and pronoun comparisons
+
+Rows count saved decisions and answers including overlapping tests. They are not independent pieces of evidence.
+
+### [Can the two additional sets of recorded answers be reproduced from their input files?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/reproduction.md)
+
+- **Both sets agree byte for byte.** The supplementary audits check the recorded counts, locations, letter differences and ordinary comparison scores.
+- **Statistical significance** · Descriptive comparison. 10 and 11 outputs. Across all four groups 94 tables with 2,130,197 rows and 49 JSON files.
+- **Previously known?** Additional prior-quotation check uses two local Git revisions.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.

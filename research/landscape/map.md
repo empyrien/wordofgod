@@ -2,18 +2,18 @@
 
 [Ranked summary](README.md) · [Study plans](plans.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)
 
-**216 series · 1,453 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
+**220 series · 1,478 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
 
 These counts include controls, inherited reports, repeated measurements and eligibility checks. An observation can be a known reading or a planted example. Dividing the observations by the total would give a misleading success rate.
 
 | Register assessment | Records |
 |---|---:|
-| Exact prediction missed | 170 |
-| No reliable support | 452 |
+| Exact prediction missed | 179 |
+| No reliable support | 456 |
 | Inconclusive | 221 |
 | Could not test | 75 |
 | Reported only | 5 |
-| Observed | 530 |
+| Observed | 542 |
 
 ## Where do letters and recurring words carry an order?
 
@@ -65,6 +65,8 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [213](../test-register.md#the-recipient-and-the-opening-of-gates) | 5 | Three pairs of Tablets show singular فتح باب beside plural فتحت ابواب. Ordinary neighboring words can predict the same verbs without a numerical rule. | [213.3](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/between.md) |
 | [214](../test-register.md#the-gates-of-bounty-and-the-value-888) | 8 | After two particles, knowing the value 888 settled its spelling at all seventy locations. Without the value all eleven stricter changes of 400 missed. | [214.2](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/bounty.md) |
 | [215](../test-register.md#counting-knowing-and-requesting-in-parallel-clauses) | 7 | The Báb has changes of 400, 399 and zero. The prayer with the prison gate illustrates zero. Only a repeated phrase survived the two-word test. | [215.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/reckon.md) |
+| [218](../test-register.md#whom-does-the-speaker-ask) | 8 | Address predicts 19 of 22 initial letters. Ordinary grammar ties it. The four most frequent responses from the Báb recover no complete word there. | [218.2](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/requests/README.md) |
+| [219](../test-register.md#the-later-pronoun-and-the-earlier-verb) | 9 | Two creation passages show the same paired changes as the Báb. The rule from the Báb missed all fourteen direct trials after قد. | [219.2](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/requests/paired.md) |
 
 ## What does a passage explicitly tell a reader to do?
 
@@ -142,6 +144,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [207](../test-register.md#one-thousand-and-one-in-the-verb-of-shining) | 5 | The last four letters of أشرقت use each of the first four hundreds. The sum 1,111 depends on the reading of the next word and does not predict it. | [207.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/thousand.md) |
 | [210](../test-register.md#the-sun-and-the-nineteenth-word) | 4 | In one Persian Tablet the first two words equal the nineteenth in value. Nineteen did not outperform other lengths on new material. | [210.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/sunset.md) |
 | [211](../test-register.md#three-equal-totals-in-a-prayer-and-the-reversal-of-a-sacrifice) | 4 | Three forms of 494 occur in one prayer. Equal distances depend on tokenization. The proposed opposite verbs elsewhere differ by an additional pronoun. | [211.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/mirror.md) |
+| [217](../test-register.md#the-table-and-the-two-spellings-of-888) | 7 | Two particles distinguish 70 out of 70 spellings given 888. The open comparison missed all fifteen strict forecasts of these forms. | [217.5](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/specificity/README.md) |
 
 ## What do related works, copies and page layouts settle?
 
@@ -202,6 +205,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [184](../test-register.md#reproducing-the-comparisons-of-order) | 2 | An isolated build reproduced 382 outputs. A separate audit checks the proposed insertion, the assignments and the direction test. | [184.1](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/reproduction.md) |
 | [195](../test-register.md#rebuilding-the-sea-stars-wisdom-and-sun-comparisons) | 2 | The isolated run reproduces 39 files. A separate calculation on the saved rows gives exactly the same matched rhyme distribution. | [195.1](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/reproduction.md) |
 | [216](../test-register.md#replaying-the-direction-of-four-hundred) | 2 | Both source replays reproduced all 122 result files. The independent checks cover 82 tables and 40 JSON files. | [216.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/reproduction.md) |
+| [220](../test-register.md#replaying-the-request-and-pronoun-comparisons) | 1 | All 21 outputs from the two latest groups reproduced twice, bringing the four groups to 143 checked outputs. | [220.1](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/reproduction.md) |
 
 ## Which attractive routes weakened or stopped?
 
