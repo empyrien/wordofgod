@@ -105,6 +105,7 @@ def codes(x, p, q):
 def data_rows(items, transcript):
     rows, edges, ends, squares, first_last, qa_duals = [], [], [], [], [], []
     count = defaultdict(Counter)
+    veil, long_short = [], {}
 
     def record(x, kind, unit, a, b, arcs):
         for opener, ending in boundary(arcs, a, b):
@@ -133,6 +134,32 @@ def data_rows(items, transcript):
             s = panel(x)
             d = count[s]
             d["works"] += 1
+            if s in ("QA", "BB", "BH"):
+                for i in range(len(w) - 1):
+                    if w[i] in ("الستر", "السطر") and w[i + 1] == "المربع":
+                        veil.append(
+                            (s, x.key, x.loc(i), w[i], w[i + 1], int(x.at[i][0] == x.at[i + 1][0]))
+                        )
+                if x.key in ("BB00002", "QA088"):
+                    target = "2177" if s == "BB" else "22p178"
+                    para = [t for t, z in zip(w, x.at) if str(z[0]) == target]
+                    marks = [j + 1 for j, t in enumerate(para) if t == "الاكبر"]
+                    assert para[13:15] == ["الخط", "الاكبر"]
+                    e = 45 if s == "BB" else 14
+                    assert (
+                        para[e] == "الاكبر"
+                        and "".join(para[e + 1 : e + 1 + (3 if s == "BB" else 4)]) == "الاوقدغفرنا"
+                    )
+                    long_short[s] = {
+                        "id": x.key,
+                        "unit": target,
+                        "first_locus": 15,
+                        "resumes_after": e + 1,
+                        "repeated_ending_positions": marks,
+                        "words_between_including_second": e - 14,
+                        "length": len(para),
+                        "prefix_until_first_end": para[:15],
+                    }
             toks = [i for i, t in enumerate(w) if t in NOUN]
             arcs = list(short_pairs(w, toks))
             for i in toks:
@@ -241,6 +268,11 @@ def data_rows(items, transcript):
         "panel id first second a b gap same_paragraph nearby_secret_or_line",
         first_last,
     )
+    assert long_short["BB"]["prefix_until_first_end"] == long_short["QA"]["prefix_until_first_end"]
+    for r in long_short.values():
+        del r["prefix_until_first_end"]
+    write("veil.csv", "panel id at noun descriptor within", veil)
+    dump("veil.json", long_short)
     dump("words.json", dict(count=count, edges=len(edges)))
 
 
