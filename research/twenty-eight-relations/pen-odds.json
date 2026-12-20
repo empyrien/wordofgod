@@ -1,0 +1,235 @@
+{
+  "comparison": {
+    "BB_ET05v04": {
+      "at_least_one": 0.004765774804905365,
+      "expected": 0.004771460423634337,
+      "occurrences": 0,
+      "rows_with_support": 2
+    },
+    "BB_IT07": {
+      "at_least_one": 0.0,
+      "expected": 0.0,
+      "occurrences": 0,
+      "rows_with_support": 0
+    },
+    "BB_Pen": {
+      "at_least_one": 0.01948950467297128,
+      "expected": 0.019648829431438128,
+      "occurrences": 0,
+      "rows_with_support": 4
+    },
+    "BB_initials": {
+      "at_least_one": 0.2503396343469859,
+      "expected": 0.28274406752667625,
+      "occurrences": 0,
+      "rows_with_support": 5
+    },
+    "BH_ET05v04": {
+      "at_least_one": 0.08774850210997809,
+      "expected": 0.09076479076479076,
+      "occurrences": 0,
+      "rows_with_support": 6
+    },
+    "BH_IT07": {
+      "at_least_one": 0.0,
+      "expected": 0.0,
+      "occurrences": 0,
+      "rows_with_support": 0
+    },
+    "BH_Pen": {
+      "at_least_one": 0.3968400002819671,
+      "expected": 0.43138528138528137,
+      "occurrences": 1,
+      "rows_with_support": 6
+    },
+    "BH_initials": {
+      "at_least_one": 0.8078332105036568,
+      "expected": 1.5439754689754688,
+      "occurrences": 1,
+      "rows_with_support": 39
+    }
+  },
+  "counts": {
+    "ET05v04": 100,
+    "IT07": 99,
+    "Pen": 86
+  },
+  "order": {
+    "ET05v04/IT07": {
+      "forward": {
+        "common": 91,
+        "internal_forward": 83,
+        "internal_reverse": 0,
+        "longest_run": 32,
+        "longest_subsequence": 91,
+        "same_position": 17,
+        "where": 69
+      },
+      "reverse": {
+        "common": 91,
+        "internal_forward": 0,
+        "internal_reverse": 83,
+        "longest_run": 1,
+        "longest_subsequence": 1,
+        "same_position": 0,
+        "where": 1
+      }
+    },
+    "ET05v04/Pen": {
+      "forward": {
+        "common": 79,
+        "internal_forward": 16,
+        "internal_reverse": 7,
+        "longest_run": 7,
+        "longest_subsequence": 31,
+        "same_position": 0,
+        "where": 51
+      },
+      "reverse": {
+        "common": 79,
+        "internal_forward": 7,
+        "internal_reverse": 16,
+        "longest_run": 2,
+        "longest_subsequence": 9,
+        "same_position": 0,
+        "where": 14
+      }
+    },
+    "IT07/Pen": {
+      "forward": {
+        "common": 76,
+        "internal_forward": 14,
+        "internal_reverse": 6,
+        "longest_run": 7,
+        "longest_subsequence": 29,
+        "same_position": 0,
+        "where": 50
+      },
+      "reverse": {
+        "common": 76,
+        "internal_forward": 6,
+        "internal_reverse": 14,
+        "longest_run": 2,
+        "longest_subsequence": 9,
+        "same_position": 0,
+        "where": 14
+      }
+    }
+  },
+  "previous_heads": {
+    "ET05v04": {
+      "ا": "الاله",
+      "ب": "البصير",
+      "ت": "التواب",
+      "ج": "الجبار",
+      "ح": "الحي",
+      "خ": "الخبير",
+      "د": "الديان",
+      "ذ": "الذارئ",
+      "ر": "الرب",
+      "س": "السميع",
+      "ش": "الشهيد",
+      "ص": "الصمد",
+      "ط": "الطاهر",
+      "ظ": "الظاهر",
+      "ع": "العلي",
+      "غ": "الغفور",
+      "ف": "الفاطر",
+      "ق": "القدير",
+      "ك": "الكريم",
+      "ل": "الله",
+      "م": "المؤمن",
+      "ن": "النور",
+      "ه": "الهادي",
+      "و": "الواحد"
+    },
+    "IT07": {
+      "ا": "الاحد",
+      "ب": "البصير",
+      "ت": "التواب",
+      "ج": "الجبار",
+      "ح": "الحي",
+      "خ": "الخفي",
+      "د": "الديان",
+      "ذ": "الذارئ",
+      "ر": "الرب",
+      "س": "السميع",
+      "ش": "الشهيد",
+      "ص": "الصمد",
+      "ط": "الطاهر",
+      "ظ": "الظاهر",
+      "ع": "العلي",
+      "غ": "الغفور",
+      "ف": "الفاطر",
+      "ق": "القدير",
+      "ك": "الكريم",
+      "ل": "الله",
+      "م": "المترائي",
+      "ن": "النور",
+      "ه": "الهادي",
+      "و": "الواحد"
+    },
+    "Pen": {
+      "ا": "الاحد",
+      "ب": "البصير",
+      "ج": "الجليل",
+      "ح": "الحي",
+      "خ": "الخالق",
+      "د": "الديان",
+      "ذ": "الذارئ",
+      "ر": "الرحمن",
+      "س": "السميع",
+      "ش": "الشهيد",
+      "ص": "الصمد",
+      "ط": "الطاهر",
+      "ظ": "الظاهر",
+      "ع": "العالي",
+      "غ": "الغفور",
+      "ف": "الفاطر",
+      "ق": "القدير",
+      "ك": "الكريم",
+      "ل": "اللطيف",
+      "م": "المهيمن",
+      "ه": "الهادي",
+      "و": "الواحد"
+    }
+  },
+  "weights": {
+    "BB": {
+      "بكر": {
+        "frequency": 0.005601191024412481,
+        "uniform": 0.004464285714285714
+      },
+      "جلش": {
+        "frequency": 0.2571832312764955,
+        "uniform": 0.16666666666666666
+      },
+      "طصظ": {
+        "frequency": 0.9916666666666667,
+        "uniform": 0.5
+      },
+      "وسخ": {
+        "frequency": 0.007608923529118969,
+        "uniform": 0.017857142857142856
+      }
+    },
+    "BH": {
+      "بكر": {
+        "frequency": 0.13928306310390937,
+        "uniform": 0.004464285714285714
+      },
+      "جلش": {
+        "frequency": 0.0864006864006864,
+        "uniform": 0.16666666666666666
+      },
+      "طصظ": {
+        "frequency": 0.8157894736842105,
+        "uniform": 0.5
+      },
+      "وسخ": {
+        "frequency": 0.0021233300856154324,
+        "uniform": 0.017857142857142856
+      }
+    }
+  }
+}
