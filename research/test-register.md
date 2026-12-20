@@ -8417,3 +8417,341 @@ Rerunning a calculation checks the implementation. Manuscript readings and the r
 - **The row-level checks agree.** Testing each deletion locates the unique missing position. Enumerating the labels reproduces the direction calculation on stored scores.
 - **Statistical significance** · Descriptive comparison. One insertion position. 147,440 assignments checked.
 - **Previously known?** Independent arithmetic on the stored results, with no independent sampling.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+## Two horizons and the sun of wisdom
+
+The seven-place comparison came from reading the passages. The equation is explicit in the Báb. Its application to the two Tablets is a proposal.
+
+### [Do two Tablets exchange just the third and seventh words of the same phrase?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **Both orders verified in page images.** BH09507 ¶2 and BH00948 ¶17 keep the horizon, sun, wisdom and conjunction. Both describe a rising.
+- **Statistical significance** · Descriptive comparison. One reciprocal template in 1,857 shapes with two preceding words fixed.
+- **Previously known?** Both passages preceded the definition of the search.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does the Báb expressly put the sun and tāʾ at four hundred?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **Yes, in the commentary on wāw.** BB00047 ¶14 discusses the Point and a servant addressing God. It gives no instruction there to exchange bayān and tibyān.
+- **Statistical significance** · Descriptive comparison. Two explicit identifications with 400 in the same paragraph.
+- **Previously known?** The source is the Báb’s. We located the statements after comparing the two orders.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Is the sun worth exactly the difference between the two endpoints?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **Yes, with the written article retained.** The nouns differ only by tāʾ. The reverse follows arithmetically from the forward reading.
+- **Statistical significance** · Descriptive comparison. 494 minus 94 equals 400. Shams gives 300 + 40 + 60.
+- **Previously known?** The equality was recognized after seeing the wording.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does the interval persist without either article in the Persian Hidden Words?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **Yes, in number 78.** Both nouns and the sun are present. Subḥān intervenes. The exact seven-place phrase is absent.
+- **Statistical significance** · Descriptive comparison. 463 minus 63 equals 400.
+- **Previously known?** Located retrospectively. Removing both articles preserves the difference automatically.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does a single Tablet return to the shorter word after the sun of elucidation?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **A lexical return in BH02532.** Bayān as a book precedes the sun of tibyān and a return to bayān. The second interval lacks a second sun.
+- **Statistical significance** · Descriptive comparison. One illustrative passage with three terms in reading order.
+- **Previously known?** Follow-up reading in the official Additional Tablets collection.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+## Checking the number against other words
+
+The shape and the particular words were selected after inspection. The conditional alphabet comparison is not a probability of authorial intention.
+
+### [How many five-place templates have both an exchange and the numerical difference?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **Only the sun of wisdom.** The sun of remembrance gives the same equality in one direction. The second mirror has difference 599 against 110.
+- **Statistical significance** · Descriptive comparison. 1,581 templates, 981 countable, two mirrors, two equalities, one overlap.
+- **Previously known?** Planned survey of a known example.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Could alternative conventions for letter values explain additional mirrors?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **One additional equality without a mirror.** Both assignments to tāʾ marbūṭa give the same extra example. The endpoints are heaven and holiness.
+- **Statistical significance** · Descriptive comparison. 1,577 countable forms, three matches, one mirrored.
+- **Previously known?** Sensitivity check following the 28-letter survey.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [How often do rank-preserving changes keep this particular sun equal to tāʾ?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **One in eighty-one for the fixed letters.** The two tens have to supply one hundred. The two hundreds must be consecutive.
+- **Statistical significance** · Descriptive comparison. 64 of 5,184 possible assignments.
+- **Previously known?** Conditional arithmetic on four known letters.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Are two numerical matches exceptional across the full countable set?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **No excess under the wider comparison.** Across all templates, random reassignment within ranks produces 1.119 matches on average.
+- **Statistical significance** · Selected-template diagnostic, without a project-wide correction.. 30,599 of 99,999 draws give at least two. Plus-one tail 0.306.
+- **Previously known?** The particular mirrored form is already known.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+## Does the extra letter travel to a different word?
+
+The known words and the two directions are scored separately. An empty vocabulary screen cannot count as a failure.
+
+### [Does a five-position letter forecast have fresh, attested targets?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **No eligible record remained.** All six eligible works across the full BH sample had already appeared earlier. Four were the known successes.
+- **Statistical significance** · Descriptive comparison. Zero eligible after excluding 1,035 works.
+- **Previously known?** The word had to occur in a different record and meet the length minimum.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Without the vocabulary test, does the letter give another exact next word?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **No exact hits.** Choosing the usual continuation of the last two visible words scored five.
+- **Statistical significance** · Descriptive comparison. 0/51 versus 5/51.
+- **Previously known?** Rule fixed after seeing the two nouns.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does inserting tāʾ in another word predict a word after the sun?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **No new base succeeded.** Keep the same article and allow the answer anywhere in the ten-position span.
+- **Statistical significance** · Descriptive comparison. 0/410 eligible works.
+- **Previously known?** The original word pair was omitted.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does removing tāʾ before the sun work across different word families?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **One familiar oath.** BH08912 gives تالله followed later by الله. Two different successful bases were required.
+- **Statistical significance** · Descriptive comparison. 1/227 eligible works, one base.
+- **Previously known?** The deletion direction was specified separately.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [How often do the original nouns recur on either side of the sun?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **A minority of opportunities in both directions.** Ten forward sites belong to nine works. Two starts in BH00154 share one later answer.
+- **Statistical significance** · Descriptive comparison. Forward 10/87. Reverse 1/3.
+- **Previously known?** Descriptive follow-up retaining all starts before the exact solar word.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+## What ordinary rhyme and address explain
+
+Nearest endings, distance, attachment and forms of address were checked after discovery. Conditional results concern association, not the rarity of the precise mirror.
+
+### [Does the forward association survive matching rhyme, positions, articles and conjunction?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **The association weakens.** The unrestricted expectation of 3.51 rises to 6.54. Only five matched groups can vary.
+- **Statistical significance** · Exact conditional tail 0.5148 using the first eligible sun in each work.. 7/77. One-sided tail moves from 0.0154 to 593/1152.
+- **Previously known?** Matched comparison after reading the examples.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Do the reverse direction or other solar works provide a second test of the rhyme?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **Too few opportunities.** Only two works begin the comparison with tibyān. Removing previously seen solar pairs leaves no tibyān ending.
+- **Statistical significance** · Descriptive comparison. 1/2 in reverse. Zero target endings in 65 remaining works.
+- **Previously known?** Diagnostic on the selected image.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Do direct invocations in the preceding forty positions separate the directions?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **Both directions include an invocation.** Neither of the two focal passages was flagged by those exact prayer words.
+- **Statistical significance** · Descriptive comparison. Six of 146 forward and one of six reverse close pairs.
+- **Previously known?** The Báb’s commentary suggested testing address.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does the closer of Thou art and O people tell us which way the solar exchange goes?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **The only available prediction fails.** BH05577 ¶3 addresses the people but still begins the exchange with bayān. No other marked solar example tests the prayer condition.
+- **Statistical significance** · Descriptive comparison. One call in eight other works, zero correct.
+- **Previously known?** The cues were suggested by BH09507 and BH00948, both excluded.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does the address distinction improve on shorter first without requiring the sun?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **It performs worse.** Use the nearer cue before the first pair in the paragraph. Requiring the full prayer expression gives only one correct.
+- **Statistical significance** · Descriptive comparison. 2/8 versus 8/8 on the same cases in 134 works.
+- **Previously known?** Separate wider diagnostic, retaining unmarked cases as abstentions.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+## All things and the reversed pair
+
+The tests distinguish a preposition, an unprefixed expression, a quotation and a numerical direction.
+
+### [Do the two Qur’anic complements select the two nouns immediately before them?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **One close echo.** BB00002 ¶2345 echoes the Qur’anic book and elucidation of all things. No immediate BH case qualifies.
+- **Statistical significance** · Descriptive comparison. One BB trial before removing close echoes and zero BH trials.
+- **Previously known?** Qur’án 3:138 and 16:89 suggested these two completions.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does a ten-position allowance distinguish the two complements?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **No improvement.** Always choosing bayān gets all four eligible BB works and ties on the one BH work.
+- **Statistical significance** · Descriptive comparison. BB 1/4 against 4/4. BH 1/1 for both.
+- **Previously known?** Wider comparison specified with the immediate test.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does the reverse passage combine all things with an explicit 361?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **The words occur without that number.** BH00948 ¶17 is the sole qualifying passage. The phrase at 22–23 precedes the longer noun at 34.
+- **Statistical significance** · Descriptive comparison. One previously known passage and no stated 361 there.
+- **Previously known?** Test of a proposed numerical direction, not an interpretation of every use of all things.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [What happens without the lām before all things?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **The two Bahá’u’lláh sources repeat one passage.** BH11278 ¶22 and Additional Tablets ¶2439 overlap. Four of the eight BB instances come from BB00002.
+- **Statistical significance** · Descriptive comparison. Eight BB, one BH, one Reference Library instance.
+- **Previously known?** A supplement motivated by the official Additional Tablets wording.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+## Wisdom and the choice of a single Arabic ending
+
+All works in the earlier sea, sky and star comparisons were removed. The ten contexts differ, though some share shorter formulas.
+
+### [Does bayān two places before wisdom predict the exact word after and?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/wisdom.md)
+
+- **Nine of ten changed forecasts succeed.** The other word is recognition in BH00585. The default and the new rule both miss it.
+- **Statistical significance** · Nominal one-sided paired tail 1/512 under independent fair disagreements. No adjustment for prior exploration.. 396/538 versus 387/538. Nine wins, no losses, one tie on changed calls.
+- **Previously known?** Fixed at e609491 after reading the star examples. A within-study holdout.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does the ending rely on a single repeated opening?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/wisdom.md)
+
+- **Seven distinct four-word openings.** Taking only the first of each gives six wins and a tie. Rains has both endings.
+- **Statistical significance** · Descriptive comparison. 10 distinct twelve-word contexts, seven shorter openings.
+- **Previously known?** The twelve-word contexts include the answer. Order affects which rains example survives.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does allowing the conjunction to join the next word change the result?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/wisdom.md)
+
+- **A second miss appears.** BH11283 ¶2 gives rains and recognition. The primary score is unchanged.
+- **Statistical significance** · Descriptive comparison. 9/11 under the wider spacing.
+- **Previously known?** Planned spelling diagnostic.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does the two-place cue outperform nearby distances?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/wisdom.md)
+
+- **Nine wins at two, six at three.** Searching the previous forty positions admits many more triggers and thirteen losses.
+- **Statistical significance** · Descriptive comparison. Wins at distances one through six are 0, 9, 6, 1, 1 and 1.
+- **Previously known?** Overlapping controls on an already selected construction.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does the choice persist outside the solar and date clusters?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/wisdom.md)
+
+- **Some examples remain.** Removing the five solar records or the five with a 1290 label leaves four of five each. Removing both leaves two of three.
+- **Statistical significance** · Descriptive comparison. 4/5, 4/5 and 2/3.
+- **Previously known?** Retrospective exclusions on ten marked cases.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Could the wisdom rule be evaluated in the other collections?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/wisdom.md)
+
+- **No cue-bearing cases.** The same word positions never activated the change there.
+- **Statistical significance** · Descriptive comparison. Zero triggers in 13 BB, 21 AB and nine Reference Library records.
+- **Previously known?** Overlapping collections were kept separate.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does the predicted ending transfer to other nouns usually paired with bayān?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/wisdom.md)
+
+- **Only meanings qualifies.** Two of three have tibyān. The usual alternative after excluding bayān does equally well.
+- **Statistical significance** · Descriptive comparison. Three works and one noun against minimums of ten works and three nouns.
+- **Previously known?** Separate rule specified after the wisdom outcome.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does the unqualified substitution travel to any noun?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/wisdom.md)
+
+- **The ordinary alternative is better.** Among the marked settings no answer repeats bayān, yet most do not give tibyān either.
+- **Statistical significance** · Descriptive comparison. 6 versus 46 correct in 159 places involving 45 nouns.
+- **Previously known?** Expanded diagnostic excluding all earlier marked records.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+## Six directions in the heaven of stars
+
+The full set uses stars. A forecast requiring the word for luminary failed first.
+
+### [Is the missing relation between recognition and proof present with the same luminary?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/stars.md)
+
+- **Neither direction occurs.** The subsequent complete set uses a different word in the middle.
+- **Statistical significance** · Descriptive comparison. Zero of the two specified four-word forms.
+- **Previously known?** Two other sides had been observed.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Is a separate conjunction the next token in at least six of eight sky passages?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/stars.md)
+
+- **None of the eight.** Six use the opening of a blessing instead.
+- **Statistical significance** · Descriptive comparison. 0/8 for the conjunction.
+- **Previously known?** Fixed before inspecting the eight continuations.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does the opening of a blessing repeat in other complete sky expressions?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/stars.md)
+
+- **Three further occurrences.** All three continue with the specified next word. The most frequent single-word comparison gets one right.
+- **Statistical significance** · Descriptive comparison. 3/8 for the first word and for both.
+- **Previously known?** A fresh follow-up prompted by six known blessings.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Do utterance and recognition exchange in another setting outside sea and sky?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/stars.md)
+
+- **No qualifying exchange.** The pair occurs in four settings when the known heads are allowed.
+- **Statistical significance** · Descriptive comparison. Zero additional settings under the exclusions.
+- **Previously known?** The four-position search was fixed after seeing the earlier examples.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Do all six directions occur in the heaven of stars?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/stars.md)
+
+- **Every ordered pair of distinct nouns.** Ten records put utterance, recognition and proof in both roles. No other complete trio appeared in the same search.
+- **Statistical significance** · Descriptive comparison. Six directions across ten of 42 sites.
+- **Previously known?** Identified during the earlier four-place search.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Is the complete set rare once repeats and rhyme are controlled?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/stars.md)
+
+- **Common in the restricted comparisons.** When the ten sites keep both word counts and avoid self-pairs, 48 of 76 arrangements are complete.
+- **Statistical significance** · Descriptive comparison. Across 42 positions, 664 of 1,588 rhyme-matched draws without self-pairs contain a complete trio.
+- **Previously known?** Controls specified after discovering the trio.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does the final noun predict a complete continuation in another work?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/stars.md)
+
+- **Two exact matches, both the same wording.** Twelve first words match but only four first pairs do. The common continuation wins on whole phrases.
+- **Statistical significance** · Descriptive comparison. 2/15 versus 6/15 complete. First words 12/15 versus 9/15.
+- **Previously known?** Five fixed continuations tested on other occurrences. The two hits motivated the wisdom rule.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+## The two complements of the sea and pearls
+
+The preposition, date and immediate continuation were evaluated separately. The catalog month is shared by many records.
+
+### [Does into or from predict the order of sea and pearls?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sea.md)
+
+- **The simpler orders do better in the inventory.** Removing both starting passages leaves small favorable Library counts and larger unfavorable BH counts.
+- **Statistical significance** · Descriptive comparison. BH Arabic 8/23 versus 16/23. Persian 7/15 versus 8/15.
+- **Previously known?** Prompted by the Aqdas and the Tablet to a Letter of the Living.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Do the complements exchange without moving the images?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sea.md)
+
+- **One pair across records.** BH00849 ¶20 and BH08445 ¶2 give the two orders. The spelling of the pearl plural varies.
+- **Statistical significance** · Descriptive comparison. One exchange and six unchanged pairs among 21 works.
+- **Previously known?** Observed before the time and continuation checks.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does the partner predict both words across the paragraph break?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sea.md)
+
+- **Same root, different form.** The forecast ان اجمعها becomes ان اجمعوا. Only the first word agrees.
+- **Statistical significance** · Descriptive comparison. Zero complete matches in one trial.
+- **Previously known?** Two other uses provided the proposed words.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Is this the only same-month pair among the dated sea examples?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sea.md)
+
+- **Yes, within the small frame.** The common 1299-09 label occurs in 126 inventory records. A catalog date does not imply a common day of composition.
+- **Statistical significance** · Descriptive comparison. One of 55 possible pairs among eleven dated works.
+- **Previously known?** The two date labels were already visible.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+## Dates and following words outside volume 68
+
+All of the discovery volume, its unqualified month, and the initiating sea and pearl words were set aside.
+
+### [How many other seven-word settings exchange positions five and seven?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sea.md)
+
+- **489 different templates in both directions.** The intervening token is the conjunction in 12,763 of 12,904 comparisons.
+- **Statistical significance** · Descriptive comparison. 12,843 distinct record pairs in 11,491 other works.
+- **Previously known?** Fixed exact-token search with no spelling changes beyond normalization.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Are these exchanges unusually concentrated in the same month?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sea.md)
+
+- **Little difference from expected.** Stratified assignments give a mean of 31.12 against 34 observed. Removing common sources does not establish an excess.
+- **Statistical significance** · One-sided simulation tails 0.3038, 0.1948 and 0.8593.. 34/235 within-year pairs. Stricter 32/206. Without shared sevens 15/111.
+- **Previously known?** Previously observed month coincidence in the withheld sea pair.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Does copying the other continuation beat the most common next word?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sea.md)
+
+- **Lower accuracy for the copied word.** Each target is weighted equally. The comparison respects the 78 connected groups.
+- **Statistical significance** · One-sided tail 0.8128 by component sign randomization.. 20.73% versus 24.78% across 1,905 targets. Both words match in 4.42%.
+- **Previously known?** Forecast fixed outside the motivating volume.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+## Updated inventory and the solar readings
+
+The comparison uses the two pinned public releases. It cannot assess unpublished readings.
+
+### [Do the twenty focal texts and the dated comparisons survive the release change?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **The focal text bytes and dates agree.** Two of 4,748 referenced IDs change paragraph boundaries. BH00124 and BH00271 retain the same normalized sequences.
+- **Statistical significance** · Descriptive comparison. Zero of twenty focal records changed. No dates changed.
+- **Previously known?** Comparison of c6ce6b9 and 3d000ce.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Do the additional records supply new eligible predictions?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md)
+
+- **No marked wisdom cue or eligible letter case.** The one ordinary wisdom prediction in BH01982 agrees. It does not distinguish the competing rules.
+- **Statistical significance** · Descriptive comparison. 18 new records and one newly readable item.
+- **Previously known?** The two rules were fixed before examining the additions.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+## Rebuilding the sea, stars, wisdom and sun comparisons
+
+An independent computation on the saved tables verifies arithmetic. It does not create another corpus.
+
+### [Can all fifteen stages be run again without using earlier output tables?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/reproduction.md)
+
+- **All outputs match byte for byte.** Input manifests remain separate. The driver checks missing and extra files as well as contents.
+- **Statistical significance** · Descriptive comparison. 24 CSV files and 15 generated JSON files.
+- **Previously known?** The report gives the pinned inputs and the command.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+### [Can a second calculation reproduce the matched probability and the main counts?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/reproduction.md)
+
+- **The independent arithmetic agrees.** Counting allocations of the right words gives the same fraction as allocating the left. The audit checks the mirror, wisdom, address, stars, dates and revisions.
+- **Statistical significance** · Descriptive comparison. 47,504 data rows in 24 files. Exact matched tail 593/1152.
+- **Previously known?** Standard-library audit of archived data.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.

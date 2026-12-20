@@ -1,6 +1,6 @@
 # Which methods have been tested?
 
-The register covers 1307 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 1356 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,13 +8,13 @@ The register covers 1307 distinct questions or screening decisions in 14 method 
 | Recovering words and word order from abjad values | 9 | 64 | 24 | 0 | 0 | 37 |
 | Letter skips, paragraph endings and repeating keys | 5 | 67 | 2 | 3 | 0 | 33 |
 | Square grids imposed on prose | 1 | 12 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 25 | 7 | 39 | 12 | 0 | 66 |
-| Abjad totals, divisibility and periodicity | 4 | 40 | 17 | 4 | 0 | 30 |
+| Manuscript diagrams, marks and spacing | 25 | 7 | 39 | 12 | 0 | 68 |
+| Abjad totals, divisibility and periodicity | 6 | 42 | 18 | 4 | 0 | 35 |
 | Name forms, letter changes and order | 21 | 47 | 31 | 16 | 0 | 58 |
 | Calendar order and groups of nineteen | 2 | 5 | 3 | 0 | 0 | 3 |
-| Quotation, vocabulary and passage retrieval | 49 | 97 | 40 | 16 | 0 | 153 |
+| Quotation, vocabulary and passage retrieval | 53 | 107 | 46 | 16 | 0 | 168 |
 | Initials and personal identifications | 2 | 3 | 7 | 2 | 0 | 18 |
-| Author-stated numbers, names and units | 16 | 19 | 30 | 14 | 0 | 63 |
+| Author-stated numbers, names and units | 16 | 19 | 31 | 14 | 0 | 64 |
 | Abjad tables as model weights | 1 | 2 | 0 | 0 | 0 | 3 |
 | Transfer of original features into English | 1 | 3 | 0 | 0 | 1 | 1 |
 | Dots, roots, doubled letters and changes of alphabet | 0 | 4 | 3 | 0 | 4 | 1 |
@@ -996,6 +996,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [Do all archived tables reproduce from the specified inputs?](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/reproduction.md) No changed outputs. The build reruns the calculations in an isolated directory. Compressed tables are compared after decompression.
 
+- **Observed.** [Do the twenty focal texts and the dated comparisons survive the release change?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) The focal text bytes and dates agree. Two of 4,748 referenced IDs change paragraph boundaries. BH00124 and BH00271 retain the same normalized sequences.
+
+- **Observed.** [Can all fifteen stages be run again without using earlier output tables?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/reproduction.md) All outputs match byte for byte. Input manifests remain separate. The driver checks missing and extra files as well as contents.
+
 ## Abjad totals, divisibility and periodicity
 
 **When to revisit.** Specify the modulus or period and normalization from a source independent of the observed peak. Fix passage boundaries, repeated formulas and corrections for the full search.
@@ -1007,6 +1011,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Exact prediction missed.** [Are all nineteen pairs and sums also distinct in the eight-band design?](https://github.com/empyrien/wordofgod/blob/16ebc783aea11ef797c78e5d1430f685038c6a34/research/alignments/numbers.md) Three positions have the same pair. The unshifted sixth and seventh bands of BB00381 ¶¶8–9, adding the same positions.
 
 - **Exact prediction missed.** [Does Princeton 41 have all three of the openings that are multiples of 171?](letter-openings/README.md) Two of three. Chapters 16, 17, 21, 27, 65 and 105 in Princeton 41, read in the library’s photographs.
+
+- **Exact prediction missed.** [Without the vocabulary test, does the letter give another exact next word?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) No exact hits. First available occurrence per remaining BH work, separate conjunction and unfiltered proposed word.
+
+- **Exact prediction missed.** [Does inserting tāʾ in another word predict a word after the sun?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) No new base succeeded. Bare shams, first eligible occurrence per BH work, attested answer outside the work and at least four base letters.
 
 - **No reliable support.** [Aqdas paragraph sums divisible by 9 or 19](aqdas/results.json) No excess detected. 18 of 190 paragraphs were multiples of 9 and 11 were multiples of 19. Shifted boundaries averaged 21.07 and 9.97. No. Both Holm-adjusted p-values were .824. The numbered paragraph divisions are editorial.
 
@@ -1088,6 +1096,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Does the equal value of glory and dust identify a turn between them?](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/dust.md) The one close pair is in the opposite order. The two spellings exchange their opening letters. The close occurrence runs from dust to a salutation in a new paragraph. Descriptive comparison. Both give 9 or 14. One pair within forty positions, separated by 27.
 
+- **No reliable support.** [Are two numerical matches exceptional across the full countable set?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) No excess under the wider comparison. Across all templates, random reassignment within ranks produces 1.119 matches on average. Selected-template diagnostic, without a project-wide correction.. 30,599 of 99,999 draws give at least two. Plus-one tail 0.306.
+
+- **No reliable support.** [Does removing tāʾ before the sun work across different word families?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) One familiar oath. BH08912 gives تالله followed later by الله. Two different successful bases were required. Descriptive comparison. 1/227 eligible works, one base.
+
 - **Inconclusive.** [The Báb’s chapter openings divisible by 171](headers-review.md) Arithmetic confirmed in one witness. Six manuscript occurrences reduce to three distinct letter strings. All begin with alif–lām–mīm.
 
 - **Inconclusive.** [Do different names in like contexts preserve all five values in another row of the Báb’s table?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/alternatives.md) No new match in 265 differences with two-token flanks, or 1,820 with one. The prior two pairs and four-token findings were excluded. This screen had low sensitivity.
@@ -1121,6 +1133,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Inconclusive.** [Does the new pair of letters uniquely identify ‘Alí?](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/second-rank.md) The work supplies an interpretation. Nūn and sīn sum to the value of ‘Alí. Addition does not distinguish their order or other words of equal value.
 
 - **Inconclusive.** [Does the prayer identify a unique second sum after the first name?](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/one-temple.md) Two starting values remain possible. Muḥammad plus mā gives 133. The next addition can give 202 or 220 depending on the base. The first phrase also has a grammatical reading.
+
+- **Inconclusive.** [Does a five-position letter forecast have fresh, attested targets?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) No eligible record remained. All six eligible works across the full BH sample had already appeared earlier. Four were the known successes.
 
 - **Could not test.** [Can the detached-opening abjad rule transfer to the Kitāb al-Rūḥ?](abjad-transfer/eligibility.md) Unscored at eligibility. The source review verified zero fresh chapters with a comparable detached opening. The scorer received neither an edition file nor an opening transcription packet.
 
@@ -1189,6 +1203,16 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Can all three readings be reproduced without altering the fixed letters?](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/fifteen.md) The same difference accommodates all three. The fixed letters leave fifteen. Assigning the variable sign one, ten or six leaves fourteen, five or nine.
 
 - **Observed.** [What single replacement takes fire into light by adding five?](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/light.md) Alif becomes wāw. The Báb names the difference and the Gate. Changing the middle letter of نار to give نور preserves both outer letters.
+
+- **Observed.** [Is the sun worth exactly the difference between the two endpoints?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) Yes, with the written article retained. The nouns differ only by tāʾ. The reverse follows arithmetically from the forward reading.
+
+- **Observed.** [Does the interval persist without either article in the Persian Hidden Words?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) Yes, in number 78. Both nouns and the sun are present. Subḥān intervenes. The exact seven-place phrase is absent.
+
+- **Observed.** [How many five-place templates have both an exchange and the numerical difference?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) Only the sun of wisdom. The sun of remembrance gives the same equality in one direction. The second mirror has difference 599 against 110.
+
+- **Observed.** [Could alternative conventions for letter values explain additional mirrors?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) One additional equality without a mirror. Both assignments to tāʾ marbūṭa give the same extra example. The endpoints are heaven and holiness.
+
+- **Observed.** [How often do rank-preserving changes keep this particular sun equal to tāʾ?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) One in eighty-one for the fixed letters. The two tens have to supply one hundred. The two hundreds must be consecutive.
 
 ## Name forms, letter changes and order
 
@@ -1672,6 +1696,14 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Does a reversed blessing in the Tablet of the Maiden repeat the predicted words of witnessing?](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/temples.md) The speaker’s role changes. BH00454 paragraph 4. Words after the opposite order of the two blessings, following movement to right and left.
 
+- **Exact prediction missed.** [Is the missing relation between recognition and proof present with the same luminary?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/stars.md) Neither direction occurs. Exact forms in the BH panel with سماء and بنير and the two specified nouns in either order.
+
+- **Exact prediction missed.** [Is a separate conjunction the next token in at least six of eight sky passages?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/stars.md) None of the eight. Eight specified BH sky occurrences with the luminary or sun. No split prefixes.
+
+- **Exact prediction missed.** [Do utterance and recognition exchange in another setting outside sea and sky?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/stars.md) No qualifying exchange. Distinct words and matched heads outside the sea, pearl and sky families in BH.
+
+- **Exact prediction missed.** [Does the partner predict both words across the paragraph break?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sea.md) Same root, different form. First two tokens of BH08445 ¶3 immediately following the exchange.
+
 - **No reliable support.** [Can Persian exposition identify the same-numbered neighboring Arabic Bayán gate?](bayan-gate-retrieval/README.md) 4 of 9 reserved gates retrieved from three candidates each. The exact-word rule retrieved 8 of 15 development gates. In the reserved ninth unity some matching chapter numbers concern different subjects. Exact local permutation p = .333. 72 of 216 relabelings retrieved at least four reserved gates. Masking exact four-word runs did not affect that outcome.
 
 - **No reliable support.** [Can a local object pick out the associated predicate in the praise sequence BB00445?](semantics/README.md) Neither the actual nor displaced subjects recovered a word. Two forecasters each saw 14 real subjects and 14 displaced ones with the same letter and suffix constraints. One sequence with a shared grammatical form. 0/28 versus 0/28. Omitting the uncertain label leaves 0/27 in both arms.
@@ -1866,6 +1898,26 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Does the opposite order of lights and luminaries in Bahá’u’lláh carry a marker for lines?](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/luminaries.md) The two apparent reversals bridge repetitions. Both opposite examples join one ordinary pair to another. Neither supplies the expected marker. Descriptive comparison. 52 usual-order comparisons, 50 adjacent. Two opposite comparisons within forty positions.
 
+- **No reliable support.** [Does the forward association survive matching rhyme, positions, articles and conjunction?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) The association weakens. The unrestricted expectation of 3.51 rises to 6.54. Only five matched groups can vary. Exact conditional tail 0.5148 using the first eligible sun in each work.. 7/77. One-sided tail moves from 0.0154 to 593/1152.
+
+- **No reliable support.** [Do direct invocations in the preceding forty positions separate the directions?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) Both directions include an invocation. Neither of the two focal passages was flagged by those exact prayer words. Descriptive comparison. Six of 146 forward and one of six reverse close pairs.
+
+- **No reliable support.** [Does the address distinction improve on shorter first without requiring the sun?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) It performs worse. Use the nearer cue before the first pair in the paragraph. Requiring the full prayer expression gives only one correct. Descriptive comparison. 2/8 versus 8/8 on the same cases in 134 works.
+
+- **No reliable support.** [Does a ten-position allowance distinguish the two complements?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) No improvement. Always choosing bayān gets all four eligible BB works and ties on the one BH work. Descriptive comparison. BB 1/4 against 4/4. BH 1/1 for both.
+
+- **No reliable support.** [Does the unqualified substitution travel to any noun?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/wisdom.md) The ordinary alternative is better. Among the marked settings no answer repeats bayān, yet most do not give tibyān either. Descriptive comparison. 6 versus 46 correct in 159 places involving 45 nouns.
+
+- **No reliable support.** [Is the complete set rare once repeats and rhyme are controlled?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/stars.md) Common in the restricted comparisons. When the ten sites keep both word counts and avoid self-pairs, 48 of 76 arrangements are complete. Descriptive comparison. Across 42 positions, 664 of 1,588 rhyme-matched draws without self-pairs contain a complete trio.
+
+- **No reliable support.** [Does the final noun predict a complete continuation in another work?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/stars.md) Two exact matches, both the same wording. Twelve first words match but only four first pairs do. The common continuation wins on whole phrases. Descriptive comparison. 2/15 versus 6/15 complete. First words 12/15 versus 9/15.
+
+- **No reliable support.** [Does into or from predict the order of sea and pearls?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sea.md) The simpler orders do better in the inventory. Removing both starting passages leaves small favorable Library counts and larger unfavorable BH counts. Descriptive comparison. BH Arabic 8/23 versus 16/23. Persian 7/15 versus 8/15.
+
+- **No reliable support.** [Are these exchanges unusually concentrated in the same month?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sea.md) Little difference from expected. Stratified assignments give a mean of 31.12 against 34 observed. Removing common sources does not establish an excess. One-sided simulation tails 0.3038, 0.1948 and 0.8593.. 34/235 within-year pairs. Stricter 32/206. Without shared sevens 15/111.
+
+- **No reliable support.** [Does copying the other continuation beat the most common next word?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sea.md) Lower accuracy for the copied word. Each target is weighted equally. The comparison respects the 78 connected groups. One-sided tail 0.8128 by component sign randomization.. 20.73% versus 24.78% across 1,905 targets. Both words match in 4.42%.
+
 - **Inconclusive.** [Changed words in Qur’ánic echoes](quotation-review.md) Four passages located. Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
 
 - **Inconclusive.** [Can a quotation resolve readings in three selected source comparisons?](text-families/witnesses.md) Evidence for the separate word حيث and two contrasting prayer prepositions. The fish gloss failed. A printed version has من الحد حيث but the earlier pronoun differs. INBA 86 and 92 preserve near-identical prayers.
@@ -1945,6 +1997,18 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Inconclusive.** [Do the two labels consistently select the better of the two orders?](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/two-sevens-test.md) Too few opposed examples. One direction per record, conditional on the stored scores.
 
 - **Inconclusive.** [Does the recipient’s action identify fire or light in Bahá’u’lláh?](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/light.md) Three scorable cases agree. The action fits the image. Only BH04852 is a complete example outside the 23 previously identified works.
+
+- **Inconclusive.** [Do the reverse direction or other solar works provide a second test of the rhyme?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) Too few opportunities. Only two works begin the comparison with tibyān. Removing previously seen solar pairs leaves no tibyān ending.
+
+- **Inconclusive.** [Does the closer of Thou art and O people tell us which way the solar exchange goes?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) The only available prediction fails. BH05577 ¶3 addresses the people but still begins the exchange with bayān. No other marked solar example tests the prayer condition.
+
+- **Inconclusive.** [Do the two Qur’anic complements select the two nouns immediately before them?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) One close echo. BB00002 ¶2345 echoes the Qur’anic book and elucidation of all things. No immediate BH case qualifies.
+
+- **Inconclusive.** [Could the wisdom rule be evaluated in the other collections?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/wisdom.md) No cue-bearing cases. The same word positions never activated the change there.
+
+- **Inconclusive.** [Does the predicted ending transfer to other nouns usually paired with bayān?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/wisdom.md) Only meanings qualifies. Two of three have tibyān. The usual alternative after excluding bayān does equally well.
+
+- **Inconclusive.** [Do the additional records supply new eligible predictions?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) No marked wisdom cue or eligible letter case. The one ordinary wisdom prediction in BH01982 agrees. It does not distinguish the competing rules.
 
 - **Could not test.** [Can successive exact matches in a fixed pair of Tablets order eight words?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) Maximum two usable steps. 5,491 pairs. None had two different substitutions under the full frame. All ten two-step cases used the familiar 172 pair.
 
@@ -2284,6 +2348,36 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [Can we recover the proposed insertion and direction calculation without rerunning the original search?](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/reproduction.md) The row-level checks agree. Testing each deletion locates the unique missing position. Enumerating the labels reproduces the direction calculation on stored scores.
 
+- **Observed.** [Do two Tablets exchange just the third and seventh words of the same phrase?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) Both orders verified in page images. BH09507 ¶2 and BH00948 ¶17 keep the horizon, sun, wisdom and conjunction. Both describe a rising.
+
+- **Observed.** [Does a single Tablet return to the shorter word after the sun of elucidation?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) A lexical return in BH02532. Bayān as a book precedes the sun of tibyān and a return to bayān. The second interval lacks a second sun.
+
+- **Observed.** [How often do the original nouns recur on either side of the sun?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) A minority of opportunities in both directions. Ten forward sites belong to nine works. Two starts in BH00154 share one later answer.
+
+- **Observed.** [What happens without the lām before all things?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) The two Bahá’u’lláh sources repeat one passage. BH11278 ¶22 and Additional Tablets ¶2439 overlap. Four of the eight BB instances come from BB00002.
+
+- **Observed.** [Does bayān two places before wisdom predict the exact word after and?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/wisdom.md) Nine of ten changed forecasts succeed. The other word is recognition in BH00585. The default and the new rule both miss it.
+
+- **Observed.** [Does the ending rely on a single repeated opening?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/wisdom.md) Seven distinct four-word openings. Taking only the first of each gives six wins and a tie. Rains has both endings.
+
+- **Observed.** [Does allowing the conjunction to join the next word change the result?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/wisdom.md) A second miss appears. BH11283 ¶2 gives rains and recognition. The primary score is unchanged.
+
+- **Observed.** [Does the two-place cue outperform nearby distances?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/wisdom.md) Nine wins at two, six at three. Searching the previous forty positions admits many more triggers and thirteen losses.
+
+- **Observed.** [Does the choice persist outside the solar and date clusters?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/wisdom.md) Some examples remain. Removing the five solar records or the five with a 1290 label leaves four of five each. Removing both leaves two of three.
+
+- **Observed.** [Does the opening of a blessing repeat in other complete sky expressions?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/stars.md) Three further occurrences. All three continue with the specified next word. The most frequent single-word comparison gets one right.
+
+- **Observed.** [Do all six directions occur in the heaven of stars?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/stars.md) Every ordered pair of distinct nouns. Ten records put utterance, recognition and proof in both roles. No other complete trio appeared in the same search.
+
+- **Observed.** [Do the complements exchange without moving the images?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sea.md) One pair across records. BH00849 ¶20 and BH08445 ¶2 give the two orders. The spelling of the pearl plural varies.
+
+- **Observed.** [Is this the only same-month pair among the dated sea examples?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sea.md) Yes, within the small frame. The common 1299-09 label occurs in 126 inventory records. A catalog date does not imply a common day of composition.
+
+- **Observed.** [How many other seven-word settings exchange positions five and seven?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sea.md) 489 different templates in both directions. The intervening token is the conjunction in 12,763 of 12,904 comparisons.
+
+- **Observed.** [Can a second calculation reproduce the matched probability and the main counts?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/reproduction.md) The independent arithmetic agrees. Counting allocations of the right words gives the same fraction as allocating the left. The audit checks the mirror, wisdom, address, stars, dates and revisions.
+
 ## Initials and personal identifications
 
 **When to revisit.** Fix which part of a name must be recovered, score overpredictions and abstentions, and use a fresh case with an independent identification.
@@ -2486,6 +2580,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Inconclusive.** [Does gate minus unit give a further number of years?](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/years.md) Four further matches, sensitive to selection. All four occur in the Persian Bayán with five or seven years. Some chapters contain several candidate numbers.
 
+- **Inconclusive.** [Does the reverse passage combine all things with an explicit 361?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) The words occur without that number. BH00948 ¶17 is the sole qualifying passage. The phrase at 22–23 precedes the longer noun at 34.
+
 - **Could not test.** [Does the continuation of the prayer on alif give a point total of 17?](fourteen/README.md) No explicit point total to score. The passage names fourteen stages and 31 alifs. Counting implied dots cannot verify a prediction of an explicit number.
 
 - **Could not test.** [Does a numerical gloss on the letters of affirmation test the same change in BH?](https://github.com/empyrien/wordofgod/blob/6f3a564863952a18deecd2cf95714c30adc8243e/research/machine/switches.md) Four mentions, none with a local count. Ten paragraphs have one complete paired predicate. None gave a longer run under the fixed syntax.
@@ -2639,6 +2735,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Do counting words in headings agree with independently numbered gates?](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/gates.md) Most positions agree. Ordinary ordinals and numerical forms can be tested against the sequence. The same word elsewhere need not be a numeral.
 
 - **Observed.** [Can the numbers alone distinguish all four stones?](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/stones.md) The last two quantities coincide. A full reversal in the Five Modes is clear from ruby, emerald, laʿl and diamond. Naming only quantities leaves two sixes.
+
+- **Observed.** [Does the Báb expressly put the sun and tāʾ at four hundred?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) Yes, in the commentary on wāw. BB00047 ¶14 discusses the Point and a servant addressing God. It gives no instruction there to exchange bayān and tibyān.
 
 ## Abjad tables as model weights
 
