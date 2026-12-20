@@ -1,0 +1,233 @@
+{
+  "book": {
+    "all": {
+      "both": {
+        "base": 55,
+        "blocks": 0.2777777777777778,
+        "correct": 18,
+        "n": 67,
+        "p": 0.2904902331659674,
+        "positive": 12,
+        "predict54": 61,
+        "tp": 12
+      },
+      "both_names": {
+        "base": 55,
+        "blocks": 0.7,
+        "correct": 18,
+        "n": 67,
+        "p": 0.9957645470155201,
+        "positive": 12,
+        "predict54": 47,
+        "tp": 5
+      },
+      "default": {
+        "base": 55,
+        "blocks": 0.0009814814814814814,
+        "correct": 55,
+        "n": 67,
+        "p": 3.464109267117458e-05,
+        "positive": 12,
+        "predict54": 20,
+        "tp": 10
+      },
+      "end": {
+        "base": 55,
+        "blocks": 0.5,
+        "correct": 21,
+        "n": 67,
+        "p": 0.3662367001414567,
+        "positive": 12,
+        "predict54": 56,
+        "tp": 11
+      },
+      "lexical": {
+        "base": 55,
+        "blocks": 0.5,
+        "correct": 21,
+        "n": 67,
+        "p": 0.3662367001414567,
+        "positive": 12,
+        "predict54": 56,
+        "tp": 11
+      },
+      "object": {
+        "base": 40,
+        "blocks": 0.00125,
+        "correct": 40,
+        "n": 50,
+        "p": 1.7985883651357545e-05,
+        "positive": 10,
+        "predict54": 20,
+        "tp": 10
+      }
+    },
+    "held": {
+      "both": {
+        "base": 53,
+        "blocks": 0.2777777777777778,
+        "correct": 15,
+        "n": 64,
+        "p": 0.46086883986804666,
+        "positive": 11,
+        "predict54": 60,
+        "tp": 11
+      },
+      "both_names": {
+        "base": 53,
+        "blocks": 0.7,
+        "correct": 16,
+        "n": 64,
+        "p": 0.9947683475255098,
+        "positive": 11,
+        "predict54": 47,
+        "tp": 5
+      },
+      "default": {
+        "base": 53,
+        "blocks": 0.0014166666666666668,
+        "correct": 53,
+        "n": 64,
+        "p": 7.042319668832452e-05,
+        "positive": 11,
+        "predict54": 18,
+        "tp": 9
+      },
+      "end": {
+        "base": 53,
+        "blocks": 0.6,
+        "correct": 20,
+        "n": 64,
+        "p": 0.3909568289466284,
+        "positive": 11,
+        "predict54": 53,
+        "tp": 10
+      },
+      "lexical": {
+        "base": 53,
+        "blocks": 0.6,
+        "correct": 20,
+        "n": 64,
+        "p": 0.3909568289466284,
+        "positive": 11,
+        "predict54": 53,
+        "tp": 10
+      },
+      "object": {
+        "base": 38,
+        "blocks": 0.001875,
+        "correct": 38,
+        "n": 47,
+        "p": 3.5680497931842904e-05,
+        "positive": 9,
+        "predict54": 18,
+        "tp": 9
+      }
+    }
+  },
+  "external": {
+    "BB": {
+      "adjacent": {
+        "45": 39
+      },
+      "both_closings": {
+        "45": 2,
+        "54": 1
+      },
+      "both_names": {
+        "45": 1,
+        "54": 1
+      },
+      "complete": 3,
+      "correct": 2,
+      "nonadjacent": {
+        "45": 8,
+        "54": 9
+      },
+      "order": {
+        "45": 47,
+        "54": 9
+      },
+      "predicted54": 2,
+      "works": 3
+    },
+    "BH": {
+      "adjacent": {
+        "45": 1057
+      },
+      "both_closings": {},
+      "both_names": {},
+      "complete": 0,
+      "correct": 0,
+      "nonadjacent": {
+        "45": 5,
+        "54": 52
+      },
+      "order": {
+        "45": 1062,
+        "54": 52
+      },
+      "predicted54": 0,
+      "works": 0
+    },
+    "BRL": {
+      "adjacent": {
+        "45": 266
+      },
+      "both_closings": {},
+      "both_names": {},
+      "complete": 0,
+      "correct": 0,
+      "nonadjacent": {
+        "45": 3,
+        "54": 7
+      },
+      "order": {
+        "45": 269,
+        "54": 7
+      },
+      "predicted54": 0,
+      "works": 0
+    },
+    "SA": {
+      "adjacent": {
+        "45": 136,
+        "54": 4
+      },
+      "both_closings": {},
+      "both_names": {},
+      "complete": 0,
+      "correct": 0,
+      "nonadjacent": {
+        "45": 5,
+        "54": 26
+      },
+      "order": {
+        "45": 141,
+        "54": 30
+      },
+      "predicted54": 0,
+      "works": 0
+    },
+    "SK": {
+      "adjacent": {
+        "45": 171,
+        "54": 16
+      },
+      "both_closings": {},
+      "both_names": {},
+      "complete": 0,
+      "correct": 0,
+      "nonadjacent": {
+        "45": 19,
+        "54": 40
+      },
+      "order": {
+        "45": 190,
+        "54": 56
+      },
+      "predicted54": 0,
+      "works": 0
+    }
+  }
+}
