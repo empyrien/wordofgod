@@ -72,6 +72,8 @@ def steps(o):
         [("words", typed)],
         [("opponents", full), ("opponent_slots", pi)],
         [("luminaries", typed)],
+        [("stable", pi)],
+        [("seams", pi)],
         [("shared_lines", typed)],
         [("neighbours", typed)],
         *[
@@ -83,6 +85,7 @@ def steps(o):
                 "offices",
                 "people",
                 "one_temple",
+                "seen",
                 "worlds",
                 "lines",
                 "metals",
