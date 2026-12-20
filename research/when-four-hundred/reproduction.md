@@ -1,0 +1,93 @@
+# Rebuilding the four hundred comparisons
+
+[Results](README.md) · [Source groups](plan.md) · [Count check](audit.py) · [Rebuild driver](replay.py)
+
+## Check the archived calculations
+
+In a checkout of this revision, from `research/when-four-hundred`, run
+
+~~~sh
+python3 -B audit.py
+~~~
+
+No network or source downloads are required for this check. The standard-library script parses 22 JSON files and 54 tables (1,103,432 data rows, counting both sides of paired ledgers and the compressed tables). It independently assigns the eastern letter values, counts selected dots, checks the paired locations, recomputes the principal scores, and counts the possible allocations in the rain comparison. It checks both treatments of final alif. The calculation of the rain tail gives **722/3,195** by enumerating the left positions within the two sets of right words. A passing audit on stored rows cannot validate the underlying transcriptions.
+
+## Replay from original sources
+
+The reference run used Python 3.12.14 on macOS with symlinks. Keep the other research directories from this checkout. No credentials, web calls or downloads are made by the driver. Supply directories containing the files below. Source material is listed by hash and identifier instead of republishing the collections.
+
+| Option | Local files |
+|---|---|
+| --collection | [PI Browser, c6ce6b9](https://github.com/portlandiator/PI_browser/tree/c6ce6b98de1e26023a5470980303ed132289d5c9/data/collection), metadata.tar and 16 original archives. [Manifest](../partial-inventory/snapshot.json). |
+| --updated | Same layout in a separate directory at [3d000ce](https://github.com/portlandiator/PI_browser/tree/3d000ce1471d5a85b8904fcece5e9aa2d7994618/data/collection). [Manifest](../sea-and-pearls/new-inventory.json). |
+| --volumes | The 14 [Reference Library XHTML volumes](../alignments/volumes.json), named by the key with .xhtml appended. |
+| --school | DOCX basenames in [the source list](../points-and-direction/school-sources.json). See [the reader](../points-and-direction/school.py) for the check on repackaged documents. |
+| --history | The five Arabic texts in [the OpenITI list](../points-and-direction/earlier.json) under their URL basenames. |
+| --typed | [27 INBA files](../calendar-turn/sources.json) with each corresponding UTF-8 text file alongside. Preserve the original extension and append .txt. See [the earlier review](../calendar-turn/review.md). |
+
+On macOS the command used for each typed document was
+
+~~~sh
+textutil -convert txt -encoding UTF-8 -stdout "$f" > "$f.txt"
+~~~
+
+The two hashes in the typed manifest check file bytes and conversion. Point the following shell variables at the six directories and run from the study folder.
+
+~~~sh
+python3 -B replay.py \
+  --collection "$COLLECTION" --updated "$UPDATED" \
+  --volumes "$VOLUMES" --school "$SCHOOL" \
+  --history "$HISTORY" --typed "$TYPED"
+~~~
+
+The [driver](replay.py) copies only the programs and the prior prose ID list into an empty temporary study directory. It links to the earlier research inputs. It runs 41 steps, including the three synthetic check suites, regenerating each set of forecasts before opening the corresponding answers. It checks filenames as well as bytes, then runs the independent calculation. Two complete isolated replays regenerated **all 76 outputs identically** in 677.5 and 707.3 seconds. The separate audit passed on both runs. See [boundary cases](checks.py), [further tests](checks_more.py) and [the later cases](checks_final.py). Neither page images nor manual readings are inputs to those calculations.
+
+## Which texts and which units?
+
+The principal [reader](corpus.py) checks the public archive manifests, excludes withheld IDs from either release, requires a source reference, and uses the older collection except for [18 additions](../points-and-direction/changed.csv) and the previously blank BH03642. The two original solar examples and the previously tested BH01982 ¶1 are set aside. The [edition comparison](collation.py) explicitly restores those records for checking variants. Full comparison groups differ with the question. The following are the totals for the [named-letter comparison](named.json).
+
+| Code | Content | Records, files or volumes | Normalized tokens |
+|---|---|---:|---:|
+| BB | The Báb, PI | 651 | 1,639,670 |
+| BH | Bahá’u’lláh, PI | 11,677 | 4,522,204 |
+| AB | ‘Abdu’l-Bahá, PI | 10,902 | 2,104,133 |
+| BRL | Reference Library | 14 | 1,289,042 |
+| INBA | Typed archive volumes | 27 | 1,436,956 |
+| SA | Shaykh Aḥmad | 150 | 1,952,797 |
+| SK | Siyyid Káẓim | 149 | 2,429,979 |
+| ET | Five older Arabic works in volumes | 164 | 16,275,290 |
+
+The sum **31,650,071** includes quotations, copies, overlapping compilations, multiple witnesses and editorial matter. It is not a count of independent words or of the whole writings of any author. The 11,677 BH records split into 19 additions, 3,865 exposed in the earlier solar comparison, 349 others named in preceding project prose and 7,444 other records. “Base” here normally means those last 7,793 together. Further exclusions, calibration splits and the graph of prior tests differ by analysis. The [coverage file](coverage.json) gives the original opportunities and the number that triggered each initial rule.
+
+PI coordinates in reports are one-based paragraph.word, in their designated transcription. English glosses are for orientation only. The [normalizer](../blind/predict.py) folds common alif, kāf and yāʾ variants, notably ى to ي, and drops vowel marks and elongation. A word can belong to Arabic or Persian even inside a record with a different language label. Punctuation is not an independent word. A standalone و is counted unless the particular experiment says otherwise. A shadda does not double the written letter. The [value function](measure.py) abstains on any unassigned letter, including ة and standalone ء. This differs from the specified [letter-dot conventions](dots-plan.md). Never read a blank numeric field as zero. Source headings, orthography and paragraph division matter.
+
+## What was known before the readings?
+
+The study started from [d0e5578](https://github.com/empyrien/wordofgod/commit/d0e5578da38e0a1c8b703482e411ce5a7d677956). The [862 prior IDs](prose-ids.txt) were taken from research Markdown at that revision. This list is an input to the replay, retained so that later discussions of an example cannot silently make the example ineligible. The earlier solar IDs come from the [earlier reports and tables](../sea-and-pearls/README.md). Each later comparison declares its exclusions in its plan. “Strict” is local to that comparison. It generally adds checks on earlier exposure and identical contexts in the official volumes. It does not certify that a manuscript, paragraph or passage has never been read by anyone.
+
+The first table is [predictions](predictions.csv) plus [answers](answers.csv). Later `*-guesses` and `*-answers` files match by row, as do `*-pairs` and `*-both`. A `masked` digest represents a hidden-word context or a specified visible input, not a measure of semantic equivalence. The `first` indicator depends on the rule. The broader [horizon coverage audit](other_horizons.py) checks possible earlier target positions in these ledgers. Its empty ledger field means no earlier forecast location detected for that word. It does not exclude the word having served as context or having been read by a previous corpus search.
+
+The commits give the sequence of local decisions. Some were sent to the branch in batches. This is an audit trail rather than an independently administered blind study or public preregistration. Finding a new connection after a miss does not change the result of the earlier test.
+
+| Question | Rule before comparison | Saved guesses | Readings or checks |
+|---|---|---|---|
+| Nouns and grammatical address | [0ddd8de](https://github.com/empyrien/wordofgod/commit/0ddd8de82d8b38ec5cab21764580a448bf0828a2) | [66073b7](https://github.com/empyrien/wordofgod/commit/66073b7e33ad32a0bd9ad16b0c96890ee20fcae6) | [0d4cc08](https://github.com/empyrien/wordofgod/commit/0d4cc084609d212a86730d50fd28ed5188ab81a4) |
+| Calling and hearing | [4054edc](https://github.com/empyrien/wordofgod/commit/4054edc505b4e4d87e48e287f11cf15101991672) | [10cff75](https://github.com/empyrien/wordofgod/commit/10cff75d1e62a5ed829bda9ef074db155d46d816) | [9d2b56f](https://github.com/empyrien/wordofgod/commit/9d2b56f8e34ee2e974f821c4d96a6eea5ff88651) |
+| Repeated frames and titles | [641398c](https://github.com/empyrien/wordofgod/commit/641398c3633b5d4d2d07ae41cba7aec432e3b667) | [cbe3da2](https://github.com/empyrien/wordofgod/commit/cbe3da255729a15d476144f9263a8343df72547f) | [5c07d4a](https://github.com/empyrien/wordofgod/commit/5c07d4a6386dc8b5b036cfcc4e89f4d8519ac9c5) |
+| Five addresses | [3d4ae7b](https://github.com/empyrien/wordofgod/commit/3d4ae7b406ecc3f7aa43ee26c288a4b0646bdb2d) | [2231019](https://github.com/empyrien/wordofgod/commit/2231019ac773514b8ee0b51db84c71e4249b17b4) | [bb92395](https://github.com/empyrien/wordofgod/commit/bb92395408245071f7e60c4784ab524c9841a1ff) |
+| Dāl and position four | [dcd6230](https://github.com/empyrien/wordofgod/commit/dcd6230704d061e42c3dd07516b69b6e4ff7f20c) | [bef1141](https://github.com/empyrien/wordofgod/commit/bef11412245372d3ef1e67fceb24fb7dac659e21) | [a6df2da](https://github.com/empyrien/wordofgod/commit/a6df2da6702f40e831d27fc9c06f87f908e539af) |
+| Sea and rain | [9928b52](https://github.com/empyrien/wordofgod/commit/9928b5298cc3d994e3797b625dc0ce08b91fb45a) | [06da785](https://github.com/empyrien/wordofgod/commit/06da785b443ed2b70087472b628dd9ffef2439d8) | [19258db](https://github.com/empyrien/wordofgod/commit/19258db8d0b6c82a0ea4ee695638380bca135d6d) |
+| Collation and further comparisons | [f21b39e](https://github.com/empyrien/wordofgod/commit/f21b39ee1310e94cce5b5d221d4690f4f0b22238) | Diagnostic | [fae7a8e](https://github.com/empyrien/wordofgod/commit/fae7a8e63e5d8162d8edff9f804d73fa630af5b4), [d8e9e96](https://github.com/empyrien/wordofgod/commit/d8e9e967f6afad21714994a3272f20469c61ec03) |
+| Moon, sun and shining | [75ae2bb](https://github.com/empyrien/wordofgod/commit/75ae2bb8190d05e41deb7ecbd4f79e5e1c5cbad0) | [29b7807](https://github.com/empyrien/wordofgod/commit/29b7807dc01d91402a7055587fd71d87a1243d45) | [36abb37](https://github.com/empyrien/wordofgod/commit/36abb37fc6d6e699efd321934d1b7cbfb7ba0281) |
+| Refrains | [5008173](https://github.com/empyrien/wordofgod/commit/5008173e18cc521df807c9551f53c80797f976d1) | [49ad93b](https://github.com/empyrien/wordofgod/commit/49ad93bc8ce6770847326cf9cc98aeb0d0743da1) | [879185e](https://github.com/empyrien/wordofgod/commit/879185ef22abd6c0dac39d689e3a5405ddfbf785) |
+| Two endings and sixty | [9f03c3a](https://github.com/empyrien/wordofgod/commit/9f03c3a96f0f7cd8bbfe25b53914e9bb58468066) | [6a32986](https://github.com/empyrien/wordofgod/commit/6a32986543841ee5253cb16081b2e48beb105155) | [353ad9b](https://github.com/empyrien/wordofgod/commit/353ad9bf10766aa7c1bd83c48ae1e723c506b658) |
+| Named letter | [f09d963](https://github.com/empyrien/wordofgod/commit/f09d9634a19bea8c81d3c46f2e1d23910a6116a3) | [5195f0b](https://github.com/empyrien/wordofgod/commit/5195f0bfe232629604b130f6123f2429b746a2c2) | [79b18a3](https://github.com/empyrien/wordofgod/commit/79b18a3235f2aa344b578bdc1ebd5012cec64d78) |
+| Praise | [4a483c1](https://github.com/empyrien/wordofgod/commit/4a483c18d5c5d813a0f3cd38759e112c628bd36b) | [1ded4f0](https://github.com/empyrien/wordofgod/commit/1ded4f0ff3240e44d57b0fc1e6002162f90ff400) | [8412b77](https://github.com/empyrien/wordofgod/commit/8412b77239dbbd7c74f5ab7da32d180c344fca6a) |
+| Points | [787f314](https://github.com/empyrien/wordofgod/commit/787f314c6054a49c28edebdfae7311a5f6779aac) | [12909b5](https://github.com/empyrien/wordofgod/commit/12909b57fc9c646b53f2143ce4ab2866037e1d6d) | [1dc2c97](https://github.com/empyrien/wordofgod/commit/1dc2c97343ff3ef554c4cd5961cf9c34fb387c1a) |
+| Horizon | [5dd6e38](https://github.com/empyrien/wordofgod/commit/5dd6e389a50039540b3491d1ae9032bd9ad5b611) | [b0397c3](https://github.com/empyrien/wordofgod/commit/b0397c378930ae54d3c8bdead7d27628c90641df) | [5f055d6](https://github.com/empyrien/wordofgod/commit/5f055d601b94447bc722bd84f3886b9034a94ca6) |
+| Governing subject | [f56b0fa](https://github.com/empyrien/wordofgod/commit/f56b0fac5b91b43748707d5843830747068da76f) | [58f103e](https://github.com/empyrien/wordofgod/commit/58f103e36fc4d478f8b2db2ae22e01949fee66f3) | [c7b85b2](https://github.com/empyrien/wordofgod/commit/c7b85b2580eeede1e82a2a2ba6e94b08ada9142c) |
+| Alif and a thousand | [25e024d](https://github.com/empyrien/wordofgod/commit/25e024d5ab34e9e67c615613e9e45502bf4cab72), [d75f00f](https://github.com/empyrien/wordofgod/commit/d75f00f2f951f544ce0c6149fc804e45de0c9c29) | [a31ce2f](https://github.com/empyrien/wordofgod/commit/a31ce2f7b92355bb5c3b45a0341164613eab3c09) | [26660f4](https://github.com/empyrien/wordofgod/commit/26660f486ac88292c675ceaf2f6039c11dd46543) |
+| Other horizon sources | [06bae20](https://github.com/empyrien/wordofgod/commit/06bae20bb4bea22157926cb47cdd14c2edf0e78b) | [d1d410a](https://github.com/empyrien/wordofgod/commit/d1d410af1d7aa87d037cf14a23dea885f745a74d) | [e728920](https://github.com/empyrien/wordofgod/commit/e7289203f4a18fd1b7603cff5745503a61104ea0) |
+| The preposition | [4157380](https://github.com/empyrien/wordofgod/commit/4157380a6a21e212801c8b0b05d35f0b4492e910) | [0b325de](https://github.com/empyrien/wordofgod/commit/0b325de1487d21f05fe46b12c5e32348030e47c3) | [e8dfd8d](https://github.com/empyrien/wordofgod/commit/e8dfd8de862661dfb22cbb8aa2751064e697d917) |
+
+One-sided paired tails use the exact binomial upper tail on disagreements. Binary conditional association fixes both margins. Specific diagnostics and permutations are described in the linked reports. Some analyses require five or more distinct successes per direction and superiority to **every** stated comparator. These are safeguards against weak leads. The projects, choices of context, follow-up questions and alternative spellings were not a single fixed statistical family. Repeated phrases across records further weaken independence. None of the tails measures the probability of design. No continuous new Arabic or Persian reading has been established.
