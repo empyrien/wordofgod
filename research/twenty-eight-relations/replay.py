@@ -80,6 +80,8 @@ def steps(o):
                 "names",
                 "mirrors",
                 "two_symbols",
+                "offices",
+                "people",
                 "one_temple",
                 "worlds",
                 "lines",
