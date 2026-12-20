@@ -70,12 +70,16 @@ def steps(o):
         ],
         [("crown_test", full + [o.john])],
         [("words", typed)],
+        [("luminaries", typed)],
+        [("shared_lines", typed)],
         [("neighbours", typed)],
         *[
             [(s, full)]
             for s in (
                 "names",
                 "mirrors",
+                "two_symbols",
+                "opponents",
                 "worlds",
                 "lines",
                 "metals",
