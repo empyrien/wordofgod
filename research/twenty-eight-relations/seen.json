@@ -1,0 +1,70 @@
+{
+  "counts": {
+    "AB": {
+      "works": 10902
+    },
+    "BB": {
+      "join_only_affected_works_FR": 1,
+      "main_RF": 1,
+      "main_traditional": 3,
+      "omit_fathers_RF": 1,
+      "omit_fathers_traditional": 8,
+      "works": 651
+    },
+    "BH": {
+      "works": 11661
+    },
+    "BRL": {
+      "works": 14
+    },
+    "ET": {
+      "main_traditional": 2,
+      "works": 164
+    },
+    "IT": {
+      "main_traditional": 4,
+      "works": 10
+    },
+    "Q": {
+      "works": 6236
+    },
+    "SA": {
+      "works": 150
+    },
+    "SK": {
+      "works": 149
+    }
+  },
+  "digits": {
+    "BB": 40,
+    "BH": 15
+  },
+  "orders": {
+    "FR": "MAFHSJUAMAMAHM",
+    "RF": "AMAMAHMMAFHSJU",
+    "reverse_FR": "MHAMAMAUJSHFAM",
+    "reverse_RF": "UJSHFAMMHAMAMA",
+    "reverse_trad": "MHAMAUJMASHFAM",
+    "traditional": "MAFHSAMJUAMAHM"
+  },
+  "run_sizes": {
+    "2": 412,
+    "3": 1
+  },
+  "values": [
+    10,
+    11,
+    100,
+    101,
+    110,
+    111,
+    1000,
+    1001,
+    1010,
+    1011,
+    1100,
+    1101,
+    1110,
+    1111
+  ]
+}
