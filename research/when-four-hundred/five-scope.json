@@ -1,0 +1,35 @@
+{
+  "coverage": {
+    "BB": {
+      "outside_no_target": 6,
+      "six_possible": 15685,
+      "works": 651,
+      "world": 3,
+      "world_call_no_slot": 3,
+      "world_people_no_slot": 2
+    },
+    "BH": {
+      "inside_no_target": 23,
+      "listen_no_next": 8,
+      "look_no_next": 11,
+      "outside_no_target": 106,
+      "six_possible": 4361,
+      "works": 11670,
+      "world": 441,
+      "world_call_no_slot": 434,
+      "world_people_no_slot": 397
+    },
+    "example": {
+      "six_possible": 4,
+      "works": 7,
+      "world": 3,
+      "world_call_no_slot": 1,
+      "world_people_no_slot": 1
+    }
+  },
+  "modes": {
+    "ahl": "الارض",
+    "any": "البيان",
+    "head": "الهي"
+  }
+}
