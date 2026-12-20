@@ -85,6 +85,7 @@ def steps(o):
                 "offices",
                 "people",
                 "one_temple",
+                "last_name",
                 "seen",
                 "worlds",
                 "lines",

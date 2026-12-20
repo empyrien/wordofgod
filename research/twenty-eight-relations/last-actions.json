@@ -1,0 +1,1312 @@
+{
+  "both": {
+    "BB_MA": 1,
+    "BH_AM": 4,
+    "BRL_AM": 1
+  },
+  "counts": {
+    "AB_broad_agent_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 8
+    },
+    "AB_broad_agent_150_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 8
+    },
+    "AB_broad_agent_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 8
+    },
+    "AB_broad_agent_500_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 8
+    },
+    "AB_broad_verb_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 8
+    },
+    "AB_broad_verb_150_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 8
+    },
+    "AB_broad_verb_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 8
+    },
+    "AB_broad_verb_500_first": {
+      "base": 0,
+      "full": 1,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 1,
+      "starts": 8
+    },
+    "AB_strict_agent_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 2
+    },
+    "AB_strict_agent_150_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 2
+    },
+    "AB_strict_agent_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 2
+    },
+    "AB_strict_agent_500_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 2
+    },
+    "AB_strict_verb_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 2
+    },
+    "AB_strict_verb_150_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 2
+    },
+    "AB_strict_verb_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 2
+    },
+    "AB_strict_verb_500_first": {
+      "base": 0,
+      "full": 1,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 1,
+      "starts": 2
+    },
+    "BB_broad_agent_150_distinct": {
+      "base": 3,
+      "full": 4,
+      "hit": 4,
+      "nonstandard": 1,
+      "pair": 4,
+      "partial": 4,
+      "starts": 264
+    },
+    "BB_broad_agent_150_first": {
+      "base": 3,
+      "full": 5,
+      "hit": 4,
+      "nonstandard": 1,
+      "pair": 4,
+      "partial": 6,
+      "starts": 261
+    },
+    "BB_broad_agent_40_first": {
+      "base": 3,
+      "full": 5,
+      "hit": 4,
+      "nonstandard": 1,
+      "pair": 4,
+      "partial": 6,
+      "starts": 264
+    },
+    "BB_broad_agent_500_first": {
+      "base": 4,
+      "full": 6,
+      "hit": 5,
+      "nonstandard": 1,
+      "pair": 5,
+      "partial": 12,
+      "starts": 253
+    },
+    "BB_broad_verb_150_distinct": {
+      "base": 5,
+      "full": 7,
+      "hit": 5,
+      "nonstandard": 1,
+      "pair": 5,
+      "partial": 7,
+      "starts": 265
+    },
+    "BB_broad_verb_150_first": {
+      "base": 5,
+      "full": 28,
+      "hit": 5,
+      "nonstandard": 5,
+      "pair": 7,
+      "partial": 67,
+      "starts": 247
+    },
+    "BB_broad_verb_40_first": {
+      "base": 4,
+      "full": 12,
+      "hit": 4,
+      "nonstandard": 2,
+      "pair": 5,
+      "partial": 20,
+      "starts": 264
+    },
+    "BB_broad_verb_500_first": {
+      "base": 6,
+      "full": 110,
+      "hit": 6,
+      "nonstandard": 26,
+      "pair": 10,
+      "partial": 162,
+      "starts": 221
+    },
+    "BB_strict_agent_150_distinct": {
+      "base": 3,
+      "full": 4,
+      "hit": 4,
+      "nonstandard": 1,
+      "pair": 4,
+      "partial": 4,
+      "starts": 119
+    },
+    "BB_strict_agent_150_first": {
+      "base": 3,
+      "full": 5,
+      "hit": 4,
+      "nonstandard": 1,
+      "pair": 4,
+      "partial": 6,
+      "starts": 118
+    },
+    "BB_strict_agent_40_first": {
+      "base": 3,
+      "full": 5,
+      "hit": 4,
+      "nonstandard": 1,
+      "pair": 4,
+      "partial": 6,
+      "starts": 120
+    },
+    "BB_strict_agent_500_first": {
+      "base": 4,
+      "full": 6,
+      "hit": 5,
+      "nonstandard": 1,
+      "pair": 6,
+      "partial": 10,
+      "starts": 116
+    },
+    "BB_strict_verb_150_distinct": {
+      "base": 5,
+      "full": 6,
+      "hit": 5,
+      "nonstandard": 0,
+      "pair": 5,
+      "partial": 6,
+      "starts": 119
+    },
+    "BB_strict_verb_150_first": {
+      "base": 5,
+      "full": 18,
+      "hit": 5,
+      "nonstandard": 2,
+      "pair": 6,
+      "partial": 34,
+      "starts": 110
+    },
+    "BB_strict_verb_40_first": {
+      "base": 4,
+      "full": 8,
+      "hit": 4,
+      "nonstandard": 1,
+      "pair": 4,
+      "partial": 12,
+      "starts": 121
+    },
+    "BB_strict_verb_500_first": {
+      "base": 5,
+      "full": 55,
+      "hit": 5,
+      "nonstandard": 13,
+      "pair": 6,
+      "partial": 81,
+      "starts": 101
+    },
+    "BH_broad_agent_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 107
+    },
+    "BH_broad_agent_150_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 107
+    },
+    "BH_broad_agent_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 107
+    },
+    "BH_broad_agent_500_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 1,
+      "partial": 2,
+      "starts": 106
+    },
+    "BH_broad_verb_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 107
+    },
+    "BH_broad_verb_150_first": {
+      "base": 0,
+      "full": 1,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 9,
+      "starts": 103
+    },
+    "BH_broad_verb_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 1,
+      "starts": 106
+    },
+    "BH_broad_verb_500_first": {
+      "base": 0,
+      "full": 5,
+      "hit": 0,
+      "nonstandard": 2,
+      "pair": 2,
+      "partial": 15,
+      "starts": 103
+    },
+    "BH_strict_agent_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 49
+    },
+    "BH_strict_agent_150_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 49
+    },
+    "BH_strict_agent_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 49
+    },
+    "BH_strict_agent_500_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 1,
+      "partial": 2,
+      "starts": 48
+    },
+    "BH_strict_verb_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 49
+    },
+    "BH_strict_verb_150_first": {
+      "base": 0,
+      "full": 1,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 4,
+      "starts": 46
+    },
+    "BH_strict_verb_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 48
+    },
+    "BH_strict_verb_500_first": {
+      "base": 0,
+      "full": 2,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 2,
+      "partial": 10,
+      "starts": 46
+    },
+    "BRL_broad_agent_150_distinct": {
+      "base": 0,
+      "full": 1,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 1,
+      "partial": 1,
+      "starts": 20
+    },
+    "BRL_broad_agent_150_first": {
+      "base": 0,
+      "full": 1,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 1,
+      "partial": 1,
+      "starts": 20
+    },
+    "BRL_broad_agent_40_first": {
+      "base": 0,
+      "full": 1,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 1,
+      "partial": 1,
+      "starts": 20
+    },
+    "BRL_broad_agent_500_first": {
+      "base": 0,
+      "full": 1,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 1,
+      "partial": 1,
+      "starts": 19
+    },
+    "BRL_broad_verb_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 20
+    },
+    "BRL_broad_verb_150_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 1,
+      "starts": 20
+    },
+    "BRL_broad_verb_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 20
+    },
+    "BRL_broad_verb_500_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 6,
+      "starts": 20
+    },
+    "BRL_strict_agent_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 6
+    },
+    "BRL_strict_agent_150_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 6
+    },
+    "BRL_strict_agent_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 6
+    },
+    "BRL_strict_agent_500_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 5
+    },
+    "BRL_strict_verb_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 6
+    },
+    "BRL_strict_verb_150_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 6
+    },
+    "BRL_strict_verb_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 6
+    },
+    "BRL_strict_verb_500_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 2,
+      "starts": 6
+    },
+    "ET_broad_agent_150_distinct": {
+      "base": 0,
+      "full": 3,
+      "hit": 0,
+      "nonstandard": 1,
+      "pair": 2,
+      "partial": 3,
+      "starts": 181
+    },
+    "ET_broad_agent_150_first": {
+      "base": 0,
+      "full": 4,
+      "hit": 0,
+      "nonstandard": 1,
+      "pair": 4,
+      "partial": 18,
+      "starts": 180
+    },
+    "ET_broad_agent_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 2,
+      "partial": 6,
+      "starts": 181
+    },
+    "ET_broad_agent_500_first": {
+      "base": 1,
+      "full": 11,
+      "hit": 1,
+      "nonstandard": 1,
+      "pair": 7,
+      "partial": 32,
+      "starts": 174
+    },
+    "ET_broad_verb_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 181
+    },
+    "ET_broad_verb_150_first": {
+      "base": 0,
+      "full": 11,
+      "hit": 0,
+      "nonstandard": 1,
+      "pair": 2,
+      "partial": 37,
+      "starts": 154
+    },
+    "ET_broad_verb_40_first": {
+      "base": 0,
+      "full": 1,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 6,
+      "starts": 173
+    },
+    "ET_broad_verb_500_first": {
+      "base": 0,
+      "full": 40,
+      "hit": 0,
+      "nonstandard": 2,
+      "pair": 11,
+      "partial": 87,
+      "starts": 144
+    },
+    "ET_strict_agent_150_distinct": {
+      "base": 0,
+      "full": 3,
+      "hit": 0,
+      "nonstandard": 1,
+      "pair": 2,
+      "partial": 3,
+      "starts": 116
+    },
+    "ET_strict_agent_150_first": {
+      "base": 0,
+      "full": 4,
+      "hit": 0,
+      "nonstandard": 1,
+      "pair": 4,
+      "partial": 13,
+      "starts": 115
+    },
+    "ET_strict_agent_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 2,
+      "partial": 6,
+      "starts": 116
+    },
+    "ET_strict_agent_500_first": {
+      "base": 1,
+      "full": 8,
+      "hit": 1,
+      "nonstandard": 1,
+      "pair": 6,
+      "partial": 22,
+      "starts": 109
+    },
+    "ET_strict_verb_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 116
+    },
+    "ET_strict_verb_150_first": {
+      "base": 0,
+      "full": 8,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 2,
+      "partial": 27,
+      "starts": 96
+    },
+    "ET_strict_verb_40_first": {
+      "base": 0,
+      "full": 1,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 5,
+      "starts": 112
+    },
+    "ET_strict_verb_500_first": {
+      "base": 0,
+      "full": 29,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 9,
+      "partial": 57,
+      "starts": 88
+    },
+    "IT_broad_agent_150_distinct": {
+      "base": 0,
+      "full": 3,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 2,
+      "partial": 3,
+      "starts": 76
+    },
+    "IT_broad_agent_150_first": {
+      "base": 0,
+      "full": 5,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 2,
+      "partial": 18,
+      "starts": 74
+    },
+    "IT_broad_agent_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 1,
+      "partial": 6,
+      "starts": 76
+    },
+    "IT_broad_agent_500_first": {
+      "base": 0,
+      "full": 6,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 2,
+      "partial": 23,
+      "starts": 72
+    },
+    "IT_broad_verb_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 76
+    },
+    "IT_broad_verb_150_first": {
+      "base": 0,
+      "full": 5,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 1,
+      "partial": 17,
+      "starts": 74
+    },
+    "IT_broad_verb_40_first": {
+      "base": 0,
+      "full": 2,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 12,
+      "starts": 76
+    },
+    "IT_broad_verb_500_first": {
+      "base": 0,
+      "full": 24,
+      "hit": 0,
+      "nonstandard": 1,
+      "pair": 5,
+      "partial": 50,
+      "starts": 70
+    },
+    "IT_strict_agent_150_distinct": {
+      "base": 0,
+      "full": 3,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 2,
+      "partial": 3,
+      "starts": 55
+    },
+    "IT_strict_agent_150_first": {
+      "base": 0,
+      "full": 5,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 2,
+      "partial": 14,
+      "starts": 55
+    },
+    "IT_strict_agent_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 1,
+      "partial": 6,
+      "starts": 55
+    },
+    "IT_strict_agent_500_first": {
+      "base": 0,
+      "full": 6,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 2,
+      "partial": 19,
+      "starts": 53
+    },
+    "IT_strict_verb_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 55
+    },
+    "IT_strict_verb_150_first": {
+      "base": 0,
+      "full": 5,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 1,
+      "partial": 12,
+      "starts": 55
+    },
+    "IT_strict_verb_40_first": {
+      "base": 0,
+      "full": 2,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 8,
+      "starts": 55
+    },
+    "IT_strict_verb_500_first": {
+      "base": 0,
+      "full": 19,
+      "hit": 0,
+      "nonstandard": 1,
+      "pair": 4,
+      "partial": 38,
+      "starts": 51
+    },
+    "Q_broad_agent_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 1
+    },
+    "Q_broad_agent_150_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 1
+    },
+    "Q_broad_agent_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 1
+    },
+    "Q_broad_agent_500_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 1
+    },
+    "Q_broad_verb_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 1
+    },
+    "Q_broad_verb_150_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 1
+    },
+    "Q_broad_verb_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 1
+    },
+    "Q_broad_verb_500_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 1
+    },
+    "Q_strict_agent_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 1
+    },
+    "Q_strict_agent_150_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 1
+    },
+    "Q_strict_agent_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 1
+    },
+    "Q_strict_agent_500_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 1
+    },
+    "Q_strict_verb_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 1
+    },
+    "Q_strict_verb_150_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 1
+    },
+    "Q_strict_verb_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 1
+    },
+    "Q_strict_verb_500_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 1
+    },
+    "SA_broad_agent_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 80
+    },
+    "SA_broad_agent_150_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 80
+    },
+    "SA_broad_agent_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 80
+    },
+    "SA_broad_agent_500_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 80
+    },
+    "SA_broad_verb_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 80
+    },
+    "SA_broad_verb_150_first": {
+      "base": 0,
+      "full": 4,
+      "hit": 0,
+      "nonstandard": 2,
+      "pair": 0,
+      "partial": 9,
+      "starts": 73
+    },
+    "SA_broad_verb_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 2,
+      "starts": 77
+    },
+    "SA_broad_verb_500_first": {
+      "base": 0,
+      "full": 14,
+      "hit": 0,
+      "nonstandard": 7,
+      "pair": 0,
+      "partial": 23,
+      "starts": 62
+    },
+    "SA_strict_agent_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 22
+    },
+    "SA_strict_agent_150_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 22
+    },
+    "SA_strict_agent_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 22
+    },
+    "SA_strict_agent_500_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 22
+    },
+    "SA_strict_verb_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 22
+    },
+    "SA_strict_verb_150_first": {
+      "base": 0,
+      "full": 1,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 1,
+      "starts": 20
+    },
+    "SA_strict_verb_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 22
+    },
+    "SA_strict_verb_500_first": {
+      "base": 0,
+      "full": 5,
+      "hit": 0,
+      "nonstandard": 2,
+      "pair": 0,
+      "partial": 8,
+      "starts": 17
+    },
+    "SK_broad_agent_150_distinct": {
+      "base": 0,
+      "full": 1,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 1,
+      "partial": 1,
+      "starts": 147
+    },
+    "SK_broad_agent_150_first": {
+      "base": 0,
+      "full": 1,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 1,
+      "partial": 2,
+      "starts": 147
+    },
+    "SK_broad_agent_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 147
+    },
+    "SK_broad_agent_500_first": {
+      "base": 0,
+      "full": 1,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 2,
+      "partial": 4,
+      "starts": 141
+    },
+    "SK_broad_verb_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 147
+    },
+    "SK_broad_verb_150_first": {
+      "base": 0,
+      "full": 3,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 17,
+      "starts": 138
+    },
+    "SK_broad_verb_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 4,
+      "starts": 147
+    },
+    "SK_broad_verb_500_first": {
+      "base": 0,
+      "full": 22,
+      "hit": 0,
+      "nonstandard": 5,
+      "pair": 0,
+      "partial": 50,
+      "starts": 119
+    },
+    "SK_strict_agent_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 42
+    },
+    "SK_strict_agent_150_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 1,
+      "starts": 42
+    },
+    "SK_strict_agent_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 42
+    },
+    "SK_strict_agent_500_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 1,
+      "partial": 3,
+      "starts": 41
+    },
+    "SK_strict_verb_150_distinct": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 42
+    },
+    "SK_strict_verb_150_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 1,
+      "starts": 42
+    },
+    "SK_strict_verb_40_first": {
+      "base": 0,
+      "full": 0,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 0,
+      "starts": 42
+    },
+    "SK_strict_verb_500_first": {
+      "base": 0,
+      "full": 5,
+      "hit": 0,
+      "nonstandard": 0,
+      "pair": 0,
+      "partial": 12,
+      "starts": 37
+    }
+  },
+  "roles": {
+    "BB_God_last": 1,
+    "BB_name_last": 1,
+    "BH_God_last": 1,
+    "BH_named": 2,
+    "BH_question": 2
+  }
+}
