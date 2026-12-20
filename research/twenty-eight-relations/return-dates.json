@@ -1,0 +1,345 @@
+{
+  "cases": [
+    {
+      "features": {
+        "eleven_years": [],
+        "first_time": [],
+        "line": [
+          50
+        ],
+        "secret": [
+          49
+        ],
+        "veil": [
+          23
+        ]
+      },
+      "key": "BH00227",
+      "number_positions": [
+        [
+          41,
+          60,
+          "الستين"
+        ],
+        [
+          47,
+          9,
+          "التسع"
+        ],
+        [
+          56,
+          80,
+          "الثمانين"
+        ]
+      ],
+      "panel": "BH",
+      "paragraph": 7,
+      "previous": true,
+      "tests": {
+        "any": [
+          {
+            "actual": [
+              60,
+              9,
+              80
+            ],
+            "constant": true,
+            "correct": true,
+            "forecast": [
+              60,
+              9,
+              80
+            ],
+            "positions": [
+              41,
+              47,
+              56
+            ]
+          }
+        ],
+        "two_years": [
+          {
+            "actual": [
+              60,
+              9,
+              80
+            ],
+            "constant": true,
+            "correct": true,
+            "forecast": [
+              60,
+              9,
+              80
+            ],
+            "positions": [
+              41,
+              47,
+              56
+            ]
+          }
+        ],
+        "year": []
+      },
+      "year_positions": [
+        [
+          41,
+          60
+        ],
+        [
+          47,
+          9
+        ]
+      ]
+    },
+    {
+      "features": {
+        "eleven_years": [],
+        "first_time": [],
+        "line": [],
+        "secret": [],
+        "veil": []
+      },
+      "key": "additional-tablets-bahaullah",
+      "number_positions": [
+        [
+          56,
+          9,
+          "التسع"
+        ],
+        [
+          60,
+          80,
+          "الثمانين"
+        ],
+        [
+          185,
+          60,
+          "الستين"
+        ]
+      ],
+      "panel": "BRL",
+      "paragraph": 2337,
+      "previous": false,
+      "tests": {
+        "any": [
+          {
+            "actual": [
+              9,
+              80,
+              60
+            ],
+            "constant": false,
+            "correct": false,
+            "forecast": [
+              60,
+              9,
+              80
+            ],
+            "positions": [
+              56,
+              60,
+              185
+            ]
+          }
+        ],
+        "two_years": [],
+        "year": []
+      },
+      "year_positions": []
+    },
+    {
+      "features": {
+        "eleven_years": [
+          17
+        ],
+        "first_time": [
+          294
+        ],
+        "line": [
+          90
+        ],
+        "secret": [
+          67,
+          97,
+          98,
+          145
+        ],
+        "veil": [
+          147
+        ]
+      },
+      "key": "additional-tablets-bahaullah",
+      "number_positions": [
+        [
+          109,
+          9,
+          "تسع"
+        ],
+        [
+          156,
+          80,
+          "ثمانين"
+        ],
+        [
+          298,
+          60,
+          "الستين"
+        ]
+      ],
+      "panel": "BRL",
+      "paragraph": 6491,
+      "previous": true,
+      "tests": {
+        "any": [
+          {
+            "actual": [
+              9,
+              80,
+              60
+            ],
+            "constant": false,
+            "correct": true,
+            "forecast": [
+              9,
+              80,
+              60
+            ],
+            "positions": [
+              109,
+              156,
+              298
+            ]
+          }
+        ],
+        "two_years": [
+          {
+            "actual": [
+              9,
+              80,
+              60
+            ],
+            "constant": false,
+            "correct": true,
+            "forecast": [
+              9,
+              80,
+              60
+            ],
+            "positions": [
+              109,
+              156,
+              298
+            ]
+          }
+        ],
+        "year": [
+          {
+            "actual": [
+              9,
+              80,
+              60
+            ],
+            "constant": false,
+            "correct": true,
+            "forecast": [
+              9,
+              80,
+              60
+            ],
+            "positions": [
+              109,
+              156,
+              298
+            ]
+          }
+        ]
+      },
+      "year_positions": [
+        [
+          109,
+          9
+        ],
+        [
+          156,
+          80
+        ],
+        [
+          298,
+          60
+        ]
+      ]
+    }
+  ],
+  "counts": {
+    "AB": {
+      "paragraphs": 41578
+    },
+    "BB": {
+      "paragraphs": 28094
+    },
+    "BH": {
+      "any": 1,
+      "contains_three": 1,
+      "paragraphs": 78882,
+      "two_years": 1
+    },
+    "BRL": {
+      "any": 2,
+      "contains_three": 2,
+      "paragraphs": 17529,
+      "two_years": 1,
+      "year": 1
+    }
+  },
+  "parallels": {
+    "BH00227.7.34": [
+      [
+        "BH00227",
+        7,
+        34
+      ]
+    ],
+    "BH00227.7.40": [
+      [
+        "BH00227",
+        7,
+        40
+      ]
+    ],
+    "BH00227.7.49": [
+      [
+        "BH00227",
+        7,
+        49
+      ]
+    ],
+    "additional-tablets-bahaullah.6491.102": [
+      [
+        "additional-tablets-bahaullah",
+        6491,
+        102
+      ]
+    ],
+    "additional-tablets-bahaullah.6491.149": [
+      [
+        "additional-tablets-bahaullah",
+        6491,
+        149
+      ]
+    ],
+    "additional-tablets-bahaullah.6491.291": [
+      [
+        "additional-tablets-bahaullah",
+        6491,
+        291
+      ]
+    ],
+    "additional-tablets-bahaullah.6491.294": [
+      [
+        "additional-tablets-bahaullah",
+        6491,
+        294
+      ]
+    ]
+  }
+}
