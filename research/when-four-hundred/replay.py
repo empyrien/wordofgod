@@ -22,7 +22,13 @@ def run(args):
     local = (*basics, volumes)
     all_sources = (*local, school, history)
     with_transcriptions = (*all_sources, args.typed.resolve(strict=True))
-    steps = [("checks", ()), ("checks_more", ()), ("freeze", local), ("score", local)]
+    steps = [
+        ("checks", ()),
+        ("checks_more", ()),
+        ("checks_final", ()),
+        ("freeze", local),
+        ("score", local),
+    ]
     for script in ("hearing", "parallel", "five", "four_places"):
         steps += [(script, basics), (script, (*basics, "--reveal"))]
     steps.extend(
@@ -41,6 +47,12 @@ def run(args):
         ("sixty", basics),
         ("named", with_transcriptions),
         ("praise", local),
+        ("dots", local),
+        ("horizon", local),
+        ("face", local),
+        ("thousand", with_transcriptions),
+        ("other_horizons", with_transcriptions),
+        ("upon", with_transcriptions),
     ):
         steps.extend([(script, sources), (script, (*sources, "--reveal"))])
     expected = {
