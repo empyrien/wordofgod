@@ -28,7 +28,7 @@ TARGET = {"بحر": "امطار", "امطار": "بحر"}
 LONG = {p + n: v for p in ("", "ال") for n, v in BY_NOUN.items()}
 FORMS = set(BY_NOUN.values())
 PREFIXED = {p + v: v for p in ("و", "ف") for v in FORMS | {"هاج"}}
-KNOWNVERBS = FORMS | set(PREFIXED)
+KNOWNVERBS = FORMS | {w for w, v in PREFIXED.items() if v in FORMS}
 TOPICS = {
     p + w
     for p in ("", "ال")
