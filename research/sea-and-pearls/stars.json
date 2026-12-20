@@ -1,0 +1,545 @@
+{
+  "sources": {
+    "BRL": 14,
+    "BB": 651,
+    "BH": 11661,
+    "AB": 10902
+  },
+  "sets": {
+    "ten": {
+      "table": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "rows": [
+        4,
+        4,
+        2
+      ],
+      "columns": [
+        3,
+        4,
+        3
+      ],
+      "frequencies": {
+        "total": 4200,
+        "all_six": 768,
+        "no_self": 76,
+        "six_no_self": 48
+      },
+      "distinct_when_no_self": {
+        "4": 4,
+        "6": 48,
+        "5": 24
+      },
+      "equal_option_count": 16435440,
+      "equal_option_total": 60466176
+    },
+    "completed": [
+      [
+        "BH",
+        "سماء",
+        "بانجم",
+        "البرهان",
+        "البيان",
+        "العرفان"
+      ]
+    ],
+    "works": 42,
+    "positions": 42,
+    "all": {
+      "triples": [
+        [
+          "البرهان",
+          "البيان",
+          "العرفان"
+        ]
+      ],
+      "free": {
+        "candidates": [
+          "البرهان",
+          "البيان",
+          "العرفان"
+        ],
+        "groups": [
+          42
+        ],
+        "actual": 1,
+        "diagonal": 0,
+        "high": 3555,
+        "draws": 99999,
+        "high_conditional": 288,
+        "same_diagonals": 2696
+      },
+      "rhyme": {
+        "candidates": [
+          "البرهان",
+          "البيان",
+          "العرفان"
+        ],
+        "groups": [
+          25,
+          17
+        ],
+        "actual": 1,
+        "diagonal": 0,
+        "high": 13972,
+        "draws": 99999,
+        "high_conditional": 664,
+        "same_diagonals": 1588
+      }
+    },
+    "per_work": {
+      "triples": [
+        [
+          "البرهان",
+          "البيان",
+          "العرفان"
+        ]
+      ],
+      "free": {
+        "candidates": [
+          "البرهان",
+          "البيان",
+          "العرفان"
+        ],
+        "groups": [
+          42
+        ],
+        "actual": 1,
+        "diagonal": 0,
+        "high": 3555,
+        "draws": 99999,
+        "high_conditional": 288,
+        "same_diagonals": 2696
+      },
+      "rhyme": {
+        "candidates": [
+          "البرهان",
+          "البيان",
+          "العرفان"
+        ],
+        "groups": [
+          25,
+          17
+        ],
+        "actual": 1,
+        "diagonal": 0,
+        "high": 13972,
+        "draws": 99999,
+        "high_conditional": 664,
+        "same_diagonals": 1588
+      }
+    }
+  },
+  "continuations": {
+    "BRL-main": {
+      "total": 9,
+      "records": 1,
+      "omissions": {
+        "overlap": 2,
+        "no_rule": 4,
+        "additional": 2
+      },
+      "trials": 1,
+      "full_types": [],
+      "base_n": 0,
+      "x_vs_y": [
+        0,
+        0,
+        0
+      ],
+      "triples": [],
+      "first": 1,
+      "two": 1,
+      "exact": 0,
+      "split": 0,
+      "base_first": 0,
+      "base_match": 0
+    },
+    "BRL-alternate": {
+      "total": 1,
+      "records": 1,
+      "omissions": {},
+      "trials": 1,
+      "full_types": [],
+      "base_n": 0,
+      "x_vs_y": [
+        0,
+        0,
+        0
+      ],
+      "triples": [],
+      "first": 1,
+      "two": 0,
+      "exact": 0,
+      "split": 0,
+      "base_first": 0,
+      "base_match": 0
+    },
+    "BRL-head": {
+      "total": 3,
+      "records": 1,
+      "omissions": {
+        "no_rule": 3
+      },
+      "trials": 0,
+      "full_types": [],
+      "base_n": 0,
+      "x_vs_y": [
+        0,
+        0,
+        0
+      ],
+      "triples": [],
+      "first": 0,
+      "two": 0,
+      "exact": 0,
+      "split": 0,
+      "base_first": 0,
+      "base_match": 0
+    },
+    "BB-main": {
+      "total": 0,
+      "records": 0,
+      "omissions": {},
+      "trials": 0,
+      "full_types": [],
+      "base_n": 0,
+      "x_vs_y": [
+        0,
+        0,
+        0
+      ],
+      "triples": [],
+      "first": 0,
+      "two": 0,
+      "exact": 0,
+      "split": 0,
+      "base_first": 0,
+      "base_match": 0
+    },
+    "BB-alternate": {
+      "total": 0,
+      "records": 0,
+      "omissions": {},
+      "trials": 0,
+      "full_types": [],
+      "base_n": 0,
+      "x_vs_y": [
+        0,
+        0,
+        0
+      ],
+      "triples": [],
+      "first": 0,
+      "two": 0,
+      "exact": 0,
+      "split": 0,
+      "base_first": 0,
+      "base_match": 0
+    },
+    "BB-head": {
+      "total": 0,
+      "records": 0,
+      "omissions": {},
+      "trials": 0,
+      "full_types": [],
+      "base_n": 0,
+      "x_vs_y": [
+        0,
+        0,
+        0
+      ],
+      "triples": [],
+      "first": 0,
+      "two": 0,
+      "exact": 0,
+      "split": 0,
+      "base_first": 0,
+      "base_match": 0
+    },
+    "BH-main": {
+      "total": 42,
+      "records": 42,
+      "omissions": {
+        "no_rule": 16,
+        "exposed_record": 10,
+        "exposed_phrase": 1
+      },
+      "trials": 15,
+      "full_types": [
+        "و التبيان"
+      ],
+      "base_n": 15,
+      "x_vs_y": [
+        10,
+        0,
+        2
+      ],
+      "triples": [
+        [
+          "البرهان",
+          "البيان",
+          "العرفان"
+        ]
+      ],
+      "first": 12,
+      "two": 4,
+      "exact": 2,
+      "split": 2,
+      "base_first": 9,
+      "base_match": 6
+    },
+    "BH-alternate": {
+      "total": 6,
+      "records": 6,
+      "omissions": {
+        "no_rule": 3
+      },
+      "trials": 3,
+      "full_types": [
+        "و التبيان"
+      ],
+      "base_n": 3,
+      "x_vs_y": [
+        1,
+        0,
+        1
+      ],
+      "triples": [],
+      "first": 2,
+      "two": 1,
+      "exact": 1,
+      "split": 1,
+      "base_first": 3,
+      "base_match": 1
+    },
+    "BH-head": {
+      "total": 25,
+      "records": 25,
+      "omissions": {
+        "no_rule": 20
+      },
+      "trials": 5,
+      "full_types": [],
+      "base_n": 5,
+      "x_vs_y": [
+        2,
+        0,
+        0
+      ],
+      "triples": [],
+      "first": 3,
+      "two": 0,
+      "exact": 0,
+      "split": 0,
+      "base_first": 5,
+      "base_match": 2
+    },
+    "AB-main": {
+      "total": 1,
+      "records": 1,
+      "omissions": {
+        "no_rule": 1
+      },
+      "trials": 0,
+      "full_types": [],
+      "base_n": 0,
+      "x_vs_y": [
+        0,
+        0,
+        0
+      ],
+      "triples": [],
+      "first": 0,
+      "two": 0,
+      "exact": 0,
+      "split": 0,
+      "base_first": 0,
+      "base_match": 0
+    },
+    "AB-alternate": {
+      "total": 1,
+      "records": 1,
+      "omissions": {
+        "no_rule": 1
+      },
+      "trials": 0,
+      "full_types": [],
+      "base_n": 0,
+      "x_vs_y": [
+        0,
+        0,
+        0
+      ],
+      "triples": [],
+      "first": 0,
+      "two": 0,
+      "exact": 0,
+      "split": 0,
+      "base_first": 0,
+      "base_match": 0
+    },
+    "AB-head": {
+      "total": 0,
+      "records": 0,
+      "omissions": {},
+      "trials": 0,
+      "full_types": [],
+      "base_n": 0,
+      "x_vs_y": [
+        0,
+        0,
+        0
+      ],
+      "triples": [],
+      "first": 0,
+      "two": 0,
+      "exact": 0,
+      "split": 0,
+      "base_first": 0,
+      "base_match": 0
+    }
+  },
+  "shared_lengths": [
+    [
+      "BH05178",
+      "BH00157",
+      4
+    ],
+    [
+      "BH05178",
+      "BH10729",
+      3
+    ],
+    [
+      "BH05178",
+      "BH00879",
+      3
+    ],
+    [
+      "BH05178",
+      "BH06828",
+      5
+    ],
+    [
+      "BH05178",
+      "BH00558",
+      3
+    ],
+    [
+      "BH05178",
+      "BH00361",
+      5
+    ],
+    [
+      "BH00018",
+      "BH02279",
+      3
+    ],
+    [
+      "BH00157",
+      "BH00879",
+      5
+    ],
+    [
+      "BH00157",
+      "BH06828",
+      3
+    ],
+    [
+      "BH00157",
+      "BH00558",
+      6
+    ],
+    [
+      "BH00157",
+      "BH00361",
+      3
+    ],
+    [
+      "BH00157",
+      "BH05537",
+      4
+    ],
+    [
+      "BH02279",
+      "BH10729",
+      3
+    ],
+    [
+      "BH02279",
+      "BH06828",
+      3
+    ],
+    [
+      "BH02279",
+      "BH00558",
+      3
+    ],
+    [
+      "BH02279",
+      "BH05537",
+      3
+    ],
+    [
+      "BH10729",
+      "BH06828",
+      8
+    ],
+    [
+      "BH10729",
+      "BH00361",
+      4
+    ],
+    [
+      "BH00879",
+      "BH06828",
+      3
+    ],
+    [
+      "BH00879",
+      "BH00558",
+      4
+    ],
+    [
+      "BH00879",
+      "BH00361",
+      3
+    ],
+    [
+      "BH00879",
+      "BH05537",
+      9
+    ],
+    [
+      "BH06828",
+      "BH00361",
+      6
+    ],
+    [
+      "BH06828",
+      "BH05537",
+      3
+    ],
+    [
+      "BH00558",
+      "BH05537",
+      5
+    ]
+  ]
+}
