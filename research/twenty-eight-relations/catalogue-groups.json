@@ -1,0 +1,433 @@
+{
+  "ET05v04": {
+    "all": {
+      "backwards": 21,
+      "comparisons": 3081,
+      "multi": 16,
+      "reversed": 1036,
+      "same": 147,
+      "shared": 79,
+      "sizes": [
+        8,
+        8,
+        8,
+        7,
+        6,
+        6,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tail": {
+        "at_most": 1030796337549220040,
+        "one_sided": 4.1993981593308196e-14,
+        "permutations": 24546287311643700715585536000000
+      },
+      "within": 168
+    },
+    "first_shared": 13,
+    "fix_first": {
+      "backwards": 18,
+      "comparisons": 3081,
+      "multi": 13,
+      "reversed": 1036,
+      "same": 93,
+      "shared": 79,
+      "sizes": [
+        7,
+        7,
+        7,
+        6,
+        5,
+        5,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "tail": {
+        "at_most": 106443216859424,
+        "one_sided": 2.3203722308000656e-08,
+        "permutations": 4587333680627712000000
+      },
+      "within": 111
+    },
+    "must_move": 14
+  },
+  "IT07": {
+    "all": {
+      "backwards": 18,
+      "comparisons": 2850,
+      "multi": 16,
+      "reversed": 954,
+      "same": 137,
+      "shared": 76,
+      "sizes": [
+        9,
+        8,
+        7,
+        7,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tail": {
+        "at_most": 10383258692215683,
+        "one_sided": 6.768116781418304e-14,
+        "permutations": 153414295697773129472409600000
+      },
+      "within": 155
+    },
+    "first_shared": 14,
+    "fix_first": {
+      "backwards": 16,
+      "comparisons": 2850,
+      "multi": 13,
+      "reversed": 954,
+      "same": 85,
+      "shared": 76,
+      "sizes": [
+        8,
+        7,
+        6,
+        6,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "tail": {
+        "at_most": 3978381037100,
+        "one_sided": 7.588467832987816e-08,
+        "permutations": 52426670635745280000
+      },
+      "within": 101
+    },
+    "must_move": 12
+  },
+  "IT07b": {
+    "all": {
+      "backwards": 32,
+      "comparisons": 1378,
+      "multi": 12,
+      "reversed": 691,
+      "same": 52,
+      "shared": 53,
+      "sizes": [
+        8,
+        5,
+        5,
+        5,
+        5,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tail": {
+        "at_most": 7144614914925400,
+        "one_sided": 0.06181581409063459,
+        "permutations": 115579079884800000
+      },
+      "within": 84
+    },
+    "first_shared": 5,
+    "fix_first": {
+      "backwards": 22,
+      "comparisons": 1378,
+      "multi": 8,
+      "reversed": 691,
+      "same": 28,
+      "shared": 53,
+      "sizes": [
+        7,
+        4,
+        4,
+        4,
+        4,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tail": {
+        "at_most": 11864469582,
+        "one_sided": 0.29563890308019064,
+        "permutations": 40131624960
+      },
+      "within": 50
+    },
+    "must_move": 17
+  },
+  "IT07c": {
+    "all": {
+      "backwards": 35,
+      "comparisons": 1431,
+      "multi": 13,
+      "reversed": 753,
+      "same": 49,
+      "shared": 54,
+      "sizes": [
+        8,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tail": {
+        "at_most": 26902134136517602,
+        "one_sided": 0.1454747161171571,
+        "permutations": 184926527815680000
+      },
+      "within": 84
+    },
+    "first_shared": 6,
+    "fix_first": {
+      "backwards": 22,
+      "comparisons": 1431,
+      "multi": 8,
+      "reversed": 753,
+      "same": 27,
+      "shared": 54,
+      "sizes": [
+        7,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tail": {
+        "at_most": 9983615450,
+        "one_sided": 0.33169569584920855,
+        "permutations": 30098718720
+      },
+      "within": 49
+    },
+    "must_move": 18
+  },
+  "abjad": {
+    "all": {
+      "backwards": 95,
+      "comparisons": 3655,
+      "multi": 16,
+      "reversed": 1675,
+      "same": 113,
+      "shared": 86,
+      "sizes": [
+        9,
+        9,
+        8,
+        7,
+        7,
+        7,
+        6,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tail": {
+        "at_most": 2483220079709691694850336651275478035,
+        "one_sided": 0.2124061333668819,
+        "permutations": 11690905720789661776819079086080000000
+      },
+      "within": 208
+    },
+    "first_shared": 3,
+    "fix_first": {
+      "backwards": 62,
+      "comparisons": 3655,
+      "multi": 13,
+      "reversed": 1675,
+      "same": 82,
+      "shared": 86,
+      "sizes": [
+        8,
+        8,
+        7,
+        6,
+        6,
+        6,
+        5,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "tail": {
+        "at_most": 84509387904487464229151574,
+        "one_sided": 0.1332634030542329,
+        "permutations": 634153008009974906880000000
+      },
+      "within": 144
+    },
+    "must_move": 37
+  },
+  "hijai": {
+    "all": {
+      "backwards": 111,
+      "comparisons": 3655,
+      "multi": 16,
+      "reversed": 1668,
+      "same": 97,
+      "shared": 86,
+      "sizes": [
+        9,
+        9,
+        8,
+        7,
+        7,
+        7,
+        6,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tail": {
+        "at_most": 8876888909934707452599588788808610360,
+        "one_sided": 0.7592986481919143,
+        "permutations": 11690905720789661776819079086080000000
+      },
+      "within": 208
+    },
+    "first_shared": 6,
+    "fix_first": {
+      "backwards": 75,
+      "comparisons": 3655,
+      "multi": 13,
+      "reversed": 1668,
+      "same": 69,
+      "shared": 86,
+      "sizes": [
+        8,
+        8,
+        7,
+        6,
+        6,
+        6,
+        5,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "tail": {
+        "at_most": 417610880967447458943862033,
+        "one_sided": 0.6585333124539537,
+        "permutations": 634153008009974906880000000
+      },
+      "within": 144
+    },
+    "must_move": 39
+  }
+}
