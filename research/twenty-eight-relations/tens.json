@@ -1,0 +1,198 @@
+{
+  "AB": {
+    "adjacent": {
+      "level": 1,
+      "other": 1,
+      "up": 1
+    },
+    "cued": {
+      "either": 4,
+      "letter": 4
+    },
+    "groups": {
+      "level": 27,
+      "other": 3,
+      "up": 3
+    },
+    "hits": {
+      "either": 2,
+      "letter": 2
+    },
+    "marked": {
+      "level": 14
+    },
+    "related": {}
+  },
+  "BB": {
+    "adjacent": {
+      "level": 6,
+      "other": 4
+    },
+    "cued": {
+      "either": 5,
+      "letter": 6,
+      "number": 1
+    },
+    "groups": {
+      "down": 2,
+      "level": 60,
+      "other": 65,
+      "up": 2
+    },
+    "hits": {
+      "either": 1,
+      "letter": 1
+    },
+    "marked": {
+      "level": 3,
+      "other": 19,
+      "up": 1
+    },
+    "related": {
+      "up": 1
+    }
+  },
+  "BH": {
+    "adjacent": {
+      "level": 4,
+      "other": 2
+    },
+    "cued": {
+      "either": 2,
+      "letter": 1,
+      "number": 1
+    },
+    "groups": {
+      "down": 4,
+      "level": 179,
+      "other": 282,
+      "up": 38
+    },
+    "hits": {
+      "either": 1,
+      "number": 2
+    },
+    "marked": {
+      "level": 2,
+      "other": 9
+    },
+    "related": {}
+  },
+  "BRL": {
+    "adjacent": {
+      "level": 2,
+      "other": 1
+    },
+    "cued": {},
+    "groups": {
+      "down": 1,
+      "level": 68,
+      "other": 124,
+      "up": 18
+    },
+    "hits": {},
+    "marked": {
+      "level": 1,
+      "other": 7
+    },
+    "related": {}
+  },
+  "ET": {
+    "adjacent": {
+      "other": 14
+    },
+    "cued": {
+      "either": 7,
+      "letter": 5,
+      "number": 5
+    },
+    "groups": {
+      "down": 25,
+      "level": 441,
+      "other": 1140,
+      "up": 37
+    },
+    "hits": {
+      "number": 2
+    },
+    "marked": {
+      "down": 1,
+      "level": 9,
+      "other": 17,
+      "up": 1
+    },
+    "related": {}
+  },
+  "IT": {
+    "adjacent": {},
+    "cued": {
+      "either": 1,
+      "letter": 1,
+      "number": 1
+    },
+    "groups": {
+      "down": 1,
+      "level": 12,
+      "other": 23
+    },
+    "hits": {},
+    "marked": {
+      "down": 1
+    },
+    "related": {}
+  },
+  "SA": {
+    "adjacent": {
+      "level": 3
+    },
+    "cued": {
+      "either": 1,
+      "letter": 1
+    },
+    "groups": {
+      "down": 6,
+      "level": 88,
+      "other": 84,
+      "up": 2
+    },
+    "hits": {
+      "either": 3,
+      "letter": 3
+    },
+    "marked": {
+      "down": 1,
+      "level": 7,
+      "other": 3
+    },
+    "related": {}
+  },
+  "SK": {
+    "adjacent": {
+      "level": 18,
+      "other": 1
+    },
+    "cued": {
+      "either": 11,
+      "letter": 7,
+      "number": 7
+    },
+    "groups": {
+      "down": 4,
+      "level": 247,
+      "other": 159,
+      "up": 10
+    },
+    "hits": {
+      "either": 2,
+      "letter": 2
+    },
+    "marked": {
+      "down": 1,
+      "level": 2,
+      "other": 1
+    },
+    "related": {
+      "level": 1
+    }
+  }
+}
