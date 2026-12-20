@@ -1,0 +1,275 @@
+{
+  "overlaps": {
+    "BH45": {
+      "both": 0,
+      "combined": 3,
+      "cross": 3,
+      "either": 0,
+      "n": 5
+    },
+    "BH54": {
+      "both": 18,
+      "combined": 46,
+      "cross": 37,
+      "either": 44,
+      "n": 52
+    },
+    "BRL45": {
+      "both": 0,
+      "combined": 0,
+      "cross": 0,
+      "either": 0,
+      "n": 3
+    },
+    "BRL54": {
+      "both": 3,
+      "combined": 4,
+      "cross": 1,
+      "either": 6,
+      "n": 7
+    }
+  },
+  "recheck": {
+    "all": {
+      "names": {
+        "base": 55,
+        "blocks": 0.5555555555555556,
+        "correct": 16,
+        "n": 67,
+        "p": 0.7087961689249604,
+        "positive": 12,
+        "predict54": 61,
+        "tp": 11
+      },
+      "relaxed": {
+        "base": 40,
+        "blocks": 0.00125,
+        "correct": 40,
+        "n": 50,
+        "p": 1.7985883651357545e-05,
+        "positive": 10,
+        "predict54": 20,
+        "tp": 10
+      },
+      "repeated": {
+        "base": 40,
+        "blocks": 0.00125,
+        "correct": 40,
+        "n": 50,
+        "p": 1.7985883651357545e-05,
+        "positive": 10,
+        "predict54": 20,
+        "tp": 10
+      }
+    },
+    "held": {
+      "names": {
+        "base": 53,
+        "blocks": 0.5555555555555556,
+        "correct": 13,
+        "n": 64,
+        "p": 0.8664334189519277,
+        "positive": 11,
+        "predict54": 60,
+        "tp": 10
+      },
+      "relaxed": {
+        "base": 38,
+        "blocks": 0.001875,
+        "correct": 38,
+        "n": 47,
+        "p": 3.5680497931842904e-05,
+        "positive": 9,
+        "predict54": 18,
+        "tp": 9
+      },
+      "repeated": {
+        "base": 38,
+        "blocks": 0.001875,
+        "correct": 38,
+        "n": 47,
+        "p": 3.5680497931842904e-05,
+        "positive": 9,
+        "predict54": 18,
+        "tp": 9
+      }
+    }
+  },
+  "statistics": {
+    "BB": {
+      "all": {
+        "counts": {
+          "4K": 99,
+          "4W": 57,
+          "5K": 35,
+          "5W": 85
+        },
+        "n": 276,
+        "works": {
+          "4K": 5,
+          "4W": 4,
+          "5K": 2,
+          "5W": 4
+        }
+      },
+      "exact": {
+        "counts": {
+          "4K": 99,
+          "4W": 57,
+          "5K": 35,
+          "5W": 85
+        },
+        "n": 276,
+        "works": {
+          "4K": 5,
+          "4W": 4,
+          "5K": 2,
+          "5W": 4
+        }
+      },
+      "standalone": {
+        "counts": {
+          "4K": 20,
+          "4W": 17,
+          "5K": 5,
+          "5W": 3
+        },
+        "n": 45,
+        "works": {
+          "4K": 3,
+          "4W": 2,
+          "5K": 1,
+          "5W": 1
+        }
+      }
+    },
+    "BH": {
+      "all": {
+        "counts": {
+          "4W": 1
+        },
+        "n": 1,
+        "works": {
+          "4W": 1
+        }
+      },
+      "exact": {
+        "counts": {
+          "4W": 1
+        },
+        "n": 1,
+        "works": {
+          "4W": 1
+        }
+      },
+      "standalone": {
+        "counts": {
+          "4W": 1
+        },
+        "n": 1,
+        "works": {
+          "4W": 1
+        }
+      }
+    },
+    "ET": {
+      "all": {
+        "counts": {
+          "4K": 10,
+          "5K": 3,
+          "5W": 1
+        },
+        "n": 14,
+        "works": {
+          "4K": 8,
+          "5K": 3,
+          "5W": 1
+        }
+      },
+      "exact": {
+        "counts": {
+          "4K": 10,
+          "5K": 3,
+          "5W": 1
+        },
+        "n": 14,
+        "works": {
+          "4K": 8,
+          "5K": 3,
+          "5W": 1
+        }
+      },
+      "standalone": {
+        "counts": {
+          "4K": 6,
+          "5K": 2,
+          "5W": 1
+        },
+        "n": 9,
+        "works": {
+          "4K": 4,
+          "5K": 2,
+          "5W": 1
+        }
+      }
+    },
+    "IT": {
+      "all": {
+        "counts": {
+          "4K": 1
+        },
+        "n": 1,
+        "works": {
+          "4K": 1
+        }
+      },
+      "exact": {
+        "counts": {
+          "4K": 1
+        },
+        "n": 1,
+        "works": {
+          "4K": 1
+        }
+      },
+      "standalone": {
+        "counts": {
+          "4K": 1
+        },
+        "n": 1,
+        "works": {
+          "4K": 1
+        }
+      }
+    },
+    "Q": {
+      "all": {
+        "counts": {
+          "4K": 1
+        },
+        "n": 1,
+        "works": {
+          "4K": 1
+        }
+      },
+      "exact": {
+        "counts": {
+          "4K": 1
+        },
+        "n": 1,
+        "works": {
+          "4K": 1
+        }
+      },
+      "standalone": {
+        "counts": {
+          "4K": 1
+        },
+        "n": 1,
+        "works": {
+          "4K": 1
+        }
+      }
+    }
+  }
+}
