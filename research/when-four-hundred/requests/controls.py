@@ -17,6 +17,10 @@ def calculate(w, x, letter):
         literal=int(first.startswith(letter)),
         negated=skip,
         correct_after_negation=int(skip and advanced.startswith(letter)),
+        # Post-score description of the Báb's 24 remaining cases after la.
+        # These never enter either accuracy count as a change of rule.
+        la_ilaha=int(skip and advanced == "اله"),
+        la_ilaha_illa=int(skip and w[x + 1 : x + 3] == ["اله", "الا"]),
         corrected=int(advanced.startswith(letter)),
         missing=int(not advanced),
     )
