@@ -56,24 +56,6 @@ CHOICES = {
 }
 COSMOS = {"point": "RLRL", "throne": "RRLL"}
 EXT = {w for idx in CHOICES.values() for w in idx}
-START = {
-    "الا",
-    "والا",
-    "فالا",
-    "للا",
-    "بالا",
-    "كالـا",
-    "ال",
-    "وال",
-    "فال",
-    "بال",
-    "لل",
-    "وبالا",
-    "و",
-    "ف",
-    "ب",
-    "ل",
-}
 HEAD = {"الا", "والا", "فالا", "للا", "بالا", "وبالا", "ال"}
 
 
@@ -258,9 +240,9 @@ def series(x, items, kind, rows):
             )
 
 
-def main(coll, school):
+def main(coll, school, comparison=None):
     rows = defaultdict(list)
-    for x in chain(works(Path(coll)), samples(Path(school))):
+    for x in chain(works(Path(coll), comparison), samples(Path(school))):
         if x.key[:2] not in ("BB", "BH", "SA", "SK", "AB"):
             continue
         items = coordinates(x, rows)
@@ -323,4 +305,4 @@ def main(coll, school):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2])
+    main(*sys.argv[1:])

@@ -238,10 +238,10 @@ def messengers(x, rs):
                 break
 
 
-def main(coll, school):
+def main(coll, school, comparison=None):
     square()
     r = defaultdict(list)
-    for x in chain(works(Path(coll)), samples(Path(school))):
+    for x in chain(works(Path(coll), comparison), samples(Path(school))):
         if x.key[:2] in ("BB", "BH", "AB", "SK", "SA"):
             lex(x, r)
             messengers(x, r)
@@ -289,4 +289,4 @@ def main(coll, school):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2])
+    main(*sys.argv[1:])
