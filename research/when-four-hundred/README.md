@@ -50,6 +50,14 @@ The Báb actually writes 888 [on the same page as 400](https://bayanic.com/lib/s
 
 One repeated contrast has particular visual clarity. [Compare the three pairs of Tablets](records/between.md) in which one gate takes فتح and many gates take فتحت in almost identical clauses. The same forecasts after به can be learned from the surrounding Arabic without doing any arithmetic.
 
+## A clue to direction in prayer
+
+[The Báb](https://oceanoflights.org/bab-camb-21-044-060-ar/) discusses the two letters ك and ت in addressing God. Consider two parallel readings in Bahá’u’lláh. **خلق الخلق إظهارًا لفضله** describes what *He* did. **خلقت الخلق إظهارًا لفضلك** addresses God as *Thou*. The first word gains 400 and the last gains 15. We found the same two changes with the same verb in [two passages of the Báb’s Book of Names](requests/paired.md). Reading the parallel in reverse subtracts both amounts.
+
+This is one reciprocal pair in previously studied material. The [strongest counterexample](requests/paired.md#the-most-instructive-miss) has the same three words after the blank as the Báb. “Everything” changes grammatical role. The predicted “Thou didst create” gives way to “bore witness”.
+
+With no value supplied, [the form of a request](requests/README.md) got the next initial in 19/22 strict positions and zero whole words using the Báb’s most frequent responses. Changing a later pronoun gave zero of fourteen words after قد, with no fresh location in that comparison. A broader rule recovered [four real changes of 400](requests/paired.md#four-exact-words-two-distinct-forms) in 101 strict attempts. Three hits survive an additional search for previously printed excerpts, against 32 ordinary successes on those 90 cases. The examples are traceable and the numerical reading has no demonstrated advantage.
+
 ## Where to look next in this record
 
 | Question | Result and evidence |
@@ -74,6 +82,8 @@ One repeated contrast has particular visual clarity. [Compare the three pairs of
 | Does the particle give the word or just the spelling? | [Two Báb prayers and eleven fresh signed tests](records/bounty.md) |
 | What if 400 moves without changing the sum? | [Three written changes and the next word](records/reckon.md) |
 | How specific is 888? | [The number, the key, the ornaments and a second open test](specificity/README.md) |
+| What does the key open? | [Three verbs in parallel, the first letter, 250 negations and six exceptions](requests/README.md) |
+| Can a later pronoun tell us to add or subtract? | [The two changes in the Báb and Bahá’u’lláh, four strict hits, older excerpts and comparison words](requests/paired.md) |
 | Can someone else verify it? | [Inputs, local checks, decision sequence and full replay](reproduction.md) |
 
 **For a future test** the useful missing comparison is an independently sourced passage in which the grammar and the proposed numerical choice disagree. Have a qualified reader identify the possible subjects with the verb hidden, retain every admissible reading and test one unchanged rule. On the current evidence there is no reason to insert a letter into a text or assume an unseen sentence. These are research observations and tentative glosses, without a claim of priority or authoritative interpretation.

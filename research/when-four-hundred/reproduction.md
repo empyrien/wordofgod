@@ -10,6 +10,7 @@ In a checkout of this revision, from `research/when-four-hundred`, run
 python3 -B audit.py
 python3 -B records/audit.py
 python3 -B specificity/audit.py
+python3 -B requests/audit.py
 ~~~
 
 No network or source downloads are required for this check. The first standard-library script parses 22 JSON files and 54 tables (1,103,432 data rows, counting both sides of paired ledgers and the compressed tables). It independently assigns the eastern letter values, counts selected dots, checks the paired locations, recomputes the principal scores, and counts the possible allocations in the rain comparison. It checks both treatments of final alif. The calculation of the rain tail gives **722/3,195** by enumerating the left positions within the two sets of right words. A passing audit on stored rows cannot validate the underlying transcriptions.
@@ -69,6 +70,25 @@ python3 -B specificity/replay.py \
 
 Two replays matched **10/10** files in 72.0 and 72.1 seconds. The [third audit](specificity/audit.py) checks six tables with 70,506 rows and four JSON files. The first three groups therefore have 132 output files with 1,995,123 table rows. [reports.txt](specificity/reports.txt) fixes the earlier exclusions. The forecast script was given its own default output directory after the predictions were saved. Its computations and output bytes are unchanged.
 
+For the [two forms of address](requests/README.md) and [pronoun test](requests/paired.md), the [fourth driver](requests/replay.py) uses the same six folders.
+
+~~~sh
+python3 -B requests/replay.py \
+  --collection "$COLLECTION" --updated "$UPDATED" \
+  --volumes "$VOLUMES" --school "$SCHOOL" \
+  --history "$HISTORY" --typed "$TYPED"
+~~~
+
+Two clean runs reproduced **11/11** files in 93.6 seconds each. The [audit](requests/audit.py) checks five JSON files and 135,074 rows in six tables, 67,537 forecasts and their answers. Joint guesses, alternatives and different directions of comparison make these counts dependent. The four groups together have **143 files, 94 tables with 2,130,197 data rows and 49 JSON files**. This is the number replayed and checked, excluding supporting prose and additional console checks.
+
+The optional [prior excerpt check](requests/prior.py) also needs the two relevant Git revisions available locally. It reads earlier text blobs from this repository without checking them out or fetching anything. Run from the same directory.
+
+~~~sh
+python3 -B requests/prior.py "$COLLECTION" "$UPDATED"
+~~~
+
+It uses the tree at d335bae for the suffix test and excludes the nine additional files in that tree to reproduce the coverage at c3e600a for the request test. Compressed data are read after decompression. It prints prior matches and the totals remaining for three groups, reported [here](requests/paired.md#earlier-excerpts). The excerpts are checked only after the scores are recorded.
+
 ## Which texts and which units?
 
 The principal [reader](corpus.py) checks the public archive manifests, excludes withheld IDs from either release, requires a source reference, and uses the older collection except for [18 additions](../points-and-direction/changed.csv) and the previously blank BH03642. The two original solar examples and the previously tested BH01982 ¶1 are set aside. The [edition comparison](collation.py) explicitly restores those records for checking variants. Full comparison groups differ with the question. The following are the totals for the [named-letter comparison](named.json).
@@ -124,6 +144,9 @@ The commits give the sequence of local decisions. Some were sent to the branch i
 | Recipient and speech | [9d673f2](https://github.com/empyrien/wordofgod/commit/9d673f2302b3e0d87686c1337b195d54f51db9a6) | [1939307](https://github.com/empyrien/wordofgod/commit/1939307a0dea34fdb536e3aae626596c5603385d) | [1e89be0](https://github.com/empyrien/wordofgod/commit/1e89be081a877a1c993c5c50f7928345112d87e2) |
 | Three forms of opening | [54fb813](https://github.com/empyrien/wordofgod/commit/54fb8138c66c514577491d416006841c7cd72c5e) | [64009d6](https://github.com/empyrien/wordofgod/commit/64009d669b9ed6030e2a6ce1e76d882c66af4b14) | [862367b](https://github.com/empyrien/wordofgod/commit/862367b1060849427eadaa9eba918124beb3ca8f) |
 | Counting and requests | [71318aa](https://github.com/empyrien/wordofgod/commit/71318aaa3563d10fae1a94d995937f96b4e12384) | [e189509](https://github.com/empyrien/wordofgod/commit/e189509a230337201206d7d50b5ef01b619f412d) | [910c8db](https://github.com/empyrien/wordofgod/commit/910c8db7b29fba365f19a6c8476ae4ce2b72ecc2) |
+| Is 888 specific? | [b99cfde](https://github.com/empyrien/wordofgod/commit/b99cfde1ffef4b7bdd60452532b8cdda1607db87) | [1202ab3](https://github.com/empyrien/wordofgod/commit/1202ab3c0acab485d6a11425ceb948df0f183392) | [c3e600a](https://github.com/empyrien/wordofgod/commit/c3e600a731fbb64af94e7f39467ecd36dc0903d7) |
+| Asking Thee and asking God | [ba2f310](https://github.com/empyrien/wordofgod/commit/ba2f310b07ccff2f754048d1aa2243ec4d94ba3d) | [787b703](https://github.com/empyrien/wordofgod/commit/787b70391fa32edd667e91351822c6530126751a) | [d335bae](https://github.com/empyrien/wordofgod/commit/d335bae55f5655822adbc983c56733232885cf19) |
+| Later pronoun and earlier verb | [b4d9ac4](https://github.com/empyrien/wordofgod/commit/b4d9ac45a9371a3ce20b339221815ce20b15cf66) | [ddb2e8c](https://github.com/empyrien/wordofgod/commit/ddb2e8c56df9a4da546f1f35ad1b89a3e93e6b0c) | [0a0a1fe](https://github.com/empyrien/wordofgod/commit/0a0a1fedbe1838b0c3dce6db87c919ec1fcb3e08) |
 
 In the follow-up, “unmarked” means no earlier target marker in the specified search history. Stricter checks also use paragraph, work, official-text and sometimes look-back flags. Read the individual plans for exact definitions. Cues can overlap other forecasts. The algorithm generates each open guess without using that row’s answer, but some parallel conditional guesses disclose words present in other trials. Counts by work and direction reselect the first eligible location per stratum. A position can contribute to more than one comparison. A result given the true price, base or candidate forms is conditional. It cannot demonstrate recovery of the word without that information.
 
