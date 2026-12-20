@@ -1,0 +1,102 @@
+{
+  "counts": {
+    "BB": {
+      "all_five": 17,
+      "dual": 13,
+      "group": 39,
+      "near-number": 21,
+      "nine_repeat": 50,
+      "possible_skip": 19,
+      "strong_full": 8,
+      "strong_triples": 48,
+      "triples": 83,
+      "words": 1639670,
+      "works": 651
+    },
+    "BH": {
+      "all_five": 1,
+      "dual": 1,
+      "group": 71,
+      "near-number": 10,
+      "nine_repeat": 107,
+      "possible_skip": 11,
+      "strong_full": 1,
+      "strong_triples": 6,
+      "triples": 47,
+      "words": 4516307,
+      "works": 11658
+    },
+    "BRL": {
+      "all_five": 1,
+      "dual": 1,
+      "group": 136,
+      "near-number": 2,
+      "nine_repeat": 51,
+      "possible_skip": 5,
+      "strong_full": 1,
+      "strong_triples": 2,
+      "triples": 6,
+      "words": 1289042,
+      "works": 14
+    },
+    "QA": {
+      "dual": 10,
+      "group": 1,
+      "near-number": 6,
+      "words": 105581,
+      "works": 111
+    },
+    "SA": {
+      "all_five": 198,
+      "dual": 1,
+      "group": 198,
+      "near-number": 18,
+      "nine_repeat": 36,
+      "possible_skip": 73,
+      "strong_full": 48,
+      "strong_triples": 224,
+      "triples": 330,
+      "words": 1952797,
+      "works": 150
+    },
+    "SK": {
+      "all_five": 139,
+      "dual": 2,
+      "group": 149,
+      "near-number": 6,
+      "nine_repeat": 90,
+      "possible_skip": 38,
+      "strong_full": 59,
+      "strong_triples": 217,
+      "triples": 290,
+      "words": 2429979,
+      "works": 149
+    }
+  },
+  "headings": {
+    "ابتثج": "hijai",
+    "ابجده": "step-1",
+    "اجهزط": "step-2",
+    "احستب": "step-7",
+    "اسبعج": "step-14",
+    "اهطمف": "step-4",
+    "ايقغب": "step-9",
+    "ظصطضف": "step-9-reverse",
+    "غخرعل": "step-4-reverse",
+    "غشنزظ": "step-7-reverse",
+    "غضختر": "step-2-reverse",
+    "غظضذخ": "step-1-reverse",
+    "غنظمض": "step-14-reverse"
+  },
+  "models": {
+    "ا": "اغبيق",
+    "ب": "باجكر",
+    "ج": "جبدلش",
+    "ح": "حزطفض",
+    "د": "دجهمت",
+    "ز": "زوحعذ",
+    "ط": "طحيصظ",
+    "ه": "هدونث",
+    "و": "وهزسخ"
+  }
+}

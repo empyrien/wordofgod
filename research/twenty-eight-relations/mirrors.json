@@ -1,0 +1,291 @@
+{
+  "counts": {
+    "AB": {
+      "definite": {
+        "abba": 3,
+        "mirror150": 1,
+        "mirror40": 1,
+        "same_link": 1
+      },
+      "expanded": {
+        "abba": 43,
+        "mirror150": 4,
+        "mirror40": 0,
+        "same_link": 5
+      }
+    },
+    "BB": {
+      "definite": {
+        "abba": 24,
+        "double": 1,
+        "double_last_first": 1,
+        "double_same_link": 1,
+        "mirror150": 5,
+        "mirror40": 2,
+        "same_link": 3,
+        "unordered150": 30
+      },
+      "expanded": {
+        "abba": 394,
+        "double": 5,
+        "double_last_first": 1,
+        "double_same_link": 4,
+        "mirror150": 39,
+        "mirror40": 21,
+        "same_link": 18,
+        "unordered150": 75
+      },
+      "four": {
+        "first_after": 1,
+        "first_before_after": 1,
+        "leads_to_pair": 2,
+        "runs": 13,
+        "target": 1,
+        "times_four": 1,
+        "wt": 12
+      },
+      "long": {
+        "first_after": 0,
+        "first_before_after": 0,
+        "leads_to_pair": 0,
+        "runs": 9,
+        "target": 0,
+        "times_four": 0,
+        "wt": 9
+      }
+    },
+    "BH": {
+      "definite": {
+        "abba": 3,
+        "mirror150": 1,
+        "mirror40": 1,
+        "same_link": 1,
+        "unordered150": 3
+      },
+      "expanded": {
+        "abba": 113,
+        "mirror150": 12,
+        "mirror40": 6,
+        "same_link": 12,
+        "unordered150": 11
+      },
+      "four": {
+        "first_after": 0,
+        "first_before_after": 0,
+        "leads_to_pair": 0,
+        "runs": 2,
+        "target": 0,
+        "times_four": 0,
+        "wt": 2
+      },
+      "long": {
+        "first_after": 0,
+        "first_before_after": 0,
+        "leads_to_pair": 0,
+        "runs": 2,
+        "target": 0,
+        "times_four": 0,
+        "wt": 2
+      }
+    },
+    "BRL": {
+      "definite": {
+        "abba": 1,
+        "mirror150": 0,
+        "mirror40": 0,
+        "same_link": 1,
+        "unordered150": 1
+      },
+      "expanded": {
+        "abba": 49,
+        "mirror150": 4,
+        "mirror40": 1,
+        "same_link": 7,
+        "unordered150": 5
+      },
+      "four": {
+        "first_after": 0,
+        "first_before_after": 0,
+        "leads_to_pair": 0,
+        "runs": 1,
+        "target": 0,
+        "times_four": 0,
+        "wt": 1
+      },
+      "long": {
+        "first_after": 0,
+        "first_before_after": 0,
+        "leads_to_pair": 0,
+        "runs": 1,
+        "target": 0,
+        "times_four": 0,
+        "wt": 1
+      }
+    },
+    "ET": {
+      "definite": {
+        "abba": 41,
+        "mirror150": 4,
+        "mirror40": 2,
+        "same_link": 0,
+        "unordered150": 62
+      },
+      "expanded": {
+        "abba": 536,
+        "mirror150": 58,
+        "mirror40": 31,
+        "same_link": 50,
+        "unordered150": 76
+      },
+      "four": {
+        "first_after": 0,
+        "first_before_after": 0,
+        "leads_to_pair": 0,
+        "runs": 13,
+        "target": 0,
+        "times_four": 0,
+        "wt": 11
+      },
+      "long": {
+        "first_after": 0,
+        "first_before_after": 0,
+        "leads_to_pair": 0,
+        "runs": 22,
+        "target": 1,
+        "times_four": 0,
+        "wt": 20
+      }
+    },
+    "IT": {
+      "definite": {
+        "abba": 1,
+        "mirror150": 0,
+        "mirror40": 0,
+        "same_link": 0,
+        "unordered150": 5
+      },
+      "expanded": {
+        "abba": 46,
+        "mirror150": 9,
+        "mirror40": 7,
+        "same_link": 0,
+        "unordered150": 6
+      },
+      "long": {
+        "first_after": 0,
+        "first_before_after": 0,
+        "leads_to_pair": 0,
+        "runs": 10,
+        "target": 1,
+        "times_four": 0,
+        "wt": 10
+      }
+    },
+    "Q": {
+      "definite": {},
+      "expanded": {}
+    },
+    "SA": {
+      "definite": {
+        "abba": 38,
+        "double": 1,
+        "double_last_first": 0,
+        "double_same_link": 0,
+        "mirror150": 1,
+        "mirror40": 0,
+        "same_link": 5,
+        "unordered150": 8
+      },
+      "expanded": {
+        "abba": 240,
+        "double": 2,
+        "double_last_first": 0,
+        "double_same_link": 1,
+        "mirror150": 17,
+        "mirror40": 4,
+        "same_link": 20,
+        "unordered150": 36
+      },
+      "four": {
+        "first_after": 0,
+        "first_before_after": 0,
+        "leads_to_pair": 0,
+        "runs": 30,
+        "target": 0,
+        "times_four": 0,
+        "wt": 30
+      },
+      "long": {
+        "first_after": 0,
+        "first_before_after": 0,
+        "leads_to_pair": 0,
+        "runs": 8,
+        "target": 0,
+        "times_four": 0,
+        "wt": 8
+      }
+    },
+    "SK": {
+      "definite": {
+        "abba": 71,
+        "double": 1,
+        "double_last_first": 0,
+        "double_same_link": 1,
+        "mirror150": 13,
+        "mirror40": 5,
+        "same_link": 12,
+        "unordered150": 15
+      },
+      "expanded": {
+        "abba": 416,
+        "double": 2,
+        "double_last_first": 0,
+        "double_same_link": 1,
+        "mirror150": 37,
+        "mirror40": 13,
+        "same_link": 85,
+        "unordered150": 57
+      },
+      "four": {
+        "first_after": 0,
+        "first_before_after": 0,
+        "leads_to_pair": 0,
+        "runs": 9,
+        "target": 0,
+        "times_four": 0,
+        "wt": 9
+      },
+      "long": {
+        "first_after": 0,
+        "first_before_after": 0,
+        "leads_to_pair": 0,
+        "runs": 18,
+        "target": 0,
+        "times_four": 0,
+        "wt": 18
+      }
+    }
+  },
+  "sums": {
+    "اخر": 801,
+    "الاخر": 832,
+    "الاول": 68,
+    "الباطن": 93,
+    "الظاهر": 1137,
+    "القددوس": 205,
+    "القدوس": 201,
+    "اول": 37,
+    "باطن": 62,
+    "بهي": 17,
+    "ظاهر": 1106,
+    "قددوس": 174,
+    "قدوس": 170,
+    "مستغفر": 1780,
+    "والاخر": 838,
+    "والاول": 74,
+    "والباطن": 99,
+    "والظاهر": 1143,
+    "والقددوس": 211,
+    "والقدوس": 207
+  }
+}

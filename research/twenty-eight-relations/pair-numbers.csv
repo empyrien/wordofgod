@@ -1,0 +1,460 @@
+panel,id,start,end,first,first_n,second_n,gap,limit,flags,years,year_tokens,named_letter,letter_value,numbers,ta,nine
+AB,AB01103,5.49,5.51,line,3,3,2,150,,,,,,,0,0
+AB,AB01103,5.49,5.51,line,3,3,2,40,,,,,,,0,0
+AB,AB01103,5.49,5.51,line,3,3,2,p,,,,,,,0,0
+AB,AB01531,2.20,2.23,secret,3,3,3,150,turn,,,,,,0,0
+AB,AB01531,2.20,2.23,secret,3,3,3,40,turn,,,,,,0,0
+AB,AB01531,2.20,2.23,secret,3,3,3,p,turn,,,,,,0,0
+AB,AB03013,1.118,1.127,line,3,3,9,150,date,,,,,,0,0
+AB,AB03013,1.118,1.127,line,3,3,9,40,date,,,,,,0,0
+AB,AB03013,1.118,1.127,line,3,3,9,p,date,,,,,,0,0
+BB,BB00002,1136.34,1136.45,secret,1,1,11,150,difference letter turn,,,,,,0,0
+BB,BB00002,1136.34,1136.45,secret,1,1,11,40,letter,,,,,,0,0
+BB,BB00002,1136.34,1136.45,secret,1,1,11,p,letter,,,,,,0,0
+BB,BB00002,1197.34,1197.45,secret,1,1,11,150,letter,,,,,,0,0
+BB,BB00002,1197.34,1197.45,secret,1,1,11,40,letter,,,,,,0,0
+BB,BB00002,1197.34,1197.45,secret,1,1,11,p,letter,,,,,,0,0
+BB,BB00002,120.46,120.52,secret,1,1,6,150,letter,,,,,,0,0
+BB,BB00002,120.46,120.52,secret,1,1,6,40,letter,,,,,,0,0
+BB,BB00002,120.46,120.52,secret,1,1,6,p,letter,,,,,,0,0
+BB,BB00002,120.49,120.52,secret,1,1,3,150,letter,,,,,,0,0
+BB,BB00002,120.49,120.52,secret,1,1,3,40,letter,,,,,,0,0
+BB,BB00002,120.49,120.52,secret,1,1,3,p,letter,,,,,,0,0
+BB,BB00002,120.52,120.55,line,1,1,3,150,letter,,,,,,0,0
+BB,BB00002,120.52,120.55,line,1,1,3,40,letter,,,,,,0,0
+BB,BB00002,120.52,120.55,line,1,1,3,p,letter,,,,,,0,0
+BB,BB00002,1209.36,1209.37,line,3,1,1,150,date,,,,,,0,0
+BB,BB00002,1209.36,1209.37,line,3,1,1,40,date,,,,,,0,0
+BB,BB00002,1209.36,1209.37,line,3,1,1,p,date,,,,,,0,0
+BB,BB00002,121.110,121.113,secret,1,1,3,150,letter,,,,,,0,0
+BB,BB00002,121.110,121.113,secret,1,1,3,40,letter,,,,,,0,0
+BB,BB00002,121.110,121.113,secret,1,1,3,p,letter,,,,,,0,0
+BB,BB00002,121.112,121.113,secret,1,1,1,150,letter,,,,,,0,0
+BB,BB00002,121.112,121.113,secret,1,1,1,40,letter,,,,,,0,0
+BB,BB00002,121.112,121.113,secret,1,1,1,p,letter,,,,,,0,0
+BB,BB00002,1211.21,1211.27,line,2,1,6,150,count turn date,,,,,,0,0
+BB,BB00002,1211.21,1211.27,line,2,1,6,40,date,,,,,,0,0
+BB,BB00002,1211.21,1211.27,line,2,1,6,p,date,,,,,,0,0
+BB,BB00002,1211.21,1211.31,line,2,1,10,150,count turn date,,,,,,0,0
+BB,BB00002,1211.21,1211.31,line,2,1,10,40,count date,,,,,,0,0
+BB,BB00002,1211.21,1211.31,line,2,1,10,p,date,,,,,,0,0
+BB,BB00002,1211.21,1211.32,line,2,1,11,150,count turn date,,,,,,0,0
+BB,BB00002,1211.21,1211.32,line,2,1,11,40,count date,,,,,,0,0
+BB,BB00002,1211.21,1211.32,line,2,1,11,p,date,,,,,,0,0
+BB,BB00002,1283.31,1283.37,secret,1,1,6,150,letter date,,,,,,0,0
+BB,BB00002,1283.31,1283.37,secret,1,1,6,40,letter,,,,,,0,0
+BB,BB00002,1283.31,1283.37,secret,1,1,6,p,letter,,,,,,0,0
+BB,BB00002,1343.4,1343.12,secret,1,1,8,150,letter turn date,,,,,,0,0
+BB,BB00002,1343.4,1343.12,secret,1,1,8,40,,,,,,,0,0
+BB,BB00002,1343.4,1343.12,secret,1,1,8,p,,,,,,,0,0
+BB,BB00002,1343.8,1343.12,secret,1,1,4,150,letter turn date,,,,,,0,0
+BB,BB00002,1343.8,1343.12,secret,1,1,4,40,,,,,,,0,0
+BB,BB00002,1343.8,1343.12,secret,1,1,4,p,,,,,,,0,0
+BB,BB00002,1530.10,1530.11,secret,1,1,1,150,letter turn,,,,,,0,0
+BB,BB00002,1530.10,1530.11,secret,1,1,1,40,letter,,,,,,0,0
+BB,BB00002,1530.10,1530.11,secret,1,1,1,p,letter,,,,,,0,0
+BB,BB00002,1530.11,1530.17,line,1,1,6,150,letter turn,,,,,,0,0
+BB,BB00002,1530.11,1530.17,line,1,1,6,40,letter,,,,,,0,0
+BB,BB00002,1530.11,1530.17,line,1,1,6,p,letter,,,,,,0,0
+BB,BB00002,156.10,156.18,secret,1,1,8,150,letter turn date,,,,,,0,0
+BB,BB00002,156.10,156.18,secret,1,1,8,40,,,,,,,0,0
+BB,BB00002,156.10,156.18,secret,1,1,8,p,,,,,,,0,0
+BB,BB00002,156.13,156.18,secret,1,1,5,150,letter turn date,,,,,,0,0
+BB,BB00002,156.13,156.18,secret,1,1,5,40,,,,,,,0,0
+BB,BB00002,156.13,156.18,secret,1,1,5,p,,,,,,,0,0
+BB,BB00002,1707.12,1707.13,secret,1,1,1,150,letter,,,,,,0,0
+BB,BB00002,1707.12,1707.13,secret,1,1,1,40,letter,,,,,,0,0
+BB,BB00002,1707.12,1707.13,secret,1,1,1,p,letter,,,,,,0,0
+BB,BB00002,1707.13,1707.19,line,1,1,6,150,letter,,,,,,0,0
+BB,BB00002,1707.13,1707.19,line,1,1,6,40,letter,,,,,,0,0
+BB,BB00002,1707.13,1707.19,line,1,1,6,p,letter,,,,,,0,0
+BB,BB00002,1732.4,1732.8,line,1,1,4,150,difference turn date,,,,,,0,0
+BB,BB00002,1732.4,1732.8,line,1,1,4,40,,,,,,,0,0
+BB,BB00002,1732.4,1732.8,line,1,1,4,p,turn,,,,,,0,0
+BB,BB00002,1806.11,1806.14,secret,1,1,3,150,letter,,,,,,0,0
+BB,BB00002,1806.11,1806.14,secret,1,1,3,40,letter,,,,,,0,0
+BB,BB00002,1806.11,1806.14,secret,1,1,3,p,,,,,,,0,0
+BB,BB00002,1809.21,1809.25,secret,1,1,4,150,difference letter,,,,,,0,0
+BB,BB00002,1809.21,1809.25,secret,1,1,4,40,letter,,,,,,0,0
+BB,BB00002,1809.21,1809.25,secret,1,1,4,p,,,,,,,0,0
+BB,BB00002,1809.21,1809.27,secret,1,1,6,150,difference letter,,,,,,0,0
+BB,BB00002,1809.21,1809.27,secret,1,1,6,40,letter,,,,,,0,0
+BB,BB00002,1809.21,1809.27,secret,1,1,6,p,,,,,,,0,0
+BB,BB00002,1809.23,1809.25,secret,1,1,2,150,difference letter,,,,,,0,0
+BB,BB00002,1809.23,1809.25,secret,1,1,2,40,letter,,,,,,0,0
+BB,BB00002,1809.23,1809.25,secret,1,1,2,p,,,,,,,0,0
+BB,BB00002,1809.23,1809.27,secret,1,1,4,150,difference letter,,,,,,0,0
+BB,BB00002,1809.23,1809.27,secret,1,1,4,40,letter,,,,,,0,0
+BB,BB00002,1809.23,1809.27,secret,1,1,4,p,,,,,,,0,0
+BB,BB00002,1844.36,1844.39,secret,1,1,3,150,letter,,,,,,0,0
+BB,BB00002,1844.36,1844.39,secret,1,1,3,40,letter,,,,,,0,0
+BB,BB00002,1844.36,1844.39,secret,1,1,3,p,letter,,,,,,0,0
+BB,BB00002,1852.2,1852.10,secret,1,1,8,150,turn,,,,,,0,0
+BB,BB00002,1852.2,1852.10,secret,1,1,8,40,,,,,,,0,0
+BB,BB00002,1852.2,1852.10,secret,1,1,8,p,,,,,,,0,0
+BB,BB00002,1852.2,1852.8,secret,1,1,6,150,turn,,,,,,0,0
+BB,BB00002,1852.2,1852.8,secret,1,1,6,40,,,,,,,0,0
+BB,BB00002,1852.2,1852.8,secret,1,1,6,p,,,,,,,0,0
+BB,BB00002,1852.6,1852.10,secret,1,1,4,150,turn,,,,,,0,0
+BB,BB00002,1852.6,1852.10,secret,1,1,4,40,,,,,,,0,0
+BB,BB00002,1852.6,1852.10,secret,1,1,4,p,,,,,,,0,0
+BB,BB00002,1852.6,1852.8,secret,1,1,2,150,turn,,,,,,0,0
+BB,BB00002,1852.6,1852.8,secret,1,1,2,40,,,,,,,0,0
+BB,BB00002,1852.6,1852.8,secret,1,1,2,p,,,,,,,0,0
+BB,BB00002,1879.8,1879.12,secret,1,3,4,150,date,,,,,,0,0
+BB,BB00002,1879.8,1879.12,secret,1,3,4,40,date,,,,,,0,0
+BB,BB00002,1879.8,1879.12,secret,1,3,4,p,date,,,,,,0,0
+BB,BB00002,1885.10,1885.12,line,3,1,2,150,difference letter turn date,,,,,,0,0
+BB,BB00002,1885.10,1885.12,line,3,1,2,40,date,,,,,,0,0
+BB,BB00002,1885.10,1885.12,line,3,1,2,p,date,,,,,,0,0
+BB,BB00002,1885.12,1885.15,secret,1,1,3,150,difference letter turn date,,,,,,0,0
+BB,BB00002,1885.12,1885.15,secret,1,1,3,40,date,,,,,,0,0
+BB,BB00002,1885.12,1885.15,secret,1,1,3,p,date,,,,,,0,0
+BB,BB00002,1890.11,1890.13,secret,1,3,2,150,letter turn date,,,,,,0,0
+BB,BB00002,1890.11,1890.13,secret,1,3,2,40,letter,,,,,,0,0
+BB,BB00002,1890.11,1890.13,secret,1,3,2,p,letter,,,,,,0,0
+BB,BB00002,1890.8,1890.13,secret,1,3,5,150,letter turn date,,,,,,0,0
+BB,BB00002,1890.8,1890.13,secret,1,3,5,40,letter,,,,,,0,0
+BB,BB00002,1890.8,1890.13,secret,1,3,5,p,letter,,,,,,0,0
+BB,BB00002,1910.10,1910.18,line,1,1,8,150,letter,,,,,,0,0
+BB,BB00002,1910.10,1910.18,line,1,1,8,40,,,,,,,0,0
+BB,BB00002,1910.10,1910.18,line,1,1,8,p,,,,,,,0,0
+BB,BB00002,1959.38,1959.41,secret,1,1,3,150,date,,,,,,0,0
+BB,BB00002,1959.38,1959.41,secret,1,1,3,40,,,,,,,0,0
+BB,BB00002,1959.38,1959.41,secret,1,1,3,p,,,,,,,0,0
+BB,BB00002,198.14,198.19,secret,1,1,5,150,letter date,,,,,,0,0
+BB,BB00002,198.14,198.19,secret,1,1,5,40,,,,,,,0,0
+BB,BB00002,198.14,198.19,secret,1,1,5,p,,,,,,,0,0
+BB,BB00002,2109.54,2109.63,line,2,1,9,150,count difference turn date,,,,,,0,0
+BB,BB00002,2109.54,2109.63,line,2,1,9,40,date,,,,,,0,0
+BB,BB00002,2109.54,2109.63,line,2,1,9,p,difference date,,,,,,0,0
+BB,BB00002,2152.13,2152.14,secret,1,1,1,150,count letter turn,,,,,,0,0
+BB,BB00002,2152.13,2152.14,secret,1,1,1,40,letter turn,,,,,,0,0
+BB,BB00002,2152.13,2152.14,secret,1,1,1,p,letter turn,,,,,,0,0
+BB,BB00002,2177.17,2177.19,secret,1,1,2,150,turn date,,,,,,0,0
+BB,BB00002,2177.17,2177.19,secret,1,1,2,40,turn,,,,,,0,0
+BB,BB00002,2177.17,2177.19,secret,1,1,2,p,turn date,,,,,,0,0
+BB,BB00002,2216.21,2216.23,secret,1,1,2,150,turn,,,,,,0,0
+BB,BB00002,2216.21,2216.23,secret,1,1,2,40,,,,,,,0,0
+BB,BB00002,2216.21,2216.23,secret,1,1,2,p,,,,,,,0,0
+BB,BB00002,2225.12,2225.16,secret,1,1,4,150,difference letter,,,,,,0,0
+BB,BB00002,2225.12,2225.16,secret,1,1,4,40,letter,,,,,,0,0
+BB,BB00002,2225.12,2225.16,secret,1,1,4,p,,,,,,,0,0
+BB,BB00002,2225.16,2225.18,line,1,1,2,150,difference letter,,,,,,0,0
+BB,BB00002,2225.16,2225.18,line,1,1,2,40,,,,,,,0,0
+BB,BB00002,2225.16,2225.18,line,1,1,2,p,,,,,,,0,0
+BB,BB00002,2225.16,2225.21,line,1,1,5,150,difference letter,,,,,,0,0
+BB,BB00002,2225.16,2225.21,line,1,1,5,40,,,,,,,0,0
+BB,BB00002,2225.16,2225.21,line,1,1,5,p,,,,,,,0,0
+BB,BB00002,2225.18,2225.24,secret,1,1,6,150,difference letter,,,,,,0,0
+BB,BB00002,2225.18,2225.24,secret,1,1,6,40,,,,,,,0,0
+BB,BB00002,2225.18,2225.24,secret,1,1,6,p,,,,,,,0,0
+BB,BB00002,2225.21,2225.24,secret,1,1,3,150,difference letter,,,,,,0,0
+BB,BB00002,2225.21,2225.24,secret,1,1,3,40,,,,,,,0,0
+BB,BB00002,2225.21,2225.24,secret,1,1,3,p,,,,,,,0,0
+BB,BB00002,2225.24,2225.29,line,1,1,5,150,difference letter,,,,,,0,0
+BB,BB00002,2225.24,2225.29,line,1,1,5,40,,,,,,,0,0
+BB,BB00002,2225.24,2225.29,line,1,1,5,p,,,,,,,0,0
+BB,BB00002,2226.12,2226.15,line,1,1,3,150,difference letter,,,,,,0,0
+BB,BB00002,2226.12,2226.15,line,1,1,3,40,,,,,,,0,0
+BB,BB00002,2226.12,2226.15,line,1,1,3,p,,,,,,,0,0
+BB,BB00002,2229.17,2229.20,secret,1,1,3,150,letter,,,,,,0,0
+BB,BB00002,2229.17,2229.20,secret,1,1,3,40,letter,,,,,,0,0
+BB,BB00002,2229.17,2229.20,secret,1,1,3,p,,,,,,,0,0
+BB,BB00002,2250.17,2250.20,secret,1,1,3,150,letter date,,,,,,0,0
+BB,BB00002,2250.17,2250.20,secret,1,1,3,40,,,,,,,0,0
+BB,BB00002,2250.17,2250.20,secret,1,1,3,p,,,,,,,0,0
+BB,BB00002,2590.10,2590.14,secret,1,2,4,150,turn date,,,,,,0,0
+BB,BB00002,2590.10,2590.14,secret,1,2,4,40,turn date,,,,,,0,0
+BB,BB00002,2590.10,2590.14,secret,1,2,4,p,turn date,,,,,,0,0
+BB,BB00002,2590.14,2590.21,line,2,1,7,150,turn date,,,,,,0,0
+BB,BB00002,2590.14,2590.21,line,2,1,7,40,turn date,,,,,,0,0
+BB,BB00002,2590.14,2590.21,line,2,1,7,p,turn date,,,,,,0,0
+BB,BB00002,276.13,276.15,secret,1,1,2,150,letter turn,,,,,,0,0
+BB,BB00002,276.13,276.15,secret,1,1,2,40,letter,,,,,,0,0
+BB,BB00002,276.13,276.15,secret,1,1,2,p,letter,,,,,,0,0
+BB,BB00002,2783.23,2783.25,secret,3,3,2,150,letter turn,,,,,,0,0
+BB,BB00002,2783.23,2783.25,secret,3,3,2,40,,,,,,,0,0
+BB,BB00002,2783.23,2783.25,secret,3,3,2,p,,,,,,,0,0
+BB,BB00002,2784.26,2784.29,secret,1,1,3,150,letter,,,,,,0,0
+BB,BB00002,2784.26,2784.29,secret,1,1,3,40,,,,,,,0,0
+BB,BB00002,2784.26,2784.29,secret,1,1,3,p,,,,,,,0,0
+BB,BB00002,2784.26,2784.32,secret,1,1,6,150,letter,,,,,,0,0
+BB,BB00002,2784.26,2784.32,secret,1,1,6,40,,,,,,,0,0
+BB,BB00002,2784.26,2784.32,secret,1,1,6,p,,,,,,,0,0
+BB,BB00002,2791.16,2791.21,secret,1,1,5,150,date,,,,,,0,0
+BB,BB00002,2791.16,2791.21,secret,1,1,5,40,,,,,,,0,0
+BB,BB00002,2791.16,2791.21,secret,1,1,5,p,date,,,,,,0,0
+BB,BB00002,2791.19,2791.21,secret,1,1,2,150,date,,,,,,0,0
+BB,BB00002,2791.19,2791.21,secret,1,1,2,40,,,,,,,0,0
+BB,BB00002,2791.19,2791.21,secret,1,1,2,p,date,,,,,,0,0
+BB,BB00002,2804.27,2804.29,line,2,2,2,150,letter turn date,,,,,,0,0
+BB,BB00002,2804.27,2804.29,line,2,2,2,40,letter turn date,,,,,,0,0
+BB,BB00002,2804.27,2804.29,line,2,2,2,p,letter turn date,,,,,,0,0
+BB,BB00002,2813.23,2813.29,secret,1,2,6,150,letter turn date,,,,,,0,0
+BB,BB00002,2813.23,2813.29,secret,1,2,6,40,turn date,,,,,,0,0
+BB,BB00002,2813.23,2813.29,secret,1,2,6,p,date,,,,,,0,0
+BB,BB00002,2813.29,2813.39,line,2,1,10,150,letter turn date,,,,,,0,0
+BB,BB00002,2813.29,2813.39,line,2,1,10,40,turn date,,,,,,0,0
+BB,BB00002,2813.29,2813.39,line,2,1,10,p,date,,,,,,0,0
+BB,BB00002,2817.28,2817.34,secret,1,1,6,150,difference letter turn,,,,,,0,0
+BB,BB00002,2817.28,2817.34,secret,1,1,6,40,difference,,,,,,0,0
+BB,BB00002,2817.28,2817.34,secret,1,1,6,p,difference,,,,,,0,0
+BB,BB00002,2817.34,2817.40,line,1,1,6,150,difference letter turn,,,,,,0,0
+BB,BB00002,2817.34,2817.40,line,1,1,6,40,difference,,,,,,0,0
+BB,BB00002,2817.34,2817.40,line,1,1,6,p,difference,,,,,,0,0
+BB,BB00002,2832.32,2832.35,secret,1,3,3,150,letter date,,,,,,0,0
+BB,BB00002,2832.32,2832.35,secret,1,3,3,40,date,,,,,,0,0
+BB,BB00002,2832.32,2832.35,secret,1,3,3,p,date,,,,,,0,0
+BB,BB00002,2895.44,2895.49,secret,1,1,5,150,letter turn,,,,,,0,0
+BB,BB00002,2895.44,2895.49,secret,1,1,5,40,,,,,,,0,0
+BB,BB00002,2895.44,2895.49,secret,1,1,5,p,,,,,,,0,0
+BB,BB00002,2895.44,2895.51,secret,1,1,7,150,letter turn,,,,,,0,0
+BB,BB00002,2895.44,2895.51,secret,1,1,7,40,,,,,,,0,0
+BB,BB00002,2895.44,2895.51,secret,1,1,7,p,,,,,,,0,0
+BB,BB00002,2895.47,2895.49,secret,1,1,2,150,letter turn,,,,,,0,0
+BB,BB00002,2895.47,2895.49,secret,1,1,2,40,,,,,,,0,0
+BB,BB00002,2895.47,2895.49,secret,1,1,2,p,,,,,,,0,0
+BB,BB00002,2895.47,2895.51,secret,1,1,4,150,letter turn,,,,,,0,0
+BB,BB00002,2895.47,2895.51,secret,1,1,4,40,,,,,,,0,0
+BB,BB00002,2895.47,2895.51,secret,1,1,4,p,,,,,,,0,0
+BB,BB00002,384.11,384.19,secret,1,3,8,150,date,,,,,,0,0
+BB,BB00002,384.11,384.19,secret,1,3,8,40,,,,,,,0,0
+BB,BB00002,384.11,384.19,secret,1,3,8,p,,,,,,,0,0
+BB,BB00002,511.53,511.59,secret,1,1,6,150,letter turn date,,,,,,0,0
+BB,BB00002,511.53,511.59,secret,1,1,6,40,turn date,,,,,,0,0
+BB,BB00002,511.53,511.59,secret,1,1,6,p,letter turn date,,,,,,0,0
+BB,BB00002,511.53,511.61,secret,1,2,8,150,letter turn date,,,,,,0,0
+BB,BB00002,511.53,511.61,secret,1,2,8,40,turn date,,,,,,0,0
+BB,BB00002,511.53,511.61,secret,1,2,8,p,letter turn date,,,,,,0,0
+BB,BB00002,511.55,511.59,secret,2,1,4,150,letter turn date,,,,,,0,0
+BB,BB00002,511.55,511.59,secret,2,1,4,40,turn date,,,,,,0,0
+BB,BB00002,511.55,511.59,secret,2,1,4,p,letter turn date,,,,,,0,0
+BB,BB00002,511.55,511.61,secret,2,2,6,150,letter turn date,,,,,,0,0
+BB,BB00002,511.55,511.61,secret,2,2,6,40,turn date,,,,,,0,0
+BB,BB00002,511.55,511.61,secret,2,2,6,p,letter turn date,,,,,,0,0
+BB,BB00002,544.3,544.5,secret,1,1,2,150,turn date,,,,,,0,0
+BB,BB00002,544.3,544.5,secret,1,1,2,40,turn,,,,,,0,0
+BB,BB00002,544.3,544.5,secret,1,1,2,p,turn,,,,,,0,0
+BB,BB00002,573.6,573.9,secret,1,1,3,150,letter date,,,,,,0,0
+BB,BB00002,573.6,573.9,secret,1,1,3,40,letter,,,,,,0,0
+BB,BB00002,573.6,573.9,secret,1,1,3,p,,,,,,,0,0
+BB,BB00002,579.22,579.28,secret,1,1,6,150,letter turn,,,,,,0,0
+BB,BB00002,579.22,579.28,secret,1,1,6,40,letter turn,,,,,,0,0
+BB,BB00002,579.22,579.28,secret,1,1,6,p,letter turn,,,,,,0,0
+BB,BB00002,623.12,623.13,secret,1,1,1,150,letter turn date,,,,,,0,0
+BB,BB00002,623.12,623.13,secret,1,1,1,40,letter turn,,,,,,0,0
+BB,BB00002,623.12,623.13,secret,1,1,1,p,,,,,,,0,0
+BB,BB00002,623.13,623.16,line,1,1,3,150,letter turn date,,,,,,0,0
+BB,BB00002,623.13,623.16,line,1,1,3,40,letter turn,,,,,,0,0
+BB,BB00002,623.13,623.16,line,1,1,3,p,,,,,,,0,0
+BB,BB00002,96.58,96.63,secret,1,1,5,150,difference letter date,,,,,,0,0
+BB,BB00002,96.58,96.63,secret,1,1,5,40,letter,,,,,,0,0
+BB,BB00002,96.58,96.63,secret,1,1,5,p,letter,,,,,,0,0
+BB,BB00002,96.63,96.65,line,1,1,2,150,difference letter date,,,,,,0,0
+BB,BB00002,96.63,96.65,line,1,1,2,40,letter,,,,,,0,0
+BB,BB00002,96.63,96.65,line,1,1,2,p,letter,,,,,,0,0
+BB,BB00002,971.29,971.36,secret,3,1,7,150,letter turn,,970.19,,,,0,0
+BB,BB00002,971.29,971.36,secret,3,1,7,40,letter,,970.19,,,,0,0
+BB,BB00002,971.29,971.36,secret,3,1,7,p,letter,,,,,,0,0
+BB,BB00002,98.16,98.18,line,1,1,2,150,count letter date,,,,,,0,0
+BB,BB00002,98.16,98.18,line,1,1,2,40,letter,,,,,,0,0
+BB,BB00002,98.16,98.18,line,1,1,2,p,count letter,,,,,,0,0
+BB,BB00002,98.9,98.16,secret,1,1,7,150,count letter date,,,,,,0,0
+BB,BB00002,98.9,98.16,secret,1,1,7,40,letter date,,,,,,0,0
+BB,BB00002,98.9,98.16,secret,1,1,7,p,count letter,,,,,,0,0
+BB,BB00002,996.22,996.30,secret,1,1,8,150,letter,,,,,,0,0
+BB,BB00002,996.22,996.30,secret,1,1,8,40,,,,,,,0,0
+BB,BB00002,996.22,996.30,secret,1,1,8,p,,,,,,,0,0
+BB,BB00002,996.25,996.30,secret,1,1,5,150,letter,,,,,,0,0
+BB,BB00002,996.25,996.30,secret,1,1,5,40,,,,,,,0,0
+BB,BB00002,996.25,996.30,secret,1,1,5,p,,,,,,,0,0
+BB,BB00002,996.27,996.30,secret,1,1,3,150,letter,,,,,,0,0
+BB,BB00002,996.27,996.30,secret,1,1,3,40,,,,,,,0,0
+BB,BB00002,996.27,996.30,secret,1,1,3,p,,,,,,,0,0
+BB,BB00009,410.6,410.14,line,1,1,8,150,letter turn,,,,,,0,0
+BB,BB00009,410.6,410.14,line,1,1,8,40,turn,,,,,,0,0
+BB,BB00009,410.6,410.14,line,1,1,8,p,letter turn,,,,,,0,0
+BB,BB00009,410.6,410.17,line,1,1,11,150,letter turn,,,,,,0,0
+BB,BB00009,410.6,410.17,line,1,1,11,40,turn,,,,,,0,0
+BB,BB00009,410.6,410.17,line,1,1,11,p,letter turn,,,,,,0,0
+BB,BB00009,42.39,42.49,line,1,1,10,150,letter turn date,,42.17,,,,0,0
+BB,BB00009,42.39,42.49,line,1,1,10,40,turn,,42.17,,,,0,0
+BB,BB00009,42.39,42.49,line,1,1,10,p,turn,,42.17,,,,0,0
+BB,BB00012,174.4,174.7,secret,1,2,3,150,letter turn date,,,,,,0,0
+BB,BB00012,174.4,174.7,secret,1,2,3,40,letter date,,,,,,0,0
+BB,BB00012,174.4,174.7,secret,1,2,3,p,letter,,,,,,0,0
+BB,BB00012,174.5,174.7,secret,1,2,2,150,letter turn date,,,,,,0,0
+BB,BB00012,174.5,174.7,secret,1,2,2,40,letter date,,,,,,0,0
+BB,BB00012,174.5,174.7,secret,1,2,2,p,letter,,,,,,0,0
+BB,BB00021,8.22,8.32,secret,1,3,10,150,turn date,,,,,,0,0
+BB,BB00021,8.22,8.32,secret,1,3,10,40,date,,,,,,0,0
+BB,BB00021,8.22,8.32,secret,1,3,10,p,turn date,,,,,,0,0
+BB,BB00021,8.32,8.42,line,3,1,10,150,letter turn date,,,,,,0,0
+BB,BB00021,8.32,8.42,line,3,1,10,40,date,,,,,,0,0
+BB,BB00021,8.32,8.42,line,3,1,10,p,turn date,,,,,,0,0
+BB,BB00021,8.32,8.43,line,3,1,11,150,letter turn date,,,,,,0,0
+BB,BB00021,8.32,8.43,line,3,1,11,40,date,,,,,,0,0
+BB,BB00021,8.32,8.43,line,3,1,11,p,turn date,,,,,,0,0
+BB,BB00021,8.55,8.65,line,3,1,10,150,letter turn date,,,,,,0,0
+BB,BB00021,8.55,8.65,line,3,1,10,40,turn date,,,,,,0,0
+BB,BB00021,8.55,8.65,line,3,1,10,p,turn date,,,,,,0,0
+BB,BB00038,64.26,64.27,secret,1,1,1,150,turn date,,,,,,0,0
+BB,BB00038,64.26,64.27,secret,1,1,1,40,date,,,,,,0,0
+BB,BB00038,64.26,64.27,secret,1,1,1,p,date,,,,,,0,0
+BB,BB00040,23.94,23.100,line,3,1,6,150,turn date,,,,,,0,0
+BB,BB00040,23.94,23.100,line,3,1,6,40,date,,,,,,0,0
+BB,BB00040,23.94,23.100,line,3,1,6,p,date,,,,,,0,0
+BB,BB00040,48.20,48.26,secret,1,1,6,150,turn date,,,,,,0,0
+BB,BB00040,48.20,48.26,secret,1,1,6,40,date,,,,,,0,0
+BB,BB00040,48.20,48.26,secret,1,1,6,p,turn date,,,,,,0,0
+BB,BB00040,48.26,48.30,line,1,1,4,150,turn date,,,,,,0,0
+BB,BB00040,48.26,48.30,line,1,1,4,40,date,,,,,,0,0
+BB,BB00040,48.26,48.30,line,1,1,4,p,turn date,,,,,,0,0
+BB,BB00040,48.26,48.35,line,1,1,9,150,turn date,,,,,,0,0
+BB,BB00040,48.26,48.35,line,1,1,9,40,date,,,,,,0,0
+BB,BB00040,48.26,48.35,line,1,1,9,p,turn date,,,,,,0,0
+BB,BB00084,27.38,27.40,secret,1,1,2,150,letter turn,,,,,,0,0
+BB,BB00084,27.38,27.40,secret,1,1,2,40,letter turn,,,,,,0,0
+BB,BB00084,27.38,27.40,secret,1,1,2,p,letter turn,,,,,,0,0
+BB,BB00185,33.69,33.79,secret,1,1,10,150,turn,,,,,,0,0
+BB,BB00185,33.69,33.79,secret,1,1,10,40,,,,,,,0,0
+BB,BB00185,33.69,33.79,secret,1,1,10,p,turn,,,,,,0,0
+BB,BB00185,34.27,34.29,secret,1,3,2,150,turn,,,,,,0,0
+BB,BB00185,34.27,34.29,secret,1,3,2,40,,,,,,,0,0
+BB,BB00185,34.27,34.29,secret,1,3,2,p,,,,,,,0,0
+BB,BB00239,4.9,4.10,secret,1,1,1,150,letter,,,,,,0,0
+BB,BB00239,4.9,4.10,secret,1,1,1,40,,,,,,,0,0
+BB,BB00239,4.9,4.10,secret,1,1,1,p,letter,,,,,,0,0
+BB,BB00309,8.53,8.57,line,3,1,4,150,difference letter date,,,,,,0,0
+BB,BB00309,8.53,8.57,line,3,1,4,40,letter date,,,,,,0,0
+BB,BB00309,8.53,8.57,line,3,1,4,p,difference letter date,,,,,,0,0
+BB,BB00324,7.25,7.28,secret,1,1,3,150,letter turn date,,7.12,,,,0,0
+BB,BB00324,7.25,7.28,secret,1,1,3,40,,,7.12,,,,0,0
+BB,BB00324,7.25,7.28,secret,1,1,3,p,,,7.12,,,,0,0
+BB,BB00421,4.15,4.16,secret,1,2,1,150,letter,,,,,,0,0
+BB,BB00421,4.15,4.16,secret,1,2,1,40,,,,,,,0,0
+BB,BB00421,4.15,4.16,secret,1,2,1,p,,,,,,,0,0
+BB,BB00421,4.16,4.18,line,2,2,2,150,letter,,,,,,0,0
+BB,BB00421,4.16,4.18,line,2,2,2,40,,,,,,,0,0
+BB,BB00421,4.16,4.18,line,2,2,2,p,,,,,,,0,0
+BH,BH00004,438.38,438.44,secret,1,1,6,150,letter turn date,,,,,,0,0
+BH,BH00004,438.38,438.44,secret,1,1,6,40,letter,,,,,,0,0
+BH,BH00004,438.38,438.44,secret,1,1,6,p,letter,,,,,,0,0
+BH,BH00006,245.65,245.66,line,1,1,1,150,count letter turn date,,,247.7,,,1,0
+BH,BH00006,245.65,245.66,line,1,1,1,40,count letter date,,,,,,0,0
+BH,BH00006,245.65,245.66,line,1,1,1,p,count letter date,,,,,,0,0
+BH,BH00034,55.110,55.112,secret,2,2,2,150,difference date,,,,,,0,0
+BH,BH00034,55.110,55.112,secret,2,2,2,40,date,,,,,,0,0
+BH,BH00034,55.110,55.112,secret,2,2,2,p,difference date,,,,,,0,0
+BH,BH00052,12.139,12.140,secret,1,1,1,150,turn date,,,,,,0,0
+BH,BH00052,12.139,12.140,secret,1,1,1,40,date,,,,,,0,0
+BH,BH00052,12.139,12.140,secret,1,1,1,p,turn date,,,,,,0,0
+BH,BH00181,16.65,16.66,secret,1,1,1,150,letter turn date,,,,,,0,0
+BH,BH00181,16.65,16.66,secret,1,1,1,40,turn,,,,,,0,0
+BH,BH00181,16.65,16.66,secret,1,1,1,p,letter turn,,,,,,0,0
+BH,BH00181,2.12,2.13,secret,1,1,1,150,letter date,,,,,,0,0
+BH,BH00181,2.12,2.13,secret,1,1,1,40,letter date,,,,,,0,0
+BH,BH00181,2.12,2.13,secret,1,1,1,p,letter date,,,,,,0,0
+BH,BH00181,21.87,21.88,secret,1,1,1,150,count letter turn,,,,,,0,0
+BH,BH00181,21.87,21.88,secret,1,1,1,40,count,,,,,,0,0
+BH,BH00181,21.87,21.88,secret,1,1,1,p,count letter turn,,,,,,0,0
+BH,BH00227,7.49,7.50,secret,1,1,1,150,difference letter turn date,7.40=60 7.46=9,7.40 7.46,,7.47,7.41=60 7.47=9 7.56=80,0,1
+BH,BH00227,7.49,7.50,secret,1,1,1,40,date,7.40=60 7.46=9,7.40 7.46,,7.47,7.41=60 7.47=9 7.56=80,0,1
+BH,BH00227,7.49,7.50,secret,1,1,1,p,date,7.40=60 7.46=9,7.40 7.46,,7.47,7.41=60 7.47=9 7.56=80,0,1
+BH,BH00532,9.290,9.298,secret,3,1,8,150,letter turn date,,,,,,0,0
+BH,BH00532,9.290,9.298,secret,3,1,8,40,date,,,,,,0,0
+BH,BH00532,9.290,9.298,secret,3,1,8,p,date,,,,,,0,0
+BH,BH00642,5.21,5.31,secret,1,3,10,150,date,,,,,,0,0
+BH,BH00642,5.21,5.31,secret,1,3,10,40,date,,,,,,0,0
+BH,BH00642,5.21,5.31,secret,1,3,10,p,date,,,,,,0,0
+BH,BH01024,8.19,8.20,secret,1,1,1,150,letter date,,,,,,0,0
+BH,BH01024,8.19,8.20,secret,1,1,1,40,date,,,,,,0,0
+BH,BH01024,8.19,8.20,secret,1,1,1,p,date,,,,,,0,0
+BH,BH01036,2.12,2.13,secret,1,1,1,150,difference letter turn date,,,,,,0,0
+BH,BH01036,2.12,2.13,secret,1,1,1,40,date,,,,,,0,0
+BH,BH01036,2.12,2.13,secret,1,1,1,p,,,,,,,0,0
+BH,BH01113,4.55,4.56,line,1,3,1,150,difference letter turn date,,,,,,0,0
+BH,BH01113,4.55,4.56,line,1,3,1,40,letter date,,,,,,0,0
+BH,BH01113,4.55,4.56,line,1,3,1,p,letter date,,,,,,0,0
+BH,BH01249,7.129,7.130,secret,1,1,1,150,difference letter turn date,,,,,,0,0
+BH,BH01249,7.129,7.130,secret,1,1,1,40,difference date,,,,,,0,0
+BH,BH01249,7.129,7.130,secret,1,1,1,p,difference letter turn date,,,,,,0,0
+BH,BH01310,4.29,4.31,secret,1,3,2,150,letter turn date,,,,,,0,0
+BH,BH01310,4.29,4.31,secret,1,3,2,40,letter turn,,,,,,0,0
+BH,BH01310,4.29,4.31,secret,1,3,2,p,letter turn,,,,,,0,0
+BH,BH01631,5.22,5.24,line,1,3,2,150,letter turn date,,,,,,0,0
+BH,BH01631,5.22,5.24,line,1,3,2,40,turn date,,,,,,0,0
+BH,BH01631,5.22,5.24,line,1,3,2,p,letter turn date,,,,,,0,0
+BH,BH02083,3.35,3.36,secret,1,1,1,150,letter turn date,,,,,,0,0
+BH,BH02083,3.35,3.36,secret,1,1,1,40,turn date,,,,,,0,0
+BH,BH02083,3.35,3.36,secret,1,1,1,p,turn date,,,,,,0,0
+BH,BH02785,4.48,4.49,secret,1,1,1,150,letter turn date,,4.74,,,,0,0
+BH,BH02785,4.48,4.49,secret,1,1,1,40,date,,4.74,,,,0,0
+BH,BH02785,4.48,4.49,secret,1,1,1,p,date,,4.74,,,,0,0
+BH,BH03689,2.43,2.44,line,1,3,1,150,letter turn date,,,,,,0,0
+BH,BH03689,2.43,2.44,line,1,3,1,40,letter,,,,,,0,0
+BH,BH03689,2.43,2.44,line,1,3,1,p,,,,,,,0,0
+BH,BH04808,3.27,3.31,line,1,3,4,150,date,,,,,,0,0
+BH,BH04808,3.27,3.31,line,1,3,4,40,,,,,,,0,0
+BH,BH04808,3.27,3.31,line,1,3,4,p,date,,,,,,0,0
+BH,BH07875,1.7,1.8,line,1,3,1,150,date,,,,,,0,0
+BH,BH07875,1.7,1.8,line,1,3,1,40,date,,,,,,0,0
+BH,BH07875,1.7,1.8,line,1,3,1,p,date,,,,,,0,0
+BH,BH11537,38.23,38.24,secret,1,1,1,150,letter turn date,,,,,,0,0
+BH,BH11537,38.23,38.24,secret,1,1,1,40,turn date,,,,,,0,0
+BH,BH11537,38.23,38.24,secret,1,1,1,p,turn,,,,,,0,0
+BRL,additional-tablets-bahaullah,2197.35,2197.36,secret,1,1,1,150,letter turn date,,,,,,0,0
+BRL,additional-tablets-bahaullah,2197.35,2197.36,secret,1,1,1,40,turn date,,,,,,0,0
+BRL,additional-tablets-bahaullah,2197.35,2197.36,secret,1,1,1,p,letter turn date,,,,,,0,0
+BRL,additional-tablets-bahaullah,2255.139,2255.140,secret,1,1,1,150,turn date,,,,,,0,0
+BRL,additional-tablets-bahaullah,2255.139,2255.140,secret,1,1,1,40,date,,,,,,0,0
+BRL,additional-tablets-bahaullah,2255.139,2255.140,secret,1,1,1,p,turn date,,,,,,0,0
+BRL,additional-tablets-bahaullah,4407.190,4407.191,secret,1,1,1,150,letter turn date,,,,,,0,0
+BRL,additional-tablets-bahaullah,4407.190,4407.191,secret,1,1,1,40,turn date,,,,,,0,0
+BRL,additional-tablets-bahaullah,4407.190,4407.191,secret,1,1,1,p,letter turn date,,,,,,0,0
+BRL,additional-tablets-bahaullah,6491.90,6491.97,line,1,1,7,150,turn date,6491.108=9 6491.155=80,6491.18 6491.70 6491.108 6491.151 6491.155,,6491.109,6491.109=9 6491.156=80,0,1
+BRL,additional-tablets-bahaullah,6491.90,6491.97,line,1,1,7,40,,6491.108=9,6491.70 6491.108,,6491.109,6491.109=9,0,1
+BRL,additional-tablets-bahaullah,6491.90,6491.97,line,1,1,7,p,letter turn date,6491.108=9 6491.155=80 6491.297=60,6491.18 6491.70 6491.108 6491.151 6491.155 6491.297,,6491.109,6491.109=9 6491.156=80 6491.298=60,0,1
+BRL,additional-tablets-bahaullah,6491.90,6491.98,line,1,1,8,150,turn date,6491.108=9 6491.155=80,6491.18 6491.70 6491.108 6491.151 6491.155,,6491.109,6491.109=9 6491.156=80,0,1
+BRL,additional-tablets-bahaullah,6491.90,6491.98,line,1,1,8,40,,6491.108=9,6491.70 6491.108,,6491.109,6491.109=9,0,1
+BRL,additional-tablets-bahaullah,6491.90,6491.98,line,1,1,8,p,letter turn date,6491.108=9 6491.155=80 6491.297=60,6491.18 6491.70 6491.108 6491.151 6491.155 6491.297,,6491.109,6491.109=9 6491.156=80 6491.298=60,0,1
+BRL,additional-tablets-bahaullah,6607.111,6607.113,secret,2,2,2,150,difference date,,,,,,0,0
+BRL,additional-tablets-bahaullah,6607.111,6607.113,secret,2,2,2,40,date,,,,,,0,0
+BRL,additional-tablets-bahaullah,6607.111,6607.113,secret,2,2,2,p,difference date,,,,,,0,0
+BRL,additional-tablets-bahaullah,9061.65,9061.66,line,1,1,1,150,count letter turn date,,,9062.43,,,1,0
+BRL,additional-tablets-bahaullah,9061.65,9061.66,line,1,1,1,40,count letter date,,,,,,0,0
+BRL,additional-tablets-bahaullah,9061.65,9061.66,line,1,1,1,p,count letter date,,,,,,0,0
+BRL,additional-tablets-bahaullah,9333.290,9333.298,secret,3,1,8,150,letter turn date,,,,,,0,0
+BRL,additional-tablets-bahaullah,9333.290,9333.298,secret,3,1,8,40,date,,,,,,0,0
+BRL,additional-tablets-bahaullah,9333.290,9333.298,secret,3,1,8,p,date,,,,,,0,0
+BRL,selections-writings-bab,154.30,154.36,secret,1,1,6,150,letter turn date,,,,,,0,0
+BRL,selections-writings-bab,154.30,154.36,secret,1,1,6,40,letter,,,,,,0,0
+BRL,selections-writings-bab,154.30,154.36,secret,1,1,6,p,letter,,,,,,0,0
+SA,SA063,108.539,108.542,line,1,1,3,150,count letter turn date,,,,,,0,0
+SA,SA063,108.539,108.542,line,1,1,3,40,count letter turn date,,,,,,0,0
+SA,SA063,108.539,108.542,line,1,1,3,p,count letter turn date,,,108.36,108.149 108.150 108.156 108.207 108.208 108.279 108.280,108.149=9 108.150=9 108.156=9 108.207=9 108.208=9 108.279=9 108.280=9,1,1
+SA,SA064,108.539,108.542,line,1,1,3,150,count letter turn date,,,,,,0,0
+SA,SA064,108.539,108.542,line,1,1,3,40,count letter turn date,,,,,,0,0
+SA,SA064,108.539,108.542,line,1,1,3,p,count letter turn date,,,108.36,108.149 108.150 108.156 108.207 108.208 108.279 108.280,108.149=9 108.150=9 108.156=9 108.207=9 108.208=9 108.279=9 108.280=9,1,1
+SK,SK006,880.134,880.138,secret,3,3,4,150,turn date,,,,,,0,0
+SK,SK006,880.134,880.138,secret,3,3,4,40,turn date,,,,,,0,0
+SK,SK006,880.134,880.138,secret,3,3,4,p,count difference letter turn date,,,,,,0,0
+SK,SK006,914.1057,914.1066,secret,1,3,9,150,count difference turn date,,915.86,,,,0,0
+SK,SK006,914.1057,914.1066,secret,1,3,9,40,turn date,,,,,,0,0
+SK,SK006,914.1057,914.1066,secret,1,3,9,p,count difference letter turn date,,914.604,,,,0,0
+SK,SK006,927.39,927.48,secret,3,3,9,150,turn date,,,,,,0,0
+SK,SK006,927.39,927.48,secret,3,3,9,40,turn date,,,,,,0,0
+SK,SK006,927.39,927.48,secret,3,3,9,p,turn,,,,,,0,0
+SK,SK006,94.169,95.7,line,3,3,7,150,turn date,,,94.74,,,1,0
+SK,SK006,94.169,95.7,line,3,3,7,40,turn,,,,,,0,0
+SK,SK006,94.169,95.7,line,3,3,7,p,turn date,,,94.74,,,1,0
+SK,SK018,22.314,22.323,secret,3,3,9,150,letter turn date,,,,,,0,0
+SK,SK018,22.314,22.323,secret,3,3,9,40,letter date,,,,,,0,0
+SK,SK018,22.314,22.323,secret,3,3,9,p,letter turn,,,,,,0,0
+SK,SK021,29.2882,30.3,line,3,1,3,150,count letter turn date,,32.68 32.76 32.88,,29.2755 29.2817,29.2755=9 29.2817=9,0,1
+SK,SK021,29.2882,30.3,line,3,1,3,40,turn,,,,,,0,0
+SK,SK021,29.2882,30.3,line,3,1,3,p,count difference letter turn date,,29.74,,29.240 29.467 29.2755 29.2817,29.240=9 29.467=9 29.2755=9 29.2817=9,0,1
+SK,SK125,346.231,346.240,secret,1,3,9,150,date,,,,,,0,0
+SK,SK125,346.231,346.240,secret,1,3,9,40,,,,,,,0,0
+SK,SK125,346.231,346.240,secret,1,3,9,p,,,,,,,0,0

@@ -1,0 +1,89 @@
+{
+  "controls": 100,
+  "original_shuffles": 999,
+  "readings": 183,
+  "seed": 930517,
+  "sources": 16,
+  "tests": {
+    "2": {
+      "global": 0.002,
+      "kept": [
+        [
+          2,
+          "end-pairs",
+          0.334,
+          1.0
+        ],
+        [
+          2,
+          "end-pairs-reflected",
+          0.014,
+          0.866
+        ],
+        [
+          2,
+          "reverse",
+          0.001,
+          0.002
+        ],
+        [
+          3,
+          "end-pairs",
+          0.08,
+          1.0
+        ]
+      ],
+      "maximum": 4.913711,
+      "pass": [
+        [
+          2,
+          "reverse"
+        ],
+        [
+          5,
+          "paired-last-first"
+        ]
+      ]
+    },
+    "4": {
+      "global": 0.001,
+      "kept": [
+        [
+          2,
+          "end-pairs",
+          0.289,
+          1.0
+        ],
+        [
+          2,
+          "end-pairs-reflected",
+          0.013,
+          0.849
+        ],
+        [
+          2,
+          "reverse",
+          0.001,
+          0.001
+        ],
+        [
+          3,
+          "end-pairs",
+          0.107,
+          1.0
+        ]
+      ],
+      "maximum": 4.292136,
+      "pass": [
+        [
+          2,
+          "reverse"
+        ],
+        [
+          5,
+          "paired-last-first"
+        ]
+      ]
+    }
+  }
+}
