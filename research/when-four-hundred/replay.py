@@ -35,6 +35,14 @@ def run(args):
             ("followup", ()),
         ]
     )
+    for script, sources in (
+        ("lights", local),
+        ("witness", basics),
+        ("sixty", basics),
+        ("named", with_transcriptions),
+        ("praise", local),
+    ):
+        steps.extend([(script, sources), (script, (*sources, "--reveal"))])
     expected = {
         p.name
         for p in HERE.iterdir()
