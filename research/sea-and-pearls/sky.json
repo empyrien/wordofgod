@@ -1,0 +1,227 @@
+{
+  "anchors": {
+    "BH00096": "28.28",
+    "BH06419": "2.120",
+    "BH10082": "3.23",
+    "BH00123": "21.73",
+    "BH00188": "24.75",
+    "BH00225": "10.24",
+    "BH02473": "3.68",
+    "BH04256": "5.1"
+  },
+  "slots": {
+    "BRL": 3118,
+    "BB": 5886,
+    "BH": 12486
+  },
+  "comparisons": {
+    "BH": {
+      "rhyme-new": {
+        "types": 91,
+        "score": 0,
+        "above": 1,
+        "same": 90,
+        "hist": {
+          "0": 90,
+          "1": 1
+        }
+      },
+      "rhyme": {
+        "types": 92,
+        "score": 4,
+        "above": 0,
+        "same": 2,
+        "hist": {
+          "0": 89,
+          "1": 1,
+          "4": 2
+        }
+      },
+      "all-new": {
+        "types": 5845,
+        "score": 0,
+        "above": 2,
+        "same": 5843,
+        "hist": {
+          "0": 5843,
+          "1": 2
+        }
+      },
+      "all": {
+        "types": 5971,
+        "score": 4,
+        "above": 0,
+        "same": 2,
+        "hist": {
+          "0": 5967,
+          "1": 2,
+          "4": 2
+        }
+      }
+    },
+    "BB": {
+      "rhyme-new": {
+        "types": 22,
+        "score": 0,
+        "above": 0,
+        "same": 22,
+        "hist": {
+          "0": 22
+        }
+      },
+      "rhyme": {
+        "types": 23,
+        "score": 0,
+        "above": 0,
+        "same": 23,
+        "hist": {
+          "0": 23
+        }
+      },
+      "all-new": {
+        "types": 4442,
+        "score": 0,
+        "above": 1,
+        "same": 4441,
+        "hist": {
+          "0": 4441,
+          "1": 1
+        }
+      },
+      "all": {
+        "types": 4492,
+        "score": 0,
+        "above": 1,
+        "same": 4491,
+        "hist": {
+          "0": 4491,
+          "1": 1
+        }
+      }
+    },
+    "BRL": {
+      "rhyme-new": {
+        "types": 39,
+        "score": 0,
+        "above": 0,
+        "same": 39,
+        "hist": {
+          "0": 39
+        }
+      },
+      "rhyme": {
+        "types": 42,
+        "score": 0,
+        "above": 0,
+        "same": 42,
+        "hist": {
+          "0": 42
+        }
+      },
+      "all-new": {
+        "types": 2008,
+        "score": 0,
+        "above": 1,
+        "same": 2007,
+        "hist": {
+          "0": 2007,
+          "1": 1
+        }
+      },
+      "all": {
+        "types": 2052,
+        "score": 0,
+        "above": 1,
+        "same": 2051,
+        "hist": {
+          "0": 2051,
+          "1": 1
+        }
+      }
+    }
+  },
+  "blessing": {
+    "BH-full": {
+      "all": 16,
+      "n": 8,
+      "one": 3,
+      "two": 3,
+      "alternative": 1,
+      "base": 1,
+      "with_base": 8
+    },
+    "BH-horizon": {
+      "all": 0,
+      "n": 0,
+      "one": 0,
+      "two": 0,
+      "alternative": 0,
+      "base": 0,
+      "with_base": 0
+    },
+    "BH-light": {
+      "all": 3,
+      "n": 3,
+      "one": 2,
+      "two": 2,
+      "alternative": 0,
+      "base": 1,
+      "with_base": 3
+    },
+    "BB-full": {
+      "all": 0,
+      "n": 0,
+      "one": 0,
+      "two": 0,
+      "alternative": 0,
+      "base": 0,
+      "with_base": 0
+    },
+    "BB-horizon": {
+      "all": 0,
+      "n": 0,
+      "one": 0,
+      "two": 0,
+      "alternative": 0,
+      "base": 0,
+      "with_base": 0
+    },
+    "BB-light": {
+      "all": 0,
+      "n": 0,
+      "one": 0,
+      "two": 0,
+      "alternative": 0,
+      "base": 0,
+      "with_base": 0
+    },
+    "BRL-full": {
+      "all": 5,
+      "n": 1,
+      "one": 0,
+      "two": 0,
+      "alternative": 0,
+      "base": 0,
+      "with_base": 0
+    },
+    "BRL-horizon": {
+      "all": 0,
+      "n": 0,
+      "one": 0,
+      "two": 0,
+      "alternative": 0,
+      "base": 0,
+      "with_base": 0
+    },
+    "BRL-light": {
+      "all": 1,
+      "n": 1,
+      "one": 0,
+      "two": 0,
+      "alternative": 0,
+      "base": 0,
+      "with_base": 0
+    }
+  },
+  "missing_side": []
+}
