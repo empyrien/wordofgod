@@ -1,5 +1,6 @@
 """Synthetic forecasts. No real outcomes required to test the test."""
 
+from four_places import ROWS, orientation, blocks, grouped, search
 from five import examine
 from parallel import insertion, details, sites
 from hearing import collect, split, FORMS
@@ -114,8 +115,32 @@ def address_tests():
     assert len(obs) == 1 and obs[0]["cue"] == "2 2 2 2 2 2"
 
 
+def four_positions():
+    assert ROWS[4] == (4, 40, 44, 400, 404, 440, 444)
+    assert list(blocks(ROWS[4])) == [(4, "+", 3, 1)]
+    assert list(blocks(ROWS[4][::-1])) == [(4, "-", 3, 1)]
+    assert list(blocks((4, 40, 17, 400, 404, 440, 400))) == [(4, "+", 2, 0)]
+    assert list(grouped("ا و ب و ج".split())) == ["ا", "وب", "وج"]
+    assert ("rank4", 440) in set(orientation("لي", False))
+    assert ("rank4", 40) in set(orientation("تلي", False))
+    assert ("nouns", 494) in set(orientation("البيان", True))
+    assert ("extension", 494) in set(orientation("صد", False))
+    assert ("rank4", 0) not in set(orientation("شمس", False))
+    source = [
+        ("BB", "seed", {1: ["لي"] * 9}, ""),
+        ("unlisted", "demo", {1: "لي ف ا ص تلي ز ي د".split()}, ""),
+    ]
+    rows, ans, count, hits = search(source, True)
+    assert any(
+        r["test"] == "rank4" and a["gaps"] == "0001000" and a["right"]
+        for r, a in zip(rows, ans)
+    )
+    assert rows == search(source, False)[0]
+
+
 if __name__ == "__main__":
     hearings()
     parallel()
     address_tests()
+    four_positions()
     print("All follow-up controls pass")
