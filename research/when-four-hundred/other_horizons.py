@@ -10,6 +10,12 @@ from horizon import V
 from four_places import saved_zip
 
 
+def span_start(label):
+    # hearing.xy records a start one place before a paragraph as "before1".
+    # Its second slot is the first word. Return a one-based (possibly zero) start.
+    return 1 - int(label[6:]) if label.startswith("before") else int(label)
+
+
 def exposure(rows, originals):
     relevant = {
         (r["id"], r["at"]) for r in rows if r["panel"] == "BH" and r["end"] == "horizon"
@@ -46,7 +52,11 @@ def exposure(rows, originals):
                 if label in ("call", "five", "rain", "predictions", "parallel"):
                     a, b = pos.split(".")
                     for j in range(1, len(t["forecast"].split())):
-                        touch(k, position(a, int(b) + j - 1), label + "_possible_span")
+                        touch(
+                            k,
+                            position(a, span_start(b) + j - 1),
+                            label + "_possible_span",
+                        )
             if name == "horizon-guesses" and t["kind"] == "pair":
                 touch(k, t["where"], label)
             if name == "sixty-guesses":
