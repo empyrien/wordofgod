@@ -1,20 +1,20 @@
 # Which methods have been tested?
 
-The register covers 1356 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 1453 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Numerical word positions and shared openings | 2 | 44 | 9 | 6 | 0 | 5 |
-| Recovering words and word order from abjad values | 9 | 64 | 24 | 0 | 0 | 37 |
-| Letter skips, paragraph endings and repeating keys | 5 | 67 | 2 | 3 | 0 | 33 |
+| Recovering words and word order from abjad values | 14 | 72 | 24 | 0 | 0 | 40 |
+| Letter skips, paragraph endings and repeating keys | 13 | 67 | 2 | 3 | 0 | 33 |
 | Square grids imposed on prose | 1 | 12 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 25 | 7 | 39 | 12 | 0 | 68 |
-| Abjad totals, divisibility and periodicity | 6 | 42 | 18 | 4 | 0 | 35 |
+| Manuscript diagrams, marks and spacing | 25 | 7 | 39 | 12 | 0 | 72 |
+| Abjad totals, divisibility and periodicity | 12 | 48 | 21 | 4 | 0 | 51 |
 | Name forms, letter changes and order | 21 | 47 | 31 | 16 | 0 | 58 |
 | Calendar order and groups of nineteen | 2 | 5 | 3 | 0 | 0 | 3 |
-| Quotation, vocabulary and passage retrieval | 53 | 107 | 46 | 16 | 0 | 168 |
+| Quotation, vocabulary and passage retrieval | 60 | 119 | 51 | 18 | 0 | 179 |
 | Initials and personal identifications | 2 | 3 | 7 | 2 | 0 | 18 |
-| Author-stated numbers, names and units | 16 | 19 | 31 | 14 | 0 | 64 |
+| Author-stated numbers, names and units | 16 | 19 | 31 | 14 | 0 | 65 |
 | Abjad tables as model weights | 1 | 2 | 0 | 0 | 0 | 3 |
 | Transfer of original features into English | 1 | 3 | 0 | 0 | 1 | 1 |
 | Dots, roots, doubled letters and changes of alphabet | 0 | 4 | 3 | 0 | 4 | 1 |
@@ -188,6 +188,16 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Do the neighboring two-word positions continue with another 260?](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/tears.md) Neither matches. BH04748 ¶3 at tokens 56–57 and 68–69
 
+- **Exact prediction missed.** [Does the direction of address supply a new word four hundred away?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/nouns.md) No qualifying change. Original changes of address and the specified position only.
+
+- **Exact prediction missed.** [Does the normalized sequence علي محمد recover the preceding 1,001?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/thousand.md) No additional matching word or price. One word immediately before these two written forms.
+
+- **Exact prediction missed.** [Does just the starting difference supply both new totals?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/corners.md) No simultaneous success. Initial difference plus or minus 381 or 419 and the two fixed endpoints.
+
+- **Exact prediction missed.** [Do two matching totals recur at those distances?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/mirror.md) No pair. Both priced words at the specified distances, with the original paragraph boundaries.
+
+- **Exact prediction missed.** [Does the alif rule restore the next word in the narrow parallel clauses?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/reckon.md) No spelling correct despite fourteen correct differences. Direct four-letter alif starts with the specified short middle words.
+
 - **No reliable support.** [Do equal abjad values restore those same local positions?](hidden-words-order/README.md) 8 wins, 8 losses and 21 ties. The rule linked different words only when they had equal abjad sums and equal lengths, excluding rearrangements of the same letters. Exact one-sided p = .598. The rule selected an order for 16 of 37 quartets and picked the printed order in 8 of them.
 
 - **No reliable support.** [Equal abjad sums for distinct words in the Book of Names](audit/audit.md) Small exploratory excess. 2.4% above shuffled words. Anagram pairs were 1.660 times expected and other pairs were 0.987 times expected. Only at the 10% screen. Raw p = .0099. Adjusted q = .0594, above .05. Anagrams share a sum by construction.
@@ -316,6 +326,22 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Do the mirrored expressions worth 222 recur in order between consecutive endpoints?](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/palindromes.md) No new case without skipping an endpoint. At 250 a further work appears with two overlapping starts. The selectable span of 222 changes to 228 at the alternative start. Descriptive comparison. 873 endpoint combinations at 100. 1,485 at 250. No new consecutive case.
 
+- **No reliable support.** [Do the three spellings of hear form a predictable succession?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/address.md) The ordinary comparator leads. 171 and 570 are multiples of nineteen but their difference follows from replacing alif with tāʾ. Descriptive comparison. 3/118 against 34.
+
+- **No reliable support.** [Does the fourth later word in prose follow the dāl row?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/rain.md) One first success, weaker than controls. No seven-word window gave two correct columns in place. Descriptive comparison. 1/3,683 first versus 26 copies and 159 ordinary guesses. All 2/6,593.
+
+- **No reliable support.** [Can a nearby sun choose the correct hundreds digit at that distance?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/rain.md) The extended rule trailed both controls. The sun itself supplies a value of 400 but does not select the target. Descriptive comparison. 1/629 against 20 and 40. Across changing tens and units 8/5,913.
+
+- **No reliable support.** [Is the rain pairing surprising after holding the right nouns fixed?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/rain.md) A matched shuffle often does this well. The exact comparison allows words to move only within their noun positions. No excess in the matched comparison. 722/3,195, about .226.
+
+- **No reliable support.** [Can three local differences of sixty predict the second formula?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/witness.md) Only the first formula recurs in the wider inventory. Moon to sun, was to said and will be to says each gain sixty. Descriptive comparison. 206 of the first and zero of the second among 228. Without the preposition 845 and zero among 1,114.
+
+- **No reliable support.** [Does a subject literally worth four hundred account for the ending?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/face.md) Literal value loses to language. A visible sun, regardless of its prefix or article, predicts all sixteen of its verbs. Descriptive comparison. 24/41 for literal value. 33/41 for the broader rule and 33/41 for sun alone.
+
+- **No reliable support.** [Does the nineteenth word after a bare sun begin a new series of such sums?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/sunset.md) One total with a different word. BH00146 has بآياتك worth 434 where توجهك was expected. Two other sums missed by one. Descriptive comparison. 1/2,140 for the sum, 0/2,140 for the spelling. No spelling worked among 1,798 without an earlier target flag.
+
+- **No reliable support.** [Is nineteen preferable to nearby lengths for adding the first two words?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/sunset.md) The neighboring lengths perform similarly. The apparent result also depends on the division of conjunctions. Descriptive comparison. One at 18, one at 19, zero at 20 and four at 39. At 19 with conjunctions attached 0/1,797.
+
 - **Inconclusive.** [If words can be drawn from anywhere in the text, how much does knowing the first one help?](word-bags/README.md) Thousands of possible sequences remain. Across 19 four-value bags, the median count in INBA 49 fell from 200,640 ordered sequences to 4,704 with the correct first word.
 
 - **Inconclusive.** [Do six names totaling 800 and the initials of the circle predict words after the opening formula?](three-sources/README.md) Zero near and one far window matched in only six pairs. The formula itself was excluded. The additional pair check yielded no matches.
@@ -438,6 +464,12 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [Do adjacent pairs worth 260 occur near مكر?](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/tears.md) Two in a single appeal within prayer 257. Four different words form the objects of seeing and hearing. Both sums use the written words with their final yāʾ.
 
+- **Observed.** [Can four terms in one paragraph be arranged with two equal diagonals?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/corners.md) The arithmetic works. إن, كن, أنت and كنت give a square with side differences of 19 and 400.
+
+- **Observed.** [Are there three expressions worth 494 in BH00421?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/mirror.md) The values are stable, equal spacing is conditional. فديت, شمس البيان and التبيان give 494. Spelling and spacing are separate questions.
+
+- **Observed.** [Given 888 after written ان or قد, is the spelling recoverable?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/bounty.md) Seventy exact spellings with the price supplied. All 54 after ان start with the extra tāʾ and all 16 after قد end with it. None passes the strictest exposure check.
+
 ## Letter skips, paragraph endings and repeating keys
 
 **When to revisit.** Fix the key, alphabet, direction, offsets and target text before opening a fresh sample. Include all tried keys and compare the entire output with ordinary Arabic or Persian.
@@ -451,6 +483,22 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Exact prediction missed.** [Do 38 written verbs yield two complete alternating readings?](letter-streams/six.md) One complete reading and one missing ʿayn. Princeton canvas 202, third prayer from بفردانيتك to the second بسبوحيتك
 
 - **Exact prediction missed.** [Does the same procedure provide the entire nineteen-letter opening?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/prayer.md) It stops short. BB00041 ¶¶54–60 using consecutive conjunctions and the recorded first-noun convention.
+
+- **Exact prediction missed.** [Can we fill the subsequent words for hearing a call?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/address.md) The specified continuations did not appear. Fixed address and call frames with the original spelling and distances.
+
+- **Exact prediction missed.** [Does a following letter name tell us what to remove in another passage?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/named.md) No exact recovery. Specified conjunction frame and named removal.
+
+- **Exact prediction missed.** [Do the other placements and signs of a named letter work?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/named.md) No correct addition or reverse-side removal. The named-letter tests at the two fixed neighboring positions.
+
+- **Exact prediction missed.** [Do the points and value predict the new seventh position?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/dots.md) No exact transfer. Complementary points with the specified final position and letter change.
+
+- **Exact prediction missed.** [Do the two known corners tell us the two missing words across fourteen places?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/corners.md) No complete square. Fixed gaps, four orientations, both words required.
+
+- **Exact prediction missed.** [Does moving one space and dropping alif predict the next two-word expression six places later?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/corners.md) No exact return. Six positions between the starts of the two prescribed phrases.
+
+- **Exact prediction missed.** [Can the same arithmetic recover the particular spelling from the other end?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/sunset.md) The exact word failed. Sun and following word at the end of the nineteen-word span.
+
+- **Exact prediction missed.** [Do the least exposed request and speaker cases support the proposed continuations?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/reckon.md) No strict exact answers. Only the strict set at the specified words, connectors and distances.
 
 - **No reliable support.** [Does the Báb’s Qayyúm key unlock the Arabic Hidden Words?](plaintext/README.md) No sentence recovered. We decoded all 71 final letters using the Báb’s four-letter title word as a repeating key. The result scored below all 39 ordinary Arabic prose samples. No after three tests. Raw p = .0436 for the keyed reading. Holm-adjusted p = .1308.
 
@@ -1000,6 +1048,14 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [Can all fifteen stages be run again without using earlier output tables?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/reproduction.md) All outputs match byte for byte. Input manifests remain separate. The driver checks missing and extra files as well as contents.
 
+- **Observed.** [Do both readings of BH08352 keep the same five address heads?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/five.md) The heads survive, the middle complement varies. The inventory reads أهل التبيان where the Reference Library reads أهل البيان.
+
+- **Observed.** [Can a change of exactly 400 occur just from switching a textual witness?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/five.md) Yes, usually by one written tāʾ. Matching flanks are evidence for alignment. They cannot decide which spelling is original.
+
+- **Observed.** [Can the original numerical and subject experiments be rebuilt from the recorded sources?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/reproduction.md) All parent files match. Three isolated replays agree byte for byte, including the calibration splits and scoring steps.
+
+- **Observed.** [Can the subsequent realm, gate and request tests be replayed in order?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/reproduction.md) All additional files match. The follow-up checks earlier output before further reuse. The separate standard-library audit checks arithmetic and principal scores.
+
 ## Abjad totals, divisibility and periodicity
 
 **When to revisit.** Specify the modulus or period and normalization from a source independent of the observed peak. Fix passage boundaries, repeated formulas and corrections for the full search.
@@ -1015,6 +1071,18 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Exact prediction missed.** [Without the vocabulary test, does the letter give another exact next word?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) No exact hits. First available occurrence per remaining BH work, separate conjunction and unfiltered proposed word.
 
 - **Exact prediction missed.** [Does inserting tāʾ in another word predict a word after the sun?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) No new base succeeded. Bare shams, first eligible occurrence per BH work, attested answer outside the work and at least four base letters.
+
+- **Exact prediction missed.** [Do the two lights transfer the same pair of rising verbs?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/lights.md) No complete pair. Fixed two verbs at the two qualifying lights.
+
+- **Exact prediction missed.** [Does the same refrain produce the paired letter change elsewhere?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/witness.md) No further instance in either panel. Short coordinated shape at the specified distance from this refrain.
+
+- **Exact prediction missed.** [Do the reversed realms in BH04242 give the two opposite nouns?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/README.md) Both exact forecasts missed. The exact two-word offset in the three families of realm and record names.
+
+- **Exact prediction missed.** [Does reversing whose path is named recover both sacrificial verbs?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/mirror.md) The direction fits, the whole word does not. Both words in the specified path and كما frame, no stripping pronouns.
+
+- **Exact prediction missed.** [Did any signed gain or loss work in the least exposed transfer group?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/bounty.md) All eleven missed, including both horizon cases. Strict prior work, paragraph, target, exposure and Library screens for the two-word transfer.
+
+- **Exact prediction missed.** [Does keeping alif while adding or removing tāʾ transfer at the broader distances?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/reckon.md) The literal four hundred failed. Fixed connectors and positions in the broad alif comparison.
 
 - **No reliable support.** [Aqdas paragraph sums divisible by 9 or 19](aqdas/results.json) No excess detected. 18 of 190 paragraphs were multiples of 9 and 11 were multiples of 19. Shifted boundaries averaged 21.07 and 9.97. No. Both Holm-adjusted p-values were .824. The numbered paragraph divisions are editorial.
 
@@ -1100,6 +1168,18 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Does removing tāʾ before the sun work across different word families?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) One familiar oath. BH08912 gives تالله followed later by الله. Two different successful bases were required. Descriptive comparison. 1/227 eligible works, one base.
 
+- **No reliable support.** [If the stem is given, do the person markers choose a final tāʾ?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/address.md) The bare form did better. Irregular verbs can change other letters as well. Descriptive comparison. 2,143/2,986 against 2,297. In the additions 8/11 against 9.
+
+- **No reliable support.** [Do two opposite markers give a directed change for the same stem?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/address.md) Most words stay put. Six correctly predicted gains and four losses. Five of these ten successes are forms of hearing. Descriptive comparison. 10/55 against 39 exact bare pairs. In 43 the spelling repeats.
+
+- **No reliable support.** [Is the loss of a final tāʾ diverse when the two article conditions are removed?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/named.md) Most cases are another أنت to إن. An orthographic resemblance repeats in quite different uses. Descriptive comparison. 14/15 losses have those spellings.
+
+- **No reliable support.** [Can a target of nineteen choose between the original nouns?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/dots.md) The frequent shorter form wins. Alternative counts for final letters do not help. Descriptive comparison. 56/160 versus 159. Alternative conventions 50/145 and 39/108.
+
+- **No reliable support.** [Does a new first-person clause take an extra alif or a final tāʾ?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/gates.md) A real alif gain in one passage. BH02736 gives تكلم to أتكلم, a change of one. The return failed. Descriptive comparison. Initial change 1/170, ending 0/170. First 1/136 against 5 from the Báb’s modal response.
+
+- **No reliable support.** [Can the three particles also decide whether to add a letter at all?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/bounty.md) Always bare wins. With no guarantee of an extra letter, the simple particle rule loses its advantage. Descriptive comparison. 1,757/3,294 first against 2,153. Both spellings in a work correct in 35/119 pairs.
+
 - **Inconclusive.** [The Báb’s chapter openings divisible by 171](headers-review.md) Arithmetic confirmed in one witness. Six manuscript occurrences reduce to three distinct letter strings. All begin with alif–lām–mīm.
 
 - **Inconclusive.** [Do different names in like contexts preserve all five values in another row of the Báb’s table?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/alternatives.md) No new match in 265 differences with two-token flanks, or 1,820 with one. The prior two pairs and four-token findings were excluded. This screen had low sensitivity.
@@ -1135,6 +1215,12 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Inconclusive.** [Does the prayer identify a unique second sum after the first name?](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/one-temple.md) Two starting values remain possible. Muḥammad plus mā gives 133. The next addition can give 202 or 220 depending on the base. The first phrase also has a grammatical reading.
 
 - **Inconclusive.** [Does a five-position letter forecast have fresh, attested targets?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) No eligible record remained. All six eligible works across the full BH sample had already appeared earlier. Four were the known successes.
+
+- **Inconclusive.** [Can a single work reverse the written gain at a second horizon?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/horizon.md) Both directions occur with earlier overlap. The changes all reduce to the final letter. The two pairs free of earlier light targets both failed.
+
+- **Inconclusive.** [Is a following علي enough to establish 1,111?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/thousand.md) The final-letter convention matters. The normalized word can also be the preposition على.
+
+- **Inconclusive.** [Do two parallel negative clauses tell us which letter to remove?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/between.md) One loss of exactly four hundred. BH05031 gives تحركت then تحرك. The paragraph was already within searches.
 
 - **Could not test.** [Can the detached-opening abjad rule transfer to the Kitāb al-Rūḥ?](abjad-transfer/eligibility.md) Unscored at eligibility. The source review verified zero fresh chapters with a comparable detached opening. The scorer received neither an edition file nor an opening transcription packet.
 
@@ -1213,6 +1299,38 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Could alternative conventions for letter values explain additional mirrors?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) One additional equality without a mirror. Both assignments to tāʾ marbūṭa give the same extra example. The endpoints are heaven and holiness.
 
 - **Observed.** [How often do rank-preserving changes keep this particular sun equal to tāʾ?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) One in eighty-one for the fixed letters. The two tens have to supply one hundred. The two hundreds must be consecutive.
+
+- **Observed.** [Can a change of 400 link a sea and rains with different verbs?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/rain.md) Both directions occur. ماج and هطل are both 44. هطلت is 444. The first two locations led to the comparison, with a third earlier exposure.
+
+- **Observed.** [Does a rising moon followed by the sun add one final tāʾ in the Báb?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/lights.md) One clean transition. In BB00226 the moon of prophecy is followed by a sun. BB00012 also gives the shorter form with a sun.
+
+- **Observed.** [Does BH08342 add four hundred in each of the first three declarations?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/witness.md) Yes if the conjunction is separated. Moon and sun, star and sky, tongue and things show the same change of agreement.
+
+- **Observed.** [Does the name of a letter follow the loss of that letter in BB00047?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/named.md) The strings align with a separate conjunction. أنت to إن gives 451 to 51 before التاء. The attached conjunction raises the second total to 57.
+
+- **Observed.** [Can a single line of praise rise and fall by four hundred?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/praise.md) Both changes in the official text. Power, greatness and choice take جل then جلت then جل.
+
+- **Observed.** [When the verb is given, can its attribute select the ending?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/praise.md) One exception among the first cases. The unexpected short form at BH01381 is supported in two sources.
+
+- **Observed.** [Do the two original phrases each contain nineteen letter points?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/dots.md) Under one counting convention. The four-point and six-point nouns exchange positions. Any exchange preserves an additive total.
+
+- **Observed.** [Are the first four hundreds all present in أشرقت?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/thousand.md) The letters include all four. After the initial alif, the hundreds are in order 3, 2, 1, 4.
+
+- **Observed.** [Does either noun pair occur at an adjacent comparison position?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/README.md) One previously observed Persian exception. The lower realm has بیان and the higher تبیان in BH00587. The whole phrases gain 515.
+
+- **Observed.** [In the Persian example do the first two values equal the nineteenth?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/sunset.md) The sum and last spelling agree. شمس and بیان total 463, the value of تبیان. بیان also appears at position sixteen.
+
+- **Observed.** [Given just فتح or فتحت, does one gate or many predict the correct spelling?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/gates.md) A strong conditional association. The two endings give 488 or 888. Many gates more often take the longer word in this restricted task.
+
+- **Observed.** [Do otherwise matched clauses give the short and long verbs in different Tablets?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/between.md) Both verbs correct in multiple pairs. BH00616 and BH05492 share the words around the two changed terms. The complete changed phrase gains 407.
+
+- **Observed.** [Does the Báb put the extra letter at opposite ends with the same gates of bounty?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/bounty.md) Both placements occur. The Prayer of Light has أن تفتح لنا أبواب فضلك. Another prayer has قد فتحت فيها أبواب فضلك. The bare form is also attested.
+
+- **Observed.** [Does the choice of end work on other supplied bases?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/bounty.md) Largely yes when the extra letter is guaranteed. Five strict first cases all share the initial cue.
+
+- **Observed.** [Can a similar change of speaker leave the alif in one word and remove it in another?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/reckon.md) Both changes in the same passage. BB00247 has أحصي to أحصيت and أعلم to علمت. Another prayer has أثني to أثنيت.
+
+- **Observed.** [Can the same Tablet move tāʾ from the first position to the last at constant value?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/reckon.md) Both forms in BH05693. The gates of mercy and the prison gate give تفتح and فتحت. The earlier noun rule failed on both positions.
 
 ## Name forms, letter changes and order
 
@@ -1704,6 +1822,20 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Exact prediction missed.** [Does the partner predict both words across the paragraph break?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sea.md) Same root, different form. First two tokens of BH08445 ¶3 immediately following the exchange.
 
+- **Exact prediction missed.** [Do mention and recognition choose the right noun in the additional works?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/nouns.md) All first switches missed. First marked noun by work with the eight-place lookback.
+
+- **Exact prediction missed.** [Can both members be placed when the opposite pair is promised?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/nouns.md) Neither order recovered. Only the two supplied nouns and stated surrounding triggers.
+
+- **Exact prediction missed.** [Does a world of one noun predict a people of the other?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/five.md) Neither form of the trigger worked. Given the realm and next qualifying people in the fixed window.
+
+- **Exact prediction missed.** [Does the first sea or rain clause supply the proposed next clause?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/rain.md) The opening failed. First predicted words at the specified second clause.
+
+- **Exact prediction missed.** [Can we recover both words of praise in opposite directions in the strict group?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/praise.md) Neither full pair transferred there. Both named positions and the strict prior-exposure rule.
+
+- **Exact prediction missed.** [Can the rising verb and its subject both be forecast at a new horizon?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/horizon.md) No complete answer in six stricter paragraphs. Two exact words in each of the six fixed windows.
+
+- **Exact prediction missed.** [Do four new places after the long form supply the word worth 110?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/thousand.md) Neither the word nor another 110 appeared. Stated new cases after the long form, retaining all original readings.
+
 - **No reliable support.** [Can Persian exposition identify the same-numbered neighboring Arabic Bayán gate?](bayan-gate-retrieval/README.md) 4 of 9 reserved gates retrieved from three candidates each. The exact-word rule retrieved 8 of 15 development gates. In the reserved ninth unity some matching chapter numbers concern different subjects. Exact local permutation p = .333. 72 of 216 relabelings retrieved at least four reserved gates. Masking exact four-word runs did not affect that outcome.
 
 - **No reliable support.** [Can a local object pick out the associated predicate in the praise sequence BB00445?](semantics/README.md) Neither the actual nor displaced subjects recovered a word. Two forecasters each saw 14 real subjects and 14 displaced ones with the same letter and suffix constraints. One sequence with a shared grammatical form. 0/28 versus 0/28. Omitting the uncertain label leaves 0/27 in both arms.
@@ -1918,6 +2050,30 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Does copying the other continuation beat the most common next word?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sea.md) Lower accuracy for the copied word. Each target is weighted equally. The comparison respects the 78 connected groups. One-sided tail 0.8128 by component sign randomization.. 20.73% versus 24.78% across 1,905 targets. Both words match in 4.42%.
 
+- **No reliable support.** [Does a title on just one side mean an exchange on the other?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/nouns.md) Repetition is much more common. Titles predict a short form singly but do not supply the opposite noun. Descriptive comparison. 160/161 single, 0/39 paired against 38 short repetitions. Other repeated frames 0/55.
+
+- **No reliable support.** [Does a fourth call returning to B predict a closing A?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/five.md) Repeating B was more successful. The completion was uncommon at the stated distance. Descriptive comparison. 3/27 first works against 7 for B. Three mirrored windows among 1,132.
+
+- **No reliable support.** [Can a time marker recover the verb before the sun?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/lights.md) Shining is a better expectation. The alternate verb justified a separate test of its subject. Descriptive comparison. 0/5 stricter against 4/5. In the wider group 3/71 against 48/71.
+
+- **No reliable support.** [Does the same change continue through the other four declarations?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/witness.md) One further success and three failures. The third pair included the predicted أقر. The later declarations lack the parallel verb. Descriptive comparison. 1/4. A conditional ordering of three known successes is descriptive only.
+
+- **No reliable support.** [If the verb is withheld, does the named attribute recover it?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/praise.md) Ordinary language predicts more words. The four additional first examples work for both approaches. Descriptive comparison. 30/52 versus 47 in the strict set. 914/1,520 versus 1,421 overall.
+
+- **No reliable support.** [Can a preference learned from the Báb place both known nouns?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/README.md) Short first did better. The two nouns were supplied in unknown order. Descriptive comparison. 20/26 versus 25/26. Conditional tail .269.
+
+- **No reliable support.** [Can the same gate rule restore the actual previous word with no alternatives supplied?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/gates.md) Most positions have a different word. A control using the noun and next word in other works recovers more. Descriptive comparison. 371/2,261, first 303/1,526 against 528 learned. No successes in 17 strict positions.
+
+- **No reliable support.** [Does a nearby speaker cue beat the singular or plural of the gate?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/gates.md) It loses when they disagree. No exact answer on the three strict disagreements. A prior يفتح in each led to a new placement. Descriptive comparison. 102/463 versus 136. Where they disagree, 6 versus 40 among 215.
+
+- **No reliable support.** [After به, is arithmetic needed to recover the word before gate or gates?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/between.md) Another language rule duplicates every prediction. Learning from preceding word and noun elsewhere agrees even when identical four-neighbor contexts are withheld. Descriptive comparison. 83/93 versus 50 short, 38 long, 54 from noun and next word. The closer language control gets the same 83/93.
+
+- **No reliable support.** [Can the gates and particles restore an unrestricted word or its continuation?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/bounty.md) Few exact words. None of the two longer bounty frames had a new exact instance. Descriptive comparison. 23/283 verbs. First 22/263 versus 121 bare. Full continuation 5/113.
+
+- **No reliable support.** [Can two following words locate a base in the Báb for a different BH particle?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/bounty.md) The transfer trails other BH works. Partial repetition explains far more answers. On common cases the transfer won 27 and lost 812 against the other-work control. Descriptive comparison. 173/3,954. First 111/2,491 versus 99 bare. On 2,395 shared first trials 104 versus 889.
+
+- **No reliable support.** [Does the verb rule recover a second word too?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/reckon.md) Only one recurring expression. All three instances give كتبت لهم as in the Báb’s example. None forms new continuous text. Descriptive comparison. 3/787, first 2/628 with paired tail .25. Strict continuations 0/3.
+
 - **Inconclusive.** [Changed words in Qur’ánic echoes](quotation-review.md) Four passages located. Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
 
 - **Inconclusive.** [Can a quotation resolve readings in three selected source comparisons?](text-families/witnesses.md) Evidence for the separate word حيث and two contrasting prayer prepositions. The fish gloss failed. A printed version has من الحد حيث but the earlier pronoun differs. INBA 86 and 92 preserve near-identical prayers.
@@ -2010,6 +2166,16 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Inconclusive.** [Do the additional records supply new eligible predictions?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) No marked wisdom cue or eligible letter case. The one ordinary wisdom prediction in BH01982 agrees. It does not distinguish the competing rules.
 
+- **Inconclusive.** [Does the subject rule beat the simpler sun rule?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/face.md) A tie with different errors. They disagree in both directions. The broader test does not isolate a numerical mechanism.
+
+- **Inconclusive.** [Can three immediately following words choose between these forms of sacrifice?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/mirror.md) A useful local phrase with a tie. A control using other works matched the open forecasts. The two-choice case also depends on the supplied alternatives.
+
+- **Inconclusive.** [Does the sun, a gate or the opening verb decide the original nouns by المعاني?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/gates.md) No demonstrated general direction. The strongest complete example already had both positions marked. The second example failed.
+
+- **Inconclusive.** [Does the verb with a recipient recover the plural gates in reverse?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/between.md) Common with substantial overlap. Either search can supply the other with its answer. One strict trigger produced no gate at any requested distance.
+
+- **Inconclusive.** [Does a single following word improve fresh transfer?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/bounty.md) One success, also predicted by ordinary usage. BH04512 gives تقدر from قدرت. The very same spot has a conditional base row.
+
 - **Could not test.** [Can successive exact matches in a fixed pair of Tablets order eight words?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) Maximum two usable steps. 5,491 pairs. None had two different substitutions under the full frame. All ten two-step cases used the familiar 172 pair.
 
 - **Could not test.** [Does retaining just the pronoun, run length and title position permit an eight-step route?](https://github.com/empyrien/wordofgod/blob/b1a44bd6dfcec94a6afd70ee4ce3aadb435f8e95/research/order-clues/bridge-evidence.md) The longest path still had two steps. 32,110 work pairs. Thirty-nine had two different substitutions and 18 allowed them in increasing order with successors.
@@ -2041,6 +2207,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Could not test.** [Can all four row assignments be compared across two complete lists in a BH text?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/prayer.md) No pair met the screen. Neither lexical pass found two complete lists in a BH span. Single lists occur and can be quoted language.
 
 - **Could not test.** [Can the point of beginning predict this motion order independently?](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/echo.md) No second eligible BH passage. A different passage uses different verbs and the usual order. It cannot test this precise cue.
+
+- **Could not test.** [Is there another instance of the narrow two-blank construction ending with Muhammad?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/thousand.md) No eligible passage. Broader relative-clause continuations failed.
+
+- **Could not test.** [Can we apply both original record names with both occurrences of في in BH?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/README.md) No second such construction. The other example in BB has قوله twice.
 
 - **Observed.** [Can original questions locate the Arabic Aqdas paragraphs linked by the editors?](aqdas-question-links/README.md) 20 of 65 eligible holdout questions ranked a linked paragraph first. Among 190 Arabic paragraphs, 40 of 65 also placed a linked paragraph in the top five. English supplied editorial reference labels only.
 
@@ -2377,6 +2547,28 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [How many other seven-word settings exchange positions five and seven?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sea.md) 489 different templates in both directions. The intervening token is the conjunction in 12,763 of 12,904 comparisons.
 
 - **Observed.** [Can a second calculation reproduce the matched probability and the main counts?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/reproduction.md) The independent arithmetic agrees. Counting allocations of the right words gives the same fraction as allocating the left. The audit checks the mirror, wisdom, address, stars, dates and revisions.
+
+- **Observed.** [Does the Báb express both orders using after?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/nouns.md) Both directions on the page. In X after Y the earlier event is Y. The Báb has both orders in distinct discussions.
+
+- **Observed.** [Can a nearby direct or indirect marker complete the profession of faith?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/address.md) A strong grammatical cue. The words are أنت and هو. Their totals differ by 440.
+
+- **Observed.** [Does a visible sun or light improve the choice of shining verb?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/horizon.md) The direct arrangement is informative. The intermediate horizon layout ties the common answer for these two subjects.
+
+- **Observed.** [Is the same light associated with shining more at a horizon than elsewhere?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/horizon.md) Yes in this comparison within works. Keeping the light noun fixed reduces differences in vocabulary.
+
+- **Observed.** [Can the same four surrounding words hide opposite verb endings in two Tablets?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/face.md) One especially clear success and two failed pairings among four. BH01739 gives أشرق and BH05429 gives أشرقت between الوجه إذ and من أفق. Two other pairs kept the shorter form.
+
+- **Observed.** [Does the proposed subject recover the complete written verb?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/face.md) It beats either constant. Six answers were outside the two usual words. Previously unmarked targets gave 19/22. No wholly unused paragraph qualified.
+
+- **Observed.** [Does the Báb pair each of two records with a different noun?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/README.md) The higher takes the longer form. BB00029 moves from the higher record with التبيان to the lower with البيان.
+
+- **Observed.** [Can these words still be anticipated in known formulas?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/corners.md) The immediate continuation can be decisive. The neighboring expression فيكون is especially informative. A comparison in two other authors repeats a single phrase.
+
+- **Observed.** [Does the discussion of a gate of letters consider who speaks?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/gates.md) The Báb uses the example of justice. The same discussion includes both bayān and tibyān. The Báb does not prescribe adding or subtracting 400 here.
+
+- **Observed.** [Is the missing verb sometimes before a recipient rather than right before the gate?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/between.md) The location matters. Before علي the forecast يفتح fits often. With الله intervening, the other four forms have an extra initial letter.
+
+- **Observed.** [Does a final object pronoun help identify the earlier request?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/reckon.md) A real but highly repetitive relation. Of 134 matches 75 have كتبته, 58 قدرته and one كشفته. No success among the two strict reverse positions.
 
 ## Initials and personal identifications
 
@@ -2737,6 +2929,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Can the numbers alone distinguish all four stones?](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/stones.md) The last two quantities coincide. A full reversal in the Five Modes is clear from ruby, emerald, laʿl and diamond. Naming only quantities leaves two sixes.
 
 - **Observed.** [Does the Báb expressly put the sun and tāʾ at four hundred?](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) Yes, in the commentary on wāw. BB00047 ¶14 discusses the Point and a servant addressing God. It gives no instruction there to exchange bayān and tibyān.
+
+- **Observed.** [Does the Báb give a table where position fixes the sign?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/rain.md) Three direct four-place steps. The row reads 4, 40, 44, 400, 404, 440, 444. From the left in this printed list the three steps add 400. Going back subtracts it.
 
 ## Abjad tables as model weights
 

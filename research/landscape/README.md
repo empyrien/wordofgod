@@ -4,6 +4,12 @@
 
 [Every series in one line](map.md) · [Study plans](plans.md) · [Method ledger](../methods.md) · [Detailed tests](../test-register.md) · [How to judge a new reading](../../READING.md)
 
+## When does the four hundred change direction?
+
+* **Where direction is explicit.** The Báb’s [table of seven numbers](../when-four-hundred/rain.md) places 4, 40 and 44 four positions from 404, 440 and 444. He also speaks of [each of two nouns coming after the other](../when-four-hundred/nouns.md). We could not transfer that order to new sentences.
+* **What we could predict.** The thing that shines at a horizon helped recover [33 of 41 verbs](../when-four-hundred/face.md). The simpler sun rule equaled it. In [three pairs of Tablets](../when-four-hundred/records/between.md) the verb before one gate gains a final tāʾ before many gates. A comparison using only the surrounding Arabic reproduces all 93 guesses after به, errors included.
+* **Why a correct number is insufficient.** A [prayer for the gates of mercy](../when-four-hundred/records/reckon.md) has both تفتح and فتحت. Both total 888. With this value supplied, two particles selected the right spelling at [70 of 70 places](../when-four-hundred/records/bounty.md). Without the sum all eleven stricter additions or subtractions missed. Three exact two-word continuations in 787 attempts repeated the same phrase.
+
 ## The sun between two words
 
 * **What the pages show.** In two Tablets the third and seventh words trade places. The sun of wisdom stays still. The difference between the words is the value of tāʾ, 400. The Báb explicitly gives that number for both the sun and tāʾ. [Read the two passages](../sea-and-pearls/README.md).
@@ -21,7 +27,7 @@
 
 ## What the six pull requests changed
 
-[What was rerun and retained](../review-december/README.md) · [All 195 series](map.md)
+[What was rerun and retained](../review-december/README.md) · [All 216 series](map.md)
 
 * **A usable check on order.** Learn the distribution of word endings in the Báb’s *Five Modes*. Given four unlabeled sections of a gate in the *Book of Names*, the model restores all four in [96 of 112 cases](../voice-order/README.md). With the boundary removed it finds the exact cut between sections three and four in **zero**. The predicted change of voice occurs at 169 of 200 prayer openings in Arabic works by Bahá’u’lláh. Kāf alone does as well or better.
 * **A warning about numerical matches.** [Four letter values used as word positions](../four-amounts/README.md) give 35 attested Arabic word pairs against 35.27 expected by shuffling. A promising result between neighboring gates was isolated afterwards and still lacks enough independent material to retest.

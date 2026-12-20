@@ -2,18 +2,18 @@
 
 [Ranked summary](README.md) · [Study plans](plans.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)
 
-**195 series · 1,356 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
+**216 series · 1,453 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
 
 These counts include controls, inherited reports, repeated measurements and eligibility checks. An observation can be a known reading or a planted example. Dividing the observations by the total would give a misleading success rate.
 
 | Register assessment | Records |
 |---|---:|
-| Exact prediction missed | 144 |
-| No reliable support | 426 |
-| Inconclusive | 213 |
-| Could not test | 73 |
+| Exact prediction missed | 170 |
+| No reliable support | 452 |
+| Inconclusive | 221 |
+| Could not test | 75 |
 | Reported only | 5 |
-| Observed | 495 |
+| Observed | 530 |
 
 ## Where do letters and recurring words carry an order?
 
@@ -54,6 +54,17 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [190](../test-register.md#wisdom-and-the-choice-of-a-single-arabic-ending) | 8 | The earlier word bayān predicted tibyān at nine of ten marked places. The one exception says ‘irfān. The condition uses language alone. | [190.1](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/wisdom.md) |
 | [191](../test-register.md#six-directions-in-the-heaven-of-stars) | 7 | Utterance, recognition and proof occupy every nonidentical ordered pair. Ordinary avoidance of self-pairing makes that result frequent. | [191.1](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/stars.md) |
 | [192](../test-register.md#the-two-complements-of-the-sea-and-pearls) | 4 | The images hold still while utterance and recognition trade places in two works with the same catalog month. The two following words differ. | [192.1](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sea.md) |
+| [197](../test-register.md#addressing-god-speaking-of-god-and-hearing-a-call) | 5 | Direct address predicts the pronoun in a familiar formula. That contrast is 440. Opposite forms of address usually leave a repeated verb unchanged. | [197.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/address.md) |
+| [200](../test-register.md#a-moon-rises-and-the-sun-rises) | 3 | The Báb has طلع and طلعت in one passage. In new time clauses Bahá’u’lláh more often used the verb for shining. | [200.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/lights.md) |
+| [201](../test-register.md#three-declarations-followed-by-three-different-ones) | 4 | BH08342 alternates a verb ending three times. The same form stops in the next paragraph and the refrain does not transfer it. | [201.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/witness.md) |
+| [202](../test-register.md#a-missing-letter-named-on-the-page) | 4 | The Báb mentions tāʾ next to an apparent loss of that letter. It depends on the division of the conjunction and did not forecast other words. | [202.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/named.md) |
+| [203](../test-register.md#power-greatness-and-choice) | 4 | The phrase of praise in BH00603 goes from 33 to 433 and back. Attribute agreement almost always predicts the ending if the verb is already given. | [203.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/praise.md) |
+| [205](../test-register.md#two-missing-words-at-the-horizon) | 4 | With a light already in view the verb is easier to restore. Both signs occur in one Tablet, but all eight successful pairs overlap earlier targets. | [205.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/horizon.md) |
+| [206](../test-register.md#the-face-and-the-lights-of-the-face) | 4 | The verb between the Face and the horizon can differ by one final tāʾ. The sun alone explains as many whole verbs as the broader rule. | [206.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/face.md) |
+| [209](../test-register.md#four-forms-at-the-corners-of-a-square) | 5 | The Báb’s four words can be arranged with steps of 19 and 400. The same offsets did not supply a second square. | [209.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/corners.md) |
+| [213](../test-register.md#the-recipient-and-the-opening-of-gates) | 5 | Three pairs of Tablets show singular فتح باب beside plural فتحت ابواب. Ordinary neighboring words can predict the same verbs without a numerical rule. | [213.3](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/between.md) |
+| [214](../test-register.md#the-gates-of-bounty-and-the-value-888) | 8 | After two particles, knowing the value 888 settled its spelling at all seventy locations. Without the value all eleven stricter changes of 400 missed. | [214.2](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/bounty.md) |
+| [215](../test-register.md#counting-knowing-and-requesting-in-parallel-clauses) | 7 | The Báb has changes of 400, 399 and zero. The prayer with the prison gate illustrates zero. Only a repeated phrase survived the two-word test. | [215.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/reckon.md) |
 
 ## What does a passage explicitly tell a reader to do?
 
@@ -87,6 +98,9 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [176](../test-register.md#the-four-positions-of-the-point) | 4 | The Báb associates four names with four actions. Four eight-word clauses agree. The order of two pairs changes in Bahá’u’lláh without transferring all four verbs. | [176.1](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/point-corners.md) |
 | [179](../test-register.md#light-and-fire-milk-and-honey) | 4 | Light and fire can exchange places through a change of five. The order of milk and honey distinguishes two ways for water to come last. | [179.1](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/light.md) |
 | [189](../test-register.md#all-things-and-the-reversed-pair) | 4 | The known reverse passage also mentions all things. It gives no explicit 361 there, and the alternative grammatical cues did not carry across the two collections. | [189.1](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) |
+| [196](../test-register.md#which-of-the-two-nouns-comes-first) | 5 | The Báb uses both orders with the word after. Mentioning and knowing did not tell us which order to expect in another work. | [196.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/nouns.md) |
+| [208](../test-register.md#the-two-records-and-the-two-realms) | 5 | The Báb pairs the higher record with the longer noun. The Persian realm example fits this direction. A separate Arabic comparison in two witnesses gives neither word. | [208.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/README.md) |
+| [212](../test-register.md#the-báb-on-the-speaker-and-the-gate-of-letters) | 6 | Singular and plural help choose between two opening verbs. Most of the missing words before a gate are neither one. A speaker cue sometimes changes the alif instead. | [212.2](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/gates.md) |
 
 ## Which arithmetic and tables can we reconstruct?
 
@@ -123,6 +137,11 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [172](../test-register.md#the-numbering-of-gates) | 3 | Position checks 139 of 147 headings in the Haykal al-Dīn. Subtracting a unit number from a gate number proves much less dependable. | [172.1](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/gates.md) |
 | [173](../test-register.md#one-sign-and-three-readings-of-fifteen) | 3 | Bahá’u’lláh gives three ways to read the difference between Qāʾim and Qayyūm. The value alone leaves the spelling unresolved. | [173.1](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/fifteen.md) |
 | [186](../test-register.md#checking-the-number-against-other-words) | 4 | Two countable templates fit the numerical test. Both use the same nouns and the same sun. Reassigning letter values often gives at least two hits overall. | [186.1](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) |
+| [199](../test-register.md#the-dāl-row-a-sea-and-the-rains) | 6 | The Báb’s table has three exact steps of 400. Two different verbs in Bahá’u’lláh have equal base values, but their pairing does not reliably follow from the first clause. | [199.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/rain.md) |
+| [204](../test-register.md#four-six-and-the-points-of-the-sun-of-wisdom) | 3 | The exchanged phrases can each be counted as nineteen dots. The count depends on spelling and failed to complete the new windows. | [204.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/dots.md) |
+| [207](../test-register.md#one-thousand-and-one-in-the-verb-of-shining) | 5 | The last four letters of أشرقت use each of the first four hundreds. The sum 1,111 depends on the reading of the next word and does not predict it. | [207.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/thousand.md) |
+| [210](../test-register.md#the-sun-and-the-nineteenth-word) | 4 | In one Persian Tablet the first two words equal the nineteenth in value. Nineteen did not outperform other lengths on new material. | [210.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/sunset.md) |
+| [211](../test-register.md#three-equal-totals-in-a-prayer-and-the-reversal-of-a-sacrifice) | 4 | Three forms of 494 occur in one prayer. Equal distances depend on tokenization. The proposed opposite verbs elsewhere differ by an additional pronoun. | [211.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/mirror.md) |
 
 ## What do related works, copies and page layouts settle?
 
@@ -163,6 +182,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [178](../test-register.md#the-cups-and-the-fourth-action) | 5 | Three associations predict the other drinks in one passage. Several copies support the unexpected magnification at the last cup. | [178.1](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/transfer.md) |
 | [180](../test-register.md#two-secrets-and-two-lines) | 3 | The two nouns exchange places in the Tablet of Job. Both orders are available in the Báb’s Writings. | [180.1](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/lines.md) |
 | [194](../test-register.md#updated-inventory-and-the-solar-readings) | 2 | The twenty focal records survive an inventory update unchanged. Two other cited records need coordinate adjustments but retain all their normalized words. | [194.1](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) |
+| [198](../test-register.md#five-calls-and-the-cost-of-a-single-written-letter) | 4 | The mirrored heads of five calls survive comparison. The middle noun changes by exactly 400 between editions. | [198.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/five.md) |
 
 ## How well do the tests recognize real or planted text?
 
@@ -181,6 +201,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [169](../test-register.md#recognizing-unfamiliar-language) | 3 | Every planted reversal was recoverable. Ordinary prose read backwards could also beat mixed letters, so that comparison alone is inadequate. | [169.1](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/language.md) |
 | [184](../test-register.md#reproducing-the-comparisons-of-order) | 2 | An isolated build reproduced 382 outputs. A separate audit checks the proposed insertion, the assignments and the direction test. | [184.1](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/reproduction.md) |
 | [195](../test-register.md#rebuilding-the-sea-stars-wisdom-and-sun-comparisons) | 2 | The isolated run reproduces 39 files. A separate calculation on the saved rows gives exactly the same matched rhyme distribution. | [195.1](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/reproduction.md) |
+| [216](../test-register.md#replaying-the-direction-of-four-hundred) | 2 | Both source replays reproduced all 122 result files. The independent checks cover 82 tables and 40 JSON files. | [216.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/reproduction.md) |
 
 ## Which attractive routes weakened or stopped?
 
