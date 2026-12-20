@@ -61,7 +61,7 @@ The commits below record the order in which hypotheses and results were saved lo
 | ce08aeb · [Into or from the sea](plan.md) | [compare.py](compare.py), [pairs](pairs.csv), [counts](counts.json) |
 | b892aeb · [The two complements and a date](exchange-plan.md) | [exchange.py](exchange.py), [frames](frames.csv), [pivots](pivots.csv), [results](exchange.json) |
 | 3ba5ed3 · [Different words outside the source volume](other-words-plan.md) | [other_words.py](other_words.py), [pairs](other-pairs.csv), [followers](other-followers.csv), [results](other-words.json) |
-| f0696ea · [Sky](sky-plan.md), then 557b378 · [blessing after the failed conjunction](blessing-plan.md) | [sky.py](sky.py), [sky cases](sky.csv), [reciprocals](reciprocals.csv), [results](sky.json) |
+| f0696ea · [Sky](sky-plan.md), then 557b378 · [blessing after the failed conjunction](blessing-plan.md) | [sky.py](sky.py), [sky cases](sky.csv), [word pairs](two-words.csv), [reciprocals](reciprocals.csv), [results](sky.json) |
 | 41c2fe8 · [Six directions and actual endings](stars-plan.md) | [stars.py](stars.py), [enumeration](triangles.py), [sites](stars.csv), [results](stars.json) |
 | e609491 · [Wisdom](wisdom-plan.md) | [wisdom.py](wisdom.py), [predictions](wisdom.csv), [results](wisdom.json) |
 | e9bb60c · [Other nouns and opposite direction](transfer-plan.md) | [transfer.py](transfer.py), [cases](transfer.csv), [results](transfer.json) |

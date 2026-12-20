@@ -22,7 +22,7 @@ The first two records carry a 1298 AH label. The latter pair are associated with
 
 ## A complete set in a different expression
 
-Use **سماء X بانجم Y**, “the heaven of X with the stars of Y.” Among the 42 BH records with this shape, ten have X and Y drawn from the same three nouns. Read from the row to the column. Each cell gives the inventory IDs with that order. Blank cells would mean an order is missing.
+Use **سماء X بانجم Y**, “the heaven of X with the stars of Y.” Among the 42 BH records with this shape, ten have X and Y drawn from the same three nouns. Read from the row to the column. Each cell gives the inventory IDs with that order. The dashes on the diagonal mark the three absent self-pairs.
 
 | Heaven of ↓ · stars of → | البيان · utterance | العرفان · recognition | البرهان · proof |
 |---|---|---|---|
