@@ -1,0 +1,49 @@
+{
+  "exact": {
+    "hits": 64,
+    "trials": 5184,
+    "fraction": 0.012345679012345678
+  },
+  "seed": 909401,
+  "draws": 99999,
+  "all": {
+    "types": 981,
+    "observed": 2,
+    "average": 1.1191711917119171,
+    "any": 65538,
+    "at_least_observed": 30599,
+    "plus_one": 0.306
+  },
+  "front": {
+    "types": 15,
+    "observed": 2,
+    "average": 0.043330433304333046,
+    "any": 3052,
+    "at_least_observed": 1258,
+    "plus_one": 0.01259
+  },
+  "mirror": {
+    "types": 2,
+    "observed": 1,
+    "average": 0.011680116801168011,
+    "any": 1168,
+    "at_least_observed": 1168,
+    "plus_one": 0.01169
+  },
+  "mirror_front": {
+    "types": 1,
+    "observed": 1,
+    "average": 0.011680116801168011,
+    "any": 1168,
+    "at_least_observed": 1168,
+    "plus_one": 0.01169
+  },
+  "also_seven": {
+    "types": 1,
+    "observed": 1,
+    "average": 0.011680116801168011,
+    "any": 1168,
+    "at_least_observed": 1168,
+    "plus_one": 0.01169
+  }
+}
