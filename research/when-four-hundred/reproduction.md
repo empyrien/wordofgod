@@ -9,11 +9,12 @@ In a checkout of this revision, from `research/when-four-hundred`, run
 ~~~sh
 python3 -B audit.py
 python3 -B records/audit.py
+python3 -B specificity/audit.py
 ~~~
 
 No network or source downloads are required for this check. The first standard-library script parses 22 JSON files and 54 tables (1,103,432 data rows, counting both sides of paired ledgers and the compressed tables). It independently assigns the eastern letter values, counts selected dots, checks the paired locations, recomputes the principal scores, and counts the possible allocations in the rain comparison. It checks both treatments of final alif. The calculation of the rain tail gives **722/3,195** by enumerating the left positions within the two sets of right words. A passing audit on stored rows cannot validate the underlying transcriptions.
 
-The [second audit](records/audit.py) reads another 18 JSON files and 821,185 rows in 28 tables. It checks alignment, recalculates letter sums, differences, counts and several alternative outcomes in the second sequence. Both scripts use assertions. Leave Python optimization off. Together the ledgers comprise **1,924,617 data rows** across 82 tables and 40 JSON files. That is a file count and row count, not a sample size.
+The [second audit](records/audit.py) reads another 18 JSON files and 821,185 rows in 28 tables. It checks alignment, recalculates letter sums, differences, counts and several alternative outcomes in the second sequence. All scripts use assertions. Leave Python optimization off. Together those first two groups comprise **1,924,617 data rows** across 82 tables and 40 JSON files. That is a file count and row count, not a sample size.
 
 ## Replay from original sources
 
@@ -56,6 +57,17 @@ python3 -B records/agreement.py "$COLLECTION" "$UPDATED"
 ~~~
 
 The [follow-up driver](records/replay.py) writes into a fresh temporary directory. Some programs consult previous ledgers in the checkout for exposure or comparison. The preceding results are verified before that reuse. In the complete 17-step run **46/46 files** matched byte for byte in 733.1 seconds and the second audit passed. The separate [agreement check](records/agreement.py) prints a post hoc comparison for different surrounding words and all 25 widths. It does not write a ledger. It checks the input words against the registered gate readings. The printed columns give the forecast, then training by noun alone, noun and next word, preceding word alone, preceding word and noun, all three, two fallbacks, and preceding word and noun with matching contexts withheld.
+
+For the [specificity control](specificity/README.md), check the preceding ledgers first, then run the [third driver](specificity/replay.py) in the same manner.
+
+~~~sh
+python3 -B specificity/replay.py \
+  --collection "$COLLECTION" --updated "$UPDATED" \
+  --volumes "$VOLUMES" --school "$SCHOOL" \
+  --history "$HISTORY" --typed "$TYPED"
+~~~
+
+Two replays matched **10/10** files in 72.0 and 72.1 seconds. The [third audit](specificity/audit.py) checks six tables with 70,506 rows and four JSON files. The first three groups therefore have 132 output files with 1,995,123 table rows. [reports.txt](specificity/reports.txt) fixes the earlier exclusions. The forecast script was given its own default output directory after the predictions were saved. Its computations and output bytes are unchanged.
 
 ## Which texts and which units?
 

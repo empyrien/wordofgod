@@ -1,5 +1,6 @@
 """Write joined-particle forecasts before collecting any target prices or answers."""
 
+from argparse import ArgumentParser
 from collections import Counter, defaultdict
 from pathlib import Path
 import json
@@ -25,7 +26,16 @@ from bounty import (  # noqa: E402
     saved_zip,
     corpora,
 )
-from reckon import extra, args  # noqa: E402
+from reckon import extra  # noqa: E402
+
+
+def args():
+    p = ArgumentParser()
+    for key in ("base", "update", "volumes", "school", "history", "typed"):
+        p.add_argument(key, type=Path)
+    p.add_argument("--out", type=Path, default=HERE)
+    return p.parse_args()
+
 
 JOINED = {
     "والذي": THAT,

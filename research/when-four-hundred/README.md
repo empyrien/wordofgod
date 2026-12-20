@@ -46,6 +46,8 @@ The first two rows give the change in the base spelling. The third is the actual
 
 Given a value of **888** after ان or قد, the Báb’s pattern chose the spelling correctly in 70/70 BH positions. **We read the 888 from the answer.** None of those positions passed the strictest prior-exposure screen. Without a supplied value we used two following words to find a base in the Báb, then let the preceding particle choose its form. At [48 stricter positions](records/bounty-first.md) the result was **0/48**, including all eleven signed additions or subtractions. The separately proposed two-word continuation after a request succeeded just 3/787 times, each time with **كتبت لهم**.
 
+The Báb actually writes 888 [on the same page as 400](https://bayanic.com/lib/scan/sacred/Point/PanjModes/panj413.jpg). The row goes from 88 to 888 in a four-place step of **800**. The halfway point 488 is absent. In a [second open test](specificity/README.md) the proposed forms missed all fifteen strict 888 forecasts. In one other passage “key” helped us restore **تفتح**. A manuscript shows why knowing the value and the letters before it need not suffice. **زخارف** (“ornaments”) is also 888.
+
 One repeated contrast has particular visual clarity. [Compare the three pairs of Tablets](records/between.md) in which one gate takes فتح and many gates take فتحت in almost identical clauses. The same forecasts after به can be learned from the surrounding Arabic without doing any arithmetic.
 
 ## Where to look next in this record
@@ -71,6 +73,7 @@ One repeated contrast has particular visual clarity. [Compare the three pairs of
 | Does an intervening recipient matter? | [Three parallels and the subtraction in BH05031](records/between.md) |
 | Does the particle give the word or just the spelling? | [Two Báb prayers and eleven fresh signed tests](records/bounty.md) |
 | What if 400 moves without changing the sum? | [Three written changes and the next word](records/reckon.md) |
+| How specific is 888? | [The number, the key, the ornaments and a second open test](specificity/README.md) |
 | Can someone else verify it? | [Inputs, local checks, decision sequence and full replay](reproduction.md) |
 
 **For a future test** the useful missing comparison is an independently sourced passage in which the grammar and the proposed numerical choice disagree. Have a qualified reader identify the possible subjects with the verb hidden, retain every admissible reading and test one unchanged rule. On the current evidence there is no reason to insert a letter into a text or assume an unseen sentence. These are research observations and tentative glosses, without a claim of priority or authoritative interpretation.
