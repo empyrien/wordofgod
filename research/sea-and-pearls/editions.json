@@ -1,0 +1,155 @@
+{
+  "alignment": {
+    "BH00124": {
+      "old_words": 3774,
+      "new_words": 3774,
+      "same_words": true,
+      "same_locations": false,
+      "moved_starts": {
+        "4.1": "3.9",
+        "5.1": "4.1",
+        "6.1": "5.1",
+        "7.1": "6.1",
+        "8.1": "7.1",
+        "9.1": "8.1",
+        "10.1": "9.1",
+        "11.1": "10.1",
+        "12.1": "11.1",
+        "13.1": "12.1",
+        "14.1": "13.1",
+        "15.1": "14.1",
+        "16.1": "15.1",
+        "17.1": "16.1",
+        "17.60": "17.1"
+      }
+    },
+    "BH00271": {
+      "old_words": 2340,
+      "new_words": 2340,
+      "same_words": true,
+      "same_locations": false,
+      "moved_starts": {
+        "15.20": "16.1",
+        "15.71": "17.1",
+        "16.1": "18.1",
+        "17.1": "19.1",
+        "18.1": "20.1",
+        "19.1": "21.1",
+        "20.1": "22.1",
+        "21.1": "23.1",
+        "22.1": "24.1",
+        "23.1": "25.1",
+        "24.1": "26.1",
+        "25.1": "27.1",
+        "26.1": "28.1",
+        "27.1": "29.1",
+        "28.1": "30.1",
+        "29.1": "31.1",
+        "30.1": "32.1",
+        "31.1": "33.1",
+        "32.1": "34.1",
+        "33.1": "35.1"
+      }
+    },
+    "BH03642": {
+      "old_words": 0,
+      "new_words": 283,
+      "same_words": false,
+      "same_locations": false
+    },
+    "BH07587": {
+      "old_words": 126,
+      "new_words": 126,
+      "same_words": true,
+      "same_locations": true,
+      "moved_starts": {}
+    }
+  },
+  "additional_ids": 18,
+  "formerly_empty": [
+    "BH03642"
+  ],
+  "original_totals": {
+    "BB": 651,
+    "BH": 11661,
+    "AB": 10902
+  },
+  "compared": {
+    "BB": {
+      "old": 651,
+      "new": 651,
+      "same_id": 651,
+      "different_bytes": 0,
+      "metadata_changes": 0
+    },
+    "BH": {
+      "old": 11661,
+      "new": 11679,
+      "same_id": 11661,
+      "different_bytes": 4,
+      "metadata_changes": 8
+    },
+    "AB": {
+      "old": 10908,
+      "new": 10908,
+      "same_id": 10908,
+      "different_bytes": 0,
+      "metadata_changes": 1
+    }
+  },
+  "referenced": 4744,
+  "missing": 0,
+  "affected": [
+    "BH00124",
+    "BH00271"
+  ],
+  "focus": [
+    "BB00047",
+    "BH00113",
+    "BH00154",
+    "BH00585",
+    "BH00830",
+    "BH00849",
+    "BH00884",
+    "BH00948",
+    "BH01700",
+    "BH02338",
+    "BH02532",
+    "BH03368",
+    "BH03864",
+    "BH05521",
+    "BH05577",
+    "BH08445",
+    "BH08713",
+    "BH09005",
+    "BH09507",
+    "BH11283"
+  ],
+  "focus_changes": [],
+  "dates_changed": [],
+  "changed_fields": {
+    "Authorized": 2,
+    "First line (original)": 9,
+    "Manuscripts": 9,
+    "Musical interpretations": 3,
+    "Notes": 4,
+    "Publications": 7,
+    "Recipient": 2,
+    "Translations": 5
+  },
+  "affected_metadata": {},
+  "new_trials": {
+    "additional": 19,
+    "wisdom": [
+      [
+        "BH01982",
+        1,
+        4,
+        "تعالي",
+        "البيان",
+        "البيان"
+      ]
+    ],
+    "letter": []
+  }
+}
