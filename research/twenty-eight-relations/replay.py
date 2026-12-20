@@ -73,6 +73,7 @@ def steps(o):
         [("opponents", full), ("opponent_slots", pi)],
         [("luminaries", typed)],
         [("stable", pi)],
+        [("return_dates", pi + [o.volumes]), ("date_boundaries", pi + [o.volumes])],
         [("seams", pi)],
         [("shared_lines", typed)],
         [("neighbours", typed)],

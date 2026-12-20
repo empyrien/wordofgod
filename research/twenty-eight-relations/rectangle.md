@@ -1,6 +1,6 @@
 # Four letters that stay in place
 
-[Quarter rule](quarters-plan.md) · [Three predictions](https://github.com/empyrien/wordofgod/blob/b9cf595/research/twenty-eight-relations/seven-orders-plan.md) · [Four fixed positions](fixed-plan.md) · [Another pair of orders](two-rows-plan.md) · [Testing the neighbours](neighbours-plan.md)
+[Quarter rule](quarters-plan.md) · [Three predictions](https://github.com/empyrien/wordofgod/blob/b9cf595/research/twenty-eight-relations/seven-orders-plan.md) · [What the surrounding paragraphs predict](extension-plan.md) · [Four fixed positions](fixed-plan.md) · [Another pair of orders](two-rows-plan.md) · [Testing the neighbours](neighbours-plan.md)
 
 **There is a precise geometric relationship among several earlier letter orders. It leaves the direction undecided.** The following is a computation on the Eastern abjad order. A known table in a Shaykhí work is historical evidence for the table itself. The geometric argument is ours in this investigation, without a priority claim.
 
