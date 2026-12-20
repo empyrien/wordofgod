@@ -1,0 +1,321 @@
+{
+  "targets": {
+    "BH00849": {
+      "Date": "1299-09 [1882-Jul]",
+      "Period": "G-'Akka2",
+      "Recipient": "Ibn-i-Abhar et al",
+      "Volume": "68",
+      "Manuscripts": "BLIB_Or15713.032, ,  BLIB_Or15730.086b, ,  BLIB_Or15730.034cx",
+      "Publications": "YIA.182-184"
+    },
+    "BH08445": {
+      "Date": "1299-09 [1882-Jul]",
+      "Period": "G-'Akka2",
+      "Recipient": "",
+      "Volume": "68",
+      "Manuscripts": "BLIB_Or15697.006",
+      "Publications": ""
+    }
+  },
+  "dates": {
+    "inventory": {
+      "records": 11752,
+      "month_or_day": 4166,
+      "other_dates": 7586,
+      "exact": 123,
+      "target_month": 126,
+      "distinct_months": 214,
+      "comparable_pairs": 8675695,
+      "same_month_pairs": 141922
+    },
+    "published_text": {
+      "records": 11661,
+      "month_or_day": 4150,
+      "other_dates": 7511,
+      "exact": 123,
+      "target_month": 126,
+      "distinct_months": 214,
+      "comparable_pairs": 8609175,
+      "same_month_pairs": 139217
+    },
+    "period": {
+      "records": 7033,
+      "month_or_day": 4160,
+      "other_dates": 2873,
+      "exact": 123,
+      "target_month": 126,
+      "distinct_months": 210,
+      "comparable_pairs": 8650720,
+      "same_month_pairs": 141682
+    },
+    "period_BL": {
+      "records": 5280,
+      "month_or_day": 2913,
+      "other_dates": 2367,
+      "exact": 115,
+      "target_month": 117,
+      "distinct_months": 187,
+      "comparable_pairs": 4241328,
+      "same_month_pairs": 76601
+    },
+    "volume": {
+      "records": 170,
+      "month_or_day": 170,
+      "other_dates": 0,
+      "exact": 123,
+      "target_month": 126,
+      "distinct_months": 5,
+      "comparable_pairs": 14365,
+      "same_month_pairs": 8230
+    },
+    "frame": {
+      "records": 21,
+      "month_or_day": 11,
+      "other_dates": 10,
+      "exact": 2,
+      "target_month": 2,
+      "distinct_months": 10,
+      "comparable_pairs": 55,
+      "same_month_pairs": 1
+    },
+    "cast": {
+      "records": 3,
+      "month_or_day": 2,
+      "other_dates": 1,
+      "exact": 2,
+      "target_month": 2,
+      "distinct_months": 1,
+      "comparable_pairs": 1,
+      "same_month_pairs": 1
+    }
+  },
+  "comparisons": {
+    "BRL-sea_first-plain": {
+      "occurrences": 5,
+      "works": 2,
+      "pairs": 4,
+      "same": [
+        [
+          "additional-tablets-bahaullah",
+          "gleanings-writings-bahaullah"
+        ]
+      ],
+      "swapped": [],
+      "details": []
+    },
+    "BRL-sea_first-both": {
+      "occurrences": 6,
+      "works": 2,
+      "pairs": 5,
+      "same": [
+        [
+          "additional-tablets-bahaullah",
+          "gleanings-writings-bahaullah"
+        ]
+      ],
+      "swapped": [],
+      "details": []
+    },
+    "BRL-pearl_first-plain": {
+      "occurrences": 2,
+      "works": 2,
+      "pairs": 1,
+      "same": [
+        [
+          "additional-tablets-bahaullah",
+          "gleanings-writings-bahaullah"
+        ]
+      ],
+      "swapped": [],
+      "details": []
+    },
+    "BRL-pearl_first-both": {
+      "occurrences": 3,
+      "works": 2,
+      "pairs": 2,
+      "same": [
+        [
+          "additional-tablets-bahaullah",
+          "gleanings-writings-bahaullah"
+        ]
+      ],
+      "swapped": [],
+      "details": []
+    },
+    "BB-sea_first-plain": {
+      "occurrences": 0,
+      "works": 0,
+      "pairs": 0,
+      "same": [],
+      "swapped": [],
+      "details": []
+    },
+    "BB-sea_first-both": {
+      "occurrences": 1,
+      "works": 1,
+      "pairs": 1,
+      "same": [],
+      "swapped": [],
+      "details": []
+    },
+    "BB-pearl_first-plain": {
+      "occurrences": 0,
+      "works": 0,
+      "pairs": 0,
+      "same": [],
+      "swapped": [],
+      "details": []
+    },
+    "BB-pearl_first-both": {
+      "occurrences": 0,
+      "works": 0,
+      "pairs": 0,
+      "same": [],
+      "swapped": [],
+      "details": []
+    },
+    "BH-sea_first-plain": {
+      "occurrences": 21,
+      "works": 21,
+      "pairs": 18,
+      "same": [
+        [
+          "BH00204",
+          "BH00286"
+        ],
+        [
+          "BH00204",
+          "BH03309"
+        ],
+        [
+          "BH00204",
+          "BH04270"
+        ],
+        [
+          "BH00286",
+          "BH03309"
+        ],
+        [
+          "BH00286",
+          "BH04270"
+        ],
+        [
+          "BH03309",
+          "BH04270"
+        ]
+      ],
+      "swapped": [
+        [
+          "BH00849",
+          "BH08445"
+        ]
+      ],
+      "details": [
+        [
+          "البيان",
+          "العرفان",
+          "BH00849",
+          "BH08445"
+        ]
+      ]
+    },
+    "BH-sea_first-both": {
+      "occurrences": 27,
+      "works": 25,
+      "pairs": 24,
+      "same": [
+        [
+          "BH00204",
+          "BH00286"
+        ],
+        [
+          "BH00204",
+          "BH03309"
+        ],
+        [
+          "BH00204",
+          "BH04270"
+        ],
+        [
+          "BH00286",
+          "BH03309"
+        ],
+        [
+          "BH00286",
+          "BH04270"
+        ],
+        [
+          "BH03309",
+          "BH04270"
+        ]
+      ],
+      "swapped": [
+        [
+          "BH00849",
+          "BH08445"
+        ]
+      ],
+      "details": [
+        [
+          "البيان",
+          "العرفان",
+          "BH00849",
+          "BH08445"
+        ]
+      ]
+    },
+    "BH-pearl_first-plain": {
+      "occurrences": 10,
+      "works": 10,
+      "pairs": 9,
+      "same": [
+        [
+          "BH00022",
+          "BH03140"
+        ]
+      ],
+      "swapped": [],
+      "details": []
+    },
+    "BH-pearl_first-both": {
+      "occurrences": 11,
+      "works": 11,
+      "pairs": 10,
+      "same": [
+        [
+          "BH00022",
+          "BH03140"
+        ]
+      ],
+      "swapped": [],
+      "details": []
+    }
+  },
+  "repeat_dates": {
+    "same": {
+      "comparable": [],
+      "same_month": []
+    },
+    "swapped": {
+      "comparable": [
+        [
+          "BH00849",
+          "BH08445"
+        ]
+      ],
+      "same_month": [
+        [
+          "BH00849",
+          "BH08445"
+        ]
+      ]
+    }
+  },
+  "longest": [
+    {
+      "a": "20.30",
+      "b": "2.34",
+      "length": 4
+    }
+  ]
+}
