@@ -42,7 +42,7 @@ Individually the corresponding tests with في returned 0/5, 0/6 and 0/19. The f
 
 ### The informative exception was in a comparison position
 
-We also checked offsets −1, +1 and +3. There is a single correct signed difference at +1 for the realm pair, out of 638 trials (443 priced, 521 works). It is the **only** one across the four offsets and three families. In [Bahá’u’lláh’s Tablet to Siyyid Mihdíy-i-Dahají](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/tablets-bahaullah/tablets-bahaullah.pdf#page=48), BH00587 ¶19, the expression is **ملکوت بیان و جبروت تبیان**. The lower realm takes 63, the upper 463. There is no separate في here. Our requested articles are absent too. Counting whole phrases would give 559 and 1,074, a difference of 515.
+We also checked offsets −2, −1, +1 and +3. There is a single correct signed difference at +1 for the realm pair, out of 638 trials (443 priced, 521 works). It is the **only** one across the five offsets and three families. In [Bahá’u’lláh’s Tablet to Siyyid Mihdíy-i-Dahají](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/tablets-bahaullah/tablets-bahaullah.pdf#page=48), BH00587 ¶19, the expression is **ملکوت بیان و جبروت تبیان**. The lower realm takes 63, the upper 463. There is no separate في here. Our requested articles are absent too. Counting whole phrases would give 559 and 1,074, a difference of 515.
 
 The previous project had [already recorded this pair](../../sea-and-pearls/echo-pairs.csv). The new point was how it relates to the Báb’s contrast and to an earlier sun **in the same sentence**. [Follow the arithmetic and the attempt at replication](sunset.md).
 
@@ -66,4 +66,6 @@ The primary calls had 19 right in the usual order and one right in the other. Th
 * [Three ways to write 494 and a forecast in the other direction](mirror.md)
 * [The Báb on the gate of letters, and two new verbs in other Tablets](gates.md)
 * [The recipient between verb and gates](between.md)
+* [Which end gets the letter when we know the number?](bounty.md)
+* [Two kinds of opening in the same prayer, then the test for a second word](reckon.md)
 * [Audit, source files and full replay](../reproduction.md)

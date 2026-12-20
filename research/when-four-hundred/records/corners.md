@@ -12,7 +12,7 @@ The failed two-record forecast led to the Báb’s [BB00657 ¶18](https://portla
 | With final ت | أنت 451 | كنت 470 | +19 |
 | Difference | +400 | +400 | |
 
-The actual order in a span of fourteen words is **كن** at 1, **أنت** at 8, **إن** at 13, **كنت** at 14. From the outside in, 70 and 470 balance 451 and 51. Either diagonal of the table sums to **521**. At positions 7–8 the phrase إنك أنت totals 522. Drop the alif of أنت and move the space one letter earlier and it spells إن كنت (521) in the same letter order. We supplied the fourteen-word boundary, the choice of positions and this rewriting operation. The Báb does not state this rule in the paragraph. The preceding word الحكيم after the quotation and the spacing of فاعرف both matter. [The advance note](corners-plan.md) records the initial sign correction before collection and preserves the other calculation as a control.
+The actual order in a span of fourteen words is **كن** at 1, **أنت** at 8, **إن** at 13, **كنت** at 14. Pair the first two and the final two. The two diagonals of the table give **70 + 451 = 51 + 470 = 521**. At positions 7–8 the phrase إنك أنت totals 522. Drop the alif of أنت and move the space one letter earlier and it spells إن كنت (521) in the same letter order. We supplied the fourteen-word boundary, the choice of positions and this rewriting operation. The Báb does not state this rule in the paragraph. The preceding word الحكيم after the quotation and the spacing of فاعرف both matter. [The advance note](corners-plan.md) records the initial sign correction before collection and preserves the other calculation as a control.
 
 ## Two new starts in the same order
 

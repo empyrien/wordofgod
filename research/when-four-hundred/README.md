@@ -2,7 +2,7 @@
 
 20 December 2026 · Original-language textual study · [Earlier discovery](../sea-and-pearls/sun.md) · [Reproduce the results](reproduction.md)
 
-**The Báb uses the two nouns in both orders. A separate table of His shows exactly how to add or subtract 400. We found a way to predict one Arabic verb in Bahá’u’lláh’s Writings. We still cannot say which of the two original nouns should come first.**
+**The Báb gives 400 for both the sun and the letter ت. He uses the two nouns in both orders. His numerical table shows how to step up or down by 400. In prose we could often predict where a letter goes if we already knew the possible words. We found no general rule for when to add or subtract it.**
 
 ## Start with two words
 
@@ -32,6 +32,22 @@ In the first passage the Face shone. In the second, the lights of the Face shone
 
 The sun in this construction always took the long form, **16/16**. Only seven instances have a written subject totaling 400. Choosing the long form for a sun and the short form elsewhere ties the grammatical forecast. Choosing the long form only for an actual value of 400 scores 24. The simpler explanation is the combination of imagery and Arabic agreement. Nothing here supplies additional prose or establishes a general numerical switch.
 
+## The strongest clue and its limit
+
+The Báb has [two prayers about the gates of bounty](records/bounty.md) with the **same word value**. In [a single prayer of Bahá’u’lláh](https://bahai-library.com/pdf/p/phelps_inventory_vol_59_Writings-of-Bahaullah-in-Akka-year-1296-A.H.-%281879%29-part-II.pdf#page=185), both forms occur a few words apart. A request to open the gates of mercy is compared with the opening of a prison gate.
+
+| Operation | Reading | Sum |
+|---|---|---:|
+| Add at the end | فتح → فتحت | 488 → 888 |
+| Take it away | فتحت → فتح | 888 → 488 |
+| Move it in the same prayer | تفتح … كما فتحت | 888 → 888 |
+
+The first two rows give the change in the base spelling. The third is the actual comparison in BH05693 ¶4. The original gate rule missed **both** verbs there. The [later request rule](records/reckon.md) recovers the second in a previously searched passage.
+
+Given a value of **888** after ان or قد, the Báb’s pattern chose the spelling correctly in 70/70 BH positions. **We read the 888 from the answer.** None of those positions passed the strictest prior-exposure screen. Without a supplied value we used two following words to find a base in the Báb, then let the preceding particle choose its form. At [48 stricter positions](records/bounty-first.md) the result was **0/48**, including all eleven signed additions or subtractions. The separately proposed two-word continuation after a request succeeded just 3/787 times, each time with **كتبت لهم**.
+
+One repeated contrast has particular visual clarity. [Compare the three pairs of Tablets](records/between.md) in which one gate takes فتح and many gates take فتحت in almost identical clauses. The same forecasts after به can be learned from the surrounding Arabic without doing any arithmetic.
+
 ## Where to look next in this record
 
 | Question | Result and evidence |
@@ -47,6 +63,14 @@ The sun in this construction always took the long form, **16/16**. Only seven in
 | Can points decide between the original nouns? | [Two totals of nineteen and the new dot-count test](dots.md) |
 | Could an edition change the result? | [Five addresses and a comparison of 800,099 positions](five.md) |
 | Does 1,001 lead to 1,111? | [The unseen alif, a rare phrase in two works of the Báb, preposition and countertests](thousand.md) |
+| Does a higher or lower realm give a direction? | [Two records, a new Arabic test in two copies, and the Persian exception](records/README.md) |
+| Can we locate a square with sides 19 and 400? | [Four forms in the Báb and the other intervals](records/corners.md) |
+| Can a sum identify a word nineteen places wide? | [The Daystar and the final word](records/sunset.md) |
+| Is the 494 on both sides independent of spacing? | [One Tablet and its different divisions](records/mirror.md) |
+| Who opens the gates? | [Speaker, sun, and singular or plural](records/gates.md) |
+| Does an intervening recipient matter? | [Three parallels and the subtraction in BH05031](records/between.md) |
+| Does the particle give the word or just the spelling? | [Two Báb prayers and eleven fresh signed tests](records/bounty.md) |
+| What if 400 moves without changing the sum? | [Three written changes and the next word](records/reckon.md) |
 | Can someone else verify it? | [Inputs, local checks, decision sequence and full replay](reproduction.md) |
 
 **For a future test** the useful missing comparison is an independently sourced passage in which the grammar and the proposed numerical choice disagree. Have a qualified reader identify the possible subjects with the verb hidden, retain every admissible reading and test one unchanged rule. On the current evidence there is no reason to insert a letter into a text or assume an unseen sentence. These are research observations and tentative glosses, without a claim of priority or authoritative interpretation.

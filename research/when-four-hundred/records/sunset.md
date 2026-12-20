@@ -41,4 +41,4 @@ The exact conditional check [groups](sunset_score.py) sun cases by article and t
 * For any M X … P X و R followed by the missing word, preserving the specified lengths, **1/397** additive matches, 312 comparable. [BH00134 ¶12.25–43](https://www.bahai.org/r/383564643) gives لدى الله → على, 44 + 66 = 110 with both final alifs read as yāʾ. None of 21 available letter insertions worked. Allowing short words gives 3/662, including الى الله → سبيله and و له → لهو. The spelling and [normalization](../reproduction.md) matter here.
 * None of the [five strict positions](sunset-first.md) had the sum. In BH09553 ¶4, حسبك الله called for 156 and الصله. The actual word was و. BH02130 ¶5.20 in the alternate-head comparison returned از for تبيان.
 
-[All numerical matches and close cases](sunset-equalities.csv.gz) · [The further 494 comparison](mirror.md) · [Reproduce](../reproduction.md)
+[Additional equalities](sunset-equalities.csv.gz) · [The further 494 comparison](mirror.md) · [Reproduce](../reproduction.md)
