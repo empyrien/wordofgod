@@ -1,5 +1,6 @@
 """Synthetic forecasts. No real outcomes required to test the test."""
 
+from five import examine
 from parallel import insertion, details, sites
 from hearing import collect, split, FORMS
 from measure import total
@@ -74,7 +75,47 @@ def parallel():
     assert not frames("هو في ذلك انت في ذلك كتب", "number")
 
 
+def address_tests():
+    def extract(text):
+        rows, obs, counts, sub = examine(
+            "demo",
+            "unlisted",
+            {1: text.split()},
+            set(),
+            {"head": "ايها", "ahl": "الارض", "any": "الارض"},
+        )
+        return {
+            item["test"]: (item["forecast"], ans["actual"]) for item, ans in rows
+        }, obs
+
+    text = "يا اولي الابصار يا ملا الاحباب ملكوت البيان انظروا يا اهل التبيان استمعوا يا ملا الاصحاب يا اولي الالباب"
+    cases, obs = extract(text)
+    assert cases["close"] == ("اولي", "اولي") and cases["middle"] == (
+        "التبيان",
+        "التبيان",
+    )
+    assert cases["world_people"] == cases["world_call"] == cases["middle"]
+    assert cases["finish"] == cases["outside"] == ("يا اولي الالباب", "يا اولي الالباب")
+    assert cases["inside"] == ("يا ملا الاصحاب", "يا ملا الاصحاب")
+    assert (
+        cases["look"]
+        == cases["look_people"]
+        == cases["after_tibyan"]
+        == ("استمعوا", "استمعوا")
+    )
+    assert next(s for s in obs if s["kind"] == "window")["result"] == "ABCBA"
+    cases, _ = extract(text.replace("يا اولي الالباب", "يا صاحب الفضل"))
+    assert cases["close"] == ("اولي", "صاحب") and "middle" not in cases
+    cases, _ = extract("عالم التبيان يا اولي الابصار يا اهل الارض")
+    assert "world_call" not in cases and cases["world_people"] == ("البيان", "الارض")
+    cases, _ = extract("عالم البيان " + "م " * 40 + "يا اهل التبيان")
+    assert not cases
+    cases, obs = extract("قد و قد و قد و قد و قد و قد و كذلك")
+    assert len(obs) == 1 and obs[0]["cue"] == "2 2 2 2 2 2"
+
+
 if __name__ == "__main__":
     hearings()
     parallel()
-    print("Hearing and parallel controls pass")
+    address_tests()
+    print("All follow-up controls pass")
