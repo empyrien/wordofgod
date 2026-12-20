@@ -49,6 +49,7 @@ def steps(o):
             ("orders", typed),
             ("read", pi),
             ("language", pi),
+            ("reference", pi),
             ("intact_units", pi),
             ("word_control", pi),
             ("dates", full),

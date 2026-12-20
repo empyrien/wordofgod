@@ -1,0 +1,67 @@
+{
+  "groups": {
+    "2": {
+      "available": 213,
+      "beats_letter_reversal": 213,
+      "beats_word_reversal": 203,
+      "best_changed": [
+        -3.837283592613,
+        "reverse"
+      ],
+      "both_halves": 0,
+      "median": -2.643879934034,
+      "median_reversed_words": -2.807756209776,
+      "n": 213,
+      "original": -2.222154783485,
+      "recovered": 213
+    },
+    "3": {
+      "available": 452,
+      "beats_letter_reversal": 250,
+      "beats_word_reversal": 227,
+      "best_changed": [
+        -3.564975104415,
+        "end-pairs"
+      ],
+      "both_halves": 0,
+      "median": -2.6445176867675,
+      "median_reversed_words": -2.8214065721250003,
+      "n": 250,
+      "original": -2.236824233958,
+      "recovered": 250
+    },
+    "7": {
+      "available": 5566,
+      "beats_letter_reversal": 250,
+      "beats_word_reversal": 243,
+      "best_changed": [
+        -4.009727760049,
+        "alternate-second"
+      ],
+      "both_halves": 0,
+      "median": -2.3032846794535002,
+      "median_reversed_words": -2.55352533625,
+      "n": 250,
+      "original": -2.564728478067,
+      "recovered": 250
+    },
+    "8": {
+      "available": 5561,
+      "beats_letter_reversal": 250,
+      "beats_word_reversal": 246,
+      "best_changed": [
+        -4.056190580106,
+        "end-pairs"
+      ],
+      "both_halves": 0,
+      "median": -2.314502981402,
+      "median_reversed_words": -2.5953254933015,
+      "n": 250,
+      "original": -2.554278187913,
+      "recovered": 250
+    }
+  },
+  "limit": 250,
+  "seed": 321061,
+  "width": 48
+}
