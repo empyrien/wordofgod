@@ -1,5 +1,6 @@
 """Synthetic forecasts. No real outcomes required to test the test."""
 
+from parallel import insertion, details, sites
 from hearing import collect, split, FORMS
 from measure import total
 
@@ -41,6 +42,39 @@ def hearings():
     assert all(total(f[2]) - total(f[1]) == 21 * 19 for f in FORMS.values())
 
 
+def frames(text, test):
+    ps = {i: t.split() for i, t in enumerate(text.split("|"), 1)}
+    return [
+        (q["forecast"], y["actual"], y["right"])
+        for item in sites(ps)
+        if item[0] == test
+        for q, y in [details(item, ps, {})]
+    ]
+
+
+def parallel():
+    assert insertion("البيان", "التبيان")
+    assert not insertion("البيان", "التبيات")
+    assert frames("اهل البيان و افق البيان", "title") == [
+        ("البيان التبيان", "البيان البيان", 0)
+    ]
+    assert frames("افق التبيان | نزل في البيان", "title") == [
+        ("التبيان البيان", "التبيان البيان", 1)
+    ]
+    assert frames("الذكر و التبيان | الذكر و البيان", "coordination") == [
+        ("البيان", "البيان", 1)
+    ]
+    assert frames("الذكر و التبيان | الذكر و", "coordination") == [("البيان", "∅", 0)]
+    assert frames("هو في ذلك خلق | انت في ذلك خلقت", "number") == [
+        ("400", "خلق خلقت", 1)
+    ]
+    assert frames("انت في ذلك التبيان | هو في ذلك البيان", "number") == [
+        ("-400", "التبيان البيان", 1)
+    ]
+    assert not frames("هو في ذلك انت في ذلك كتب", "number")
+
+
 if __name__ == "__main__":
     hearings()
-    print("Hearing controls pass")
+    parallel()
+    print("Hearing and parallel controls pass")
