@@ -21,6 +21,8 @@ These were the two correct results in a five-position comparison using other tes
 
 ## The clue in the Báb
 
+**Later manuscript check.** The [Paris and Princeton comparison](replication/README.md) gives separate readings of both passages. The wording displayed below is supported by Paris. The ending in Princeton image 70 remains uncertain. Both copies show the negative in ¶601. The spelling and manuscript checks left every automatic word prediction unchanged.
+
 [Princeton, Báb collection, MS 30, image 70](https://iiif-cloud.princeton.edu/iiif/2/c3%2F48%2F3f%2Fc3483fa464a1489cb3bb33d051bead44%2Fintermediate_file/full/full/0/default.jpg), left page near the foot, and [image 77](https://iiif-cloud.princeton.edu/iiif/2/da%2F8f%2Fb9%2Fda8fb972cf7048858f2168da55bfe4de%2Fintermediate_file/full/full/0/default.jpg), right page above the fourth mode. In the *Book of Names* we find the same two changes with **the very same verb**. These were among the examples that suggested the test. The wording below uses common Arabic spelling for display.
 
 | Inventory | Wording | Approximate sense |

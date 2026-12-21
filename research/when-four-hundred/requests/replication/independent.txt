@@ -1,0 +1,71 @@
+{
+  "partition": {
+    "BB": 651,
+    "BH": 4214,
+    "LOO": 7237
+  },
+  "target_windows": 253453,
+  "union": {
+    "inventory": {
+      "removed": 8,
+      "added": 5,
+      "unique": 13,
+      "removed_valid": 2,
+      "added_valid": 0,
+      "reached": 0,
+      "distinct_visible_keys": 9,
+      "visible_keys_with_extra_ya": 6
+    },
+    "single_ya": {
+      "removed": 8,
+      "added": 5,
+      "unique": 13,
+      "removed_valid": 2,
+      "added_valid": 0,
+      "reached": 10,
+      "distinct_visible_keys": 9,
+      "visible_keys_with_extra_ya": 0
+    },
+    "spelling_only": {
+      "removed": 8,
+      "added": 8,
+      "unique": 16,
+      "removed_valid": 3,
+      "added_valid": 3,
+      "reached": 10,
+      "distinct_visible_keys": 16,
+      "visible_keys_with_extra_ya": 8
+    }
+  }
+}
+inventory/A 2 0 1 0 0 {}
+inventory/B 2 2 0 0 0 {}
+inventory/C 2 2 0 0 0 {}
+inventory/D 2 1 1 0 0 {}
+inventory/AB 4 2 1 0 0 {}
+inventory/AC 4 2 1 0 0 {}
+inventory/AD 4 1 2 0 0 {}
+inventory/BC 4 4 0 0 0 {}
+inventory/BD 4 3 1 0 0 {}
+inventory/CD 4 3 1 0 0 {}
+inventory/ABC 6 4 1 0 0 {}
+inventory/ABD 6 3 2 0 0 {}
+inventory/ACD 6 3 2 0 0 {}
+inventory/BCD 6 5 1 0 0 {}
+inventory/ABCD 8 5 2 0 0 {}
+single_ya/A 2 0 1 0 0 {}
+single_ya/B 2 2 0 0 0 {}
+single_ya/C 2 2 0 0 0 {}
+single_ya/D 2 1 1 0 10 {'same_support_changed': 1, 'any_support_changed': 5, 'any_opposite_changed': 5, 'any_opposite_old_hits_raw': 5, 'any_opposite_new_hits_raw': 5, 'qad_support_changed': 1}
+single_ya/AB 4 2 1 0 0 {}
+single_ya/AC 4 2 1 0 0 {}
+single_ya/AD 4 1 2 0 10 {'same_support_changed': 1, 'any_support_changed': 5, 'any_opposite_changed': 5, 'any_opposite_old_hits_raw': 5, 'any_opposite_new_hits_raw': 5, 'qad_support_changed': 1}
+single_ya/BC 4 4 0 0 0 {}
+single_ya/BD 4 3 1 0 10 {'same_support_changed': 1, 'any_support_changed': 5, 'any_opposite_changed': 5, 'any_opposite_old_hits_raw': 5, 'any_opposite_new_hits_raw': 5, 'qad_support_changed': 1}
+single_ya/CD 4 3 1 0 10 {'same_support_changed': 1, 'any_support_changed': 5, 'any_opposite_changed': 5, 'any_opposite_old_hits_raw': 5, 'any_opposite_new_hits_raw': 5, 'qad_support_changed': 1}
+single_ya/ABC 6 4 1 0 0 {}
+single_ya/ABD 6 3 2 0 10 {'same_support_changed': 1, 'any_support_changed': 5, 'any_opposite_changed': 5, 'any_opposite_old_hits_raw': 5, 'any_opposite_new_hits_raw': 5, 'qad_support_changed': 1}
+single_ya/ACD 6 3 2 0 10 {'same_support_changed': 1, 'any_support_changed': 5, 'any_opposite_changed': 5, 'any_opposite_old_hits_raw': 5, 'any_opposite_new_hits_raw': 5, 'qad_support_changed': 1}
+single_ya/BCD 6 5 1 0 10 {'same_support_changed': 1, 'any_support_changed': 5, 'any_opposite_changed': 5, 'any_opposite_old_hits_raw': 5, 'any_opposite_new_hits_raw': 5, 'qad_support_changed': 1}
+single_ya/ABCD 8 5 2 0 10 {'same_support_changed': 1, 'any_support_changed': 5, 'any_opposite_changed': 5, 'any_opposite_old_hits_raw': 5, 'any_opposite_new_hits_raw': 5, 'qad_support_changed': 1}
+spelling_only/spelling 8 8 3 3 10 {'same_support_changed': 1, 'any_support_changed': 5, 'any_opposite_changed': 10, 'any_opposite_new_hits_raw': 5, 'qad_support_changed': 1}
