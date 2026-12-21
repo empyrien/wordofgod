@@ -9587,3 +9587,37 @@ Rows count saved decisions and answers including overlapping tests. They are not
 - **Both sets agree byte for byte.** The supplementary audits check the recorded counts, locations, letter differences and ordinary comparison scores.
 - **Statistical significance** · Descriptive comparison. 10 and 11 outputs. Across all four groups 94 tables with 2,130,197 rows and 49 JSON files.
 - **Previously known?** Additional prior-quotation check uses two local Git revisions.. Codex, December 2026. The linked report identifies the sources, earlier work and limits.
+
+## The Book of Names in two copies and the words before everything
+
+Retrospective replication and manuscript sensitivity checks. The five passages overlap earlier trials. Each short gloss is a proposed reading.
+
+### [Do two copies support the paired change of address in the Book of Names?](https://github.com/empyrien/wordofgod/blob/980058bb1ef8a0bdbc920f171dc09396109f3912/research/when-four-hundred/requests/replication/README.md)
+
+- **Paris supports both forms.** BnF Arabe 5806 has خلقت … بقدرتك and خلق … بقدرته. The end of Princeton MS 30, image 70 admits conflicting readings. Both copies have لم in ¶601. Paris also has خلق after وأمسكت in ¶552.
+- **Statistical significance** · Textual comparison. Two copies, two target clauses and two adjacent differences. Their relationship is unknown.
+- **Previously known?** The earlier report flagged the negative in Princeton. The Paris comparison adds a second witness. Codex with separate AI manuscript, grammar and counting reviews, December 2026. See the linked evidence for limits.
+
+### [Does an independent recount favor adding or removing final tāʾ?](https://github.com/empyrien/wordofgod/blob/980058bb1ef8a0bdbc920f171dc09396109f3912/research/when-four-hundred/requests/replication/README.md)
+
+- **The earlier shortfall reproduces.** The Báb’s examples gave zero correct words after قد in fourteen previously targeted positions. The ordinary comparison gave three. The broader excerpt-screened group gave three successes from at most two recurring source-and-phrase combinations.
+- **Statistical significance** · No demonstrated advantage. 49,029 proposals at 24,577 positions. After the excerpt screen 3/90 against 32/90 ordinary. Against the closer opposite-context comparison there were three wins and two losses, nominal one-sided paired p = 0.50. Dependent, exploratory rows.
+- **Previously known?** Replication of the earlier pronoun comparison on the same frozen predictions. Codex with separate AI manuscript, grammar and counting reviews, December 2026. See the linked evidence for limits.
+
+### [Can the four local manuscript variants change an automatic word choice under the inventory spelling?](https://github.com/empyrien/wordofgod/blob/980058bb1ef8a0bdbc920f171dc09396109f3912/research/when-four-hundred/requests/replication/README.md)
+
+- **None reached an eligible target.** Changing the ending, the word after وأمسكت, the negative and the opening particle singly and together altered thirteen source contexts. No corresponding target window occurred.
+- **Statistical significance** · Deterministic comparison. Fifteen combinations and nine distinct visible target contexts across 253,453 windows in 7,237 works. Two implementations agree.
+- **Previously known?** Sensitivity check following the collation. Codex with separate AI manuscript, grammar and counting reviews, December 2026. See the linked evidence for limits.
+
+### [Does using one yāʾ in four source words repair a missed prediction?](https://github.com/empyrien/wordofgod/blob/980058bb1ef8a0bdbc920f171dc09396109f3912/research/when-four-hundred/requests/replication/README.md)
+
+- **The same prediction still misses at all five verbs.** Five passages can now draw on another source for خلقت. The variant فخلق removes its support. Five adjacent gaps conceal كل and receive no automatic proposal. The ordinary control already supplies كل there.
+- **Statistical significance** · Descriptive sensitivity check. Ten windows in five passages. No added, lost or changed automatic word predictions under the spelling change and all fifteen additional combinations.
+- **Previously known?** Follow-up chosen after inspecting the empty intersection. Codex with separate AI manuscript, grammar and counting reviews, December 2026. See the linked evidence for limits.
+
+### [What helps identify the subject before كل شيء بقدرتك?](https://github.com/empyrien/wordofgod/blob/980058bb1ef8a0bdbc920f171dc09396109f3912/research/when-four-hundred/requests/replication/README.md)
+
+- **Two parallel continuations favor an active subject.** In BH08275 the following phrase refers to everyone with a tongue. BH07679 repeats كل شيء with a second verb of acknowledgment. The reader kept alternative parses open for the remaining three.
+- **Statistical significance** · Qualitative reading. Five selected passages, one Arabic reader without the forecast. No fresh probability or agreement estimate.
+- **Previously known?** BH08275 was discussed previously. This comparison adds the other four contexts. Codex with separate AI manuscript, grammar and counting reviews, December 2026. See the linked evidence for limits.

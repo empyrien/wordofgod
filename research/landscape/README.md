@@ -9,7 +9,7 @@
 * **Where direction is explicit.** The Báb’s [table of seven numbers](../when-four-hundred/rain.md) places 4, 40 and 44 four positions from 404, 440 and 444. He also speaks of [each of two nouns coming after the other](../when-four-hundred/nouns.md). We could not transfer that order to new sentences.
 * **What we could predict.** The thing that shines at a horizon helped recover [33 of 41 verbs](../when-four-hundred/face.md). The simpler sun rule equaled it. In [three pairs of Tablets](../when-four-hundred/records/between.md) the verb before one gate gains a final tāʾ before many gates. A comparison using only the surrounding Arabic reproduces all 93 guesses after به, errors included.
 * **Why a correct number is insufficient.** A [prayer for the gates of mercy](../when-four-hundred/records/reckon.md) has both تفتح and فتحت. Both total 888. With this value supplied, two particles selected the right spelling at [70 of 70 places](../when-four-hundred/records/bounty.md). Without the sum all eleven stricter additions or subtractions missed. Three exact two-word continuations in 787 attempts repeated the same phrase.
-* **The next word is harder.** In [two prayers and a statement of praise](../when-four-hundred/requests/README.md) the verbs for opening differ by 10, 390 or 400 depending on which two we compare. The Báb and Bahá’u’lláh also share [a pair of changes in describing creation](../when-four-hundred/requests/paired.md). Three full words survived a further check for previous excerpts in 90 cases, against 32 from ordinary word frequencies.
+* **The next word is harder.** In [two prayers and a statement of praise](../when-four-hundred/requests/README.md) the verbs for opening differ by 10, 390 or 400 depending on which two we compare. The Báb and Bahá’u’lláh also share [a pair of changes in describing creation](../when-four-hundred/requests/paired.md). Three full words survived a further check for previous excerpts in 90 cases, against 32 from ordinary word frequencies. The [Paris and Princeton readings](../when-four-hundred/requests/replication/README.md) clarify the wording. A local spelling change doubled the examples supporting one forecast, which still missed at all five verbs.
 
 ## The sun between two words
 
@@ -28,7 +28,7 @@
 
 ## What the six pull requests changed
 
-[What was rerun and retained](../review-december/README.md) · [All 220 series](map.md)
+[What was rerun and retained](../review-december/README.md) · [All 221 series](map.md)
 
 * **A usable check on order.** Learn the distribution of word endings in the Báb’s *Five Modes*. Given four unlabeled sections of a gate in the *Book of Names*, the model restores all four in [96 of 112 cases](../voice-order/README.md). With the boundary removed it finds the exact cut between sections three and four in **zero**. The predicted change of voice occurs at 169 of 200 prayer openings in Arabic works by Bahá’u’lláh. Kāf alone does as well or better.
 * **A warning about numerical matches.** [Four letter values used as word positions](../four-amounts/README.md) give 35 attested Arabic word pairs against 35.27 expected by shuffling. A promising result between neighboring gates was isolated afterwards and still lacks enough independent material to retest.

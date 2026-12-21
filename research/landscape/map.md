@@ -2,18 +2,18 @@
 
 [Ranked summary](README.md) · [Study plans](plans.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)
 
-**220 series · 1,478 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
+**221 series · 1,483 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
 
 These counts include controls, inherited reports, repeated measurements and eligibility checks. An observation can be a known reading or a planted example. Dividing the observations by the total would give a misleading success rate.
 
 | Register assessment | Records |
 |---|---:|
 | Exact prediction missed | 179 |
-| No reliable support | 456 |
+| No reliable support | 458 |
 | Inconclusive | 221 |
 | Could not test | 75 |
 | Reported only | 5 |
-| Observed | 542 |
+| Observed | 545 |
 
 ## Where do letters and recurring words carry an order?
 
@@ -186,6 +186,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [180](../test-register.md#two-secrets-and-two-lines) | 3 | The two nouns exchange places in the Tablet of Job. Both orders are available in the Báb’s Writings. | [180.1](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/lines.md) |
 | [194](../test-register.md#updated-inventory-and-the-solar-readings) | 2 | The twenty focal records survive an inventory update unchanged. Two other cited records need coordinate adjustments but retain all their normalized words. | [194.1](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) |
 | [198](../test-register.md#five-calls-and-the-cost-of-a-single-written-letter) | 4 | The mirrored heads of five calls survive comparison. The middle noun changes by exactly 400 between editions. | [198.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/five.md) |
+| [221](../test-register.md#the-book-of-names-in-two-copies-and-the-words-before-everything) | 5 | Paris supports the creation pair. A spelling change doubled the examples for one prediction, which still missed in all five passages. | [221.4](https://github.com/empyrien/wordofgod/blob/980058bb1ef8a0bdbc920f171dc09396109f3912/research/when-four-hundred/requests/replication/README.md) |
 
 ## How well do the tests recognize real or planted text?
 
