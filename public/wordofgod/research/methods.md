@@ -1,18 +1,18 @@
 # Which methods have been tested?
 
-The register covers 1483 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 1507 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Numerical word positions and shared openings | 2 | 44 | 9 | 6 | 0 | 5 |
-| Recovering words and word order from abjad values | 16 | 76 | 24 | 0 | 0 | 43 |
-| Letter skips, paragraph endings and repeating keys | 15 | 67 | 2 | 3 | 0 | 35 |
+| Numerical word positions and shared openings | 2 | 47 | 10 | 6 | 0 | 6 |
+| Recovering words and word order from abjad values | 16 | 78 | 24 | 1 | 0 | 44 |
+| Letter skips, paragraph endings and repeating keys | 15 | 68 | 2 | 4 | 0 | 37 |
 | Square grids imposed on prose | 1 | 12 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 25 | 8 | 39 | 12 | 0 | 76 |
-| Abjad totals, divisibility and periodicity | 13 | 48 | 21 | 4 | 0 | 55 |
-| Name forms, letter changes and order | 21 | 47 | 31 | 16 | 0 | 58 |
+| Manuscript diagrams, marks and spacing | 25 | 8 | 39 | 12 | 0 | 79 |
+| Abjad totals, divisibility and periodicity | 13 | 48 | 21 | 4 | 0 | 56 |
+| Name forms, letter changes and order | 21 | 47 | 32 | 16 | 0 | 58 |
 | Calendar order and groups of nineteen | 2 | 5 | 3 | 0 | 0 | 3 |
-| Quotation, vocabulary and passage retrieval | 64 | 120 | 51 | 18 | 0 | 180 |
+| Quotation, vocabulary and passage retrieval | 64 | 122 | 51 | 20 | 0 | 182 |
 | Initials and personal identifications | 2 | 3 | 7 | 2 | 0 | 18 |
 | Author-stated numbers, names and units | 16 | 19 | 31 | 14 | 0 | 66 |
 | Abjad tables as model weights | 1 | 2 | 0 | 0 | 0 | 3 |
@@ -126,6 +126,12 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Does a masked reading recognize connected language across two consecutive selections?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/four-amounts/README.md) No extraction judged connected. One masked AI reader identified two intact prose controls. No selected eight-word row was judged connected. Descriptive comparison. Three panels. 0/3 selected readings and 2/3 intact passages.
 
+- **No reliable support.** [Do the last two words before a refrain form a thought across four intervals?](https://github.com/empyrien/wordofgod/blob/ccb5a37e59f2e1a4a4b1fa4b8590962575f86d31/research/refrain-endings/README.md) Two plausible openings, three one word earlier. Both readings were compatible on two target openings, three earlier selections and no shuffled openings. Both earlier and later families gave one target opening. Short-fragment sensitivity was poor. Neither comparison passed. 32 families and 224 votes including controls. Paired one-sided p = .8125 against the earlier position and .25 against reordered pairs.
+
+- **No reliable support.** [Will the next four returns continue the proposed thought in order?](https://github.com/empyrien/wordofgod/blob/ccb5a37e59f2e1a4a4b1fa4b8590962575f86d31/research/refrain-endings/README.md) Neither opening continued. Two new readers rejected all three extended targets, including both compatible openings. The same readers accepted all sixteen continuous passages. One earlier selection drew different interpretations. Exploratory comparison. 0/3 targets and 16/16 controls accepted by both. A second assessment found 13 compatible controls. Selected follow-up.
+
+- **No reliable support.** [Can the first two nouns alone supply the step for a new sequence in Bahá’u’lláh?](https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/README.md) No new family completed the list. The four Bahá’u’lláh successes already had lists. Two encounters in the Reference Library overlap the earlier corpus. Reading the next named words without a step captured every exact success. No transfer beyond known lists. Outside earlier families 0/395 M J and 0/23 L J. In all first starts 0/401 and 4/30, versus 0/401 and 5/30 by scanning.
+
 - **Inconclusive.** [Does a shared opening address predict the first word that follows?](opening-pointers/README.md) One of five predicted words matched. The Báb’s most frequent next words supplied predictions for two addresses in Bahá’u’lláh’s Additional Tablets. The only match was a common particle.
 
 - **Inconclusive.** [Does the number eleven address a particular gate of the Book of Names?](one-and-he/stages.md) Ten available eleventh headings. The instruction about the prayer comes under IX.19. The parallel promise comes under III.11. XV.11 is absent from the available headings.
@@ -143,6 +149,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Inconclusive.** [Does the Pen fragment from four Tablets extend across the two outside words?](https://github.com/empyrien/wordofgod/blob/6999490881172fc6a7df6490876e0e4282e8595d/research/tablet-order/paths.md) Two readers parsed the four middle words. القلم المهيمن هو الامر under the split of الذينهم left both outer words unresolved. A fresh pair disagreed on the central reading.
 
 - **Inconclusive.** [Are the selected last and first words across neighboring gates unusually often attested together?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/four-amounts/README.md) A possible lead only. This comparison was isolated after examining the failed primary result. Gates are shared.
+
+- **Inconclusive.** [Do masked readers agree on the meaning of genuine eight-word fragments?](https://github.com/empyrien/wordofgod/blob/ccb5a37e59f2e1a4a4b1fa4b8590962575f86d31/research/refrain-endings/README.md) Below the calibration requirement. Two panels of three judged the whole mixed set. A separate assessment compared their readings on joint positives. Catalogue language can differ from the language in an excerpt.
 
 - **Could not test.** [Does a letter stand for the position of a different letter inside a named word?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/checks.md) No second strict opportunity after BB00204. Only removing the article makes ج as 3 select ر in ثمر. In eleven broader cases six were out of range, three unscored and two misses.
 
@@ -165,6 +173,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Does correcting the typed text of INBA 3 at the six newly read places change the spans that the frozen changed-word rule accepts?](disputed-runs/README.md) No: 56 qualifying spans with or without the six new corrections; none added or lost, so the held-out sequence and its score are unchanged. The frozen alignment and extraction of the changed-word reading on all 111 chapters of INBA 3, typed text corrected at 12 places read in the photographs
 
 - **Observed.** [Does the synthetic word-root benchmark reproduce its planted result?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/review-december/README.md) Yes, on the planted text. A gapped example retains more forward adjacency than any shuffled target. Queue coverage is not evidence of a message.
+
+- **Observed.** [Can the distance between four covered realm names locate ruby in the gap?](https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/README.md) Every first doubled gap locates the word. In the Báb's lists the first two intervals give a step. When the last interval is double, the missing step yields ruby. The ordering cue ties a simpler reading based on the word itself.
 
 ## Recovering words and word order from abjad values
 
@@ -354,6 +364,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Does using one yāʾ in four source words repair a missed prediction?](https://github.com/empyrien/wordofgod/blob/980058bb1ef8a0bdbc920f171dc09396109f3912/research/when-four-hundred/requests/replication/README.md) The same prediction still misses at all five verbs. Five passages can now draw on another source for خلقت. The variant فخلق removes its support. Five adjacent gaps conceal كل and receive no automatic proposal. The ordinary control already supplies كل there. Descriptive sensitivity check. Ten windows in five passages. No added, lost or changed automatic word predictions under the spelling change and all fifteen additional combinations.
 
+- **No reliable support.** [Can a later possessive and the inferred object role select final tāʾ with value 400?](https://github.com/empyrien/wordofgod/blob/2464b70509c38355704018b26cc208c48be69ee8/research/parallel-clause/README.md) No reader rule recovered the one positive site. The actual ending occurs in احصيت. Even with the agreed role supplied, the rule also predicts final ت for تشهد and يشهدوا. Rare positive and two false calls. One true final ت in 18 agreed sites. The rule using the reference role gives 16/18 versus 17/18 never calling ت and 8/18 using the suffix alone.
+
+- **No reliable support.** [Does the first ruby point forward to the other 548 term in additional works?](https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/numbers.md) No further Bahá’u’lláh match. Use the next different term of the prescribed shape within nineteen words of the same paragraph. The six extra Báb hits belong to familiar or shortened forms of the prayer. No new passage. Outside prior families 6/35 for the Báb and 0/31 for Bahá’u’lláh. The reverse search gives 6/17 and 0/20.
+
 - **Inconclusive.** [If words can be drawn from anywhere in the text, how much does knowing the first one help?](word-bags/README.md) Thousands of possible sequences remain. Across 19 four-value bags, the median count in INBA 49 fell from 200,640 ordered sequences to 4,704 with the correct first word.
 
 - **Inconclusive.** [Do six names totaling 800 and the initials of the circle predict words after the opening formula?](three-sources/README.md) Zero near and one far window matched in only six pairs. The formula itself was excluded. The additional pair check yielded no matches.
@@ -401,6 +415,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Inconclusive.** [How sensitive is the anagram and sum test to including short words?](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/controls.md) The rate rises sharply. The same global alphabets preserve the letters of the bare equation. Changing the minimum length alone alters the opportunities.
 
 - **Inconclusive.** [Does keeping the Báb’s comparison intact affect the simulation?](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/controls.md) It raises the comparison rate. Moving values within bands and leaving all letters of the bare equation fixed retains more chances than changing the full alphabet.
+
+- **Could not test.** [Can another equal-value partner learned from the Báb beat the most frequent eligible word?](https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/numbers.md) No eligible second term. Withhold ruby and the human realm. Three reciprocal pairs have unique partners. No qualifying continuation follows a test start. There is no informative contest between the two choices.
 
 - **Observed.** [Can four unknown words and their order be recovered from scrambled abjad values?](word-bags/README.md) 15 of 19 passages recovered blind from the complete volume. With the source pages withheld the decoder recovered two. An independently scored scenario supplied the true first word and resolved all 19 in the complete volume.
 
@@ -487,6 +503,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Is the perfect conditional result unique among the bases?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/specificity/README.md) A second perfect total. With 1,388 the particle distinguishes تحفظ and حفظت exactly. Another sum can correspond to several different bases.
 
 - **Observed.** [Can the four local manuscript variants change an automatic word choice under the inventory spelling?](https://github.com/empyrien/wordofgod/blob/980058bb1ef8a0bdbc920f171dc09396109f3912/research/when-four-hundred/requests/replication/README.md) None reached an eligible target. Changing the ending, the word after وأمسكت, the negative and the opening particle singly and together altered thirteen source contexts. No corresponding target window occurred.
+
+- **Observed.** [Which equalities occur when both words of that shape are actually present?](https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/numbers.md) Every equality repeats the same pair. Look for local pairs with two changing letters and fixed ending, then examine the sums. The repeated Báb occurrences span 56 representatives and often share wording.
 
 ## Letter skips, paragraph endings and repeating keys
 
@@ -656,6 +674,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Does an independent word pair require the same interval and route?](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/command.md) No confirming extension. A second passage supports twenty as kāf but supplies no independent pair for the full procedure. Descriptive comparison. Zero established new pairs.
 
+- **No reliable support.** [Do three occurrences in each Light prayer recover more abjad initials than the last word alone?](https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/README.md) 107 correct against 109. The middle word helps when a prefix is missing. In the Red prayer the majority gives ذ where the expected initial is ز. Repetitions are mostly copies. No advantage over the earlier reading. 112 positions in four related prayers. The specified vote gave one wrong letter and four blanks. Shifting the middle reduced the total to 70 correct at every nonzero offset.
+
 - **Inconclusive.** [Do the same three positions in the two seven-letter names give absence and Ḥín?](https://github.com/empyrien/wordofgod/blob/16d28864b8dcd502f72e73839e498d526fb5a8c0/research/order-clues/letters.md) Only 1, 7, 4 gives both outputs among the 210 ordered choices. Either target alone has two orders. Three seven-letter name pairs yield حين, and deleting س from حسين does too.
 
 - **Inconclusive.** [Do the four named positions determine how to reflect all abjad letters?](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/ranks.md) Two incompatible models agree at all four. Reflecting within a decimal family or across the full alphabet gives different answers for every remaining letter.
@@ -665,6 +685,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Could not test.** [Do the last letters of the verses of the commentary on Joseph spell a hidden text?](verse-acrostics/README.md) Not testable. 4,254 of 4,269 verses end in alif, the rhyme. Same as the whole-book test
 
 - **Could not test.** [Can a named person at one of eight disputed positions settle which opening formula to use?](https://github.com/empyrien/wordofgod/blob/473aa46c9d6e18baae0b49c6b86762c7d41dfead/research/reading-checks/witnesses.md) No secure assignment. The formulas share eleven of nineteen positions. A final mīm can identify an invocation without identifying a person at a gate.
+
+- **Could not test.** [Can the grammar of repeated petitions carry an unknown reading across nineteen pairs?](https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/README.md) No qualifying sequence in Bahá’u’lláh. A matched run must have nineteen adjacent first and totality petitions. The two isolated hits reflect the same Dawn Prayer formula. No record offered even two candidate final attributes.
 
 - **Observed.** [Final alif in the commentary on Joseph](bab/README.md) Frequent ending. 112 of 117 selected Arabic paragraphs end in alif. The mean paragraph rate among all words was 18.1%.
 
@@ -735,6 +757,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Does asking Thee or asking God predict the first letter after the particle?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/requests/README.md) The distinction helps. The expected initials agree with the learned ordinary BH model at every position.
 
 - **Observed.** [Does skipping exactly one written negation explain the initial errors?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/requests/README.md) Most in BH, fewer in the Báb. All 24 remaining BB examples with that negation introduce the declaration of divine unity. This was noticed after scoring.
+
+- **Observed.** [How much did excluding إذ before كل cost the three-position vote?](https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/sensitivity.json) Three positions recovered after inspection. Recognizing this connector restored first-position candidates in Yellow and a useful first position in Red. Three of four prayers then supplied 28 correct letters. Red retained one gap and one error.
+
+- **Observed.** [Does a vote across three written words preserve both digital gaps in BB00038?](https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/README.md) Both transitions disappear. Voting loses ر and ع. Keeping both outer initials on mismatch gives the known six headings. The ends also disagree in three positions in the other prayers, so keeping both can insert extra letters.
 
 ## Square grids imposed on prose
 
@@ -1092,6 +1118,12 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [Do two copies support the paired change of address in the Book of Names?](https://github.com/empyrien/wordofgod/blob/980058bb1ef8a0bdbc920f171dc09396109f3912/research/when-four-hundred/requests/replication/README.md) Paris supports both forms. BnF Arabe 5806 has خلقت … بقدرتك and خلق … بقدرته. The end of Princeton MS 30, image 70 admits conflicting readings. Both copies have لم in ¶601. Paris also has خلق after وأمسكت in ¶552.
 
+- **Observed.** [Do two new readers see the same nineteen groups in the third prayer?](https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/manuscript.md) Nineteen groups, three disputed initials. Both readers found the paired groups. They differ on at least one initial in groups 4, 5 and 10. A comparison to the previous spread supports keeping حقك provisionally at group 10.
+
+- **Observed.** [Do the chosen words in the banner comparison survive a second reading of the page?](https://github.com/empyrien/wordofgod/blob/ccb5a37e59f2e1a4a4b1fa4b8590962575f86d31/research/refrain-endings/witnesses.md) The choice changes with the witness. Two readers of the same Princeton page recorded additional words at two points. The longer stream changes. No distinct version from the page obtained acceptance from both of its readers.
+
+- **Observed.** [Are the two extra letters worth 400 visible in the Book of Names?](https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/witnesses.md) The page images favor the shorter spelling. In two later spans الياقتوت has an extra tāʾ in the digital text. Two readers see qāf followed directly by wāw in Princeton MS 30. A separately photographed copy supports one site.
+
 ## Abjad totals, divisibility and periodicity
 
 **When to revisit.** Specify the modulus or period and normalization from a source independent of the observed peak. Fix passage boundaries, repeated formulas and corrections for the full search.
@@ -1378,6 +1410,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **Observed.** [Can the same marked phrase be found independently in two Tablets of Bahá’u’lláh?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/requests/paired.md) One reciprocal parallel. BH00487 and BH08635 express creation as a manifestation of bounty. The two directions use each other. Three manuscript copies support the longer reading.
 
+- **Observed.** [Which definite terms ending in وت total 548?](https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/numbers.md) Only الياقوت and الناسوت in both vocabularies. The common letters contribute 438. The other two contribute 10 + 100 or 50 + 60. Both terms change position together among the five in the two examples.
+
 ## Name forms, letter changes and order
 
 **When to revisit.** Give a source-based transformation and a fresh eligible passage. Specify which written forms must be present and which positions they must occupy.
@@ -1579,6 +1613,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Inconclusive.** [Does reference to a human or pentagonal form explain the other orientation?](https://github.com/empyrien/wordofgod/blob/d4bb0e93949466b861d9ed2786d9ea782f803aab/research/points-and-direction/pronouns.md) Five further Báb cases fit. The five use hāʾ outward and wāw inward. There is no additional BH site to disentangle authorship from subject.
 
 - **Inconclusive.** [Do the first representatives of 200, 20 and 2 occur together in Bahá’u’lláh?](https://github.com/empyrien/wordofgod/blob/da6c41fff77bbe05033b0e557c328526c3fcf64f/research/twenty-eight-relations/pen-test.md) One filtered match. Two other attributes intervene. Keeping whole predicates together makes a match quite ordinary.
+
+- **Inconclusive.** [Does the order starting with Lāhūt distinguish the authors after accounting for repeated prayers?](https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/README.md) A difference too uncertain to generalize. The first representative spans gave 6/11 in Bahá’u’lláh and 20/68 in the Báb. Counting all recurrences of one book separately would make the comparison look far stronger.
 
 - **Could not test.** [Can the prayer’s specific threefold letter change be tried in other Additional Tablets?](sequence-echo/README.md) No eligible comparison outside the prayer. The prayer supplied 22 consecutive groups of three four-letter names under the repeated address rule. None of the other 874 entries supplied one such group.
 
@@ -2130,6 +2166,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Can two visible following words select a Báb base for the joined construction?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/specificity/README.md) Ordinary continuations win. The twelve full hits all move the letter without changing the sum. The proposed gains and losses miss. Descriptive comparison. First per work 11/389 versus 162/389. Strict 0/8. Full signed 0/14.
 
+- **No reliable support.** [Do genuine endings outperform borrowed ones across all agreed Arabic roles?](https://github.com/empyrien/wordofgod/blob/2464b70509c38355704018b26cc208c48be69ee8/research/parallel-clause/README.md) Borrowed endings scored highest. Six readers, two panels, 32 works. The reference pair agreed on 14 subjects and four direct objects. The shorter context was visible. The readers shared one model. Descriptive sensitivity comparison. Role hits 16/36 real, 14/36 local, 20/36 borrowed. Real compared with borrowed gave two wins and six losses. Exact word hits 10, 10 and 11.
+
+- **No reliable support.** [Do the four images or the four following words recur beside the assigned realms?](https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/README.md) No other ordered set. The discovery family was set aside. No set recurred with either reading of the third image. The sun, moon and star passage elsewhere introduces a tradition. Below the two-family requirement. 0/79 first spans. No full recurrence among all 407 other spans. One Persian reading remains open.
+
 - **Inconclusive.** [Changed words in Qur’ánic echoes](quotation-review.md) Four passages located. Two passages by each author show parallels. In one case a second Qur’ánic source already contains the proposed replacement word.
 
 - **Inconclusive.** [Can a quotation resolve readings in three selected source comparisons?](text-families/witnesses.md) Evidence for the separate word حيث and two contrasting prayer prepositions. The fish gloss failed. A printed version has من الحد حيث but the earlier pronoun differs. INBA 86 and 92 preserve near-identical prayers.
@@ -2267,6 +2307,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Could not test.** [Is there another instance of the narrow two-blank construction ending with Muhammad?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/thousand.md) No eligible passage. Broader relative-clause continuations failed.
 
 - **Could not test.** [Can we apply both original record names with both occurrences of في in BH?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/README.md) No second such construction. The other example in BB has قوله twice.
+
+- **Could not test.** [Does a distinct following finite clause identify the subject or object before كل شيء?](https://github.com/empyrien/wordofgod/blob/2464b70509c38355704018b26cc208c48be69ee8/research/parallel-clause/README.md) Only two contributing pairs. Real endings gave 4/4 roles, local frames 2/4 and borrowed endings 3/4. The entire difference comes from BH04684. Both genuine readers proposed استغنى for يشهد.
+
+- **Could not test.** [Can twelve isolated single additions be aligned across parallel Arabic or Persian paragraphs?](https://github.com/empyrien/wordofgod/blob/02b56cf22c986ee4c1829a4ab863026f4b2f12b7/research/extra-words/README.md) No pair with enough positions. No comparison of different families in the eight author, language and split groups offered twelve possible positions. This leaves the proposed open reading and four-word continuation untested.
 
 - **Observed.** [Can original questions locate the Arabic Aqdas paragraphs linked by the editors?](aqdas-question-links/README.md) 20 of 65 eligible holdout questions ranked a linked paragraph first. Among 190 Arabic paragraphs, 40 of 65 also placed a linked paragraph in the top five. English supplied editorial reference labels only.
 
@@ -2627,6 +2671,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Does a final object pronoun help identify the earlier request?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/reckon.md) A real but highly repetitive relation. Of 134 matches 75 have كتبته, 58 قدرته and one كشفته. No success among the two strict reverse positions.
 
 - **Observed.** [What helps identify the subject before كل شيء بقدرتك?](https://github.com/empyrien/wordofgod/blob/980058bb1ef8a0bdbc920f171dc09396109f3912/research/when-four-hundred/requests/replication/README.md) Two parallel continuations favor an active subject. In BH08275 the following phrase refers to everyone with a tongue. BH07679 repeats كل شيء with a second verb of acknowledgment. The reader kept alternative parses open for the remaining three.
+
+- **Observed.** [Can a separate recount reproduce the reader comparisons?](https://github.com/empyrien/wordofgod/blob/2464b70509c38355704018b26cc208c48be69ee8/research/parallel-clause/recount.txt) All 312 recorded decisions accounted for. An implementation independent of the original scoring script matched the role, word and letter comparisons. It verified the assignment of versions and flagged uneven reader workloads by condition.
+
+- **Observed.** [Are the seven apparent matches in a looser search twelve distinct correspondences?](https://github.com/empyrien/wordofgod/blob/02b56cf22c986ee4c1829a4ab863026f4b2f12b7/research/extra-words/README.md) At most three shorter positions. Six of seven pairs reuse a single position, and one has three. Thirteen points of BH00248 all matched word 80 in paragraph 2112 of the Book of Names.
 
 ## Initials and personal identifications
 

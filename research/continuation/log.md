@@ -2,7 +2,7 @@
 
 ## 21 December 2026 · Qualification to the six headings
 
-[Two further readings](../paired-petitions/manuscript.md) of the same Princeton image support 19 groups but disagree on at least one written initial in groups 4, 5 and 10. Preserve the following December 11 entry as history. Do not use the agreement of its earlier readers as a guarantee of all 38 letters.
+[Two further readings](https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/manuscript.md) of the same Princeton image support 19 groups but disagree on at least one written initial in groups 4, 5 and 10. Preserve the following December 11 entry as history. Do not use the agreement of its earlier readers as a guarantee of all 38 letters.
 
 ## 11 December 2026 · Paired readings and a second level of organization
 
