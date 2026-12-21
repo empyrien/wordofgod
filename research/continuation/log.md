@@ -1,5 +1,9 @@
 # Evidence log
 
+## 21 December 2026 · Qualification to the six headings
+
+[Two further readings](../paired-petitions/manuscript.md) of the same Princeton image support 19 groups but disagree on at least one written initial in groups 4, 5 and 10. Preserve the following December 11 entry as history. Do not use the agreement of its earlier readers as a guarantee of all 38 letters.
+
 ## 11 December 2026 · Paired readings and a second level of organization
 
 **Decision.** The strongest finding is the correspondence between the six prayer headings of BB00038 and nineteen paired petitions inside its third prayer. The image check and an independent reading agree about the initials. The full verb prediction failed. The names were already known, the headings could reflect a reader’s recognition of the familiar sequence, and we have no independent second composition in which this rule predicted previously unknown content. The [threshold](README.md) has not been met.

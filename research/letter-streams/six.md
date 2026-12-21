@@ -1,5 +1,7 @@
 # Six prayer headings written into the third prayer
 
+**Update, 21 December 2026.** [Two more independent readings of the same page](../paired-petitions/manuscript.md) agree on 19 groups. They differ on at least one initial in groups 4, 5 and 10. The six names below are the leading reading. The certainty expressed in the original image report needs that qualification.
+
 The Báb’s *Ṣaḥīfiy-i-Váviyyih* has six prayers. In the copy at Princeton each has a heading beginning with **يا**, “O”, and a divine name. Inside the third prayer, nineteen pairs of petitions reproduce the names of **all six prayers in order**, including the three still to come.
 
 Here is how to read it. In the [third prayer](https://portlandiator.github.io/PI_browser/?id=BB00038&paragraph=27&lang=original), the petitioner asks by a series of divine attributes. Each begins with the prefix **بـ**, here “by”. In the first three petitions the words begin **بف**, **بر**, **بد**. Read the letter just after that prefix. The three letters ف ر د spell **فرد**, the name in the first heading. Continue without changing the rule.

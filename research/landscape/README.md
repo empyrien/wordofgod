@@ -38,7 +38,7 @@
 
 | Rank | What survives checking | How much it tells us |
 |---:|---|---|
-| 1 | [One prayer spells six headings twice](../letter-streams/six.md) | A real second sequence with known words and boundaries. |
+| 1 | [A prayer appears to spell its six headings twice](../letter-streams/six.md) | Strong evidence for the 19 pairs. [Three initials merit review](../paired-petitions/manuscript.md). |
 | 2 | [Four addresses in Bahá’u’lláh’s Tablet spell Mihdí](../order/README.md) | A name in order, already identified historically. |
 | 3 | [A question and its answer have exactly the same fifteen letters](../order/anagram.md) | The Báb supplies an answer. Its ordering rule is missing. |
 | 4 | [Two calculations meet just before the end of Fāṭima’s name](../alignments/remainder.md) | The source specifies the last letter and its place. |
