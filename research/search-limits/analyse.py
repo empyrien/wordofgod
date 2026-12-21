@@ -1,6 +1,6 @@
 """Thresholds, calibration, power and hits from the output of scan.c. Run through run.py.
 
-python3 -B analyse.py WORKDIR thresholds | calibration | power | hits [real|dev]
+python3 -B analyse.py WORKDIR thresholds | calibration | power | room | hits
 """
 
 from collections import defaultdict
@@ -128,7 +128,7 @@ def power(work):
     cells = defaultdict(lambda: [0, 0])
     for i in PLANTS:
         for line in open(work / f"plants_{i}.tsv"):
-            g, rule, _, host, author, lang, n, cond, open_, _, _, _, _ = line.rstrip("\n").split("\t")
+            g, rule, _, host, author, lang, n, cond, open_, _, _, _, _, _ = line.rstrip("\n").split("\t")
             hit = float(open_) >= need[g]["threshold"] and float(open_) > bar[g][int(host)]
             for who in ("all", WHO[int(author), int(lang)]):
                 cells[g, "all", who, int(cond), int(n)][0] += hit
@@ -152,6 +152,81 @@ def power(work):
         print(g, {k: (v["found_95"], v["found_50"]) for k, v in result[g].items() if k.count("|") < 2 and "key" not in k and "para" not in k and "verse" not in k and "steps" not in k})
 
 
+def overlapping(rows):
+    """One row for each place: drop a stretch that shares half its places with a better one of the same text and group."""
+    kept = []
+    for r in sorted(rows, key=lambda r: -r["score"]):
+        if not any(k["group"] == r["group"] and k["text"] == r["text"]
+                   and len(k["set"] & r["set"]) >= .5 * min(len(k["set"]), len(r["set"])) for k in kept):
+            kept.append(r)
+    return kept
+
+
+def rows(path, least=0):
+    out = []
+    for line in open(path):
+        _, g, rule, way, text, score, _, n, cls, places = line.rstrip("\n").split("\t")
+        if float(score) >= least:
+            at = [int(x) for x in places.split(",")]
+            out.append(dict(group=g, rule=rule, direction=way, text=int(text), score=float(score), n=int(n),
+                            cls=cls, places=at, set=set(at)))
+    return out
+
+
+def hits(work, name="real.tsv"):
+    need, bar = load(work, "thresholds.json"), bars(work)
+    ids = [line.split()[0] for line in open(work / "pins.txt")]
+    all_rows = rows(work / name)
+    over = [r for r in all_rows if r["score"] >= need[r["group"]]["threshold"]]
+    summary = {}
+    for g in GROUPS:
+        mine = [r for r in over if r["group"] == g]
+        summary[g] = {c: dict(stretches=len(x), places=len(overlapping(x)), texts=len({r["text"] for r in x}))
+                      for c in ("refrain", "alphabet", "list", "open") for x in [[r for r in mine if r["cls"] == c]] if x}
+        print(g, need[g]["threshold"], summary[g])
+    found = [r for r in overlapping([r for r in over if r["cls"] == "open"]) if r["score"] > bar[r["group"]][r["text"]]]
+    beaten = [r for r in overlapping([r for r in over if r["cls"] == "open"]) if r["score"] <= bar[r["group"]][r["text"]]]
+    near = []
+    for g in GROUPS:
+        near += [r for r in overlapping([r for r in all_rows if r["group"] == g and r["cls"] == "open"])
+                 if r["score"] < need[g]["threshold"]][:3]
+
+    def plain(r):
+        return dict(group=r["group"], rule=r["rule"], direction=r["direction"], text=ids[r["text"]], text_index=r["text"],
+                    score=r["score"], units=r["n"], best_in_copies_of_this_text=bar[r["group"]][r["text"]], places=r["places"])
+    save("hits.json", dict(over_threshold_by_class=summary, hits=[plain(r) for r in found],
+                           over_threshold_but_not_above_own_copies=[plain(r) for r in beaten],
+                           three_highest_below_threshold=[plain(r) for r in near]))
+    print("hits", len(found), "stopped by the text's own bar", len(beaten))
+
+
+def room(work):
+    """How many texts are long enough to hold a passage of the detection limit, for some rules of each group."""
+    from texts import Texts
+    texts, limits, result = Texts(work), load(work, "limits.json"), {}
+    count = range(len(texts.ids))
+    size = {"l": [texts.letter_start[texts.text_start[t + 1]] - texts.letter_start[texts.text_start[t]] for t in count],
+            "w": [texts.text_start[t + 1] - texts.text_start[t] for t in count],
+            "p": [texts.text_para[t + 1] - texts.text_para[t] for t in count]}
+    keys = {"bab": (2, 1, 2), "vahid": (6, 1, 8, 4), "ali": (70, 30, 10), "qayyum": (100, 10, 6, 40)}
+    laws = {"steps 1,2,3": lambda i: i, "steps 1,3,5": lambda i: 2 * i - 1, "steps 9,18,27": lambda i: 9 * i, "steps 19,38,57": lambda i: 19 * i}
+    for g in GROUPS:
+        n = limits[g]["exact"]["found_95"] or limits[g]["exact"]["longest_tried"]
+        unit = "w" if g in ("W", "Pw", "Kw", "Gw") else "l"
+        if g in ("L", "W"):
+            spans = {f"k {k}": (n - 1) * k + 1 for k in ((2, 10, 50, 100, 200, 400) if g == "L" else (2, 10, 19, 40, 80, 120))}
+        elif g[0] == "K":
+            spans = {f"key {k}": sum(v[i % len(v)] for i in range(n - 1)) + 1 for k, v in keys.items()}
+        elif g[0] == "G":
+            spans = {k: sum(f(i) for i in range(1, n)) + 1 for k, f in laws.items()}
+        else:
+            spans, unit = {"paragraphs": n}, "p"
+        result[g] = dict(units=n, texts_with_room={k: [sum(size[unit][t] >= v and texts.author[t] == a for t in count) for a in (0, 1)]
+                                                   for k, v in spans.items()})
+        print(g, result[g])
+    save("room.json", dict(note="Texts long enough to hold a passage of the length found 95% of the time: [Bab, Baha'u'llah]. For n-th units of paragraphs, texts with that many paragraphs; short ones are passed over, so this is an upper limit.", groups=result))
+
+
 if __name__ == "__main__":
     work = Path(sys.argv[1])
-    {"thresholds": thresholds, "calibration": calibration, "power": power}[sys.argv[2]](work)
+    {"thresholds": thresholds, "calibration": calibration, "power": power, "hits": hits, "room": room}[sys.argv[2]](work)

@@ -49,6 +49,7 @@ typedef int32_t i32; typedef uint32_t u32; typedef uint64_t u64; typedef uint8_t
 #define SHARE_W .45     /* word pairs and triples; the rest goes to the classes */
 #endif
 #define SHARE .02
+#define DRIFT 6
 #define KEEP 14.0       /* stretches written out */
 #define NFAM 8
 static const char *FAM[NFAM] = {"L", "W", "Pl", "Pw", "Kl", "Kw", "Gl", "Gw"};
@@ -444,19 +445,19 @@ static void classify(Hit *best, int unit, const Txt *t, const Stream *s) {
     /* mechanical classes, fixed in plan.md */
     const int a = best->a, b = best->b, len = b - a;
     if (len > 1 && best->score > 0) {
-        int up = 0, down = 0, lad = 0, L = unit ? t->m : t->n;
+        int up = 0, down = 0, beside = 0, far = 0, far_beside = 0, lad = 0, L = unit ? t->m : t->n;
         for (int i = a + 1; i < b; i++) {
-            int q = s->pos[i - 1];
-            if (unit) { up += q + 1 < L && t->w[q + 1] == s->w[i]; down += q > 0 && t->w[q - 1] == s->w[i]; }
+            const int q = s->pos[i - 1], here = s->pos[i];
+            if (unit) { int c = 0; for (int e = q - DRIFT; e <= q + DRIFT; e++) c |= e >= 0 && e < L && e != here && t->w[e] == s->w[i]; beside += c; if (abs(here - q) > DRIFT) { far++; far_beside += c; } }
             else {
-                up += q + 1 < L && t->x[q + 1] == s->x[i]; down += q > 0 && t->x[q - 1] == s->x[i];
+                up += q + 1 < L && q + 1 != here && t->x[q + 1] == s->x[i]; down += q > 0 && q - 1 != here && t->x[q - 1] == s->x[i];
                 int x = s->x[i], y = s->x[i - 1]; lad += x == y + 1 || x == y - 1 || HIJ[x] == HIJ[y] + 1 || HIJ[x] == HIJ[y] - 1;
             }
         }
-        /* a step of one to the next unit is part of some rules and says nothing about refrains */
-        int ones = 0, oneb = 0; for (int i = a + 1; i < b; i++) { ones += s->pos[i] - s->pos[i - 1] == 1; oneb += s->pos[i] - s->pos[i - 1] == -1; }
-        int others = len - 1 - ones - oneb; if (others < 1) others = 1;
-        if (up - ones >= .5 * others || down - oneb >= .5 * others) best->cls = REFRAIN;
+        /* steps too short to leave a phrase of a refrain say nothing about it, so the longer ones decide, if there are enough */
+        if (far >= 4 && far >= .25 * (len - 1)) { if (far_beside >= .5 * far) best->cls = REFRAIN; }
+        else if (beside >= .5 * (len - 1)) best->cls = REFRAIN;
+        if (up >= .5 * (len - 1) || down >= .5 * (len - 1)) best->cls = REFRAIN;
         for (int q = 1; q <= len / 2 && best->cls == OPEN; q++) { int c = 0; for (int i = a + q; i < b; i++) c += SAME(i, i - q); if (c >= .6 * (len - q)) best->cls = REFRAIN; }
         if (best->cls == OPEN && !unit) {
             u32 seen = 0; for (int i = a; i < b; i++) seen |= 1u << s->x[i];
@@ -490,7 +491,9 @@ static Hit full_letters(const Rule *r, const Null *z, const Txt *t, int f, int b
         double p[NC] = {loc, t->uni[x], loc, loc, loc, loc, loc};
         if (i >= r->order - 1 && (r->kind != 1 || s->ph[i] >= 2)) { long k = 0; for (int q = r->order - 1; q >= 0; q--) k = k * A + s->x[i - q]; p[0] = z->s[f][s->ph[i] * z->size + k]; }
         if (i) {
-            p[3] = (before + 1 < t->n && t->x[before + 1] == x ? .9 : 0) + miss; p[4] = (before > 0 && t->x[before - 1] == x ? .9 : 0) + miss;
+            /* the neighbour of the last letter, unless it is the letter now read */
+            if (s->pos[i] != before + 1) p[3] = (before + 1 < t->n && t->x[before + 1] == x ? .9 : 0) + miss;
+            if (s->pos[i] != before - 1) p[4] = (before > 0 && t->x[before - 1] == x ? .9 : 0) + miss;
             const int y = s->x[i - 1]; p[6] = .225 * ((x == y + 1) + (x == y - 1) + (HIJ[x] == HIJ[y] + 1) + (HIJ[x] == HIJ[y] - 1)) + miss;
         }
         if (match >= 0) p[5] = (s->x[match] == x ? .9 : 0) + miss;
@@ -533,11 +536,14 @@ static Hit full_words(const Rule *r, const PNull *pz, const Txt *t, int f, const
         if (r->kind == 2) { int a = i - 40 < 0 ? 0 : i - 40, b = i + 41 > s->n ? s->n : i + 41; bag = s->w + a; nb = b - a; }
         else { int a = s->pos[i] - 40 < 0 ? 0 : s->pos[i] - 40, b = s->pos[i] + 41 > t->m ? t->m : s->pos[i] + 41; bag = t->w + a; nb = b - a; }
         const int e = i > lo + 1 ? s->pos[i] - s->pos[i - 2] : 0, near2 = r->kind != 2 && e && abs(e) <= MAXGAP;
-        const int gapped = r->kind == 2 || abs(d) <= MAXGAP, up = before + 1 < t->m ? t->w[before + 1] : -1, down = before > 0 ? t->w[before - 1] : -1, rep = match >= 0 ? s->w[match] : -1;
-        double mean = 0, meang = 0, here = 0, hereg = 1, mean2 = 0, here2 = 1, meanp = 0, herep = 1; int nu = 0, nd = 0, nr_ = 0;
+        const int gapped = r->kind == 2 || abs(d) <= MAXGAP, rep = match >= 0 ? s->w[match] : -1;
+        /* a refrain read askew leads to a word beside the last one, up to DRIFT places after or before it */
+        int near[2][DRIFT + 1], count[2][DRIFT + 1] = {{0}};
+        for (int q = 0; q <= DRIFT; q++) for (int g = 0; g < 2; g++) { const int p = g ? before - q : before + q; near[g][q] = p < 0 || p >= t->m || p == s->pos[i] ? -1 : t->w[p]; }
+        double mean = 0, meang = 0, here = 0, hereg = 1, mean2 = 0, here2 = 1, meanp = 0, herep = 1; int nr_ = 0;
         for (int j = 0; j < nb; j++) {
             const int v = bag[j]; const double l = lift(f, depth, z, y, v); mean += l; if (v == x) here = l;
-            nu += v == up; nd += v == down; nr_ += v == rep;
+            nr_ += v == rep; for (int q = 0; q <= DRIFT; q++) { count[0][q] += v == near[0][q]; count[1][q] += v == near[1][q]; }
             if (gapped) { const double g = r->kind == 2 ? unit_lift(pz, f, y, v) : gap_lift(f, r->rev ? -d : d, y, v); meang += g; if (v == x) hereg = g;
                 if (near2) { const double g2 = gap_lift(f, r->rev ? -e : e, z, v); mean2 += g2; meanp += g * g2; if (v == x) { here2 = g2; herep = g * g2; } } }
         }
@@ -545,8 +551,7 @@ static Hit full_words(const Rule *r, const PNull *pz, const Txt *t, int f, const
         const double pT = (1 - FLOOR_W) * here / mean + FLOOR_W;
         double p[NC] = {gapped ? hereg / meang : 1, 1, 1, 1, 1, 1, 1};
         if (near2) { p[2] = here2 / mean2; p[6] = herep / meanp; }
-        if (nu) p[3] = (x == up ? .9 * nb / nu : 0) + .1;
-        if (nd) p[4] = (x == down ? .9 * nb / nd : 0) + .1;
+        for (int g = 0; g < 2; g++) { double e = 0; for (int q = 0; q <= DRIFT; q++) e += !count[g][q] ? 1 : x == near[g][q] ? (double)nb / count[g][q] : 0; p[3 + g] = .9 * e / (DRIFT + 1) + .1; }
         if (nr_) p[5] = (x == rep ? .9 * nb / nr_ : 0) + .1;
         double m = 0; for (int j = 0; j < NC; j++) m += w[j] * p[j];
         sum += log(pT / m); depth++;
@@ -717,12 +722,12 @@ static void list_passages(void) {
 }
 static int text_of(int w) { int a = 0, b = nt; while (b - a > 1) { int m = (a + b) / 2; if (tstart[m] <= w) a = m; else b = m; } return a; }
 
-typedef struct { double open, any; int cls; long lo, hi; } Found;
+typedef struct { double open, any; int cls; long lo, hi; int n; i32 unit[400]; } Found;   /* unit: the best open stretch as read */
 static void find(Th *th, const Rule *r, int text, const Txt *t, const Stream *s, Hit h, void *arg) {
-    (void)th; (void)r; (void)text; (void)t; Found *o = arg; long a = s->pos[h.a], b = s->pos[h.b - 1]; if (a > b) { long q = a; a = b; b = q; }
+    (void)th; (void)text; (void)t; Found *o = arg; long a = s->pos[h.a], b = s->pos[h.b - 1]; if (a > b) { long q = a; a = b; b = q; }
     if (b < o->lo || a > o->hi) return;
     if (h.score > o->any) { o->any = h.score; o->cls = h.cls; }
-    if (h.cls == OPEN && h.score > o->open) o->open = h.score;
+    if (h.cls == OPEN && h.score > o->open) { o->open = h.score; o->n = 0; for (int i = h.a; i < h.b && o->n < 400; i++) o->unit[o->n++] = r->unit ? s->w[i] : s->x[i]; }
 }
 static const int LEN[2][12] = {{12, 16, 20, 24, 28, 32, 36, 40, 50, 60, 80, 100}, {4, 6, 8, 10, 12, 15, 18, 22, 26, 30, 40, 60}};
 
@@ -778,7 +783,7 @@ static void plant_rule(Th *th, int ri, const Null *z, const PNull *pz) {
                 free(old); if (unit) { T.w = nw_; T.m = (int)m; } else { T.x = nx; T.n = (int)m; } L = m; base += nlo - lo; lo = nlo; hi = nhi;
             } else if (cond == 2) { drop(&T); continue; }
             if (unit) own_words(&T, th->tmp); else own_letters(&T);
-            Found o = {0, 0, 0, lo, hi};
+            Found o = {0, 0, 0, lo, hi, 0, {0}};
             if (r->kind == 2) { take_units(&th->s, r, &T, cut, k, from); run(th, r, z, pz, host, f, &T, find, &o); }
             else for (int off = cond == 2 ? -4 : 0; off <= (cond == 2 ? 4 : 0); off++) {
                 if (r->kind == 1) { if (base + off < 0) continue; take_growing(&th->s, r, &T, base + off); }
@@ -787,6 +792,7 @@ static void plant_rule(Th *th, int ri, const Null *z, const PNull *pz) {
             }
             if (th->cap - th->len < 4000) { th->cap = 2 * th->cap + 80000; th->buf = realloc(th->buf, th->cap); }
             th->len += sprintf(th->buf + th->len, "%s\t%s\t%s\t%d\t%d\t%d\t%d\t%d\t%.2f\t%.2f\t%s\t%d\t%d\n", FAM[r->fam], r->name, r->rev ? "back" : "forward", host, au, lang, n, cond, o.open, o.any, CLS[o.cls], src, unit ? 0 : (int)at[0]);
+            th->len--; th->len += sprintf(th->buf + th->len, "\t"); for (int i = 0; i < o.n; i++) th->len += sprintf(th->buf + th->len, i ? ",%d" : "%d", o.unit[i]); th->len += sprintf(th->buf + th->len, "\n");
             drop(&T);
         }
         free(at);

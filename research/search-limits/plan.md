@@ -113,3 +113,36 @@ A candidate counts as a passage only if two independent readers write out the sa
 - A hit is a pattern in a typed text until it is checked in a manuscript and read by people.
 - A null result covers these rules, in these typed texts, for passages of the limit or longer, in language like that of the two authors. It does not cover other rules, other spellings, hidden text in a changed alphabet, texts outside the collection, or the lines and pages of manuscripts.
 - Letter and word skips need every letter or word between the first and the last to be typed as the author wrote it. The slips condition measures how much that matters. The real rate of slips in these typed texts is not known.
+
+## Addendum A, 21 December 2026: development, and the frozen score
+
+The plan above was committed as `ce6142f4` before any real stream was scored. Then the real streams of fold 0 were scored four times while the program changed. The highest stretches of each group were printed and seen. Folds 1 to 4 were not scored, in the real order or under the control rules.
+
+**What was seen.** The first pass gave word stretches far above the null copies. They came from litanies of the Báb read at a skip close to the length of the refrain: BB00141 and BB00142 at every 32 to 35 words, BB00236 with the key الله. The rule walks slowly through the refrain, one or two words further each time. In the letter groups the real order gave no more high scores than the copies.
+
+**What was changed in [`scan.c`](scan.c).**
+
+1. *Refrain read askew, words.* The dull explanation now covers a word up to six places before or after the last one read, not only the word beside it.
+2. *The class Refrain, words.* It now counts steps that lead to a word found up to six places before or after the last one. Steps of six words or fewer cannot leave a phrase, so the longer steps decide, if there are at least four and they are at least a quarter of all.
+3. *Both explanations, letters and words.* The unit now read does not count as its own neighbour. Before, a step of one always looked like a refrain.
+
+The other rules, weights and classes are as in the plan.
+
+**Real order and copies in fold 0 after the changes.** Number of texts of fold 0 whose best open score is at least the value shown, in the real order and as a mean of five null copies (seeds 41 to 45, used only here).
+
+| Group | 12 | 14 | 16 | 18 | 20 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| L | 262 / 260.0 | 73 / 73.8 | 9 / 11.4 | 2 / 1.4 | 0 / 0.2 |
+| W | 62 / 48.2 | 13 / 6.4 | 5 / 0.4 | 0 / 0 | 0 / 0 |
+| P, letters | 1 / 0.4 | 0 / 0.2 | 0 / 0 | 0 / 0 | 0 / 0 |
+| P, words | 4 / 4.4 | 1 / 1.2 | 0 / 0.2 | 0 / 0.2 | 0 / 0 |
+| K, letters | 85 / 85.4 | 12 / 20.0 | 1 / 2.6 | 0 / 0 | 0 / 0 |
+| K, words | 82 / 95.4 | 38 / 36.8 | 17 / 12.4 | 7 / 3.6 | 2 / 0.8 |
+| G, letters | 224 / 219.4 | 50 / 56.4 | 15 / 9.4 | 2 / 1.2 | 0 / 0 |
+| G, words | 43 / 45.2 | 7 / 7.8 | 3 / 1.0 | 0 / 0 | 0 / 0 |
+
+W still has a few more texts at 14 to 16 than its copies. They are litanies again. The program is not tuned further. The control rules, which read the same litanies in the real order, will show whether this reaches the threshold.
+
+**Frozen.** The hashes of all files are in [`frozen.sha256`](frozen.sha256). [`plan.sha256`](plan.sha256) holds those of the first commit. From here the order is: null copies, thresholds, calibration, power, a commit of all three, and only then the real streams of all folds.
+
+While the null copies ran, one thing was added to `scan.c` that touches no score: planted passages are written out as the program recovered them, for the reading kit.
