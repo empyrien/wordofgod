@@ -64,10 +64,6 @@ def compare(order, digits, books):
         if pin in ("BB00005", "BH00181"):
             chosen = ln
         shorter += int(any(t in indices for t in runs))
-    # Any work left out has at most five distinct slots, hence cannot affect
-    # this maximum or supply any of the admissible short runs.
-    if maximum < 6:
-        return None
     return maximum, " ".join(best), chosen, shorter
 
 
@@ -87,8 +83,10 @@ def main(home, out):
         for auth in ("BB", "BH"):
             books = samples[auth]
             findings = compare(order, digits, books)
-            if not findings:
-                findings = compare_all(order, digits, books, fewer[auth])
+            # A work with five or fewer distinct words can change the
+            # maximum or the tied winners only when this score is below six.
+            if findings[0] < 6:
+                findings = compare(order, digits, books | fewer[auth])
             best, pins, selected, shorter = findings
             comparisons.append(
                 dict(
@@ -118,27 +116,6 @@ def main(home, out):
     c.save(out / "ranks.json", stats)
     c.write(out / "orders.csv", comparisons)
     return stats
-
-
-def compare_all(order, digits, books, fewer):
-    # Include low-diversity works whenever the more varied works score below six.
-    ranking = {s: k for k, s in enumerate(order, 1)}
-    best = 0
-    winners = []
-    runs = list(sequences(digits))
-    shorter = 0
-    for pin, seq in (books | fewer).items():
-        ids = bytes(ranking[k] for k in seq)
-        n = length(ids)
-        if pin in ("BB00005", "BH00181"):
-            selected = n
-        if n > best:
-            winners = []
-            best = n
-        if n == best:
-            winners.append(pin)
-        shorter += int(any(pattern in ids for pattern in runs))
-    return best, " ".join(winners), selected, shorter
 
 
 if __name__ == "__main__":
