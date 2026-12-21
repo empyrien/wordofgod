@@ -1,0 +1,333 @@
+{
+  "panels": {
+    "AB": {
+      "paragraphs": 41688,
+      "words": 1867763,
+      "works": 10908
+    },
+    "BB": {
+      "paragraphs": 27642,
+      "words": 1490020,
+      "works": 617
+    },
+    "BH": {
+      "paragraphs": 75732,
+      "words": 3881339,
+      "works": 11417
+    },
+    "SA": {
+      "paragraphs": 8862,
+      "words": 1951789,
+      "works": 150
+    },
+    "SK": {
+      "paragraphs": 13580,
+      "words": 2392778,
+      "works": 149
+    }
+  },
+  "references": {
+    "Bible": {
+      "citing_counts": {
+        "AB3": {
+          "adjoining": 12,
+          "citations": 492,
+          "eligible_before_dedup": 1225,
+          "excluded": 0,
+          "no_omitted_side": 8,
+          "overlapping": 48,
+          "shared_citing_windows": 1170
+        },
+        "AB4": {
+          "adjoining": 13,
+          "citations": 70,
+          "eligible_before_dedup": 99,
+          "excluded": 0,
+          "no_omitted_side": 8,
+          "overlapping": 6,
+          "shared_citing_windows": 72
+        },
+        "AB5": {
+          "adjoining": 13,
+          "citations": 37,
+          "eligible_before_dedup": 52,
+          "excluded": 0,
+          "no_omitted_side": 8,
+          "overlapping": 1,
+          "shared_citing_windows": 29
+        },
+        "BB3": {
+          "adjoining": 0,
+          "citations": 1518,
+          "eligible_before_dedup": 10435,
+          "excluded": 10,
+          "no_omitted_side": 0,
+          "overlapping": 126,
+          "shared_citing_windows": 9899
+        },
+        "BB4": {
+          "adjoining": 0,
+          "citations": 106,
+          "eligible_before_dedup": 304,
+          "excluded": 0,
+          "no_omitted_side": 0,
+          "overlapping": 11,
+          "shared_citing_windows": 164
+        },
+        "BB5": {
+          "adjoining": 0,
+          "citations": 6,
+          "eligible_before_dedup": 50,
+          "excluded": 0,
+          "no_omitted_side": 0,
+          "overlapping": 2,
+          "shared_citing_windows": 3
+        },
+        "BH3": {
+          "adjoining": 11,
+          "citations": 1373,
+          "eligible_before_dedup": 13255,
+          "excluded": 49,
+          "no_omitted_side": 9,
+          "overlapping": 113,
+          "shared_citing_windows": 11801
+        },
+        "BH4": {
+          "adjoining": 11,
+          "citations": 170,
+          "eligible_before_dedup": 720,
+          "excluded": 15,
+          "no_omitted_side": 9,
+          "overlapping": 10,
+          "shared_citing_windows": 213
+        },
+        "BH5": {
+          "adjoining": 11,
+          "citations": 54,
+          "eligible_before_dedup": 156,
+          "excluded": 11,
+          "no_omitted_side": 9,
+          "overlapping": 3,
+          "shared_citing_windows": 87
+        },
+        "SA3": {
+          "adjoining": 0,
+          "citations": 2015,
+          "eligible_before_dedup": 7847,
+          "excluded": 18,
+          "no_omitted_side": 0,
+          "overlapping": 143,
+          "shared_citing_windows": 7771
+        },
+        "SA4": {
+          "adjoining": 0,
+          "citations": 153,
+          "eligible_before_dedup": 278,
+          "excluded": 0,
+          "no_omitted_side": 0,
+          "overlapping": 16,
+          "shared_citing_windows": 107
+        },
+        "SA5": {
+          "adjoining": 0,
+          "citations": 7,
+          "eligible_before_dedup": 8,
+          "excluded": 0,
+          "no_omitted_side": 0,
+          "overlapping": 0,
+          "shared_citing_windows": 6
+        },
+        "SK3": {
+          "adjoining": 0,
+          "citations": 1950,
+          "eligible_before_dedup": 8365,
+          "excluded": 12,
+          "no_omitted_side": 0,
+          "overlapping": 151,
+          "shared_citing_windows": 7526
+        },
+        "SK4": {
+          "adjoining": 0,
+          "citations": 134,
+          "eligible_before_dedup": 292,
+          "excluded": 0,
+          "no_omitted_side": 0,
+          "overlapping": 17,
+          "shared_citing_windows": 136
+        },
+        "SK5": {
+          "adjoining": 0,
+          "citations": 7,
+          "eligible_before_dedup": 9,
+          "excluded": 0,
+          "no_omitted_side": 0,
+          "overlapping": 0,
+          "shared_citing_windows": 1
+        }
+      },
+      "shared_seeds": {
+        "3": 26819,
+        "4": 15170,
+        "5": 9723
+      },
+      "unique_seeds": {
+        "3": 294204,
+        "4": 302502,
+        "5": 286596
+      },
+      "verses": 31104,
+      "words": 433830
+    },
+    "Quran": {
+      "citing_counts": {
+        "AB3": {
+          "adjoining": 33,
+          "citations": 780,
+          "eligible_before_dedup": 3306,
+          "excluded": 0,
+          "no_omitted_side": 91,
+          "overlapping": 31,
+          "shared_citing_windows": 3403
+        },
+        "AB4": {
+          "adjoining": 29,
+          "citations": 455,
+          "eligible_before_dedup": 1804,
+          "excluded": 0,
+          "no_omitted_side": 67,
+          "overlapping": 15,
+          "shared_citing_windows": 1073
+        },
+        "AB5": {
+          "adjoining": 25,
+          "citations": 301,
+          "eligible_before_dedup": 886,
+          "excluded": 0,
+          "no_omitted_side": 48,
+          "overlapping": 7,
+          "shared_citing_windows": 434
+        },
+        "BB3": {
+          "adjoining": 102,
+          "citations": 2158,
+          "eligible_before_dedup": 20062,
+          "excluded": 0,
+          "no_omitted_side": 221,
+          "overlapping": 152,
+          "shared_citing_windows": 44380
+        },
+        "BB4": {
+          "adjoining": 82,
+          "citations": 1317,
+          "eligible_before_dedup": 10560,
+          "excluded": 0,
+          "no_omitted_side": 179,
+          "overlapping": 79,
+          "shared_citing_windows": 14002
+        },
+        "BB5": {
+          "adjoining": 61,
+          "citations": 864,
+          "eligible_before_dedup": 4642,
+          "excluded": 0,
+          "no_omitted_side": 131,
+          "overlapping": 36,
+          "shared_citing_windows": 3351
+        },
+        "BH3": {
+          "adjoining": 36,
+          "citations": 1347,
+          "eligible_before_dedup": 16833,
+          "excluded": 25,
+          "no_omitted_side": 83,
+          "overlapping": 96,
+          "shared_citing_windows": 35322
+        },
+        "BH4": {
+          "adjoining": 33,
+          "citations": 613,
+          "eligible_before_dedup": 6461,
+          "excluded": 10,
+          "no_omitted_side": 61,
+          "overlapping": 45,
+          "shared_citing_windows": 10878
+        },
+        "BH5": {
+          "adjoining": 25,
+          "citations": 335,
+          "eligible_before_dedup": 2995,
+          "excluded": 5,
+          "no_omitted_side": 38,
+          "overlapping": 16,
+          "shared_citing_windows": 2434
+        },
+        "SA3": {
+          "adjoining": 234,
+          "citations": 2217,
+          "eligible_before_dedup": 12358,
+          "excluded": 0,
+          "no_omitted_side": 416,
+          "overlapping": 102,
+          "shared_citing_windows": 11933
+        },
+        "SA4": {
+          "adjoining": 181,
+          "citations": 1572,
+          "eligible_before_dedup": 7019,
+          "excluded": 0,
+          "no_omitted_side": 332,
+          "overlapping": 64,
+          "shared_citing_windows": 3681
+        },
+        "SA5": {
+          "adjoining": 128,
+          "citations": 1206,
+          "eligible_before_dedup": 4942,
+          "excluded": 0,
+          "no_omitted_side": 233,
+          "overlapping": 46,
+          "shared_citing_windows": 1315
+        },
+        "SK3": {
+          "adjoining": 283,
+          "citations": 2257,
+          "eligible_before_dedup": 16363,
+          "excluded": 0,
+          "no_omitted_side": 412,
+          "overlapping": 128,
+          "shared_citing_windows": 15893
+        },
+        "SK4": {
+          "adjoining": 219,
+          "citations": 1653,
+          "eligible_before_dedup": 9958,
+          "excluded": 0,
+          "no_omitted_side": 335,
+          "overlapping": 87,
+          "shared_citing_windows": 5275
+        },
+        "SK5": {
+          "adjoining": 165,
+          "citations": 1291,
+          "eligible_before_dedup": 7135,
+          "excluded": 0,
+          "no_omitted_side": 243,
+          "overlapping": 64,
+          "shared_citing_windows": 1853
+        }
+      },
+      "shared_seeds": {
+        "3": 5989,
+        "4": 3725,
+        "5": 2315
+      },
+      "unique_seeds": {
+        "3": 46989,
+        "4": 49126,
+        "5": 47684
+      },
+      "verses": 6236,
+      "words": 77429
+    }
+  }
+}
