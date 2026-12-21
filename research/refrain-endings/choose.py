@@ -9,8 +9,10 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 R = HERE.parent
+previous_path = sys.path[:]
 sys.path.insert(0, str(R / "when-four-hundred"))
 import corpus as c  # noqa: E402
+sys.path[:] = previous_path
 
 SPLITS = ("first", "reserve")
 LANGUAGES = ("Ara", "Per")
