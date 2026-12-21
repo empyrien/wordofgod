@@ -297,10 +297,10 @@ summary["transfer_all"] = counts(transfer)
 summary["transfer_first"] = counts(first)
 summary["transfer_all_110"] = counts([r for r in transfer if r["variable_sum"] == 110])
 summary["transfer_first_110"] = counts([r for r in first if r["variable_sum"] == 110])
-w, l = summary["transfer_first"]["wins"], summary["transfer_first"]["losses"]
+w, losses = summary["transfer_first"]["wins"], summary["transfer_first"]["losses"]
 summary["transfer_first"]["one_sided_p"] = sum(
-    comb(w + l, k) for k in range(w, w + l + 1)
-) / 2 ** (w + l)
+    comb(w + losses, k) for k in range(w, w + losses + 1)
+) / 2 ** (w + losses)
 specific_groups = defaultdict(list)
 for row in specific:
     scope = "known" if row["known"] else "other"
