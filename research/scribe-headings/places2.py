@@ -101,6 +101,9 @@ def main(folder, mode="pilot", *chosen):
         table("pilot-2.csv", rows)
     else:
         start = len(rows)
+        with open(HERE / "readings-2.json", encoding="utf-8") as f:
+            opened = {r["place"] for r in json.load(f)["readings"]}
+        seen = {r["pin"] for r in rows if r["place"] in opened}  # pilot places that were never opened may come up again
         for v in chosen:
             for page in sorted(volumes[v]):
                 here = [x for x in volumes[v][page] if x[1] not in seen]

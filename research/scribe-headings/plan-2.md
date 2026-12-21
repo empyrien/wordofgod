@@ -71,3 +71,44 @@ If prediction 4 fails, headings over silent tablets are not a safe guide to the 
 One language model reads each page once. A name in a heading says who the scribe believed the tablet was for. It does not tell which of several people of that name is meant. The volumes are chosen because they have headings, so their share is not the share of the 768.
 
 Later changes go in dated addenda below. Nothing above is rewritten.
+
+## Addendum, 21 December 2026, after the pilot, before the key was opened
+
+**Result of the pilot.** Share of the pilot tablets found with a heading that names someone:
+
+| Volume | Yes | Found | Volume | Yes | Found |
+|---|---|---|---|---|---|
+| INBA 19 | 5 | 6 | INBA 34 | 0 | 4 |
+| INBA 18 | 5 | 6 | INBA 51 | 0 | 4 |
+| INBA 36 | 4 | 6 | INBA 73 | 0 | 4 |
+| INBA 32 | 4 | 6 | INBA 41 | 0 | 4 |
+| INBA 15 | 4 | 6 | INBA 48 | 0 | 4 |
+| INBA 26 | 4 | 6 | INBA 49 | 0 | 4 |
+| INBA 71 | 3 | 6 | INBA 35 | 0 | 4 |
+| INBA 23 | 3 | 6 | INBA 65 | 0 | 4 |
+| INBA 84 | 3 | 6 | INBA 61 | 0 | 4 |
+| INBA 27 | 3 | 6 | INBA 30 | 0 | 4 |
+| INBA 38 | 1 | 6 | | | |
+
+Ten volumes were dropped early. INBA 38 stays below one in three. The order of reading is INBA 19, 18, 36, 32, 15, 26, 71, 23, 84, 27. INBA 15 and 26 are equal in both numbers, so the order of the list above decides.
+
+**Finding the page.**
+
+- Most of these volumes show two leaves on each scan. The places are found by the leaf number, as in the first batch, so one linked page can need two scans.
+- A page view is a scan whose picture was looked at. The viewer page of each volume was opened once to read the address of its pictures. That is not counted.
+- INBA 34 has 342 leaves on half as many scans. A link to a later page opens the last scan.
+
+**What counts as a heading.**
+
+- In INBA 71, 38 and 84 the scribe often puts the name into a gap in the last line of the text before. This counts as the heading of the text that follows.
+- In INBA 36 a heading can be split by the invocation, one half on each side. It is copied with … in the middle.
+- «توقیع» (epistle) stands in the margin beside every text seen in INBA 73, and running numbers stand over the texts of INBA 51. Both are **other**.
+- «۱۵۲» after a prayer and «مقابله شد» (collated) belong to the text before and are not headings.
+- A remark that a deposit arrived, or that the original is in a certain hand, is **other**.
+
+**Pilot tablets on a page without a silent tablet.** The plan asks only for yes or no. The heading was copied all the same where it could be read.
+
+**Two flaws in the script.**
+
+- The draw was to leave out shelfmarks with an x. It missed those with a line number before the x, such as INBA30:117.09x. Two were drawn. One, INBA49:218b.12x, was read and is one of the four that INBA 49 was dropped by. The other was not reached.
+- Pilot places that were never opened, because their volume was dropped, would have been skipped in step 2 as if they had been read. [`places2.py`](places2.py) now lets them come up again in another volume.
