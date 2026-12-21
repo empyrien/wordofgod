@@ -135,3 +135,9 @@ Ten volumes were dropped early. INBA 38 stays below one in three. The order of r
 **The volumes repeat each other.** INBA 15 and INBA 26 hold some of the same texts one after the other with the same headings, and so do INBA 19 and INBA 32. Two volumes with the same heading are therefore not two independent witnesses.
 
 **A slip in the pilot.** For INBA 30 I listed which of the places were pilot places when I decided to drop it. All its pages had been looked at by then, except two scans.
+
+## Third addendum, 21 December 2026: the second reader of this batch
+
+A second instance of the same language model read the 18 places of `kit-3.json` without the first readings, the key or this study's other files. It was not told how many places had a heading. It said that the commit titles it was shown at the start told it nothing about them. Its readings are in [`reader-3.json`](reader-3.json).
+
+**Afterwards, and not blind:** the headings of BH01251 and BH02605 were looked at a third time on the enlarged page, with both readings known, because they give an occasion and the catalogue has no closer date for either tablet than “1290 or earlier”. No reading, class or count was changed.

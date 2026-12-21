@@ -4,7 +4,7 @@ The catalogue of the Partial Inventory gives no recipient for 2,541 tablets of B
 
 **Result: where the catalogue is silent, the manuscript is nearly always silent too. 260 silent tablets were found and read, about a third of the 768. Only 10 have a heading that gives a person, an occasion or a title, and only 6 of these name a person. This is not because the scribes wrote no headings. In the three volumes read most fully, leaving out the test pages, 46 of 70 controls have one, but only 7 of 96 silent tablets. Where a heading does name someone, it can be trusted as the scribe’s view: at all 90 controls that could be compared, it fits the catalogue’s recipient in full or in part.**
 
-All readings are by a language model, Claude Opus 5.6. **No person has checked them.** The places for second readers’ results are marked below.
+All readings are by a language model, Claude Opus 5.6. **No person has checked them.** A second reading, by another instance of the same model without sight of the first, found [the same ten headings](#second-reader-of-batch-two) and none where the first had found none.
 
 ## Silent tablets with a heading
 
@@ -117,13 +117,35 @@ At BH08904 the second reading is better. It explains «بدیعا» and fits the
 
 ## Second reader of batch two
 
-<!-- SECOND READER, BATCH TWO: START. To be filled in after the blind reading of kit-3.json. -->
-**Place kept for the results.** [`kit-3.json`](kit-3.json) has the nine silent headings of batch two and nine places without one, from the same volumes, shuffled and without any reading. The reader follows the [earlier instructions](../recipient-clues/reader-instructions.md) and must not see this page, the readings, the results, `named.csv` or any key.
-<!-- SECOND READER, BATCH TWO: END -->
+A second instance of the same model read 18 places: the nine silent headings of this batch and nine places without one from the same volumes, shuffled ([`kit-3.json`](kit-3.json)). It was not told how many had a heading. **It found a heading at the same nine places and none at the other nine** ([`reader-3.json`](reader-3.json)).
+
+| Tablet | First reading | Second reading |
+| --- | --- | --- |
+| BH01622 | «ملا جعفر کاشی» | the same |
+| BH05525 | «شمس جهان» | the same, with broken strokes farther along the line that may not belong to it |
+| BH08521 | «ورقه ضلع جناب افنان ابوالحسن الذی حضر و فاز» | the same |
+| BH09411 | «جمالیّه» | the same |
+| BH04542 | «تا   اللّه علیه بهآء اللّه» | the same, with the same gap |
+| BH01644 | «در هنگام سفر … بعراق نوشته شد» | the same |
+| BH03616 | «جناب … لا؟ میرزا نصراللّه؟ … […]» | «جناب … لا؟ میرزا نصر الله فی؟ الطا؟» |
+| BH01251 | «وصیت؟ نامه که بهنگام اراده […] نوشته شد» | «وسیت نامه که بهنگام اراده هجر؟ نوشته شد» |
+| BH02605 | «در […] ایشانرا […] نوشته شد» | «در هنگامیکه ایشانرا از خانقاه؟ بیرون؟ […] انجمله؟ نوشته شد» |
+
+Both readers are the same model, so they may share a mistake. That they agree on a name shows that the letters can be read, not who the person was.
+
+## Three headings that say when
+
+The catalogue dates BH01251 and BH02605 only as “1290 or earlier”. Their headings could say more. I looked at both lines again, enlarged and knowing both readings, so what follows is a lead and not a test.
+
+- **BH01251: a farewell.** The word after «اراده» has a ه, a ج with its dot below and a ر. I read «هجر», departure: “A testament that was written at the time of the intention to depart.” The scribe spells the first word with س. The text fits. It urges its readers to keep “what is written in the testaments before and after”, and closes with «انّا للّه و انّا الیه راجعون». The heading does not say which departure.
+- **BH02605: not settled.** “When they […] him from […]” is likely. The ink of the next words is broken. The second reader's «خانقاه», a Sufi lodge, is a guess, and I could not confirm it: the end of the word looks more like «ـله». It should not be used for a date.
+- **BH01644: fits the catalogue.** This is the Tablet of the Nightingale of Bereavement, which the catalogue places late in the Baghdad years, 1860 to 1863. «بعراق» can also mean “in Iraq”. The heading then says: written in Iraq at the time of the journey.
+
+The catalogue lists a second copy of BH02605, in the National Library of Iran (NLAI_BH1.338). It was not opened. If it has the same heading in better ink, that would settle the words.
 
 ## Limits
 
-- One language model read each page, most of them once. A faint heading may have been missed. A careless look leaves the same record as an empty page.
+- One language model read each page, most of them once. A second instance reread 41 places. A faint heading may have been missed. A careless look leaves the same record as an empty page.
 - The volumes were not drawn at random. Those with headings were chosen on purpose, so no share here is the share of the 768.
 - Several volumes repeat each other, such as INBA 15 and 26, or 19 and 32. They are not independent.
 - The comparison with the catalogue was made by the same reader, with the key open. “In part” is generous.
@@ -140,9 +162,9 @@ The addenda in [`plan.md`](plan.md) and [`plan-2.md`](plan-2.md) were written be
 
 ## Files
 
-**Batch one:** [`plan.md`](plan.md) · [`places.py`](places.py), [`elsewhere.py`](elsewhere.py), [`score.py`](score.py), [`kit2.py`](kit2.py) · [`places.csv`](places.csv), [`kit.json`](kit.json), [`key.json`](key.json) · [`readings.json`](readings.json) · [`compared.json`](compared.json), [`results.csv`](results.csv), [`results.json`](results.json), [`elsewhere.csv`](elsewhere.csv) · [`kit-2.json`](kit-2.json), [`kit-2-key.json`](kit-2-key.json), made with `python3 kit2.py 20`
+**Batch one:** [`plan.md`](plan.md) · [`places.py`](places.py), [`elsewhere.py`](elsewhere.py), [`score.py`](score.py), [`kit2.py`](kit2.py) · [`places.csv`](places.csv), [`kit.json`](kit.json), [`key.json`](key.json) · [`readings.json`](readings.json) · [`compared.json`](compared.json), [`results.csv`](results.csv), [`results.json`](results.json), [`elsewhere.csv`](elsewhere.csv) · [`kit-2.json`](kit-2.json), [`kit-2-key.json`](kit-2-key.json), made with `python3 kit2.py 20`, [`reader-2.json`](reader-2.json)
 
-**Batch two:** [`plan-2.md`](plan-2.md) · [`places2.py`](places2.py), [`rest.py`](rest.py), [`score2.py`](score2.py), [`kit3.py`](kit3.py) · [`pilot-2.csv`](pilot-2.csv), [`places-2.csv`](places-2.csv), [`reading-kit-2.json`](reading-kit-2.json), [`key-2.json`](key-2.json) · [`readings-2.json`](readings-2.json), with every page view in order · [`compared-2.json`](compared-2.json), [`results-2.csv`](results-2.csv), [`results-2.json`](results-2.json), [`rest.csv`](rest.csv) · [`kit-3.json`](kit-3.json), [`kit-3-key.json`](kit-3-key.json)
+**Batch two:** [`plan-2.md`](plan-2.md) · [`places2.py`](places2.py), [`rest.py`](rest.py), [`score2.py`](score2.py), [`kit3.py`](kit3.py) · [`pilot-2.csv`](pilot-2.csv), [`places-2.csv`](places-2.csv), [`reading-kit-2.json`](reading-kit-2.json), [`key-2.json`](key-2.json) · [`readings-2.json`](readings-2.json), with every page view in order · [`compared-2.json`](compared-2.json), [`results-2.csv`](results-2.csv), [`results-2.json`](results-2.json), [`rest.csv`](rest.csv) · [`kit-3.json`](kit-3.json), [`kit-3-key.json`](kit-3-key.json), [`reader-3.json`](reader-3.json)
 
 **Both:** [`named.csv`](named.csv), the ten silent tablets with a heading.
 
