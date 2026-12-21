@@ -10,7 +10,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 R = HERE.parent
 sys.path.insert(0, str(R / "when-four-hundred"))
-import corpus as c
+import corpus as c  # noqa: E402
 
 SPLITS = ("first", "reserve")
 LANGUAGES = ("Ara", "Per")

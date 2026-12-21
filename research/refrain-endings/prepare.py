@@ -23,19 +23,10 @@ def tokens(raw):
     while i < len(unjoined):
         term, n, j = unjoined[i]
         start = n, j
-        while term == "و" and i < len(unjoined) - 1:
+        while unjoined[i][0] == "و" and i + 1 < len(unjoined):
             i += 1
             more, n, j = unjoined[i]
             term += more
-            if more != "و":
-                break
-            # Handle arbitrarily many sequential waw tokens.
-            while i < len(unjoined) - 1 and unjoined[i][0] == "و":
-                i += 1
-                more, n, j = unjoined[i]
-                term += more
-                if more != "و":
-                    break
         i += 1
         full.append(term)
         location.append(
@@ -64,21 +55,6 @@ def intervals(seq):
 
 def source(folder, selected):
     lang, fam, ledger, exclude = manifest()
-    pool = {
-        t: sorted(
-            [
-                k
-                for k in lang
-                if k.startswith("BH")
-                and k == fam[k]
-                and k not in exclude
-                and k not in selected
-                and lang[k] == t
-            ],
-            key=lambda k: digest("plain21/" + k),
-        )
-        for t in LANGUAGES
-    }
     # Keep at most the eight current best-ranked genuine fragments in each language.
     real = {t: [] for t in LANGUAGES}
     found = {}
