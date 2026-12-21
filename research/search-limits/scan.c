@@ -551,6 +551,7 @@ static Hit full_words(const Rule *r, const PNull *pz, const Txt *t, int f, const
         const double pT = (1 - FLOOR_W) * here / mean + FLOOR_W;
         double p[NC] = {gapped ? hereg / meang : 1, 1, 1, 1, 1, 1, 1};
         if (near2) { p[2] = here2 / mean2; p[6] = herep / meanp; }
+        if (r->kind == 0 && d == 1 && e == 2) p[0] = p[6] = pT;      /* key steps of one: three words running are ordinary prose, not evidence */
         for (int g = 0; g < 2; g++) { double e = 0; for (int q = 0; q <= DRIFT; q++) e += !count[g][q] ? 1 : x == near[g][q] ? (double)nb / count[g][q] : 0; p[3 + g] = .9 * e / (DRIFT + 1) + .1; }
         if (nr_) p[5] = (x == rep ? .9 * nb / nr_ : 0) + .1;
         double m = 0; for (int j = 0; j < NC; j++) m += w[j] * p[j];

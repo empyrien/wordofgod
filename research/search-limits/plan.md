@@ -146,3 +146,11 @@ W still has a few more texts at 14 to 16 than its copies. They are litanies agai
 **Frozen.** The hashes of all files are in [`frozen.sha256`](frozen.sha256). [`plan.sha256`](plan.sha256) holds those of the first commit. From here the order is: null copies, thresholds, calibration, power, a commit of all three, and only then the real streams of all folds.
 
 While the null copies ran, one thing was added to `scan.c` that touches no score: planted passages are written out as the program recovered them, for the reading kit.
+
+## Addendum B, 21 December 2026: one change after the freeze, made on null copies only
+
+The code was frozen in commit `d71dee06`. While the null copies ran, copies 1 to 4 showed very high scores for key-word steps in words, up to 29. Nearly all came from one key, بهاء (2, 5, 1, 1). Its two steps of one read three words in a row, which is ordinary prose, and the dull explanations had no part for that.
+
+Since then `scan.c` says: when a key's steps read three words running, the language model itself counts as a dull explanation at that word. This touches only the group K in words. No real stream had been scored since the freeze, and none of folds 1 to 4 at any time. Two versions were compared on copies 2 to 4 and on plants. The one kept raised the share of planted passages found at 40 words from 51% to 65%, because the threshold falls.
+
+The null copies already made keep their rows for the other seven groups. The K rows of all 30 copies were made again with the new code.
