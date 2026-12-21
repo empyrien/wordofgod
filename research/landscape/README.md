@@ -4,6 +4,12 @@
 
 [Every series in one line](map.md) · [Study plans](plans.md) · [Method ledger](../methods.md) · [Detailed tests](../test-register.md) · [How to judge a new reading](../../READING.md)
 
+## Can a numerical match supply a word?
+
+* **The missing step.** The Báb often places the word for ruby halfway across a double interval. [All 39 first examples](../four-realms/README.md) reduce to nine groups with a conservative overlap check. The two later digital exceptions add a ت worth 400. The [Princeton pages](../four-realms/witnesses.md) lack it.
+* **A pair survives a change of order.** In Bahá’u’lláh’s Súriy-i-Haykal the word for ruby still precedes the human realm among five nouns. [Both total 548](../four-realms/numbers.md). The value and the ending identify a partner in each collected vocabulary. In 31 other first examples in Bahá’u’lláh this did not lead to a new occurrence together.
+* **What continued?** [Two short readings of refrain endings](../refrain-endings/README.md) looked coherent. Neither continued. The same readers accepted all sixteen longer samples of continuous prose. The shorter test missed too many real fragments to give a general verdict. [Extra words in parallels](../extra-words/README.md) and [the next clause](../parallel-clause/README.md) also yielded no new passage.
+
 ## When does the four hundred change direction?
 
 * **Where direction is explicit.** The Báb’s [table of seven numbers](../when-four-hundred/rain.md) places 4, 40 and 44 four positions from 404, 440 and 444. He also speaks of [each of two nouns coming after the other](../when-four-hundred/nouns.md). We could not transfer that order to new sentences.
@@ -28,7 +34,7 @@
 
 ## What the six pull requests changed
 
-[What was rerun and retained](../review-december/README.md) · [All 221 series](map.md)
+[What was rerun and retained](../review-december/README.md) · [All 227 series](map.md)
 
 * **A usable check on order.** Learn the distribution of word endings in the Báb’s *Five Modes*. Given four unlabeled sections of a gate in the *Book of Names*, the model restores all four in [96 of 112 cases](../voice-order/README.md). With the boundary removed it finds the exact cut between sections three and four in **zero**. The predicted change of voice occurs at 169 of 200 prayer openings in Arabic works by Bahá’u’lláh. Kāf alone does as well or better.
 * **A warning about numerical matches.** [Four letter values used as word positions](../four-amounts/README.md) give 35 attested Arabic word pairs against 35.27 expected by shuffling. A promising result between neighboring gates was isolated afterwards and still lacks enough independent material to retest.
@@ -60,7 +66,7 @@
 
 This is an editorial ranking for the task of recovering language. It favors a rule that specifies **what to take, in which order, and where to stop**, with an independent check. A result can rank highly even if the underlying text has long been known. The linked records include the misses. No claim of historical priority is implied.
 
-1. **The third of the Báb’s six prayers spells the headings of all six.** In nineteen paired petitions, read the letter after **بـ** in each attribute. Both halves give **فرد حي قيوم حكم عدل قدوس**. The last three names belong to prayers still to come. The headings supply the spaces. An image check supports all 38 initials, but only 37 of the expected 38 written verbs. This is one example, found during a broad search. [See all nineteen pairs](../letter-streams/six.md) · [Princeton 194v–195r](https://iiif-cloud.princeton.edu/iiif/2/af%2Fb6%2F36%2Fafb636c4884f4173a4d6b6ea1fda6127%2Fintermediate_file/full/full/0/default.jpg)
+1. **The third of the Báb’s six prayers appears to spell the headings of all six.** In nineteen paired petitions, read the letter after **بـ** in each attribute. The leading transcription of both halves gives **فرد حي قيوم حكم عدل قدوس**. The headings supply the spaces. The last three names belong to prayers still to come. [Two further readings](../paired-petitions/manuscript.md) confirm the groups but differ at initials in groups 4, 5 and 10. This is one manuscript example identified in a broad search. [See all nineteen pairs](../letter-streams/six.md) · [Princeton 194v–195r](https://iiif-cloud.princeton.edu/iiif/2/af%2Fb6%2F36%2Fafb636c4884f4173a4d6b6ea1fda6127%2Fintermediate_file/full/full/0/default.jpg)
 2. **Four addresses in a Tablet of Bahá’u’lláh spell the name of the person commemorated.** Read the letters explicitly named after **ان یا** in order. **م ه د ی** gives Mihdí. The name was recorded before checking the context, and Shoghi Effendi had already identified him. The predicted second spelling failed. The four addresses stay in order across different paragraph divisions. [Arabic](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/138668453/1#894735078) · [Prior identification](https://www.bahai.org/r/838238406) · [Test](../order/README.md)
 3. **The question and answer use the same fifteen letters.** Including the terminal tāʾ gives identical inventories and a check on 698. The [Báb’s example](../order/anagram.md) leaves 96 possible assignments of repeated letters. [The new comparison](../alignments/question.md) failed to reproduce the order. The name of the circle in the other passage is uncertain.
 4. **Two calculations explain a letter at a specified place.** Count Muḥammad, add 40 and 3 to reach 135. Then 10 × 13 reaches the first four letters of Fāṭima. The remaining 5 is the final hāʾ the Báb describes. [Three scans and the alternative spellings](../alignments/remainder.md) show both the strength and the limit of the calculation. The name is visible in the passage.

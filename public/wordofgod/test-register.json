@@ -19467,5 +19467,329 @@
         "evidence": "https://github.com/empyrien/wordofgod/blob/980058bb1ef8a0bdbc920f171dc09396109f3912/research/when-four-hundred/requests/replication/README.md"
       }
     ]
+  },
+  {
+    "title": "Two halves and a middle noun in prayers",
+    "note": "Reanalysis of already surveyed sources. Distinguish a possible copy gap from the recovery of language.",
+    "rows": [
+      {
+        "method": "manuscript-layout",
+        "assessment": "observed",
+        "test": "Do two new readers see the same nineteen groups in the third prayer?",
+        "outcome": "Nineteen groups, three disputed initials",
+        "observation": "Both readers found the paired groups. They differ on at least one initial in groups 4, 5 and 10. A comparison to the previous spread supports keeping حقك provisionally at group 10.",
+        "statistic": "One physical witness. The readers agreed on 17/19 first initials, 17/19 middle and 16/19 final initials.",
+        "prior": "The six-name reading was in the archive. This recheck qualifies its certainty",
+        "attribution": "Codex with separate AI research assignments, December 2026. See the linked decision record.",
+        "significance": "Image comparison",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/manuscript.md"
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "not-testable",
+        "test": "Can the grammar of repeated petitions carry an unknown reading across nineteen pairs?",
+        "outcome": "No qualifying sequence in Bahá’u’lláh",
+        "observation": "A matched run must have nineteen adjacent first and totality petitions. The two isolated hits reflect the same Dawn Prayer formula. No record offered even two candidate final attributes.",
+        "statistic": "11,677 Bahá’u’lláh and 651 Báb inventory records, plus 14 official volumes. No new reading reached the blind comparison.",
+        "prior": "An earlier ending search had flagged sparse material. This test paired the halves and included updated texts",
+        "attribution": "Codex with separate AI research assignments, December 2026. See the linked decision record.",
+        "significance": "Eligibility only",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/README.md"
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "no-support",
+        "test": "Do three occurrences in each Light prayer recover more abjad initials than the last word alone?",
+        "outcome": "107 correct against 109",
+        "observation": "The middle word helps when a prefix is missing. In the Red prayer the majority gives ذ where the expected initial is ز. Repetitions are mostly copies.",
+        "statistic": "112 positions in four related prayers. The specified vote gave one wrong letter and four blanks. Shifting the middle reduced the total to 70 correct at every nonzero offset.",
+        "prior": "The alphabet and earlier 109 were documented. This within-row vote is a reanalysis",
+        "attribution": "Codex with separate AI research assignments, December 2026. See the linked decision record.",
+        "significance": "No advantage over the earlier reading",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/README.md"
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "observed",
+        "test": "How much did excluding إذ before كل cost the three-position vote?",
+        "outcome": "Three positions recovered after inspection",
+        "observation": "Recognizing this connector restored first-position candidates in Yellow and a useful first position in Red. Three of four prayers then supplied 28 correct letters. Red retained one gap and one error.",
+        "statistic": "110/112, after 107/112 in the planned test. No fresh hypothesis test.",
+        "prior": "The connector was visible before planning and missed by the parser",
+        "attribution": "Codex with separate AI research assignments, December 2026. See the linked decision record.",
+        "significance": "Retrospective parser sensitivity",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/sensitivity.json"
+      },
+      {
+        "method": "letter-paths",
+        "assessment": "observed",
+        "test": "Does a vote across three written words preserve both digital gaps in BB00038?",
+        "outcome": "Both transitions disappear",
+        "observation": "Voting loses ر and ع. Keeping both outer initials on mismatch gives the known six headings. The ends also disagree in three positions in the other prayers, so keeping both can insert extra letters.",
+        "statistic": "Seventeen digital rows, two known transitions and 19 manuscript groups. The cross-check has 90 agreements, three mismatches and 19 incomplete rows.",
+        "prior": "Constructed after viewing the known gaps",
+        "attribution": "Codex with separate AI research assignments, December 2026. See the linked decision record.",
+        "significance": "Worked example only",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/README.md"
+      }
+    ]
+  },
+  {
+    "title": "Who acts in the phrase about everything",
+    "note": "Two panels of masked Arabic judgements. The references and clause types were fixed before collecting the six experimental packets.",
+    "rows": [
+      {
+        "method": "text-links",
+        "assessment": "not-testable",
+        "test": "Does a distinct following finite clause identify the subject or object before كل شيء?",
+        "outcome": "Only two contributing pairs",
+        "observation": "Real endings gave 4/4 roles, local frames 2/4 and borrowed endings 3/4. The entire difference comes from BH04684. Both genuine readers proposed استغنى for يشهد.",
+        "statistic": "The plan required eight contributing pairs. Only two sites met the joint reference and clause requirements. Both subjects had ه. Each condition recovered 2/4 exact words.",
+        "prior": "Five earlier examples motivated the design and were excluded",
+        "attribution": "Codex with separate AI research assignments, December 2026. See the linked decision record.",
+        "significance": "Too few independent cases for the planned inference",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/2464b70509c38355704018b26cc208c48be69ee8/research/parallel-clause/README.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "no-support",
+        "test": "Do genuine endings outperform borrowed ones across all agreed Arabic roles?",
+        "outcome": "Borrowed endings scored highest",
+        "observation": "Six readers, two panels, 32 works. The reference pair agreed on 14 subjects and four direct objects. The shorter context was visible. The readers shared one model.",
+        "statistic": "Role hits 16/36 real, 14/36 local, 20/36 borrowed. Real compared with borrowed gave two wins and six losses. Exact word hits 10, 10 and 11.",
+        "prior": "New masks and controls on a previously surveyed inventory",
+        "attribution": "Codex with separate AI research assignments, December 2026. See the linked decision record.",
+        "significance": "Descriptive sensitivity comparison",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/2464b70509c38355704018b26cc208c48be69ee8/research/parallel-clause/README.md"
+      },
+      {
+        "method": "word-values",
+        "assessment": "no-support",
+        "test": "Can a later possessive and the inferred object role select final tāʾ with value 400?",
+        "outcome": "No reader rule recovered the one positive site",
+        "observation": "The actual ending occurs in احصيت. Even with the agreed role supplied, the rule also predicts final ت for تشهد and يشهدوا.",
+        "statistic": "One true final ت in 18 agreed sites. The rule using the reference role gives 16/18 versus 17/18 never calling ت and 8/18 using the suffix alone.",
+        "prior": "Clue from an earlier contrast of creation verbs. These are new decisions on known material",
+        "attribution": "Codex with separate AI research assignments, December 2026. See the linked decision record.",
+        "significance": "Rare positive and two false calls",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/2464b70509c38355704018b26cc208c48be69ee8/research/parallel-clause/README.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "test": "Can a separate recount reproduce the reader comparisons?",
+        "outcome": "All 312 recorded decisions accounted for",
+        "observation": "An implementation independent of the original scoring script matched the role, word and letter comparisons. It verified the assignment of versions and flagged uneven reader workloads by condition.",
+        "statistic": "192 experimental decisions, 24 checks, 64 reference judgements and 32 continuation labels. Same readers and texts.",
+        "prior": "Recount of the preceding experiments",
+        "attribution": "Codex with separate AI research assignments, December 2026. See the linked decision record.",
+        "significance": "Calculation check",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/2464b70509c38355704018b26cc208c48be69ee8/research/parallel-clause/recount.txt"
+      }
+    ]
+  },
+  {
+    "title": "Isolated extra words between complete paragraphs",
+    "note": "A feasibility screen before reading, with inclusive bounds and a separate count of reused positions.",
+    "rows": [
+      {
+        "method": "text-links",
+        "assessment": "not-testable",
+        "test": "Can twelve isolated single additions be aligned across parallel Arabic or Persian paragraphs?",
+        "outcome": "No pair with enough positions",
+        "observation": "No comparison of different families in the eight author, language and split groups offered twelve possible positions. This leaves the proposed open reading and four-word continuation untested.",
+        "statistic": "2,768,944 eligible paragraph pairs under the length bound. Even without the ratio, zero of 6,810,064 qualified.",
+        "prior": "Earlier tests of substitutions or additions pooled with replacements used different units",
+        "attribution": "Codex with separate AI research assignments, December 2026. See the linked decision record.",
+        "significance": "Necessary conditions only",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/02b56cf22c986ee4c1829a4ab863026f4b2f12b7/research/extra-words/README.md"
+      },
+      {
+        "method": "text-links",
+        "assessment": "observed",
+        "test": "Are the seven apparent matches in a looser search twelve distinct correspondences?",
+        "outcome": "At most three shorter positions",
+        "observation": "Six of seven pairs reuse a single position, and one has three. Thirteen points of BH00248 all matched word 80 in paragraph 2112 of the Book of Names.",
+        "statistic": "Seven apparent matches in 41,742,943 deliberately relaxed paragraph pairs. No one-to-one reading possible.",
+        "prior": "Exploratory bound after discarding length and family requirements",
+        "attribution": "Codex with separate AI research assignments, December 2026. See the linked decision record.",
+        "significance": "Coordinate audit",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/02b56cf22c986ee4c1829a4ab863026f4b2f12b7/research/extra-words/README.md"
+      }
+    ]
+  },
+  {
+    "title": "Four returns of a refrain and the next four",
+    "note": "Eight-word and sixteen-word readings with matched positions and reordered pairs. The shorter calibration failed in both language groups. No proposed sentence was supplied.",
+    "rows": [
+      {
+        "method": "word-pointers",
+        "assessment": "inconclusive",
+        "test": "Do masked readers agree on the meaning of genuine eight-word fragments?",
+        "outcome": "Below the calibration requirement",
+        "observation": "Two panels of three judged the whole mixed set. A separate assessment compared their readings on joint positives. Catalogue language can differ from the language in an excerpt.",
+        "statistic": "5/8 Arabic-labelled and 2/8 Persian-labelled against a requirement of 6/8 in both.",
+        "prior": "New calibration for the standing reading protocol",
+        "attribution": "Codex with separate AI research assignments, December 2026. See the linked decision record.",
+        "significance": "Failed calibration",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/ccb5a37e59f2e1a4a4b1fa4b8590962575f86d31/research/refrain-endings/README.md"
+      },
+      {
+        "method": "word-pointers",
+        "assessment": "no-support",
+        "test": "Do the last two words before a refrain form a thought across four intervals?",
+        "outcome": "Two plausible openings, three one word earlier",
+        "observation": "Both readings were compatible on two target openings, three earlier selections and no shuffled openings. Both earlier and later families gave one target opening. Short-fragment sensitivity was poor.",
+        "statistic": "32 families and 224 votes including controls. Paired one-sided p = .8125 against the earlier position and .25 against reordered pairs.",
+        "prior": "This fixed selection tested intelligibility without specifying the meaning",
+        "attribution": "Codex with separate AI research assignments, December 2026. See the linked decision record.",
+        "significance": "Neither comparison passed",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/ccb5a37e59f2e1a4a4b1fa4b8590962575f86d31/research/refrain-endings/README.md"
+      },
+      {
+        "method": "word-pointers",
+        "assessment": "no-support",
+        "test": "Will the next four returns continue the proposed thought in order?",
+        "outcome": "Neither opening continued",
+        "observation": "Two new readers rejected all three extended targets, including both compatible openings. The same readers accepted all sixteen continuous passages. One earlier selection drew different interpretations.",
+        "statistic": "0/3 targets and 16/16 controls accepted by both. A second assessment found 13 compatible controls. Selected follow-up.",
+        "prior": "Sealed continuations of the two readings and one further joint positive",
+        "attribution": "Codex with separate AI research assignments, December 2026. See the linked decision record.",
+        "significance": "Exploratory comparison",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/ccb5a37e59f2e1a4a4b1fa4b8590962575f86d31/research/refrain-endings/README.md"
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "observed",
+        "test": "Do the chosen words in the banner comparison survive a second reading of the page?",
+        "outcome": "The choice changes with the witness",
+        "observation": "Two readers of the same Princeton page recorded additional words at two points. The longer stream changes. No distinct version from the page obtained acceptance from both of its readers.",
+        "statistic": "One page, two transcriptions, three distinct streams, six new readings, zero joint positives.",
+        "prior": "Source check prompted by a comparison one word before the proposed position",
+        "attribution": "Codex with separate AI research assignments, December 2026. See the linked decision record.",
+        "significance": "Witness sensitivity",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/ccb5a37e59f2e1a4a4b1fa4b8590962575f86d31/research/refrain-endings/witnesses.md"
+      }
+    ]
+  },
+  {
+    "title": "Four realm names and the distance to an intervening word",
+    "note": "Separate the four original images, a rule suggested by the first two numerical gaps, and a later forecast starting from only two nouns. Several of the lists were known.",
+    "rows": [
+      {
+        "method": "text-links",
+        "assessment": "no-support",
+        "test": "Do the four images or the four following words recur beside the assigned realms?",
+        "outcome": "No other ordered set",
+        "observation": "The discovery family was set aside. No set recurred with either reading of the third image. The sun, moon and star passage elsewhere introduces a tradition.",
+        "statistic": "0/79 first spans. No full recurrence among all 407 other spans. One Persian reading remains open.",
+        "prior": "The original passage arose during the check of the refrain comparison",
+        "attribution": "Codex with separate AI research assignments, December 2026. See the linked decision record.",
+        "significance": "Below the two-family requirement",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/README.md"
+      },
+      {
+        "method": "name-forms",
+        "assessment": "inconclusive",
+        "test": "Does the order starting with Lāhūt distinguish the authors after accounting for repeated prayers?",
+        "outcome": "A difference too uncertain to generalize",
+        "observation": "The first representative spans gave 6/11 in Bahá’u’lláh and 20/68 in the Báb. Counting all recurrences of one book separately would make the comparison look far stronger.",
+        "statistic": "One-sided Fisher p = .099 overall and .259 in Arabic-labelled representatives. Both needed to be below .025.",
+        "prior": "The two orders were already attested",
+        "attribution": "Codex with separate AI research assignments, December 2026. See the linked decision record.",
+        "significance": "Thresholds missed",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/README.md"
+      },
+      {
+        "method": "word-pointers",
+        "assessment": "observed",
+        "test": "Can the distance between four covered realm names locate ruby in the gap?",
+        "outcome": "Every first doubled gap locates the word",
+        "observation": "In the Báb's lists the first two intervals give a step. When the last interval is double, the missing step yields ruby. The ordering cue ties a simpler reading based on the word itself.",
+        "statistic": "39/39 first examples, 21 distinct spans and nine groups under a seven-word overlap rule. No doubled gap in the Bahá’u’lláh first spans.",
+        "prior": "The five names and their order were known. The spacing rule followed inspection of two examples",
+        "attribution": "Codex with separate AI research assignments, December 2026. See the linked decision record.",
+        "significance": "Exploratory and formula-dependent",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/README.md"
+      },
+      {
+        "method": "manuscript-layout",
+        "assessment": "observed",
+        "test": "Are the two extra letters worth 400 visible in the Book of Names?",
+        "outcome": "The page images favor the shorter spelling",
+        "observation": "In two later spans الياقتوت has an extra tāʾ in the digital text. Two readers see qāf followed directly by wāw in Princeton MS 30. A separately photographed copy supports one site.",
+        "statistic": "221/223 digital matches retained unchanged. Two Princeton sites and one additional image of IV.6.",
+        "prior": "Source check of exceptions at a fixed slot",
+        "attribution": "Codex with separate AI research assignments, December 2026. See the linked decision record.",
+        "significance": "Page comparison",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/witnesses.md"
+      },
+      {
+        "method": "word-pointers",
+        "assessment": "no-support",
+        "test": "Can the first two nouns alone supply the step for a new sequence in Bahá’u’lláh?",
+        "outcome": "No new family completed the list",
+        "observation": "The four Bahá’u’lláh successes already had lists. Two encounters in the Reference Library overlap the earlier corpus. Reading the next named words without a step captured every exact success.",
+        "statistic": "Outside earlier families 0/395 M J and 0/23 L J. In all first starts 0/401 and 4/30, versus 0/401 and 5/30 by scanning.",
+        "prior": "Harder follow-up after locating the four names",
+        "attribution": "Codex with separate AI research assignments, December 2026. See the linked decision record.",
+        "significance": "No transfer beyond known lists",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/README.md"
+      }
+    ]
+  },
+  {
+    "title": "Ruby and the human realm in the Súriy-i-Haykal",
+    "note": "A numerical property of a known passage and a test of whether it helps read another. Treat repeated prayers as dependent evidence.",
+    "rows": [
+      {
+        "method": "letter-sums",
+        "assessment": "observed",
+        "test": "Which definite terms ending in وت total 548?",
+        "outcome": "Only الياقوت and الناسوت in both vocabularies",
+        "observation": "The common letters contribute 438. The other two contribute 10 + 100 or 50 + 60. Both terms change position together among the five in the two examples.",
+        "statistic": "14 forms in the Báb and seven in Bahá’u’lláh total 548. Requiring the ending leaves the same two in each.",
+        "prior": "Order previously documented. The equality was noticed after seeing the words. Priority unknown",
+        "attribution": "Codex with separate AI research assignments, December 2026. See the linked decision record.",
+        "significance": "Arithmetic identity",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/numbers.md"
+      },
+      {
+        "method": "word-values",
+        "assessment": "no-support",
+        "test": "Does the first ruby point forward to the other 548 term in additional works?",
+        "outcome": "No further Bahá’u’lláh match",
+        "observation": "Use the next different term of the prescribed shape within nineteen words of the same paragraph. The six extra Báb hits belong to familiar or shortened forms of the prayer.",
+        "statistic": "Outside prior families 6/35 for the Báb and 0/31 for Bahá’u’lláh. The reverse search gives 6/17 and 0/20.",
+        "prior": "Follow-up on an observed pair, keeping the known examples separate",
+        "attribution": "Codex with separate AI research assignments, December 2026. See the linked decision record.",
+        "significance": "No new passage",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/numbers.md"
+      },
+      {
+        "method": "word-values",
+        "assessment": "not-testable",
+        "test": "Can another equal-value partner learned from the Báb beat the most frequent eligible word?",
+        "outcome": "No eligible second term",
+        "observation": "Withhold ruby and the human realm. Three reciprocal pairs have unique partners. No qualifying continuation follows a test start. There is no informative contest between the two choices.",
+        "statistic": "0/116 first starts for both, 0/125 overall. No pair had the original changing-letter sum of 110.",
+        "prior": "Test fixed after seeing the initial pair",
+        "attribution": "Codex with separate AI research assignments, December 2026. See the linked decision record.",
+        "significance": "No informative comparison",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/numbers.md"
+      },
+      {
+        "method": "word-values",
+        "assessment": "observed",
+        "test": "Which equalities occur when both words of that shape are actually present?",
+        "outcome": "Every equality repeats the same pair",
+        "observation": "Look for local pairs with two changing letters and fixed ending, then examine the sums. The repeated Báb occurrences span 56 representatives and often share wording.",
+        "statistic": "318/725 and 1/24 in the two inventories. Without the original pair and named examples 0/407 and 0/22.",
+        "prior": "Descriptive survey after the unsuccessful forecast",
+        "attribution": "Codex with separate AI research assignments, December 2026. See the linked decision record.",
+        "significance": "No test of intent",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/numbers.md"
+      }
+    ]
   }
 ]

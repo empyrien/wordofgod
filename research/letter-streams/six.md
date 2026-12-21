@@ -1,6 +1,6 @@
 # Six prayer headings written into the third prayer
 
-**Update, 21 December 2026.** [Two more independent readings of the same page](../paired-petitions/manuscript.md) agree on 19 groups. They differ on at least one initial in groups 4, 5 and 10. The six names below are the leading reading. The certainty expressed in the original image report needs that qualification.
+**Update, 21 December 2026.** [Two more independent readings of the same page](https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/manuscript.md) agree on 19 groups. They differ on at least one initial in groups 4, 5 and 10. The six names below are the leading reading. The certainty expressed in the original image report needs that qualification.
 
 The Báb’s *Ṣaḥīfiy-i-Váviyyih* has six prayers. In the copy at Princeton each has a heading beginning with **يا**, “O”, and a divine name. Inside the third prayer, nineteen pairs of petitions reproduce the names of **all six prayers in order**, including the three still to come.
 

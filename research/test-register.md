@@ -9621,3 +9621,171 @@ Retrospective replication and manuscript sensitivity checks. The five passages o
 - **Two parallel continuations favor an active subject.** In BH08275 the following phrase refers to everyone with a tongue. BH07679 repeats كل شيء with a second verb of acknowledgment. The reader kept alternative parses open for the remaining three.
 - **Statistical significance** · Qualitative reading. Five selected passages, one Arabic reader without the forecast. No fresh probability or agreement estimate.
 - **Previously known?** BH08275 was discussed previously. This comparison adds the other four contexts. Codex with separate AI manuscript, grammar and counting reviews, December 2026. See the linked evidence for limits.
+
+## Two halves and a middle noun in prayers
+
+Reanalysis of already surveyed sources. Distinguish a possible copy gap from the recovery of language.
+
+### [Do two new readers see the same nineteen groups in the third prayer?](https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/manuscript.md)
+
+- **Nineteen groups, three disputed initials.** Both readers found the paired groups. They differ on at least one initial in groups 4, 5 and 10. A comparison to the previous spread supports keeping حقك provisionally at group 10.
+- **Statistical significance** · Image comparison. One physical witness. The readers agreed on 17/19 first initials, 17/19 middle and 16/19 final initials.
+- **Previously known?** The six-name reading was in the archive. This recheck qualifies its certainty. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Can the grammar of repeated petitions carry an unknown reading across nineteen pairs?](https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/README.md)
+
+- **No qualifying sequence in Bahá’u’lláh.** A matched run must have nineteen adjacent first and totality petitions. The two isolated hits reflect the same Dawn Prayer formula. No record offered even two candidate final attributes.
+- **Statistical significance** · Eligibility only. 11,677 Bahá’u’lláh and 651 Báb inventory records, plus 14 official volumes. No new reading reached the blind comparison.
+- **Previously known?** An earlier ending search had flagged sparse material. This test paired the halves and included updated texts. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Do three occurrences in each Light prayer recover more abjad initials than the last word alone?](https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/README.md)
+
+- **107 correct against 109.** The middle word helps when a prefix is missing. In the Red prayer the majority gives ذ where the expected initial is ز. Repetitions are mostly copies.
+- **Statistical significance** · No advantage over the earlier reading. 112 positions in four related prayers. The specified vote gave one wrong letter and four blanks. Shifting the middle reduced the total to 70 correct at every nonzero offset.
+- **Previously known?** The alphabet and earlier 109 were documented. This within-row vote is a reanalysis. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [How much did excluding إذ before كل cost the three-position vote?](https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/sensitivity.json)
+
+- **Three positions recovered after inspection.** Recognizing this connector restored first-position candidates in Yellow and a useful first position in Red. Three of four prayers then supplied 28 correct letters. Red retained one gap and one error.
+- **Statistical significance** · Retrospective parser sensitivity. 110/112, after 107/112 in the planned test. No fresh hypothesis test.
+- **Previously known?** The connector was visible before planning and missed by the parser. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Does a vote across three written words preserve both digital gaps in BB00038?](https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/README.md)
+
+- **Both transitions disappear.** Voting loses ر and ع. Keeping both outer initials on mismatch gives the known six headings. The ends also disagree in three positions in the other prayers, so keeping both can insert extra letters.
+- **Statistical significance** · Worked example only. Seventeen digital rows, two known transitions and 19 manuscript groups. The cross-check has 90 agreements, three mismatches and 19 incomplete rows.
+- **Previously known?** Constructed after viewing the known gaps. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+## Who acts in the phrase about everything
+
+Two panels of masked Arabic judgements. The references and clause types were fixed before collecting the six experimental packets.
+
+### [Does a distinct following finite clause identify the subject or object before كل شيء?](https://github.com/empyrien/wordofgod/blob/2464b70509c38355704018b26cc208c48be69ee8/research/parallel-clause/README.md)
+
+- **Only two contributing pairs.** Real endings gave 4/4 roles, local frames 2/4 and borrowed endings 3/4. The entire difference comes from BH04684. Both genuine readers proposed استغنى for يشهد.
+- **Statistical significance** · Too few independent cases for the planned inference. The plan required eight contributing pairs. Only two sites met the joint reference and clause requirements. Both subjects had ه. Each condition recovered 2/4 exact words.
+- **Previously known?** Five earlier examples motivated the design and were excluded. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Do genuine endings outperform borrowed ones across all agreed Arabic roles?](https://github.com/empyrien/wordofgod/blob/2464b70509c38355704018b26cc208c48be69ee8/research/parallel-clause/README.md)
+
+- **Borrowed endings scored highest.** Six readers, two panels, 32 works. The reference pair agreed on 14 subjects and four direct objects. The shorter context was visible. The readers shared one model.
+- **Statistical significance** · Descriptive sensitivity comparison. Role hits 16/36 real, 14/36 local, 20/36 borrowed. Real compared with borrowed gave two wins and six losses. Exact word hits 10, 10 and 11.
+- **Previously known?** New masks and controls on a previously surveyed inventory. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Can a later possessive and the inferred object role select final tāʾ with value 400?](https://github.com/empyrien/wordofgod/blob/2464b70509c38355704018b26cc208c48be69ee8/research/parallel-clause/README.md)
+
+- **No reader rule recovered the one positive site.** The actual ending occurs in احصيت. Even with the agreed role supplied, the rule also predicts final ت for تشهد and يشهدوا.
+- **Statistical significance** · Rare positive and two false calls. One true final ت in 18 agreed sites. The rule using the reference role gives 16/18 versus 17/18 never calling ت and 8/18 using the suffix alone.
+- **Previously known?** Clue from an earlier contrast of creation verbs. These are new decisions on known material. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Can a separate recount reproduce the reader comparisons?](https://github.com/empyrien/wordofgod/blob/2464b70509c38355704018b26cc208c48be69ee8/research/parallel-clause/recount.txt)
+
+- **All 312 recorded decisions accounted for.** An implementation independent of the original scoring script matched the role, word and letter comparisons. It verified the assignment of versions and flagged uneven reader workloads by condition.
+- **Statistical significance** · Calculation check. 192 experimental decisions, 24 checks, 64 reference judgements and 32 continuation labels. Same readers and texts.
+- **Previously known?** Recount of the preceding experiments. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+## Isolated extra words between complete paragraphs
+
+A feasibility screen before reading, with inclusive bounds and a separate count of reused positions.
+
+### [Can twelve isolated single additions be aligned across parallel Arabic or Persian paragraphs?](https://github.com/empyrien/wordofgod/blob/02b56cf22c986ee4c1829a4ab863026f4b2f12b7/research/extra-words/README.md)
+
+- **No pair with enough positions.** No comparison of different families in the eight author, language and split groups offered twelve possible positions. This leaves the proposed open reading and four-word continuation untested.
+- **Statistical significance** · Necessary conditions only. 2,768,944 eligible paragraph pairs under the length bound. Even without the ratio, zero of 6,810,064 qualified.
+- **Previously known?** Earlier tests of substitutions or additions pooled with replacements used different units. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Are the seven apparent matches in a looser search twelve distinct correspondences?](https://github.com/empyrien/wordofgod/blob/02b56cf22c986ee4c1829a4ab863026f4b2f12b7/research/extra-words/README.md)
+
+- **At most three shorter positions.** Six of seven pairs reuse a single position, and one has three. Thirteen points of BH00248 all matched word 80 in paragraph 2112 of the Book of Names.
+- **Statistical significance** · Coordinate audit. Seven apparent matches in 41,742,943 deliberately relaxed paragraph pairs. No one-to-one reading possible.
+- **Previously known?** Exploratory bound after discarding length and family requirements. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+## Four returns of a refrain and the next four
+
+Eight-word and sixteen-word readings with matched positions and reordered pairs. The shorter calibration failed in both language groups. No proposed sentence was supplied.
+
+### [Do masked readers agree on the meaning of genuine eight-word fragments?](https://github.com/empyrien/wordofgod/blob/ccb5a37e59f2e1a4a4b1fa4b8590962575f86d31/research/refrain-endings/README.md)
+
+- **Below the calibration requirement.** Two panels of three judged the whole mixed set. A separate assessment compared their readings on joint positives. Catalogue language can differ from the language in an excerpt.
+- **Statistical significance** · Failed calibration. 5/8 Arabic-labelled and 2/8 Persian-labelled against a requirement of 6/8 in both.
+- **Previously known?** New calibration for the standing reading protocol. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Do the last two words before a refrain form a thought across four intervals?](https://github.com/empyrien/wordofgod/blob/ccb5a37e59f2e1a4a4b1fa4b8590962575f86d31/research/refrain-endings/README.md)
+
+- **Two plausible openings, three one word earlier.** Both readings were compatible on two target openings, three earlier selections and no shuffled openings. Both earlier and later families gave one target opening. Short-fragment sensitivity was poor.
+- **Statistical significance** · Neither comparison passed. 32 families and 224 votes including controls. Paired one-sided p = .8125 against the earlier position and .25 against reordered pairs.
+- **Previously known?** This fixed selection tested intelligibility without specifying the meaning. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Will the next four returns continue the proposed thought in order?](https://github.com/empyrien/wordofgod/blob/ccb5a37e59f2e1a4a4b1fa4b8590962575f86d31/research/refrain-endings/README.md)
+
+- **Neither opening continued.** Two new readers rejected all three extended targets, including both compatible openings. The same readers accepted all sixteen continuous passages. One earlier selection drew different interpretations.
+- **Statistical significance** · Exploratory comparison. 0/3 targets and 16/16 controls accepted by both. A second assessment found 13 compatible controls. Selected follow-up.
+- **Previously known?** Sealed continuations of the two readings and one further joint positive. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Do the chosen words in the banner comparison survive a second reading of the page?](https://github.com/empyrien/wordofgod/blob/ccb5a37e59f2e1a4a4b1fa4b8590962575f86d31/research/refrain-endings/witnesses.md)
+
+- **The choice changes with the witness.** Two readers of the same Princeton page recorded additional words at two points. The longer stream changes. No distinct version from the page obtained acceptance from both of its readers.
+- **Statistical significance** · Witness sensitivity. One page, two transcriptions, three distinct streams, six new readings, zero joint positives.
+- **Previously known?** Source check prompted by a comparison one word before the proposed position. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+## Four realm names and the distance to an intervening word
+
+Separate the four original images, a rule suggested by the first two numerical gaps, and a later forecast starting from only two nouns. Several of the lists were known.
+
+### [Do the four images or the four following words recur beside the assigned realms?](https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/README.md)
+
+- **No other ordered set.** The discovery family was set aside. No set recurred with either reading of the third image. The sun, moon and star passage elsewhere introduces a tradition.
+- **Statistical significance** · Below the two-family requirement. 0/79 first spans. No full recurrence among all 407 other spans. One Persian reading remains open.
+- **Previously known?** The original passage arose during the check of the refrain comparison. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Does the order starting with Lāhūt distinguish the authors after accounting for repeated prayers?](https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/README.md)
+
+- **A difference too uncertain to generalize.** The first representative spans gave 6/11 in Bahá’u’lláh and 20/68 in the Báb. Counting all recurrences of one book separately would make the comparison look far stronger.
+- **Statistical significance** · Thresholds missed. One-sided Fisher p = .099 overall and .259 in Arabic-labelled representatives. Both needed to be below .025.
+- **Previously known?** The two orders were already attested. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Can the distance between four covered realm names locate ruby in the gap?](https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/README.md)
+
+- **Every first doubled gap locates the word.** In the Báb's lists the first two intervals give a step. When the last interval is double, the missing step yields ruby. The ordering cue ties a simpler reading based on the word itself.
+- **Statistical significance** · Exploratory and formula-dependent. 39/39 first examples, 21 distinct spans and nine groups under a seven-word overlap rule. No doubled gap in the Bahá’u’lláh first spans.
+- **Previously known?** The five names and their order were known. The spacing rule followed inspection of two examples. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Are the two extra letters worth 400 visible in the Book of Names?](https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/witnesses.md)
+
+- **The page images favor the shorter spelling.** In two later spans الياقتوت has an extra tāʾ in the digital text. Two readers see qāf followed directly by wāw in Princeton MS 30. A separately photographed copy supports one site.
+- **Statistical significance** · Page comparison. 221/223 digital matches retained unchanged. Two Princeton sites and one additional image of IV.6.
+- **Previously known?** Source check of exceptions at a fixed slot. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Can the first two nouns alone supply the step for a new sequence in Bahá’u’lláh?](https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/README.md)
+
+- **No new family completed the list.** The four Bahá’u’lláh successes already had lists. Two encounters in the Reference Library overlap the earlier corpus. Reading the next named words without a step captured every exact success.
+- **Statistical significance** · No transfer beyond known lists. Outside earlier families 0/395 M J and 0/23 L J. In all first starts 0/401 and 4/30, versus 0/401 and 5/30 by scanning.
+- **Previously known?** Harder follow-up after locating the four names. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+## Ruby and the human realm in the Súriy-i-Haykal
+
+A numerical property of a known passage and a test of whether it helps read another. Treat repeated prayers as dependent evidence.
+
+### [Which definite terms ending in وت total 548?](https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/numbers.md)
+
+- **Only الياقوت and الناسوت in both vocabularies.** The common letters contribute 438. The other two contribute 10 + 100 or 50 + 60. Both terms change position together among the five in the two examples.
+- **Statistical significance** · Arithmetic identity. 14 forms in the Báb and seven in Bahá’u’lláh total 548. Requiring the ending leaves the same two in each.
+- **Previously known?** Order previously documented. The equality was noticed after seeing the words. Priority unknown. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Does the first ruby point forward to the other 548 term in additional works?](https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/numbers.md)
+
+- **No further Bahá’u’lláh match.** Use the next different term of the prescribed shape within nineteen words of the same paragraph. The six extra Báb hits belong to familiar or shortened forms of the prayer.
+- **Statistical significance** · No new passage. Outside prior families 6/35 for the Báb and 0/31 for Bahá’u’lláh. The reverse search gives 6/17 and 0/20.
+- **Previously known?** Follow-up on an observed pair, keeping the known examples separate. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Can another equal-value partner learned from the Báb beat the most frequent eligible word?](https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/numbers.md)
+
+- **No eligible second term.** Withhold ruby and the human realm. Three reciprocal pairs have unique partners. No qualifying continuation follows a test start. There is no informative contest between the two choices.
+- **Statistical significance** · No informative comparison. 0/116 first starts for both, 0/125 overall. No pair had the original changing-letter sum of 110.
+- **Previously known?** Test fixed after seeing the initial pair. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Which equalities occur when both words of that shape are actually present?](https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/numbers.md)
+
+- **Every equality repeats the same pair.** Look for local pairs with two changing letters and fixed ending, then examine the sums. The repeated Báb occurrences span 56 representatives and often share wording.
+- **Statistical significance** · No test of intent. 318/725 and 1/24 in the two inventories. Without the original pair and named examples 0/407 and 0/22.
+- **Previously known?** Descriptive survey after the unsuccessful forecast. Codex with separate AI research assignments, December 2026. See the linked decision record.

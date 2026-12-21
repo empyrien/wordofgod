@@ -2,18 +2,18 @@
 
 [Ranked summary](README.md) · [Study plans](plans.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)
 
-**221 series · 1,483 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
+**227 series · 1,507 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
 
 These counts include controls, inherited reports, repeated measurements and eligibility checks. An observation can be a known reading or a planted example. Dividing the observations by the total would give a misleading success rate.
 
 | Register assessment | Records |
 |---|---:|
 | Exact prediction missed | 179 |
-| No reliable support | 458 |
-| Inconclusive | 221 |
-| Could not test | 75 |
+| No reliable support | 466 |
+| Inconclusive | 223 |
+| Could not test | 79 |
 | Reported only | 5 |
-| Observed | 545 |
+| Observed | 555 |
 
 ## Where do letters and recurring words carry an order?
 
@@ -145,6 +145,8 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [210](../test-register.md#the-sun-and-the-nineteenth-word) | 4 | In one Persian Tablet the first two words equal the nineteenth in value. Nineteen did not outperform other lengths on new material. | [210.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/sunset.md) |
 | [211](../test-register.md#three-equal-totals-in-a-prayer-and-the-reversal-of-a-sacrifice) | 4 | Three forms of 494 occur in one prayer. Equal distances depend on tokenization. The proposed opposite verbs elsewhere differ by an additional pronoun. | [211.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/mirror.md) |
 | [217](../test-register.md#the-table-and-the-two-spellings-of-888) | 7 | Two particles distinguish 70 out of 70 spellings given 888. The open comparison missed all fifteen strict forecasts of these forms. | [217.5](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/specificity/README.md) |
+| [226](../test-register.md#four-realm-names-and-the-distance-to-an-intervening-word) | 5 | A double interval locates ruby in 39 of 39 first lists from the Báb. Two starting nouns did not yield a new list in Bahá’u’lláh. | [226.3](https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/README.md) |
+| [227](../test-register.md#ruby-and-the-human-realm-in-the-súriy-i-haykal) | 4 | Ruby and the human realm both total 548. Their ending identifies this pair, but the arithmetic supplies no next passage. | [227.1](https://github.com/empyrien/wordofgod/blob/10caf9b48c95d56fd5f79bb89c8662249bf6d2e8/research/four-realms/numbers.md) |
 
 ## What do related works, copies and page layouts settle?
 
@@ -187,6 +189,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [194](../test-register.md#updated-inventory-and-the-solar-readings) | 2 | The twenty focal records survive an inventory update unchanged. Two other cited records need coordinate adjustments but retain all their normalized words. | [194.1](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) |
 | [198](../test-register.md#five-calls-and-the-cost-of-a-single-written-letter) | 4 | The mirrored heads of five calls survive comparison. The middle noun changes by exactly 400 between editions. | [198.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/five.md) |
 | [221](../test-register.md#the-book-of-names-in-two-copies-and-the-words-before-everything) | 5 | Paris supports the creation pair. A spelling change doubled the examples for one prediction, which still missed in all five passages. | [221.4](https://github.com/empyrien/wordofgod/blob/980058bb1ef8a0bdbc920f171dc09396109f3912/research/when-four-hundred/requests/replication/README.md) |
+| [222](../test-register.md#two-halves-and-a-middle-noun-in-prayers) | 5 | Two more readers see the nineteen groups. At three positions their readings differ on an initial. | [222.1](https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/manuscript.md) |
 
 ## How well do the tests recognize real or planted text?
 
@@ -265,6 +268,9 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [187](../test-register.md#does-the-extra-letter-travel-to-a-different-word) | 5 | Adding tāʾ around the sun produced no hit on a different base in 410 eligible works. One deletion reproduced an ordinary oath. | [187.1](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) |
 | [188](../test-register.md#what-ordinary-rhyme-and-address-explain) | 5 | Seven combinations of the two rhyming words occur where a matched baseline expects 6.54. The address of the speaker does not supply a reliable switch. | [188.1](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sun.md) |
 | [193](../test-register.md#dates-and-following-words-outside-volume-68) | 3 | In 12,843 pairs of records, exchanged words do not supply a reliable month or next word. Most examples simply join two terms with and. | [193.1](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/sea.md) |
+| [223](../test-register.md#who-acts-in-the-phrase-about-everything) | 4 | The next clause helped identify one subject. Both readers supplied the same wrong verb. | [223.2](https://github.com/empyrien/wordofgod/blob/2464b70509c38355704018b26cc208c48be69ee8/research/parallel-clause/README.md) |
+| [224](../test-register.md#isolated-extra-words-between-complete-paragraphs) | 2 | Thirteen positions in one Tablet point to one repeated location in the Book of Names. | [224.2](https://github.com/empyrien/wordofgod/blob/02b56cf22c986ee4c1829a4ab863026f4b2f12b7/research/extra-words/README.md) |
+| [225](../test-register.md#four-returns-of-a-refrain-and-the-next-four) | 4 | Two plausible openings failed to continue. Both readers accepted all sixteen longer passages of continuous prose. | [225.3](https://github.com/empyrien/wordofgod/blob/ccb5a37e59f2e1a4a4b1fa4b8590962575f86d31/research/refrain-endings/README.md) |
 
 ## Scope and updates
 
