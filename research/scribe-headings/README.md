@@ -105,9 +105,15 @@ Why is it so quiet? It is a collection of prayers. Its closing note, as I read i
 
 ## Second reader of INBA 92
 
-<!-- SECOND READER, INBA 92: START. To be filled in from reader-2.json by whoever adds that file. -->
-**Place kept for the second reader's results.** The file `reader-2.json` and a dated note in [`plan.md`](plan.md) will be added separately. Nothing in this report uses them yet.
-<!-- SECOND READER, INBA 92: END -->
+A second instance of the same model read 23 places of INBA 92 without the first readings: three with a heading and twenty without. **It found a heading at the same three places and at no other** ([`reader-2.json`](reader-2.json)). It had seen a commit title that gave away the number three, though not the places, so this is a weaker check than planned.
+
+| Tablet | First reading | Second reading |
+| --- | --- | --- |
+| BH00916 | «مناجات فی العلم الحیّ و القدرة […] نوره […]» | «مناجات […]علم؟ الحیّ و القدرة لله جلّ نوره و […]», going on in the margin |
+| BH07724 | «عزّت؟ه» | «عزّته؟» |
+| BH08904 | «جناب معظمه بدیعا؟ مکرّمه ا؟ قر؟» | «جناب معظّمه مکرّمه امّ؟», with «بدیعًا» as the last word of the text before |
+
+At BH08904 the second reading is better. It explains «بدیعا» and fits the catalogue's “Jinabih-i-Muazamih Mukaramih, mother”. The first reading stays in the files and in the counts, which do not change.
 
 ## Second reader of batch two
 

@@ -101,3 +101,9 @@ Later changes go in dated addenda below. Nothing above is rewritten.
 - **Doubtful headings.** Seven of the views went back to a page to zoom in on a heading or a margin sign, or on the space where the typed copy has a line about the person. The marks were read before the key was opened.
 - **The leaves are cut out.** A thin line around the writing shows that the leaves were cut close to the text and mounted before they were photographed. In a few places the cut leaves a tab around a margin sign. A note farther out in the margin could be lost without trace.
 - **Three typed texts begin with a line about the person that this manuscript lacks:** 092-052, 092-141 and 092-149. So no heading is marked `in_typed`. The key may show who they are for, but they count as **none**.
+
+## Third addendum, 21 December 2026: the second reader of this batch
+
+A second instance of the same language model read the 23 places of `kit-2.json` without the first readings, the key or this study's other files. Its readings are in [`reader-2.json`](reader-2.json).
+
+**A leak.** The kit was committed under the title “Make the second reader's kit larger: 3 places with a heading and 20 without” (`af041644`). The reader was shown recent commit titles at the start and reported that it had seen this one. So it knew how many places had a heading, but not which ones. The agreement is weaker evidence than a fully blind reading. For the second batch no title says how many there are.
