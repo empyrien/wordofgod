@@ -1,0 +1,1681 @@
+{
+  "snapshot_commit": "c6ce6b98de1e26023a5470980303ed132289d5c9",
+  "census": {
+    "BB/Ara/half-0": {
+      "records": 310,
+      "paragraphs": 16046,
+      "tokens": 923174,
+      "shorter_length_eligible": 3042,
+      "longer_length_eligible": 2020
+    },
+    "BB/Ara/half-1": {
+      "records": 279,
+      "paragraphs": 7775,
+      "tokens": 437634,
+      "shorter_length_eligible": 1309,
+      "longer_length_eligible": 950
+    },
+    "BB/Per/half-0": {
+      "records": 21,
+      "paragraphs": 446,
+      "tokens": 33609,
+      "shorter_length_eligible": 142,
+      "longer_length_eligible": 124
+    },
+    "BB/Per/half-1": {
+      "records": 14,
+      "paragraphs": 1728,
+      "tokens": 109724,
+      "shorter_length_eligible": 380,
+      "longer_length_eligible": 255
+    },
+    "BH/Ara/half-0": {
+      "records": 3192,
+      "paragraphs": 16677,
+      "tokens": 808782,
+      "shorter_length_eligible": 1939,
+      "longer_length_eligible": 1357
+    },
+    "BH/Ara/half-1": {
+      "records": 3121,
+      "paragraphs": 15873,
+      "tokens": 737812,
+      "shorter_length_eligible": 1669,
+      "longer_length_eligible": 1115
+    },
+    "BH/Per/half-0": {
+      "records": 429,
+      "paragraphs": 3034,
+      "tokens": 188953,
+      "shorter_length_eligible": 754,
+      "longer_length_eligible": 597
+    },
+    "BH/Per/half-1": {
+      "records": 438,
+      "paragraphs": 2724,
+      "tokens": 130015,
+      "shorter_length_eligible": 401,
+      "longer_length_eligible": 286
+    }
+  },
+  "counts": {
+    "without_length_ratio": {
+      "BB/Ara/half-0/different-family": {
+        "length_eligible_pairs": 2905299,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 2904675,
+          "1": 587,
+          "2": 23,
+          "3": 9,
+          "4": 2,
+          "5": 1,
+          "6": 2
+        },
+        "maximum_dispersed_sites": 6,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BB/Ara/half-0/all": {
+        "length_eligible_pairs": 4059221,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 4055175,
+          "1": 3540,
+          "2": 358,
+          "3": 115,
+          "4": 17,
+          "5": 2,
+          "6": 5,
+          "7": 2,
+          "8": 2,
+          "12": 2,
+          "14": 2,
+          "16": 1
+        },
+        "maximum_dispersed_sites": 16,
+        "pairs_at_or_above_twelve": 5
+      },
+      "BB/Ara/half-1/different-family": {
+        "length_eligible_pairs": 744630,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 744571,
+          "1": 54,
+          "4": 2,
+          "5": 2,
+          "6": 1
+        },
+        "maximum_dispersed_sites": 6,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BB/Ara/half-1/all": {
+        "length_eligible_pairs": 785596,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 785359,
+          "1": 230,
+          "2": 1,
+          "3": 1,
+          "4": 2,
+          "5": 2,
+          "6": 1
+        },
+        "maximum_dispersed_sites": 6,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BB/Ara/unsplit/different-family": {
+        "length_eligible_pairs": 7233145,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 7232061,
+          "1": 1015,
+          "2": 32,
+          "3": 15,
+          "4": 6,
+          "5": 5,
+          "6": 8,
+          "7": 2,
+          "28": 1
+        },
+        "maximum_dispersed_sites": 28,
+        "pairs_at_or_above_twelve": 1
+      },
+      "BB/Ara/unsplit/different-pin": {
+        "length_eligible_pairs": 7251254,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 7250163,
+          "1": 1018,
+          "2": 35,
+          "3": 16,
+          "4": 6,
+          "5": 5,
+          "6": 8,
+          "7": 2,
+          "28": 1
+        },
+        "maximum_dispersed_sites": 28,
+        "pairs_at_or_above_twelve": 1
+      },
+      "BB/Ara/unsplit/all": {
+        "length_eligible_pairs": 8428033,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 8423349,
+          "1": 4144,
+          "2": 368,
+          "3": 122,
+          "4": 21,
+          "5": 6,
+          "6": 11,
+          "7": 4,
+          "8": 2,
+          "12": 2,
+          "14": 2,
+          "16": 1,
+          "28": 1
+        },
+        "maximum_dispersed_sites": 28,
+        "pairs_at_or_above_twelve": 6
+      },
+      "BB/Per/half-0/different-family": {
+        "length_eligible_pairs": 6597,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 6597
+        },
+        "maximum_dispersed_sites": 0,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BB/Per/half-0/all": {
+        "length_eligible_pairs": 9753,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 9750,
+          "1": 3
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BB/Per/half-1/different-family": {
+        "length_eligible_pairs": 998,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 998
+        },
+        "maximum_dispersed_sites": 0,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BB/Per/half-1/all": {
+        "length_eligible_pairs": 63682,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 63679,
+          "1": 3
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BB/Per/unsplit/different-family": {
+        "length_eligible_pairs": 58816,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 58816
+        },
+        "maximum_dispersed_sites": 0,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BB/Per/unsplit/different-pin": {
+        "length_eligible_pairs": 58816,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 58816
+        },
+        "maximum_dispersed_sites": 0,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BB/Per/unsplit/all": {
+        "length_eligible_pairs": 124656,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 124650,
+          "1": 6
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BB/pooled-languages": {
+        "length_eligible_pairs": 10606680,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 10601956,
+          "1": 4177,
+          "2": 374,
+          "3": 123,
+          "4": 21,
+          "5": 6,
+          "6": 11,
+          "7": 4,
+          "8": 2,
+          "12": 2,
+          "14": 2,
+          "16": 1,
+          "28": 1
+        },
+        "maximum_dispersed_sites": 28,
+        "pairs_at_or_above_twelve": 6
+      },
+      "BH/Ara/half-0/different-family": {
+        "length_eligible_pairs": 1685686,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 1685464,
+          "1": 222
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Ara/half-0/all": {
+        "length_eligible_pairs": 1695682,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 1695457,
+          "1": 225
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Ara/half-1/different-family": {
+        "length_eligible_pairs": 1223405,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 1223184,
+          "1": 221
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Ara/half-1/all": {
+        "length_eligible_pairs": 1228034,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 1227811,
+          "1": 223
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Ara/unsplit/different-family": {
+        "length_eligible_pairs": 5798133,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 5797265,
+          "1": 868
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Ara/unsplit/different-pin": {
+        "length_eligible_pairs": 5800266,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 5799397,
+          "1": 869
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Ara/unsplit/all": {
+        "length_eligible_pairs": 5812758,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 5811885,
+          "1": 873
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Per/half-0/different-family": {
+        "length_eligible_pairs": 171740,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 171736,
+          "1": 4
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Per/half-0/all": {
+        "length_eligible_pairs": 269225,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 269209,
+          "1": 16
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Per/half-1/different-family": {
+        "length_eligible_pairs": 71709,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 71707,
+          "1": 2
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Per/half-1/all": {
+        "length_eligible_pairs": 72977,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 72975,
+          "1": 2
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Per/unsplit/different-family": {
+        "length_eligible_pairs": 525201,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 525188,
+          "1": 13
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Per/unsplit/different-pin": {
+        "length_eligible_pairs": 525331,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 525317,
+          "1": 14
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Per/unsplit/all": {
+        "length_eligible_pairs": 623954,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 623929,
+          "1": 25
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/pooled-languages": {
+        "length_eligible_pairs": 10261004,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 10259968,
+          "1": 1036
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "Ara/pooled-authors": {
+        "length_eligible_pairs": 28244331,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 28238426,
+          "1": 5354,
+          "2": 373,
+          "3": 122,
+          "4": 21,
+          "5": 6,
+          "6": 11,
+          "7": 4,
+          "8": 2,
+          "9": 5,
+          "12": 2,
+          "13": 1,
+          "14": 2,
+          "16": 1,
+          "28": 1
+        },
+        "maximum_dispersed_sites": 28,
+        "pairs_at_or_above_twelve": 7
+      },
+      "Per/pooled-authors": {
+        "length_eligible_pairs": 1307465,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 1307432,
+          "1": 33
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "all-authors-and-languages/different-pin": {
+        "length_eligible_pairs": 40389209,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 40386673,
+          "1": 2445,
+          "2": 46,
+          "3": 17,
+          "4": 6,
+          "5": 5,
+          "6": 8,
+          "7": 2,
+          "9": 5,
+          "13": 1,
+          "28": 1
+        },
+        "maximum_dispersed_sites": 28,
+        "pairs_at_or_above_twelve": 2
+      },
+      "all-authors-and-languages/all": {
+        "length_eligible_pairs": 41742943,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 41736793,
+          "1": 5592,
+          "2": 379,
+          "3": 123,
+          "4": 21,
+          "5": 6,
+          "6": 11,
+          "7": 4,
+          "8": 2,
+          "9": 5,
+          "12": 2,
+          "13": 1,
+          "14": 2,
+          "16": 1,
+          "28": 1
+        },
+        "maximum_dispersed_sites": 28,
+        "pairs_at_or_above_twelve": 7
+      }
+    },
+    "with_length_ratio": {
+      "BB/Ara/half-0/different-family": {
+        "length_eligible_pairs": 1235215,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 1234995,
+          "1": 203,
+          "2": 9,
+          "3": 7,
+          "6": 1
+        },
+        "maximum_dispersed_sites": 6,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BB/Ara/half-0/all": {
+        "length_eligible_pairs": 1930168,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 1927618,
+          "1": 2242,
+          "2": 209,
+          "3": 86,
+          "4": 10,
+          "5": 1,
+          "6": 1,
+          "7": 1
+        },
+        "maximum_dispersed_sites": 7,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BB/Ara/half-1/different-family": {
+        "length_eligible_pairs": 269794,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 269768,
+          "1": 24,
+          "4": 2
+        },
+        "maximum_dispersed_sites": 4,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BB/Ara/half-1/all": {
+        "length_eligible_pairs": 286814,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 286703,
+          "1": 108,
+          "2": 1,
+          "4": 2
+        },
+        "maximum_dispersed_sites": 4,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BB/Ara/unsplit/different-family": {
+        "length_eligible_pairs": 2953423,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 2953011,
+          "1": 378,
+          "2": 16,
+          "3": 11,
+          "4": 3,
+          "5": 1,
+          "6": 1,
+          "7": 2
+        },
+        "maximum_dispersed_sites": 7,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BB/Ara/unsplit/different-pin": {
+        "length_eligible_pairs": 2962223,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 2961811,
+          "1": 378,
+          "2": 16,
+          "3": 11,
+          "4": 3,
+          "5": 1,
+          "6": 1,
+          "7": 2
+        },
+        "maximum_dispersed_sites": 7,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BB/Ara/unsplit/all": {
+        "length_eligible_pairs": 3665396,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 3662569,
+          "1": 2501,
+          "2": 217,
+          "3": 90,
+          "4": 13,
+          "5": 2,
+          "6": 1,
+          "7": 3
+        },
+        "maximum_dispersed_sites": 7,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BB/Per/half-0/different-family": {
+        "length_eligible_pairs": 2272,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 2272
+        },
+        "maximum_dispersed_sites": 0,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BB/Per/half-0/all": {
+        "length_eligible_pairs": 3326,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 3325,
+          "1": 1
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BB/Per/half-1/different-family": {
+        "length_eligible_pairs": 417,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 417
+        },
+        "maximum_dispersed_sites": 0,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BB/Per/half-1/all": {
+        "length_eligible_pairs": 27431,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 27429,
+          "1": 2
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BB/Per/unsplit/different-family": {
+        "length_eligible_pairs": 21890,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 21890
+        },
+        "maximum_dispersed_sites": 0,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BB/Per/unsplit/different-pin": {
+        "length_eligible_pairs": 21890,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 21890
+        },
+        "maximum_dispersed_sites": 0,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BB/Per/unsplit/all": {
+        "length_eligible_pairs": 49958,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 49955,
+          "1": 3
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BB/pooled-languages": {
+        "length_eligible_pairs": 4569155,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 4566317,
+          "1": 2511,
+          "2": 218,
+          "3": 90,
+          "4": 13,
+          "5": 2,
+          "6": 1,
+          "7": 3
+        },
+        "maximum_dispersed_sites": 7,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Ara/half-0/different-family": {
+        "length_eligible_pairs": 658995,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 658888,
+          "1": 107
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Ara/half-0/all": {
+        "length_eligible_pairs": 662904,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 662794,
+          "1": 110
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Ara/half-1/different-family": {
+        "length_eligible_pairs": 506083,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 506006,
+          "1": 77
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Ara/half-1/all": {
+        "length_eligible_pairs": 507984,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 507906,
+          "1": 78
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Ara/unsplit/different-family": {
+        "length_eligible_pairs": 2324560,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 2324208,
+          "1": 352
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Ara/unsplit/different-pin": {
+        "length_eligible_pairs": 2325372,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 2325019,
+          "1": 353
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Ara/unsplit/all": {
+        "length_eligible_pairs": 2330370,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 2330014,
+          "1": 356
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Per/half-0/different-family": {
+        "length_eligible_pairs": 66964,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 66961,
+          "1": 3
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Per/half-0/all": {
+        "length_eligible_pairs": 105126,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 105119,
+          "1": 7
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Per/half-1/different-family": {
+        "length_eligible_pairs": 29204,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 29203,
+          "1": 1
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Per/half-1/all": {
+        "length_eligible_pairs": 29761,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 29760,
+          "1": 1
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Per/unsplit/different-family": {
+        "length_eligible_pairs": 206554,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 206548,
+          "1": 6
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Per/unsplit/different-pin": {
+        "length_eligible_pairs": 206587,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 206581,
+          "1": 6
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/Per/unsplit/all": {
+        "length_eligible_pairs": 245273,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 245263,
+          "1": 10
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "BH/pooled-languages": {
+        "length_eligible_pairs": 4087387,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 4086958,
+          "1": 429
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "Ara/pooled-authors": {
+        "length_eligible_pairs": 11811275,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 11807936,
+          "1": 3009,
+          "2": 221,
+          "3": 90,
+          "4": 13,
+          "5": 2,
+          "6": 1,
+          "7": 3
+        },
+        "maximum_dispersed_sites": 7,
+        "pairs_at_or_above_twelve": 0
+      },
+      "Per/pooled-authors": {
+        "length_eligible_pairs": 515822,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 515808,
+          "1": 14
+        },
+        "maximum_dispersed_sites": 1,
+        "pairs_at_or_above_twelve": 0
+      },
+      "all-authors-and-languages/different-pin": {
+        "length_eligible_pairs": 16465329,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 16464300,
+          "1": 990,
+          "2": 21,
+          "3": 11,
+          "4": 3,
+          "5": 1,
+          "6": 1,
+          "7": 2
+        },
+        "maximum_dispersed_sites": 7,
+        "pairs_at_or_above_twelve": 0
+      },
+      "all-authors-and-languages/all": {
+        "length_eligible_pairs": 17240254,
+        "pairs_by_maximum_dispersed_sites": {
+          "0": 17236800,
+          "1": 3123,
+          "2": 222,
+          "3": 90,
+          "4": 13,
+          "5": 2,
+          "6": 1,
+          "7": 3
+        },
+        "maximum_dispersed_sites": 7,
+        "pairs_at_or_above_twelve": 0
+      }
+    }
+  },
+  "surviving_relaxed_pairs": [
+    {
+      "longer": {
+        "pin": "BB00003",
+        "paragraph": 2868,
+        "tokens": 217,
+        "language": "Ara",
+        "family": "BB00003",
+        "half": 0,
+        "link": "https://portlandiator.github.io/PI_browser/?id=BB00003&paragraph=2868&lang=original"
+      },
+      "shorter": {
+        "pin": "BB00003",
+        "paragraph": 4168,
+        "tokens": 95,
+        "language": "Ara",
+        "family": "BB00003",
+        "half": 0,
+        "link": "https://portlandiator.github.io/PI_browser/?id=BB00003&paragraph=4168&lang=original"
+      },
+      "ratio_feasible": false,
+      "maximum_dispersed_sites": 12,
+      "all_matches": [
+        {
+          "center": 7,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 21,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 37,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 64,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 78,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 97,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 113,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 129,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 144,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 176,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 192,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 208,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        }
+      ]
+    },
+    {
+      "longer": {
+        "pin": "BB00003",
+        "paragraph": 3689,
+        "tokens": 231,
+        "language": "Ara",
+        "family": "BB00003",
+        "half": 0,
+        "link": "https://portlandiator.github.io/PI_browser/?id=BB00003&paragraph=3689&lang=original"
+      },
+      "shorter": {
+        "pin": "BB00003",
+        "paragraph": 4168,
+        "tokens": 95,
+        "language": "Ara",
+        "family": "BB00003",
+        "half": 0,
+        "link": "https://portlandiator.github.io/PI_browser/?id=BB00003&paragraph=4168&lang=original"
+      },
+      "ratio_feasible": false,
+      "maximum_dispersed_sites": 16,
+      "all_matches": [
+        {
+          "center": 7,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 21,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 35,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 49,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 63,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 77,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 91,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 105,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 119,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 133,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 146,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 160,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 174,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 188,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 202,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 216,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        }
+      ]
+    },
+    {
+      "longer": {
+        "pin": "BB00003",
+        "paragraph": 3808,
+        "tokens": 271,
+        "language": "Ara",
+        "family": "BB00003",
+        "half": 0,
+        "link": "https://portlandiator.github.io/PI_browser/?id=BB00003&paragraph=3808&lang=original"
+      },
+      "shorter": {
+        "pin": "BB00003",
+        "paragraph": 3809,
+        "tokens": 138,
+        "language": "Ara",
+        "family": "BB00003",
+        "half": 0,
+        "link": "https://portlandiator.github.io/PI_browser/?id=BB00003&paragraph=3809&lang=original"
+      },
+      "ratio_feasible": false,
+      "maximum_dispersed_sites": 14,
+      "all_matches": [
+        {
+          "center": 13,
+          "shorter_sixgram_starts": [
+            11,
+            27
+          ]
+        },
+        {
+          "center": 30,
+          "shorter_sixgram_starts": [
+            11,
+            27
+          ]
+        },
+        {
+          "center": 47,
+          "shorter_sixgram_starts": [
+            11,
+            27
+          ]
+        },
+        {
+          "center": 64,
+          "shorter_sixgram_starts": [
+            11,
+            27
+          ]
+        },
+        {
+          "center": 81,
+          "shorter_sixgram_starts": [
+            11,
+            27
+          ]
+        },
+        {
+          "center": 98,
+          "shorter_sixgram_starts": [
+            11,
+            27
+          ]
+        },
+        {
+          "center": 114,
+          "shorter_sixgram_starts": [
+            11,
+            27
+          ]
+        },
+        {
+          "center": 131,
+          "shorter_sixgram_starts": [
+            11,
+            27
+          ]
+        },
+        {
+          "center": 148,
+          "shorter_sixgram_starts": [
+            11,
+            27
+          ]
+        },
+        {
+          "center": 179,
+          "shorter_sixgram_starts": [
+            11,
+            27
+          ]
+        },
+        {
+          "center": 193,
+          "shorter_sixgram_starts": [
+            40
+          ]
+        },
+        {
+          "center": 196,
+          "shorter_sixgram_starts": [
+            11,
+            27
+          ]
+        },
+        {
+          "center": 231,
+          "shorter_sixgram_starts": [
+            40
+          ]
+        },
+        {
+          "center": 234,
+          "shorter_sixgram_starts": [
+            11,
+            27
+          ]
+        },
+        {
+          "center": 248,
+          "shorter_sixgram_starts": [
+            40
+          ]
+        },
+        {
+          "center": 251,
+          "shorter_sixgram_starts": [
+            11,
+            27
+          ]
+        },
+        {
+          "center": 265,
+          "shorter_sixgram_starts": [
+            40
+          ]
+        },
+        {
+          "center": 268,
+          "shorter_sixgram_starts": [
+            11,
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "longer": {
+        "pin": "BB00003",
+        "paragraph": 3808,
+        "tokens": 271,
+        "language": "Ara",
+        "family": "BB00003",
+        "half": 0,
+        "link": "https://portlandiator.github.io/PI_browser/?id=BB00003&paragraph=3808&lang=original"
+      },
+      "shorter": {
+        "pin": "BB00003",
+        "paragraph": 5072,
+        "tokens": 95,
+        "language": "Ara",
+        "family": "BB00003",
+        "half": 0,
+        "link": "https://portlandiator.github.io/PI_browser/?id=BB00003&paragraph=5072&lang=original"
+      },
+      "ratio_feasible": false,
+      "maximum_dispersed_sites": 14,
+      "all_matches": [
+        {
+          "center": 13,
+          "shorter_sixgram_starts": [
+            10
+          ]
+        },
+        {
+          "center": 30,
+          "shorter_sixgram_starts": [
+            10
+          ]
+        },
+        {
+          "center": 47,
+          "shorter_sixgram_starts": [
+            10
+          ]
+        },
+        {
+          "center": 64,
+          "shorter_sixgram_starts": [
+            10
+          ]
+        },
+        {
+          "center": 81,
+          "shorter_sixgram_starts": [
+            10
+          ]
+        },
+        {
+          "center": 98,
+          "shorter_sixgram_starts": [
+            10
+          ]
+        },
+        {
+          "center": 114,
+          "shorter_sixgram_starts": [
+            10
+          ]
+        },
+        {
+          "center": 131,
+          "shorter_sixgram_starts": [
+            10
+          ]
+        },
+        {
+          "center": 148,
+          "shorter_sixgram_starts": [
+            10
+          ]
+        },
+        {
+          "center": 179,
+          "shorter_sixgram_starts": [
+            10
+          ]
+        },
+        {
+          "center": 196,
+          "shorter_sixgram_starts": [
+            10
+          ]
+        },
+        {
+          "center": 234,
+          "shorter_sixgram_starts": [
+            10
+          ]
+        },
+        {
+          "center": 251,
+          "shorter_sixgram_starts": [
+            10
+          ]
+        },
+        {
+          "center": 268,
+          "shorter_sixgram_starts": [
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "longer": {
+        "pin": "BB00003",
+        "paragraph": 4386,
+        "tokens": 168,
+        "language": "Ara",
+        "family": "BB00003",
+        "half": 0,
+        "link": "https://portlandiator.github.io/PI_browser/?id=BB00003&paragraph=4386&lang=original"
+      },
+      "shorter": {
+        "pin": "BB00003",
+        "paragraph": 4168,
+        "tokens": 95,
+        "language": "Ara",
+        "family": "BB00003",
+        "half": 0,
+        "link": "https://portlandiator.github.io/PI_browser/?id=BB00003&paragraph=4168&lang=original"
+      },
+      "ratio_feasible": false,
+      "maximum_dispersed_sites": 12,
+      "all_matches": [
+        {
+          "center": 7,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 21,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 35,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 49,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 63,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 77,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 91,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 105,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 119,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 133,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 147,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        },
+        {
+          "center": 161,
+          "shorter_sixgram_starts": [
+            87
+          ]
+        }
+      ]
+    },
+    {
+      "longer": {
+        "pin": "BB00011",
+        "paragraph": 145,
+        "tokens": 814,
+        "language": "Ara",
+        "family": "BB00011",
+        "half": 0,
+        "link": "https://portlandiator.github.io/PI_browser/?id=BB00011&paragraph=145&lang=original"
+      },
+      "shorter": {
+        "pin": "BB00055",
+        "paragraph": 13,
+        "tokens": 128,
+        "language": "Ara",
+        "family": "BB00055",
+        "half": 1,
+        "link": "https://portlandiator.github.io/PI_browser/?id=BB00055&paragraph=13&lang=original"
+      },
+      "ratio_feasible": false,
+      "maximum_dispersed_sites": 28,
+      "all_matches": [
+        {
+          "center": 422,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 435,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 448,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 461,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 472,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 483,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 494,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 505,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 516,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 527,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 539,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 551,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 563,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 575,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 587,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 599,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 611,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 623,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 637,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 651,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 665,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 680,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 692,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 716,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 728,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 740,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 752,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        },
+        {
+          "center": 763,
+          "shorter_sixgram_starts": [
+            106
+          ]
+        }
+      ]
+    },
+    {
+      "longer": {
+        "pin": "BH00248",
+        "paragraph": 3,
+        "tokens": 156,
+        "language": "Ara",
+        "family": "BH00248",
+        "half": 1,
+        "link": "https://portlandiator.github.io/PI_browser/?id=BH00248&paragraph=3&lang=original"
+      },
+      "shorter": {
+        "pin": "BB00003",
+        "paragraph": 2112,
+        "tokens": 100,
+        "language": "Ara",
+        "family": "BB00003",
+        "half": 0,
+        "link": "https://portlandiator.github.io/PI_browser/?id=BB00003&paragraph=2112&lang=original"
+      },
+      "ratio_feasible": false,
+      "maximum_dispersed_sites": 13,
+      "all_matches": [
+        {
+          "center": 7,
+          "shorter_sixgram_starts": [
+            80
+          ]
+        },
+        {
+          "center": 19,
+          "shorter_sixgram_starts": [
+            80
+          ]
+        },
+        {
+          "center": 31,
+          "shorter_sixgram_starts": [
+            80
+          ]
+        },
+        {
+          "center": 43,
+          "shorter_sixgram_starts": [
+            80
+          ]
+        },
+        {
+          "center": 55,
+          "shorter_sixgram_starts": [
+            80
+          ]
+        },
+        {
+          "center": 67,
+          "shorter_sixgram_starts": [
+            80
+          ]
+        },
+        {
+          "center": 79,
+          "shorter_sixgram_starts": [
+            80
+          ]
+        },
+        {
+          "center": 91,
+          "shorter_sixgram_starts": [
+            80
+          ]
+        },
+        {
+          "center": 103,
+          "shorter_sixgram_starts": [
+            80
+          ]
+        },
+        {
+          "center": 115,
+          "shorter_sixgram_starts": [
+            80
+          ]
+        },
+        {
+          "center": 127,
+          "shorter_sixgram_starts": [
+            80
+          ]
+        },
+        {
+          "center": 139,
+          "shorter_sixgram_starts": [
+            80
+          ]
+        },
+        {
+          "center": 151,
+          "shorter_sixgram_starts": [
+            80
+          ]
+        }
+      ]
+    }
+  ]
+}
