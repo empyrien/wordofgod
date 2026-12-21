@@ -77,3 +77,17 @@ def own(found):
     """The tablet's own year, if every year that the rule calls its own agrees."""
     ys = {f["year"] for f in found if f["cls"] == "own"}
     return ys.pop() if len(ys) == 1 else None
+
+
+RUN = re.compile(r"\d+|(?:(?!\d)[\w\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640\u200c\u200d\u200e\u200f])+")
+
+
+def original(text, place, before=9, after=4):
+    """(paragraph, the words around token number place exactly as typed). Folded and typed words are counted alike."""
+    n = 0; start = end = None; runs = []
+    for m in RUN.finditer(text):
+        k = len(TOKEN.findall(W.fold(m.group().translate(DIGITS))))
+        if k: runs.append((n + 1, n + k, m)); n += k
+    pick = [m for a, b, m in runs if b >= place - before and a <= place + after]
+    paragraph = 1 + len(re.findall(r"\n[\t ]*\n+", text[:next(m for a, b, m in runs if a <= place <= b).start()].replace("\r\n", "\n").replace("\r", "\n").lstrip()))
+    return n, paragraph, " ".join(text[pick[0].start():pick[-1].end()].split())

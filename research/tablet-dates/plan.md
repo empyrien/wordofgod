@@ -127,3 +127,14 @@ An interval of up to 8 years within a range of 20 is loose. The aim is an honest
 ## What would count against the result
 
 A naive score that is good while the held-out score is no better than a baseline. A signal that disappears with folded spelling, or between libraries. Intervals that miss the queried or stated dates. A mistake in the code found later goes into a dated addendum, with the original score kept.
+
+## Addendum, 21 December 2026, after the test
+
+The held-out half was scored once, with the program and settings fixed above. Nothing below changes a score.
+
+1. **Not stated in the plan.** The ridge model for the four catalogue fields together used ridge .3 and fields seen at least twice, chosen on development. A volume's last letter is dropped when it follows a figure, so Or. 15727a and 15727b count as one volume. The shortcut that leaves tablets out keeps the word weights and the overall mean date of the full training set. [`check.py`](check.py) measures what that is worth.
+2. **A failed prediction.** The naive score was expected to be better by .2 to .5 years. It was better by .07.
+3. **A gap in the stated-date rule.** Two letters write the secretary's name with spaces («خ ادم», «خ ا د م»), so the rule calls their years a mention. The rule was left as it is. Both are described in the README from my own reading.
+4. **Added columns.** `predictions.csv` also gives the title and the cataloguer's arrangement, so that a reader can see where the two disagree.
+5. **Range of the outside check.** 2,683 of the 2,690 dates with “?” fall in 1290–1309 and were scored.
+6. **Later looks.** [`after.py`](after.py) was written after the test, and so was the reading of the King of Martyrs passages. None of it counts toward the result.

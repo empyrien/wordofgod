@@ -1,0 +1,395 @@
+{
+ "nothing_within_months": {
+  "0": {
+   "median": 1.6,
+   "mean": 2.02,
+   "constant": 4.25
+  },
+  "3": {
+   "median": 1.66,
+   "mean": 2.12,
+   "constant": 4.31
+  },
+  "6": {
+   "median": 1.69,
+   "mean": 2.19,
+   "constant": 4.37
+  },
+  "12": {
+   "median": 1.94,
+   "mean": 2.53,
+   "constant": 5.25
+  }
+ },
+ "cut_short": {
+  "80": {
+   "tablets": 1986,
+   "median": 2.24,
+   "coverage": 0.834,
+   "width": 9.17
+  },
+  "40": {
+   "tablets": 2136,
+   "median": 2.68,
+   "coverage": 0.799,
+   "width": 9.17
+  }
+ },
+ "by_true_year": {
+  "1290": {
+   "tablets": 41,
+   "estimate": 1293.44,
+   "inside": 0
+  },
+  "1291": {
+   "tablets": 135,
+   "estimate": 1294.73,
+   "inside": 48
+  },
+  "1292": {
+   "tablets": 129,
+   "estimate": 1296.14,
+   "inside": 119
+  },
+  "1293": {
+   "tablets": 169,
+   "estimate": 1296.03,
+   "inside": 169
+  },
+  "1294": {
+   "tablets": 43,
+   "estimate": 1296.4,
+   "inside": 43
+  },
+  "1295": {
+   "tablets": 13,
+   "estimate": 1295.51,
+   "inside": 13
+  },
+  "1296": {
+   "tablets": 93,
+   "estimate": 1297.71,
+   "inside": 92
+  },
+  "1297": {
+   "tablets": 101,
+   "estimate": 1297.72,
+   "inside": 99
+  },
+  "1298": {
+   "tablets": 285,
+   "estimate": 1298.73,
+   "inside": 265
+  },
+  "1299": {
+   "tablets": 177,
+   "estimate": 1300.0,
+   "inside": 168
+  },
+  "1300": {
+   "tablets": 131,
+   "estimate": 1300.27,
+   "inside": 120
+  },
+  "1301": {
+   "tablets": 103,
+   "estimate": 1301.4,
+   "inside": 91
+  },
+  "1302": {
+   "tablets": 69,
+   "estimate": 1302.24,
+   "inside": 63
+  },
+  "1303": {
+   "tablets": 99,
+   "estimate": 1303.14,
+   "inside": 99
+  },
+  "1304": {
+   "tablets": 147,
+   "estimate": 1303.92,
+   "inside": 147
+  },
+  "1305": {
+   "tablets": 125,
+   "estimate": 1303.98,
+   "inside": 122
+  },
+  "1306": {
+   "tablets": 170,
+   "estimate": 1304.21,
+   "inside": 155
+  },
+  "1307": {
+   "tablets": 82,
+   "estimate": 1304.6,
+   "inside": 54
+  },
+  "1308": {
+   "tablets": 21,
+   "estimate": 1306.88,
+   "inside": 0
+  },
+  "1309": {
+   "tablets": 14,
+   "estimate": 1304.9,
+   "inside": 0
+  }
+ },
+ "correlation": {
+  "all": 0.87,
+  "1302-1307": 0.3
+ },
+ "median_estimate_1308_1309": 1305.68,
+ "BH00362": {
+  "score": 1309.0,
+  "known": 0.23,
+  "estimate": 1307.83,
+  "low": 1302.61,
+  "high": 1307.83,
+  "words": 1808,
+  "left_out": 201
+ },
+ "publishable_by_estimate": {
+  "1290-1292": {
+   "tablets": 67,
+   "coverage": 0.746,
+   "blocks": 8
+  },
+  "1293-1295": {
+   "tablets": 141,
+   "coverage": 0.837,
+   "blocks": 25
+  },
+  "1296-1298": {
+   "tablets": 7,
+   "coverage": 0.857,
+   "blocks": 6
+  },
+  "1299-1301": {
+   "tablets": 40,
+   "coverage": 0.8,
+   "blocks": 25
+  },
+  "1302-1304": {
+   "tablets": 433,
+   "coverage": 0.864,
+   "blocks": 63
+  },
+  "1305-1307": {
+   "tablets": 202,
+   "coverage": 0.891,
+   "blocks": 38
+  },
+  "1308-1310": {
+   "tablets": 4,
+   "coverage": 1.0,
+   "blocks": 4
+  }
+ },
+ "publishable_coverage_by_resampled_blocks": {
+  "blocks": 91,
+  "low": 0.791,
+  "high": 0.906
+ },
+ "publishable_by_true_year": {
+  "1290-1291": {
+   "tablets": 74,
+   "inside": 37
+  },
+  "1292-1306": {
+   "tablets": 722,
+   "inside": 674
+  },
+  "1307-1307": {
+   "tablets": 68,
+   "inside": 53
+  },
+  "1308-1309": {
+   "tablets": 30,
+   "inside": 0
+  }
+ },
+ "score_quantiles": {
+  "1304": {
+   "tablets": 281,
+   "quantiles": [
+    1301.27,
+    1302.52,
+    1303.92,
+    1305.22,
+    1306.1
+   ]
+  },
+  "1304 ?": {
+   "tablets": 225,
+   "quantiles": [
+    1301.99,
+    1303.03,
+    1304.39,
+    1305.63,
+    1306.9
+   ]
+  },
+  "1305": {
+   "tablets": 301,
+   "quantiles": [
+    1302.02,
+    1302.98,
+    1304.08,
+    1305.43,
+    1306.74
+   ]
+  },
+  "1305 ?": {
+   "tablets": 177,
+   "quantiles": [
+    1300.88,
+    1302.31,
+    1303.92,
+    1305.48,
+    1306.83
+   ]
+  },
+  "1306": {
+   "tablets": 319,
+   "quantiles": [
+    1301.17,
+    1302.49,
+    1303.99,
+    1305.64,
+    1307.14
+   ]
+  },
+  "1306 ?": {
+   "tablets": 261,
+   "quantiles": [
+    1301.95,
+    1303.1,
+    1304.52,
+    1305.84,
+    1307.46
+   ]
+  },
+  "1307": {
+   "tablets": 166,
+   "quantiles": [
+    1301.91,
+    1302.97,
+    1304.55,
+    1306.1,
+    1307.53
+   ]
+  },
+  "1307 ?": {
+   "tablets": 601,
+   "quantiles": [
+    1301.87,
+    1303.16,
+    1304.5,
+    1305.72,
+    1307.33
+   ]
+  }
+ },
+ "1307?_by_volume": {
+  "BLIB_Or15728": {
+   "tablets": 160,
+   "median": 1305.08
+  },
+  "BLIB_Or15695": {
+   "tablets": 135,
+   "median": 1304.31
+  },
+  "BLIB_Or15716": {
+   "tablets": 128,
+   "median": 1304.49
+  },
+  "BLIB_Or15690": {
+   "tablets": 105,
+   "median": 1305.29
+  },
+  "BLIB_Or15715": {
+   "tablets": 58,
+   "median": 1304.48
+  },
+  "BLIB_Or15734": {
+   "tablets": 52,
+   "median": 1304.73
+  },
+  "INBA51": {
+   "tablets": 37,
+   "median": 1304.37
+  },
+  "BLIB_Or15724": {
+   "tablets": 34,
+   "median": 1304.92
+  }
+ },
+ "undated_with_a_dated_volume": {
+  "BH02307": {
+   "title": "Ziyarat-Namih (Tablet of Visitation)",
+   "volume": "Writings of Baha'u'llah in 'Akka, year 1308-1309 A.H. (1890-1892) part II",
+   "withheld": "reads as 1290 or earlier",
+   "later_score": "-0.42"
+  },
+  "BH00003": {
+   "title": "Kitab-i-'Ahd (Book of the Covenant)",
+   "volume": "Writings of Baha'u'llah in 'Akka, year 1308-1309 A.H. (1890-1892) part II",
+   "estimate": "1302.52",
+   "low": "1300.4",
+   "high": "1307.04"
+  },
+  "BH05706": {
+   "title": "",
+   "volume": "Writings of Baha'u'llah in 'Akka, year 1306 A.H. (1888-1889) part V",
+   "withheld": "wording too unfamiliar",
+   "later_score": "0.41"
+  },
+  "BH11833": {
+   "title": "",
+   "volume": "Writings of Baha'u'llah in 'Akka, year 1296 A.H. (1879) part I",
+   "withheld": "wording too unfamiliar",
+   "later_score": "0.36"
+  },
+  "BH08304": {
+   "title": "",
+   "volume": "Writings of Baha'u'llah, 1872-1873 (1289-1290 A.H.) part III",
+   "withheld": "reads as 1290 or earlier",
+   "later_score": "-1.03"
+  }
+ },
+ "king_of_martyrs": {
+  "plain_dates_by_year": {
+   "1296": 2,
+   "1297": 1,
+   "1298": 11,
+   "1299": 2,
+   "1300": 6,
+   "1301": 2,
+   "1307": 1,
+   "1309": 1
+  },
+  "undated": {
+   "BH01365": [
+    "1296.69",
+    "1302.72"
+   ],
+   "BH01708": "interval wider than 8 years",
+   "BH00795": "Period before 1290 in the catalogue",
+   "BH00542": [
+    "1297.36",
+    "1302.32"
+   ],
+   "BH00743": [
+    "1303.88",
+    "1307.88"
+   ]
+  }
+ },
+ "trend_words_tested": {
+  "in_both": 6902,
+  "same_direction": 5297
+ }
+}
