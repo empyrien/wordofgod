@@ -1,0 +1,491 @@
+{
+  "address": {
+    "comparisons": {
+      "borrowed": {
+        "cluster_differences": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          -1,
+          -1
+        ],
+        "losses": 4,
+        "net": -3,
+        "pair_panels": 16,
+        "panel_differences": [
+          -1,
+          -2
+        ],
+        "ties": 17,
+        "wins": 1
+      },
+      "local": {
+        "cluster_differences": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "losses": 0,
+        "net": 0,
+        "pair_panels": 16,
+        "panel_differences": [
+          0,
+          0
+        ],
+        "ties": 22,
+        "wins": 0
+      }
+    },
+    "conditions": {
+      "borrowed": {
+        "actual_roles": {
+          "O": 4,
+          "S": 18
+        },
+        "ending": {
+          "correct": 14,
+          "false_positives": 0,
+          "missed_t": 2,
+          "n": 22,
+          "unknown": 7,
+          "yes": 0
+        },
+        "exact": 5,
+        "guesses": 15,
+        "n": 22,
+        "panels": [
+          5,
+          6
+        ],
+        "role": 11,
+        "unknown": 7
+      },
+      "local": {
+        "actual_roles": {
+          "O": 4,
+          "S": 18
+        },
+        "ending": {
+          "correct": 11,
+          "false_positives": 2,
+          "missed_t": 2,
+          "n": 22,
+          "unknown": 8,
+          "yes": 2
+        },
+        "exact": 4,
+        "guesses": 14,
+        "n": 22,
+        "panels": [
+          4,
+          4
+        ],
+        "role": 8,
+        "unknown": 8
+      },
+      "real": {
+        "actual_roles": {
+          "O": 4,
+          "S": 18
+        },
+        "ending": {
+          "correct": 11,
+          "false_positives": 2,
+          "missed_t": 2,
+          "n": 22,
+          "unknown": 7,
+          "yes": 2
+        },
+        "exact": 4,
+        "guesses": 15,
+        "n": 22,
+        "panels": [
+          4,
+          4
+        ],
+        "role": 8,
+        "unknown": 7
+      }
+    },
+    "letter_baselines": {
+      "always_subject": 9,
+      "never_t": 10,
+      "suffix": {
+        "correct": 2,
+        "false_positives": 9,
+        "missed_t": 0,
+        "n": 11,
+        "unknown": 0,
+        "yes": 10
+      },
+      "t_given_reference": {
+        "correct": 10,
+        "false_positives": 1,
+        "missed_t": 0,
+        "n": 11,
+        "unknown": 0,
+        "yes": 2
+      }
+    },
+    "pairs": 8,
+    "sites": 11
+  },
+  "agreed": {
+    "comparisons": {
+      "borrowed": {
+        "cluster_differences": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          -1
+        ],
+        "losses": 6,
+        "net": -4,
+        "pair_panels": 24,
+        "panel_differences": [
+          -1,
+          -3
+        ],
+        "ties": 28,
+        "wins": 2
+      },
+      "local": {
+        "cluster_differences": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "losses": 0,
+        "net": 2,
+        "pair_panels": 24,
+        "panel_differences": [
+          1,
+          1
+        ],
+        "ties": 34,
+        "wins": 2
+      }
+    },
+    "conditions": {
+      "borrowed": {
+        "actual_roles": {
+          "O": 8,
+          "S": 28
+        },
+        "ending": {
+          "correct": 26,
+          "false_positives": 0,
+          "missed_t": 2,
+          "n": 36,
+          "unknown": 9,
+          "yes": 0
+        },
+        "exact": 11,
+        "guesses": 27,
+        "n": 36,
+        "panels": [
+          9,
+          11
+        ],
+        "role": 20,
+        "unknown": 9
+      },
+      "local": {
+        "actual_roles": {
+          "O": 8,
+          "S": 28
+        },
+        "ending": {
+          "correct": 17,
+          "false_positives": 2,
+          "missed_t": 2,
+          "n": 36,
+          "unknown": 16,
+          "yes": 2
+        },
+        "exact": 10,
+        "guesses": 20,
+        "n": 36,
+        "panels": [
+          7,
+          7
+        ],
+        "role": 14,
+        "unknown": 16
+      },
+      "real": {
+        "actual_roles": {
+          "O": 8,
+          "S": 28
+        },
+        "ending": {
+          "correct": 21,
+          "false_positives": 2,
+          "missed_t": 2,
+          "n": 36,
+          "unknown": 11,
+          "yes": 2
+        },
+        "exact": 10,
+        "guesses": 25,
+        "n": 36,
+        "panels": [
+          8,
+          8
+        ],
+        "role": 16,
+        "unknown": 11
+      }
+    },
+    "letter_baselines": {
+      "always_subject": 14,
+      "never_t": 17,
+      "suffix": {
+        "correct": 8,
+        "false_positives": 10,
+        "missed_t": 0,
+        "n": 18,
+        "unknown": 0,
+        "yes": 11
+      },
+      "t_given_reference": {
+        "correct": 16,
+        "false_positives": 2,
+        "missed_t": 0,
+        "n": 18,
+        "unknown": 0,
+        "yes": 3
+      }
+    },
+    "pairs": 12,
+    "sites": 18
+  },
+  "all_word_matches": {
+    "borrowed": 13,
+    "local": 14,
+    "real": 17
+  },
+  "calibration": {
+    "by_reader": {
+      "R1": 4,
+      "R2": 4,
+      "R3": 4,
+      "R4": 4,
+      "R5": 4,
+      "R6": 4
+    },
+    "count": 24,
+    "same": 24
+  },
+  "clause_types": {
+    "E": 2,
+    "F": 7,
+    "N": 19,
+    "U": 4
+  },
+  "primary": {
+    "comparisons": {
+      "borrowed": {
+        "cluster_differences": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "losses": 0,
+        "net": 1,
+        "pair_panels": 4,
+        "panel_differences": [
+          1,
+          0
+        ],
+        "ties": 3,
+        "wins": 1
+      },
+      "local": {
+        "cluster_differences": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "losses": 0,
+        "net": 2,
+        "pair_panels": 4,
+        "panel_differences": [
+          1,
+          1
+        ],
+        "ties": 2,
+        "wins": 2
+      }
+    },
+    "conditions": {
+      "borrowed": {
+        "actual_roles": {
+          "S": 4
+        },
+        "ending": {
+          "correct": 3,
+          "false_positives": 0,
+          "missed_t": 0,
+          "n": 4,
+          "unknown": 1,
+          "yes": 0
+        },
+        "exact": 2,
+        "guesses": 3,
+        "n": 4,
+        "panels": [
+          1,
+          2
+        ],
+        "role": 3,
+        "unknown": 1
+      },
+      "local": {
+        "actual_roles": {
+          "S": 4
+        },
+        "ending": {
+          "correct": 2,
+          "false_positives": 0,
+          "missed_t": 0,
+          "n": 4,
+          "unknown": 2,
+          "yes": 0
+        },
+        "exact": 2,
+        "guesses": 2,
+        "n": 4,
+        "panels": [
+          1,
+          1
+        ],
+        "role": 2,
+        "unknown": 2
+      },
+      "real": {
+        "actual_roles": {
+          "S": 4
+        },
+        "ending": {
+          "correct": 4,
+          "false_positives": 0,
+          "missed_t": 0,
+          "n": 4,
+          "unknown": 0,
+          "yes": 0
+        },
+        "exact": 2,
+        "guesses": 4,
+        "n": 4,
+        "panels": [
+          2,
+          2
+        ],
+        "role": 4,
+        "unknown": 0
+      }
+    },
+    "letter_baselines": {
+      "always_subject": 2,
+      "never_t": 2,
+      "suffix": {
+        "correct": 2,
+        "false_positives": 0,
+        "missed_t": 0,
+        "n": 2,
+        "unknown": 0,
+        "yes": 0
+      },
+      "t_given_reference": {
+        "correct": 2,
+        "false_positives": 0,
+        "missed_t": 0,
+        "n": 2,
+        "unknown": 0,
+        "yes": 0
+      }
+    },
+    "pairs": 2,
+    "sites": 2
+  },
+  "recognized": {
+    "no": 192
+  },
+  "reference": {
+    "NN": 1,
+    "OO": 4,
+    "OU": 6,
+    "SS": 14,
+    "US": 4,
+    "UU": 3
+  },
+  "sites": 32
+}

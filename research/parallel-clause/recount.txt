@@ -1,0 +1,95 @@
+screen development:6,paired:32,unmatched:1 pairs 16
+paired screen group[exposed:19,unlisted:13] suffix[ك:14,ه:18] free[1:32] address[0:12,1:20] echo[0:21,1:11] prep[ب:21,في:5,ل:6]
+within-pair mismatches group:9 suffix:0 free:0 address:2 echo:5 prep:1
+mapped C:32 G1:32 G2:32 R1:36 R2:36 R3:36 R4:36 R5:36 R6:36
+references Counter({'agreed': 18, 'unresolved': 13, 'nonfinite_or_disputed': 1}) classes all E:2,F:7,N:19,U:4
+reference combinations VO/VO:4,VO/VU:6,VS/VS:14,VU/VS:4,VU/VU:3,XN/XN:1
+aligned panel position identical across all conditions 3
+R1 pair counts borrowed:6,local:6,real:4 recognition no:32 checks check1:S/نطق check2:S/انتبه check3:O/امسكت check4:O/خلقت
+R2 pair counts borrowed:4,local:5,real:7 recognition no:32 checks check1:S/نطق check2:S/تحرك check3:O/خلقت check4:O/خلقت
+R3 pair counts borrowed:6,local:5,real:5 recognition no:32 checks check1:S/نطق check2:S/تحرك check3:O/خلقت check4:O/خلقت
+R4 pair counts borrowed:9,local:5,real:2 recognition no:32 checks check1:S/نطق check2:S/حيي check3:O/امسكت check4:O/خلقت
+R5 pair counts borrowed:5,local:5,real:6 recognition no:32 checks check1:S/شهد check2:S/تحرك check3:O/خلقت check4:O/خلقت
+R6 pair counts borrowed:2,local:6,real:8 recognition no:32 checks check1:S/نطق check2:S/حيي check3:O/خلقت check4:O/خلقت
+role hit/wrong/unknown; word hit/wrong/unknown in order local real borrowed
+all 18 sites 12 pairs roles O:4,S:14 group exposed:9,unlisted:9 suffix/role كO:3,كS:8,هO:1,هS:6 target ت 1
+  P1+P2 14/6/16;10/10/16 16/9/11;10/15/11 20/7/9;11/16/9
+  P1 7/3/8;5/5/8 8/5/5;5/8/5 9/4/5;5/8/5
+  P2 7/3/8;5/5/8 8/4/6;5/7/6 11/3/4;6/8/4
+  local role site/panel 2/0/34 pair/panel 2/0/22 delta +2 tail 4194304/16777216=0.250000
+  local word site/panel 0/0/36 pair/panel 0/0/24 delta +0 tail 16777216/16777216=1.000000
+  borrowed role site/panel 2/6/28 pair/panel 1/5/18 delta -4 tail 16515072/16777216=0.984375
+  borrowed word site/panel 1/2/33 pair/panel 1/2/21 delta -1 tail 14680064/16777216=0.875000
+  ت local 17/36 correct, 2 calls, 2 FP, 2 FN, 16 unknown
+  ت real 21/36 correct, 2 calls, 2 FP, 2 FN, 11 unknown
+  ت borrowed 26/36 correct, 0 calls, 0 FP, 2 FN, 9 unknown
+  ت suffix 16/36 correct, 22 calls, 20 FP, 0 FN, 0 unknown
+  ت never 34/36 correct, 0 calls, 0 FP, 2 FN, 0 unknown
+  ت agreed role 32/36 correct, 6 calls, 4 FP, 0 FN, 0 unknown
+address 11 sites 8 pairs roles O:2,S:9 group exposed:4,unlisted:7 suffix/role كO:2,كS:8,هS:1 target ت 1
+  P1+P2 8/6/8;4/10/8 8/7/7;4/11/7 11/4/7;5/10/7
+  P1 4/3/4;2/5/4 4/4/3;2/6/3 5/3/3;2/6/3
+  P2 4/3/4;2/5/4 4/3/4;2/5/4 6/1/4;3/4/4
+  local role site/panel 0/0/22 pair/panel 0/0/16 delta +0 tail 65536/65536=1.000000
+  local word site/panel 0/0/22 pair/panel 0/0/16 delta +0 tail 65536/65536=1.000000
+  borrowed role site/panel 1/4/17 pair/panel 1/4/11 delta -3 tail 63488/65536=0.968750
+  borrowed word site/panel 1/2/19 pair/panel 1/2/13 delta -1 tail 57344/65536=0.875000
+  ت local 11/22 correct, 2 calls, 2 FP, 2 FN, 8 unknown
+  ت real 11/22 correct, 2 calls, 2 FP, 2 FN, 7 unknown
+  ت borrowed 14/22 correct, 0 calls, 0 FP, 2 FN, 7 unknown
+  ت suffix 4/22 correct, 20 calls, 18 FP, 0 FN, 0 unknown
+  ت never 20/22 correct, 0 calls, 0 FP, 2 FN, 0 unknown
+  ت agreed role 20/22 correct, 4 calls, 2 FP, 0 FN, 0 unknown
+F 2 sites 2 pairs roles S:2 group exposed:1,unlisted:1 suffix/role هS:2 target ت 0
+  P1+P2 2/0/2;2/0/2 4/0/0;2/2/0 3/0/1;2/1/1
+  P1 1/0/1;1/0/1 2/0/0;1/1/0 1/0/1;1/0/1
+  P2 1/0/1;1/0/1 2/0/0;1/1/0 2/0/0;1/1/0
+  local role site/panel 2/0/2 pair/panel 2/0/2 delta +2 tail 4/16=0.250000
+  local word site/panel 0/0/4 pair/panel 0/0/4 delta +0 tail 16/16=1.000000
+  borrowed role site/panel 1/0/3 pair/panel 1/0/3 delta +1 tail 8/16=0.500000
+  borrowed word site/panel 0/0/4 pair/panel 0/0/4 delta +0 tail 16/16=1.000000
+  ت local 2/4 correct, 0 calls, 0 FP, 0 FN, 2 unknown
+  ت real 4/4 correct, 0 calls, 0 FP, 0 FN, 0 unknown
+  ت borrowed 3/4 correct, 0 calls, 0 FP, 0 FN, 1 unknown
+  ت suffix 4/4 correct, 0 calls, 0 FP, 0 FN, 0 unknown
+  ت never 4/4 correct, 0 calls, 0 FP, 0 FN, 0 unknown
+  ت agreed role 4/4 correct, 0 calls, 0 FP, 0 FN, 0 unknown
+E 2 sites 2 pairs roles O:1,S:1 group exposed:2 suffix/role كO:1,هS:1 target ت 0
+  P1+P2 0/0/4;0/0/4 0/2/2;0/2/2 0/3/1;0/3/1
+  P1 0/0/2;0/0/2 0/1/1;0/1/1 0/1/1;0/1/1
+  P2 0/0/2;0/0/2 0/1/1;0/1/1 0/2/0;0/2/0
+N 13 sites 10 pairs roles O:2,S:11 group exposed:5,unlisted:8 suffix/role كO:2,كS:8,هS:3 target ت 1
+  P1+P2 10/6/10;6/10/10 10/7/9;6/11/9 15/4/7;7/12/7
+  P1 5/3/5;3/5/5 5/4/4;3/6/4 7/3/3;3/7/3
+  P2 5/3/5;3/5/5 5/3/5;3/5/5 8/1/4;4/5/4
+U 1 sites 1 pairs roles O:1 group exposed:1 suffix/role هO:1 target ت 0
+  P1+P2 2/0/0;2/0/0 2/0/0;2/0/0 2/0/0;2/0/0
+  P1 1/0/0;1/0/0 1/0/0;1/0/0 1/0/0;1/0/0
+  P2 1/0/0;1/0/0 1/0/0;1/0/0 1/0/0;1/0/0
+S 14 sites 10 pairs roles S:14 group exposed:7,unlisted:7 suffix/role كS:8,هS:6 target ت 0
+  P1+P2 12/3/13;8/7/13 14/6/8;8/12/8 18/3/7;9/12/7
+  P1 6/2/6;4/4/6 7/3/4;4/6/4 8/2/4;4/6/4
+  P2 6/1/7;4/3/7 7/3/4;4/6/4 10/1/3;5/6/3
+O 4 sites 3 pairs roles O:4 group exposed:2,unlisted:2 suffix/role كO:3,هO:1 target ت 1
+  P1+P2 2/3/3;2/3/3 2/3/3;2/3/3 2/4/2;2/4/2
+  P1 1/1/2;1/1/2 1/2/1;1/2/1 1/2/1;1/2/1
+  P2 1/2/1;1/2/1 1/1/2;1/1/2 1/2/1;1/2/1
+F site evidence
+BH04684/2/14 15 exposed يشهد S
+  P1 local R3 U ?
+  P1 real R1 S استغنى
+  P1 borrowed R2 U ?
+  P2 local R4 U ?
+  P2 real R6 S استغنى
+  P2 borrowed R5 S استغنى
+BH06181/2/16 8 unlisted خضع S
+  P1 local R1 S خضع
+  P1 real R3 S خضع
+  P1 borrowed R2 S خضع
+  P2 local R6 S خضع
+  P2 real R4 S خضع
+  P2 borrowed R5 S خضع
+exact across all 32 sites, local real borrowed 14 17 13
+actual ت BH02214/3/34 احصيت O ك
+  P1 U/? S/ظهر S/شهد
+  P2 S/ظهر S/ظهر U/?
