@@ -1,0 +1,1329 @@
+{
+  "printed": {
+    "bases": [
+      28,
+      58,
+      32,
+      40,
+      36,
+      48,
+      60,
+      72,
+      84,
+      96,
+      108
+    ],
+    "adjacent_totals": [
+      72,
+      96,
+      130,
+      144,
+      160,
+      216,
+      224,
+      240,
+      288,
+      320,
+      360,
+      504
+    ],
+    "triple_totals": [
+      96,
+      144,
+      240,
+      320
+    ],
+    "adjacent_boundaries": {
+      "1": [
+        72,
+        96
+      ],
+      "2": [
+        96,
+        130,
+        144,
+        216
+      ],
+      "3": [
+        144,
+        288
+      ],
+      "4": [
+        160,
+        240
+      ],
+      "5": [
+        240,
+        360
+      ],
+      "6": [
+        504
+      ],
+      "7": [
+        224
+      ],
+      "8": [
+        320
+      ],
+      "9": [
+        320
+      ],
+      "10": [],
+      "11": [],
+      "12": [],
+      "13": [],
+      "14": [],
+      "15": [],
+      "16": [],
+      "17": [],
+      "18": []
+    },
+    "triple_starts": {
+      "1": [
+        96
+      ],
+      "2": [
+        144
+      ],
+      "3": [],
+      "4": [
+        240
+      ],
+      "5": [],
+      "6": [],
+      "7": [],
+      "8": [
+        320
+      ],
+      "9": [],
+      "10": [],
+      "11": [],
+      "12": [],
+      "13": [],
+      "14": [],
+      "15": [],
+      "16": [],
+      "17": []
+    },
+    "integer": {
+      "observed_three": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 3,
+        "progressions_matching": 1,
+        "assignments": 3,
+        "quartet_assignments": 1,
+        "quartet_distinct_sets": 1
+      },
+      "observed_two": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 55,
+        "progressions_matching": 1,
+        "assignments": 126,
+        "quartet_assignments": 6,
+        "quartet_distinct_sets": 6
+      },
+      "published_targets": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 3,
+        "progressions_matching": 1,
+        "assignments": 3,
+        "quartet_assignments": 1,
+        "quartet_distinct_sets": 1
+      },
+      "anywhere": {
+        "subsets_examined": 6,
+        "progressions_examined": 6,
+        "subsets_matching": 6,
+        "progressions_matching": 6,
+        "assignments": 24603,
+        "quartet_assignments": 1433,
+        "quartet_distinct_sets": 1433
+      },
+      "no_table_filter": {
+        "subsets_examined": 1,
+        "progressions_examined": 1,
+        "subsets_matching": 1,
+        "progressions_matching": 1,
+        "assignments": 79207,
+        "quartet_assignments": 79207,
+        "quartet_distinct_sets": 78454
+      }
+    },
+    "letter": {
+      "observed_three": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0,
+        "quartet_assignments": 0,
+        "quartet_distinct_sets": 0
+      },
+      "observed_two": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0,
+        "quartet_assignments": 0,
+        "quartet_distinct_sets": 0
+      },
+      "published_targets": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0,
+        "quartet_assignments": 0,
+        "quartet_distinct_sets": 0
+      },
+      "anywhere": {
+        "subsets_examined": 6,
+        "progressions_examined": 6,
+        "subsets_matching": 5,
+        "progressions_matching": 5,
+        "assignments": 8,
+        "quartet_assignments": 2,
+        "quartet_distinct_sets": 2
+      },
+      "no_table_filter": {
+        "subsets_examined": 1,
+        "progressions_examined": 1,
+        "subsets_matching": 1,
+        "progressions_matching": 1,
+        "assignments": 2,
+        "quartet_assignments": 2,
+        "quartet_distinct_sets": 2
+      }
+    },
+    "both_divisible_by_four": {
+      "observed_three": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 3,
+        "progressions_matching": 1,
+        "assignments": 3,
+        "quartet_assignments": 1,
+        "quartet_distinct_sets": 1
+      },
+      "observed_two": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 25,
+        "progressions_matching": 1,
+        "assignments": 60,
+        "quartet_assignments": 6,
+        "quartet_distinct_sets": 6
+      },
+      "published_targets": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 3,
+        "progressions_matching": 1,
+        "assignments": 3,
+        "quartet_assignments": 1,
+        "quartet_distinct_sets": 1
+      },
+      "anywhere": {
+        "subsets_examined": 6,
+        "progressions_examined": 6,
+        "subsets_matching": 6,
+        "progressions_matching": 6,
+        "assignments": 1245,
+        "quartet_assignments": 148,
+        "quartet_distinct_sets": 148
+      },
+      "no_table_filter": {
+        "subsets_examined": 1,
+        "progressions_examined": 1,
+        "subsets_matching": 1,
+        "progressions_matching": 1,
+        "assignments": 208,
+        "quartet_assignments": 208,
+        "quartet_distinct_sets": 208
+      }
+    },
+    "mask": {
+      "regular": 324,
+      "outer_cross": [
+        320
+      ],
+      "other_320": [
+        "8.4",
+        "10.3"
+      ],
+      "shifts_line_five": [
+        [
+          -5,
+          3
+        ],
+        [
+          -4,
+          10
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "earlier_shifts_line_five": [
+        [
+          -4,
+          4
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "mode_predictions": [
+        320
+      ],
+      "masked_answer": 320
+    }
+  },
+  "names": {
+    "bases": [
+      28,
+      58,
+      32,
+      40,
+      36,
+      48,
+      60,
+      72,
+      84,
+      96,
+      108
+    ],
+    "adjacent_totals": [
+      72,
+      96,
+      120,
+      144,
+      160,
+      216,
+      224,
+      240,
+      288,
+      320,
+      360,
+      504,
+      1100
+    ],
+    "triple_totals": [
+      96,
+      144,
+      240,
+      320
+    ],
+    "adjacent_boundaries": {
+      "1": [
+        72,
+        96
+      ],
+      "2": [
+        96,
+        120,
+        144,
+        216
+      ],
+      "3": [
+        144,
+        288
+      ],
+      "4": [
+        160,
+        240
+      ],
+      "5": [
+        240,
+        360
+      ],
+      "6": [
+        504
+      ],
+      "7": [
+        224
+      ],
+      "8": [
+        320
+      ],
+      "9": [
+        320
+      ],
+      "10": [],
+      "11": [],
+      "12": [],
+      "13": [],
+      "14": [],
+      "15": [],
+      "16": [],
+      "17": [],
+      "18": [
+        1100
+      ]
+    },
+    "triple_starts": {
+      "1": [
+        96
+      ],
+      "2": [
+        144
+      ],
+      "3": [],
+      "4": [
+        240
+      ],
+      "5": [],
+      "6": [],
+      "7": [],
+      "8": [
+        320
+      ],
+      "9": [],
+      "10": [],
+      "11": [],
+      "12": [],
+      "13": [],
+      "14": [],
+      "15": [],
+      "16": [],
+      "17": []
+    },
+    "integer": {
+      "observed_three": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 3,
+        "progressions_matching": 1,
+        "assignments": 3,
+        "quartet_assignments": 1,
+        "quartet_distinct_sets": 1
+      },
+      "observed_two": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 105,
+        "progressions_matching": 2,
+        "assignments": 229,
+        "quartet_assignments": 6,
+        "quartet_distinct_sets": 6
+      },
+      "published_targets": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 3,
+        "progressions_matching": 1,
+        "assignments": 3,
+        "quartet_assignments": 1,
+        "quartet_distinct_sets": 1
+      },
+      "anywhere": {
+        "subsets_examined": 6,
+        "progressions_examined": 6,
+        "subsets_matching": 6,
+        "progressions_matching": 6,
+        "assignments": 12228,
+        "quartet_assignments": 1919,
+        "quartet_distinct_sets": 1919
+      },
+      "no_table_filter": {
+        "subsets_examined": 1,
+        "progressions_examined": 1,
+        "subsets_matching": 1,
+        "progressions_matching": 1,
+        "assignments": 79207,
+        "quartet_assignments": 79207,
+        "quartet_distinct_sets": 78454
+      }
+    },
+    "letter": {
+      "observed_three": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0,
+        "quartet_assignments": 0,
+        "quartet_distinct_sets": 0
+      },
+      "observed_two": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0,
+        "quartet_assignments": 0,
+        "quartet_distinct_sets": 0
+      },
+      "published_targets": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0,
+        "quartet_assignments": 0,
+        "quartet_distinct_sets": 0
+      },
+      "anywhere": {
+        "subsets_examined": 6,
+        "progressions_examined": 6,
+        "subsets_matching": 3,
+        "progressions_matching": 3,
+        "assignments": 4,
+        "quartet_assignments": 2,
+        "quartet_distinct_sets": 2
+      },
+      "no_table_filter": {
+        "subsets_examined": 1,
+        "progressions_examined": 1,
+        "subsets_matching": 1,
+        "progressions_matching": 1,
+        "assignments": 2,
+        "quartet_assignments": 2,
+        "quartet_distinct_sets": 2
+      }
+    },
+    "both_divisible_by_four": {
+      "observed_three": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 3,
+        "progressions_matching": 1,
+        "assignments": 3,
+        "quartet_assignments": 1,
+        "quartet_distinct_sets": 1
+      },
+      "observed_two": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 25,
+        "progressions_matching": 1,
+        "assignments": 60,
+        "quartet_assignments": 6,
+        "quartet_distinct_sets": 6
+      },
+      "published_targets": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 3,
+        "progressions_matching": 1,
+        "assignments": 3,
+        "quartet_assignments": 1,
+        "quartet_distinct_sets": 1
+      },
+      "anywhere": {
+        "subsets_examined": 6,
+        "progressions_examined": 6,
+        "subsets_matching": 6,
+        "progressions_matching": 6,
+        "assignments": 559,
+        "quartet_assignments": 164,
+        "quartet_distinct_sets": 164
+      },
+      "no_table_filter": {
+        "subsets_examined": 1,
+        "progressions_examined": 1,
+        "subsets_matching": 1,
+        "progressions_matching": 1,
+        "assignments": 208,
+        "quartet_assignments": 208,
+        "quartet_distinct_sets": 208
+      }
+    },
+    "mask": {
+      "regular": 324,
+      "outer_cross": [
+        320
+      ],
+      "other_320": [
+        "8.4",
+        "10.3"
+      ],
+      "shifts_line_five": [
+        [
+          -5,
+          4
+        ],
+        [
+          -4,
+          9
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          190,
+          1
+        ]
+      ],
+      "earlier_shifts_line_five": [
+        [
+          -5,
+          1
+        ],
+        [
+          -4,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          190,
+          1
+        ]
+      ],
+      "mode_predictions": [
+        320
+      ],
+      "masked_answer": 320
+    }
+  },
+  "products_32": {
+    "bases": [
+      28,
+      58,
+      32,
+      40,
+      36,
+      48,
+      60,
+      72,
+      84,
+      96,
+      108
+    ],
+    "adjacent_totals": [
+      72,
+      96,
+      120,
+      144,
+      160,
+      216,
+      224,
+      240,
+      288,
+      360,
+      504,
+      672,
+      864
+    ],
+    "triple_totals": [
+      96,
+      144,
+      240
+    ],
+    "adjacent_boundaries": {
+      "1": [
+        72,
+        96
+      ],
+      "2": [
+        96,
+        120,
+        144,
+        216
+      ],
+      "3": [
+        144,
+        288
+      ],
+      "4": [
+        160,
+        240
+      ],
+      "5": [
+        240,
+        360
+      ],
+      "6": [
+        504
+      ],
+      "7": [
+        224,
+        672
+      ],
+      "8": [
+        288,
+        864
+      ],
+      "9": [
+        360
+      ],
+      "10": [],
+      "11": [],
+      "12": [],
+      "13": [],
+      "14": [],
+      "15": [],
+      "16": [],
+      "17": [],
+      "18": []
+    },
+    "triple_starts": {
+      "1": [
+        96
+      ],
+      "2": [
+        144
+      ],
+      "3": [],
+      "4": [
+        240
+      ],
+      "5": [],
+      "6": [],
+      "7": [],
+      "8": [],
+      "9": [],
+      "10": [],
+      "11": [],
+      "12": [],
+      "13": [],
+      "14": [],
+      "15": [],
+      "16": [],
+      "17": []
+    },
+    "integer": {
+      "observed_three": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0,
+        "quartet_assignments": 0,
+        "quartet_distinct_sets": 0
+      },
+      "observed_two": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 35,
+        "progressions_matching": 1,
+        "assignments": 148,
+        "quartet_assignments": 4,
+        "quartet_distinct_sets": 4
+      },
+      "published_targets": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 3,
+        "progressions_matching": 1,
+        "assignments": 3,
+        "quartet_assignments": 1,
+        "quartet_distinct_sets": 1
+      },
+      "anywhere": {
+        "subsets_examined": 6,
+        "progressions_examined": 6,
+        "subsets_matching": 6,
+        "progressions_matching": 6,
+        "assignments": 14374,
+        "quartet_assignments": 1542,
+        "quartet_distinct_sets": 1542
+      },
+      "no_table_filter": {
+        "subsets_examined": 1,
+        "progressions_examined": 1,
+        "subsets_matching": 1,
+        "progressions_matching": 1,
+        "assignments": 79207,
+        "quartet_assignments": 79207,
+        "quartet_distinct_sets": 78454
+      }
+    },
+    "letter": {
+      "observed_three": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0,
+        "quartet_assignments": 0,
+        "quartet_distinct_sets": 0
+      },
+      "observed_two": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0,
+        "quartet_assignments": 0,
+        "quartet_distinct_sets": 0
+      },
+      "published_targets": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0,
+        "quartet_assignments": 0,
+        "quartet_distinct_sets": 0
+      },
+      "anywhere": {
+        "subsets_examined": 6,
+        "progressions_examined": 6,
+        "subsets_matching": 3,
+        "progressions_matching": 3,
+        "assignments": 4,
+        "quartet_assignments": 2,
+        "quartet_distinct_sets": 2
+      },
+      "no_table_filter": {
+        "subsets_examined": 1,
+        "progressions_examined": 1,
+        "subsets_matching": 1,
+        "progressions_matching": 1,
+        "assignments": 2,
+        "quartet_assignments": 2,
+        "quartet_distinct_sets": 2
+      }
+    },
+    "both_divisible_by_four": {
+      "observed_three": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0,
+        "quartet_assignments": 0,
+        "quartet_distinct_sets": 0
+      },
+      "observed_two": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 15,
+        "progressions_matching": 1,
+        "assignments": 44,
+        "quartet_assignments": 4,
+        "quartet_distinct_sets": 4
+      },
+      "published_targets": {
+        "subsets_examined": 330,
+        "progressions_examined": 6,
+        "subsets_matching": 3,
+        "progressions_matching": 1,
+        "assignments": 3,
+        "quartet_assignments": 1,
+        "quartet_distinct_sets": 1
+      },
+      "anywhere": {
+        "subsets_examined": 6,
+        "progressions_examined": 6,
+        "subsets_matching": 6,
+        "progressions_matching": 6,
+        "assignments": 1100,
+        "quartet_assignments": 208,
+        "quartet_distinct_sets": 208
+      },
+      "no_table_filter": {
+        "subsets_examined": 1,
+        "progressions_examined": 1,
+        "subsets_matching": 1,
+        "progressions_matching": 1,
+        "assignments": 208,
+        "quartet_assignments": 208,
+        "quartet_distinct_sets": 208
+      }
+    },
+    "mask": {
+      "regular": 324,
+      "outer_cross": [
+        320,
+        480
+      ],
+      "other_320": [
+        "8.4",
+        "10.3"
+      ],
+      "shifts_line_five": [
+        [
+          0,
+          18
+        ]
+      ],
+      "earlier_shifts_line_five": [
+        [
+          0,
+          8
+        ]
+      ],
+      "mode_predictions": [
+        324
+      ],
+      "masked_answer": 324
+    }
+  },
+  "products_33": {
+    "bases": [
+      28,
+      58,
+      33,
+      40,
+      36,
+      48,
+      60,
+      72,
+      84,
+      96,
+      108
+    ],
+    "adjacent_totals": [
+      72,
+      96,
+      120,
+      144,
+      216,
+      240,
+      288,
+      360,
+      396,
+      504,
+      672,
+      864
+    ],
+    "triple_totals": [
+      144,
+      240
+    ],
+    "adjacent_boundaries": {
+      "1": [
+        72,
+        96
+      ],
+      "2": [
+        120,
+        144,
+        216
+      ],
+      "3": [
+        144,
+        288
+      ],
+      "4": [
+        240
+      ],
+      "5": [
+        240,
+        360
+      ],
+      "6": [
+        504
+      ],
+      "7": [
+        672
+      ],
+      "8": [
+        864
+      ],
+      "9": [
+        360
+      ],
+      "10": [],
+      "11": [
+        396
+      ],
+      "12": [],
+      "13": [],
+      "14": [],
+      "15": [],
+      "16": [],
+      "17": [],
+      "18": []
+    },
+    "triple_starts": {
+      "1": [],
+      "2": [
+        144
+      ],
+      "3": [],
+      "4": [
+        240
+      ],
+      "5": [],
+      "6": [],
+      "7": [],
+      "8": [],
+      "9": [],
+      "10": [],
+      "11": [],
+      "12": [],
+      "13": [],
+      "14": [],
+      "15": [],
+      "16": [],
+      "17": []
+    },
+    "integer": {
+      "observed_three": {
+        "subsets_examined": 330,
+        "progressions_examined": 5,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0
+      },
+      "observed_two": {
+        "subsets_examined": 330,
+        "progressions_examined": 5,
+        "subsets_matching": 55,
+        "progressions_matching": 0,
+        "assignments": 92
+      },
+      "published_targets": {
+        "subsets_examined": 330,
+        "progressions_examined": 5,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0
+      },
+      "anywhere": {
+        "subsets_examined": 5,
+        "progressions_examined": 5,
+        "subsets_matching": 5,
+        "progressions_matching": 5,
+        "assignments": 8823
+      },
+      "no_table_filter": {}
+    },
+    "letter": {
+      "observed_three": {
+        "subsets_examined": 330,
+        "progressions_examined": 5,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0
+      },
+      "observed_two": {
+        "subsets_examined": 330,
+        "progressions_examined": 5,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0
+      },
+      "published_targets": {
+        "subsets_examined": 330,
+        "progressions_examined": 5,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0
+      },
+      "anywhere": {
+        "subsets_examined": 5,
+        "progressions_examined": 5,
+        "subsets_matching": 2,
+        "progressions_matching": 2,
+        "assignments": 2
+      },
+      "no_table_filter": {}
+    },
+    "both_divisible_by_four": {
+      "observed_three": {
+        "subsets_examined": 330,
+        "progressions_examined": 5,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0
+      },
+      "observed_two": {
+        "subsets_examined": 330,
+        "progressions_examined": 5,
+        "subsets_matching": 2,
+        "progressions_matching": 0,
+        "assignments": 2
+      },
+      "published_targets": {
+        "subsets_examined": 330,
+        "progressions_examined": 5,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0
+      },
+      "anywhere": {
+        "subsets_examined": 5,
+        "progressions_examined": 5,
+        "subsets_matching": 5,
+        "progressions_matching": 5,
+        "assignments": 286
+      },
+      "no_table_filter": {}
+    },
+    "mask": {
+      "regular": 324,
+      "outer_cross": [
+        480
+      ],
+      "other_320": [
+        "8.4"
+      ],
+      "shifts_line_five": [
+        [
+          0,
+          18
+        ]
+      ],
+      "earlier_shifts_line_five": [
+        [
+          0,
+          8
+        ]
+      ],
+      "mode_predictions": [
+        324
+      ],
+      "masked_answer": 324
+    }
+  },
+  "printed_with_base_33": {
+    "bases": [
+      28,
+      58,
+      33,
+      40,
+      36,
+      48,
+      60,
+      72,
+      84,
+      96,
+      108
+    ],
+    "adjacent_totals": [
+      72,
+      96,
+      130,
+      144,
+      160,
+      216,
+      224,
+      240,
+      288,
+      320,
+      360,
+      504
+    ],
+    "triple_totals": [
+      96,
+      144,
+      240,
+      320
+    ],
+    "adjacent_boundaries": {
+      "1": [
+        72,
+        96
+      ],
+      "2": [
+        96,
+        130,
+        144,
+        216
+      ],
+      "3": [
+        144,
+        288
+      ],
+      "4": [
+        160,
+        240
+      ],
+      "5": [
+        240,
+        360
+      ],
+      "6": [
+        504
+      ],
+      "7": [
+        224
+      ],
+      "8": [
+        320
+      ],
+      "9": [
+        320
+      ],
+      "10": [],
+      "11": [],
+      "12": [],
+      "13": [],
+      "14": [],
+      "15": [],
+      "16": [],
+      "17": [],
+      "18": []
+    },
+    "triple_starts": {
+      "1": [
+        96
+      ],
+      "2": [
+        144
+      ],
+      "3": [],
+      "4": [
+        240
+      ],
+      "5": [],
+      "6": [],
+      "7": [],
+      "8": [
+        320
+      ],
+      "9": [],
+      "10": [],
+      "11": [],
+      "12": [],
+      "13": [],
+      "14": [],
+      "15": [],
+      "16": [],
+      "17": []
+    },
+    "integer": {
+      "observed_three": {
+        "subsets_examined": 330,
+        "progressions_examined": 5,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0
+      },
+      "observed_two": {
+        "subsets_examined": 330,
+        "progressions_examined": 5,
+        "subsets_matching": 41,
+        "progressions_matching": 0,
+        "assignments": 98
+      },
+      "published_targets": {
+        "subsets_examined": 330,
+        "progressions_examined": 5,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0
+      },
+      "anywhere": {
+        "subsets_examined": 5,
+        "progressions_examined": 5,
+        "subsets_matching": 5,
+        "progressions_matching": 5,
+        "assignments": 23170
+      },
+      "no_table_filter": {}
+    },
+    "letter": {
+      "observed_three": {
+        "subsets_examined": 330,
+        "progressions_examined": 5,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0
+      },
+      "observed_two": {
+        "subsets_examined": 330,
+        "progressions_examined": 5,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0
+      },
+      "published_targets": {
+        "subsets_examined": 330,
+        "progressions_examined": 5,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0
+      },
+      "anywhere": {
+        "subsets_examined": 5,
+        "progressions_examined": 5,
+        "subsets_matching": 4,
+        "progressions_matching": 4,
+        "assignments": 6
+      },
+      "no_table_filter": {}
+    },
+    "both_divisible_by_four": {
+      "observed_three": {
+        "subsets_examined": 330,
+        "progressions_examined": 5,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0
+      },
+      "observed_two": {
+        "subsets_examined": 330,
+        "progressions_examined": 5,
+        "subsets_matching": 9,
+        "progressions_matching": 0,
+        "assignments": 22
+      },
+      "published_targets": {
+        "subsets_examined": 330,
+        "progressions_examined": 5,
+        "subsets_matching": 0,
+        "progressions_matching": 0,
+        "assignments": 0
+      },
+      "anywhere": {
+        "subsets_examined": 5,
+        "progressions_examined": 5,
+        "subsets_matching": 5,
+        "progressions_matching": 5,
+        "assignments": 1097
+      },
+      "no_table_filter": {}
+    },
+    "mask": {
+      "regular": 324,
+      "outer_cross": [
+        320
+      ],
+      "other_320": [
+        "8.4",
+        "10.3"
+      ],
+      "shifts_line_five": [
+        [
+          -5,
+          3
+        ],
+        [
+          -4,
+          10
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "earlier_shifts_line_five": [
+        [
+          -4,
+          4
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "mode_predictions": [
+        320
+      ],
+      "masked_answer": 320
+    }
+  }
+}
