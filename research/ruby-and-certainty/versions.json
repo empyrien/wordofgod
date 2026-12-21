@@ -1,0 +1,129 @@
+{
+  "added": [
+    "BH00580",
+    "BH01241",
+    "BH01982",
+    "BH01984",
+    "BH02141",
+    "BH02240",
+    "BH02480",
+    "BH03023",
+    "BH03037",
+    "BH03641",
+    "BH03891",
+    "BH03972",
+    "BH04038",
+    "BH04451",
+    "BH05279",
+    "BH06093",
+    "BH06811",
+    "BH08753"
+  ],
+  "after": "3d000ce1471d5a85b8904fcece5e9aa2d7994618",
+  "before": "c6ce6b98de1e26023a5470980303ed132289d5c9",
+  "byte_changes": [
+    "BH00124",
+    "BH00271",
+    "BH03642",
+    "BH07587"
+  ],
+  "original": {
+    "ruby_certitude": [
+      [
+        "BB00003",
+        225,
+        33,
+        "Y",
+        "بالياقوت"
+      ],
+      [
+        "BB00003",
+        225,
+        36,
+        "I",
+        "الايقان"
+      ],
+      [
+        "BH05197",
+        3,
+        7,
+        "I",
+        "ايقان"
+      ],
+      [
+        "BH05197",
+        3,
+        14,
+        "Y",
+        "ياقوت"
+      ]
+    ],
+    "totals": {
+      "BB_nonempty": 651,
+      "BB_records": 651,
+      "BH_nonempty": 11658,
+      "BH_records": 11661
+    }
+  },
+  "removed": [],
+  "source_checks": {
+    "BB00003": {
+      "after": "932dbf9908ace24ccdeb177fe3fd0d15e1e72d6f7d5e134494e7a3c176f62f20",
+      "before": "932dbf9908ace24ccdeb177fe3fd0d15e1e72d6f7d5e134494e7a3c176f62f20"
+    },
+    "BH00006": {
+      "after": "b7fe5ce7533e7a43347d6d24e386ad6c3d05ba97489050986657b5d948fc189c",
+      "before": "b7fe5ce7533e7a43347d6d24e386ad6c3d05ba97489050986657b5d948fc189c"
+    },
+    "BH00073": {
+      "after": "fc76548e0569ed0eb089d4c34a333e026581ea3a6f53f9599face9dd7b717ce4",
+      "before": "fc76548e0569ed0eb089d4c34a333e026581ea3a6f53f9599face9dd7b717ce4"
+    },
+    "BH00376": {
+      "after": "5af09a851144f3d05e941c9bd6f4db9dbd12f9dc45d0b4bb6e7ec38cd28b573b",
+      "before": "5af09a851144f3d05e941c9bd6f4db9dbd12f9dc45d0b4bb6e7ec38cd28b573b"
+    },
+    "BH05197": {
+      "after": "4f657a5071a5e66e192587b673f83ce3895e4363539284fa5bbe86c42e9af3b6",
+      "before": "4f657a5071a5e66e192587b673f83ce3895e4363539284fa5bbe86c42e9af3b6"
+    }
+  },
+  "updated": {
+    "ruby_certitude": [
+      [
+        "BB00003",
+        225,
+        33,
+        "Y",
+        "بالياقوت"
+      ],
+      [
+        "BB00003",
+        225,
+        36,
+        "I",
+        "الايقان"
+      ],
+      [
+        "BH05197",
+        3,
+        7,
+        "I",
+        "ايقان"
+      ],
+      [
+        "BH05197",
+        3,
+        14,
+        "Y",
+        "ياقوت"
+      ]
+    ],
+    "totals": {
+      "BB_nonempty": 651,
+      "BB_records": 651,
+      "BH_nonempty": 11677,
+      "BH_records": 11679
+    }
+  }
+}
