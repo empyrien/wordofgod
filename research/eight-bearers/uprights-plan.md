@@ -1,0 +1,21 @@
+# What are the “upright ones”?
+
+During the [search for the eight bearers](https://github.com/empyrien/wordofgod/blob/3c3a7dc64e516f75facbd0d424f771e984298a64/research/eight-bearers/plan.md) we encountered a material difference between the text used in an older translation of BH00335 and a manuscript. The [older print](https://bahainafeza.wordpress.com/wp-content/uploads/2010/06/maedat-asmae-4.pdf#page=41) has one inna-hu and the reading al-mustaghāth. A [manuscript, p. 49, line 1](https://www.h-net.org/~bahai/diglib/Periodicals/BahaiStudiesBulletin/BSB.pdf#page=598) and the [Reference Library, p. 2](https://www.bahai.org/fa/library/authoritative-texts/bahaullah/additional-tablets-bahaullah/138668415/138668415.pdf#page=2) give a doubled inna-hu and bi-l-mustaqīmāt. We know Lambden proposed the eight written letters of the name Bahá’u’lláh with reservations. We have also received a report of ‘Abdu’l-Bahá explaining the relation of eight to nine in the verse. We have not searched for the interpretation below or counted control windows in this text.
+
+## Observation after seeing this line
+
+Between **وهو** and **إذا** there are five words in the longer version. Count written alifs, including the alif carrying hamza.
+
+| Expression | Alifs | Lāms |
+|---|---:|---:|
+| انّه انّه انا | 1 + 1 + 2 = 4 | 0 |
+| بالمستقيمات اقضى | 2 + 1 = 3 | 1 |
+
+That gives **seven alifs**, four before the preposition and three from it onwards. If one additional ascender, the lām, is counted that gives eight. The next paragraph mentions a threefold form in a fourfold structure and eight luminous letters. The word *mustaqīmāt* makes the idea of “uprights” worth examining, though it has other meanings. Calling a lām straight, treating only some portions as units and associating them with a different paragraph are all choices. The printed wording changes the count. **This observation is retrospective.** Even an extremely unusual count in a chosen window would not authenticate the reading.
+
+## Checks to run
+
+* Establish the best text and the plausible grammatical boundaries. Check what alif, straight lines or upright forms mean in this vocabulary. Look for independent uses of المستقيمات and close equivalents where the two Authors explain what is being counted. Determine whether lām is independently counted alongside alif in this setting. Keep other tall forms such as ṭā, ẓā and kāf distinct in sensitivity checks. Mark the different last letters of the preposition phrase and the decree. Do not change the vowels or letters to manufacture symmetry.
+* Read the old printed form, the official version, the shorter form with the same noun and the full form with the other noun. Count each one and examine all nearby additions and deletions of one token. In the whole sampled BH inventory compare all five-word strings within a paragraph, reporting successive filters of seven alifs, 4 then 3, one lām in the last two words, a fourth word beginning بال and an exact repeated opening word. Re-run conditioning on the word lengths and the article. Compare short and long windows anchored after وهو. Include alternate readings at other reported copies or explicit parallels if available.
+* Compare exact occurrences of the distinctive doubled pronoun plus انا, the mention of a promised time and the root استقام in the same author. If an independent matching instance in Bahá’u’lláh occurs, look for a separate mention of three, four or eight or one of the same geometric expressions following it and before a change of subject. Use the same sentence boundary where the edition supplies one and 100 words as a fixed numerical diagnostic. Compare all occurrences with a single pronoun too. Assess quotation, verbal dependence and earlier witnesses. Explicit assignment of the marks to the numbers in an independent text would be strong evidence. An isolated graphic coincidence is not enough.
+* If a direct independent explanation supplies another term such as **a date**, calculate only the explicitly warranted terms. In particular compare the numerical value of the words in the two editions and check for written numbers or dates to which the author points. Include number words, full/short articles, plus or minus particles as distinct readings with no automatic credit. A date from arbitrary segmentation has no evidential value.
