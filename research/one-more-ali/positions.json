@@ -1,0 +1,60 @@
+{
+  "dropping_one": {
+    "AAMAHM": {
+      "AM": 1,
+      "MA": 1,
+      "replace": [
+        "2M"
+      ]
+    },
+    "AMAAHM": {
+      "AM": 1,
+      "MA": 1,
+      "replace": [
+        "4M"
+      ]
+    },
+    "AMAMAH": {
+      "AM": 2,
+      "MA": 2,
+      "replace": [
+        "7M"
+      ]
+    },
+    "AMAMAM": {
+      "AM": 3,
+      "MA": 2,
+      "replace": [
+        "6H"
+      ]
+    },
+    "AMAMHM": {
+      "AM": 2,
+      "MA": 1,
+      "replace": [
+        "5A"
+      ]
+    },
+    "AMMAHM": {
+      "AM": 1,
+      "MA": 1,
+      "replace": [
+        "3A"
+      ]
+    },
+    "MAMAHM": {
+      "AM": 1,
+      "MA": 2,
+      "replace": [
+        "1A"
+      ]
+    }
+  },
+  "first": "MAFHSJU",
+  "full": {
+    "AM": 2,
+    "MA": 2
+  },
+  "later": "AMAMAHM",
+  "ordinary": "MAFHSAMJUAMAHM"
+}

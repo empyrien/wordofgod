@@ -1,8 +1,10 @@
 # Fourteen people, seven names, two orders
 
+**Later collation.** [The same seven in a second work](../one-more-ali/README.md) helped predict another manuscript reading. The exact internal order in BB00657 depends on the source. [A quotation in print](../one-more-ali/sources.md#the-competing-ending) ends the visible seven with Muḥammad then Ḥasan, where the inventory gives Ḥasan then Muḥammad. Both preserve the exchange of groups.
+
 [What was recorded before opening the copies](https://github.com/empyrien/wordofgod/blob/bcaf3826e95f5e24b9e085a24989b73ee376631c/research/twenty-eight-relations/seven-people-plan.md) · [Numerical check](seen-plan.md) · [Test on Bahá’u’lláh](two-sevens-test.md) · [How this came up](offices.md)
 
-**Three works of the Báb give two groups of seven names. One passage swaps the groups and preserves the order of every name within each group. In one of the other works we could predict a missing name and its exact position before checking two copies.** The texts give the names and refer to the seen and the unseen. The following description in terms of first and later occurrences is our reconstruction.
+**Three works of the Báb give two groups of seven names. The inventory reading of one passage swaps the groups and preserves the order of every name within each group. In one of the other works we could predict a missing name and its exact position before checking two copies.** The texts give the names and refer to the seen and the unseen. The following description in terms of first and later occurrences is our reconstruction.
 
 ## Recover the grouping from an ordinary list
 
