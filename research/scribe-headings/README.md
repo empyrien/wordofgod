@@ -61,6 +61,12 @@ Two silent tablets have only a small margin sign: «۱۷» beside [BH05091](http
 
 For this there is a second kit, [`kit-2.json`](kit-2.json): the three naming headings and three other places, shuffled, without any reading. It gives the scan and the leaf where the text was found. The reader follows the [earlier instructions](../recipient-clues/reader-instructions.md) and must not see `readings.json`, `results.csv`, `key.json`, `kit-2-key.json` or this page. Six places test the headings, but they hardly test the empty ones. `python3 kit2.py 20` makes a kit with 20 other places in place of three.
 
+## Second reader of INBA 92
+
+<!-- SECOND READER, INBA 92: START. To be filled in from reader-2.json by whoever adds that file. -->
+**Place kept for the second reader's results.** The file `reader-2.json` and a dated note in [`plan.md`](plan.md) will be added separately. Nothing in this report uses them yet.
+<!-- SECOND READER, INBA 92: END -->
+
 ## How the rest of the 768 could be done
 
 1. **Test each volume first.** Read ten tablets with a known recipient. If fewer than two have a heading, set the volume aside and record why. In INBA 92 this would have saved most of the 106 views.
