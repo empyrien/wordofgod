@@ -9,6 +9,7 @@ import agree
 import longer
 import prepare
 import replay
+import reuse
 import score
 import second
 from choose import HERE, c, digest, select
@@ -139,6 +140,8 @@ def build(collection, folder):
     same(folder, "replay-key.csv")
     same(folder, "replays.csv")
     readings(folder)
+    c.write(folder / "reuse.csv", reuse.trace(collection))
+    same(folder, "reuse.csv")
 
 
 if __name__ == "__main__":
