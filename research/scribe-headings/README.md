@@ -137,7 +137,7 @@ Both readers are the same model, so they may share a mistake. That they agree on
 
 The catalogue dates BH01251 and BH02605 only as “1290 or earlier”. Their headings could say more. I looked at both lines again, enlarged and knowing both readings, so what follows is a lead and not a test.
 
-- **BH01251: a farewell.** The word after «اراده» has a ه, a ج with its dot below and a ر. I read «هجر», departure: “A testament that was written at the time of the intention to depart.” The scribe spells the first word with س. The text fits. It urges its readers to keep “what is written in the testaments before and after”, and closes with «انّا للّه و انّا الیه راجعون». The heading does not say which departure.
+- **BH01251: a farewell.** The word after «اراده» has a ه, a ج with its dot below and a ر. I read «هجر», departure: “A testament that was written at the time of the intention to depart.” The scribe spells the first word with س. The text fits. It urges its readers to keep what is written in the «وصایای قبل و بعد», the earlier and later testaments or counsels, and closes with «انّا للّه و انّا الیه راجعون». The heading does not say which departure.
 - **BH02605: not settled.** “When they […] him from […]” is likely. The ink of the next words is broken. The second reader's «خانقاه», a Sufi lodge, is a guess, and I could not confirm it: the end of the word looks more like «ـله». It should not be used for a date.
 - **BH01644: fits the catalogue.** This is the Tablet of the Nightingale of Bereavement, which the catalogue places late in the Baghdad years, 1860 to 1863. «بعراق» can also mean “in Iraq”. The heading then says: written in Iraq at the time of the journey.
 
@@ -152,7 +152,7 @@ The catalogue lists a second copy of BH02605, in the National Library of Iran (N
 
 ## Departures from the plans
 
-The addenda in [`plan.md`](plan.md) and [`plan-2.md`](plan-2.md) were written before the keys were opened. They cover how pages were found, how notes were classed, two flaws in the script that draws the places and a slip in dropping INBA 30. Besides these:
+The first two addenda in [`plan.md`](plan.md) and [`plan-2.md`](plan-2.md) were written before the keys were opened. The third in each reports the second reader. They cover how pages were found, how notes were classed, two flaws in the script that draws the places and a slip in dropping INBA 30. Besides these:
 
 - Before the readings of batch two were committed, a script opened `key-2.json` to print its type and its number of entries. Nothing in it was shown.
 - After the key was opened, eight more scans were looked at to compare headings already read with other copies. They changed no reading and no count ([`compared-2.json`](compared-2.json)).
