@@ -112,3 +112,26 @@ Ten volumes were dropped early. INBA 38 stays below one in three. The order of r
 
 - The draw was to leave out shelfmarks with an x. It missed those with a line number before the x, such as INBA30:117.09x. Two were drawn. One, INBA49:218b.12x, was read and is one of the four that INBA 49 was dropped by. The other was not reached.
 - Pilot places that were never opened, because their volume was dropped, would have been skipped in step 2 as if they had been read. [`places2.py`](places2.py) now lets them come up again in another volume.
+
+## Second addendum, 21 December 2026, after the last reading, before the key was opened
+
+**Where the reading stopped.** The list of step 2 was read in full for INBA 19 and INBA 18, and for INBA 36 up to the page linked as 454. The 150th silent tablet of this batch is on that page, so the plan's stopping rule applies. The four places on the last pages of INBA 36 were not read. INBA 32, 15, 26, 71, 23, 84 and 27 were not read beyond their pilot pages. INBA 32 and 26 have no places of their own in the list, because all their unread silent tablets come up in an earlier volume. 200 page views were used, over 189 different scans.
+
+**How some headings were copied and classed.**
+
+- «۹۶۶» stands for بهآء اللّه: ۹ is the number of بهآء and ۶۶ the number of اللّه. «بهآء ۶۶» is used too. Both are copied as numbers.
+- A letter alone, such as «ط» or «ش», probably stands for a town. A place alone, such as «کرند», is the same. Both are **other**, because they name nobody.
+- At one place the scribe wrote a heading for a person and left the name blank. This is **other**. At another, only the end of the name stands there. This is **person**.
+- Notes in the margin that the original is in the hand of Bahá'u'lláh, of 'Abdu'l-Bahá or of the secretary are **other**. If there is a heading as well, the note is only mentioned.
+- In INBA 36 some lines above a text say when or on what journey it was written. These are **occasion**. One says to whom or to what place the text was written, but the word is doubtful, so it is **other**.
+- A few doubtful headings of INBA 36 and one of INBA 19 were opened a second time as larger pictures. These are counted as new page views. The first readings of two pilot headings, in INBA 19 and INBA 15, were corrected in the way they copy the numbers. Their class did not change.
+
+**Finding the page.**
+
+- INBA 19: links to leaves after 400 are up to three scans too high. Scans 10 and 11 show the same two leaves.
+- INBA 36: the leaves between about 432 and 446 are out of order. Leaf 437 is on scan 444 and leaf 440 on scan 435.
+- One text of INBA 19 and one excerpt could not be found.
+
+**The volumes repeat each other.** INBA 15 and INBA 26 hold some of the same texts one after the other with the same headings, and so do INBA 19 and INBA 32. Two volumes with the same heading are therefore not two independent witnesses.
+
+**A slip in the pilot.** For INBA 30 I listed which of the places were pilot places when I decided to drop it. All its pages had been looked at by then, except two scans.
