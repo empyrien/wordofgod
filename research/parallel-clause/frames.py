@@ -18,9 +18,9 @@ MARK = re.compile(r"(?:و|و.{2,})$")
 ASK = {"الهي","ربي","رب","سبحانك","اللهم","اسالك","اسئلك","مالك","يا","انت"}
 
 
-def inventory(base, update, census):
+def inventory(base, update, census, *, expanded=False):
     for g,k,ps,language in c.corpora(base, update):
-        if g=="BB" or k in DEV:
+        if g=="BB" or (not expanded and k in DEV):
             continue
         census["records"]+=1
         if language.strip()!="Ara":
@@ -45,12 +45,13 @@ def inventory(base, update, census):
                 if end+1>=len(w) or not MARK.fullmatch(w[end+1]):
                     continue
                 census["waw"]+=1
-                if i<6 or end+10>=len(w):
+                if (i<(3 if expanded else 6) or end+(7 if expanded else 10)>=len(w)) and not (expanded and k in DEV):
                     continue
                 census["length"]+=1
-                if not ASK.intersection(w[:i-1]+w[i:]):
+                if ASK.intersection(w[:i-1]+w[i:]):
+                    census["address"]+=1
+                elif not expanded:
                     continue
-                census["address"]+=1
                 yield (g,k,n,i,end,w)
 
 
