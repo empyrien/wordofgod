@@ -1,0 +1,30 @@
+Sources {'before': 4963, 'requests': 9}
+BH02342 9.7 any 0 5 research/twenty-eight-relations/seams.csv.gz,research/twenty-eight-relations/stable-text.csv.gz
+BH03139 6.4 any 0 5 research/hidden-claims/places.csv,research/sea-and-pearls/other-pairs.csv
+BH08668 4.17 initial 1 5 research/twenty-eight-relations/seams.csv.gz,research/twenty-eight-relations/stable-text.csv.gz
+BH08365 4.7 same 0 5 research/twenty-eight-relations/seams.csv.gz,research/twenty-eight-relations/stable-text.csv.gz
+BH08365 4.7 any 0 5 research/twenty-eight-relations/seams.csv.gz,research/twenty-eight-relations/stable-text.csv.gz
+BH05061 5.22 initial 1 5 research/two-oceans/places.csv
+BH03049 7.5 any 0 5 research/twenty-eight-relations/four-actions.csv.gz
+BH03049 7.7 any 0 7 research/asked-sentences/places.csv,research/doubled-letters/named.csv,research/doubled-letters/reader-items.md,research/twenty-eight-relations/corner-runs.csv.gz,research/twenty-eight-relations/four-actions.csv.gz
+BH03049 7.9 any 0 7 research/doubled-letters/named.csv,research/doubled-letters/reader-items.md,research/twenty-eight-relations/corner-runs.csv.gz,research/twenty-eight-relations/four-actions.csv.gz
+BH09941 3.11 any 1 11 research/hidden-claims/places.csv
+BH04166 7.3 any 0 5 research/hidden-claims/places.csv,research/sea-and-pearls/other-pairs.csv
+BH10010 3.4 any 0 5 research/parallel-gaps/evaluation.json
+BH01665 6.24 any 0 11 research/hidden-claims/places.csv
+BH02446 9.3 any 0 5 research/hidden-claims/places.csv,research/sea-and-pearls/other-pairs.csv
+No match any {'n': 90, 'hits': 3, 'ordinary': 32}
+No match initial {'n': 20, 'hits': 17, 'ordinary': 17}
+No match same {'n': 2, 'hits': 0, 'ordinary': 0}
+Longest copy or 0
+any False 0 87
+any False 5 7
+any False 7 2
+any False 11 1
+any True 0 3
+any True 11 1
+initial False 0 3
+initial True 0 17
+initial True 5 2
+same False 0 2
+same False 5 1
