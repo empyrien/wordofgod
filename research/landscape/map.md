@@ -2,18 +2,18 @@
 
 [Ranked summary](README.md) · [Study plans](plans.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)
 
-**273 series · 1,702 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
+**275 series · 1,710 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
 
 These counts include controls, inherited reports, repeated measurements and eligibility checks. An observation can be a known reading or a planted example. Dividing the observations by the total would give a misleading success rate.
 
 | Register assessment | Records |
 |---|---:|
-| Exact prediction missed | 212 |
-| No reliable support | 510 |
-| Inconclusive | 246 |
-| Could not test | 91 |
+| Exact prediction missed | 213 |
+| No reliable support | 511 |
+| Inconclusive | 247 |
+| Could not test | 92 |
 | Reported only | 5 |
-| Observed | 638 |
+| Observed | 642 |
 
 ## Where do letters and recurring words carry an order?
 
@@ -74,6 +74,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [250](../test-register.md#the-land-its-righteousness-and-the-lord) | 6 | In 25,075 complete pairs of adjacent calls, only the initiating Syria and Bethlehem pair reverses the first content word and repeats the fourth. | [250.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/land-and-lord/tests.md) |
 | [256](../test-register.md#from-two-lights-to-fires) | 4 | The precise slot-six exchange is visible in three copies. The fixed local search in Bahá’u’lláh yielded zero eligible pairs after its one count cue. | [256.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/two-lights-and-fires/README.md) |
 | [261](../test-register.md#a-letter-worth-two-and-a-rule-for-placing-forty) | 4 | Four manuscripts support bāʾ in both disputed places, giving 1, 2, 4, 8. Rashtí also tells the reader where to put mīm. | [261.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/from-alif-to-ha/pages.md) |
+| [275](../test-register.md#do-two-passages-carry-the-same-letters-in-different-words) | 1 | Every shared series of letters is an alphabet, the month names or the list of 361 names. | [275.1](https://github.com/empyrien/wordofgod/blob/77803f7511ffd6221e30798dba286488a4ed8cbe/research/same-letters-other-words/README.md#the-letter-search) |
 
 ## What does a passage explicitly tell a reader to do?
 
@@ -230,6 +231,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [265](../test-register.md#when-parallel-wording-predicts-a-missing-phrase) | 3 | Browne’s 1892 transcription matches the predicted two words in paragraph 12. In paragraph 9 a different witness expands the short clause with a different repeated expression. | [265.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/the-third-clause/README.md) |
 | [271](../test-register.md#two-dialogues-and-two-titles) | 3 | Only the two known place dialogues pass the complete question-and-reply and sensory continuation checks. Only the known reversed title pair survives the title search. | [271.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/two-addresses/README.md) |
 | [272](../test-register.md#the-missing-nineteenth-name) | 2 | Princeton includes the predicted nineteenth name. Berlin lacks it and has a different, possibly canceled entry. | [272.2](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/alifs-in-eight/README.md) |
+| [274](../test-register.md#where-the-missing-gates-of-the-book-of-names-went) | 7 | Copies compared here are empty at the same ten gates. Units XII–XVIII are reported in a St Petersburg manuscript that still needs to be read. | [274.1](https://github.com/empyrien/wordofgod/blob/77803f7511ffd6221e30798dba286488a4ed8cbe/research/same-letters-other-words/missing-gates.md) |
 
 ## How well do the tests recognize real or planted text?
 
