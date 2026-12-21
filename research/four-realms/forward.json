@@ -1,0 +1,910 @@
+{
+  "BB/L/all": {
+    "bits": [
+      26,
+      5
+    ],
+    "left": 0,
+    "left_bits": [
+      6,
+      0
+    ],
+    "losses": 36,
+    "n": 119,
+    "right": 3,
+    "rightward": 0,
+    "rightward_bits": [
+      15,
+      0
+    ],
+    "room": 111,
+    "scan": 39,
+    "wins": 0
+  },
+  "BB/L/first": {
+    "bits": [
+      6,
+      2
+    ],
+    "left": 0,
+    "left_bits": [
+      3,
+      0
+    ],
+    "losses": 13,
+    "n": 49,
+    "right": 2,
+    "rightward": 0,
+    "rightward_bits": [
+      9,
+      0
+    ],
+    "room": 46,
+    "scan": 15,
+    "wins": 0
+  },
+  "BB/L/main": {
+    "bits": [
+      26,
+      5
+    ],
+    "left": 0,
+    "left_bits": [
+      6,
+      0
+    ],
+    "losses": 36,
+    "n": 119,
+    "right": 3,
+    "rightward": 0,
+    "rightward_bits": [
+      15,
+      0
+    ],
+    "room": 111,
+    "scan": 39,
+    "wins": 0
+  },
+  "BB/L/other_site_same_family": {
+    "bits": [
+      3,
+      0
+    ],
+    "left": 0,
+    "left_bits": [
+      1,
+      0
+    ],
+    "losses": 1,
+    "n": 11,
+    "right": 0,
+    "rightward": 0,
+    "rightward_bits": [
+      0,
+      0
+    ],
+    "room": 10,
+    "scan": 1,
+    "wins": 0
+  },
+  "BB/L/outside_family": {
+    "bits": [
+      2,
+      0
+    ],
+    "left": 0,
+    "left_bits": [
+      1,
+      0
+    ],
+    "losses": 0,
+    "n": 25,
+    "right": 0,
+    "rightward": 0,
+    "rightward_bits": [
+      5,
+      0
+    ],
+    "room": 23,
+    "scan": 0,
+    "wins": 0
+  },
+  "BB/L/outside_site": {
+    "bits": [
+      5,
+      0
+    ],
+    "left": 0,
+    "left_bits": [
+      2,
+      0
+    ],
+    "losses": 1,
+    "n": 36,
+    "right": 0,
+    "rightward": 0,
+    "rightward_bits": [
+      5,
+      0
+    ],
+    "room": 33,
+    "scan": 1,
+    "wins": 0
+  },
+  "BB/M/all": {
+    "bits": [
+      328,
+      294,
+      272,
+      118,
+      99
+    ],
+    "entire": 93,
+    "extension": 96,
+    "left": 0,
+    "left_bits": [
+      4,
+      5,
+      7,
+      4,
+      3
+    ],
+    "losses": 28,
+    "n": 436,
+    "next_after_full": 113,
+    "right": 264,
+    "rightward": 2,
+    "rightward_bits": [
+      12,
+      10,
+      19,
+      10,
+      8
+    ],
+    "room": 405,
+    "room5": 353,
+    "scan": 292,
+    "wins": 0
+  },
+  "BB/M/first": {
+    "bits": [
+      57,
+      49,
+      40,
+      23,
+      19
+    ],
+    "entire": 17,
+    "extension": 17,
+    "left": 0,
+    "left_bits": [
+      0,
+      2,
+      1,
+      1,
+      0
+    ],
+    "losses": 3,
+    "n": 84,
+    "next_after_full": 22,
+    "right": 38,
+    "rightward": 1,
+    "rightward_bits": [
+      3,
+      2,
+      1,
+      0,
+      2
+    ],
+    "room": 74,
+    "room5": 69,
+    "scan": 41,
+    "wins": 0
+  },
+  "BB/M/main": {
+    "bits": [
+      322,
+      289,
+      268,
+      116,
+      97
+    ],
+    "entire": 91,
+    "extension": 94,
+    "left": 0,
+    "left_bits": [
+      4,
+      5,
+      6,
+      4,
+      3
+    ],
+    "losses": 26,
+    "n": 430,
+    "next_after_full": 111,
+    "right": 260,
+    "rightward": 2,
+    "rightward_bits": [
+      12,
+      10,
+      19,
+      10,
+      8
+    ],
+    "room": 399,
+    "room5": 348,
+    "scan": 286,
+    "wins": 0
+  },
+  "BB/M/other_site_same_family": {
+    "bits": [
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "entire": 0,
+    "extension": 0,
+    "left": 0,
+    "left_bits": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "losses": 0,
+    "n": 9,
+    "next_after_full": 0,
+    "right": 0,
+    "rightward": 0,
+    "rightward_bits": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "room": 6,
+    "room5": 4,
+    "scan": 0,
+    "wins": 0
+  },
+  "BB/M/outside_family": {
+    "bits": [
+      14,
+      11,
+      1,
+      0,
+      2
+    ],
+    "entire": 0,
+    "extension": 0,
+    "left": 0,
+    "left_bits": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "losses": 0,
+    "n": 33,
+    "next_after_full": 0,
+    "right": 0,
+    "rightward": 0,
+    "rightward_bits": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "room": 26,
+    "room5": 24,
+    "scan": 0,
+    "wins": 0
+  },
+  "BB/M/outside_site": {
+    "bits": [
+      15,
+      11,
+      2,
+      1,
+      2
+    ],
+    "entire": 0,
+    "extension": 0,
+    "left": 0,
+    "left_bits": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "losses": 0,
+    "n": 42,
+    "next_after_full": 0,
+    "right": 0,
+    "rightward": 0,
+    "rightward_bits": [
+      2,
+      1,
+      0,
+      0,
+      1
+    ],
+    "room": 32,
+    "room5": 28,
+    "scan": 0,
+    "wins": 0
+  },
+  "BH/L/all": {
+    "bits": [
+      12,
+      4
+    ],
+    "left": 0,
+    "left_bits": [
+      1,
+      0
+    ],
+    "losses": 2,
+    "n": 33,
+    "right": 4,
+    "rightward": 0,
+    "rightward_bits": [
+      0,
+      0
+    ],
+    "room": 30,
+    "scan": 6,
+    "wins": 0
+  },
+  "BH/L/first": {
+    "bits": [
+      10,
+      4
+    ],
+    "left": 0,
+    "left_bits": [
+      1,
+      0
+    ],
+    "losses": 1,
+    "n": 30,
+    "right": 4,
+    "rightward": 0,
+    "rightward_bits": [
+      0,
+      0
+    ],
+    "room": 27,
+    "scan": 5,
+    "wins": 0
+  },
+  "BH/L/main": {
+    "bits": [
+      12,
+      4
+    ],
+    "left": 0,
+    "left_bits": [
+      1,
+      0
+    ],
+    "losses": 2,
+    "n": 33,
+    "right": 4,
+    "rightward": 0,
+    "rightward_bits": [
+      0,
+      0
+    ],
+    "room": 30,
+    "scan": 6,
+    "wins": 0
+  },
+  "BH/L/other_site_same_family": {
+    "bits": [
+      0,
+      0
+    ],
+    "left": 0,
+    "left_bits": [
+      0,
+      0
+    ],
+    "losses": 0,
+    "n": 1,
+    "right": 0,
+    "rightward": 0,
+    "rightward_bits": [
+      0,
+      0
+    ],
+    "room": 1,
+    "scan": 0,
+    "wins": 0
+  },
+  "BH/L/outside_family": {
+    "bits": [
+      6,
+      0
+    ],
+    "left": 0,
+    "left_bits": [
+      1,
+      0
+    ],
+    "losses": 0,
+    "n": 23,
+    "right": 0,
+    "rightward": 0,
+    "rightward_bits": [
+      0,
+      0
+    ],
+    "room": 20,
+    "scan": 0,
+    "wins": 0
+  },
+  "BH/L/outside_site": {
+    "bits": [
+      6,
+      0
+    ],
+    "left": 0,
+    "left_bits": [
+      1,
+      0
+    ],
+    "losses": 0,
+    "n": 24,
+    "right": 0,
+    "rightward": 0,
+    "rightward_bits": [
+      0,
+      0
+    ],
+    "room": 21,
+    "scan": 0,
+    "wins": 0
+  },
+  "BH/M/all": {
+    "bits": [
+      14,
+      0,
+      1,
+      0,
+      0
+    ],
+    "entire": 0,
+    "extension": 0,
+    "left": 0,
+    "left_bits": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "losses": 0,
+    "n": 451,
+    "next_after_full": 0,
+    "right": 0,
+    "rightward": 0,
+    "rightward_bits": [
+      2,
+      0,
+      1,
+      0,
+      0
+    ],
+    "room": 310,
+    "room5": 252,
+    "scan": 0,
+    "wins": 0
+  },
+  "BH/M/first": {
+    "bits": [
+      8,
+      0,
+      1,
+      0,
+      0
+    ],
+    "entire": 0,
+    "extension": 0,
+    "left": 0,
+    "left_bits": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "losses": 0,
+    "n": 401,
+    "next_after_full": 0,
+    "right": 0,
+    "rightward": 0,
+    "rightward_bits": [
+      2,
+      0,
+      1,
+      0,
+      0
+    ],
+    "room": 279,
+    "room5": 226,
+    "scan": 0,
+    "wins": 0
+  },
+  "BH/M/main": {
+    "bits": [
+      12,
+      0,
+      1,
+      0,
+      0
+    ],
+    "entire": 0,
+    "extension": 0,
+    "left": 0,
+    "left_bits": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "losses": 0,
+    "n": 429,
+    "next_after_full": 0,
+    "right": 0,
+    "rightward": 0,
+    "rightward_bits": [
+      2,
+      0,
+      1,
+      0,
+      0
+    ],
+    "room": 293,
+    "room5": 238,
+    "scan": 0,
+    "wins": 0
+  },
+  "BH/M/other_site_same_family": {
+    "bits": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "entire": 0,
+    "extension": 0,
+    "left": 0,
+    "left_bits": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "losses": 0,
+    "n": 4,
+    "next_after_full": 0,
+    "right": 0,
+    "rightward": 0,
+    "rightward_bits": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "room": 2,
+    "room5": 2,
+    "scan": 0,
+    "wins": 0
+  },
+  "BH/M/outside_family": {
+    "bits": [
+      7,
+      0,
+      0,
+      0,
+      0
+    ],
+    "entire": 0,
+    "extension": 0,
+    "left": 0,
+    "left_bits": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "losses": 0,
+    "n": 395,
+    "next_after_full": 0,
+    "right": 0,
+    "rightward": 0,
+    "rightward_bits": [
+      2,
+      0,
+      1,
+      0,
+      0
+    ],
+    "room": 276,
+    "room5": 223,
+    "scan": 0,
+    "wins": 0
+  },
+  "BH/M/outside_site": {
+    "bits": [
+      8,
+      0,
+      0,
+      0,
+      0
+    ],
+    "entire": 0,
+    "extension": 0,
+    "left": 0,
+    "left_bits": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "losses": 0,
+    "n": 399,
+    "next_after_full": 0,
+    "right": 0,
+    "rightward": 0,
+    "rightward_bits": [
+      2,
+      0,
+      1,
+      0,
+      0
+    ],
+    "room": 278,
+    "room5": 225,
+    "scan": 0,
+    "wins": 0
+  },
+  "added/L/all": {
+    "bits": [],
+    "left": 0,
+    "left_bits": [],
+    "losses": 0,
+    "n": 0,
+    "right": 0,
+    "rightward": 0,
+    "rightward_bits": [],
+    "room": 0,
+    "scan": 0,
+    "wins": 0
+  },
+  "added/L/first": {
+    "bits": [],
+    "left": 0,
+    "left_bits": [],
+    "losses": 0,
+    "n": 0,
+    "right": 0,
+    "rightward": 0,
+    "rightward_bits": [],
+    "room": 0,
+    "scan": 0,
+    "wins": 0
+  },
+  "added/M/all": {
+    "bits": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "entire": 0,
+    "extension": 0,
+    "left": 0,
+    "left_bits": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "losses": 0,
+    "n": 1,
+    "next_after_full": 0,
+    "right": 0,
+    "rightward": 0,
+    "rightward_bits": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "room": 0,
+    "room5": 0,
+    "scan": 0,
+    "wins": 0
+  },
+  "added/M/first": {
+    "bits": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "entire": 0,
+    "extension": 0,
+    "left": 0,
+    "left_bits": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "losses": 0,
+    "n": 1,
+    "next_after_full": 0,
+    "right": 0,
+    "rightward": 0,
+    "rightward_bits": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "room": 0,
+    "room5": 0,
+    "scan": 0,
+    "wins": 0
+  },
+  "before/0": {
+    "direct": 0,
+    "heh": 6,
+    "n": 223,
+    "power": 205,
+    "skipped": 218
+  },
+  "before/1": {
+    "direct": 13,
+    "heh": 2,
+    "n": 39,
+    "power": 30,
+    "skipped": 22
+  },
+  "library/L/all": {
+    "bits": [
+      5,
+      2
+    ],
+    "left": 0,
+    "left_bits": [
+      0,
+      0
+    ],
+    "losses": 1,
+    "n": 11,
+    "right": 2,
+    "rightward": 0,
+    "rightward_bits": [
+      0,
+      0
+    ],
+    "room": 10,
+    "scan": 3,
+    "wins": 0
+  },
+  "library/L/first": {
+    "bits": [
+      2,
+      2
+    ],
+    "left": 0,
+    "left_bits": [
+      0,
+      0
+    ],
+    "losses": 1,
+    "n": 6,
+    "right": 2,
+    "rightward": 0,
+    "rightward_bits": [
+      0,
+      0
+    ],
+    "room": 5,
+    "scan": 3,
+    "wins": 0
+  },
+  "library/M/all": {
+    "bits": [
+      7,
+      0,
+      0,
+      0,
+      0
+    ],
+    "entire": 0,
+    "extension": 0,
+    "left": 0,
+    "left_bits": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "losses": 0,
+    "n": 117,
+    "next_after_full": 0,
+    "right": 0,
+    "rightward": 0,
+    "rightward_bits": [
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    "room": 88,
+    "room5": 80,
+    "scan": 0,
+    "wins": 0
+  },
+  "library/M/first": {
+    "bits": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "entire": 0,
+    "extension": 0,
+    "left": 0,
+    "left_bits": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "losses": 0,
+    "n": 11,
+    "next_after_full": 0,
+    "right": 0,
+    "rightward": 0,
+    "rightward_bits": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "room": 5,
+    "room5": 3,
+    "scan": 0,
+    "wins": 0
+  }
+}
