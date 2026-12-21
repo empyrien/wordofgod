@@ -12,6 +12,7 @@ import sys
 
 import prayers
 import directions
+import opposites
 import four_words
 import orders
 import sky
@@ -95,7 +96,7 @@ def check(out):
     print(f"{len(expected)} tables and summaries reproduced byte for byte.")
 
 
-def main(base):
+def main(base, later):
     if not __debug__:
         raise RuntimeError("Run with Python assertions enabled")
     with TemporaryDirectory() as temp:
@@ -106,10 +107,31 @@ def main(base):
             directions.main(base, out)
             four_words.main(base, out)
             sky.main(base, out, inputs=out)
+            literature = opposites.main(base, later, out)
+        # Independent full enumeration, before combining implementations.
+        heads = literature["heads"]
+        for auth, suffix, wide in [
+            ("BB", (2, 0, 1), (147, 81, 68)),
+            ("BH", (1, 3, 1), (51, 191, 15)),
+        ]:
+            for kind, expected, broader in zip(("rise", "sun", "start"), suffix, wide):
+                assert heads[f"{auth}_{kind}_suffix"]["sites"] == expected
+                assert heads[f"{auth}_{kind}_all"]["sites"] == broader
+        assert [r["pin"] for r in c.read(out / "opposites.csv") if r["cue"]] == [
+            "BB00070",
+            "BB00110",
+        ]
+        assert set(
+            (r["pin"], r["p"], r["i"], r["j"]) for r in c.read(out / "solar.csv")
+        ) == {
+            (r["pin"], r["p"], r["i"], r["j"])
+            for r in c.read(out / "opposites.csv")
+            if r["kind"] == "sun" and int(r["possessive"])
+        }
         check(out)
         conditional(out)
         recount(base, out)
 
 
 if __name__ == "__main__":
-    main(Path(sys.argv[1]))
+    main(*map(Path, sys.argv[1:]))
