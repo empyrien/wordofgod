@@ -1,5 +1,7 @@
 # Contributing to Word of God
 
+**Contributing research?** [Start here](https://github.com/empyrien/wordofgod/blob/research/order-clues/START_HERE.md) for current findings, reproducible checks and open work. Use [`research/order-clues`](https://github.com/empyrien/wordofgod/tree/research/order-clues) as your starting point and pull request base. The website publishes from `main`.
+
 Readers can [share a passage or reading](https://github.com/empyrien/wordofgod/issues/new?template=reading.yml) from a study circle, personal reading or work with original-language texts. Describe what you noticed and include whatever reference you have. A question is welcome.
 
 For a possible new passage, use the [reading protocol](READING.md). Describe the rule and how you would test intelligibility. You can leave the words, translation and subject unknown. Include fragments, all original positions and the comparisons that could give a similar impression by chance. Keep predictions of known wording as a separate check.
@@ -26,4 +28,4 @@ The [eight checks for a proposed numerical reading](research/pitfalls.md) give w
 
 For a pull request, link the relevant issue if one exists. Update the study record, include reproducible measurements where available, and show how the evidence supports the wording. Where a third party controls a manuscript image or translation, cite the public source and share material you are entitled to redistribute. The archive’s readers need a precise source location even when the primary material stays with its publisher.
 
-The issue discussion records an open claim. Accepted changes enter the versioned archive through the main branch, and the site publishes from that branch.
+Research pull requests target `research/order-clues`. Publishing a reviewed selection from `main` is a separate step.
