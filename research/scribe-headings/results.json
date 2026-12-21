@@ -1,0 +1,55 @@
+{
+ "silent": {
+  "places": 113,
+  "found": 112,
+  "not_found": 1,
+  "illegible": 0,
+  "classes": {
+   "none": 109,
+   "occasion": 1,
+   "other": 2
+  },
+  "naming": 1
+ },
+ "control": {
+  "places": 51,
+  "found": 51,
+  "not_found": 0,
+  "illegible": 0,
+  "classes": {
+   "none": 49,
+   "person": 2
+  },
+  "naming": 2
+ },
+ "agreement_by_program": {
+  "comparable": 0,
+  "sharing": 0
+ },
+ "agreement_by_reading": {
+  "naming_controls": 2,
+  "partly": 2
+ },
+ "silent_minus_control": {
+  "difference": -0.0303,
+  "p_two_sided": 0.3426,
+  "rounds": 10000,
+  "seed": 20261221
+ },
+ "not_planned": {
+  "controls_with_a_naming_heading_here": [
+   2,
+   51
+  ],
+  "controls_with_a_name_or_letters_in_other_volumes": [
+   8,
+   11
+  ],
+  "controls_whose_typed_copy_names_the_person_and_this_manuscript_does_not": 4
+ },
+ "predictions": {
+  "1 fewer than one in four silent tablets has a naming heading": true,
+  "2 at least half of the controls have one": false,
+  "3 at least four in five comparable controls share a name": "too few to judge"
+ }
+}
