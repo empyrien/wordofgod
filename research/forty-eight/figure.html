@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Where the last letter goes · Word of God</title>
+<style>
+*{box-sizing:border-box}body{background:#fcfaf3;color:#143e3d;font:1.06rem/1.52 system-ui,sans-serif;margin:0 auto;padding:clamp(16px,4vw,58px);max-width:1100px}
+h1,h2,p,figure{margin:0}h1,h2{font:normal clamp(2.25rem,5vw,3.74rem)/1.12 Georgia,serif;letter-spacing:-.025em;margin:.36em 0 .23em}h2{font-size:1.8rem}
+small,legend{font-size:.78rem;text-transform:uppercase;letter-spacing:.13em;font-weight:640;color:#476864;padding:0}
+nav,main{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,5vw,56px);margin:1.6rem 0}
+nav{border-block:1px solid #c1cfc7;padding-block:1.3rem}
+fieldset{border:0;margin:0;padding:0;min-width:0}fieldset div{display:flex;gap:5px;flex-wrap:wrap;margin-top:.4em}
+button{border:1px solid #b7c7be;background:transparent;color:inherit;padding:.53rem .72rem;border-radius:7px;font:inherit;font-size:.99rem;cursor:pointer;min-height:44px}
+button[aria-pressed="true"]{color:#fff;background:#143e3d;border-color:#143e3d}
+button:hover{border-color:#995521}button:focus-visible,a:focus-visible{outline:3px solid #ab601c;outline-offset:2px}
+figure{text-align:center}table{table-layout:fixed;width:100%;border-spacing:.37rem;margin:auto;max-width:400px}
+td{padding:.31rem 0;border:2px solid transparent;border-radius:10px;vertical-align:middle;background:var(--bg);font-size:1rem;color:#44635f}
+td em,[lang="ar"]{font:normal 2.25rem/1.1 'Geeza Pro','Noto Naskh Arabic',Tahoma,sans-serif;display:block;color:#143e3d}
+td.mark{border-color:#94511f;box-shadow:inset 0 0 0 1px #94511f;color:#653610}
+figcaption,footer{font-size:.94rem;color:#46635f}a{color:inherit;text-underline-offset:.19em}figcaption{margin:.5em 0}
+section p{margin:.6em 0}#eq{font:normal clamp(1.48rem,3.3vw,2rem)/1.25 Georgia,serif;color:#864612}
+#summary{font-size:.97rem}#explain{min-height:5em}#credit{padding:1rem 0 .7rem;border-top:1px solid #c1cfc7}
+@media(max-width:775px){nav,main{grid-template-columns:1fr;gap:.85em;margin:1em 0}nav{padding:.94em 0}table{max-width:325px}td{padding:.18em}td em{font-size:1.9rem}#explain{min-height:0}button{font-size:.91rem;padding:.37rem .53rem}}
+</style></head>
+<body>
+<header>
+<small>Word of God &nbsp; / &nbsp; Four letters</small>
+<h1>Where the last letter goes</h1>
+<p>Read right to left. Each row moves its last letter to the front of the next. Try changing the name and watch the corners.</p>
+</header>
+<nav aria-label="Figure settings">
+<fieldset id="names"><legend>Name on the first line</legend><div><button data-value="محمد" aria-pressed="true">Muḥammad</button><button data-value="احمد" aria-pressed="false">Aḥmad</button></div></fieldset>
+<fieldset id="tests"><legend>What to add</legend><div><button data-value="corners" aria-pressed="true">Corners</button><button data-value="row" aria-pressed="false">Rows</button><button data-value="column" aria-pressed="false">Columns</button><button data-value="diagonal" aria-pressed="false">Diagonals</button></div></fieldset>
+</nav>
+<main>
+<figure>
+<table dir="rtl" aria-label="Four rows of letters and their abjad values"><tbody id="square"></tbody></table>
+<figcaption id="cap"></figcaption>
+</figure>
+<section aria-live="polite" aria-atomic="true">
+<small id="type"></small><h2 id="heading"></h2><p id="eq" dir="ltr"></p><p id="explain"></p>
+<p id="summary"></p><button id="advance" type="button" hidden>Next</button>
+</section>
+</main>
+<noscript>Enable JavaScript to use the controls or see <a href="four-letters.svg">the still diagram</a>.</noscript>
+<footer id="credit">Shaykh Aḥmad, reply to Mullá ‘Alí of Rasht, 1226 AH. Compare <a href="https://archive.org/details/20240815_20240815_1804/page/n127/mode/1up">the first figure</a> and <a href="https://archive.org/details/20260112_20260112_1824/page/n21/mode/1up">the second with extra annotations</a>. The source gives the name Muḥammad and checks the corners. Aḥmad and both diagonals are comparisons added here.</footer>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const value = {"م":40, "ح":8, "د":4, "ا":1};
+const tint = {"م":"#deefe5", "ح":"#e5eff4", "د":"#faecd2", "ا":"#eee6f5"};
+const ids = [0,1,2,3];
+let nameText = "محمد", test = "corners", step = 0;
+const sum = numbers => numbers.reduce((a,b) => a+b, 0);
+function show(){
+  const source = nameText === "محمد";
+  const at = (r,c) => nameText[(c-r+4)%4];
+  const points = {
+    corners:[[0,0],[0,3],[3,0],[3,3]],
+    row:ids.map(c=>[step,c]),
+    column:ids.map(r=>[r,step]),
+    diagonal:ids.map(r=>[r,step ? 3-r : r])
+  }[test];
+  const values = points.map(([r,c]) => value[at(r,c)]);
+  const rowSum = sum([...nameText].map(v=>value[v]));
+  $("square").replaceChildren();
+  ids.forEach(r => {
+    const tr = $("square").insertRow();
+    ids.forEach(c => {
+      const cell = tr.insertCell(), v=at(r,c), letter=document.createElement("em");
+      letter.lang="ar";letter.textContent=v;
+      cell.style.setProperty("--bg",tint[v]);
+      if(points.some(([i,j])=>i===r&&j===c))cell.className="mark";
+      cell.append(letter,document.createTextNode(value[v]));
+    });
+  });
+  $("cap").textContent=source ? "Muḥammad · the manuscript example" : "Aḥmad · a comparison using the same movement";
+  $("type").textContent = {corners:"Four corners",row:"Row "+(step+1),column:"Column "+(step+1)+" from the right",diagonal:step?"From the top left":"From the top right"}[test];
+  $("heading").textContent = test==="corners" ? (source?"The totals agree":"The totals come apart") : test==="diagonal" ? "A different sum" : "The same four letters";
+  $("eq").textContent=values.join(" + ")+" = "+sum(values);
+  $("explain").textContent={
+     corners:source?"The corners use the first letter twice and skip the third. In Muḥammad, both are Mím. Each is worth 40.":"In Aḥmad, the first letter is Alif and the third is Mím. The corners count the Alif twice and miss the Mím, losing 39.",
+     row:"The last letter moves to the front, with the other three still in order. Every row has exactly the same letters.",
+     column:"Each letter takes four moves to return to its starting place. Each column gets all four letters once.",
+     diagonal:step?"The other diagonal alternates between Dál and Ḥá in both names.":"The first letter travels one place to the left in every new row. It fills this entire diagonal."
+  }[test];
+  $("summary").textContent="Each row and column totals "+rowSum+". The corners total "+(2*value[nameText[0]]+value[nameText[1]]+value[nameText[3]])+".";
+  $("advance").hidden=test==="corners";
+  $("advance").textContent=test==="diagonal"?"Other diagonal":"Next "+test;
+}
+for (const id of ["names","tests"]){
+  const buttons = Array.from($(id).querySelectorAll("button"));
+  for (const button of buttons) button.addEventListener("click",()=>{
+    for (const b of buttons)b.setAttribute("aria-pressed",String(b===button));
+    if(id==="names")nameText=button.dataset.value;
+    else{test=button.dataset.value;step=0}
+    show();
+  });
+}
+$("advance").addEventListener("click",()=>{step=(step+1)%(test==="diagonal"?2:4);show()});
+show();
+</script></body></html>
