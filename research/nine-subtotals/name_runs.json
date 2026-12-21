@@ -1,0 +1,228 @@
+{
+  "candidates": {
+    "above": [
+      48,
+      60,
+      72,
+      84
+    ],
+    "list": [
+      48,
+      60,
+      72,
+      84
+    ],
+    "list_short": [
+      48,
+      50,
+      72,
+      84
+    ],
+    "other_above": [
+      48,
+      60,
+      72,
+      84
+    ]
+  },
+  "counts": {
+    "AB": {
+      "documents": 10908,
+      "tokens": 2104844
+    },
+    "BB": {
+      "above_2": 1,
+      "documents": 617,
+      "list_2": 3,
+      "list_3": 2,
+      "list_4": 1,
+      "list_short_2": 1,
+      "other_above_2": 1,
+      "tokens": 1611548
+    },
+    "BB_alternate": {
+      "documents": 34,
+      "tokens": 29043
+    },
+    "BH": {
+      "documents": 11417,
+      "tokens": 4275829
+    },
+    "BH_alternate": {
+      "documents": 244,
+      "tokens": 244784
+    },
+    "SA": {
+      "documents": 150,
+      "tokens": 1953272
+    },
+    "SK": {
+      "documents": 149,
+      "tokens": 2431170
+    }
+  },
+  "hits": [
+    {
+      "first_token": 16,
+      "labels": "ليوب دويم",
+      "length": 2,
+      "matched": "ياليوب يادويم",
+      "p": 1509,
+      "panel": "BB",
+      "record": "BB00005",
+      "representative": "BB00005",
+      "sequence": "list"
+    },
+    {
+      "first_token": 16,
+      "labels": "ليوب دويم بساط",
+      "length": 3,
+      "matched": "ياليوب يادويم يابساط",
+      "p": 1509,
+      "panel": "BB",
+      "record": "BB00005",
+      "representative": "BB00005",
+      "sequence": "list"
+    },
+    {
+      "first_token": 16,
+      "labels": "ليوب دويم بساط عزز",
+      "length": 4,
+      "matched": "ياليوب يادويم يابساط ياعزز",
+      "p": 1509,
+      "panel": "BB",
+      "record": "BB00005",
+      "representative": "BB00005",
+      "sequence": "list"
+    },
+    {
+      "first_token": 17,
+      "labels": "دويم بساط",
+      "length": 2,
+      "matched": "يادويم يابساط",
+      "p": 1509,
+      "panel": "BB",
+      "record": "BB00005",
+      "representative": "BB00005",
+      "sequence": "list"
+    },
+    {
+      "first_token": 17,
+      "labels": "دويم بساط عزز",
+      "length": 3,
+      "matched": "يادويم يابساط ياعزز",
+      "p": 1509,
+      "panel": "BB",
+      "record": "BB00005",
+      "representative": "BB00005",
+      "sequence": "list"
+    },
+    {
+      "first_token": 18,
+      "labels": "بساط عزز",
+      "length": 2,
+      "matched": "يابساط ياعزز",
+      "p": 1509,
+      "panel": "BB",
+      "record": "BB00005",
+      "representative": "BB00005",
+      "sequence": "list"
+    },
+    {
+      "first_token": 18,
+      "labels": "بساط عزز",
+      "length": 2,
+      "matched": "يابساط ياعزز",
+      "p": 1509,
+      "panel": "BB",
+      "record": "BB00005",
+      "representative": "BB00005",
+      "sequence": "list_short"
+    },
+    {
+      "first_token": 10,
+      "labels": "باسط وازع",
+      "length": 2,
+      "matched": "باسط وازع",
+      "p": 3,
+      "panel": "BB",
+      "record": "BB00108",
+      "representative": "BB00108",
+      "sequence": "above"
+    },
+    {
+      "first_token": 10,
+      "labels": "باسط وازع",
+      "length": 2,
+      "matched": "باسط وازع",
+      "p": 3,
+      "panel": "BB",
+      "record": "BB00108",
+      "representative": "BB00108",
+      "sequence": "other_above"
+    }
+  ],
+  "singles": {
+    "AB": {
+      "باسط": 4,
+      "بساط": 149,
+      "دوم": 20,
+      "دون": 472,
+      "دويم": 8,
+      "عزز": 2,
+      "ماجد": 2
+    },
+    "BB": {
+      "باسط": 10,
+      "بساط": 139,
+      "دوم": 10,
+      "دون": 2137,
+      "دويم": 5,
+      "عزز": 23,
+      "ليوب": 2,
+      "ماجد": 4,
+      "مجزي": 1,
+      "وازع": 4
+    },
+    "BB_alternate": {
+      "باسط": 1,
+      "بساط": 2,
+      "دون": 50,
+      "دويم": 1
+    },
+    "BH": {
+      "باسط": 5,
+      "بساط": 496,
+      "دوم": 31,
+      "دون": 1045,
+      "دويم": 16,
+      "عزز": 8,
+      "مجزي": 28
+    },
+    "BH_alternate": {
+      "باسط": 2,
+      "بساط": 20,
+      "دوم": 1,
+      "دون": 92,
+      "عزز": 1,
+      "مجزي": 1
+    },
+    "SA": {
+      "باسط": 10,
+      "بساط": 14,
+      "دون": 1215,
+      "دويم": 8,
+      "ماجد": 5,
+      "مجزي": 21
+    },
+    "SK": {
+      "باسط": 18,
+      "بساط": 29,
+      "دوم": 170,
+      "دون": 1679,
+      "دويم": 85,
+      "ماجد": 5,
+      "مجزي": 26
+    }
+  }
+}
