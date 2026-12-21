@@ -21,7 +21,8 @@ def collect(folder):
         assert set(packets[r]) == set(readers[r])
         for v in readers[r].values():
             assert v["complete"] in ("yes", "no") and v["repeated"] in ("yes", "no")
-            assert all(v.values()) and None not in v
+            assert None not in v and v["rest"] and v["bridge"]
+            assert v["gloss"] or v["complete"] == "no"
     assert packets["T1"] == packets["T2"]
     return packets["T1"], readers["T1"], readers["T2"]
 
