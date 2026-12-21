@@ -169,7 +169,7 @@ The clearest change is one of emphasis. The emphatic لهو stands in about half
 ## What to check next
 
 1. The manuscripts of BH00250 (INBA 8, p. 496), BH00304 (INBA 28, p. 203) and BH00014 (INBA 15, p. 67) for the dates above.
-2. Dates from neighbours in the manuscript volume for the undated tablets. In the test they were three times as close as the wording. Where both agree, the case is much stronger.
+2. Dates from neighbours in the manuscript volume. In the test they were three times as close as the wording, but they reach few undated tablets. An unplanned count ([`neighbours.py`](neighbours.py)) finds 42 with at least three dated neighbours close in time, in manuscripts that run in order of date. 17 of these also have an interval from wording. The cataloguers may already have used this clue for the rest.
 3. A test on tablets of 1308 and 1309 that are dated from outside, since the model fails there.
 
 ## Rerun
@@ -183,6 +183,7 @@ python3 -B test.py COLLECTION test   # test.json and test.csv, a minute and a ha
 python3 -B apply.py COLLECTION       # the outside checks and the undated tablets, 3 minutes
 python3 -B after.py COLLECTION       # after.json and trends.csv, 2 minutes
 python3 -B check.py COLLECTION       # independent checks, several minutes
+python3 -B neighbours.py COLLECTION  # the count of dated neighbours
 ```
 
 [`test.csv`](test.csv) has every held-out tablet with its estimate, [`queried.csv`](queried.csv) the queried ones, [`outside.json`](outside.json) and [`applied.json`](applied.json) the totals.
