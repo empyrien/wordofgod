@@ -4,7 +4,7 @@ This study began as a search for a hidden series of letters. It found none. The 
 
 **[Where the missing gates went](missing-gates.md)** is the main result. The copies compared here are empty at the same ten gates and stop at the same places, so they appear to go back to one incomplete set of leaves. Units XII–XVIII, most of what they lack, are reported in a manuscript in St Petersburg in the hand of the Báb's secretary. That manuscript is the next thing to read.
 
-**[Two short lists of the 361 names](names.md)** agree at 345 places. One name in the project's index is corrected with certainty in its letters, IV.19 الأجزل. A rule that all names were different scored 4 of 6 and remains open.
+**[Two short lists of the 361 names](names.md)** agree at 345 places. The project's index is wrong at IV.18 and IV.19, where it repeats two names from unit I. IV.19 should be الأجزل. A rule that all names were different scored 4 of 6 and remains open.
 
 **The letter search** is below. It has no unexplained result.
 
@@ -21,7 +21,7 @@ If a writer carries a fixed series of letters through a prayer, he can choose ot
 
 Of the 345 segments, 279 follow the abjad order or the ا ب ت ث order for at least 80% of their length. These are the alphabetical prayers the project already knew. The other 66 are the same alphabets with a few words between, or the names of the months (*bahāʾ, jalāl, jamāl, ʿaẓama, nūr, raḥma …*) in different grammatical forms, or two copies of the 361 names. One pair joins the two authors: BH00004 ¶128 openly quotes the Báb's sequence in BB00365.
 
-**How much could it have missed?** Planted series of 16 letters were found 79–95% of the time and series of 20 letters 92–99%. Series of 10 letters were found 18–55% of the time. The search says nothing about a series used only once, a series with gaps, or positions not in the table.
+**How much could it have missed?** Planted series of 16 letters were found 79–95% of the time and series of 20 letters at least 92% of the time. Series of 10 letters were found 18–55% of the time. The search says nothing about a series used only once, a series with gaps, or positions not in the table.
 
 **Departures from the plan.** I did not run the planned 10,000 shuffles for each segment, since every segment already had an ordinary explanation. I split the run into parts to shorten it, which does not change the scores. I sorted the 66 by their letters and words and did not set every pair side by side.
 
