@@ -1,18 +1,18 @@
 # Which methods have been tested?
 
-The register covers 1478 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
+The register covers 1483 distinct questions or screening decisions in 14 method families. Each row below counts one entry once, by its main method. Read the cited experiment for its witness, prediction and controls. A missed prediction applies only to the specified rule and inputs. An unlisted method is unassessed here.
 
 | Method | Exact prediction missed | No reliable support | Inconclusive | Could not test | Reported only | Observed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Numerical word positions and shared openings | 2 | 44 | 9 | 6 | 0 | 5 |
-| Recovering words and word order from abjad values | 16 | 74 | 24 | 0 | 0 | 42 |
+| Recovering words and word order from abjad values | 16 | 76 | 24 | 0 | 0 | 43 |
 | Letter skips, paragraph endings and repeating keys | 15 | 67 | 2 | 3 | 0 | 35 |
 | Square grids imposed on prose | 1 | 12 | 0 | 0 | 0 | 1 |
-| Manuscript diagrams, marks and spacing | 25 | 8 | 39 | 12 | 0 | 75 |
+| Manuscript diagrams, marks and spacing | 25 | 8 | 39 | 12 | 0 | 76 |
 | Abjad totals, divisibility and periodicity | 13 | 48 | 21 | 4 | 0 | 55 |
 | Name forms, letter changes and order | 21 | 47 | 31 | 16 | 0 | 58 |
 | Calendar order and groups of nineteen | 2 | 5 | 3 | 0 | 0 | 3 |
-| Quotation, vocabulary and passage retrieval | 64 | 120 | 51 | 18 | 0 | 179 |
+| Quotation, vocabulary and passage retrieval | 64 | 120 | 51 | 18 | 0 | 180 |
 | Initials and personal identifications | 2 | 3 | 7 | 2 | 0 | 18 |
 | Author-stated numbers, names and units | 16 | 19 | 31 | 14 | 0 | 66 |
 | Abjad tables as model weights | 1 | 2 | 0 | 0 | 0 | 3 |
@@ -350,6 +350,10 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 
 - **No reliable support.** [Can the later pronoun give the missing word if the preceding word is ignored?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/requests/paired.md) Two gains and two losses with poor overall recovery. The four correct words are two forms each repeated twice. The two gains share a donor. Conditioning on the correct base would leave only the four hits. Descriptive comparison. 4/101 strict versus 41/101 ordinary. Against the unrestricted opposite context 4 gains and 2 losses, paired tail .344.
 
+- **No reliable support.** [Does an independent recount favor adding or removing final tāʾ?](https://github.com/empyrien/wordofgod/blob/980058bb1ef8a0bdbc920f171dc09396109f3912/research/when-four-hundred/requests/replication/README.md) The earlier shortfall reproduces. The Báb’s examples gave zero correct words after قد in fourteen previously targeted positions. The ordinary comparison gave three. The broader excerpt-screened group gave three successes from at most two recurring source-and-phrase combinations. No demonstrated advantage. 49,029 proposals at 24,577 positions. After the excerpt screen 3/90 against 32/90 ordinary. Against the closer opposite-context comparison there were three wins and two losses, nominal one-sided paired p = 0.50. Dependent, exploratory rows.
+
+- **No reliable support.** [Does using one yāʾ in four source words repair a missed prediction?](https://github.com/empyrien/wordofgod/blob/980058bb1ef8a0bdbc920f171dc09396109f3912/research/when-four-hundred/requests/replication/README.md) The same prediction still misses at all five verbs. Five passages can now draw on another source for خلقت. The variant فخلق removes its support. Five adjacent gaps conceal كل and receive no automatic proposal. The ordinary control already supplies كل there. Descriptive sensitivity check. Ten windows in five passages. No added, lost or changed automatic word predictions under the spelling change and all fifteen additional combinations.
+
 - **Inconclusive.** [If words can be drawn from anywhere in the text, how much does knowing the first one help?](word-bags/README.md) Thousands of possible sequences remain. Across 19 four-value bags, the median count in INBA 49 fell from 200,640 ordered sequences to 4,704 with the correct first word.
 
 - **Inconclusive.** [Do six names totaling 800 and the initials of the circle predict words after the opening formula?](three-sources/README.md) Zero near and one far window matched in only six pairs. The formula itself was excluded. The additional pair check yielded no matches.
@@ -481,6 +485,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Does a total of 888 specify the verb for opening?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/specificity/README.md) Sixteen spellings. Two opening forms share a total with the ornaments of sovereignty. Even the preceding particle can agree.
 
 - **Observed.** [Is the perfect conditional result unique among the bases?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/specificity/README.md) A second perfect total. With 1,388 the particle distinguishes تحفظ and حفظت exactly. Another sum can correspond to several different bases.
+
+- **Observed.** [Can the four local manuscript variants change an automatic word choice under the inventory spelling?](https://github.com/empyrien/wordofgod/blob/980058bb1ef8a0bdbc920f171dc09396109f3912/research/when-four-hundred/requests/replication/README.md) None reached an eligible target. Changing the ending, the word after وأمسكت, the negative and the opening particle singly and together altered thirteen source contexts. No corresponding target window occurred.
 
 ## Letter skips, paragraph endings and repeating keys
 
@@ -1083,6 +1089,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Were any strict readings printed as context elsewhere in the project?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/requests/paired.md) One success repeated verbatim. An older study quoted eleven words around one successful position. Removing all exact local matches still leaves both signs.
 
 - **Observed.** [Can the two additional sets of recorded answers be reproduced from their input files?](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/reproduction.md) Both sets agree byte for byte. The supplementary audits check the recorded counts, locations, letter differences and ordinary comparison scores.
+
+- **Observed.** [Do two copies support the paired change of address in the Book of Names?](https://github.com/empyrien/wordofgod/blob/980058bb1ef8a0bdbc920f171dc09396109f3912/research/when-four-hundred/requests/replication/README.md) Paris supports both forms. BnF Arabe 5806 has خلقت … بقدرتك and خلق … بقدرته. The end of Princeton MS 30, image 70 admits conflicting readings. Both copies have لم in ¶601. Paris also has خلق after وأمسكت in ¶552.
 
 ## Abjad totals, divisibility and periodicity
 
@@ -2617,6 +2625,8 @@ The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) giv
 - **Observed.** [Is the missing verb sometimes before a recipient rather than right before the gate?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/between.md) The location matters. Before علي the forecast يفتح fits often. With الله intervening, the other four forms have an extra initial letter.
 
 - **Observed.** [Does a final object pronoun help identify the earlier request?](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/records/reckon.md) A real but highly repetitive relation. Of 134 matches 75 have كتبته, 58 قدرته and one كشفته. No success among the two strict reverse positions.
+
+- **Observed.** [What helps identify the subject before كل شيء بقدرتك?](https://github.com/empyrien/wordofgod/blob/980058bb1ef8a0bdbc920f171dc09396109f3912/research/when-four-hundred/requests/replication/README.md) Two parallel continuations favor an active subject. In BH08275 the following phrase refers to everyone with a tongue. BH07679 repeats كل شيء with a second verb of acknowledgment. The reader kept alternative parses open for the remaining three.
 
 ## Initials and personal identifications
 
