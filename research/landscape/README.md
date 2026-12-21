@@ -4,6 +4,12 @@
 
 [Every series in one line](map.md) · [Study plans](plans.md) · [Method ledger](../methods.md) · [Detailed tests](../test-register.md) · [How to judge a new reading](../../READING.md)
 
+## Where does a repeated pattern tell us something specific?
+
+* **Two words in a gap.** In the Báb’s *Kitáb al-Ḥujja II*, two parallel lists led to a [forecast of يظهر من](../the-third-clause/README.md) in paragraph 12. Browne printed those words in 1892. We still need to see the leaf he cited. A second forecast in paragraph 9 missed.
+* **One number in a table.** [Four runs of three equal totals](../seven-meets-eight/README.md) in the printed table start at figures 1, 2, 4 and 8. In the fourth run, both outside rows give **320**. The middle entry also reads 320 where the usual multiplication gives 324. The [40 × 8 explanation](../forty-and-eight/README.md) came after inspection. The [manuscript readings](../seven-meets-eight/witnesses.md) limit how far we can generalize the pattern.
+* **A safeguard for the next search.** Keeping one text per family [lost 3.48% of distinct seven-word sequences](../all-records/README.md), including an explicit numerical reading by Bahá’u’lláh. Search every available record. Keep related texts together when setting aside material for a test.
+
 ## Can a numerical match supply a word?
 
 * **A passage worth reading.** In the *Book of Names*, the Báb explains ruby as certitude. In [one Tablet of consolation](../ruby-and-certainty/README.md) Bahá’u’lláh describes faith and certitude as two wings of ruby. The words themselves locate it. The same change of two letters balances two pairs of nouns in the Báb. [Other pairings worth 110](../paired-tens/README.md) failed to locate a further sequence.
@@ -37,7 +43,7 @@
 
 ## What the six pull requests changed
 
-[What was rerun and retained](../review-december/README.md) · [All 231 series](map.md)
+[What was rerun and retained](../review-december/README.md) · [All registered series](map.md)
 
 * **A usable check on order.** Learn the distribution of word endings in the Báb’s *Five Modes*. Given four unlabeled sections of a gate in the *Book of Names*, the model restores all four in [96 of 112 cases](../voice-order/README.md). With the boundary removed it finds the exact cut between sections three and four in **zero**. The predicted change of voice occurs at 169 of 200 prayer openings in Arabic works by Bahá’u’lláh. Kāf alone does as well or better.
 * **A warning about numerical matches.** [Four letter values used as word positions](../four-amounts/README.md) give 35 attested Arabic word pairs against 35.27 expected by shuffling. A promising result between neighboring gates was isolated afterwards and still lacks enough independent material to retest.

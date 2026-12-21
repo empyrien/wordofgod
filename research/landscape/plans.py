@@ -56,12 +56,13 @@ def build_plans(groups, slug):
     direct = defaultdict(set)
     for i, group in enumerate(groups, 1):
         for row in group["rows"]:
-            url = row["evidence"].split("#", 1)[0]
-            if "research/" in url:
-                path = url.rsplit("research/", 1)[1]
-                if path.endswith("/"):
-                    path = path[:-1] + ".md"
-                direct[RESEARCH / path].add(i)
+            for source in (row["evidence"], row.get("prior_source", "")):
+                url = source.split("#", 1)[0]
+                if "research/" in url:
+                    path = url.rsplit("research/", 1)[1]
+                    if path.endswith("/"):
+                        path = path[:-1] + ".md"
+                    direct[RESEARCH / path].add(i)
     folders = defaultdict(list)
     for plan in sorted(plans):
         folders[plan.parent.relative_to(RESEARCH).as_posix()].append(plan)
@@ -73,7 +74,7 @@ def build_plans(groups, slug):
         "",
         f"{len(plans)} Markdown files under research have **plan** or **protocol** as a separate part of the filename. Other research notes link directly to {count} of them. These are documents, not a count of experiments. One test can have several plans, or a plan can contain several questions.",
         "",
-        "The middle column shows explicit local links from other Markdown documents, excluding plans and generated ledgers. Numbers in the last column link to register series whose evidence cites that plan or a document in the middle column. This checks paths, including paths from earlier revisions. It does not establish that the particular question is covered. The last column also lists files sharing the plan’s base name. A dash means no link of that kind was found. Read the evidence before treating a test as completed, omitted or replicated.",
+        "The middle column shows explicit local links from other Markdown documents, excluding plans and generated ledgers. Numbers in the last column link to register series whose evidence or prior source cites that plan or a document in the middle column. This checks paths, including paths from earlier revisions. It does not establish that the particular question is covered. The last column also lists files sharing the plan’s base name. A dash means no link of that kind was found. Read the evidence before treating a test as completed, omitted or replicated.",
         "",
         " · ".join(
             f"[{name} ({len(entries)})](#{slug(name)})"

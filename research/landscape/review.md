@@ -2,6 +2,10 @@
 
 [Shortlist](README.md) · [All series](map.md) · [Register before the review](https://github.com/empyrien/wordofgod/blob/f672dca5dccfb683a51639ac46b491eee35140de/public/wordofgod/test-register.json)
 
+## Scope of the later register update
+
+The [42 additional study folders](https://github.com/empyrien/wordofgod/compare/36bdae29cf5b019ca491ebde5585dd0a822a6d53...7f5bc945d5792004966aeae9b8a71387384ab5a8) contributed 179 entries. We also separated the [dāl petition](../bab-structure/README.md) from the stronger prediction in the [original plan](../continuation/petition-plan.md). They share the same two readings. The earlier failed prediction remains in the register. These are indexing changes. The computational checks below apply only to their named studies and revisions.
+
 ## 18 December 2026
 
 The starting register contained 571 rows in 52 series. Each series has a reviewed summary. The shortlist is ordered by how closely the evidence bears on recovering a sequence of language. Within that task, a reading with specified boundaries and outside confirmation ranks above a fitted numerical coincidence. Several entries concern the same work and cannot be counted as independent discoveries.
