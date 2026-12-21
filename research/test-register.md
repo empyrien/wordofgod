@@ -9789,3 +9789,109 @@ A numerical property of a known passage and a test of whether it helps read anot
 - **Every equality repeats the same pair.** Look for local pairs with two changing letters and fixed ending, then examine the sums. The repeated Báb occurrences span 56 representatives and often share wording.
 - **Statistical significance** · No test of intent. 318/725 and 1/24 in the two inventories. Without the original pair and named examples 0/407 and 0/22.
 - **Previously known?** Descriptive survey after the unsuccessful forecast. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+## Five ways to make 110 and the words between the markers
+
+The original example is withheld. Every alternative matching keeps the inventory words and positions fixed. The reading checks in earlier prose are controls.
+
+### [Do the remaining pairs worth 110 occur closer together than alternative pairings?](https://github.com/empyrien/wordofgod/blob/e3399d982c9e68d6d0d71cc4aaf724bd17aa77a6/research/paired-tens/README.md)
+
+- **No local advantage for either Author.** With the original two pairs withheld, the historical choice scored below many alternatives. The comparison after removing the four discovery letters also had too few forms.
+- **Statistical significance** · Ranks include ties. Both differences are negative. Báb 7/553 near and 5/278 far, rank 710/945. Bahá’u’lláh 13/701 and 9/463, rank 550/945. Keeping the two starting pairs fixed gives ranks 9/15 and 10/15.
+- **Previously known?** The pair of 548 nouns prompted the test. The comparison was fixed separately. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Do four disjoint pairs worth 110 per work provide an eight-word opening?](https://github.com/empyrien/wordofgod/blob/e3399d982c9e68d6d0d71cc4aaf724bd17aa77a6/research/paired-tens/README.md)
+
+- **At most two intervals per work.** Two programs obtained identical eligible sites and positions. Joining different Tablets would change the method.
+- **Statistical significance** · No eligible opening in either target collection. 8,128 sites and 25 usable intervals. The Báb supplies 5, maximum 2. Bahá’u’lláh supplies 20, maximum 1.
+- **Previously known?** The position and minimum length were set before counting. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [What happens when the last two words before a match are read in earlier Arabic volumes?](https://github.com/empyrien/wordofgod/blob/e3399d982c9e68d6d0d71cc4aaf724bd17aa77a6/research/paired-tens/README.md)
+
+- **The prescribed order yielded no jointly connected opening.** Both readers gave a reordered biographical fragment a possible reading across sixteen tokens. A word interpreted as a name actually describes prose in the source.
+- **Statistical significance** · An apparent continuation in a control. Some genuine passages were missed. In twelve volumes two readers accepted 0 prescribed, 2 shifted, 2 reordered and 8 continuous openings before comparing meanings. In the three long volumes the corresponding counts are 0, 0, 1 and 1.
+- **Previously known?** Supplementary masked comparison after screening the lengths. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+## The Báb’s ruby and the two wings in a Tablet of consolation
+
+The square was recognized after reading the Báb. The cross-text search was specified next. Manuscript agreement, arithmetic and the relationship of two images are separate claims.
+
+### [Which letters balance the two pairs in the Book of Names?](https://github.com/empyrien/wordofgod/blob/e3399d982c9e68d6d0d71cc4aaf724bd17aa77a6/research/ruby-and-certainty/README.md)
+
+- **The same substitution preserves 548 and 193.** In ruby and certitude the two changing letters contribute 10 and 100. In Nāsūt and a human being they contribute 50 and 60. The identical difference of 355 follows algebraically.
+- **Statistical significance** · One repeated arithmetic identity. With the article the totals are 548 and 193. With the preposition retained the ruby token in ¶225 is 550.
+- **Previously known?** Recognized after reading the passage. Priority undetermined. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Does the Báb explicitly explain ruby as certitude in the photographed text?](https://github.com/empyrien/wordofgod/blob/e3399d982c9e68d6d0d71cc4aaf724bd17aa77a6/research/ruby-and-certainty/witnesses.md)
+
+- **Two clear copies support the reading.** The Princeton and Bayanic pages place the human being before the ruby and its explanation. The prayer that names Nāsūt belongs to an earlier part of the gate.
+- **Statistical significance** · Two legible witnesses with uncertain genealogy. Book of Names II.14, ¶225 at words 8, 33 and 36. The faint word in copy F remains unresolved.
+- **Previously known?** Explanation in the source. This is a collation. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Do all four terms occur together inside another paragraph?](https://github.com/empyrien/wordofgod/blob/e3399d982c9e68d6d0d71cc4aaf724bd17aa77a6/research/ruby-and-certainty/README.md)
+
+- **Only one complete gate and no complete paragraph.** The only triple in any order occurs in the motivating paragraph. One gate permits seven orders of the four words using repetitions.
+- **Statistical significance** · The compact recurrence condition failed. 0 of 12,312 inventory records with a four-term paragraph. One of 176 gates contains the set. No 80-word result.
+- **Previously known?** The discovery paragraph preceded the comparison. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Does the Báb’s ruby comparison locate a passage of Bahá’u’lláh mentioning certitude?](https://github.com/empyrien/wordofgod/blob/e3399d982c9e68d6d0d71cc4aaf724bd17aa77a6/research/ruby-and-certainty/README.md)
+
+- **Faith and certitude are each a wing of ruby.** One Persian passage of consolation places the two nouns seven positions apart, in reverse order to the Báb. Bare forms are essential. Both pinned inventories have identical readings.
+- **Statistical significance** · Specific literary association. The words alone locate it. No statistical claim. BH05197 ¶3, tokens 7 and 14. One of 11,414 nonempty representatives and one of 11,661 inventory records. Two separate programs agree.
+- **Previously known?** The text is published in an unreviewed edition. A much older condolence account already gives Ja‘far two wings of red ruby. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Does either Author define the human realm as a human being in these contacts?](https://github.com/empyrien/wordofgod/blob/e3399d982c9e68d6d0d71cc4aaf724bd17aa77a6/research/ruby-and-certainty/witnesses.md)
+
+- **No second explicit definition found.** In the closest Báb passage the human being is contrasted with Satan. Other sources use Nāsūt for a realm of multiplicity or the world of creation.
+- **Statistical significance** · No corresponding gloss established in the sampled passages. One Báb representative within 19 positions, none for Bahá’u’lláh. Both are in the search vocabulary.
+- **Previously known?** Earlier lexical relationship acknowledged. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+## When a pronoun explains a word
+
+Two groups of readers judged the antecedent in the Báb before any comparison in Bahá’u’lláh. A word pair, a numerical relation and an intelligible reading each require different evidence.
+
+### [Does the definite noun following ‘which is’ identify the previous noun?](https://github.com/empyrien/wordofgod/blob/448d885259c81afbb22ca621a8f214353bb54524/research/explanations/README.md)
+
+- **Two readers agreed on identification at 19 of 236 sites.** In 195 places both assigned the pronoun to something else. Two described the same referent, six drew two uncertain judgments and fourteen drew different judgments.
+- **Statistical significance** · Descriptive counts from 472 masked AI readings of a narrow grammatical screen. 617 works, 64 with matches. 183 distinct ordered pairs. Excluding the initial example and its relatives leaves 17 different agreed pairs.
+- **Previously known?** This construction was selected after the ruby example. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Can a second agreed explanation produce the four terms by the same substitution?](https://github.com/empyrien/wordofgod/blob/448d885259c81afbb22ca621a8f214353bb54524/research/explanations/README.md)
+
+- **No fresh explanation even allowed the arithmetic.** Each new word had to use the same pair of replacement letters in the same order and be attested. Across the larger screen only the prompting example yielded two attested nouns.
+- **Statistical significance** · Two implementations agree. The seventeen new pairs yielded zero independent numerical trials. 9 of all 183 pairs allowed 78 choices. 0 of 17 new agreed pairs allowed one. Giving ة a value of 5 adds six choices in one pair and no complete match.
+- **Previously known?** The ruby relation was already known to the investigators. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [In later Tablets do the Báb’s explanations beat exchanged partners at a distance of nineteen words or less?](https://github.com/empyrien/wordofgod/blob/448d885259c81afbb22ca621a8f214353bb54524/research/explanations/README.md)
+
+- **One win, two losses and two ties.** Each exchange kept the same four nouns. Vocabulary losses and a repeated endpoint limited comparison. Adjacencies with the wrong antecedent could also recur.
+- **Statistical significance** · The minimum of ten non-tied blocks was missed. No evidence of a transferable rule. 11,364 representatives. 4,075,319 words. One-sided exact p = .875 for three non-tied blocks. Restricting to definite forms gives one win and one loss.
+- **Previously known?** Matched comparison specified before inspecting later contacts. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Do the seven first close contacts in Bahá’u’lláh restate the Báb’s explanations?](https://github.com/empyrien/wordofgod/blob/448d885259c81afbb22ca621a8f214353bb54524/research/explanations/README.md)
+
+- **No explicit identification or metaphor in the seven examples.** Two fresh readers assessed the surrounding clauses. One match used the personal name of a Sultan. Another read the first letter of Bahá as a preposition.
+- **Statistical significance** · A contextual check on seven selected examples. No inference about all other contacts. Seven pairs, fourteen readings. Six agreements and one disagreement on a weaker connection.
+- **Previously known?** The first instance of each pair was fixed by the selection rule. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Can the two words just before each second endpoint supply a connected reading and a continuation?](https://github.com/empyrien/wordofgod/blob/448d885259c81afbb22ca621a8f214353bb54524/research/explanations/fragment.md)
+
+- **One opening, two equally plausible alternatives, no continuation.** Only BH00286 yielded four intervals. The same endpoint pair produced all four. On the spelling replay both readers allowed a fragment under each of the selected, shifted and reordered arrangements.
+- **Statistical significance** · An ambiguous fragment fails to distinguish the proposed rule. The intact comparison crossed a sentence boundary. 147 disjoint intervals in 137 works. One work yielded four. None yielded eight. Two groups of eight masked AI readers.
+- **Previously known?** Fixed extraction followed by a separately specified spelling check. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+## A written hamza at an open boundary
+
+A spelling objection in a selected fragment prompted a source check. A separate randomized comparison asked whether normalization obscured the last word of a genuine excerpt.
+
+### [Can اسمائهم serve as a subject in the spelling of these texts?](https://github.com/empyrien/wordofgod/blob/448d885259c81afbb22ca621a8f214353bb54524/research/explanations/fragment.md)
+
+- **Yes, including in Bahá’u’lláh’s own prose.** The provisional printed text and official parallels have the disputed form in subject position. The standard modern carrier of hamza is an unreliable veto here.
+- **Statistical significance** · The spelling permits a reading. It cannot establish which arrangement to choose. BH00286 ¶36, the prayer for Shahrud, two further parallels and the Kitáb-i-Aqdas ¶40.
+- **Previously known?** The spellings are published. This was a check on an objection to a proposed reading. Codex with separate AI research assignments, December 2026. See the linked decision record.
+
+### [Does retaining the hamza in قرأنا change recognition at the end of an excerpt?](https://github.com/empyrien/wordofgod/blob/448d885259c81afbb22ca621a8f214353bb54524/research/word-endings/README.md)
+
+- **Thirty definite verb readings with it and twenty-three without.** One reader per condition in each packet received seven identical words and the final form. The seven uncertain judgments still included the correct reading. The initiating Tablet was excluded.
+- **Statistical significance** · The improvement met the six-item size threshold and missed the .01 probability threshold. Treating each item as independently assigned would exaggerate the evidence. 30 works. Ten randomized pairs of AI readers. Three unequal packet differences of 2, 3 and 2. Exact upper tail 128/1,024 = .125.
+- **Previously known?** A continuous comparison ended just before the object of the verb. The new test used other works. Codex with separate AI research assignments, December 2026. See the linked decision record.

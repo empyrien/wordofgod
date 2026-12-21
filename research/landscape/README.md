@@ -6,6 +6,9 @@
 
 ## Can a numerical match supply a word?
 
+* **A passage worth reading.** In the *Book of Names*, the Báb explains ruby as certitude. In [one Tablet of consolation](../ruby-and-certainty/README.md) Bahá’u’lláh describes faith and certitude as two wings of ruby. The words themselves locate it. The same change of two letters balances two pairs of nouns in the Báb. [Other pairings worth 110](../paired-tens/README.md) failed to locate a further sequence.
+* **How far did that lead?** Of 236 possible explanations in the Báb, readers agreed on [19 direct identifications](../explanations/README.md). In the later texts, [one eight-word fragment](../explanations/fragment.md) made some sense. Shifting every selection by one word or reordering the pairs worked just as well. There was no continuation to test.
+* **A check on our readers.** The hamza in قرأنا helped some AI readers recognize “we read” at the edge of a passage. In [thirty more excerpts](../word-endings/README.md), just three pairs of readers accounted for the difference. We now preserve the written form at every selected position.
 * **The missing step.** The Báb often places the word for ruby halfway across a double interval. [All 39 first examples](../four-realms/README.md) reduce to nine groups with a conservative overlap check. The two later digital exceptions add a ت worth 400. The [Princeton pages](../four-realms/witnesses.md) lack it.
 * **A pair survives a change of order.** In Bahá’u’lláh’s Súriy-i-Haykal the word for ruby still precedes the human realm among five nouns. [Both total 548](../four-realms/numbers.md). The value and the ending identify a partner in each collected vocabulary. In 31 other first examples in Bahá’u’lláh this did not lead to a new occurrence together.
 * **What continued?** [Two short readings of refrain endings](../refrain-endings/README.md) looked coherent. Neither continued. The same readers accepted all sixteen longer samples of continuous prose. The shorter test missed too many real fragments to give a general verdict. [Extra words in parallels](../extra-words/README.md) and [the next clause](../parallel-clause/README.md) also yielded no new passage.
@@ -34,7 +37,7 @@
 
 ## What the six pull requests changed
 
-[What was rerun and retained](../review-december/README.md) · [All 227 series](map.md)
+[What was rerun and retained](../review-december/README.md) · [All 231 series](map.md)
 
 * **A usable check on order.** Learn the distribution of word endings in the Báb’s *Five Modes*. Given four unlabeled sections of a gate in the *Book of Names*, the model restores all four in [96 of 112 cases](../voice-order/README.md). With the boundary removed it finds the exact cut between sections three and four in **zero**. The predicted change of voice occurs at 169 of 200 prayer openings in Arabic works by Bahá’u’lláh. Kāf alone does as well or better.
 * **A warning about numerical matches.** [Four letter values used as word positions](../four-amounts/README.md) give 35 attested Arabic word pairs against 35.27 expected by shuffling. A promising result between neighboring gates was isolated afterwards and still lacks enough independent material to retest.

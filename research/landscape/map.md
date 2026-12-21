@@ -2,18 +2,18 @@
 
 [Ranked summary](README.md) · [Study plans](plans.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)
 
-**227 series · 1,507 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
+**231 series · 1,522 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
 
 These counts include controls, inherited reports, repeated measurements and eligibility checks. An observation can be a known reading or a planted example. Dividing the observations by the total would give a misleading success rate.
 
 | Register assessment | Records |
 |---|---:|
 | Exact prediction missed | 179 |
-| No reliable support | 466 |
-| Inconclusive | 223 |
-| Could not test | 79 |
+| No reliable support | 471 |
+| Inconclusive | 226 |
+| Could not test | 81 |
 | Reported only | 5 |
-| Observed | 555 |
+| Observed | 560 |
 
 ## Where do letters and recurring words carry an order?
 
@@ -190,6 +190,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [198](../test-register.md#five-calls-and-the-cost-of-a-single-written-letter) | 4 | The mirrored heads of five calls survive comparison. The middle noun changes by exactly 400 between editions. | [198.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/five.md) |
 | [221](../test-register.md#the-book-of-names-in-two-copies-and-the-words-before-everything) | 5 | Paris supports the creation pair. A spelling change doubled the examples for one prediction, which still missed in all five passages. | [221.4](https://github.com/empyrien/wordofgod/blob/980058bb1ef8a0bdbc920f171dc09396109f3912/research/when-four-hundred/requests/replication/README.md) |
 | [222](../test-register.md#two-halves-and-a-middle-noun-in-prayers) | 5 | Two more readers see the nineteen groups. At three positions their readings differ on an initial. | [222.1](https://github.com/empyrien/wordofgod/blob/8b57691a60ba1b95778d1e38ce27ac309f321825/research/paired-petitions/manuscript.md) |
+| [229](../test-register.md#the-bábs-ruby-and-the-two-wings-in-a-tablet-of-consolation) | 5 | The Báb explains ruby as certitude. In one Tablet of consolation faith and certitude are each a wing of ruby. | [229.4](https://github.com/empyrien/wordofgod/blob/e3399d982c9e68d6d0d71cc4aaf724bd17aa77a6/research/ruby-and-certainty/README.md) |
 
 ## How well do the tests recognize real or planted text?
 
@@ -210,6 +211,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [195](../test-register.md#rebuilding-the-sea-stars-wisdom-and-sun-comparisons) | 2 | The isolated run reproduces 39 files. A separate calculation on the saved rows gives exactly the same matched rhyme distribution. | [195.1](https://github.com/empyrien/wordofgod/blob/5db17a9370ce4363e8cb13bec8e5e371a6d9c236/research/sea-and-pearls/reproduction.md) |
 | [216](../test-register.md#replaying-the-direction-of-four-hundred) | 2 | Both source replays reproduced all 122 result files. The independent checks cover 82 tables and 40 JSON files. | [216.1](https://github.com/empyrien/wordofgod/blob/a38c21cc186504f46407bd44cbf6218df1b779c7/research/when-four-hundred/reproduction.md) |
 | [220](../test-register.md#replaying-the-request-and-pronoun-comparisons) | 1 | All 21 outputs from the two latest groups reproduced twice, bringing the four groups to 143 checked outputs. | [220.1](https://github.com/empyrien/wordofgod/blob/7a996647d4ddeac0ad2c619975d20772daad6969/research/when-four-hundred/reproduction.md) |
+| [231](../test-register.md#a-written-hamza-at-an-open-boundary) | 2 | AI readers recognized “we read” 30 times with a hamza and 23 times without it. Just three reader pairs account for the change. | [231.2](https://github.com/empyrien/wordofgod/blob/448d885259c81afbb22ca621a8f214353bb54524/research/word-endings/README.md) |
 
 ## Which attractive routes weakened or stopped?
 
@@ -271,6 +273,8 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [223](../test-register.md#who-acts-in-the-phrase-about-everything) | 4 | The next clause helped identify one subject. Both readers supplied the same wrong verb. | [223.2](https://github.com/empyrien/wordofgod/blob/2464b70509c38355704018b26cc208c48be69ee8/research/parallel-clause/README.md) |
 | [224](../test-register.md#isolated-extra-words-between-complete-paragraphs) | 2 | Thirteen positions in one Tablet point to one repeated location in the Book of Names. | [224.2](https://github.com/empyrien/wordofgod/blob/02b56cf22c986ee4c1829a4ab863026f4b2f12b7/research/extra-words/README.md) |
 | [225](../test-register.md#four-returns-of-a-refrain-and-the-next-four) | 4 | Two plausible openings failed to continue. Both readers accepted all sixteen longer passages of continuous prose. | [225.3](https://github.com/empyrien/wordofgod/blob/ccb5a37e59f2e1a4a4b1fa4b8590962575f86d31/research/refrain-endings/README.md) |
+| [228](../test-register.md#five-ways-to-make-110-and-the-words-between-the-markers) | 3 | With the original letter pairs set aside, 110 had no local advantage over other ways of pairing the same letters. | [228.1](https://github.com/empyrien/wordofgod/blob/e3399d982c9e68d6d0d71cc4aaf724bd17aa77a6/research/paired-tens/README.md) |
+| [230](../test-register.md#when-a-pronoun-explains-a-word) | 5 | One eight-word fragment could be read three ways. No second block was available to distinguish them. | [230.5](https://github.com/empyrien/wordofgod/blob/448d885259c81afbb22ca621a8f214353bb54524/research/explanations/fragment.md) |
 
 ## Scope and updates
 
