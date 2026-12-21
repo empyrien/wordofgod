@@ -94,3 +94,10 @@ Later changes go in dated addenda below. Nothing above is rewritten.
 - **Blank space.** In at least two places the scribe left a line empty above the text. This is recorded in the note. It counts as **none**.
 - **End marks.** The number ۱۵۲ after the last word of many prayers belongs to the prayer before and is not a heading. The end of a long word that the scribe wrote above the end of the first line is not a heading either.
 - **Text that begins at the top of a scan.** The end of the scan before is looked at only if the text begins without an invocation.
+
+## Second addendum, 21 December 2026, after all places were read, before the key was opened
+
+- **A second shift in the links.** From leaf 311 on the linked scan is four too high. The scan is (leaf − 1) ÷ 2, rounded down. The number written on the leaf was read on every scan used, so this changes no reading.
+- **Doubtful headings.** Seven of the views went back to a page to zoom in on a heading or a margin sign, or on the space where the typed copy has a line about the person. The marks were read before the key was opened.
+- **The leaves are cut out.** A thin line around the writing shows that the leaves were cut close to the text and mounted before they were photographed. In a few places the cut leaves a tab around a margin sign. A note farther out in the margin could be lost without trace.
+- **Three typed texts begin with a line about the person that this manuscript lacks:** 092-052, 092-141 and 092-149. So no heading is marked `in_typed`. The key may show who they are for, but they count as **none**.
