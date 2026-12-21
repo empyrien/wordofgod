@@ -22452,5 +22452,47 @@
         "evidence": "https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/forty-and-eight/eight-worlds.md"
       }
     ]
+  },
+  {
+    "title": "What the scribes' headings say above tablets with no recipient",
+    "note": "A name in a heading says who the scribe believed the tablet was for. It does not identify the person among others of the same name.",
+    "rows": [
+      {
+        "method": "identity",
+        "assessment": "observed",
+        "test": "Do scribes' headings name a recipient where the catalogue gives none?",
+        "outcome": "10 of 260 silent tablets have a heading, 6 of them name a person",
+        "observation": "Mullá Ja'far of Káshán, Shams-i-Jahán, the wife of Afnán Abu'l-Ḥasan, Mírzá Naṣru'lláh, Jamáliyyih and a name left half blank. Four more give an occasion or a title.",
+        "significance": "Descriptive. A second instance of the same model, without the first readings, found headings at the same places",
+        "statistic": "263 of the 768 silent tablets with a photographed page were looked for and 3 not found. Second reading: 41 of 41 places agree on whether there is a heading.",
+        "prior": "22 other silent tablets were read in the recipient-clues study",
+        "attribution": "Read from the Afnan Library photographs by Claude Opus 5.6. No person has checked it.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/79462bf8f116c7974c174cd0207d1c3e3fd535ec/research/scribe-headings/README.md"
+      },
+      {
+        "method": "identity",
+        "assessment": "observed",
+        "test": "In volumes with headings, do silent tablets have them less often than tablets with a known recipient?",
+        "outcome": "7 of 96 against 46 of 70",
+        "observation": "INBA 19, 18 and 36 without the pilot pages. The catalogue's blank is usually a blank in the manuscript too. INBA 92 has hardly any headings: 1 of 112 against 2 of 51.",
+        "significance": "p = .0001, labels shuffled within each page, 10,000 rounds",
+        "statistic": "One two-sided test fixed in advance. The volumes were chosen by a pilot on controls.",
+        "prior": "Noticed in the recipient-clues study and not tested there",
+        "attribution": "Read from the Afnan Library photographs by Claude Opus 5.6. No person has checked it.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/79462bf8f116c7974c174cd0207d1c3e3fd535ec/research/scribe-headings/README.md"
+      },
+      {
+        "method": "identity",
+        "assessment": "observed",
+        "test": "Where a heading names someone, does it fit the catalogue's recipient?",
+        "outcome": "90 of 90 comparable controls, 47 the same and 43 in part",
+        "observation": "Five of the partial fits are weak. The catalogue may have taken recipients from these very headings.",
+        "significance": "By program 55 of 56 share a name, against about 7 by chance, p = .0001",
+        "statistic": "Second batch only. Exact 95% interval from 96%, or from 87.5% if the weak fits count as wrong. Compared with the key open.",
+        "prior": "6 of 6 in the recipient-clues study",
+        "attribution": "Read from the Afnan Library photographs by Claude Opus 5.6. No person has checked it.",
+        "evidence": "https://github.com/empyrien/wordofgod/blob/79462bf8f116c7974c174cd0207d1c3e3fd535ec/research/scribe-headings/README.md"
+      }
+    ]
   }
 ]
