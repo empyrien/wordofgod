@@ -1,0 +1,391 @@
+{
+  "addresses": {
+    "BB": {
+      "B titles": 0,
+      "C titles": 0,
+      "news anchors": 0,
+      "news blocks": 0,
+      "records": 34,
+      "title pair records": 0,
+      "tokens": 29043
+    },
+    "BH": {
+      "B titles": 0,
+      "C titles": 0,
+      "alternative frames": 1,
+      "alternative frames with speech": 0,
+      "exact": 6,
+      "exact bare alternatives": 0,
+      "exact missing speech": 0,
+      "exact with frame": 0,
+      "highest_lowest": 1,
+      "highest_lowest with news in record": 0,
+      "highest_lowest with news ±120": 0,
+      "highest_lowest with news ±48": 0,
+      "news anchors": 0,
+      "news blocks": 0,
+      "only العليم": 9,
+      "only العليم bare alternatives": 0,
+      "only العليم missing speech": 0,
+      "only العليم with frame": 0,
+      "records": 244,
+      "sensory ordered replies": 0,
+      "sensory other replies": 0,
+      "title pair records": 0,
+      "tokens": 244784
+    }
+  },
+  "bearers": {
+    "BB": {
+      "anchor_spaced.4.alifs_0": 1,
+      "anchor_spaced.4.alifs_0_lams_2": 1,
+      "anchor_spaced.4.alifs_2": 2,
+      "anchor_spaced.4.alifs_2_lams_0": 1,
+      "anchor_spaced.4.alifs_2_lams_3": 1,
+      "anchor_spaced.4.alifs_3": 2,
+      "anchor_spaced.4.alifs_3_lams_1": 2,
+      "anchor_spaced.4.all": 5,
+      "anchor_spaced.5.alifs_2": 1,
+      "anchor_spaced.5.alifs_2_lams_3": 1,
+      "anchor_spaced.5.alifs_3": 1,
+      "anchor_spaced.5.alifs_3_lams_1": 1,
+      "anchor_spaced.5.alifs_4": 2,
+      "anchor_spaced.5.alifs_4_lams_2": 2,
+      "anchor_spaced.5.all": 4,
+      "article.all": 202,
+      "article.four_then_three": 1,
+      "article.fourth_starts_bil": 1,
+      "article.one_lam_final_two": 1,
+      "article.seven_alifs": 9,
+      "documents": 34,
+      "five.all": 27137,
+      "five.four_then_three": 127,
+      "five.fourth_starts_bil": 1,
+      "five.one_lam_final_two": 32,
+      "five.seven_alifs": 328,
+      "lexical.divine_name": 1,
+      "lexical.upright": 0,
+      "lexical.upright_plural": 0,
+      "paragraphs": 483,
+      "references.eight_letters": 1,
+      "references.four_four": 2,
+      "tokens": 29043
+    },
+    "BH": {
+      "anchor_spaced.4.alifs_0": 2,
+      "anchor_spaced.4.alifs_0_lams_0": 2,
+      "anchor_spaced.4.alifs_1": 4,
+      "anchor_spaced.4.alifs_1_lams_0": 1,
+      "anchor_spaced.4.alifs_1_lams_1": 1,
+      "anchor_spaced.4.alifs_1_lams_2": 2,
+      "anchor_spaced.4.alifs_2": 7,
+      "anchor_spaced.4.alifs_2_lams_0": 1,
+      "anchor_spaced.4.alifs_2_lams_1": 1,
+      "anchor_spaced.4.alifs_2_lams_2": 4,
+      "anchor_spaced.4.alifs_2_lams_3": 1,
+      "anchor_spaced.4.alifs_3": 16,
+      "anchor_spaced.4.alifs_3_lams_0": 1,
+      "anchor_spaced.4.alifs_3_lams_1": 3,
+      "anchor_spaced.4.alifs_3_lams_2": 3,
+      "anchor_spaced.4.alifs_3_lams_3": 6,
+      "anchor_spaced.4.alifs_3_lams_4": 1,
+      "anchor_spaced.4.alifs_3_lams_5": 2,
+      "anchor_spaced.4.alifs_4": 5,
+      "anchor_spaced.4.alifs_4_lams_2": 2,
+      "anchor_spaced.4.alifs_4_lams_3": 2,
+      "anchor_spaced.4.alifs_4_lams_5": 1,
+      "anchor_spaced.4.alifs_5": 12,
+      "anchor_spaced.4.alifs_5_lams_1": 4,
+      "anchor_spaced.4.alifs_5_lams_2": 1,
+      "anchor_spaced.4.alifs_5_lams_3": 2,
+      "anchor_spaced.4.alifs_5_lams_4": 5,
+      "anchor_spaced.4.alifs_6": 3,
+      "anchor_spaced.4.alifs_6_lams_3": 1,
+      "anchor_spaced.4.alifs_6_lams_5": 2,
+      "anchor_spaced.4.alifs_7": 1,
+      "anchor_spaced.4.alifs_7_lams_2": 1,
+      "anchor_spaced.4.all": 50,
+      "anchor_spaced.5.alifs_0": 1,
+      "anchor_spaced.5.alifs_0_lams_0": 1,
+      "anchor_spaced.5.alifs_1": 3,
+      "anchor_spaced.5.alifs_1_lams_0": 1,
+      "anchor_spaced.5.alifs_1_lams_1": 1,
+      "anchor_spaced.5.alifs_1_lams_2": 1,
+      "anchor_spaced.5.alifs_2": 2,
+      "anchor_spaced.5.alifs_2_lams_0": 1,
+      "anchor_spaced.5.alifs_2_lams_2": 1,
+      "anchor_spaced.5.alifs_3": 12,
+      "anchor_spaced.5.alifs_3_lams_2": 4,
+      "anchor_spaced.5.alifs_3_lams_3": 7,
+      "anchor_spaced.5.alifs_3_lams_5": 1,
+      "anchor_spaced.5.alifs_4": 11,
+      "anchor_spaced.5.alifs_4_lams_0": 1,
+      "anchor_spaced.5.alifs_4_lams_2": 2,
+      "anchor_spaced.5.alifs_4_lams_3": 3,
+      "anchor_spaced.5.alifs_4_lams_4": 2,
+      "anchor_spaced.5.alifs_4_lams_5": 2,
+      "anchor_spaced.5.alifs_4_lams_6": 1,
+      "anchor_spaced.5.alifs_5": 11,
+      "anchor_spaced.5.alifs_5_lams_1": 4,
+      "anchor_spaced.5.alifs_5_lams_3": 2,
+      "anchor_spaced.5.alifs_5_lams_4": 4,
+      "anchor_spaced.5.alifs_5_lams_6": 1,
+      "anchor_spaced.5.alifs_6": 1,
+      "anchor_spaced.5.alifs_6_lams_3": 1,
+      "anchor_spaced.5.alifs_7": 1,
+      "anchor_spaced.5.alifs_7_lams_2": 1,
+      "anchor_spaced.5.alifs_8": 1,
+      "anchor_spaced.5.alifs_8_lams_2": 1,
+      "anchor_spaced.5.all": 43,
+      "article.all": 865,
+      "article.four_then_three": 12,
+      "article.fourth_starts_bil": 5,
+      "article.one_lam_final_two": 5,
+      "article.seven_alifs": 39,
+      "documents": 244,
+      "five.all": 232314,
+      "five.four_then_three": 1555,
+      "five.fourth_starts_bil": 5,
+      "five.one_lam_final_two": 564,
+      "five.seven_alifs": 3586,
+      "lexical.divine_name": 110,
+      "lexical.upright": 198,
+      "lexical.upright_plural": 1,
+      "paragraphs": 3155,
+      "references.anchor_spaced_4": 1,
+      "references.anchor_spaced_5": 1,
+      "references.carry_throne": 6,
+      "references.eight_throne": 7,
+      "references.upright": 7,
+      "tokens": 244784
+    }
+  },
+  "numbers": {
+    "BB": {
+      "anchor_pairs": 0,
+      "precise": 0,
+      "records": 34,
+      "tokens": 29043
+    },
+    "BH": {
+      "anchor_pairs": 8,
+      "precise": 0,
+      "records": 244,
+      "target_66_digit": 6,
+      "tokens": 244784
+    }
+  },
+  "series": {
+    "control": {},
+    "corpus": {
+      "BB": {
+        "records": 34,
+        "tokens": 29043
+      },
+      "BH": {
+        "records": 244,
+        "tokens": 244784
+      }
+    },
+    "full": {
+      "BB/expanded/action/128": {
+        "records": 0
+      },
+      "BB/expanded/action/512": {
+        "clusters": 1,
+        "interval_other": 1,
+        "intervals": 1,
+        "records": 1,
+        "rep_other": 1
+      },
+      "BB/expanded/existence/128": {
+        "records": 0
+      },
+      "BB/expanded/existence/512": {
+        "records": 0
+      },
+      "BB/expanded/recognition/128": {
+        "records": 0
+      },
+      "BB/expanded/recognition/512": {
+        "records": 0
+      },
+      "BB/expanded/recognition_bayan/128": {
+        "records": 0
+      },
+      "BB/expanded/recognition_bayan/512": {
+        "records": 0
+      },
+      "BB/standard/action/128": {
+        "records": 0
+      },
+      "BB/standard/action/512": {
+        "clusters": 1,
+        "interval_other": 1,
+        "intervals": 1,
+        "records": 1,
+        "rep_other": 1
+      },
+      "BB/standard/existence/128": {
+        "records": 0
+      },
+      "BB/standard/existence/512": {
+        "records": 0
+      },
+      "BB/standard/recognition/128": {
+        "records": 0
+      },
+      "BB/standard/recognition/512": {
+        "records": 0
+      },
+      "BB/standard/recognition_bayan/128": {
+        "records": 0
+      },
+      "BB/standard/recognition_bayan/512": {
+        "records": 0
+      },
+      "BH/expanded/action/128": {
+        "records": 0
+      },
+      "BH/expanded/action/512": {
+        "records": 0
+      },
+      "BH/expanded/existence/128": {
+        "records": 0
+      },
+      "BH/expanded/existence/512": {
+        "records": 0
+      },
+      "BH/expanded/recognition/128": {
+        "records": 0
+      },
+      "BH/expanded/recognition/512": {
+        "records": 0
+      },
+      "BH/expanded/recognition_bayan/128": {
+        "records": 0
+      },
+      "BH/expanded/recognition_bayan/512": {
+        "records": 0
+      },
+      "BH/standard/action/128": {
+        "records": 0
+      },
+      "BH/standard/action/512": {
+        "records": 0
+      },
+      "BH/standard/existence/128": {
+        "records": 0
+      },
+      "BH/standard/existence/512": {
+        "records": 0
+      },
+      "BH/standard/recognition/128": {
+        "records": 0
+      },
+      "BH/standard/recognition/512": {
+        "records": 0
+      },
+      "BH/standard/recognition_bayan/128": {
+        "records": 0
+      },
+      "BH/standard/recognition_bayan/512": {
+        "records": 0
+      }
+    },
+    "overlaps": {},
+    "partial": {
+      "BB/expanded/action": {
+        "0": 17,
+        "1": 8,
+        "2": 7,
+        "3": 1,
+        "6": 1
+      },
+      "BB/expanded/existence": {
+        "0": 16,
+        "1": 15,
+        "2": 3
+      },
+      "BB/expanded/recognition": {
+        "0": 26,
+        "1": 4,
+        "2": 4
+      },
+      "BB/expanded/recognition_bayan": {
+        "0": 17,
+        "1": 13,
+        "2": 3,
+        "3": 1
+      },
+      "BB/standard/action": {
+        "0": 17,
+        "1": 8,
+        "2": 8,
+        "6": 1
+      },
+      "BB/standard/existence": {
+        "0": 16,
+        "1": 17,
+        "2": 1
+      },
+      "BB/standard/recognition": {
+        "0": 26,
+        "1": 7,
+        "2": 1
+      },
+      "BB/standard/recognition_bayan": {
+        "0": 18,
+        "1": 14,
+        "2": 2
+      },
+      "BH/expanded/action": {
+        "0": 97,
+        "1": 101,
+        "2": 30,
+        "3": 14,
+        "4": 1,
+        "5": 1
+      },
+      "BH/expanded/existence": {
+        "0": 154,
+        "1": 72,
+        "2": 15,
+        "3": 3
+      },
+      "BH/expanded/recognition": {
+        "0": 169,
+        "1": 63,
+        "2": 12
+      },
+      "BH/expanded/recognition_bayan": {
+        "0": 115,
+        "1": 93,
+        "2": 31,
+        "3": 5
+      },
+      "BH/standard/action": {
+        "0": 105,
+        "1": 101,
+        "2": 27,
+        "3": 11
+      },
+      "BH/standard/existence": {
+        "0": 175,
+        "1": 60,
+        "2": 9
+      },
+      "BH/standard/recognition": {
+        "0": 170,
+        "1": 63,
+        "2": 11
+      },
+      "BH/standard/recognition_bayan": {
+        "0": 116,
+        "1": 92,
+        "2": 32,
+        "3": 4
+      }
+    }
+  }
+}

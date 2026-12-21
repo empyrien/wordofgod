@@ -2,7 +2,7 @@
 
 from pathlib import Path
 import sys
-from scan import HERE, inv, tokens
+from scan import inv, tokens
 
 # Manual reading of the beginnings of each pair in Browne 1892 p. 473,
 # Arabic lines 5–10. See the linked page for the printed words.
