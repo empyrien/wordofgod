@@ -97,3 +97,9 @@ int without(int n, const double *inv, int m, const double *alpha, int ns, const 
     free(ass); free(w); free(kk); free(z); free(t);
     return 0;
 }
+
+/* out (m x n) = y (m x n) times the symmetric inv. Used to refit many shuffled sets of dates at once. */
+void refit(int n, const double *inv, int m, const double *y, double *out) {
+    for (int c = 0; c < m; c++) for (int i = 0; i < n; i++)
+        out[(long)c * n + i] = dot(inv + (long)i * n, y + (long)c * n, n);
+}

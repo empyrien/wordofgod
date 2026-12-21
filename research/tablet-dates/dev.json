@@ -1,0 +1,321 @@
+{
+ "half": "dev",
+ "tablets": 2099,
+ "wording": {
+  "tablets": 2099,
+  "median": 1.78,
+  "mean": 2.4,
+  "within_1": 0.299,
+  "within_2": 0.539,
+  "within_3": 0.687,
+  "mean_by_block": 2.31
+ },
+ "estimate": {
+  "tablets": 2099,
+  "median": 1.77,
+  "mean": 2.39,
+  "within_1": 0.303,
+  "within_2": 0.541,
+  "within_3": 0.688,
+  "mean_by_block": 2.28
+ },
+ "baselines": {
+  "constant": {
+   "tablets": 2099,
+   "median": 4.76,
+   "mean": 5.04,
+   "within_1": 0.063,
+   "within_2": 0.201,
+   "within_3": 0.357,
+   "mean_by_block": 5.37
+  },
+  "recipient": {
+   "tablets": 2099,
+   "median": 4.67,
+   "mean": 5.11,
+   "within_1": 0.078,
+   "within_2": 0.215,
+   "within_3": 0.355,
+   "mean_by_block": 5.06,
+   "known_for": 666
+  },
+  "place": {
+   "tablets": 2099,
+   "median": 4.97,
+   "mean": 5.26,
+   "within_1": 0.096,
+   "within_2": 0.202,
+   "within_3": 0.359,
+   "mean_by_block": 5.38,
+   "known_for": 1206
+  },
+  "length and language": {
+   "tablets": 2099,
+   "median": 4.77,
+   "mean": 5.15,
+   "within_1": 0.101,
+   "within_2": 0.222,
+   "within_3": 0.331,
+   "mean_by_block": 5.68
+  },
+  "all four together": {
+   "tablets": 2099,
+   "median": 4.16,
+   "mean": 4.74,
+   "within_1": 0.13,
+   "within_2": 0.271,
+   "within_3": 0.381,
+   "mean_by_block": 4.77
+  }
+ },
+ "best_baseline": "all four together",
+ "reference_manuscript_neighbours": {
+  "tablets": 1789,
+  "median": 0.64,
+  "mean": 1.95,
+  "within_1": 0.585,
+  "within_2": 0.716,
+  "within_3": 0.783,
+  "mean_by_block": 2.14,
+  "wording_on_the_same": 1.68
+ },
+ "gain_in_mean_error": {
+  "mean": 2.35,
+  "low": 1.82,
+  "high": 2.91
+ },
+ "before_1291": {
+  "trained_on": [
+   1238,
+   1875
+  ],
+  "earlier": {
+   "tablets": 1238,
+   "above": 0.019,
+   "below": 0.789
+  },
+  "1290 or earlier": {
+   "tablets": 515,
+   "above": 0.012,
+   "below": 0.738
+  },
+  "Adrianople": {
+   "tablets": 426,
+   "above": 0.014,
+   "below": 0.894
+  },
+  "Baghdad": {
+   "tablets": 138,
+   "above": 0.0,
+   "below": 0.783
+  },
+  "early 'Akká": {
+   "tablets": 159,
+   "above": 0.075,
+   "below": 0.679
+  },
+  "later": {
+   "tablets": 1875,
+   "above": 0.947,
+   "below": 0.001
+  },
+  "dated_1290": {
+   "tablets": 224,
+   "above": 0.509,
+   "below": 0.027
+  }
+ },
+ "interval": {
+  "all": {
+   "tablets": 2099,
+   "coverage": 0.796,
+   "by_block": 0.802,
+   "median_width": 8.64
+  },
+  "publishable": {
+   "tablets": 745,
+   "coverage": 0.842,
+   "by_block": 0.771,
+   "median_width": 6.47,
+   "median": 1.62,
+   "mean": 1.94,
+   "within_1": 0.303,
+   "within_2": 0.601,
+   "within_3": 0.781,
+   "mean_by_block": 1.85
+  },
+  "narrower": {
+   "tablets": 277,
+   "coverage": 0.888,
+   "by_block": 0.656,
+   "median_width": 5.28
+  },
+  "withheld": {
+   "undecided whether before 1291": 191,
+   "interval wider than 8 years": 1000,
+   "reads as 1290 or earlier": 7,
+   "wording too unfamiliar": 56,
+   "fewer than 70 words": 100
+  },
+  "by_year": {
+   "1290": {
+    "tablets": 224,
+    "coverage": 0.0,
+    "by_block": 0.0,
+    "median_width": 8.78
+   },
+   "1291": {
+    "tablets": 126,
+    "coverage": 0.54,
+    "by_block": 0.652,
+    "median_width": 8.33
+   },
+   "1292": {
+    "tablets": 131,
+    "coverage": 0.985,
+    "by_block": 0.985,
+    "median_width": 8.33
+   },
+   "1293": {
+    "tablets": 40,
+    "coverage": 1.0,
+    "by_block": 1.0,
+    "median_width": 9.17
+   },
+   "1294": {
+    "tablets": 13,
+    "coverage": 1.0,
+    "by_block": 1.0,
+    "median_width": 9.17
+   },
+   "1295": {
+    "tablets": 9,
+    "coverage": 1.0,
+    "by_block": 1.0,
+    "median_width": 8.0
+   },
+   "1296": {
+    "tablets": 56,
+    "coverage": 0.964,
+    "by_block": 0.986,
+    "median_width": 9.25
+   },
+   "1297": {
+    "tablets": 114,
+    "coverage": 0.939,
+    "by_block": 0.965,
+    "median_width": 9.17
+   },
+   "1298": {
+    "tablets": 247,
+    "coverage": 0.96,
+    "by_block": 0.968,
+    "median_width": 11.5
+   },
+   "1299": {
+    "tablets": 133,
+    "coverage": 0.94,
+    "by_block": 0.926,
+    "median_width": 10.4
+   },
+   "1300": {
+    "tablets": 131,
+    "coverage": 0.939,
+    "by_block": 0.983,
+    "median_width": 10.21
+   },
+   "1301": {
+    "tablets": 102,
+    "coverage": 0.863,
+    "by_block": 0.919,
+    "median_width": 9.17
+   },
+   "1302": {
+    "tablets": 78,
+    "coverage": 0.936,
+    "by_block": 0.891,
+    "median_width": 8.47
+   },
+   "1303": {
+    "tablets": 117,
+    "coverage": 0.991,
+    "by_block": 0.986,
+    "median_width": 6.76
+   },
+   "1304": {
+    "tablets": 134,
+    "coverage": 1.0,
+    "by_block": 1.0,
+    "median_width": 6.47
+   },
+   "1305": {
+    "tablets": 176,
+    "coverage": 0.989,
+    "by_block": 0.991,
+    "median_width": 6.34
+   },
+   "1306": {
+    "tablets": 149,
+    "coverage": 0.906,
+    "by_block": 0.845,
+    "median_width": 6.58
+   },
+   "1307": {
+    "tablets": 84,
+    "coverage": 0.548,
+    "by_block": 0.478,
+    "median_width": 5.64
+   },
+   "1308": {
+    "tablets": 21,
+    "coverage": 0.0,
+    "by_block": 0.0,
+    "median_width": 5.17
+   },
+   "1309": {
+    "tablets": 14,
+    "coverage": 0.0,
+    "by_block": 0.0,
+    "median_width": 5.75
+   }
+  },
+  "by_length": {
+   "0-69": {
+    "tablets": 100,
+    "coverage": 0.84,
+    "by_block": 0.777,
+    "median_width": 9.32
+   },
+   "70-99": {
+    "tablets": 248,
+    "coverage": 0.722,
+    "by_block": 0.739,
+    "median_width": 9.17
+   },
+   "100-199": {
+    "tablets": 1032,
+    "coverage": 0.802,
+    "by_block": 0.792,
+    "median_width": 9.05
+   },
+   "200-499": {
+    "tablets": 375,
+    "coverage": 0.747,
+    "by_block": 0.808,
+    "median_width": 8.0
+   },
+   "500-999999": {
+    "tablets": 344,
+    "coverage": 0.872,
+    "by_block": 0.818,
+    "median_width": 6.4
+   }
+  },
+  "constant": {
+   "tablets": 2099,
+   "coverage": 0.887,
+   "by_block": 0.804,
+   "median_width": 15.78
+  }
+ }
+}
