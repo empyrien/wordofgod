@@ -28,7 +28,7 @@ The register covers 1702 distinct questions or screening decisions in 14 method 
 - **Reported only.** The result comes from a handoff whose underlying run is unavailable for independent checking.
 - **Observed.** The cited evidence supports the stated observation or benchmark within its reported scope. The evidence for additional plaintext must be assessed separately.
 
-The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) give each test’s method, assessment, statistic and prior attribution. The [classification key](method-families.json) gives the status definitions and conditions for a fresh test. The [earlier handoff](handoff-review.md) keeps the original campaign identifiers and distinguishes saved notebook outputs from reported runs.
+The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-clues/public/wordofgod/test-register.json) give each test’s method, assessment, statistic and prior attribution. The [classification key](method-families.json) gives the status definitions and conditions for a fresh test. The [earlier handoff](handoff-review.md) keeps the original campaign identifiers and distinguishes saved notebook outputs from reported runs.
 
 ## Numerical word positions and shared openings
 

@@ -1,4 +1,5 @@
 """Render the full experiment register as a readable index in the repository."""
+import argparse
 from collections import Counter
 import json
 from pathlib import Path
@@ -22,7 +23,17 @@ def evidence_link(url):
     return path
 
 
-def build_methods(groups, taxonomy):
+def render(name, lines, check):
+    path = RESEARCH / name
+    content = ("\n".join(lines) + "\n").encode("utf-8")
+    if check:
+        if not path.is_file() or path.read_bytes() != content:
+            raise SystemExit(f"Rebuild {name} with python3 scripts/build_register.py")
+    else:
+        path.write_bytes(content)
+
+
+def build_methods(groups, taxonomy, check=False):
     methods = taxonomy["methods"]
     assessments = taxonomy["assessments"]
     by_method = {key: [] for key in methods}
@@ -56,7 +67,7 @@ def build_methods(groups, taxonomy):
     for info in assessments.values():
         lines.append(f'- **{info["label"]}.** {info["definition"]}')
     lines.extend([
-        "", "The [experiment data](https://www.empyrien.com/wordofgod/test-register.json) give each test’s "
+        "", "The [experiment data](https://github.com/empyrien/wordofgod/blob/research/order-clues/public/wordofgod/test-register.json) give each test’s "
         "method, assessment, statistic and prior attribution. The [classification key](method-families.json) "
         "gives the status definitions and conditions for a fresh test. The [earlier handoff](handoff-review.md) "
         "keeps the original campaign identifiers and distinguishes saved notebook outputs from reported runs.",
@@ -73,13 +84,16 @@ def build_methods(groups, taxonomy):
             if row["assessment"] == "no-support":
                 detail += f' {row["significance"]}. {row["statistic"]}'
             lines.extend(["", f'- **{label}.** [{row["test"]}]({link}) {row["outcome"]}. {detail}'])
-    (RESEARCH / "methods.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    render("methods.md", lines, check)
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="Fail on stale output without writing files")
+    check = parser.parse_args().check
     groups = json.loads(SOURCE.read_text(encoding="utf-8"))
     taxonomy = json.loads((RESEARCH / "method-families.json").read_text(encoding="utf-8"))
-    build_methods(groups, taxonomy)
+    build_methods(groups, taxonomy, check)
     lines = [
         "# Experiment register", "",
         "Before starting another test, check its source, outcome, statistical result and prior status below. "
@@ -100,8 +114,9 @@ def main():
                 f'- **Statistical significance** · {row["significance"]}. {row["statistic"]}',
                 f'- **Previously known?** {row["prior"]}. {prior}',
             ])
-    (RESEARCH / "test-register.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"Rendered {sum(len(group['rows']) for group in groups)} repository register entries.")
+    render("test-register.md", lines, check)
+    action = "Verified" if check else "Rendered"
+    print(f"{action} {sum(len(group['rows']) for group in groups)} repository register entries.")
 
 
 if __name__ == "__main__":

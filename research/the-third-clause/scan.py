@@ -350,9 +350,8 @@ def compute(base, out):
             "seven_noun_cluster",
         ):
             counts.setdefault(key, 0)
-    (out / "scan.json").write_text(
-        json.dumps(stats, sort_keys=True, indent=2) + "\n",
-        encoding="utf-8",
+    (out / "scan.json").write_bytes(
+        (json.dumps(stats, sort_keys=True, indent=2) + "\n").encode("utf-8")
     )
 
 

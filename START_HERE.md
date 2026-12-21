@@ -1,0 +1,90 @@
+# Contributing to Word of God
+
+We study how letters, numbers and visual arrangements work in the Arabic and Persian Writings of the Báb and Bahá’u’lláh. **Can a rule supported by the text recover a previously unknown, intelligible passage in its original order?** So far we have documented deliberate structures and recovered some attested readings. No result has established a hidden message.
+
+[Ranked findings](research/landscape/README.md) · [One line per series](research/landscape/map.md) · [Plans](research/landscape/plans.md) · [Reading protocol](READING.md) · [What counts as a breakthrough](research/continuation/README.md#threshold-for-a-major-breakthrough)
+
+## Start in the working branch
+
+Use `research/order-clues` for research and as your pull request base. The default branch `main` publishes a curated archive. The website download contains only part of the work. No chat history, private workspace or account is needed to read or run the examples.
+
+```sh
+git clone --branch research/order-clues https://github.com/empyrien/wordofgod.git
+cd wordofgod
+git switch -c codex/first-replication
+python3 -B scripts/check_research.py
+```
+
+Already in a clone with `origin` pointing to this repository? Use a separate worktree to keep any existing changes intact. Choose a unique branch and directory for each investigator.
+
+```sh
+git fetch origin refs/heads/research/order-clues
+git worktree add -b codex/first-replication ../wordofgod-replication FETCH_HEAD
+cd ../wordofgod-replication
+python3 -B scripts/check_research.py
+```
+
+The offline check uses Python 3.9+ and its standard library. It verifies the generated register, method ledger, map and plan index, then independently rechecks [the arithmetic of the nineteen figures](research/forty-and-eight/independent.md) against saved data. It leaves tracked files alone. This is a setup check, with no claim to have rerun every study.
+
+## Find the closest previous work
+
+```sh
+python3 -B scripts/find_studies.py BB00063
+python3 -B scripts/find_studies.py 320 --method stated-numbers
+python3 -B scripts/find_studies.py --assessment fixed-miss --limit 5 --json
+git grep -n -i 'BB00063' -- 'research/*/*plan*.md'
+```
+
+The search matches all terms across each register row and its series summary. Use the returned path to inspect the full evidence. For the original version, use the evidence URL in the JSON. Search [open pull requests](https://github.com/empyrien/wordofgod/pulls) and [issues](https://github.com/empyrien/wordofgod/issues) too. The [earlier PR review](research/review-december/README.md) covers #5–10. Check later contributions such as [#11](https://github.com/empyrien/wordofgod/pull/11) separately.
+
+A register entry can be a control, an eligibility decision, or one of several questions about the same example. A miss rules out only the specified rule on its stated inputs. The [method definitions](research/method-families.json) say when a repeat would teach us something. A plan alone gives no assurance that a test ran or that a passage is still unseen.
+
+## Reproduce a result from public sources
+
+This optional step needs **curl**, internet access and about 110 MiB outside the checkout. It fetches any missing files among the 17 archives from the [pinned PI Browser revision](research/partial-inventory/snapshot.json), verifies each SHA-256 and leaves existing files intact. If you already have the matching collection, set `PI` to its absolute `data/collection` path and omit `--fetch`.
+
+```sh
+export PI="$PWD/../wordofgod-pi-c6ce6b98"
+python3 -B scripts/check_research.py --collection "$PI" --fetch
+# Repeat offline
+python3 -B scripts/check_research.py --collection "$PI"
+```
+
+[BB00063, paragraphs 9 and 12](research/the-third-clause/README.md) is a worked example with a hit and a miss. Expect eight comparisons, one gap at **3 day**, and six regenerated outputs matching the saved files. The two words **يظهر من** match Browne’s 1892 printed extract. The other wording forecast failed. The program uses a manual reading of the print. It cannot verify the original handwriting.
+
+For other studies, start in their own README. [Source guide](research/partial-inventory/README.md) · [Catalogue IDs and coverage](research/partial-inventory/coverage.csv) · [Other collections and software](research/points-and-direction/reproduction.md) · [Earlier reproductions](research/Reproduce.md). Some studies need a different revision, specialist packages, facsimiles or an independent reader. Keep third-party collections outside Git.
+
+## Choose one contribution
+
+| If you can… | Start here | What to deliver |
+|---|---|---|
+| Work entirely offline | [Four repeated totals](research/seven-meets-eight/README.md) and [the 320 proposal](research/forty-and-eight/README.md) | Reconstruct the runs directly from [the numerals](research/abjad-weights/table.json) and [the cells](research/seven-meets-eight/cells.csv). Compare numeral and name readings separately, including disagreements. Label this a replication. |
+| Locate an original leaf | [Browne’s BBF. 3, item 18, f. 84b](research/the-third-clause/README.md) | Establish its identity and obtain a transcription from someone unaware of the two predicted words. Cite the leaf and line. Record illegibility or lack of access explicitly. |
+| Check a different manuscript | [Niʿma prayer](research/verse-spans/witnesses.md#an-outstanding-prayer-comparison) or [chapter 101 of the commentary on Joseph](research/parallel-tablets/skips.md) | Check prior exposure and descent first. Reserve a distinct copy for an independent transcription before showing the reader the forecast. |
+| Test a new extraction rule | [Reading protocol](READING.md) and [pitfalls](research/pitfalls.md) | Specify what would distinguish coherent language from chance. Commit a plan before opening the comparison material. Preserve the complete output and controls. |
+
+## Protect the evidence
+
+1. **Coordinate before reading.** Check current branches, plans and PRs. Record the base commit, the closest previous test and what changes. Divide work by source family. Keep readers who need to be blind away from hypotheses, answer keys and these examples. If a passage was already seen, say so.
+2. **Use the original script.** Keep written and normalized tokens aligned, with edition, catalogue ID, paragraph or folio and exact positions. Search all available originals via [`readings`](research/all-records/inclusion.py). Group related records when separating development and confirmation with `assert_separate`. [Selecting one per family discarded material](research/all-records/README.md). Check the author and speaker in context.
+3. **Fix the procedure and leave the wording open.** Specify spelling, units, operation, ordering, start, stop, ties, exclusions, success criterion and comparisons. Count every tried variant. For unknown text, preserve fragments and test intelligibility in order with blinded readers, shuffled words, matched alternatives and genuine prose. Try continuation unchanged. Score exact predictions of known words separately.
+4. **Preserve failures.** Keep the original score and all attested variants when a result nearly fits. Record chance controls, denominators, dependence, multiple testing, prior scholarship and uncertainty. Distinguish a readable fragment, an independently repeated effect and evidence of intent.
+
+## Prepare a reviewable change
+
+- Create `research/<slug>/plan.md` with the question, previous work, source revision, exposure, fixed rule, controls and stopping condition. Commit the plan separately. Record its hash in the report. For a retrospective observation, disclose when you first saw the result.
+- Add `README.md`, runnable code and the smallest shareable inputs or manifests, commands, software versions, seeds and outputs needed to reproduce the result. Include what would change your conclusion and what remains untested.
+- Follow [CONTRIBUTING.md](CONTRIBUTING.md). For completed tests and stopped screens, edit [test-register.json](public/wordofgod/test-register.json) and [series.json](research/landscape/series.json) together. Keep earlier rows. Use the exact series title and selected test wording, an updated `reviewed` count, a topic and a one-line takeaway. Link the evidence at a stable commit. The last entries in both files are examples.
+- Rebuild from the repository root. Only `build_research.py` requires Node.js 20+ for the vendored renderer. The other commands use Python or Git.
+
+```sh
+python3 -B scripts/build_register.py
+python3 -B research/landscape/build.py
+python3 -B scripts/check_research.py
+python3 -B scripts/build_research.py
+python3 -B scripts/check_site.py
+git diff --check
+git status --short
+```
+
+Review generated changes and exclude raw archives, unrelated edits and private paths. Open a **draft pull request against `research/order-clues`** from your topic branch or fork. Give the base and plan commits, the commands actually run, observed results, limitations and the next unexposed material. Publication on the homepage is a separate editorial decision.

@@ -15,10 +15,6 @@ from scan import (
     tokens,
 )
 
-COLLECTION = (
-    Path.home() / "Developer/ChatGPT/Projects/Agents/PI_browser/data/collection"
-)
-
 
 def run(text):
     written, words = tokens(text)
@@ -111,5 +107,7 @@ def verify(collection):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("collection", type=Path, default=COLLECTION, nargs="?")
+    parser.add_argument(
+        "collection", type=Path, help="Pinned PI Browser data/collection directory"
+    )
     verify(parser.parse_args().collection)

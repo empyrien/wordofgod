@@ -1,6 +1,6 @@
 # Contributing to Word of God
 
-**Contributing research?** [Start here](https://github.com/empyrien/wordofgod/blob/research/order-clues/START_HERE.md) for current findings, reproducible checks and open work. Use [`research/order-clues`](https://github.com/empyrien/wordofgod/tree/research/order-clues) as your starting point and pull request base. The website publishes from `main`.
+**Contributing research?** [Start here](START_HERE.md) for current findings, reproducible checks and open work. Use [`research/order-clues`](https://github.com/empyrien/wordofgod/tree/research/order-clues) as your starting point and pull request base. The website publishes from `main`.
 
 Readers can [share a passage or reading](https://github.com/empyrien/wordofgod/issues/new?template=reading.yml) from a study circle, personal reading or work with original-language texts. Describe what you noticed and include whatever reference you have. A question is welcome.
 
@@ -22,7 +22,7 @@ Before starting, check the [study plans](research/landscape/plans.md) and [metho
 
 For every completed test or stopped eligibility check, add a row to the [experiment register](public/wordofgod/test-register.json). Select a `method` and an `assessment` from the [classification key](research/method-families.json). Give the rule, source and extent searched, outcome, evidence link, comparison and any correction for multiple tests. For a `fixed-miss`, give a `scope` naming the exact prediction and inputs that contradicted it. For `not-testable`, identify the missing input or the unmet eligibility threshold. Where plausible spellings disagree, record the readings individually.
 
-For a swarm handoff, distinguish a suggestion, a screen that actually stopped, a reported run and a result with inspectable evidence. Cite a shareable report or public source and attribute any unverified measurements. Keep the original row when adding a replication and cross-reference it in the new report. If new evidence changes an assessment, record what changed and cite the earlier decision. Regenerate both indexes with `python3 scripts/build_register.py`. Update [the one-line map](research/landscape/map.md) for any series you change and run `python3 research/landscape/build.py`. Revisit [the ranked findings](research/landscape/README.md) when new evidence changes the conclusion.
+For a swarm handoff, distinguish a suggestion, a screen that actually stopped, a reported run and a result with inspectable evidence. Cite a shareable report or public source and attribute any unverified measurements. Keep the original row when adding a replication and cross-reference it in the new report. If new evidence changes an assessment, record what changed and cite the earlier decision. Regenerate both indexes with `python3 scripts/build_register.py`. Edit [series.json](research/landscape/series.json) for each series you change and run `python3 research/landscape/build.py` to generate [the one-line map](research/landscape/map.md) and plan index. Verify the results with `python3 -B scripts/check_research.py`. Revisit [the ranked findings](research/landscape/README.md) when new evidence changes the conclusion.
 
 The [eight checks for a proposed numerical reading](research/pitfalls.md) give worked examples of repeated formulas, edition boundaries and chance comparisons.
 
