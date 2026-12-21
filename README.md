@@ -1,5 +1,7 @@
 # Word of God
 
+**Contributing research?** [Start here](https://github.com/empyrien/wordofgod/blob/research/order-clues/START_HERE.md) for current findings, reproducible checks and open work. Use [`research/order-clues`](https://github.com/empyrien/wordofgod/tree/research/order-clues) as your starting point and pull request base. The website publishes from `main`.
+
 Word of God investigates letter patterns, numerical values, and manuscript layouts in the original Arabic and Persian Writings of the Báb and Bahá’u’lláh. It tests whether a reading rule drawn from the Báb’s Writings can uncover an additional passage in Bahá’u’lláh’s.
 
 **The research has yet to establish a cipher or decode a message.** Word of God is an independent research project with no Bahá’í institutional affiliation. [Project homepage](https://www.empyrien.com/wordofgod/)
