@@ -13,6 +13,7 @@ import mask
 import blind
 import targets
 import display
+from render import read_spans
 
 
 def same(folder, names):
@@ -73,7 +74,19 @@ def verify(base, school, history):
             assert Counter(r[column] for r in keys) == Counter(
                 r["label"] for r in ratings
             )
+        streams = {r["label"]: r for r in c.read(home / "stream-key.csv")}
+        pins = {r["pin"] for r in streams.values()}
+        passages = {
+            k: c.inv.paragraphs(raw)
+            for k, _, raw in c.inv.records(base, "BH")
+            if k in pins
+        }
         for r in c.read(home / "display-key.csv"):
+            item = streams[r["first"]]
+            spans = read_spans(passages[item["pin"]], item["spans"].split())
+            assert r["rendered"] == " ".join(
+                w for _, words, a, b in spans for w in words[a:b]
+            )
             n = r["first"].split("-")[0]
             assert (
                 c.inv.normalize(r["rendered"])

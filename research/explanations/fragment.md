@@ -19,6 +19,18 @@ Assembled experimental fragment, with the joins marked. It is not a continuous q
 
 > من سمّی | من شطر | اذ کان | اسمائهم لدی
 
+### Replay the selection
+
+From this directory, run [the display tool](render.py) on the [pinned inventory](../when-four-hundred/reproduction.md#replay-from-original-sources). Use the same command with any row of [the comparison key](stream-key.csv). Each range is one-based and includes both ends. The order on the command line is the order the reader sees.
+
+~~~sh
+python3 -B render.py "$COLLECTION" BH00286 2.15-16 3.5-6 25.67-68 36.16-17
+~~~
+
+Only the words are printed by default. After judgment, add `--reveal` to see the normalized line and up to three neighboring words on each side of every range. These are word forms from the inventory after Unicode compatibility normalization. Consult the source page for punctuation, line breaks and manuscript spelling.
+
+### What the readers saw
+
 The first two readers allowed pieces such as “who was named” and “from a direction”. Both objected to اسمائهم as a possible grammatical subject of کان. The continuous comparison also fared poorly. Both missed the verb قرأنا at its right edge. We kept these judgments, checked the particular words and set a [second reading rule](display-plan.md) before repeating all four arms with fresh readers.
 
 ## What the sources resolve
