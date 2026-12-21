@@ -2,7 +2,7 @@
 
 [Ranked summary](README.md) · [Study plans](plans.md) · [All tests](../test-register.md) · [When to revisit a method](../methods.md) · [Machine-readable summaries](series.json)
 
-**273 series · 1,702 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
+**274 series · 1,706 records · 14 method families.** Each line highlights one lesson. The series number links to every test in that series. The last link opens the specific evidence for the takeaway.
 
 These counts include controls, inherited reports, repeated measurements and eligibility checks. An observation can be a known reading or a planted example. Dividing the observations by the total would give a misleading success rate.
 
@@ -10,10 +10,10 @@ These counts include controls, inherited reports, repeated measurements and elig
 |---|---:|
 | Exact prediction missed | 212 |
 | No reliable support | 510 |
-| Inconclusive | 246 |
+| Inconclusive | 247 |
 | Could not test | 91 |
 | Reported only | 5 |
-| Observed | 638 |
+| Observed | 641 |
 
 ## Where do letters and recurring words carry an order?
 
@@ -230,6 +230,7 @@ These counts include controls, inherited reports, repeated measurements and elig
 | [265](../test-register.md#when-parallel-wording-predicts-a-missing-phrase) | 3 | Browne’s 1892 transcription matches the predicted two words in paragraph 12. In paragraph 9 a different witness expands the short clause with a different repeated expression. | [265.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/the-third-clause/README.md) |
 | [271](../test-register.md#two-dialogues-and-two-titles) | 3 | Only the two known place dialogues pass the complete question-and-reply and sensory continuation checks. Only the known reversed title pair survives the title search. | [271.1](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/two-addresses/README.md) |
 | [272](../test-register.md#the-missing-nineteenth-name) | 2 | Princeton includes the predicted nineteenth name. Berlin lacks it and has a different, possibly canceled entry. | [272.2](https://github.com/empyrien/wordofgod/blob/7f5bc945d5792004966aeae9b8a71387384ab5a8/research/alifs-in-eight/README.md) |
+| [274](../test-register.md#when-was-this-tablet-revealed) | 4 | Wording dates a tablet to within 1.6 years half of the time, but fails at 1290 and after 1307. 615 undated tablets get a loose interval. | [274.1](https://github.com/empyrien/wordofgod/blob/b830453a26b0ea7dee88d0e9c6ee896dbbe13df3/research/tablet-dates/README.md) |
 
 ## How well do the tests recognize real or planted text?
 
